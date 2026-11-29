@@ -3019,3 +3019,42 @@ main::-webkit-scrollbar-thumb:hover {
     grid-column: auto;
   }
 }
+
+/* ------------------
+   SEO INTRO / ABOUT
+------------------- */
+
+h1.app-name {
+  margin: 0;
+}
+
+.tab-intro {
+  max-width: 900px;
+  margin: -0.6rem 0 1.5rem;
+  color: var(--ink-3);
+}
+
+.credits-about {
+  margin-top: 14px;
+}
+
+.credit-faq details {
+  border-top: 1px solid var(--stroke-soft);
+  padding: 10px 0;
+}
+
+.credit-faq summary {
+  color: var(--ink-2);
+  font-family: "Inter", sans-serif;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.credit-faq details p {
+  margin: 8px 0 0;
+}
+
+.credit-faq code {
+  color: var(--accent);
+  overflow-wrap: anywhere;
+}
