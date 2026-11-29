@@ -3536,7 +3536,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 2,
+          "act": 1,
           "description": "Bench in Grand Bellway (Bellway_City).",
           "icon": "completion/Bench.png",
           "id": "bench-bellway-city-1",
@@ -4390,7 +4390,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 2,
+          "act": 1,
           "description": "Top of The Slab near Mount Fay, left side, mid height. Needs Faydown Cloak or Cling Grip.",
           "flag": "Collectable Item Pickup",
           "icon": "completion/Rosary_Necklace.png",
@@ -6892,7 +6892,7 @@
           "type": "sceneInt"
         },
         {
-          "act": 2,
+          "act": 1,
           "description": "Hanging rosary string in Mount Fay Bench Toll (Bellway_Peak). Hit it until all its beads have dropped.",
           "flag": "rosary_string_medium",
           "icon": "completion/Hanging_Rosary_String.png",
@@ -6912,7 +6912,7 @@
           "type": "sceneInt"
         },
         {
-          "act": 2,
+          "act": 1,
           "description": "Hanging rosary string in Mount Fay Bench Toll (Bellway_Peak). Hit it until all its beads have dropped.",
           "flag": "rosary_string_medium (1)",
           "icon": "completion/Hanging_Rosary_String.png",
@@ -6932,7 +6932,7 @@
           "type": "sceneInt"
         },
         {
-          "act": 2,
+          "act": 1,
           "description": "Hanging rosary string in Mount Fay Bench Toll (Bellway_Peak). Hit it until all its beads have dropped.",
           "flag": "rosary_string_small",
           "icon": "completion/Hanging_Rosary_String.png",
@@ -6952,7 +6952,7 @@
           "type": "sceneInt"
         },
         {
-          "act": 2,
+          "act": 1,
           "description": "Hanging rosary string in Mount Fay Bench Toll (Bellway_Peak). Hit it until all its beads have dropped.",
           "flag": "rosary_string_small (1)",
           "icon": "completion/Hanging_Rosary_String.png",
@@ -6972,7 +6972,7 @@
           "type": "sceneInt"
         },
         {
-          "act": 2,
+          "act": 1,
           "description": "Hanging rosary string in Mount Fay Bench Toll (Bellway_Peak). Hit it until all its beads have dropped.",
           "flag": "rosary_string_small_half",
           "icon": "completion/Hanging_Rosary_String.png",
@@ -6992,7 +6992,7 @@
           "type": "sceneInt"
         },
         {
-          "act": 2,
+          "act": 1,
           "description": "Hanging rosary string in Mount Fay Bench Toll (Bellway_Peak). Hit it until all its beads have dropped.",
           "flag": "rosary_string_small_mixed",
           "icon": "completion/Hanging_Rosary_String.png",
@@ -9885,7 +9885,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 2,
+          "act": 1,
           "description": "One-way wall. It can only be opened from one side, usually as a shortcut back. Room: Songclave Tube (Song_Enclave_Tube).",
           "flag": "One Way Wall",
           "icon": "completion/Breakable_Wall.png",
@@ -10075,7 +10075,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 2,
+          "act": 1,
           "description": "Breakable wall, often hidden. Hit it to open the passage. Room: Mount Fay Bench Toll (Bellway_Peak).",
           "flag": "Breakable Wall",
           "icon": "completion/Breakable_Wall.png",
@@ -11196,7 +11196,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 3,
+          "act": 1,
           "description": "Breakable floor. Hit it from above (down-slash) to open the way down. Room: Terminus Ventrica (Tube_Hub).",
           "flag": "Breakable Floor_basic",
           "icon": "completion/Breakable_Wall.png",
@@ -11215,7 +11215,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 3,
+          "act": 1,
           "description": "Breakable wall, often hidden. Hit it to open the passage. Room: Terminus Ventrica (Tube_Hub).",
           "flag": "Breakable Wall",
           "icon": "completion/Breakable_Wall.png",
@@ -11234,7 +11234,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 3,
+          "act": 1,
           "description": "Breakable wall, often hidden. Hit it to open the passage. Room: Terminus Ventrica (Tube_Hub).",
           "flag": "Breakable Wall_Silhouette",
           "icon": "completion/Breakable_Wall.png",
@@ -16654,7 +16654,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 2,
+          "act": 1,
           "description": "Lever in Grand Bellway (Bellway_City). Hit it to open a gate, lift or shortcut.",
           "flag": "Understore Lever",
           "icon": "completion/Lever.png",
@@ -16768,7 +16768,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 2,
+          "act": 1,
           "description": "Lever in Mount Fay Bench Toll (Bellway_Peak). Hit it to open a gate, lift or shortcut.",
           "flag": "Song_lever_side",
           "icon": "completion/Lever.png",
@@ -16806,7 +16806,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 2,
+          "act": 1,
           "description": "Lever in Slab Chilly Top (Slab_22). Hit it to open a gate, lift or shortcut.",
           "flag": "slab_jail_lever",
           "icon": "completion/Lever.png",
@@ -17281,7 +17281,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 3,
+          "act": 1,
           "description": "Lever in Terminus Ventrica (Tube_Hub). Hit it to open a gate, lift or shortcut.",
           "flag": "Understore Lever",
           "icon": "completion/Lever.png",
@@ -19022,7 +19022,7 @@
       "description": "Cocoons with silk grubs inside. Break them open.",
       "items": [
         {
-          "act": 1,
+          "act": 2,
           "description": "Large silk grub cocoon in Deep Docks Silkeater Room (Dock_14). Break it open.",
           "flag": "Silk Grub Large Cocoon",
           "icon": "completion/Silk_Cocoon.png",
@@ -19041,7 +19041,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Small silk grub cocoon in Deep Docks Silkeater Room (Dock_14). Break it open.",
           "flag": "Silk Grub Small Cocoon 2",
           "icon": "completion/Silk_Cocoon.png",
@@ -19516,7 +19516,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 3,
+          "act": 1,
           "description": "Large silk grub cocoon in Terminus Ventrica (Tube_Hub). Break it open.",
           "flag": "Silk Grub Large Cocoon",
           "icon": "completion/Silk_Cocoon.png",
@@ -19535,7 +19535,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 3,
+          "act": 1,
           "description": "Small silk grub cocoon in Terminus Ventrica (Tube_Hub). Break it open.",
           "flag": "Silk Grub Small Cocoon 2",
           "icon": "completion/Silk_Cocoon.png",
