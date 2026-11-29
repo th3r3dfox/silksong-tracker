@@ -1,5 +1,10 @@
 import { initActsDropdown } from "./components/acts-dropdown.ts";
 import { initBackToTop } from "./components/back-to-top.ts";
+import {
+  clearManualItems,
+  initManualMode,
+  isManualMode,
+} from "./components/manual-mode.ts";
 import { initShowOnlyMissing } from "./components/show-only-missing.ts";
 import { initShowSpoilers } from "./components/show-spoilers.ts";
 import {
@@ -24,7 +29,10 @@ import {
 } from "./elements.ts";
 import { renderActiveTab } from "./render-tab.ts";
 import { clearAllData, handleSaveFile } from "./save-data.ts";
-import { initWorldMapPins } from "./tabs/progress.ts";
+import {
+  getUnlockedItemKeysFromSave,
+  initWorldMapPins,
+} from "./tabs/progress.ts";
 import { initRawSaveData } from "./tabs/raw-save.ts";
 import { showToast } from "./utils.ts";
 
@@ -37,6 +45,19 @@ logoLink.addEventListener("click", (e) => {
 
 clearDataBtn.addEventListener("click", (e) => {
   e.preventDefault();
+
+  if (isManualMode()) {
+    // eslint-disable-next-line no-alert
+    const confirmed = globalThis.confirm(
+      "Unmark every item you marked by hand? This cannot be undone.",
+    );
+    if (confirmed) {
+      clearManualItems();
+      showToast("Manual progress cleared.");
+    }
+    return;
+  }
+
   clearAllData();
 });
 
@@ -53,6 +74,7 @@ function initComponents() {
   initActsDropdown();
   initShowOnlyMissing();
   initShowSpoilers();
+  initManualMode(getUnlockedItemKeysFromSave);
   initUploadSave();
 
   // Left-nav

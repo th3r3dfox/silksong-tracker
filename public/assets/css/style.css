@@ -3058,3 +3058,49 @@ h1.app-name {
   color: var(--accent);
   overflow-wrap: anywhere;
 }
+
+/* ------------------
+   MANUAL TRACKING
+------------------- */
+
+.manual-mode-toggle {
+  cursor: pointer;
+}
+
+.manual-mode .manual-mode-toggle {
+  color: #2ecc71;
+}
+
+.boss.manual-toggle {
+  cursor: pointer;
+  user-select: none;
+}
+
+.manual-info-btn {
+  position: absolute;
+  top: 5px;
+  left: 5px;
+  width: 25px;
+  height: 25px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: none;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--ink-1);
+  font-size: 1.05em;
+  opacity: 0.6;
+  cursor: pointer;
+  z-index: 3;
+  transition:
+    opacity 0.15s ease,
+    transform 0.15s ease;
+}
+
+.manual-info-btn:hover,
+.manual-info-btn:focus-visible {
+  opacity: 1;
+  transform: scale(1.15);
+}

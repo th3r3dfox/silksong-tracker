@@ -1,5 +1,10 @@
 import { assertArray } from "complete-common";
 import { getStoredActFilter } from "../components/acts-dropdown.ts";
+import {
+  isManualMode,
+  isManuallyMarked,
+  toggleManualItem,
+} from "../components/manual-mode.ts";
 import { showOnlyMissing } from "../components/show-only-missing.ts";
 import { showSpoilers } from "../components/show-spoilers.ts";
 import { BASE_PATH } from "../constants.ts";
@@ -33,11 +38,15 @@ import type { Item } from "../types/Item.ts";
 let tocObserver: IntersectionObserver | undefined;
 let isManualScroll = false; // prevent observer interference
 
+/** For each manual tracking key, the functions that re-render the sections containing that item. */
+const sectionRenderers = new Map<string, Array<() => unknown>>();
+
 export function updateTabProgress(): void {
   initProgressListeners();
   const spoilerOn = showSpoilers.checked;
   const showMissingOnly = showOnlyMissing.checked;
   allProgressGrid.innerHTML = "";
+  sectionRenderers.clear();
 
   const allCategories: Array<{
     title: string;
@@ -85,101 +94,8 @@ export function updateTabProgress(): void {
 
       const { items } = category;
 
-      const saveData = getSaveData();
-      const saveDataFlags = getSaveDataFlags();
-
-      const obtainedGroups = new Set<string>();
-      if (saveData !== undefined) {
-        for (const i of items) {
-          if (typeof i.group === "string" && i.group !== "") {
-            const v = getSaveDataValue(saveData, saveDataFlags, i);
-            if (getUnlocked(i, v)) {
-              obtainedGroups.add(i.group);
-            }
-          }
-        }
-      }
-
-      const actFilter = getStoredActFilter();
-
-      let filteredItems = items.filter(
-        (item: Item) => actFilter.includes(item.act) && matchMode(item),
-      );
-
-      if (showMissingOnly && saveData !== undefined) {
-        filteredItems = filteredItems.filter((item: Item) => {
-          const value = getSaveDataValue(saveData, saveDataFlags, item);
-
-          if (getUnlocked(item, value)) {
-            return false;
-          }
-
-          if (item.unobtainable === true && typeof item.group === "string") {
-            if (obtainedGroups.has(item.group)) {
-              return false;
-            }
-
-            return true;
-          }
-
-          if (item.type === "collectable") {
-            return (typeof value === "number" ? value : 0) === 0;
-          }
-          if (item.type === "level") {
-            return (typeof value === "number" ? value : 0) < item.required;
-          }
-          if (item.type === "quest") {
-            return value !== "completed" && value !== true;
-          }
-          if (item.type === "anyOf") {
-            return !getUnlocked(item, value);
-          }
-          return value !== true;
-        });
-      }
-
-      let obtained = 0;
-      let total = 0;
-
-      for (const item of filteredItems) {
-        const value =
-          saveData === undefined
-            ? false
-            : getSaveDataValue(saveData, saveDataFlags, item);
-        const unlocked = getUnlocked(item, value);
-
-        if (item.type === "tool" && item.upgradeOf !== undefined) {
-          continue;
-        }
-
-        if (saveData === undefined) {
-          total++;
-          continue;
-        }
-
-        if (
-          item.unobtainable === true
-          && typeof item.group === "string"
-          && item.group.trim() !== ""
-          && filteredItems.some(
-            (i) =>
-              i.group === item.group
-              && getUnlocked(i, getSaveDataValue(saveData, saveDataFlags, i)),
-          )
-          && !unlocked
-        ) {
-          continue;
-        }
-
-        total++;
-        if (unlocked) {
-          obtained++;
-        }
-      }
-
       const count = document.createElement("span");
       count.className = "category-count";
-      count.textContent = ` ${obtained}/${total}`;
       heading.append(count);
 
       section.append(heading);
@@ -192,7 +108,38 @@ export function updateTabProgress(): void {
       const subgrid = document.createElement("div");
       subgrid.className = "grid";
 
-      const visible = renderGenericGrid(subgrid, filteredItems, spoilerOn);
+      // This closure depends on the variables of the current loop iteration.
+      // eslint-disable-next-line unicorn/consistent-function-scoping
+      const renderSection = () => {
+        const filteredItems = getFilteredItems(items, showMissingOnly);
+        const { obtained, total } = getCategoryProgress(filteredItems);
+        count.textContent = ` ${obtained}/${total}`;
+
+        if (heading.id !== "") {
+          const tocLink = tocList.querySelector(`a[href="#${heading.id}"]`);
+          if (tocLink !== null) {
+            tocLink.textContent = heading.textContent.trim();
+          }
+        }
+
+        const visible = renderGenericGrid(
+          subgrid,
+          filteredItems,
+          spoilerOn,
+          onManualToggle,
+        );
+        section.style.display = showMissingOnly && visible === 0 ? "none" : "";
+
+        return { filteredItems, visible };
+      };
+
+      for (const item of items) {
+        const renderers = sectionRenderers.get(getManualKey(item)) ?? [];
+        renderers.push(renderSection);
+        sectionRenderers.set(getManualKey(item), renderers);
+      }
+
+      const { filteredItems, visible } = renderSection();
 
       if (filteredItems.length === 0 || (showMissingOnly && visible === 0)) {
         continue;
@@ -205,6 +152,96 @@ export function updateTabProgress(): void {
 
   buildDynamicTOC();
   initScrollSpy();
+}
+
+function getFilteredItems(
+  items: readonly Item[],
+  showMissingOnly: boolean,
+): readonly Item[] {
+  const tracking = isTracking();
+
+  const obtainedGroups = new Set<string>();
+  if (tracking) {
+    for (const i of items) {
+      if (typeof i.group === "string" && i.group !== "" && isItemUnlocked(i)) {
+        obtainedGroups.add(i.group);
+      }
+    }
+  }
+
+  const actFilter = getStoredActFilter();
+
+  const filteredItems = items.filter(
+    (item: Item) => actFilter.includes(item.act) && matchMode(item),
+  );
+
+  if (!showMissingOnly || !tracking) {
+    return filteredItems;
+  }
+
+  return filteredItems.filter((item: Item) => {
+    if (isItemUnlocked(item)) {
+      return false;
+    }
+
+    return !(
+      item.unobtainable === true
+      && typeof item.group === "string"
+      && obtainedGroups.has(item.group)
+    );
+  });
+}
+
+function getCategoryProgress(filteredItems: readonly Item[]): {
+  obtained: number;
+  total: number;
+} {
+  const tracking = isTracking();
+
+  let obtained = 0;
+  let total = 0;
+
+  for (const item of filteredItems) {
+    const unlocked = isItemUnlocked(item);
+
+    if (item.type === "tool" && item.upgradeOf !== undefined) {
+      continue;
+    }
+
+    if (!tracking) {
+      total++;
+      continue;
+    }
+
+    if (
+      item.unobtainable === true
+      && typeof item.group === "string"
+      && item.group.trim() !== ""
+      && filteredItems.some((i) => i.group === item.group && isItemUnlocked(i))
+      && !unlocked
+    ) {
+      continue;
+    }
+
+    total++;
+    if (unlocked) {
+      obtained++;
+    }
+  }
+
+  return { obtained, total };
+}
+
+function onManualToggle(item: Item) {
+  toggleManualItem(getManualKey(item));
+
+  // Only re-render the sections that contain this item, since rebuilding the whole tab is slow.
+  const renderers = sectionRenderers.get(getManualKey(item)) ?? [];
+  for (const renderSection of renderers) {
+    renderSection();
+  }
+
+  renderWorldMapPins();
 }
 
 let progressListenerRegistered = false;
@@ -231,6 +268,52 @@ function initWorldMapListeners() {
   globalThis.addEventListener("save-data-changed", () => {
     renderWorldMapPins();
   });
+  globalThis.addEventListener("manual-progress-changed", () => {
+    renderWorldMapPins();
+  });
+}
+
+/** Item IDs are not unique across the data files, so the type and label are included. */
+function getManualKey(item: Item): string {
+  return `${item.type}:${item.id}:${item.label}`;
+}
+
+/** Whether there is any progress to show, either from a loaded save or from manual tracking. */
+function isTracking(): boolean {
+  return isManualMode() || getSaveData() !== undefined;
+}
+
+function isItemUnlocked(item: Item): boolean {
+  if (isManualMode()) {
+    return isManuallyMarked(getManualKey(item));
+  }
+
+  const saveData = getSaveData();
+  if (saveData === undefined) {
+    return false;
+  }
+
+  return getUnlocked(
+    item,
+    getSaveDataValue(saveData, getSaveDataFlags(), item),
+  );
+}
+
+/** Returns the manual tracking keys of every item unlocked in the currently loaded save. */
+export function getUnlockedItemKeysFromSave(): readonly string[] {
+  const saveData = getSaveData();
+  if (saveData === undefined) {
+    return [];
+  }
+
+  const saveDataFlags = getSaveDataFlags();
+  const itemKeys = collectAllItems()
+    .filter((item) =>
+      getUnlocked(item, getSaveDataValue(saveData, saveDataFlags, item)),
+    )
+    .map((item) => getManualKey(item));
+
+  return [...new Set(itemKeys)];
 }
 
 function getUnlocked(item: Item, value: unknown): boolean {
@@ -673,19 +756,22 @@ function renderGenericGrid(
   containerElement: HTMLElement,
   items: readonly Item[],
   spoilerOn: boolean,
+  onToggle: (item: Item) => void,
 ): number {
   containerElement.innerHTML = "";
 
   const saveData = getSaveData();
   const saveDataFlags = getSaveDataFlags();
 
+  const manual = isManualMode();
+  const tracking = isTracking();
+
   const obtainedGroups = new Set<string>();
   for (const i of items) {
-    const v = getSaveDataValue(saveData, saveDataFlags, i);
     if (
       typeof i.group === "string"
       && i.group.trim() !== ""
-      && getUnlocked(i, v)
+      && isItemUnlocked(i)
     ) {
       obtainedGroups.add(i.group);
     }
@@ -834,6 +920,11 @@ function renderGenericGrid(
       }
     }
 
+    if (manual) {
+      isDone = isManuallyMarked(getManualKey(item));
+      isAccepted = false;
+    }
+
     // Unobtainable icon
     if (item.unobtainable === true) {
       const unob = document.createElement("span");
@@ -844,7 +935,7 @@ function renderGenericGrid(
     }
 
     if (
-      saveData !== undefined
+      tracking
       && item.unobtainable === true
       && typeof item.group === "string"
       && obtainedGroups.has(item.group)
@@ -877,7 +968,7 @@ function renderGenericGrid(
     } else if (isAccepted) {
       img.src = iconPath;
       div.classList.add("accepted");
-    } else if (item.unobtainable === true && saveData !== undefined) {
+    } else if (item.unobtainable === true && tracking) {
       img.src = iconPath;
       div.classList.add("unobtainable");
     } else if (spoilerOn) {
@@ -909,7 +1000,7 @@ function renderGenericGrid(
     div.append(img, title);
 
     // Journal counter
-    if (item.type === "journal") {
+    if (item.type === "journal" && !manual) {
       const current = Number.isFinite(Number(value)) ? Number(value) : 0;
       const counter = document.createElement("span");
       counter.className = "journal-counter";
@@ -918,9 +1009,30 @@ function renderGenericGrid(
       div.append(counter);
     }
 
-    div.addEventListener("click", () => {
-      showGenericModal(item);
-    });
+    if (manual) {
+      div.classList.add("manual-toggle");
+      div.title = isDone ? "Click to unmark" : "Click to mark as collected";
+
+      const infoButton = document.createElement("button");
+      infoButton.type = "button";
+      infoButton.className = "manual-info-btn";
+      infoButton.title = "Show details";
+      infoButton.setAttribute("aria-label", `Show details for ${item.label}`);
+      infoButton.innerHTML = '<i class="fa-solid fa-circle-info"></i>';
+      infoButton.addEventListener("click", (e) => {
+        e.stopPropagation();
+        showGenericModal(item);
+      });
+      div.append(infoButton);
+
+      div.addEventListener("click", () => {
+        onToggle(item);
+      });
+    } else {
+      div.addEventListener("click", () => {
+        showGenericModal(item);
+      });
+    }
 
     containerElement.append(div);
     renderedCount++;
@@ -1083,8 +1195,6 @@ function renderWorldMapPins() {
   const searchTerm = searchInput ? searchInput.value.trim().toLowerCase() : "";
 
   const items = collectAllItems();
-  const saveData = getSaveData();
-  const saveDataFlags = getSaveDataFlags();
   const activeFilters = new Set<string>();
 
   // eslint-disable-next-line unicorn/prefer-spread
@@ -1138,12 +1248,8 @@ function renderWorldMapPins() {
     pin.style.left = `${item.mapViewer.x * 100}%`;
     pin.style.top = `${item.mapViewer.y * 100}%`;
 
-    if (saveData !== undefined) {
-      const value = getSaveDataValue(saveData, saveDataFlags, item);
-      const unlocked = getUnlocked(item, value);
-      if (unlocked) {
-        pin.classList.add("obtained");
-      }
+    if (isItemUnlocked(item)) {
+      pin.classList.add("obtained");
     }
 
     pin.addEventListener("click", (e) => {
