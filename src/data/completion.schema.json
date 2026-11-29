@@ -20,6 +20,27 @@
                   "enum": [1, 2, 3],
                   "type": "integer"
                 },
+                "anyOf": {
+                  "description": "Checks of which at least one must pass",
+                  "items": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "flag": {
+                        "type": "string"
+                      },
+                      "scene": {
+                        "type": "string"
+                      },
+                      "type": {
+                        "enum": ["flag", "sceneBool"],
+                        "type": "string"
+                      }
+                    },
+                    "required": ["flag", "type"],
+                    "type": "object"
+                  },
+                  "type": "array"
+                },
                 "cost": {
                   "type": "string"
                 },
@@ -74,6 +95,10 @@
                   "required": ["src", "x", "y"],
                   "type": "object"
                 },
+                "maximum": {
+                  "description": "Maximum value for sceneInt items",
+                  "type": "integer"
+                },
                 "missable": {
                   "description": "Whether this item can be permanently missed",
                   "type": "boolean"
@@ -88,6 +113,10 @@
                 "relatedFlag": {
                   "description": "Related flag for constructed items",
                   "type": "string"
+                },
+                "required": {
+                  "description": "Minimum value for sceneInt items",
+                  "type": "integer"
                 },
                 "scene": {
                   "description": "Scene identifier for location-based items",
@@ -104,7 +133,11 @@
                     "flag",
                     "quill",
                     "sceneBool",
-                    "collectable"
+                    "collectable",
+                    "anyOf",
+                    "geoRock",
+                    "sceneVisited",
+                    "sceneInt"
                   ],
                   "type": "string"
                 },
@@ -120,7 +153,6 @@
               "required": [
                 "act",
                 "description",
-                "flag",
                 "icon",
                 "id",
                 "label",
