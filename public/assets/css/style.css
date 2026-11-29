@@ -3019,3 +3019,60 @@ main::-webkit-scrollbar-thumb:hover {
     grid-column: auto;
   }
 }
+
+/* ------------------
+   SEO INTRO / ABOUT
+------------------- */
+
+h1.app-name {
+  margin: 0;
+}
+
+.tab-intro {
+  max-width: 900px;
+  margin: -0.6rem 0 1.5rem;
+  color: var(--ink-3);
+}
+
+.about-tracker {
+  max-width: 900px;
+  margin-top: 3rem;
+  padding: var(--space-3) var(--space-4);
+  border: 1px solid var(--stroke-soft);
+  border-radius: var(--radius-sm);
+  background: var(--bg-2);
+  color: var(--ink-2);
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+.about-title {
+  margin: 0 0 0.6rem;
+  color: var(--ink-1);
+  font-size: 1.1rem;
+}
+
+.about-subtitle {
+  margin: 1.2rem 0 0.4rem;
+  color: var(--ink-1);
+  font-size: 0.95rem;
+}
+
+.about-tracker details {
+  border-top: 1px solid var(--stroke-soft);
+  padding: 0.5rem 0;
+}
+
+.about-tracker summary {
+  color: var(--ink-1);
+  cursor: pointer;
+}
+
+.about-tracker details p {
+  margin: 0.4rem 0 0;
+}
+
+.about-tracker code {
+  color: var(--accent);
+  overflow-wrap: anywhere;
+}

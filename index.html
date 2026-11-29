@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="it">
+<html lang="en">
   <head>
     <link
       rel="preload"
@@ -13,27 +13,79 @@
 
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Silksong Tracker</title>
+    <title>Silksong Tracker - Save File Analyzer and 100% Checklist</title>
+    <meta
+      name="description"
+      content="Upload your Hollow Knight: Silksong save file and see exactly what you're missing for 100%: mask shards, spool fragments, tools, crests, bosses, quests and more, with an interactive map."
+    />
+    <link
+      rel="canonical"
+      href="https://th3r3dfox.github.io/silksong-tracker/"
+    />
+    <meta name="theme-color" content="#0f0f10" />
     <link rel="icon" type="image/png" href="/assets/misc/favicon.png" />
-    <link rel="preload" href="/assets/ui/labelled_map_act3.png" as="image" />
-    <!-- <base href="https://th3r3dfox.github.io/silksong-tracker/"> -->
+    <link rel="apple-touch-icon" href="/assets/misc/favicon.png" />
 
     <!-- Social Preview -->
-    <meta property="og:title" content="Silksong Tracker" />
+    <meta property="og:site_name" content="Silksong Tracker" />
+    <meta
+      property="og:title"
+      content="Silksong Tracker - Save File Analyzer and 100% Checklist"
+    />
     <meta
       property="og:description"
-      content="Analyze and visualize your Hollow Knight: Silksong save file - track bosses, items, and secrets with a clean UI."
+      content="Upload your Hollow Knight: Silksong save and see what's left for 100%: mask shards, spool fragments, tools, crests, bosses and quests."
     />
     <meta
       property="og:image"
       content="https://th3r3dfox.github.io/silksong-tracker/assets/misc/preview.png"
     />
+    <meta property="og:image:alt" content="Silksong Tracker progress page" />
     <meta property="og:type" content="website" />
+    <meta property="og:locale" content="en_US" />
     <meta
       property="og:url"
       content="https://th3r3dfox.github.io/silksong-tracker/"
     />
-    <link rel="stylesheet" href="/assets/css/style.css" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Silksong Tracker - Save File Analyzer and 100% Checklist"
+    />
+    <meta
+      name="twitter:description"
+      content="Upload your Hollow Knight: Silksong save and see what's left for 100%."
+    />
+    <meta
+      name="twitter:image"
+      content="https://th3r3dfox.github.io/silksong-tracker/assets/misc/preview.png"
+    />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "Silksong Tracker",
+        "alternateName": "Silksong Save Tracker",
+        "url": "https://th3r3dfox.github.io/silksong-tracker/",
+        "description": "Free save file analyzer and 100% completion checklist for Hollow Knight: Silksong.",
+        "applicationCategory": "GameApplication",
+        "operatingSystem": "Any",
+        "browserRequirements": "Requires JavaScript",
+        "isAccessibleForFree": true,
+        "inLanguage": "en",
+        "image": "https://th3r3dfox.github.io/silksong-tracker/assets/misc/preview.png",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "author": {
+          "@type": "Person",
+          "name": "th3r3dfox",
+          "url": "https://github.com/th3r3dfox"
+        },
+        "sameAs": ["https://github.com/th3r3dfox/silksong-tracker"]
+      }
+    </script>
+
+    <link rel="stylesheet" href="/assets/css/style.css?v=2" />
   </head>
   <body>
     <aside class="sidebar">
@@ -50,7 +102,7 @@
             height="64"
             alt="Silksong Tracker Logo"
           />
-          <div class="app-name">silksong Tracker</div>
+          <h1 class="app-name">silksong Tracker</h1>
         </div>
       </a>
 
@@ -60,6 +112,7 @@
         <a
           href="https://hollowknight.wiki"
           target="_blank"
+          rel="noopener"
           class="sidebar-wiki-btn"
         >
           Wiki
@@ -155,6 +208,11 @@
 
         <section id="allprogress-section" class="tab hidden">
           <h2>All Progress</h2>
+          <p class="tab-intro">
+            Upload your Hollow Knight: Silksong save file to see what you have
+            and what is still missing for 100%. Everything runs in your browser,
+            nothing gets uploaded anywhere.
+          </p>
 
           <!-- Progress summary -->
           <div id="main-stats" class="main-stats">
@@ -177,6 +235,73 @@
           </div>
 
           <div id="allprogress-grid"></div>
+
+          <div class="about-tracker">
+            <h2 class="about-title">About Silksong Tracker</h2>
+            <p>
+              Silksong Tracker is a free, fan-made tool for Hollow Knight:
+              Silksong. Load your save and it checks every mask shard, spool
+              fragment, tool, crest, ability, boss, wish, flea, relic and
+              Hunter's Journal entry, so you can see at a glance what is left
+              before 100% completion. You can filter by act, hide what you
+              already have, and find missing items on the interactive map of
+              Pharloom.
+            </p>
+
+            <h3 class="about-subtitle">Frequently asked questions</h3>
+            <details>
+              <summary>Where is my Silksong save file?</summary>
+              <p>
+                On Windows it is in
+                <code
+                  >%USERPROFILE%\AppData\LocalLow\Team Cherry\Hollow Knight
+                  Silksong</code
+                >, inside a folder named with your Steam ID. On Mac look in
+                <code
+                  >~/Library/Application
+                  Support/unity.Team-Cherry.Silksong</code
+                >
+                and on Linux in
+                <code>~/.config/unity3d/Team Cherry/Hollow Knight Silksong</code
+                >. Pick the file called user1.dat, user2.dat and so on, where
+                the number matches your save slot.
+              </p>
+            </details>
+            <details>
+              <summary>Is it safe? Does it change my save?</summary>
+              <p>
+                Yes, it is safe. The save is decoded locally in your browser and
+                is never sent to a server. The tracker only reads the file, it
+                never writes to it.
+              </p>
+            </details>
+            <details>
+              <summary>Does it work with Steel Soul mode?</summary>
+              <p>
+                Yes. Steel Soul saves are detected automatically and shown with
+                their own banner.
+              </p>
+            </details>
+            <details>
+              <summary>Can I use it without spoilers?</summary>
+              <p>
+                Yes. Spoilers are hidden by default. Turn on "Show spoilers" in
+                the top bar only when you want to see names and locations of
+                things you have not found yet.
+              </p>
+            </details>
+            <details>
+              <summary>What counts towards 100% in Silksong?</summary>
+              <p>
+                The in-game percentage comes from mask shards, spool fragments,
+                needle upgrades, tool pouch and crafting kit upgrades, tools,
+                crests, silk skills, silk hearts and abilities. The tracker
+                lists all of them by category, and also covers things that do
+                not affect the percentage, like bosses, wishes, fleas, relics
+                and journal entries.
+              </p>
+            </details>
+          </div>
         </section>
 
         <section id="rawsave-section" class="tab hidden">
@@ -285,6 +410,8 @@
                 <img
                   id="worldMap"
                   src="/assets/ui/labelled_map_act3.png"
+                  alt="Map of Pharloom - Act 3"
+                  loading="lazy"
                   draggable="false"
                 />
                 <div id="mapPinsOverlay"></div>
