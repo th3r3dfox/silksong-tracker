@@ -98,7 +98,7 @@ export function getStoredActiveTab(): Tab {
 }
 
 export function toggleTocVisibility(selectedTab: Tab): void {
-  const isMapOrRawSave = ["map", "rawsave"].includes(selectedTab);
+  const isMapOrRawSave = ["map", "rawsave", "credits"].includes(selectedTab);
   const tocContainer = getHTMLElement("toc");
   const mainElement = getHTMLElement("main");
 

@@ -2888,3 +2888,134 @@ main::-webkit-scrollbar-thumb:hover {
 .secret-missing {
   color: #f1c40f;
 }
+
+/* ------------------
+   CREDITS
+------------------- */
+
+.credits-intro {
+  margin: -0.6rem 0 1.5rem;
+  color: var(--ink-3);
+}
+
+.credits-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+  max-width: 1100px;
+}
+
+.credit-card {
+  background: var(--bg-2);
+  border: 1px solid var(--stroke-soft);
+  border-radius: var(--radius-sm);
+  padding: 18px 20px;
+}
+
+.credit-card-wide {
+  grid-column: span 2;
+}
+
+#credits-section .credit-card h3 {
+  margin: 0 0 12px;
+  color: #d7b98a;
+  font-size: 1.05rem;
+  letter-spacing: 0.04em;
+}
+
+.credit-card p {
+  margin: 0 0 10px;
+  color: var(--ink-3);
+  font-family: "Inter", sans-serif;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.credit-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-family: "Inter", sans-serif;
+  font-size: 0.9rem;
+  line-height: 1.7;
+  color: var(--ink-2);
+}
+
+#credits-section .credit-list a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.credit-list-cols {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 10px 16px;
+}
+
+.credit-list-cols li,
+.credit-people li,
+.credit-list .credit-person {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.credit-people li {
+  margin-top: 6px;
+}
+
+.credit-handle {
+  color: var(--ink-3);
+  font-size: 0.85rem;
+}
+
+.credit-role {
+  display: block;
+  color: var(--ink-3);
+  font-size: 0.85rem;
+  line-height: 1.4;
+}
+
+.credit-avatar {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1px solid var(--stroke);
+  background: var(--bg-3);
+  color: var(--ink-3);
+  font-size: 0.8rem;
+  object-fit: cover;
+}
+
+.credit-list[hidden] {
+  display: none;
+}
+
+.credit-card .credit-note {
+  margin: 14px 0 0;
+}
+
+#credits-section .credit-note a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.credits-legal {
+  margin-top: 24px;
+  color: var(--ink-3);
+  font-family: "Inter", sans-serif;
+  font-size: 0.8rem;
+}
+
+@media (width <= 1000px) {
+  .credits-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .credit-card-wide {
+    grid-column: auto;
+  }
+}

@@ -6,6 +6,7 @@ import {
 } from "complete-common";
 import { showOnlyMissing } from "./components/show-only-missing.ts";
 import { getHTMLElements, tocList } from "./elements.ts";
+import { updateTabCredits } from "./tabs/credits.ts";
 import { updateTabMap } from "./tabs/map.ts";
 import { updateTabProgress } from "./tabs/progress.ts";
 import { updateTabRawSaveData } from "./tabs/raw-save.ts";
@@ -14,6 +15,7 @@ const TAB_TO_UPDATE_FUNCTION = {
   allprogress: updateTabProgress,
   rawsave: updateTabRawSaveData,
   map: updateTabMap,
+  credits: updateTabCredits,
 } as const;
 
 export const TABS = Object.keys(TAB_TO_UPDATE_FUNCTION) as ReadonlyArray<
