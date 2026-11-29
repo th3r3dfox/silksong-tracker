@@ -70,7 +70,6 @@
                   "required": ["src", "x", "y"],
                   "type": "object"
                 },
-
                 "mode": {
                   "description": "Optional. Specifies the game mode this scene belongs to (e.g., normal or steel).",
                   "enum": ["normal", "steel"],
@@ -79,6 +78,13 @@
                 "scene": {
                   "description": "Internal scene name as used in the save data (e.g. Tut_01, Bonetown).",
                   "type": "string"
+                },
+                "secrets": {
+                  "description": "IDs of the secret areas (Remasker objects) inside this room.",
+                  "items": {
+                    "type": "string"
+                  },
+                  "type": "array"
                 },
                 "type": {
                   "const": "sceneVisited",

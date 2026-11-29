@@ -63,7 +63,7 @@ const silksongSaveSchema = z.object({
       PurchasedArchitectKey: z.boolean(),
     })
     .readonly(),
-  sceneData: z.object({}).readonly(),
+  sceneData: z.looseObject({}).readonly(),
 });
 
 // We use `interface` over a `type` for cleaner type hovers.

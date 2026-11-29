@@ -2865,3 +2865,26 @@ main::-webkit-scrollbar-thumb:hover {
   color: #fff;
   box-shadow: 0 0 10px rgba(255, 77, 77, 0.4);
 }
+
+.secret-list {
+  margin: 0.25rem 0 0.75rem;
+  padding-left: 0;
+  list-style: none;
+  text-align: left;
+}
+
+.secret-list li {
+  padding: 2px 0;
+}
+
+.secret-list small {
+  opacity: 0.6;
+}
+
+.secret-found {
+  color: #6fcf73;
+}
+
+.secret-missing {
+  color: #f1c40f;
+}

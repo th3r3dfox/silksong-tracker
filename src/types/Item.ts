@@ -58,9 +58,32 @@ interface ItemSceneBool extends ItemBase {
   readonly required: number;
 }
 
+/** Breakable rosary rock, stored in the "geoRocks" scene list (0 hits left means broken). */
+interface ItemGeoRock extends ItemBase {
+  readonly type: "geoRock";
+  readonly flag: string;
+  readonly scene: string;
+}
+
+/**
+ * Scene integer that must reach a minimum value (e.g. hanging rosary strings, -1 means untouched).
+ */
+interface ItemSceneInt extends ItemBase {
+  readonly type: "sceneInt";
+  readonly flag: string;
+  readonly scene: string;
+  /** Minimum value that counts as done. */
+  readonly required?: number;
+  /** Maximum value that counts as done (e.g. shell shard fossils count down to 0). */
+  readonly maximum?: number;
+}
+
 interface ItemSceneVisited extends ItemBase {
   readonly type: "sceneVisited";
   readonly scene: string;
+
+  /** IDs of the secret areas ("Remasker" objects) inside this room. */
+  readonly secrets?: readonly string[];
 }
 
 /** Tools and equipment. */
@@ -170,6 +193,8 @@ export type Item =
   | ItemLevel
   | ItemSceneBool
   | ItemSceneVisited
+  | ItemGeoRock
+  | ItemSceneInt
   | ItemTool
   | ItemCollectable
   | ItemQuill

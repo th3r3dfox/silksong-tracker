@@ -25,6 +25,7 @@ import {
   getSaveDataFlags,
   getSaveDataMode,
   getSaveDataValue,
+  getSecretAreas,
 } from "../save-data.ts";
 import type { Category } from "../types/Category.ts";
 import type { Item } from "../types/Item.ts";
@@ -293,7 +294,11 @@ function getUnlocked(item: Item, value: unknown): boolean {
   if (item.type === "sceneVisited") {
     const visitedScenes = getSaveData()?.playerData.scenesVisited ?? [];
 
-    return Array.isArray(visitedScenes) && visitedScenes.includes(item.scene);
+    return (
+      Array.isArray(visitedScenes)
+      && visitedScenes.includes(item.scene)
+      && getSecretAreas(item).every((secret) => secret.found)
+    );
   }
 
   return value === true || value === "collected" || value === "deposited";
@@ -462,6 +467,20 @@ function showGenericModal(item: Item) {
         ? `<p class="info-extra"><strong>Cost:</strong> ${item.cost}</p>`
         : ""
     }
+    ${(() => {
+      const secrets = getSecretAreas(item);
+      if (secrets.length === 0) {
+        return "";
+      }
+      const found = secrets.filter((secret) => secret.found).length;
+      const rows = secrets
+        .map(
+          (secret, index) =>
+            `<li class="${secret.found ? "secret-found" : "secret-missing"}">${secret.found ? "&#10003;" : "&#10007;"} Secret area ${index + 1}</li>`,
+        )
+        .join("");
+      return `<p class="info-extra"><strong>Secret areas:</strong> ${found}/${secrets.length} revealed</p><ul class="secret-list">${rows}</ul>`;
+    })()}
     ${
       item.type === "collectable" && item.use !== undefined
         ? `<p class="info-extra"><strong>Use:</strong> ${item.use}</p>`
@@ -799,8 +818,13 @@ function renderGenericGrid(
 
       case "sceneVisited": {
         const visitedScenes = getSaveData()?.playerData.scenesVisited ?? [];
-        isDone =
+        const visited =
           Array.isArray(visitedScenes) && visitedScenes.includes(item.scene);
+        const allSecretsFound = getSecretAreas(item).every(
+          (secret) => secret.found,
+        );
+        isDone = visited && allSecretsFound;
+        isAccepted = visited && !allSecretsFound;
         break;
       }
 

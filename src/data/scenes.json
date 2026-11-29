@@ -18,6 +18,7 @@
             "zoom": 2.0
           },
           "scene": "Tut_01",
+          "secrets": ["Remasker New", "Remasker New (1)"],
           "type": "sceneVisited"
         },
         {
@@ -34,6 +35,7 @@
             "zoom": 2.0
           },
           "scene": "Tut_02",
+          "secrets": ["Remasker New"],
           "type": "sceneVisited"
         },
         {
@@ -136,6 +138,7 @@
             "zoom": 2.0
           },
           "scene": "Bonetown",
+          "secrets": ["Remasker New (1)"],
           "type": "sceneVisited"
         },
         {
@@ -168,6 +171,7 @@
             "zoom": 2.0
           },
           "scene": "Bonegrave",
+          "secrets": ["Remasker New Sharp Ultra"],
           "type": "sceneVisited"
         },
         {
@@ -184,6 +188,7 @@
             "zoom": 2.0
           },
           "scene": "Chapel_Wanderer",
+          "secrets": ["Remasker New", "Remasker New Sharp"],
           "type": "sceneVisited"
         },
         {
@@ -248,6 +253,7 @@
             "zoom": 2.0
           },
           "scene": "Mosstown_01",
+          "secrets": ["Remasker New (1)"],
           "type": "sceneVisited"
         },
         {
@@ -264,6 +270,7 @@
             "zoom": 2.0
           },
           "scene": "Mosstown_02",
+          "secrets": ["Remasker New Sharp"],
           "type": "sceneVisited"
         },
         {
@@ -559,6 +566,7 @@
             "zoom": 2.0
           },
           "scene": "Bone_15",
+          "secrets": ["Remasker New", "Remasker New (1)"],
           "type": "sceneVisited"
         },
         {
@@ -591,6 +599,7 @@
             "zoom": 2.0
           },
           "scene": "Bone_07",
+          "secrets": ["Remasker New (2)"],
           "type": "sceneVisited"
         },
         {
@@ -623,6 +632,7 @@
             "zoom": 2.0
           },
           "scene": "Bone_08",
+          "secrets": ["Remasker New Sharp Ultra"],
           "type": "sceneVisited"
         },
         {
@@ -757,6 +767,7 @@
             "zoom": 2.0
           },
           "scene": "Bone_East_04b",
+          "secrets": ["Remasker New"],
           "type": "sceneVisited"
         },
         {
@@ -917,6 +928,7 @@
             "zoom": 2.0
           },
           "scene": "Room_Forge",
+          "secrets": ["Inverse Remasker", "Remasker New"],
           "type": "sceneVisited"
         },
         {
@@ -1045,6 +1057,7 @@
             "zoom": 2.0
           },
           "scene": "Dock_11",
+          "secrets": ["Remasker New (1)"],
           "type": "sceneVisited"
         },
         {
@@ -1125,6 +1138,7 @@
             "zoom": 2.0
           },
           "scene": "Dock_02b",
+          "secrets": ["Remasker New", "Remasker New (1)"],
           "type": "sceneVisited"
         },
         {
@@ -1173,6 +1187,7 @@
             "zoom": 2.0
           },
           "scene": "Dock_03c",
+          "secrets": ["Remasker New"],
           "type": "sceneVisited"
         }
       ],
@@ -1291,6 +1306,7 @@
             "zoom": 2.0
           },
           "scene": "Bone_East_07",
+          "secrets": ["Remasker_Left"],
           "type": "sceneVisited"
         },
         {
@@ -1419,6 +1435,7 @@
             "zoom": 2.0
           },
           "scene": "Bone_East_LavaChallenge",
+          "secrets": ["Remasker New Sharp"],
           "type": "sceneVisited"
         },
         {
@@ -1841,6 +1858,7 @@
             "zoom": 2.0
           },
           "scene": "Ant_05b",
+          "secrets": ["Remasker New (1)"],
           "type": "sceneVisited"
         },
         {
@@ -2595,6 +2613,7 @@
             "zoom": 2.0
           },
           "scene": "Shellwood_01b",
+          "secrets": ["Remasker New"],
           "type": "sceneVisited"
         },
         {
@@ -2771,6 +2790,7 @@
             "zoom": 2.0
           },
           "scene": "Under_27",
+          "secrets": ["Remasker"],
           "type": "sceneVisited"
         }
       ],
@@ -2793,6 +2813,7 @@
             "zoom": 2.0
           },
           "scene": "Belltown_07",
+          "secrets": ["Remasker New Sharp Ultra"],
           "type": "sceneVisited"
         },
         {
@@ -2825,6 +2846,7 @@
             "zoom": 2.0
           },
           "scene": "Belltown",
+          "secrets": ["Remasker New Sharp Ultra"],
           "type": "sceneVisited"
         },
         {
@@ -2969,6 +2991,7 @@
             "zoom": 2.0
           },
           "scene": "Belltown_04",
+          "secrets": ["Remasker New"],
           "type": "sceneVisited"
         },
         {
@@ -3423,6 +3446,10 @@
             "zoom": 2.0
           },
           "scene": "Greymoor_15b",
+          "secrets": [
+            "Remasker New Sharp Ultra",
+            "Remasker New Sharp Ultra (1)"
+          ],
           "type": "sceneVisited"
         },
         {
@@ -3455,6 +3482,7 @@
             "zoom": 2.0
           },
           "scene": "Room_CrowCourt_02",
+          "secrets": ["Remasker New Sharp Ultra"],
           "type": "sceneVisited"
         },
         {
@@ -3471,6 +3499,7 @@
             "zoom": 2.0
           },
           "scene": "Greymoor_22",
+          "secrets": ["Remasker New Sharp", "Remasker New Sharp Ultra"],
           "type": "sceneVisited"
         }
       ],
@@ -3653,6 +3682,7 @@
             "zoom": 2.0
           },
           "scene": "Coral_32",
+          "secrets": ["Remasker New Sharp Ultra"],
           "type": "sceneVisited"
         },
         {
@@ -3819,6 +3849,7 @@
             "zoom": 2.0
           },
           "scene": "Wisp_07",
+          "secrets": ["Remasker New", "Remasker New (1)"],
           "type": "sceneVisited"
         },
         {
@@ -3921,6 +3952,7 @@
             "zoom": 2.0
           },
           "scene": "Dust_03",
+          "secrets": ["Remasker New (1)"],
           "type": "sceneVisited"
         },
         {
@@ -4081,6 +4113,7 @@
             "zoom": 2.0
           },
           "scene": "Dust_11",
+          "secrets": ["Remasker New Sharp Ultra"],
           "type": "sceneVisited"
         }
       ],
@@ -4429,6 +4462,7 @@
             "zoom": 2.0
           },
           "scene": "Coral_41",
+          "secrets": ["Remasker New"],
           "type": "sceneVisited"
         },
         {
@@ -4557,6 +4591,7 @@
             "zoom": 2.0
           },
           "scene": "Coral_38",
+          "secrets": ["Remasker New Sharp Ultra"],
           "type": "sceneVisited"
         },
         {
@@ -4697,6 +4732,7 @@
             "zoom": 2.0
           },
           "scene": "Song_01b",
+          "secrets": ["Remasker New (1)"],
           "type": "sceneVisited"
         },
         {
@@ -4729,6 +4765,7 @@
             "zoom": 2.0
           },
           "scene": "Song_04",
+          "secrets": ["Remasker New", "Remasker New (1)"],
           "type": "sceneVisited"
         },
         {
@@ -4809,6 +4846,11 @@
             "zoom": 2.0
           },
           "scene": "Song_10",
+          "secrets": [
+            "Remasker New",
+            "Remasker New (1)",
+            "Remasker New Sharp (1)"
+          ],
           "type": "sceneVisited"
         },
         {
@@ -5001,6 +5043,14 @@
             "zoom": 2.0
           },
           "scene": "Song_09",
+          "secrets": [
+            "Remasker New",
+            "Remasker New (2)",
+            "Remasker New (3)",
+            "Remasker New (4)",
+            "Remasker New Sharp Ultra",
+            "Remasker New Sharp Ultra (3)"
+          ],
           "type": "sceneVisited"
         },
         {
@@ -5177,6 +5227,7 @@
             "zoom": 2.0
           },
           "scene": "Library_09",
+          "secrets": ["Remasker New Sharp (1)", "Remasker New Sharp (3)"],
           "type": "sceneVisited"
         },
         {
@@ -5193,6 +5244,7 @@
             "zoom": 2.0
           },
           "scene": "Song_Enclave_Tube",
+          "secrets": ["Remasker New (1)"],
           "type": "sceneVisited"
         }
       ],
@@ -5231,6 +5283,7 @@
             "zoom": 2.0
           },
           "scene": "Slab_03",
+          "secrets": ["Remasker New", "Remasker New Sharp Ultra"],
           "type": "sceneVisited"
         },
         {
@@ -5455,6 +5508,7 @@
             "zoom": 2.0
           },
           "scene": "Slab_23",
+          "secrets": ["Remasker New"],
           "type": "sceneVisited"
         },
         {
@@ -5621,6 +5675,7 @@
             "zoom": 2.0
           },
           "scene": "Peak_01",
+          "secrets": ["Remasker New (1)"],
           "type": "sceneVisited"
         },
         {
@@ -5701,6 +5756,7 @@
             "zoom": 2.0
           },
           "scene": "Bellway_Peak",
+          "secrets": ["Remasker New(Clone)"],
           "type": "sceneVisited"
         },
         {
@@ -5717,6 +5773,7 @@
             "zoom": 2.0
           },
           "scene": "Bellway_Peak_02",
+          "secrets": ["Remasker New", "Remasker New(Clone)"],
           "type": "sceneVisited"
         },
         {
@@ -5797,6 +5854,7 @@
             "zoom": 2.0
           },
           "scene": "Peak_06",
+          "secrets": ["Remasker New Sharp Ultra"],
           "type": "sceneVisited"
         },
         {
@@ -6011,6 +6069,7 @@
             "zoom": 2.0
           },
           "scene": "Under_07c",
+          "secrets": ["Remasker New", "Remasker New (1)"],
           "type": "sceneVisited"
         },
         {
@@ -6059,6 +6118,11 @@
             "zoom": 2.0
           },
           "scene": "Under_08",
+          "secrets": [
+            "Remasker New (1)",
+            "Remasker New Sharp",
+            "Remasker New Sharp Ultra (1)"
+          ],
           "type": "sceneVisited"
         },
         {
@@ -6107,6 +6171,7 @@
             "zoom": 2.0
           },
           "scene": "Under_03",
+          "secrets": ["Remasker New (1)"],
           "type": "sceneVisited"
         },
         {
@@ -6283,6 +6348,7 @@
             "zoom": 2.0
           },
           "scene": "Under_17",
+          "secrets": ["Remasker New (10)", "Remasker New (6)"],
           "type": "sceneVisited"
         },
         {
@@ -6411,6 +6477,7 @@
             "zoom": 2.0
           },
           "scene": "Library_12",
+          "secrets": ["Remasker", "Remasker (1)", "Remasker New Sharp (1)"],
           "type": "sceneVisited"
         },
         {
@@ -6593,6 +6660,7 @@
             "zoom": 2.0
           },
           "scene": "Ward_06",
+          "secrets": ["Remasker New Sharp Ultra"],
           "type": "sceneVisited"
         }
       ],
@@ -6695,6 +6763,7 @@
             "zoom": 2.0
           },
           "scene": "Shadow_20",
+          "secrets": ["Remasker New"],
           "type": "sceneVisited"
         },
         {
@@ -6919,6 +6988,7 @@
             "zoom": 2.0
           },
           "scene": "Shadow_01",
+          "secrets": ["Inverse Remasker"],
           "type": "sceneVisited"
         },
         {
@@ -6951,6 +7021,10 @@
             "zoom": 2.0
           },
           "scene": "Shadow_08",
+          "secrets": [
+            "Remasker New Sharp Ultra",
+            "Remasker New Sharp Ultra (1)"
+          ],
           "type": "sceneVisited"
         },
         {
@@ -6999,6 +7073,7 @@
             "zoom": 2.0
           },
           "scene": "Shadow_10",
+          "secrets": ["Remasker New"],
           "type": "sceneVisited"
         },
         {
@@ -7213,6 +7288,7 @@
             "zoom": 2.0
           },
           "scene": "Hang_08",
+          "secrets": ["Remasker New"],
           "type": "sceneVisited"
         },
         {
@@ -7229,6 +7305,7 @@
             "zoom": 2.0
           },
           "scene": "Hang_09",
+          "secrets": ["Remasker New (2)"],
           "type": "sceneVisited"
         },
         {
@@ -7309,6 +7386,11 @@
             "zoom": 2.0
           },
           "scene": "Hang_06_bank",
+          "secrets": [
+            "Inverse Remasker",
+            "Remasker New Sharp Ultra",
+            "Remasker New Sharp Ultra (1)"
+          ],
           "type": "sceneVisited"
         },
         {
@@ -7593,6 +7675,7 @@
             "zoom": 2.0
           },
           "scene": "Arborium_09",
+          "secrets": ["Remasker New (3)"],
           "type": "sceneVisited"
         },
         {
@@ -7625,6 +7708,7 @@
             "zoom": 2.0
           },
           "scene": "Arborium_04",
+          "secrets": ["Remasker New (2)"],
           "type": "sceneVisited"
         },
         {
@@ -7753,6 +7837,7 @@
             "zoom": 2.0
           },
           "scene": "Arborium_11",
+          "secrets": ["Grouped Remasker_Large"],
           "type": "sceneVisited"
         }
       ],
@@ -7775,6 +7860,7 @@
             "zoom": 2.0
           },
           "scene": "Library_13",
+          "secrets": ["Grouped Remasker", "Inverse Remasker"],
           "type": "sceneVisited"
         },
         {
@@ -7807,6 +7893,7 @@
             "zoom": 2.0
           },
           "scene": "Library_04",
+          "secrets": ["Remasker New Sharp"],
           "type": "sceneVisited"
         },
         {
@@ -7871,6 +7958,7 @@
             "zoom": 2.0
           },
           "scene": "Library_03",
+          "secrets": ["Grouped Remasker_Large"],
           "type": "sceneVisited"
         },
         {
@@ -7951,6 +8039,7 @@
             "zoom": 2.0
           },
           "scene": "Library_10",
+          "secrets": ["Remasker New", "Remasker New (1)"],
           "type": "sceneVisited"
         },
         {
@@ -8117,6 +8206,7 @@
             "zoom": 2.0
           },
           "scene": "Aqueduct_08",
+          "secrets": ["Remasker New"],
           "type": "sceneVisited"
         },
         {
@@ -8219,6 +8309,7 @@
             "zoom": 2.0
           },
           "scene": "Tube_Hub",
+          "secrets": ["Remasker Pre Hub Right"],
           "type": "sceneVisited"
         },
         {
@@ -8299,6 +8390,7 @@
             "zoom": 2.0
           },
           "scene": "Cradle_03",
+          "secrets": ["Remasker New Sharp Ultra"],
           "type": "sceneVisited"
         },
         {

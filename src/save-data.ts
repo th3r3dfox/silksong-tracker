@@ -36,6 +36,28 @@ export function getSaveDataFlags(): Record<string, unknown> | undefined {
   return currentLoadedSaveDataFlags;
 }
 
+/** Returns the secret areas of a room and whether each one has been revealed. */
+export function getSecretAreas(
+  item: Item,
+): ReadonlyArray<{ id: string; found: boolean }> {
+  if (item.type !== "sceneVisited" || item.secrets === undefined) {
+    return [];
+  }
+
+  const flags = currentLoadedSaveDataFlags;
+  const sceneFlags =
+    flags === undefined
+      ? undefined
+      : flags[normalizeStringWithUnderscores(item.scene)];
+
+  return item.secrets.map((id) => ({
+    id,
+    found:
+      isObject(sceneFlags)
+      && sceneFlags[normalizeStringWithUnderscores(id)] === true,
+  }));
+}
+
 export async function handleSaveFile(file: File | undefined): Promise<void> {
   try {
     if (file === undefined) {
@@ -217,6 +239,25 @@ export function getSaveDataValue(
       }
 
       return false;
+    }
+
+    case "sceneInt": {
+      const value = checkSceneValue(sceneDataExpanded, item.scene, item.flag);
+      return (
+        value !== undefined
+        && (item.required === undefined || value >= item.required)
+        && (item.maximum === undefined || value <= item.maximum)
+      );
+    }
+
+    case "geoRock": {
+      const sceneFlags =
+        saveDataFlags[normalizeStringWithUnderscores(item.scene)];
+      if (!isObject(sceneFlags)) {
+        return false;
+      }
+
+      return sceneFlags[normalizeStringWithUnderscores(item.flag)] === false;
     }
 
     case "key": {
