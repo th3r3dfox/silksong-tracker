@@ -38,8 +38,92 @@ import type { Item } from "../types/Item.ts";
 let tocObserver: IntersectionObserver | undefined;
 let isManualScroll = false; // prevent observer interference
 
+/** How far outside the scroll viewport (in px) a block stays rendered. */
+const VIRTUALIZE_MARGIN_PX = 1500;
+
+interface VirtualBlock {
+  mount: () => void;
+  unmount: () => void;
+}
+
+let blockObserver: IntersectionObserver | undefined;
+const virtualBlocks = new WeakMap<Element, VirtualBlock>();
+
 /** For each manual tracking key, the functions that re-render the sections containing that item. */
 const sectionRenderers = new Map<string, Array<() => unknown>>();
+
+/** Matches the `.main-section-block .grid` CSS. */
+const GRID_MIN_COLUMN_PX = 140;
+const GRID_GAP_PX = 12;
+
+/**
+ * Height of one row of cards, including the badge space above and the gap. Refined by measuring a
+ * real card.
+ */
+let rowPitchPx = 200;
+let rowPitchCalibrated = false;
+
+interface HeightEstimate {
+  subgrid: HTMLElement;
+  count: number;
+}
+
+/** Unmounted blocks that were never rendered, so their height is still a guess. */
+const estimatedBlocks = new Set<HeightEstimate>();
+
+function applyHeightEstimates(blocks: Iterable<HeightEstimate>) {
+  const list = [...blocks];
+
+  // Read every width before writing any height to avoid repeated layouts.
+  const widths = list.map((block) => block.subgrid.clientWidth);
+
+  for (const [index, block] of list.entries()) {
+    const width = widths[index] ?? 0;
+    const columns = Math.max(
+      1,
+      Math.floor((width + GRID_GAP_PX) / (GRID_MIN_COLUMN_PX + GRID_GAP_PX)),
+    );
+    const rows = Math.ceil(block.count / columns);
+    block.subgrid.style.height = `${rows * rowPitchPx}px`;
+  }
+}
+
+/** Measures a real card once, so the guessed heights of the other blocks get closer. */
+function calibrateRowPitch(subgrid: HTMLElement) {
+  if (rowPitchCalibrated) {
+    return;
+  }
+
+  const card = subgrid.firstElementChild;
+  if (!(card instanceof HTMLElement)) {
+    return;
+  }
+
+  const marginTop = Number.parseFloat(getComputedStyle(card).marginTop);
+  rowPitchPx = card.offsetHeight + marginTop + GRID_GAP_PX;
+  rowPitchCalibrated = true;
+  applyHeightEstimates(estimatedBlocks);
+}
+
+/**
+ * Replaces a block's cards with a fixed-height placeholder so the layout and scroll position stay
+ * the same while the DOM stays small.
+ *
+ * @returns Whether the block was collapsed.
+ */
+function collapseBlock(section: HTMLElement, subgrid: HTMLElement): boolean {
+  const { height } = subgrid.getBoundingClientRect();
+
+  // A hidden tab or section measures 0; keep the cards instead of collapsing to nothing.
+  if (height === 0) {
+    return false;
+  }
+
+  subgrid.style.height = `${height}px`;
+  subgrid.innerHTML = "";
+  section.dataset["unmounted"] = "";
+  return true;
+}
 
 export function updateTabProgress(): void {
   initProgressListeners();
@@ -47,6 +131,31 @@ export function updateTabProgress(): void {
   const showMissingOnly = showOnlyMissing.checked;
   allProgressGrid.innerHTML = "";
   sectionRenderers.clear();
+  estimatedBlocks.clear();
+
+  blockObserver?.disconnect();
+  blockObserver = new IntersectionObserver(
+    (entries: readonly IntersectionObserverEntry[]) => {
+      for (const entry of entries) {
+        const block = virtualBlocks.get(entry.target);
+        if (block === undefined) {
+          continue;
+        }
+
+        if (entry.isIntersecting) {
+          block.mount();
+        } else {
+          block.unmount();
+        }
+      }
+    },
+    {
+      // The page scrolls inside <main>, not the window, so it must be the root for the margin to
+      // extend past the scroll container's clip.
+      root: getHTMLElement("main"),
+      rootMargin: `${VIRTUALIZE_MARGIN_PX}px 0px`,
+    },
+  );
 
   const allCategories: Array<{
     title: string;
@@ -108,6 +217,11 @@ export function updateTabProgress(): void {
       const subgrid = document.createElement("div");
       subgrid.className = "grid";
 
+      // Blocks start unmounted; the observer mounts the ones near the viewport.
+      let mounted = false;
+      const estimate: HeightEstimate = { subgrid, count: 0 };
+      section.dataset["unmounted"] = "";
+
       // This closure depends on the variables of the current loop iteration.
       // eslint-disable-next-line unicorn/consistent-function-scoping
       const renderSection = () => {
@@ -122,16 +236,34 @@ export function updateTabProgress(): void {
           }
         }
 
-        const visible = renderGenericGrid(
-          subgrid,
-          filteredItems,
-          spoilerOn,
-          onManualToggle,
-        );
+        // A manual toggle re-renders every section containing the item, including off-screen ones,
+        // which only need their count updated.
+        const visible = mounted
+          ? renderGenericGrid(subgrid, filteredItems, spoilerOn)
+          : countVisibleItems(filteredItems);
+        estimate.count = visible;
         section.style.display = showMissingOnly && visible === 0 ? "none" : "";
 
         return { filteredItems, visible };
       };
+
+      virtualBlocks.set(section, {
+        mount: () => {
+          if (mounted) {
+            return;
+          }
+
+          mounted = true;
+          estimatedBlocks.delete(estimate);
+          subgrid.style.height = "";
+          delete section.dataset["unmounted"];
+          renderSection();
+          calibrateRowPitch(subgrid);
+        },
+        unmount: () => {
+          mounted &&= !collapseBlock(section, subgrid);
+        },
+      });
 
       for (const item of items) {
         const renderers = sectionRenderers.get(getManualKey(item)) ?? [];
@@ -147,8 +279,12 @@ export function updateTabProgress(): void {
 
       section.append(subgrid);
       allProgressGrid.append(section);
+      estimatedBlocks.add(estimate);
+      blockObserver.observe(section);
     }
   }
+
+  applyHeightEstimates(estimatedBlocks);
 
   buildDynamicTOC();
   initScrollSpy();
@@ -255,6 +391,11 @@ function initProgressListeners() {
   globalThis.addEventListener("save-data-changed", () => {
     updateTabProgress();
   });
+
+  // One delegated listener per event type, instead of several per card.
+  allProgressGrid.addEventListener("click", handleGridClick);
+  allProgressGrid.addEventListener("mouseover", handleGridMouseOver);
+  allProgressGrid.addEventListener("mouseout", handleGridMouseOut);
 }
 
 let mapListenerRegistered = false;
@@ -747,6 +888,226 @@ ${(() => {
   }
 }
 
+/** Computes whether an item is done or in progress, from the save data or the manual marks. */
+function getItemStatus(
+  item: Item,
+  saveData: ReturnType<typeof getSaveData>,
+  saveDataFlags: ReturnType<typeof getSaveDataFlags>,
+  manual: boolean,
+) {
+  const value = getSaveDataValue(saveData, saveDataFlags, item);
+
+  let isDone: boolean;
+  let isAccepted = false;
+
+  switch (item.type) {
+    case "level": {
+      const current = Number.isFinite(Number(value)) ? Number(value) : 0;
+      isDone = current >= item.required;
+      break;
+    }
+
+    case "collectable": {
+      const current = Number.isFinite(Number(value)) ? Number(value) : 0;
+      isDone = current > 0;
+      break;
+    }
+
+    case "quill": {
+      isDone =
+        typeof value === "number"
+        && item.id === `QuillState_${value}`
+        && [1, 2, 3].includes(value);
+      break;
+    }
+
+    case "quest": {
+      isDone = value === "completed" || value === true;
+      isAccepted = value === "accepted";
+      break;
+    }
+
+    case "relic":
+    case "materium":
+    case "device": {
+      isDone = value === "deposited";
+      isAccepted = value === "collected";
+      break;
+    }
+
+    case "journal": {
+      const current = Number.isFinite(Number(value)) ? Number(value) : 0;
+      const { required } = item;
+      isDone = current >= required;
+      isAccepted = current > 0 && current < required;
+      break;
+    }
+
+    case "anyOf": {
+      const anyOfResults: unknown[] = Array.isArray(value) ? value : [];
+      isDone = item.anyOf.some((check, index) => {
+        const someValue = anyOfResults[index];
+
+        const evaluateCheck = (): boolean => {
+          switch (check.type) {
+            case "flag":
+            case "sceneBool":
+            case "sceneVisited": {
+              return someValue === true;
+            }
+
+            case "flagInt": {
+              return typeof someValue === "number" ? someValue >= 1 : false;
+            }
+
+            case "level": {
+              const current = Number.isFinite(Number(someValue))
+                ? Number(someValue)
+                : 0;
+              return current >= check.required;
+            }
+          }
+        };
+
+        return evaluateCheck();
+      });
+      break;
+    }
+
+    case "key": {
+      isDone = value === true;
+      break;
+    }
+
+    case "sceneVisited": {
+      const visitedScenes = getSaveData()?.playerData.scenesVisited ?? [];
+      const visited =
+        Array.isArray(visitedScenes) && visitedScenes.includes(item.scene);
+      const allSecretsFound = getSecretAreas(item).every(
+        (secret) => secret.found,
+      );
+      isDone = visited && allSecretsFound;
+      isAccepted = visited && !allSecretsFound;
+      break;
+    }
+
+    default: {
+      isDone = value === true;
+      break;
+    }
+  }
+
+  if (manual) {
+    isDone = isManuallyMarked(getManualKey(item));
+    isAccepted = false;
+  }
+
+  return { value, isDone, isAccepted };
+}
+
+interface CardData {
+  item: Item;
+  img: HTMLImageElement;
+  iconPath: string;
+  lockedPath: string;
+  /** Whether the real icon is shown while hovering (locked cards only). */
+  revealOnHover: boolean;
+}
+
+const cardData = new WeakMap<Element, CardData>();
+
+function getCardFromEvent(
+  event: Event,
+): { card: Element; data: CardData } | undefined {
+  if (!(event.target instanceof Element)) {
+    return undefined;
+  }
+
+  const card = event.target.closest(".boss");
+  if (card === null) {
+    return undefined;
+  }
+
+  const data = cardData.get(card);
+  return data === undefined ? undefined : { card, data };
+}
+
+function handleGridClick(event: MouseEvent) {
+  const found = getCardFromEvent(event);
+  if (found === undefined || !(event.target instanceof Element)) {
+    return;
+  }
+
+  const { card, data } = found;
+  if (
+    event.target.closest(".manual-info-btn") !== null
+    || !card.classList.contains("manual-toggle")
+  ) {
+    showGenericModal(data.item);
+    return;
+  }
+
+  onManualToggle(data.item);
+}
+
+function handleGridMouseOver(event: MouseEvent) {
+  const found = getCardFromEvent(event);
+  if (found === undefined) {
+    return;
+  }
+
+  const { card, data } = found;
+  if (data.revealOnHover && card.classList.contains("locked")) {
+    data.img.src = data.iconPath;
+    card.classList.remove("locked");
+  }
+}
+
+function handleGridMouseOut(event: MouseEvent) {
+  const found = getCardFromEvent(event);
+  if (found === undefined) {
+    return;
+  }
+
+  const { card, data } = found;
+  const movedWithinCard =
+    event.relatedTarget instanceof Node && card.contains(event.relatedTarget);
+  if (
+    !data.revealOnHover
+    || movedWithinCard
+    || card.classList.contains("locked")
+  ) {
+    return;
+  }
+
+  data.img.src = data.lockedPath;
+
+  // eslint-disable-next-line no-void
+  void data.img.offsetWidth;
+
+  card.classList.add("locked");
+}
+
+/** Counts the cards that `renderGenericGrid` would render, without creating any DOM. */
+function countVisibleItems(items: readonly Item[]): number {
+  if (!showOnlyMissing.checked) {
+    return items.length;
+  }
+
+  const saveData = getSaveData();
+  const saveDataFlags = getSaveDataFlags();
+  const manual = isManualMode();
+
+  let count = 0;
+  for (const item of items) {
+    if (!getItemStatus(item, saveData, saveDataFlags, manual).isDone) {
+      count++;
+    }
+  }
+
+  return count;
+}
+
 /**
  * Renders a grid of items (e.g. bosses, relics, tools, etc.) with their unlock states.
  *
@@ -756,7 +1117,6 @@ function renderGenericGrid(
   containerElement: HTMLElement,
   items: readonly Item[],
   spoilerOn: boolean,
-  onToggle: (item: Item) => void,
 ): number {
   containerElement.innerHTML = "";
 
@@ -817,113 +1177,15 @@ function renderGenericGrid(
 
     const img = document.createElement("img");
     img.alt = item.label;
+    img.loading = "lazy";
+    img.decoding = "async";
 
-    const value = getSaveDataValue(saveData, saveDataFlags, item);
-
-    let isDone: boolean;
-    let isAccepted = false;
-
-    switch (item.type) {
-      case "level": {
-        const current = Number.isFinite(Number(value)) ? Number(value) : 0;
-        isDone = current >= item.required;
-        break;
-      }
-
-      case "collectable": {
-        const current = Number.isFinite(Number(value)) ? Number(value) : 0;
-        isDone = current > 0;
-        break;
-      }
-
-      case "quill": {
-        isDone =
-          typeof value === "number"
-          && item.id === `QuillState_${value}`
-          && [1, 2, 3].includes(value);
-        break;
-      }
-
-      case "quest": {
-        isDone = value === "completed" || value === true;
-        isAccepted = value === "accepted";
-        break;
-      }
-
-      case "relic":
-      case "materium":
-      case "device": {
-        isDone = value === "deposited";
-        isAccepted = value === "collected";
-        break;
-      }
-
-      case "journal": {
-        const current = Number.isFinite(Number(value)) ? Number(value) : 0;
-        const { required } = item;
-        isDone = current >= required;
-        isAccepted = current > 0 && current < required;
-        break;
-      }
-
-      case "anyOf": {
-        const anyOfResults: unknown[] = Array.isArray(value) ? value : [];
-        isDone = item.anyOf.some((check, index) => {
-          const someValue = anyOfResults[index];
-
-          const evaluateCheck = (): boolean => {
-            switch (check.type) {
-              case "flag":
-              case "sceneBool":
-              case "sceneVisited": {
-                return someValue === true;
-              }
-
-              case "flagInt": {
-                return typeof someValue === "number" ? someValue >= 1 : false;
-              }
-
-              case "level": {
-                const current = Number.isFinite(Number(someValue))
-                  ? Number(someValue)
-                  : 0;
-                return current >= check.required;
-              }
-            }
-          };
-
-          return evaluateCheck();
-        });
-        break;
-      }
-
-      case "key": {
-        isDone = value === true;
-        break;
-      }
-
-      case "sceneVisited": {
-        const visitedScenes = getSaveData()?.playerData.scenesVisited ?? [];
-        const visited =
-          Array.isArray(visitedScenes) && visitedScenes.includes(item.scene);
-        const allSecretsFound = getSecretAreas(item).every(
-          (secret) => secret.found,
-        );
-        isDone = visited && allSecretsFound;
-        isAccepted = visited && !allSecretsFound;
-        break;
-      }
-
-      default: {
-        isDone = value === true;
-        break;
-      }
-    }
-
-    if (manual) {
-      isDone = isManuallyMarked(getManualKey(item));
-      isAccepted = false;
-    }
+    const { value, isDone, isAccepted } = getItemStatus(
+      item,
+      saveData,
+      saveDataFlags,
+      manual,
+    );
 
     // Unobtainable icon
     if (item.unobtainable === true) {
@@ -961,6 +1223,7 @@ function renderGenericGrid(
     // Icon handling
     const iconPath = resolveIconSrc(item.icon);
     const lockedPath = `${BASE_PATH}/assets/icons/locked.png`;
+    let revealOnHover = false;
 
     if (isDone) {
       img.src = iconPath;
@@ -977,20 +1240,7 @@ function renderGenericGrid(
     } else {
       img.src = lockedPath;
       div.classList.add("locked");
-
-      div.addEventListener("mouseenter", () => {
-        img.src = iconPath;
-        div.classList.remove("locked");
-      });
-
-      div.addEventListener("mouseleave", () => {
-        img.src = lockedPath;
-
-        // eslint-disable-next-line no-void
-        void img.offsetWidth;
-
-        div.classList.add("locked");
-      });
+      revealOnHover = true;
     }
 
     // Title
@@ -1019,21 +1269,10 @@ function renderGenericGrid(
       infoButton.title = "Show details";
       infoButton.setAttribute("aria-label", `Show details for ${item.label}`);
       infoButton.innerHTML = '<i class="fa-solid fa-circle-info"></i>';
-      infoButton.addEventListener("click", (e) => {
-        e.stopPropagation();
-        showGenericModal(item);
-      });
       div.append(infoButton);
-
-      div.addEventListener("click", () => {
-        onToggle(item);
-      });
-    } else {
-      div.addEventListener("click", () => {
-        showGenericModal(item);
-      });
     }
 
+    cardData.set(div, { item, img, iconPath, lockedPath, revealOnHover });
     containerElement.append(div);
     renderedCount++;
   }
@@ -1049,31 +1288,40 @@ function initScrollSpy() {
     tocObserver.disconnect();
   }
 
+  // The TOC is rebuilt together with the grid, so these lookups can be done once instead of on
+  // every section change.
+  const linksByTargetId = new Map<string, Element>();
+  for (const link of tocLinks) {
+    const href = link.getAttribute("href");
+    if (href !== null && href.startsWith("#")) {
+      linksByTargetId.set(href.slice(1), link);
+    }
+  }
+
+  const tocCategories = getHTMLElements(document, ".toc-category").map(
+    (category) => ({
+      category,
+      sublist: category.querySelector(".toc-sublist"),
+    }),
+  );
+
   const updateTocState = (targetId: string) => {
-    const match = document.querySelector(`a[href="#${targetId}"]`);
-    if (!match) {
+    const match = linksByTargetId.get(targetId);
+    if (match === undefined) {
       return;
     }
 
     const parentCategory = match.closest(".toc-category");
 
-    // Update active link
+    // Toggling with an explicit state does not touch the DOM when nothing changes.
     for (const link of tocLinks) {
-      link.classList.remove("active");
+      link.classList.toggle("active", link === match);
     }
-    match.classList.add("active");
 
-    // Update category visibility
-    const tocCategories = getHTMLElements(document, ".toc-category");
-    for (const category of tocCategories) {
-      const sublist = category.querySelector(".toc-sublist");
-      if (category === parentCategory) {
-        category.classList.add("open");
-        sublist?.classList.remove("hidden");
-      } else {
-        category.classList.remove("open");
-        sublist?.classList.add("hidden");
-      }
+    for (const { category, sublist } of tocCategories) {
+      const isOpen = category === parentCategory;
+      category.classList.toggle("open", isOpen);
+      sublist?.classList.toggle("hidden", !isOpen);
     }
   };
 
