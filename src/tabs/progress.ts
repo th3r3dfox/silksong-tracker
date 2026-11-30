@@ -838,7 +838,13 @@ ${(() => {
       let lastX = 0;
       let lastY = 0;
 
+      viewer.addEventListener("dragstart", (e) => {
+        e.preventDefault();
+      });
+
       viewer.addEventListener("pointerdown", (e) => {
+        // Stops the browser from starting a native image drag or text selection.
+        e.preventDefault();
         dragging = true;
         lastX = e.clientX;
         lastY = e.clientY;

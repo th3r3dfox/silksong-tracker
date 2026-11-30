@@ -2717,6 +2717,13 @@ main::-webkit-scrollbar-thumb:hover {
   background: #000;
   touch-action: none;
   cursor: grab;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.custom-map-viewer img {
+  -webkit-user-drag: none;
+  user-drag: none;
 }
 
 .custom-map-viewer:active {
