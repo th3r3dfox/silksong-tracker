@@ -84,6 +84,11 @@ function applyMissingFilter() {
       'An element with the "main-section-block" class was not a div element.',
     );
 
+    // Virtualized blocks have no cards in the DOM; the renderer already applied the filter.
+    if (section.dataset["unmounted"] !== undefined) {
+      continue;
+    }
+
     let hasVisible = false;
 
     const bosses = getHTMLElements(section, ".boss");
