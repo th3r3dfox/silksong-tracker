@@ -10,5 +10,11 @@
     "complete-tsconfig/tsconfig.node.json",
   ],
 
+  "compilerOptions": {
+    // Needed to share code with the app in "src", which imports with ".ts" extensions.
+    "allowImportingTsExtensions": true,
+    "noEmit": true,
+  },
+
   "include": ["./**/*.ts"],
 }

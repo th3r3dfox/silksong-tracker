@@ -2,10 +2,12 @@
   "$schema": "./main.schema.json",
   "categories": [
     {
+      "completionPercent": 1,
       "description": "Upgrades to Hornet's primary weapon, the Needle.",
       "items": [
         {
           "act": 1,
+          "completionPercent": 0,
           "description": "Long sewing tool, uniquely balanced for combat. The blade is marked by time and use.",
           "flag": "nailUpgrades",
           "icon": "icons/1_Needle.png",
@@ -104,6 +106,8 @@
       "label": "Needle Upgrades"
     },
     {
+      "completionItemsNeeded": 4,
+      "completionPercent": 1,
       "description": "Fragments that increase Hornet's maximum health when collected.",
       "items": [
         {
@@ -484,6 +488,8 @@
       "label": "Mask Shards"
     },
     {
+      "completionItemsNeeded": 2,
+      "completionPercent": 1,
       "description": "Fragments that increase Hornet's Silk capacity.",
       "items": [
         {
@@ -828,6 +834,7 @@
       "label": "Silk Spools"
     },
     {
+      "completionPercent": 1,
       "description": "Boss memories that upgrade Hornet's Silk regeneration.",
       "items": [
         {
@@ -888,6 +895,7 @@
       "label": "Silk Hearts"
     },
     {
+      "completionPercent": 1,
       "description": "Special unique unlocks and hidden upgrades.",
       "items": [
         {
@@ -930,10 +938,12 @@
       "label": "Miscellaneous"
     },
     {
+      "completionPercent": 1,
       "description": "Crests are equipment that allows Hornet to change her moveset.",
       "items": [
         {
           "act": 1,
+          "completionPercent": 0,
           "description": "Stalk prey and attack with lethal strikes.",
           "flag": "Hunter",
           "icon": "icons/Hunter_Crest.png",
@@ -1056,6 +1066,7 @@
       "label": "Crests"
     },
     {
+      "completionPercent": 1,
       "description": "Special combat techniques unlocked through Silk.",
       "items": [
         {
@@ -1170,10 +1181,12 @@
       "label": "Silk Skills"
     },
     {
+      "completionPercent": 1,
       "description": "Capacity upgrades for Hornet's tool pouch.",
       "items": [
         {
           "act": 1,
+          "completionPercent": 0,
           "description": "Base tool pouch with minimal capacity.",
           "flag": "ToolPouchUpgrades",
           "icon": "icons/Tool_Pouch.png",
@@ -1272,10 +1285,12 @@
       "label": "Tool Pouch Upgrades"
     },
     {
+      "completionPercent": 1,
       "description": "Capacity upgrades for Hornet's crafting kit.",
       "items": [
         {
           "act": 1,
+          "completionPercent": 0,
           "description": "Base crafting kit.",
           "flag": "ToolKitUpgrades",
           "icon": "icons/Crafting_Kit.png",
@@ -1362,6 +1377,7 @@
       "label": "Crafting Kit Upgrades"
     },
     {
+      "completionPercent": 1,
       "description": "Core abilities that grant Hornet new movement and combat options.",
       "items": [
         {
@@ -1476,6 +1492,7 @@
       "label": "Abilities"
     },
     {
+      "completionPercent": 1,
       "description": "Limited use consumable tools that require Shell Shards to be replenished at Benches.",
       "items": [
         {
@@ -1885,6 +1902,7 @@
       "label": "Red Tools"
     },
     {
+      "completionPercent": 1,
       "description": "Blue Tools are combat-focused passive tools.",
       "items": [
         {
@@ -2310,6 +2328,7 @@
       "label": "Blue Tools"
     },
     {
+      "completionPercent": 1,
       "description": "Yellow Tools are miscellaneous passive tools, focused on making exploration and resource gathering easier, or generally providing support instead of offence or defence.",
       "items": [
         {
