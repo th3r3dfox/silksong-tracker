@@ -1,0 +1,249 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap");
+
+@font-face {
+  font-family: "TrajanPro";
+  src: url("../fonts/TrajanPro-Regular.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --bg-1: #0f0f10;
+  --bg-2: #171819;
+  --bg-3: #1f2022;
+  --ink-1: #f2f2f3;
+  --ink-2: #cfcfd3;
+  --ink-3: #9aa0a6;
+  --stroke: #2a2b2e;
+  --stroke-soft: #242527;
+  --accent: #c56a2d;
+  --gold: #d7b98a;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg-1);
+  color: var(--ink-2);
+  font-family: "Inter", sans-serif;
+  line-height: 1.6;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+h1,
+h2,
+h3 {
+  color: var(--ink-1);
+  font-family: "TrajanPro", serif;
+  font-weight: normal;
+  letter-spacing: 0.04em;
+}
+
+.guide-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 24px;
+  border-bottom: 1px solid var(--stroke);
+  background: var(--bg-2);
+}
+
+.guide-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--ink-1);
+  font-family: "TrajanPro", serif;
+  font-size: 1.1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.guide-logo:hover {
+  text-decoration: none;
+}
+
+.guide-nav {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.guide-nav .guide-nav-link {
+  color: var(--ink-2);
+}
+
+.guide-btn {
+  display: inline-block;
+  padding: 7px 14px;
+  border-radius: 8px;
+  background: var(--accent);
+  color: #fff;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.guide-btn:hover {
+  filter: brightness(1.1);
+  text-decoration: none;
+}
+
+.guide-main {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.breadcrumb {
+  color: var(--ink-3);
+  font-size: 0.85rem;
+}
+
+.breadcrumb a {
+  color: var(--ink-3);
+}
+
+.guide-main h1 {
+  margin: 0.6em 0 0.4em;
+  font-size: 1.8rem;
+}
+
+.guide-intro {
+  color: var(--ink-3);
+}
+
+.guide-cta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 20px 0;
+  padding: 14px 18px;
+  border: 1px solid var(--stroke-soft);
+  border-radius: 10px;
+  background: var(--bg-2);
+}
+
+.guide-cta p {
+  flex: 1 1 300px;
+  margin: 0;
+}
+
+.spoiler-note {
+  color: var(--ink-3);
+  font-size: 0.85rem;
+  font-style: italic;
+}
+
+.guide-main h2 {
+  margin: 1.6em 0 0.6em;
+  color: var(--gold);
+  font-size: 1.2rem;
+}
+
+.count {
+  color: var(--ink-3);
+  font-family: "Inter", sans-serif;
+  font-size: 0.85rem;
+}
+
+.guide-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.guide-item {
+  display: flex;
+  gap: 14px;
+  margin-bottom: 10px;
+  padding: 12px 14px;
+  border: 1px solid var(--stroke-soft);
+  border-radius: 10px;
+  background: var(--bg-2);
+}
+
+.guide-item img {
+  flex-shrink: 0;
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+}
+
+.guide-item h3 {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.guide-item p {
+  margin: 4px 0 0;
+  font-size: 0.92rem;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 4px;
+}
+
+.tag {
+  padding: 1px 8px;
+  border: 1px solid var(--stroke);
+  border-radius: 999px;
+  background: var(--bg-3);
+  color: var(--ink-3);
+  font-size: 0.75rem;
+}
+
+.tag-gold {
+  border-color: rgba(215, 185, 138, 0.4);
+  color: var(--gold);
+}
+
+.tag-warn {
+  border-color: #6b3a1a;
+  color: #e3a36f;
+}
+
+.wiki-link {
+  font-size: 0.85rem;
+  white-space: nowrap;
+}
+
+.guide-related ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 6px 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.guide-footer {
+  max-width: 900px;
+  margin: 40px auto 0;
+  padding: 16px 24px 32px;
+  border-top: 1px solid var(--stroke);
+  color: var(--ink-3);
+  font-size: 0.8rem;
+}
+
+.guide-footer p {
+  margin: 0 0 6px;
+}

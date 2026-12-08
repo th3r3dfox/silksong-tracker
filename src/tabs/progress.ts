@@ -1,4 +1,9 @@
 import { assertArray } from "complete-common";
+import {
+  formatPercent,
+  getCategoryCompletion,
+  getItemCompletionPercent,
+} from "../completion.ts";
 import { getStoredActFilter } from "../components/acts-dropdown.ts";
 import {
   isManualMode,
@@ -125,6 +130,24 @@ function collapseBlock(section: HTMLElement, subgrid: HTMLElement): boolean {
   return true;
 }
 
+/** The completion percentage and tooltip of each item that counts towards completion. */
+const completionBadges = new Map<Item, { percent: number; tooltip: string }>();
+
+function getCompletionTooltip(category: Category, percent: number): string {
+  const needed = category.completionItemsNeeded;
+  return needed === undefined
+    ? "Adds to the in-game completion percentage"
+    : `Every ${needed} add ${formatPercent(percent * needed)} to the in-game completion percentage`;
+}
+
+function getHeadingText(heading: Element): string {
+  const percent = heading.querySelector(".category-percent");
+  const text = heading.textContent;
+  return (
+    percent === null ? text : text.replace(percent.textContent, "")
+  ).trim();
+}
+
 export function updateTabProgress(): void {
   initProgressListeners();
   const spoilerOn = showSpoilers.checked;
@@ -207,6 +230,24 @@ export function updateTabProgress(): void {
       count.className = "category-count";
       heading.append(count);
 
+      for (const item of items) {
+        const percent = getItemCompletionPercent(category, item);
+        if (percent !== undefined && percent > 0) {
+          completionBadges.set(item, {
+            percent,
+            tooltip: getCompletionTooltip(category, percent),
+          });
+        }
+      }
+
+      let percentSpan: HTMLSpanElement | undefined;
+      if (category.completionPercent !== undefined) {
+        percentSpan = document.createElement("span");
+        percentSpan.className = "category-percent";
+        percentSpan.title = "Counts towards the in-game completion percentage";
+        heading.append(percentSpan);
+      }
+
       section.append(heading);
 
       const desc = document.createElement("p");
@@ -223,16 +264,26 @@ export function updateTabProgress(): void {
       section.dataset["unmounted"] = "";
 
       // This closure depends on the variables of the current loop iteration.
-      // eslint-disable-next-line unicorn/consistent-function-scoping
       const renderSection = () => {
         const filteredItems = getFilteredItems(items, showMissingOnly);
         const { obtained, total } = getCategoryProgress(filteredItems);
         count.textContent = ` ${obtained}/${total}`;
 
+        if (percentSpan !== undefined) {
+          const completion = getCategoryCompletion(
+            category,
+            items.filter(matchMode),
+            isItemUnlocked,
+          );
+          percentSpan.textContent = isTracking()
+            ? `${formatPercent(completion.obtained)} / ${formatPercent(completion.total)}`
+            : formatPercent(completion.total);
+        }
+
         if (heading.id !== "") {
           const tocLink = tocList.querySelector(`a[href="#${heading.id}"]`);
           if (tocLink !== null) {
-            tocLink.textContent = heading.textContent.trim();
+            tocLink.textContent = getHeadingText(heading);
           }
         }
 
@@ -541,7 +592,7 @@ function buildDynamicTOC() {
 
   for (const header of headers) {
     const tag = header.tagName.toLowerCase();
-    const text = header.textContent.trim();
+    const text = getHeadingText(header);
     if (text === "") {
       continue;
     }
@@ -1254,6 +1305,15 @@ function renderGenericGrid(
     title.className = "title";
     title.textContent = item.label;
     div.append(img, title);
+
+    const completionBadge = completionBadges.get(item);
+    if (completionBadge !== undefined) {
+      const percentBadge = document.createElement("span");
+      percentBadge.className = "completion-percent";
+      percentBadge.title = completionBadge.tooltip;
+      percentBadge.textContent = `+${formatPercent(completionBadge.percent)}`;
+      div.append(percentBadge);
+    }
 
     // Journal counter
     if (item.type === "journal" && !manual) {

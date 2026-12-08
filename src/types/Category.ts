@@ -8,4 +8,12 @@ export interface Category {
   label: string;
   description: string;
   items: Item[];
+
+  /** How much each item adds to the in-game completion percentage. */
+  completionPercent?: number;
+
+  /**
+   * How many items are needed for one upgrade that adds "completionPercent" (e.g. 4 mask shards).
+   */
+  completionItemsNeeded?: number;
 }

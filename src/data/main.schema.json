@@ -9,6 +9,16 @@
       "items": {
         "additionalProperties": false,
         "properties": {
+          "completionItemsNeeded": {
+            "description": "How many items are needed for one upgrade worth completionPercent (e.g. 4 mask shards for one mask)",
+            "minimum": 1,
+            "type": "integer"
+          },
+          "completionPercent": {
+            "description": "How much each item (or each complete set of completionItemsNeeded items) adds to the in-game completion percentage",
+            "minimum": 0,
+            "type": "number"
+          },
           "description": {
             "type": "string"
           },
@@ -49,6 +59,11 @@
                   },
                   "minItems": 1,
                   "type": "array"
+                },
+                "completionPercent": {
+                  "description": "Overrides the category completion percentage for this item (e.g. 0 for starting items)",
+                  "minimum": 0,
+                  "type": "number"
                 },
                 "cost": {
                   "type": "string"

@@ -3000,7 +3000,8 @@ main::-webkit-scrollbar-thumb:hover {
   margin: 14px 0 0;
 }
 
-#credits-section .credit-note a {
+#credits-section .credit-note a,
+#credits-section .credit-card p a {
   color: var(--accent);
   text-decoration: none;
 }
@@ -3105,4 +3106,36 @@ h1.app-name {
 .manual-info-btn:focus-visible {
   opacity: 1;
   transform: scale(1.15);
+}
+
+/* ------------------
+   COMPLETION PERCENT
+------------------- */
+
+.category-percent {
+  padding: 1px 8px;
+  border: 1px solid rgba(215, 185, 138, 0.35);
+  border-radius: 999px;
+  color: #d7b98a;
+  font-family: "Inter", sans-serif;
+  font-size: 0.55em;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.completion-percent {
+  position: absolute;
+  bottom: -10px;
+  left: 50%;
+  z-index: 1;
+  transform: translateX(-50%);
+  padding: 2px 9px;
+  border: 1px solid rgba(215, 185, 138, 0.4);
+  border-radius: 999px;
+  background: #1a1712;
+  color: #d7b98a;
+  font-family: "Inter", sans-serif;
+  font-size: 0.7rem;
+  font-weight: 600;
+  white-space: nowrap;
 }

@@ -26,6 +26,9 @@ interface ItemBase {
   readonly description?: string;
   readonly category?: string;
 
+  /** Overrides the completion percentage of the category (e.g. 0 for starting items). */
+  readonly completionPercent?: number;
+
   unlockedFromUrl?: boolean;
 }
 
