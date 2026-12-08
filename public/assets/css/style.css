@@ -457,7 +457,6 @@ main a:hover,
   inset: 0;
   background: rgba(0, 0, 0, 0.6);
   border-radius: 12px;
-  backdrop-filter: blur(2px);
   pointer-events: none; /* don't block clicks on reveal buttons */
 }
 
@@ -623,7 +622,6 @@ main a:hover,
 
 .boss.locked:hover::after {
   background: rgba(0, 0, 0, 0.2);
-  backdrop-filter: blur(0);
 }
 
 .tab.hidden {
@@ -661,7 +659,6 @@ main a:hover,
 
 .boss.hovering::after {
   background: rgba(0, 0, 0, 0.2);
-  backdrop-filter: blur(0);
 }
 
 .home-content {
@@ -2147,7 +2144,7 @@ main::-webkit-scrollbar-thumb:hover {
 #back-to-top {
   position: fixed;
   bottom: 40px;
-  right: 310px;
+  right: 330px;
   display: none;
   border: none;
   background: transparent;
@@ -2720,6 +2717,11 @@ main::-webkit-scrollbar-thumb:hover {
   background: #000;
   touch-action: none;
   cursor: grab;
+  user-select: none;
+}
+
+.custom-map-viewer img {
+  -webkit-user-drag: none;
 }
 
 .custom-map-viewer:active {
