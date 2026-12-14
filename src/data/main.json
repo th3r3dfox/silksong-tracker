@@ -658,7 +658,7 @@
             "y": 0.428,
             "zoom": 2.0
           },
-          "required": 3,
+          "required": 2,
           "showOnMap": true,
           "type": "level"
         },
