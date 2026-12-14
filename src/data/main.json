@@ -646,7 +646,7 @@
         {
           "act": 2,
           "description": "Given by the Flea Caravan upon their ascent to the Grand Gate. (Requires 12 fleas and Last Judge defeated.)",
-          "flag": "CaravanTroupeLocation",
+          "flag": "MetCaravanTroupeLeaderJudge",
           "icon": "icons/Spool_Fragment.png",
           "id": "spool-fragment-9",
           "label": "Spool Fragment #9",
@@ -658,9 +658,8 @@
             "y": 0.428,
             "zoom": 2.0
           },
-          "required": 3,
           "showOnMap": true,
-          "type": "level"
+          "type": "flag"
         },
         {
           "act": 2,
