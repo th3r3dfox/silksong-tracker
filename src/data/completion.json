@@ -2442,6 +2442,7 @@
             "y": 0.6512,
             "zoom": 2.0
           },
+          "missable": true,
           "scene": "Ant_21",
           "showOnMap": true,
           "type": "sceneBool"
