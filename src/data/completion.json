@@ -11757,6 +11757,1912 @@
       "label": "Rosary Rocks"
     },
     {
+      "description": "Single rosaries lying on the ground, often next to a corpse. Walk over them to pick them up.",
+      "items": [
+        {
+          "act": 1,
+          "description": "Loose rosary lying in The Big Fall (Aspid_01). Walk over it to pick it up.",
+          "flag": "Geo Small Persistent (2)",
+          "icon": "completion/Rosaries_large.png",
+          "id": "loose-rosary-aspid-01-geo-small-persistent-2",
+          "label": "Loose Rosary: Bone Bottom #1",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "loose-rosaries",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.2065,
+            "y": 0.7247,
+            "zoom": 2.0
+          },
+          "scene": "Aspid_01",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Loose rosary lying in The Big Fall (Aspid_01). Walk over it to pick it up.",
+          "flag": "Geo Small Persistent (1)",
+          "icon": "completion/Rosaries_large.png",
+          "id": "loose-rosary-aspid-01-geo-small-persistent-1",
+          "label": "Loose Rosary: Bone Bottom #2",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "loose-rosaries",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.2077,
+            "y": 0.7247,
+            "zoom": 2.0
+          },
+          "scene": "Aspid_01",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Loose rosary lying in The Big Fall (Aspid_01). Walk over it to pick it up.",
+          "flag": "Geo Small Persistent",
+          "icon": "completion/Rosaries_large.png",
+          "id": "loose-rosary-aspid-01-geo-small-persistent",
+          "label": "Loose Rosary: Bone Bottom #3",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "loose-rosaries",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.2083,
+            "y": 0.7247,
+            "zoom": 2.0
+          },
+          "scene": "Aspid_01",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 3,
+          "description": "Loose rosary lying in Bonegrave (Bonegrave). Walk over it to pick it up. Only there in Act 3, when the Covetous Pilgrim is in the room.",
+          "flag": "Geo Small Persistent (3)",
+          "icon": "completion/Rosaries_large.png",
+          "id": "loose-rosary-bonegrave-geo-small-persistent-3",
+          "label": "Loose Rosary: Bone Bottom #4",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "loose-rosaries",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.1269,
+            "y": 0.7265,
+            "zoom": 2.0
+          },
+          "scene": "Bonegrave",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 3,
+          "description": "Loose rosary lying in Bonegrave (Bonegrave). Walk over it to pick it up. Only there in Act 3, when the Covetous Pilgrim is in the room.",
+          "flag": "Geo Small Persistent (4)",
+          "icon": "completion/Rosaries_large.png",
+          "id": "loose-rosary-bonegrave-geo-small-persistent-4",
+          "label": "Loose Rosary: Bone Bottom #5",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "loose-rosaries",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.1286,
+            "y": 0.7265,
+            "zoom": 2.0
+          },
+          "scene": "Bonegrave",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 3,
+          "description": "Loose rosary lying in Bonegrave (Bonegrave). Walk over it to pick it up. Only there in Act 3, when the Covetous Pilgrim is in the room.",
+          "flag": "Geo Small Persistent (2)",
+          "icon": "completion/Rosaries_large.png",
+          "id": "loose-rosary-bonegrave-geo-small-persistent-2",
+          "label": "Loose Rosary: Bone Bottom #6",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "loose-rosaries",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.1289,
+            "y": 0.7265,
+            "zoom": 2.0
+          },
+          "scene": "Bonegrave",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 3,
+          "description": "Loose rosary lying in Bonegrave (Bonegrave). Walk over it to pick it up. Only there in Act 3, when the Covetous Pilgrim is in the room.",
+          "flag": "Geo Small Persistent (5)",
+          "icon": "completion/Rosaries_large.png",
+          "id": "loose-rosary-bonegrave-geo-small-persistent-5",
+          "label": "Loose Rosary: Bone Bottom #7",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "loose-rosaries",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.1298,
+            "y": 0.7265,
+            "zoom": 2.0
+          },
+          "scene": "Bonegrave",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Loose rosary lying in Bonegrave (Bonegrave). Walk over it to pick it up.",
+          "flag": "Geo Small Persistent (1)",
+          "icon": "completion/Rosaries_large.png",
+          "id": "loose-rosary-bonegrave-geo-small-persistent-1",
+          "label": "Loose Rosary: Bone Bottom #8",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "loose-rosaries",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.1435,
+            "y": 0.7006,
+            "zoom": 2.0
+          },
+          "scene": "Bonegrave",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Loose rosary lying in Bonegrave (Bonegrave). Walk over it to pick it up.",
+          "flag": "Geo Small Persistent",
+          "icon": "completion/Rosaries_large.png",
+          "id": "loose-rosary-bonegrave-geo-small-persistent",
+          "label": "Loose Rosary: Bone Bottom #9",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "loose-rosaries",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.1439,
+            "y": 0.7006,
+            "zoom": 2.0
+          },
+          "scene": "Bonegrave",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Loose rosary lying in Bone Bottom Town (Bonetown). Walk over it to pick it up.",
+          "flag": "Geo Small Persistent (2)",
+          "icon": "completion/Rosaries_large.png",
+          "id": "loose-rosary-bonetown-geo-small-persistent-2",
+          "label": "Loose Rosary: Bone Bottom #10",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "loose-rosaries",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.2273,
+            "y": 0.6921,
+            "zoom": 2.0
+          },
+          "scene": "Bonetown",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Loose rosary lying in Bone Bottom Town (Bonetown). Walk over it to pick it up.",
+          "flag": "Geo Small Persistent (1)",
+          "icon": "completion/Rosaries_large.png",
+          "id": "loose-rosary-bonetown-geo-small-persistent-1",
+          "label": "Loose Rosary: Bone Bottom #11",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "loose-rosaries",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.2277,
+            "y": 0.6921,
+            "zoom": 2.0
+          },
+          "scene": "Bonetown",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Large loose rosary, worth 5 rosaries, lying in Bone Bottom Town (Bonetown). Walk over it to pick it up.",
+          "flag": "Geo Med Persistent",
+          "icon": "completion/Rosaries_large.png",
+          "id": "loose-rosary-bonetown-geo-med-persistent",
+          "label": "Loose Rosary: Bone Bottom #12",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "loose-rosaries",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.229,
+            "y": 0.692,
+            "zoom": 2.0
+          },
+          "scene": "Bonetown",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Loose rosary lying in Bone Bottom Town (Bonetown). Walk over it to pick it up.",
+          "flag": "Geo Small Persistent (3)",
+          "icon": "completion/Rosaries_large.png",
+          "id": "loose-rosary-bonetown-geo-small-persistent-3",
+          "label": "Loose Rosary: Bone Bottom #13",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "loose-rosaries",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.2306,
+            "y": 0.692,
+            "zoom": 2.0
+          },
+          "scene": "Bonetown",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Loose rosary lying in Chapel of the Wanderer (Chapel_Wanderer). Walk over it to pick it up.",
+          "flag": "Geo Small Persistent (3)",
+          "icon": "completion/Rosaries_large.png",
+          "id": "loose-rosary-chapel-wanderer-geo-small-persistent-3",
+          "label": "Loose Rosary: Bone Bottom #14",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "loose-rosaries",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.1146,
+            "y": 0.709,
+            "zoom": 2.0
+          },
+          "scene": "Chapel_Wanderer",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Loose rosary lying in Chapel of the Wanderer (Chapel_Wanderer). Walk over it to pick it up.",
+          "flag": "Geo Small Persistent (2)",
+          "icon": "completion/Rosaries_large.png",
+          "id": "loose-rosary-chapel-wanderer-geo-small-persistent-2",
+          "label": "Loose Rosary: Bone Bottom #15",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "loose-rosaries",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.1166,
+            "y": 0.707,
+            "zoom": 2.0
+          },
+          "scene": "Chapel_Wanderer",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Loose rosary lying in Chapel of the Wanderer (Chapel_Wanderer). Walk over it to pick it up.",
+          "flag": "Geo Small Persistent",
+          "icon": "completion/Rosaries_large.png",
+          "id": "loose-rosary-chapel-wanderer-geo-small-persistent",
+          "label": "Loose Rosary: Bone Bottom #16",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "loose-rosaries",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.1172,
+            "y": 0.707,
+            "zoom": 2.0
+          },
+          "scene": "Chapel_Wanderer",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Loose rosary lying in Mosshome Middle (Mosstown_01). Walk over it to pick it up.",
+          "flag": "Geo Small Persistent (3)",
+          "icon": "completion/Rosaries_large.png",
+          "id": "loose-rosary-mosstown-01-geo-small-persistent-3",
+          "label": "Loose Rosary: Bone Bottom #17",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "loose-rosaries",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.2329,
+            "y": 0.6642,
+            "zoom": 2.0
+          },
+          "scene": "Mosstown_01",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Loose rosary lying in Mosshome Middle (Mosstown_01). Walk over it to pick it up.",
+          "flag": "Geo Small Persistent (2)",
+          "icon": "completion/Rosaries_large.png",
+          "id": "loose-rosary-mosstown-01-geo-small-persistent-2",
+          "label": "Loose Rosary: Bone Bottom #18",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "loose-rosaries",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.2567,
+            "y": 0.6642,
+            "zoom": 2.0
+          },
+          "scene": "Mosstown_01",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Loose rosary lying in Mosshome Middle (Mosstown_01). Walk over it to pick it up.",
+          "flag": "Geo Small Persistent (1)",
+          "icon": "completion/Rosaries_large.png",
+          "id": "loose-rosary-mosstown-01-geo-small-persistent-1",
+          "label": "Loose Rosary: Bone Bottom #19",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "loose-rosaries",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.2569,
+            "y": 0.6642,
+            "zoom": 2.0
+          },
+          "scene": "Mosstown_01",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Loose rosary lying in Mosshome Middle (Mosstown_01). Walk over it to pick it up.",
+          "flag": "Geo Small Persistent",
+          "icon": "completion/Rosaries_large.png",
+          "id": "loose-rosary-mosstown-01-geo-small-persistent",
+          "label": "Loose Rosary: Bone Bottom #20",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "loose-rosaries",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.2572,
+            "y": 0.6642,
+            "zoom": 2.0
+          },
+          "scene": "Mosstown_01",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Loose rosary lying in The Marrow Entrance (Bone_01). Walk over it to pick it up.",
+          "flag": "Geo Small Persistent (4)",
+          "icon": "completion/Rosaries_large.png",
+          "id": "loose-rosary-bone-01-geo-small-persistent-4",
+          "label": "Loose Rosary: The Marrow #1",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "loose-rosaries",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.299,
+            "y": 0.7221,
+            "zoom": 2.0
+          },
+          "scene": "Bone_01",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Loose rosary lying in The Marrow Entrance (Bone_01). Walk over it to pick it up.",
+          "flag": "Geo Small Persistent (3)",
+          "icon": "completion/Rosaries_large.png",
+          "id": "loose-rosary-bone-01-geo-small-persistent-3",
+          "label": "Loose Rosary: The Marrow #2",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "loose-rosaries",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.3,
+            "y": 0.7221,
+            "zoom": 2.0
+          },
+          "scene": "Bone_01",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Loose rosary lying in The Marrow Bell Bench (Bone_01c). Walk over it to pick it up.",
+          "flag": "Geo Small Persistent (2)",
+          "icon": "completion/Rosaries_large.png",
+          "id": "loose-rosary-bone-01c-geo-small-persistent-2",
+          "label": "Loose Rosary: The Marrow #3",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "loose-rosaries",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.3074,
+            "y": 0.7222,
+            "zoom": 2.0
+          },
+          "scene": "Bone_01c",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Loose rosary lying in The Marrow Bell Bench (Bone_01c). Walk over it to pick it up.",
+          "flag": "Geo Small Persistent (1)",
+          "icon": "completion/Rosaries_large.png",
+          "id": "loose-rosary-bone-01c-geo-small-persistent-1",
+          "label": "Loose Rosary: The Marrow #4",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "loose-rosaries",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.3077,
+            "y": 0.7222,
+            "zoom": 2.0
+          },
+          "scene": "Bone_01c",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Large loose rosary, worth 5 rosaries, lying in The Marrow Bell Bench (Bone_01c). Walk over it to pick it up.",
+          "flag": "Geo Med Persistent",
+          "icon": "completion/Rosaries_large.png",
+          "id": "loose-rosary-bone-01c-geo-med-persistent",
+          "label": "Loose Rosary: The Marrow #5",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "loose-rosaries",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.3089,
+            "y": 0.7222,
+            "zoom": 2.0
+          },
+          "scene": "Bone_01c",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Loose rosary lying in The Marrow (Bone_02). Walk over it to pick it up.",
+          "flag": "Geo Small Persistent (1)",
+          "icon": "completion/Rosaries_large.png",
+          "id": "loose-rosary-bone-02-geo-small-persistent-1",
+          "label": "Loose Rosary: The Marrow #6",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "loose-rosaries",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.3695,
+            "y": 0.7129,
+            "zoom": 2.0
+          },
+          "scene": "Bone_02",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Loose rosary lying in The Marrow (Bone_02). Walk over it to pick it up.",
+          "flag": "Geo Small Persistent",
+          "icon": "completion/Rosaries_large.png",
+          "id": "loose-rosary-bone-02-geo-small-persistent",
+          "label": "Loose Rosary: The Marrow #7",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "loose-rosaries",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.3701,
+            "y": 0.7129,
+            "zoom": 2.0
+          },
+          "scene": "Bone_02",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Loose rosary lying in The Marrow Map Shop (Bone_04). Walk over it to pick it up.",
+          "flag": "Geo Small Persistent (2)",
+          "icon": "completion/Rosaries_large.png",
+          "id": "loose-rosary-bone-04-geo-small-persistent-2",
+          "label": "Loose Rosary: The Marrow #8",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "loose-rosaries",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.2664,
+            "y": 0.6853,
+            "zoom": 2.0
+          },
+          "scene": "Bone_04",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Loose rosary lying in The Marrow Map Shop (Bone_04). Walk over it to pick it up.",
+          "flag": "Geo Small Persistent",
+          "icon": "completion/Rosaries_large.png",
+          "id": "loose-rosary-bone-04-geo-small-persistent",
+          "label": "Loose Rosary: The Marrow #9",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "loose-rosaries",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.2666,
+            "y": 0.6854,
+            "zoom": 2.0
+          },
+          "scene": "Bone_04",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Loose rosary lying in The Marrow Map Shop (Bone_04). Walk over it to pick it up.",
+          "flag": "Geo Small Persistent (1)",
+          "icon": "completion/Rosaries_large.png",
+          "id": "loose-rosary-bone-04-geo-small-persistent-1",
+          "label": "Loose Rosary: The Marrow #10",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "loose-rosaries",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.2668,
+            "y": 0.6854,
+            "zoom": 2.0
+          },
+          "scene": "Bone_04",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Loose rosary lying in The Marrow Map Shop (Bone_04). Walk over it to pick it up.",
+          "flag": "Geo Small Persistent (3)",
+          "icon": "completion/Rosaries_large.png",
+          "id": "loose-rosary-bone-04-geo-small-persistent-3",
+          "label": "Loose Rosary: The Marrow #11",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "loose-rosaries",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.2673,
+            "y": 0.6854,
+            "zoom": 2.0
+          },
+          "scene": "Bone_04",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Loose rosary lying in The Marrow Map Shop (Bone_04). Walk over it to pick it up.",
+          "flag": "Geo Small Persistent (4)",
+          "icon": "completion/Rosaries_large.png",
+          "id": "loose-rosary-bone-04-geo-small-persistent-4",
+          "label": "Loose Rosary: The Marrow #12",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "loose-rosaries",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.2675,
+            "y": 0.6854,
+            "zoom": 2.0
+          },
+          "scene": "Bone_04",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Loose rosary lying in The Marrow Map Shop (Bone_04). Walk over it to pick it up.",
+          "flag": "Geo Small Persistent (6)",
+          "icon": "completion/Rosaries_large.png",
+          "id": "loose-rosary-bone-04-geo-small-persistent-6",
+          "label": "Loose Rosary: The Marrow #13",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "loose-rosaries",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.2812,
+            "y": 0.685,
+            "zoom": 2.0
+          },
+          "scene": "Bone_04",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Loose rosary lying in The Marrow Map Shop (Bone_04). Walk over it to pick it up.",
+          "flag": "Geo Small Persistent (5)",
+          "icon": "completion/Rosaries_large.png",
+          "id": "loose-rosary-bone-04-geo-small-persistent-5",
+          "label": "Loose Rosary: The Marrow #14",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "loose-rosaries",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.2814,
+            "y": 0.685,
+            "zoom": 2.0
+          },
+          "scene": "Bone_04",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Loose rosary lying in The Marrow Flea Caravan (Bone_10). Walk over it to pick it up.",
+          "flag": "Geo Small Persistent (1)",
+          "icon": "completion/Rosaries_large.png",
+          "id": "loose-rosary-bone-10-geo-small-persistent-1",
+          "label": "Loose Rosary: The Marrow #15",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "loose-rosaries",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.3708,
+            "y": 0.6912,
+            "zoom": 2.0
+          },
+          "scene": "Bone_10",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Loose rosary lying in The Marrow Flea Caravan (Bone_10). Walk over it to pick it up.",
+          "flag": "Geo Small Persistent",
+          "icon": "completion/Rosaries_large.png",
+          "id": "loose-rosary-bone-10-geo-small-persistent",
+          "label": "Loose Rosary: The Marrow #16",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "loose-rosaries",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.3712,
+            "y": 0.6912,
+            "zoom": 2.0
+          },
+          "scene": "Bone_10",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Loose rosary lying in The Marrow side house (Bone_14). Walk over it to pick it up.",
+          "flag": "Geo Small Persistent (2)",
+          "icon": "completion/Rosaries_large.png",
+          "id": "loose-rosary-bone-14-geo-small-persistent-2",
+          "label": "Loose Rosary: The Marrow #17",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "loose-rosaries",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.383,
+            "y": 0.6782,
+            "zoom": 2.0
+          },
+          "scene": "Bone_14",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Loose rosary lying in The Marrow side house (Bone_14). Walk over it to pick it up.",
+          "flag": "Geo Small Persistent (1)",
+          "icon": "completion/Rosaries_large.png",
+          "id": "loose-rosary-bone-14-geo-small-persistent-1",
+          "label": "Loose Rosary: The Marrow #18",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "loose-rosaries",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.3834,
+            "y": 0.6782,
+            "zoom": 2.0
+          },
+          "scene": "Bone_14",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Loose rosary lying in The Marrow side house (Bone_14). Walk over it to pick it up.",
+          "flag": "Geo Small Persistent",
+          "icon": "completion/Rosaries_large.png",
+          "id": "loose-rosary-bone-14-geo-small-persistent",
+          "label": "Loose Rosary: The Marrow #19",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "loose-rosaries",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.3844,
+            "y": 0.6782,
+            "zoom": 2.0
+          },
+          "scene": "Bone_14",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Loose rosary lying in The Marrow Upper Pogo (Bone_19). Walk over it to pick it up.",
+          "flag": "Geo Small Persistent (2)",
+          "icon": "completion/Rosaries_large.png",
+          "id": "loose-rosary-bone-19-geo-small-persistent-2",
+          "label": "Loose Rosary: The Marrow #20",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "loose-rosaries",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.3758,
+            "y": 0.6552,
+            "zoom": 2.0
+          },
+          "scene": "Bone_19",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Loose rosary lying in The Marrow Upper Pogo (Bone_19). Walk over it to pick it up.",
+          "flag": "Geo Small Persistent",
+          "icon": "completion/Rosaries_large.png",
+          "id": "loose-rosary-bone-19-geo-small-persistent",
+          "label": "Loose Rosary: The Marrow #21",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "loose-rosaries",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.3768,
+            "y": 0.6536,
+            "zoom": 2.0
+          },
+          "scene": "Bone_19",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Loose rosary lying in The Marrow Upper Pogo (Bone_19). Walk over it to pick it up.",
+          "flag": "Geo Small Persistent (1)",
+          "icon": "completion/Rosaries_large.png",
+          "id": "loose-rosary-bone-19-geo-small-persistent-1",
+          "label": "Loose Rosary: The Marrow #22",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "loose-rosaries",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.3772,
+            "y": 0.6536,
+            "zoom": 2.0
+          },
+          "scene": "Bone_19",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Loose rosary lying in Deep Docks Bench Shaft (Dock_01). Walk over it to pick it up.",
+          "flag": "Geo Small Persistent (1)",
+          "icon": "completion/Rosaries_large.png",
+          "id": "loose-rosary-dock-01-geo-small-persistent-1",
+          "label": "Loose Rosary: Deep Docks #1",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "loose-rosaries",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.5006,
+            "y": 0.7149,
+            "zoom": 2.0
+          },
+          "scene": "Dock_01",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Loose rosary lying in Deep Docks Bench Shaft (Dock_01). Walk over it to pick it up.",
+          "flag": "Geo Small Persistent",
+          "icon": "completion/Rosaries_large.png",
+          "id": "loose-rosary-dock-01-geo-small-persistent",
+          "label": "Loose Rosary: Deep Docks #2",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "loose-rosaries",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.5011,
+            "y": 0.7149,
+            "zoom": 2.0
+          },
+          "scene": "Dock_01",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Large loose rosary, worth 5 rosaries, lying in Deep Docks Bench Shaft (Dock_01). Walk over it to pick it up.",
+          "flag": "Geo Med Persistent",
+          "icon": "completion/Rosaries_large.png",
+          "id": "loose-rosary-dock-01-geo-med-persistent",
+          "label": "Loose Rosary: Deep Docks #3",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "loose-rosaries",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.5013,
+            "y": 0.7149,
+            "zoom": 2.0
+          },
+          "scene": "Dock_01",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 3,
+          "description": "Loose rosary lying in Far Fields (Bone_East_10_Room). Walk over it to pick it up. Only there in Act 3.",
+          "flag": "Geo Small Persistent",
+          "icon": "completion/Rosaries_large.png",
+          "id": "loose-rosary-bone-east-10-room-geo-small-persistent",
+          "label": "Loose Rosary: Far Fields #1",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "loose-rosaries",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.7039,
+            "y": 0.685,
+            "zoom": 2.0
+          },
+          "scene": "Bone_East_10_Room",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 3,
+          "description": "Loose rosary lying in Far Fields (Bone_East_10_Room). Walk over it to pick it up. Only there in Act 3.",
+          "flag": "Geo Small Persistent (1)",
+          "icon": "completion/Rosaries_large.png",
+          "id": "loose-rosary-bone-east-10-room-geo-small-persistent-1",
+          "label": "Loose Rosary: Far Fields #2",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "loose-rosaries",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.7049,
+            "y": 0.685,
+            "zoom": 2.0
+          },
+          "scene": "Bone_East_10_Room",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 3,
+          "description": "Loose rosary lying in Far Fields (Bone_East_10_Room). Walk over it to pick it up. Only there in Act 3.",
+          "flag": "Geo Small Persistent (3)",
+          "icon": "completion/Rosaries_large.png",
+          "id": "loose-rosary-bone-east-10-room-geo-small-persistent-3",
+          "label": "Loose Rosary: Far Fields #3",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "loose-rosaries",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.7052,
+            "y": 0.685,
+            "zoom": 2.0
+          },
+          "scene": "Bone_East_10_Room",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Loose rosary lying in Shellwood (Shellgrave). Walk over it to pick it up.",
+          "flag": "Geo Small Persistent",
+          "icon": "completion/Rosaries_large.png",
+          "id": "loose-rosary-shellgrave-geo-small-persistent",
+          "label": "Loose Rosary: Shellwood #1",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "loose-rosaries",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.275,
+            "y": 0.5877,
+            "zoom": 2.0
+          },
+          "scene": "Shellgrave",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Loose rosary lying in Shellwood (Shellgrave). Walk over it to pick it up.",
+          "flag": "Geo Small Persistent (1)",
+          "icon": "completion/Rosaries_large.png",
+          "id": "loose-rosary-shellgrave-geo-small-persistent-1",
+          "label": "Loose Rosary: Shellwood #2",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "loose-rosaries",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.2756,
+            "y": 0.5877,
+            "zoom": 2.0
+          },
+          "scene": "Shellgrave",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Loose rosary lying in Cling Grip Side Room (Shellwood_11). Walk over it to pick it up.",
+          "flag": "Geo Small Persistent",
+          "icon": "completion/Rosaries_large.png",
+          "id": "loose-rosary-shellwood-11-geo-small-persistent",
+          "label": "Loose Rosary: Shellwood #3",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "loose-rosaries",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.2982,
+            "y": 0.5357,
+            "zoom": 2.0
+          },
+          "scene": "Shellwood_11",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Loose rosary lying in Cling Grip Side Room (Shellwood_11). Walk over it to pick it up.",
+          "flag": "Geo Small Persistent (1)",
+          "icon": "completion/Rosaries_large.png",
+          "id": "loose-rosary-shellwood-11-geo-small-persistent-1",
+          "label": "Loose Rosary: Shellwood #4",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "loose-rosaries",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.2985,
+            "y": 0.5357,
+            "zoom": 2.0
+          },
+          "scene": "Shellwood_11",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Loose rosary lying in Greymoor Eastern Tower (Greymoor_04). Walk over it to pick it up.",
+          "flag": "Geo Small Persistent (5)",
+          "icon": "completion/Rosaries_large.png",
+          "id": "loose-rosary-greymoor-04-geo-small-persistent-5",
+          "label": "Loose Rosary: Greymoor #1",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "loose-rosaries",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.5614,
+            "y": 0.5614,
+            "zoom": 2.0
+          },
+          "scene": "Greymoor_04",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Loose rosary lying in Greymoor Eastern Tower (Greymoor_04). Walk over it to pick it up.",
+          "flag": "Geo Small Persistent (2)",
+          "icon": "completion/Rosaries_large.png",
+          "id": "loose-rosary-greymoor-04-geo-small-persistent-2",
+          "label": "Loose Rosary: Greymoor #2",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "loose-rosaries",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.5616,
+            "y": 0.5614,
+            "zoom": 2.0
+          },
+          "scene": "Greymoor_04",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Loose rosary lying in Greymoor Eastern Tower (Greymoor_04). Walk over it to pick it up.",
+          "flag": "Geo Small Persistent (3)",
+          "icon": "completion/Rosaries_large.png",
+          "id": "loose-rosary-greymoor-04-geo-small-persistent-3",
+          "label": "Loose Rosary: Greymoor #3",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "loose-rosaries",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.5618,
+            "y": 0.5614,
+            "zoom": 2.0
+          },
+          "scene": "Greymoor_04",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Loose rosary lying in Greymoor Eastern Tower (Greymoor_04). Walk over it to pick it up.",
+          "flag": "Geo Small Persistent (4)",
+          "icon": "completion/Rosaries_large.png",
+          "id": "loose-rosary-greymoor-04-geo-small-persistent-4",
+          "label": "Loose Rosary: Greymoor #4",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "loose-rosaries",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.5621,
+            "y": 0.5614,
+            "zoom": 2.0
+          },
+          "scene": "Greymoor_04",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Loose rosary lying in Greymoor Eastern Tower (Greymoor_04). Walk over it to pick it up.",
+          "flag": "Geo Small Persistent",
+          "icon": "completion/Rosaries_large.png",
+          "id": "loose-rosary-greymoor-04-geo-small-persistent",
+          "label": "Loose Rosary: Greymoor #5",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "loose-rosaries",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.5686,
+            "y": 0.5575,
+            "zoom": 2.0
+          },
+          "scene": "Greymoor_04",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Loose rosary lying in Greymoor Eastern Tower (Greymoor_04). Walk over it to pick it up.",
+          "flag": "Geo Small Persistent (1)",
+          "icon": "completion/Rosaries_large.png",
+          "id": "loose-rosary-greymoor-04-geo-small-persistent-1",
+          "label": "Loose Rosary: Greymoor #6",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "loose-rosaries",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.5689,
+            "y": 0.5575,
+            "zoom": 2.0
+          },
+          "scene": "Greymoor_04",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Loose rosary lying in Greymoor Upper Towers Path (Greymoor_11). Walk over it to pick it up.",
+          "flag": "Geo Small Persistent",
+          "icon": "completion/Rosaries_large.png",
+          "id": "loose-rosary-greymoor-11-geo-small-persistent",
+          "label": "Loose Rosary: Greymoor #7",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "loose-rosaries",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.5446,
+            "y": 0.5247,
+            "zoom": 2.0
+          },
+          "scene": "Greymoor_11",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Loose rosary lying in Greymoor Upper Towers Path (Greymoor_11). Walk over it to pick it up.",
+          "flag": "Geo Small Persistent (1)",
+          "icon": "completion/Rosaries_large.png",
+          "id": "loose-rosary-greymoor-11-geo-small-persistent-1",
+          "label": "Loose Rosary: Greymoor #8",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "loose-rosaries",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.5449,
+            "y": 0.5247,
+            "zoom": 2.0
+          },
+          "scene": "Greymoor_11",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Loose rosary lying in Greymoor Craw Lake Entrance (Greymoor_15). Walk over it to pick it up.",
+          "flag": "Geo Small Persistent (1)",
+          "icon": "completion/Rosaries_large.png",
+          "id": "loose-rosary-greymoor-15-geo-small-persistent-1",
+          "label": "Loose Rosary: Greymoor #9",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "loose-rosaries",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.7455,
+            "y": 0.5711,
+            "zoom": 2.0
+          },
+          "scene": "Greymoor_15",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Loose rosary lying in Greymoor Craw Lake Entrance (Greymoor_15). Walk over it to pick it up.",
+          "flag": "Geo Small Persistent",
+          "icon": "completion/Rosaries_large.png",
+          "id": "loose-rosary-greymoor-15-geo-small-persistent",
+          "label": "Loose Rosary: Greymoor #10",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "loose-rosaries",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.7462,
+            "y": 0.5711,
+            "zoom": 2.0
+          },
+          "scene": "Greymoor_15",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Loose rosary lying in Greymoor Craw Lake (Greymoor_15b). Walk over it to pick it up.",
+          "flag": "Geo Small Persistent (2)",
+          "icon": "completion/Rosaries_large.png",
+          "id": "loose-rosary-greymoor-15b-geo-small-persistent-2",
+          "label": "Loose Rosary: Greymoor #11",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "loose-rosaries",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.7784,
+            "y": 0.5411,
+            "zoom": 2.0
+          },
+          "scene": "Greymoor_15b",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Loose rosary lying in Greymoor Craw Lake (Greymoor_15b). Walk over it to pick it up.",
+          "flag": "Geo Small Persistent (3)",
+          "icon": "completion/Rosaries_large.png",
+          "id": "loose-rosary-greymoor-15b-geo-small-persistent-3",
+          "label": "Loose Rosary: Greymoor #12",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "loose-rosaries",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.7786,
+            "y": 0.5411,
+            "zoom": 2.0
+          },
+          "scene": "Greymoor_15b",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Loose rosary lying in Greymoor Craw Lake (Greymoor_15b). Walk over it to pick it up.",
+          "flag": "Geo Small Persistent (1)",
+          "icon": "completion/Rosaries_large.png",
+          "id": "loose-rosary-greymoor-15b-geo-small-persistent-1",
+          "label": "Loose Rosary: Greymoor #13",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "loose-rosaries",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.7794,
+            "y": 0.541,
+            "zoom": 2.0
+          },
+          "scene": "Greymoor_15b",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Loose rosary lying in Greymoor Craw Lake (Greymoor_15b). Walk over it to pick it up.",
+          "flag": "Geo Small Persistent",
+          "icon": "completion/Rosaries_large.png",
+          "id": "loose-rosary-greymoor-15b-geo-small-persistent",
+          "label": "Loose Rosary: Greymoor #14",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "loose-rosaries",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.7813,
+            "y": 0.541,
+            "zoom": 2.0
+          },
+          "scene": "Greymoor_15b",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Large loose rosary, worth 5 rosaries, lying in Greymoor Rat Tunnel (Greymoor_16). Walk over it to pick it up.",
+          "flag": "Geo Med Persistent (1)",
+          "icon": "completion/Rosaries_large.png",
+          "id": "loose-rosary-greymoor-16-geo-med-persistent-1",
+          "label": "Loose Rosary: Greymoor #15",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "loose-rosaries",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.5607,
+            "y": 0.6102,
+            "zoom": 2.0
+          },
+          "scene": "Greymoor_16",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Loose rosary lying in Greymoor Rat Tunnel (Greymoor_16). Walk over it to pick it up.",
+          "flag": "Geo Small Persistent (6)",
+          "icon": "completion/Rosaries_large.png",
+          "id": "loose-rosary-greymoor-16-geo-small-persistent-6",
+          "label": "Loose Rosary: Greymoor #16",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "loose-rosaries",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.5611,
+            "y": 0.6103,
+            "zoom": 2.0
+          },
+          "scene": "Greymoor_16",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Loose rosary lying in Greymoor Rat Tunnel (Greymoor_16). Walk over it to pick it up.",
+          "flag": "Geo Small Persistent (5)",
+          "icon": "completion/Rosaries_large.png",
+          "id": "loose-rosary-greymoor-16-geo-small-persistent-5",
+          "label": "Loose Rosary: Greymoor #17",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "loose-rosaries",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.5613,
+            "y": 0.6103,
+            "zoom": 2.0
+          },
+          "scene": "Greymoor_16",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Large loose rosary, worth 5 rosaries, lying in Greymoor Rat Tunnel (Greymoor_16). Walk over it to pick it up.",
+          "flag": "Geo Med Persistent",
+          "icon": "completion/Rosaries_large.png",
+          "id": "loose-rosary-greymoor-16-geo-med-persistent",
+          "label": "Loose Rosary: Greymoor #18",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "loose-rosaries",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.5616,
+            "y": 0.6102,
+            "zoom": 2.0
+          },
+          "scene": "Greymoor_16",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Loose rosary lying in Greymoor Rat Tunnel (Greymoor_16). Walk over it to pick it up.",
+          "flag": "Geo Small Persistent (2)",
+          "icon": "completion/Rosaries_large.png",
+          "id": "loose-rosary-greymoor-16-geo-small-persistent-2",
+          "label": "Loose Rosary: Greymoor #19",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "loose-rosaries",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.5623,
+            "y": 0.6103,
+            "zoom": 2.0
+          },
+          "scene": "Greymoor_16",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Loose rosary lying in Greymoor Rat Tunnel (Greymoor_16). Walk over it to pick it up.",
+          "flag": "Geo Small Persistent (3)",
+          "icon": "completion/Rosaries_large.png",
+          "id": "loose-rosary-greymoor-16-geo-small-persistent-3",
+          "label": "Loose Rosary: Greymoor #20",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "loose-rosaries",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.5625,
+            "y": 0.6103,
+            "zoom": 2.0
+          },
+          "scene": "Greymoor_16",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Loose rosary lying in Greymoor Rat Tunnel (Greymoor_16). Walk over it to pick it up.",
+          "flag": "Geo Small Persistent (4)",
+          "icon": "completion/Rosaries_large.png",
+          "id": "loose-rosary-greymoor-16-geo-small-persistent-4",
+          "label": "Loose Rosary: Greymoor #21",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "loose-rosaries",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.5629,
+            "y": 0.6103,
+            "zoom": 2.0
+          },
+          "scene": "Greymoor_16",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Loose rosary lying in Blasted Steps (Coral_19). Walk over it to pick it up.",
+          "flag": "Geo Small Persistent",
+          "icon": "completion/Rosaries_large.png",
+          "id": "loose-rosary-coral-19-geo-small-persistent",
+          "label": "Loose Rosary: Blasted Steps #1",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "loose-rosaries",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.1793,
+            "y": 0.5507,
+            "zoom": 2.0
+          },
+          "scene": "Coral_19",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Loose rosary lying in Blasted Steps (Coral_19). Walk over it to pick it up.",
+          "flag": "Geo Small Persistent (1)",
+          "icon": "completion/Rosaries_large.png",
+          "id": "loose-rosary-coral-19-geo-small-persistent-1",
+          "label": "Loose Rosary: Blasted Steps #2",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "loose-rosaries",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.1795,
+            "y": 0.5507,
+            "zoom": 2.0
+          },
+          "scene": "Coral_19",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Loose rosary lying in Blasted Steps (Coral_19). Walk over it to pick it up.",
+          "flag": "Geo Small Persistent (2)",
+          "icon": "completion/Rosaries_large.png",
+          "id": "loose-rosary-coral-19-geo-small-persistent-2",
+          "label": "Loose Rosary: Blasted Steps #3",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "loose-rosaries",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.1797,
+            "y": 0.5507,
+            "zoom": 2.0
+          },
+          "scene": "Coral_19",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 2,
+          "description": "Loose rosary lying in Choral Chambers Ventrica Room (Song_01b). Walk over it to pick it up.",
+          "flag": "Geo Small Persistent",
+          "icon": "completion/Rosaries_large.png",
+          "id": "loose-rosary-song-01b-geo-small-persistent",
+          "label": "Loose Rosary: Choral Chambers #1",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "loose-rosaries",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.3575,
+            "y": 0.3469,
+            "zoom": 2.0
+          },
+          "scene": "Song_01b",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 2,
+          "description": "Loose rosary lying in Choral Chambers Ventrica Room (Song_01b). Walk over it to pick it up.",
+          "flag": "Geo Small Persistent (1)",
+          "icon": "completion/Rosaries_large.png",
+          "id": "loose-rosary-song-01b-geo-small-persistent-1",
+          "label": "Loose Rosary: Choral Chambers #2",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "loose-rosaries",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.3577,
+            "y": 0.3469,
+            "zoom": 2.0
+          },
+          "scene": "Song_01b",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 2,
+          "description": "Large loose rosary, worth 5 rosaries, lying in Choral Chambers Ventrica Room (Song_01b). Walk over it to pick it up.",
+          "flag": "Geo Med Persistent",
+          "icon": "completion/Rosaries_large.png",
+          "id": "loose-rosary-song-01b-geo-med-persistent",
+          "label": "Loose Rosary: Choral Chambers #3",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "loose-rosaries",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.3581,
+            "y": 0.3468,
+            "zoom": 2.0
+          },
+          "scene": "Song_01b",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 2,
+          "description": "Loose rosary lying in Choral Chambers Merchant Room (Song_07). Walk over it to pick it up.",
+          "flag": "Geo Small Persistent",
+          "icon": "completion/Rosaries_large.png",
+          "id": "loose-rosary-song-07-geo-small-persistent",
+          "label": "Loose Rosary: Choral Chambers #4",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "loose-rosaries",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.4293,
+            "y": 0.3284,
+            "zoom": 2.0
+          },
+          "scene": "Song_07",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 2,
+          "description": "Large loose rosary, worth 5 rosaries, lying in Choral Chambers Merchant Room (Song_07). Walk over it to pick it up.",
+          "flag": "Geo Med Persistent",
+          "icon": "completion/Rosaries_large.png",
+          "id": "loose-rosary-song-07-geo-med-persistent",
+          "label": "Loose Rosary: Choral Chambers #5",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "loose-rosaries",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.4295,
+            "y": 0.3283,
+            "zoom": 2.0
+          },
+          "scene": "Song_07",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Loose rosary lying in Slab Bellway (Slab_06). Walk over it to pick it up.",
+          "flag": "Geo Small Persistent",
+          "icon": "completion/Rosaries_large.png",
+          "id": "loose-rosary-slab-06-geo-small-persistent",
+          "label": "Loose Rosary: The Slab #1",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "loose-rosaries",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.2763,
+            "y": 0.3235,
+            "zoom": 2.0
+          },
+          "scene": "Slab_06",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 2,
+          "description": "Loose rosary lying in Memory Crystal (Bellway_Peak_02). Walk over it to pick it up.",
+          "flag": "Geo Small Persistent (1)",
+          "icon": "completion/Rosaries_large.png",
+          "id": "loose-rosary-bellway-peak-02-geo-small-persistent-1",
+          "label": "Loose Rosary: Mount Fay #1",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "loose-rosaries",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.0934,
+            "y": 0.3015,
+            "zoom": 2.0
+          },
+          "scene": "Bellway_Peak_02",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 2,
+          "description": "Loose rosary lying in Memory Crystal (Bellway_Peak_02). Walk over it to pick it up.",
+          "flag": "Geo Small Persistent (3)",
+          "icon": "completion/Rosaries_large.png",
+          "id": "loose-rosary-bellway-peak-02-geo-small-persistent-3",
+          "label": "Loose Rosary: Mount Fay #2",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "loose-rosaries",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.0948,
+            "y": 0.307,
+            "zoom": 2.0
+          },
+          "scene": "Bellway_Peak_02",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 2,
+          "description": "Loose rosary lying in Memory Crystal (Bellway_Peak_02). Walk over it to pick it up.",
+          "flag": "Geo Small Persistent (2)",
+          "icon": "completion/Rosaries_large.png",
+          "id": "loose-rosary-bellway-peak-02-geo-small-persistent-2",
+          "label": "Loose Rosary: Mount Fay #3",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "loose-rosaries",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.0953,
+            "y": 0.307,
+            "zoom": 2.0
+          },
+          "scene": "Bellway_Peak_02",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 2,
+          "description": "Loose rosary lying in Mount Fay Entrance (Peak_01). Walk over it to pick it up.",
+          "flag": "Geo Small Persistent (3)",
+          "icon": "completion/Rosaries_large.png",
+          "id": "loose-rosary-peak-01-geo-small-persistent-3",
+          "label": "Loose Rosary: Mount Fay #4",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "loose-rosaries",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.2418,
+            "y": 0.2995,
+            "zoom": 2.0
+          },
+          "scene": "Peak_01",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 2,
+          "description": "Loose rosary lying in Mount Fay Entrance (Peak_01). Walk over it to pick it up.",
+          "flag": "Geo Small Persistent (2)",
+          "icon": "completion/Rosaries_large.png",
+          "id": "loose-rosary-peak-01-geo-small-persistent-2",
+          "label": "Loose Rosary: Mount Fay #5",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "loose-rosaries",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.2424,
+            "y": 0.2995,
+            "zoom": 2.0
+          },
+          "scene": "Peak_01",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 2,
+          "description": "Loose rosary lying in Mount Fay Entrance (Peak_01). Walk over it to pick it up.",
+          "flag": "Geo Small Persistent (1)",
+          "icon": "completion/Rosaries_large.png",
+          "id": "loose-rosary-peak-01-geo-small-persistent-1",
+          "label": "Loose Rosary: Mount Fay #6",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "loose-rosaries",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.2426,
+            "y": 0.2995,
+            "zoom": 2.0
+          },
+          "scene": "Peak_01",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 2,
+          "description": "Loose rosary lying in Mount Fay Entrance (Peak_01). Walk over it to pick it up.",
+          "flag": "Geo Small Persistent",
+          "icon": "completion/Rosaries_large.png",
+          "id": "loose-rosary-peak-01-geo-small-persistent",
+          "label": "Loose Rosary: Mount Fay #7",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "loose-rosaries",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.2433,
+            "y": 0.2995,
+            "zoom": 2.0
+          },
+          "scene": "Peak_01",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 2,
+          "description": "Loose rosary lying in Underworks (Under_16). Walk over it to pick it up.",
+          "flag": "Geo Small Persistent (2)",
+          "icon": "completion/Rosaries_large.png",
+          "id": "loose-rosary-under-16-geo-small-persistent-2",
+          "label": "Loose Rosary: Underworks #1",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "loose-rosaries",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.3599,
+            "y": 0.4443,
+            "zoom": 2.0
+          },
+          "scene": "Under_16",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 2,
+          "description": "Loose rosary lying in Underworks (Under_16). Walk over it to pick it up.",
+          "flag": "Geo Small Persistent",
+          "icon": "completion/Rosaries_large.png",
+          "id": "loose-rosary-under-16-geo-small-persistent",
+          "label": "Loose Rosary: Underworks #2",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "loose-rosaries",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.3604,
+            "y": 0.4443,
+            "zoom": 2.0
+          },
+          "scene": "Under_16",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 2,
+          "description": "Loose rosary lying in High Halls Rosary Bank (Hang_06_bank). Walk over it to pick it up.",
+          "flag": "Geo Small Persistent (5)",
+          "icon": "completion/Rosaries_large.png",
+          "id": "loose-rosary-hang-06-bank-geo-small-persistent-5",
+          "label": "Loose Rosary: High Halls #1",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "loose-rosaries",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.4437,
+            "y": 0.2427,
+            "zoom": 2.0
+          },
+          "scene": "Hang_06_bank",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 2,
+          "description": "Loose rosary lying in High Halls Rosary Bank (Hang_06_bank). Walk over it to pick it up.",
+          "flag": "Geo Small Persistent (3)",
+          "icon": "completion/Rosaries_large.png",
+          "id": "loose-rosary-hang-06-bank-geo-small-persistent-3",
+          "label": "Loose Rosary: High Halls #2",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "loose-rosaries",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.4452,
+            "y": 0.2429,
+            "zoom": 2.0
+          },
+          "scene": "Hang_06_bank",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 2,
+          "description": "Loose rosary lying in High Halls Rosary Bank (Hang_06_bank). Walk over it to pick it up.",
+          "flag": "Geo Small Persistent (4)",
+          "icon": "completion/Rosaries_large.png",
+          "id": "loose-rosary-hang-06-bank-geo-small-persistent-4",
+          "label": "Loose Rosary: High Halls #3",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "loose-rosaries",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.4455,
+            "y": 0.2429,
+            "zoom": 2.0
+          },
+          "scene": "Hang_06_bank",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 2,
+          "description": "Loose rosary lying in High Halls Rosary Bank (Hang_06_bank). Walk over it to pick it up.",
+          "flag": "Geo Small Persistent (11)",
+          "icon": "completion/Rosaries_large.png",
+          "id": "loose-rosary-hang-06-bank-geo-small-persistent-11",
+          "label": "Loose Rosary: High Halls #4",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "loose-rosaries",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.4546,
+            "y": 0.2457,
+            "zoom": 2.0
+          },
+          "scene": "Hang_06_bank",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 2,
+          "description": "Loose rosary lying in High Halls Rosary Bank (Hang_06_bank). Walk over it to pick it up.",
+          "flag": "Geo Small Persistent (10)",
+          "icon": "completion/Rosaries_large.png",
+          "id": "loose-rosary-hang-06-bank-geo-small-persistent-10",
+          "label": "Loose Rosary: High Halls #5",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "loose-rosaries",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.4549,
+            "y": 0.2457,
+            "zoom": 2.0
+          },
+          "scene": "Hang_06_bank",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 2,
+          "description": "Loose rosary lying in High Halls Rosary Bank (Hang_06_bank). Walk over it to pick it up. Not there while the rosary thieves are in the bank.",
+          "flag": "Geo Small Persistent (6)",
+          "icon": "completion/Rosaries_large.png",
+          "id": "loose-rosary-hang-06-bank-geo-small-persistent-6",
+          "label": "Loose Rosary: High Halls #6",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "loose-rosaries",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.4559,
+            "y": 0.2381,
+            "zoom": 2.0
+          },
+          "scene": "Hang_06_bank",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 2,
+          "description": "Loose rosary lying in High Halls Rosary Bank (Hang_06_bank). Walk over it to pick it up. Not there while the rosary thieves are in the bank.",
+          "flag": "Geo Small Persistent (7)",
+          "icon": "completion/Rosaries_large.png",
+          "id": "loose-rosary-hang-06-bank-geo-small-persistent-7",
+          "label": "Loose Rosary: High Halls #7",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "loose-rosaries",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.4561,
+            "y": 0.2381,
+            "zoom": 2.0
+          },
+          "scene": "Hang_06_bank",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 2,
+          "description": "Loose rosary lying in High Halls Rosary Bank (Hang_06_bank). Walk over it to pick it up.",
+          "flag": "Geo Small Persistent (1)",
+          "icon": "completion/Rosaries_large.png",
+          "id": "loose-rosary-hang-06-bank-geo-small-persistent-1",
+          "label": "Loose Rosary: High Halls #8",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "loose-rosaries",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.4578,
+            "y": 0.2425,
+            "zoom": 2.0
+          },
+          "scene": "Hang_06_bank",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 2,
+          "description": "Loose rosary lying in High Halls Rosary Bank (Hang_06_bank). Walk over it to pick it up. Not there while the rosary thieves are in the bank.",
+          "flag": "Geo Small Persistent",
+          "icon": "completion/Rosaries_large.png",
+          "id": "loose-rosary-hang-06-bank-geo-small-persistent",
+          "label": "Loose Rosary: High Halls #9",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "loose-rosaries",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.4578,
+            "y": 0.2381,
+            "zoom": 2.0
+          },
+          "scene": "Hang_06_bank",
+          "showOnMap": true,
+          "type": "sceneBool"
+        }
+      ],
+      "label": "Loose Rosaries"
+    },
+    {
       "description": "Fossils, barrels and strings that drop shell shards. Hit them until they stop dropping shards.",
       "items": [
         {
