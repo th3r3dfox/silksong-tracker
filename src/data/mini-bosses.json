@@ -38,6 +38,7 @@
             "y": 0.223,
             "zoom": 2.0
           },
+          "missable": true,
           "scene": "Arborium_02",
           "showOnMap": true,
           "type": "sceneBool"
