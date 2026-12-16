@@ -2429,7 +2429,7 @@
         },
         {
           "act": 1,
-          "description": "Wave arena in Hunter's March Treasure Vault (Ant_21). The exit closes until every wave is cleared.",
+          "description": "Wave arena in Hunter's March Treasure Vault (Ant_21). The exit closes until every wave is cleared. The reward is Curveclaw.",
           "flag": "Battle Scene Extra",
           "icon": "scenes/huntersmarch/Ant_21.png",
           "id": "arena-ant-21-battle-scene-extra",
