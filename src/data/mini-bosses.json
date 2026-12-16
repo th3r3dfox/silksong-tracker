@@ -82,6 +82,7 @@
             "y": 0.587,
             "zoom": 2.0
           },
+          "missable": true,
           "scene": "Shellgrave",
           "showOnMap": true,
           "type": "sceneBool"
