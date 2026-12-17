@@ -4,8 +4,7 @@ import {
   assertNotNull,
   includes,
 } from "complete-common";
-import { showOnlyMissing } from "./components/show-only-missing.ts";
-import { getHTMLElements, tocList } from "./elements.ts";
+import { tocList } from "./elements.ts";
 import { updateTabCredits } from "./tabs/credits.ts";
 import { updateTabMap } from "./tabs/map.ts";
 import { updateTabProgress } from "./tabs/progress.ts";
@@ -65,54 +64,5 @@ export function renderActiveTab(): void {
     result.catch((error: unknown) => {
       console.error(`Error updating ${activeTab} tab:`, error);
     });
-  }
-
-  // Apply missing filter when viewing the 'allprogress' tab.
-  if (activeTab === "allprogress") {
-    applyMissingFilter();
-  }
-}
-
-function applyMissingFilter() {
-  const showMissingOnly = showOnlyMissing.checked;
-
-  const mainSectionBlocks = getHTMLElements(document, ".main-section-block");
-  for (const section of mainSectionBlocks) {
-    assertIs(
-      section,
-      HTMLDivElement,
-      'An element with the "main-section-block" class was not a div element.',
-    );
-
-    // Virtualized blocks have no cards in the DOM; the renderer already applied the filter.
-    if (section.dataset["unmounted"] !== undefined) {
-      continue;
-    }
-
-    let hasVisible = false;
-
-    const bosses = getHTMLElements(section, ".boss");
-    for (const div of bosses) {
-      assertIs(
-        div,
-        HTMLDivElement,
-        'An element with the "boss" class was not a div element.',
-      );
-
-      if (showMissingOnly) {
-        if (div.classList.contains("done")) {
-          div.style.display = "none";
-        } else {
-          div.style.display = "";
-          hasVisible = true;
-        }
-      } else {
-        div.style.display = "";
-        hasVisible = true;
-      }
-    }
-
-    // Hide the section if it has no visible elements.
-    section.style.display = hasVisible ? "" : "none";
   }
 }
