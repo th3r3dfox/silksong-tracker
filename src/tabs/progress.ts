@@ -28,6 +28,10 @@ import {
   infoOverlay,
   tocList,
 } from "../elements.ts";
+import {
+  notifyProgressChanged,
+  onProgressChanged,
+} from "../progress-events.ts";
 import type { Category } from "../types/Category.ts";
 import type { Item } from "../types/Item.ts";
 
@@ -401,7 +405,7 @@ function onManualToggle(item: Item) {
     renderSection();
   }
 
-  renderWorldMapPins();
+  notifyProgressChanged();
 }
 
 let progressListenerRegistered = false;
@@ -413,10 +417,6 @@ function initProgressListeners() {
     return;
   }
   progressListenerRegistered = true;
-
-  globalThis.addEventListener("save-data-changed", () => {
-    updateTabProgress();
-  });
 
   // One delegated listener per event type, instead of several per card.
   allProgressGrid.addEventListener("click", handleGridClick);
@@ -452,12 +452,7 @@ function initWorldMapListeners() {
   }
   mapListenerRegistered = true;
 
-  globalThis.addEventListener("save-data-changed", () => {
-    renderWorldMapPins();
-  });
-  globalThis.addEventListener("manual-progress-changed", () => {
-    renderWorldMapPins();
-  });
+  onProgressChanged(renderWorldMapPins);
 }
 
 /** Whether there is any progress to show, either from a loaded save or from manual tracking. */

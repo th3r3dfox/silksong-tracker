@@ -2,6 +2,7 @@ import { assertObject } from "complete-common";
 import { analyzeSave } from "./analysis/analyze-save.ts";
 import { renderSaveHeader } from "./components/save-header.ts";
 import { uploadOverlay } from "./elements.ts";
+import { notifyProgressChanged } from "./progress-events.ts";
 import { renderActiveTab } from "./render-tab.ts";
 import { decodeSilksongSave } from "./save-decoder.ts";
 import { parseSilksongSave } from "./save-parser.ts";
@@ -42,7 +43,7 @@ export async function handleSaveFile(file: File | undefined): Promise<void> {
     renderSaveHeader(analysis);
 
     renderActiveTab();
-    globalThis.dispatchEvent(new Event("save-data-changed"));
+    notifyProgressChanged();
 
     if (scrollContainer) {
       requestAnimationFrame(() => {
@@ -72,13 +73,8 @@ export function clearAllData(): void {
     fileInput.value = "";
   }
 
-  globalThis.dispatchEvent(new Event("save-data-changed"));
-
-  try {
-    renderActiveTab();
-  } catch (error) {
-    console.warn("Reset render executed on current tab", error);
-  }
+  renderActiveTab();
+  notifyProgressChanged();
 
   showToast("Data cleared.");
 }

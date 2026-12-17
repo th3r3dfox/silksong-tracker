@@ -5,6 +5,7 @@ import {
   setManualMark,
 } from "../analysis/analyze-save.ts";
 import { getHTMLInputElement } from "../elements.ts";
+import { notifyProgressChanged } from "../progress-events.ts";
 import { renderActiveTab } from "../render-tab.ts";
 import { getSaveAnalysis } from "../save-store.ts";
 import { showToast } from "../utils.ts";
@@ -105,7 +106,7 @@ function onChange() {
 
 function onProgressChanged() {
   renderActiveTab();
-  globalThis.dispatchEvent(new Event("manual-progress-changed"));
+  notifyProgressChanged();
 }
 
 function loadMarkedItems(): readonly string[] {
