@@ -4,39 +4,17 @@
 import { ReadonlySet } from "complete-common";
 import fs from "node:fs";
 import path from "node:path";
+import { DATA_FILES } from "../src/analysis/items.ts";
 import {
   formatPercent,
   getCategoryCompletion,
   getItemCompletionPercent,
 } from "../src/completion.ts";
 import { BASE_PATH } from "../src/constants.ts";
+import type { Category } from "../src/types/Category.ts";
+import type { Item } from "../src/types/Item.ts";
 
-interface Item {
-  act?: number;
-  description?: string;
-  icon?: string;
-  label: string;
-  link?: string;
-  missable?: boolean;
-  scene?: string;
-  completionPercent?: number;
-  group?: string;
-  mode?: string;
-  type: string;
-  upgradeOf?: string;
-}
-
-interface Category {
-  label: string;
-  description?: string;
-  items: readonly Item[];
-  completionPercent?: number;
-  completionItemsNeeded?: number;
-}
-
-interface DataFile {
-  categories: readonly Category[];
-}
+type DataFileName = keyof typeof DATA_FILES;
 
 interface Guide {
   slug: string;
@@ -67,7 +45,6 @@ const MODE_TAGS: ReadonlyMap<string, string> = new Map([
 ]);
 
 const ROOT_DIR = path.resolve(import.meta.dirname, "..");
-const DATA_DIR = path.join(ROOT_DIR, "src", "data");
 const DIST_DIR = path.join(ROOT_DIR, "dist");
 
 const ACT_NAMES: ReadonlyMap<number, string> = new Map([
@@ -75,11 +52,6 @@ const ACT_NAMES: ReadonlyMap<number, string> = new Map([
   [2, "Act II"],
   [3, "Act III"],
 ]);
-
-function readData(name: string): DataFile {
-  const filePath = path.join(DATA_DIR, `${name}.json`);
-  return JSON.parse(fs.readFileSync(filePath, "utf8")) as DataFile;
-}
 
 function escapeHTML(text: string): string {
   return text
@@ -116,12 +88,17 @@ function registerCompletion(category: Category): number | undefined {
   return getCategoryCompletion(category, category.items, () => false).total;
 }
 
+function getScene(item: Item): string | undefined {
+  return "scene" in item ? item.scene : undefined;
+}
+
 function getSceneAreas(): ReadonlyMap<string, string> {
   const areas = new Map<string, string>();
-  for (const category of readData("scenes").categories) {
+  for (const category of DATA_FILES.scenes) {
     for (const item of category.items) {
-      if (item.scene !== undefined) {
-        areas.set(item.scene, category.label);
+      const scene = getScene(item);
+      if (scene !== undefined) {
+        areas.set(scene, category.label);
       }
     }
   }
@@ -129,18 +106,18 @@ function getSceneAreas(): ReadonlyMap<string, string> {
 }
 
 function singleCategoryGuides(
-  fileName: string,
+  fileName: DataFileName,
   section: string,
 ): readonly Guide[] {
-  return readData(fileName)
-    .categories.filter((category) => !EXCLUDED_CATEGORIES.has(category.label))
+  return DATA_FILES[fileName]
+    .filter((category) => !EXCLUDED_CATEGORIES.has(category.label))
     .map((category) => {
       const label = LABEL_OVERRIDES.get(category.label) ?? category.label;
       return {
         slug: slugify(label),
         label,
         section,
-        description: category.description ?? "",
+        description: category.description,
         completionTotal: registerCompletion(category),
         groups: [{ label: "", items: category.items }],
       };
@@ -149,7 +126,7 @@ function singleCategoryGuides(
 }
 
 function mergedGuide(
-  fileName: string,
+  fileName: DataFileName,
   label: string,
   section: string,
   description: string,
@@ -159,7 +136,7 @@ function mergedGuide(
     label,
     section,
     description,
-    groups: readData(fileName).categories.map((category) => ({
+    groups: DATA_FILES[fileName].map((category) => ({
       label: category.label,
       items: category.items,
     })),
@@ -289,7 +266,8 @@ function renderFooter(): string {
 }
 
 function renderItem(item: Item, areas: ReadonlyMap<string, string>): string {
-  const area = item.scene === undefined ? undefined : areas.get(item.scene);
+  const scene = getScene(item);
+  const area = scene === undefined ? undefined : areas.get(scene);
   const group = item.group?.trim() === "" ? undefined : item.group;
   const tags = [
     {
@@ -297,7 +275,7 @@ function renderItem(item: Item, areas: ReadonlyMap<string, string>): string {
       className: "tag-gold",
     },
     {
-      text: item.act === undefined ? undefined : ACT_NAMES.get(item.act),
+      text: ACT_NAMES.get(item.act),
       className: "",
     },
     { text: area, className: "" },
@@ -322,16 +300,11 @@ function renderItem(item: Item, areas: ReadonlyMap<string, string>): string {
     )
     .join("");
 
-  const icon =
-    item.icon === undefined
-      ? ""
-      : `<img src="${BASE_PATH}/assets/${escapeHTML(item.icon)}" width="48" height="48" alt="" loading="lazy" />`;
+  const icon = `<img src="${BASE_PATH}/assets/${escapeHTML(item.icon)}" width="48" height="48" alt="" loading="lazy" />`;
 
-  const wikiLink =
-    item.link === undefined
-    || !item.link.startsWith("https://hollowknight.wiki")
-      ? ""
-      : ` <a class="wiki-link" href="${escapeHTML(item.link)}" rel="noopener">Wiki</a>`;
+  const wikiLink = item.link.startsWith("https://hollowknight.wiki")
+    ? ` <a class="wiki-link" href="${escapeHTML(item.link)}" rel="noopener">Wiki</a>`
+    : "";
 
   return `<li class="guide-item">
             ${icon}

@@ -9,25 +9,28 @@ import wishesJSON from "../data/wishes.json" with { type: "json" };
 import type { Category } from "../types/Category.ts";
 import type { Item } from "../types/Item.ts";
 
+/** The categories of each data file, by file name. */
+export const DATA_FILES = {
+  main: mainJSON.categories as Category[],
+  essentials: essentialsJSON.categories as Category[],
+  bosses: bossesJSON.categories as Category[],
+  "mini-bosses": miniBossesJSON.categories as Category[],
+  completion: completionJSON.categories as Category[],
+  wishes: wishesJSON.categories as Category[],
+  journal: journalJSON.categories as Category[],
+  scenes: scenesJSON.categories as Category[],
+} as const;
+
 /** Every data file, in the order the Progress tab shows them. */
 export const CATEGORY_GROUPS = [
-  { title: "Main Progress", categories: mainJSON.categories as Category[] },
-  {
-    title: "Essential Items",
-    categories: essentialsJSON.categories as Category[],
-  },
-  { title: "Bosses", categories: bossesJSON.categories as Category[] },
-  {
-    title: "Mini-Bosses",
-    categories: miniBossesJSON.categories as Category[],
-  },
-  {
-    title: "Completion",
-    categories: completionJSON.categories as Category[],
-  },
-  { title: "Wishes", categories: wishesJSON.categories as Category[] },
-  { title: "Journal", categories: journalJSON.categories as Category[] },
-  { title: "Rooms", categories: scenesJSON.categories as Category[] },
+  { title: "Main Progress", categories: DATA_FILES.main },
+  { title: "Essential Items", categories: DATA_FILES.essentials },
+  { title: "Bosses", categories: DATA_FILES.bosses },
+  { title: "Mini-Bosses", categories: DATA_FILES["mini-bosses"] },
+  { title: "Completion", categories: DATA_FILES.completion },
+  { title: "Wishes", categories: DATA_FILES.wishes },
+  { title: "Journal", categories: DATA_FILES.journal },
+  { title: "Rooms", categories: DATA_FILES.scenes },
 ] as const;
 
 export function collectAllItems(): readonly Item[] {
