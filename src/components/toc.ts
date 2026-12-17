@@ -204,7 +204,6 @@ export function initScrollSpy(): void {
 
   // Attach click listeners
   for (const link of tocLinks) {
-    link.removeEventListener("click", handleTocClick); // Prevent duplicate
     link.addEventListener("click", handleTocClick);
   }
 

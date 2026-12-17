@@ -336,7 +336,6 @@ function renderGenericGrid(
     actLabel.textContent = `ACT ${romanActs[item.act]}`;
     div.append(actLabel);
 
-    div.id = `${containerElement.id}-${item.id}`;
     div.dataset["flag"] = flag;
     if (typeof item.group === "string" && item.group.trim() !== "") {
       div.dataset["group"] = item.group;

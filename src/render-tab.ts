@@ -4,7 +4,6 @@ import {
   assertNotNull,
   includes,
 } from "complete-common";
-import { tocList } from "./elements.ts";
 import { updateTabCredits } from "./tabs/credits.ts";
 import { updateTabMap } from "./tabs/map.ts";
 import { updateTabProgress } from "./tabs/progress.ts";
@@ -42,22 +41,15 @@ export function renderActiveTab(): void {
     throw new TypeError(`The active tab was not valid: ${activeTab}`);
   }
 
-  // Show the TOC only when the 'allprogress' tab is active.
-  tocList.style.display = activeTab === "allprogress" ? "" : "none";
-
-  // Call the update function for the selected tab.
-  const func = TAB_TO_UPDATE_FUNCTION[activeTab];
-
+  // The map is measured when it is fitted, so wait until the newly shown tab has been laid out.
   if (activeTab === "map") {
     requestAnimationFrame(() => {
-      requestAnimationFrame(() => {
-        updateTabMap();
-      });
+      requestAnimationFrame(updateTabMap);
     });
     return;
   }
 
-  const result = func();
+  const result = TAB_TO_UPDATE_FUNCTION[activeTab]();
 
   // Handle promise if the function returns one.
   if (result instanceof Promise) {

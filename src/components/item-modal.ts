@@ -8,14 +8,7 @@ import { getActiveAnalysis } from "./manual-mode.ts";
 import { attachPanZoom } from "./pan-zoom.ts";
 
 export function showItemModal(item: Item): void {
-  let mapSrc: string | undefined;
-  if (item.map === undefined || item.map === "") {
-    mapSrc = undefined;
-  } else if (item.map.startsWith("http")) {
-    mapSrc = item.map;
-  } else {
-    mapSrc = `${BASE_PATH}/${item.map}`;
-  }
+  const mapSrc = resolveMapImageSrc(item.map ?? "");
 
   const pinIconSrc = resolveIconSrc(item.icon);
 
@@ -68,7 +61,7 @@ export function showItemModal(item: Item): void {
     }
 
 ${(() => {
-  if (item.mapViewer === undefined && (mapSrc === undefined || mapSrc === "")) {
+  if (item.mapViewer === undefined && mapSrc === "") {
     return "";
   }
 
@@ -109,7 +102,7 @@ ${(() => {
         <span class="map-loading-text">Loading map...</span>
       </div>
       <iframe
-        src="${escapeHTML(mapSrc ?? "")}"
+        src="${escapeHTML(mapSrc)}"
         class="info-map-embed"
         loading="lazy"
         referrerpolicy="no-referrer-when-downgrade"

@@ -64,17 +64,10 @@ export function getSaveDataValue(
       const { flag } = item;
       const normalizedFlag = normalizeString(flag);
 
-      function findIn(object: ObjectWithSavedData) {
-        const matchingElement = object.savedData.find(
+      const findIn = (object: ObjectWithSavedData) =>
+        object.savedData.find(
           (element) => normalizeString(element.Name) === normalizedFlag,
         );
-
-        if (matchingElement === undefined) {
-          return undefined;
-        }
-
-        return matchingElement;
-      }
 
       const { Tools, ToolEquips } = playerData;
       const entry = findIn(Tools) ?? findIn(ToolEquips);
@@ -205,7 +198,7 @@ export function getSaveDataValue(
       const { list } = playerData.EnemyJournalKillData;
       const entry = list.find((element) => element.Name === item.flag);
       if (entry === undefined) {
-        return 0; // invece di false
+        return 0;
       }
 
       const { Record } = entry;
