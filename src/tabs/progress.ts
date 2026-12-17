@@ -1,4 +1,11 @@
 import { assertArray } from "complete-common";
+import { getItemStatus, getUnlocked } from "../analysis/get-result.ts";
+import { getSaveDataValue, getSecretAreas } from "../analysis/get-value.ts";
+import {
+  CATEGORY_GROUPS,
+  collectAllItems,
+  getManualKey,
+} from "../analysis/items.ts";
 import {
   formatPercent,
   getCategoryCompletion,
@@ -13,15 +20,6 @@ import {
 import { showOnlyMissing } from "../components/show-only-missing.ts";
 import { showSpoilers } from "../components/show-spoilers.ts";
 import { BASE_PATH } from "../constants.ts";
-import bossesJSON from "../data/bosses.json" with { type: "json" };
-import completionJSON from "../data/completion.json" with { type: "json" };
-import essentialsJSON from "../data/essentials.json" with { type: "json" };
-import journalJSON from "../data/journal.json" with { type: "json" };
-import mainJSON from "../data/main.json" with { type: "json" };
-import miniBossesJSON from "../data/mini-bosses.json" with { type: "json" };
-import scenesJSON from "../data/scenes.json" with { type: "json" };
-import wishesJSON from "../data/wishes.json" with { type: "json" };
-
 import {
   allProgressGrid,
   getHTMLElement,
@@ -34,9 +32,7 @@ import {
   getSaveData,
   getSaveDataFlags,
   getSaveDataMode,
-  getSaveDataValue,
-  getSecretAreas,
-} from "../save-data.ts";
+} from "../save-store.ts";
 import type { Category } from "../types/Category.ts";
 import type { Item } from "../types/Item.ts";
 
@@ -185,30 +181,7 @@ export function updateTabProgress(): void {
     },
   );
 
-  const allCategories: Array<{
-    title: string;
-    categories: Category[];
-  }> = [
-    { title: "Main Progress", categories: mainJSON.categories as Category[] },
-    {
-      title: "Essential Items",
-      categories: essentialsJSON.categories as Category[],
-    },
-    { title: "Bosses", categories: bossesJSON.categories as Category[] },
-    {
-      title: "Mini-Bosses",
-      categories: miniBossesJSON.categories as Category[],
-    },
-    {
-      title: "Completion",
-      categories: completionJSON.categories as Category[],
-    },
-    { title: "Wishes", categories: wishesJSON.categories as Category[] },
-    { title: "Journal", categories: journalJSON.categories as Category[] },
-    { title: "Rooms", categories: scenesJSON.categories as Category[] },
-  ];
-
-  for (const { title, categories } of allCategories) {
+  for (const { title, categories } of CATEGORY_GROUPS) {
     assertArray(
       categories,
       "The contents of one of the JSON files was not an array.",
@@ -492,11 +465,6 @@ function initWorldMapListeners() {
   });
 }
 
-/** Item IDs are not unique across the data files, so the type and label are included. */
-function getManualKey(item: Item): string {
-  return `${item.type}:${item.id}:${item.label}`;
-}
-
 /** Whether there is any progress to show, either from a loaded save or from manual tracking. */
 function isTracking(): boolean {
   return isManualMode() || getSaveData() !== undefined;
@@ -512,9 +480,12 @@ function isItemUnlocked(item: Item): boolean {
     return false;
   }
 
+  const saveDataFlags = getSaveDataFlags();
   return getUnlocked(
     item,
-    getSaveDataValue(saveData, getSaveDataFlags(), item),
+    getSaveDataValue(saveData, saveDataFlags, item),
+    saveData,
+    saveDataFlags,
   );
 }
 
@@ -528,82 +499,16 @@ export function getUnlockedItemKeysFromSave(): readonly string[] {
   const saveDataFlags = getSaveDataFlags();
   const itemKeys = collectAllItems()
     .filter((item) =>
-      getUnlocked(item, getSaveDataValue(saveData, saveDataFlags, item)),
+      getUnlocked(
+        item,
+        getSaveDataValue(saveData, saveDataFlags, item),
+        saveData,
+        saveDataFlags,
+      ),
     )
     .map((item) => getManualKey(item));
 
   return [...new Set(itemKeys)];
-}
-
-function getUnlocked(item: Item, value: unknown): boolean {
-  if (item.type === "quest") {
-    return value === "completed" || value === true;
-  }
-
-  if (item.type === "level") {
-    const numberValue = typeof value === "number" ? value : 0;
-    return numberValue >= item.required;
-  }
-
-  if (item.type === "collectable") {
-    const numberValue = typeof value === "number" ? value : 0;
-    return numberValue > 0;
-  }
-
-  if (item.type === "quill" && typeof value === "number") {
-    return item.id === `QuillState_${value}` && [1, 2, 3].includes(value);
-  }
-
-  if (item.type === "journal") {
-    // Fix: count as complete if numeric progress >= required OR if value is boolean true
-    const numberValue = typeof value === "number" ? value : 0;
-    const { required } = item;
-    return numberValue >= required || value === true;
-  }
-
-  if (item.type === "anyOf") {
-    const anyOfResults: unknown[] = Array.isArray(value) ? value : [];
-    return item.anyOf.some((check, index) => {
-      const someValue = anyOfResults[index];
-
-      const evaluateCheck = (): boolean => {
-        switch (check.type) {
-          case "flag":
-          case "sceneBool":
-          case "sceneVisited": {
-            return someValue === true;
-          }
-
-          case "flagInt": {
-            return typeof someValue === "number" ? someValue >= 1 : false;
-          }
-
-          case "level": {
-            const current = typeof someValue === "number" ? someValue : 0;
-            return current >= check.required;
-          }
-        }
-      };
-
-      return evaluateCheck();
-    });
-  }
-
-  if (item.type === "key") {
-    return value === true;
-  }
-
-  if (item.type === "sceneVisited") {
-    const visitedScenes = getSaveData()?.playerData.scenesVisited ?? [];
-
-    return (
-      Array.isArray(visitedScenes)
-      && visitedScenes.includes(item.scene)
-      && getSecretAreas(item).every((secret) => secret.found)
-    );
-  }
-
-  return value === true || value === "collected" || value === "deposited";
 }
 
 function buildDynamicTOC() {
@@ -751,7 +656,7 @@ function showGenericModal(item: Item) {
         : ""
     }
     ${(() => {
-      const secrets = getSecretAreas(item);
+      const secrets = getSecretAreas(item, getSaveDataFlags());
       if (secrets.length === 0) {
         return "";
       }
@@ -953,8 +858,8 @@ ${(() => {
   }
 }
 
-/** Computes whether an item is done or in progress, from the save data or the manual marks. */
-function getItemStatus(
+/** Computes whether a card is done or in progress, from the save data or the manual marks. */
+function getCardStatus(
   item: Item,
   saveData: ReturnType<typeof getSaveData>,
   saveDataFlags: ReturnType<typeof getSaveDataFlags>,
@@ -962,112 +867,15 @@ function getItemStatus(
 ) {
   const value = getSaveDataValue(saveData, saveDataFlags, item);
 
-  let isDone: boolean;
-  let isAccepted = false;
-
-  switch (item.type) {
-    case "level": {
-      const current = Number.isFinite(Number(value)) ? Number(value) : 0;
-      isDone = current >= item.required;
-      break;
-    }
-
-    case "collectable": {
-      const current = Number.isFinite(Number(value)) ? Number(value) : 0;
-      isDone = current > 0;
-      break;
-    }
-
-    case "quill": {
-      isDone =
-        typeof value === "number"
-        && item.id === `QuillState_${value}`
-        && [1, 2, 3].includes(value);
-      break;
-    }
-
-    case "quest": {
-      isDone = value === "completed" || value === true;
-      isAccepted = value === "accepted";
-      break;
-    }
-
-    case "relic":
-    case "materium":
-    case "device": {
-      isDone = value === "deposited";
-      isAccepted = value === "collected";
-      break;
-    }
-
-    case "journal": {
-      const current = Number.isFinite(Number(value)) ? Number(value) : 0;
-      const { required } = item;
-      isDone = current >= required;
-      isAccepted = current > 0 && current < required;
-      break;
-    }
-
-    case "anyOf": {
-      const anyOfResults: unknown[] = Array.isArray(value) ? value : [];
-      isDone = item.anyOf.some((check, index) => {
-        const someValue = anyOfResults[index];
-
-        const evaluateCheck = (): boolean => {
-          switch (check.type) {
-            case "flag":
-            case "sceneBool":
-            case "sceneVisited": {
-              return someValue === true;
-            }
-
-            case "flagInt": {
-              return typeof someValue === "number" ? someValue >= 1 : false;
-            }
-
-            case "level": {
-              const current = Number.isFinite(Number(someValue))
-                ? Number(someValue)
-                : 0;
-              return current >= check.required;
-            }
-          }
-        };
-
-        return evaluateCheck();
-      });
-      break;
-    }
-
-    case "key": {
-      isDone = value === true;
-      break;
-    }
-
-    case "sceneVisited": {
-      const visitedScenes = getSaveData()?.playerData.scenesVisited ?? [];
-      const visited =
-        Array.isArray(visitedScenes) && visitedScenes.includes(item.scene);
-      const allSecretsFound = getSecretAreas(item).every(
-        (secret) => secret.found,
-      );
-      isDone = visited && allSecretsFound;
-      isAccepted = visited && !allSecretsFound;
-      break;
-    }
-
-    default: {
-      isDone = value === true;
-      break;
-    }
-  }
-
   if (manual) {
-    isDone = isManuallyMarked(getManualKey(item));
-    isAccepted = false;
+    return {
+      value,
+      isDone: isManuallyMarked(getManualKey(item)),
+      isAccepted: false,
+    };
   }
 
-  return { value, isDone, isAccepted };
+  return { value, ...getItemStatus(item, value, saveData, saveDataFlags) };
 }
 
 interface CardData {
@@ -1165,7 +973,7 @@ function countVisibleItems(items: readonly Item[]): number {
 
   let count = 0;
   for (const item of items) {
-    if (!getItemStatus(item, saveData, saveDataFlags, manual).isDone) {
+    if (!getCardStatus(item, saveData, saveDataFlags, manual).isDone) {
       count++;
     }
   }
@@ -1245,7 +1053,7 @@ function renderGenericGrid(
     img.loading = "lazy";
     img.decoding = "async";
 
-    const { value, isDone, isAccepted } = getItemStatus(
+    const { value, isDone, isAccepted } = getCardStatus(
       item,
       saveData,
       saveDataFlags,
@@ -1504,21 +1312,6 @@ function matchMode(item: Item) {
   // AFTER loading > match mode.
   const saveDataMode = getSaveDataMode();
   return mode === saveDataMode;
-}
-
-function collectAllItems(): readonly Item[] {
-  const categories = [
-    ...(mainJSON.categories as Category[]),
-    ...(essentialsJSON.categories as Category[]),
-    ...(bossesJSON.categories as Category[]),
-    ...(miniBossesJSON.categories as Category[]),
-    ...(completionJSON.categories as Category[]),
-    ...(wishesJSON.categories as Category[]),
-    ...(journalJSON.categories as Category[]),
-    ...(scenesJSON.categories as Category[]),
-  ];
-
-  return categories.flatMap((c) => c.items);
 }
 
 function renderWorldMapPins() {
