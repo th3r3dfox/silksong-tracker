@@ -1,25 +1,17 @@
 import { getHTMLInputElement } from "../elements.ts";
 import { renderActiveTab } from "../render-tab.ts";
-
-const LOCAL_STORAGE_KEY = "showSpoilers";
+import { initStoredCheckbox } from "./stored-checkbox.ts";
 
 export const showSpoilers = getHTMLInputElement("show-spoilers");
 
 export function initShowSpoilers(): void {
-  showSpoilers.addEventListener("change", onChange);
-
-  // Restore the previous state of the checkbox from `localStorage`.
-  const savedSpoilerState = localStorage.getItem(LOCAL_STORAGE_KEY);
-  if (savedSpoilerState !== null) {
-    showSpoilers.checked = savedSpoilerState === "true";
-  }
-  const spoilerChecked = showSpoilers.checked;
-  document.body.classList.toggle("spoiler-on", !spoilerChecked);
+  initStoredCheckbox(showSpoilers, "showSpoilers", () => {
+    updateBodyClass();
+    renderActiveTab();
+  });
+  updateBodyClass();
 }
 
-function onChange() {
-  const spoilerChecked = showSpoilers.checked;
-  localStorage.setItem(LOCAL_STORAGE_KEY, spoilerChecked.toString());
-  document.body.classList.toggle("spoiler-on", !spoilerChecked);
-  renderActiveTab();
+function updateBodyClass() {
+  document.body.classList.toggle("spoiler-on", !showSpoilers.checked);
 }

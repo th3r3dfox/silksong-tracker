@@ -9,6 +9,7 @@ import { notifyProgressChanged } from "../progress-events.ts";
 import { renderActiveTab } from "../render-tab.ts";
 import { getSaveAnalysis } from "../save-store.ts";
 import { showToast } from "../utils.ts";
+import { initStoredCheckbox } from "./stored-checkbox.ts";
 
 const MODE_LOCAL_STORAGE_KEY = "manualMode";
 const ITEMS_LOCAL_STORAGE_KEY = "manualCollected";
@@ -23,10 +24,7 @@ let manualAnalysis:
   | undefined;
 
 export function initManualMode(): void {
-  manualMode.addEventListener("change", onChange);
-
-  // Restore the previous state of the checkbox from `localStorage`.
-  manualMode.checked = localStorage.getItem(MODE_LOCAL_STORAGE_KEY) === "true";
+  initStoredCheckbox(manualMode, MODE_LOCAL_STORAGE_KEY, onChange);
   document.body.classList.toggle("manual-mode", manualMode.checked);
 }
 
@@ -81,7 +79,6 @@ export function clearManualItems(): void {
 }
 
 function onChange() {
-  localStorage.setItem(MODE_LOCAL_STORAGE_KEY, manualMode.checked.toString());
   document.body.classList.toggle("manual-mode", manualMode.checked);
 
   if (manualMode.checked) {

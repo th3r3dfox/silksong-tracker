@@ -1,18 +1,9 @@
 import { getHTMLInputElement } from "../elements.ts";
 import { renderActiveTab } from "../render-tab.ts";
-
-const LOCAL_STORAGE_KEY = "showOnlyMissing";
+import { initStoredCheckbox } from "./stored-checkbox.ts";
 
 export const showOnlyMissing = getHTMLInputElement("show-only-missing");
 
 export function initShowOnlyMissing(): void {
-  showOnlyMissing.addEventListener("change", onChange);
-
-  // Restore the previous state of the checkbox from `localStorage`.
-  showOnlyMissing.checked = localStorage.getItem(LOCAL_STORAGE_KEY) === "true";
-}
-
-function onChange() {
-  localStorage.setItem(LOCAL_STORAGE_KEY, showOnlyMissing.checked.toString());
-  renderActiveTab();
+  initStoredCheckbox(showOnlyMissing, "showOnlyMissing", renderActiveTab);
 }
