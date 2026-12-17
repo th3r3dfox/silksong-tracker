@@ -1,5 +1,12 @@
+import type { SaveAnalysis } from "../analysis/analyze-save.ts";
+import {
+  analyzeManualMarks,
+  getObtainedItemKeys,
+  setManualMark,
+} from "../analysis/analyze-save.ts";
 import { getHTMLInputElement } from "../elements.ts";
 import { renderActiveTab } from "../render-tab.ts";
+import { getSaveAnalysis } from "../save-store.ts";
 import { showToast } from "../utils.ts";
 
 const MODE_LOCAL_STORAGE_KEY = "manualMode";
@@ -9,12 +16,12 @@ const manualMode = getHTMLInputElement("manual-mode");
 
 const markedItems = new Set<string>(loadMarkedItems());
 
-let getSaveUnlockedItemKeys: () => readonly string[] = () => [];
+/** Built from the marks on first use, then updated one entry at a time. */
+let manualAnalysis:
+  | { analysis: SaveAnalysis; saveAnalysis: SaveAnalysis | undefined }
+  | undefined;
 
-export function initManualMode(
-  getUnlockedItemKeysFromSave: () => readonly string[],
-): void {
-  getSaveUnlockedItemKeys = getUnlockedItemKeysFromSave;
+export function initManualMode(): void {
   manualMode.addEventListener("change", onChange);
 
   // Restore the previous state of the checkbox from `localStorage`.
@@ -26,22 +33,49 @@ export function isManualMode(): boolean {
   return manualMode.checked;
 }
 
-export function isManuallyMarked(itemKey: string): boolean {
-  return markedItems.has(itemKey);
+/**
+ * The analysis to render: the manual marks in manual mode, otherwise the loaded save. Undefined
+ * when there is no progress to show.
+ */
+export function getActiveAnalysis(): SaveAnalysis | undefined {
+  return isManualMode() ? getManualAnalysis() : getSaveAnalysis();
+}
+
+function getManualAnalysis(): SaveAnalysis {
+  const saveAnalysis = getSaveAnalysis();
+  if (
+    manualAnalysis !== undefined
+    && manualAnalysis.saveAnalysis === saveAnalysis
+  ) {
+    return manualAnalysis.analysis;
+  }
+
+  const analysis = analyzeManualMarks(markedItems, saveAnalysis);
+  manualAnalysis = { analysis, saveAnalysis };
+  return analysis;
 }
 
 export function toggleManualItem(itemKey: string): void {
-  if (markedItems.has(itemKey)) {
-    markedItems.delete(itemKey);
-  } else {
+  const marked = !markedItems.has(itemKey);
+  if (marked) {
     markedItems.add(itemKey);
+  } else {
+    markedItems.delete(itemKey);
   }
   saveMarkedItems();
+
+  if (manualAnalysis !== undefined) {
+    manualAnalysis = {
+      ...manualAnalysis,
+      analysis: setManualMark(manualAnalysis.analysis, itemKey, marked),
+    };
+  }
 }
 
 export function clearManualItems(): void {
   markedItems.clear();
   saveMarkedItems();
+  manualAnalysis = undefined;
   onProgressChanged();
 }
 
@@ -51,12 +85,15 @@ function onChange() {
 
   if (manualMode.checked) {
     // If a save is loaded and nothing has been marked yet, start from the save's progress.
-    const saveItemKeys = getSaveUnlockedItemKeys();
+    const saveAnalysis = getSaveAnalysis();
+    const saveItemKeys =
+      saveAnalysis === undefined ? [] : getObtainedItemKeys(saveAnalysis);
     if (markedItems.size === 0 && saveItemKeys.length > 0) {
       for (const itemKey of saveItemKeys) {
         markedItems.add(itemKey);
       }
       saveMarkedItems();
+      manualAnalysis = undefined;
       showToast("Manual tracking on. Your save progress was copied over.");
     } else {
       showToast("Manual tracking on. Click an item to mark it as collected.");

@@ -1,6 +1,6 @@
 import { assertArray } from "complete-common";
-import { getItemResult } from "../analysis/get-result.ts";
-import { getSaveDataValue, getSecretAreas } from "../analysis/get-value.ts";
+import type { ItemResult } from "../analysis/analyze-save.ts";
+import { getResultWithoutSave } from "../analysis/analyze-save.ts";
 import {
   CATEGORY_GROUPS,
   collectAllItems,
@@ -13,8 +13,8 @@ import {
 } from "../completion.ts";
 import { getStoredActFilter } from "../components/acts-dropdown.ts";
 import {
+  getActiveAnalysis,
   isManualMode,
-  isManuallyMarked,
   toggleManualItem,
 } from "../components/manual-mode.ts";
 import { showOnlyMissing } from "../components/show-only-missing.ts";
@@ -28,11 +28,6 @@ import {
   infoOverlay,
   tocList,
 } from "../elements.ts";
-import {
-  getSaveData,
-  getSaveDataFlags,
-  getSaveDataMode,
-} from "../save-store.ts";
 import type { Category } from "../types/Category.ts";
 import type { Item } from "../types/Item.ts";
 
@@ -467,49 +462,20 @@ function initWorldMapListeners() {
 
 /** Whether there is any progress to show, either from a loaded save or from manual tracking. */
 function isTracking(): boolean {
-  return isManualMode() || getSaveData() !== undefined;
+  return getActiveAnalysis() !== undefined;
+}
+
+/** The result of an item in the active analysis, or its result before any save is loaded. */
+function getActiveResult(item: Item): ItemResult {
+  return (
+    getActiveAnalysis()?.items[getManualKey(item)] ?? getResultWithoutSave(item)
+  );
 }
 
 function isItemUnlocked(item: Item): boolean {
-  if (isManualMode()) {
-    return isManuallyMarked(getManualKey(item));
-  }
-
-  const saveData = getSaveData();
-  if (saveData === undefined) {
-    return false;
-  }
-
-  const saveDataFlags = getSaveDataFlags();
-  return getItemResult(
-    item,
-    getSaveDataValue(saveData, saveDataFlags, item),
-    saveData,
-    saveDataFlags,
-  ).countsAsObtained;
-}
-
-/** Returns the manual tracking keys of every item unlocked in the currently loaded save. */
-export function getUnlockedItemKeysFromSave(): readonly string[] {
-  const saveData = getSaveData();
-  if (saveData === undefined) {
-    return [];
-  }
-
-  const saveDataFlags = getSaveDataFlags();
-  const itemKeys = collectAllItems()
-    .filter(
-      (item) =>
-        getItemResult(
-          item,
-          getSaveDataValue(saveData, saveDataFlags, item),
-          saveData,
-          saveDataFlags,
-        ).countsAsObtained,
-    )
-    .map((item) => getManualKey(item));
-
-  return [...new Set(itemKeys)];
+  return (
+    getActiveAnalysis()?.items[getManualKey(item)]?.countsAsObtained ?? false
+  );
 }
 
 function buildDynamicTOC() {
@@ -657,7 +623,7 @@ function showGenericModal(item: Item) {
         : ""
     }
     ${(() => {
-      const secrets = getSecretAreas(item, getSaveDataFlags());
+      const { secrets } = getActiveResult(item);
       if (secrets.length === 0) {
         return "";
       }
@@ -859,31 +825,6 @@ ${(() => {
   }
 }
 
-/** Computes whether a card is done or in progress, from the save data or the manual marks. */
-function getCardStatus(
-  item: Item,
-  saveData: ReturnType<typeof getSaveData>,
-  saveDataFlags: ReturnType<typeof getSaveDataFlags>,
-  manual: boolean,
-) {
-  const value = getSaveDataValue(saveData, saveDataFlags, item);
-
-  if (manual) {
-    return {
-      value,
-      isDone: isManuallyMarked(getManualKey(item)),
-      isAccepted: false,
-    };
-  }
-
-  const { status } = getItemResult(item, value, saveData, saveDataFlags);
-  return {
-    value,
-    isDone: status === "done",
-    isAccepted: status === "inProgress",
-  };
-}
-
 interface CardData {
   item: Item;
   img: HTMLImageElement;
@@ -973,13 +914,9 @@ function countVisibleItems(items: readonly Item[]): number {
     return items.length;
   }
 
-  const saveData = getSaveData();
-  const saveDataFlags = getSaveDataFlags();
-  const manual = isManualMode();
-
   let count = 0;
   for (const item of items) {
-    if (!getCardStatus(item, saveData, saveDataFlags, manual).isDone) {
+    if (getActiveResult(item).status !== "done") {
       count++;
     }
   }
@@ -998,9 +935,6 @@ function renderGenericGrid(
   spoilerOn: boolean,
 ): number {
   containerElement.innerHTML = "";
-
-  const saveData = getSaveData();
-  const saveDataFlags = getSaveDataFlags();
 
   const manual = isManualMode();
   const tracking = isTracking();
@@ -1059,12 +993,9 @@ function renderGenericGrid(
     img.loading = "lazy";
     img.decoding = "async";
 
-    const { value, isDone, isAccepted } = getCardStatus(
-      item,
-      saveData,
-      saveDataFlags,
-      manual,
-    );
+    const { value, status } = getActiveResult(item);
+    const isDone = status === "done";
+    const isAccepted = status === "inProgress";
 
     // Unobtainable icon
     if (item.unobtainable === true) {
@@ -1309,15 +1240,9 @@ function matchMode(item: Item) {
     return true;
   }
 
-  // BEFORE loading a save > show all.
-  const saveData = getSaveData();
-  if (saveData === undefined) {
-    return true;
-  }
-
-  // AFTER loading > match mode.
-  const saveDataMode = getSaveDataMode();
-  return mode === saveDataMode;
+  // Before loading a save, show all.
+  const saveMode = getActiveAnalysis()?.mode;
+  return saveMode === undefined || mode === saveMode;
 }
 
 function renderWorldMapPins() {

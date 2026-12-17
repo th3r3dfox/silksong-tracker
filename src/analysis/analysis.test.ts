@@ -2,6 +2,12 @@ import { describe, expect, test } from "vitest";
 import type { SilksongSave } from "../save-parser.ts";
 import { getSaveFileFlags, parseSilksongSave } from "../save-parser.ts";
 import type { Item } from "../types/Item.ts";
+import {
+  analyzeManualMarks,
+  analyzeSave,
+  getObtainedItemKeys,
+  setManualMark,
+} from "./analyze-save.ts";
 import { getItemResult } from "./get-result.ts";
 import { getSaveDataValue } from "./get-value.ts";
 import { collectAllItems, getManualKey } from "./items.ts";
@@ -113,5 +119,67 @@ describe("journal entry", () => {
     const result = withKills(required);
     expect(result.unlocked).toBe(true);
     expect(result.isDone).toBe(true);
+  });
+});
+
+describe("analyzeSave", () => {
+  for (const [name, rawSave] of Object.entries(FIXTURES)) {
+    test(`matches the per-item results for ${name}`, () => {
+      const analysis = analyzeSave(rawSave);
+      const getResult = getResults(rawSave);
+
+      for (const item of collectAllItems()) {
+        const expected = getResult(item);
+        const actual = analysis.items[getManualKey(item)];
+        expect(actual?.value).toStrictEqual(expected.value);
+        expect(actual?.countsAsObtained).toBe(expected.unlocked);
+        expect(actual?.status === "done").toBe(expected.isDone);
+        expect(actual?.status === "inProgress").toBe(expected.isAccepted);
+      }
+    });
+  }
+
+  test("reads the mode and stats", () => {
+    expect(analyzeSave(FIXTURES.seed2).mode).toBe("normal");
+    expect(analyzeSave(FIXTURES.seed3).mode).toBe("steel");
+    expect(analyzeSave(FIXTURES.empty).stats).toStrictEqual({
+      completionPercent: 42,
+      playTimeSeconds: 12_345.6,
+      rosaries: 1234,
+      shellShards: 321,
+    });
+  });
+});
+
+describe("analyzeManualMarks", () => {
+  const saveAnalysis = analyzeSave(FIXTURES.seed1);
+  const obtainedKeys = getObtainedItemKeys(saveAnalysis);
+  const manualAnalysis = analyzeManualMarks(
+    new Set(obtainedKeys),
+    saveAnalysis,
+  );
+
+  test("marks exactly the given keys as done", () => {
+    expect(getObtainedItemKeys(manualAnalysis)).toStrictEqual(obtainedKeys);
+    for (const result of Object.values(manualAnalysis.items)) {
+      expect(result.status).toBe(result.countsAsObtained ? "done" : "missing");
+    }
+  });
+
+  test("keeps the mode of the loaded save", () => {
+    expect(manualAnalysis.mode).toBe(saveAnalysis.mode);
+    expect(analyzeManualMarks(new Set(), undefined).mode).toBeUndefined();
+  });
+
+  test("updates a single entry", () => {
+    const [key] = obtainedKeys;
+    if (key === undefined) {
+      throw new Error("The fixture has no obtained items.");
+    }
+
+    const updated = setManualMark(manualAnalysis, key, false);
+    expect(updated.items[key]?.status).toBe("missing");
+    expect(manualAnalysis.items[key]?.status).toBe("done");
+    expect(getObtainedItemKeys(updated)).toHaveLength(obtainedKeys.length - 1);
   });
 });

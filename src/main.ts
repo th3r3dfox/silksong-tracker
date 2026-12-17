@@ -29,10 +29,7 @@ import {
 } from "./elements.ts";
 import { renderActiveTab } from "./render-tab.ts";
 import { clearAllData, handleSaveFile } from "./save-data.ts";
-import {
-  getUnlockedItemKeysFromSave,
-  initWorldMapPins,
-} from "./tabs/progress.ts";
+import { initWorldMapPins } from "./tabs/progress.ts";
 import { initRawSaveData } from "./tabs/raw-save.ts";
 import { showToast } from "./utils.ts";
 
@@ -74,7 +71,7 @@ function initComponents() {
   initActsDropdown();
   initShowOnlyMissing();
   initShowSpoilers();
-  initManualMode(getUnlockedItemKeysFromSave);
+  initManualMode();
   initUploadSave();
 
   // Left-nav

@@ -1,36 +1,27 @@
-import type { SilksongSave } from "./save-parser.ts";
-import type { Mode } from "./types/Mode.ts";
+import type { ReadonlyRecord } from "complete-common";
+import type { SaveAnalysis } from "./analysis/analyze-save.ts";
 
-let currentLoadedSaveData: SilksongSave | undefined;
-let currentLoadedSaveDataMode: Mode = "normal";
-let currentLoadedSaveDataFlags: Readonly<Record<string, unknown>> | undefined;
+let loadedSaveData: ReadonlyRecord<string, unknown> | undefined;
+let loadedSaveAnalysis: SaveAnalysis | undefined;
 
-export function getSaveData(): SilksongSave | undefined {
-  return currentLoadedSaveData;
+/** The decoded save file, for the Raw Save tab. Everything else reads `getSaveAnalysis`. */
+export function getSaveData(): ReadonlyRecord<string, unknown> | undefined {
+  return loadedSaveData;
 }
 
-export function getSaveDataMode(): Mode {
-  return currentLoadedSaveDataMode;
-}
-
-export function getSaveDataFlags():
-  | Readonly<Record<string, unknown>>
-  | undefined {
-  return currentLoadedSaveDataFlags;
+export function getSaveAnalysis(): SaveAnalysis | undefined {
+  return loadedSaveAnalysis;
 }
 
 export function setLoadedSave(
-  saveData: SilksongSave,
-  saveDataFlags: Readonly<Record<string, unknown>>,
-  mode: Mode,
+  saveData: ReadonlyRecord<string, unknown>,
+  analysis: SaveAnalysis,
 ): void {
-  currentLoadedSaveData = saveData;
-  currentLoadedSaveDataFlags = saveDataFlags;
-  currentLoadedSaveDataMode = mode;
+  loadedSaveData = saveData;
+  loadedSaveAnalysis = analysis;
 }
 
 export function clearLoadedSave(): void {
-  currentLoadedSaveData = undefined;
-  currentLoadedSaveDataFlags = undefined;
-  currentLoadedSaveDataMode = "normal";
+  loadedSaveData = undefined;
+  loadedSaveAnalysis = undefined;
 }

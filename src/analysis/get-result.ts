@@ -4,7 +4,7 @@ import { getSecretAreas } from "./get-value.ts";
 
 type ItemStatus = "missing" | "inProgress" | "done";
 
-interface ItemStatusResult {
+export interface ItemStatusResult {
   readonly status: ItemStatus;
   /** Whether the item counts toward its category total. */
   readonly countsAsObtained: boolean;

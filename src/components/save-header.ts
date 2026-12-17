@@ -1,0 +1,37 @@
+import type { SaveAnalysis } from "../analysis/analyze-save.ts";
+import { BASE_PATH } from "../constants.ts";
+import {
+  completionValue,
+  modeBanner,
+  playtimeValue,
+  rosariesValue,
+  shardsValue,
+} from "../elements.ts";
+
+/** Shows the stats and mode of the loaded save in the header, or resets them. */
+export function renderSaveHeader(analysis: SaveAnalysis | undefined): void {
+  const stats = analysis?.stats;
+  if (stats === undefined) {
+    modeBanner.classList.add("hidden");
+    modeBanner.innerHTML = "";
+    completionValue.textContent = "0%";
+    playtimeValue.textContent = "0h 00m";
+    rosariesValue.textContent = "0";
+    shardsValue.textContent = "0";
+    return;
+  }
+
+  completionValue.textContent = `${stats.completionPercent}%`;
+  const hours = Math.floor(stats.playTimeSeconds / 3600);
+  const mins = Math.floor((stats.playTimeSeconds % 3600) / 60);
+  playtimeValue.textContent = `${hours}h ${mins}m`;
+  rosariesValue.textContent = stats.rosaries.toString();
+  shardsValue.textContent = stats.shellShards.toString();
+
+  const isSteelSoul = analysis?.mode === "steel";
+  modeBanner.innerHTML = isSteelSoul
+    ? `<img src="${BASE_PATH}/assets/icons/Steel_Soul_Icon.png" alt="Steel Soul" class="mode-icon"> STEEL SOUL SAVE LOADED`
+    : "NORMAL SAVE LOADED";
+  modeBanner.classList.remove("hidden");
+  modeBanner.classList.toggle("steel", isSteelSoul);
+}
