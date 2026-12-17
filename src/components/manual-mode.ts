@@ -58,6 +58,10 @@ function getManualAnalysis(): SaveAnalysis {
   return analysis;
 }
 
+export function hasManualMarks(): boolean {
+  return markedItems.size > 0;
+}
+
 export function toggleManualItem(itemKey: string): void {
   const marked = !markedItems.has(itemKey);
   if (marked) {

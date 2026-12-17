@@ -1,17 +1,13 @@
 import { initActsDropdown } from "./components/acts-dropdown.ts";
 import { initBackToTop } from "./components/back-to-top.ts";
 import { initIconFallback } from "./components/icon-fallback.ts";
-import {
-  clearManualItems,
-  initManualMode,
-  isManualMode,
-} from "./components/manual-mode.ts";
+import { initManualMode } from "./components/manual-mode.ts";
+import { initResetButton } from "./components/reset-button.ts";
 import { initShowOnlyMissing } from "./components/show-only-missing.ts";
 import { initShowSpoilers } from "./components/show-spoilers.ts";
 import { initSidebarItems } from "./components/sidebar-items.ts";
 import { initUploadSave } from "./components/upload-save.ts";
 import {
-  clearDataBtn,
   closeInfoModal,
   closeUploadModal,
   dropzone,
@@ -52,8 +48,9 @@ function initComponents() {
   initShowOnlyMissing();
   initShowSpoilers();
   initManualMode();
+  initResetButton();
   initUploadSave();
-  initHeaderButtons();
+  initLogoLink();
 
   // Left-nav
   initSidebarItems();
@@ -69,27 +66,9 @@ function initComponents() {
   initIconFallback();
 }
 
-function initHeaderButtons() {
+function initLogoLink() {
   logoLink.addEventListener("click", (e) => {
     e.preventDefault();
-    clearAllData();
-  });
-
-  clearDataBtn.addEventListener("click", (e) => {
-    e.preventDefault();
-
-    if (isManualMode()) {
-      // eslint-disable-next-line no-alert
-      const confirmed = globalThis.confirm(
-        "Unmark every item you marked by hand? This cannot be undone.",
-      );
-      if (confirmed) {
-        clearManualItems();
-        showToast("Manual progress cleared.");
-      }
-      return;
-    }
-
     clearAllData();
   });
 }

@@ -2858,7 +2858,12 @@ main::-webkit-scrollbar-thumb:hover {
   gap: 6px;
 }
 
-.btn-reset:hover {
+.btn-reset:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.btn-reset:hover:not(:disabled) {
   background: #ff4d4d;
   color: #fff;
   box-shadow: 0 0 10px rgba(255, 77, 77, 0.4);

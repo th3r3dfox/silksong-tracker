@@ -87,4 +87,7 @@ export const showMapFiltersButton = getHTMLElement(
   "toggle-map-filters-collapsed",
 );
 export const logoLink = getHTMLElement("logo-link");
-export const clearDataBtn = getHTMLElement("clearDataBtn");
+export const clearDataBtn = getHTMLElementOfType(
+  "clearDataBtn",
+  HTMLButtonElement,
+);
