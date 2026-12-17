@@ -1,13 +1,13 @@
 import type { ReadonlyRecord } from "complete-common";
 import { includes } from "complete-common";
 import type { SilksongSave } from "../save-parser.ts";
-import { getSaveFileFlags } from "../save-parser.ts";
 import type { Item } from "../types/Item.ts";
 import type { Mode } from "../types/Mode.ts";
 import type { ItemStatusResult } from "./get-result.ts";
 import { getItemResult } from "./get-result.ts";
 import { getSaveDataValue, getSecretAreas } from "./get-value.ts";
 import { collectAllItems, getManualKey } from "./items.ts";
+import { getSaveFileFlags } from "./save-flags.ts";
 
 export interface ItemResult extends ItemStatusResult {
   /** Raw value for display: kill count, upgrade level, quest state. */

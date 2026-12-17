@@ -1,6 +1,6 @@
 import { describe, expect, test } from "vitest";
 import type { SilksongSave } from "../save-parser.ts";
-import { getSaveFileFlags, parseSilksongSave } from "../save-parser.ts";
+import { parseSilksongSave } from "../save-parser.ts";
 import type { Item } from "../types/Item.ts";
 import {
   analyzeManualMarks,
@@ -11,6 +11,7 @@ import {
 import { getItemResult } from "./get-result.ts";
 import { getSaveDataValue } from "./get-value.ts";
 import { collectAllItems, getManualKey } from "./items.ts";
+import { getSaveFileFlags } from "./save-flags.ts";
 import { createSyntheticSave } from "./test-fixtures.ts";
 
 const FIXTURES = {
