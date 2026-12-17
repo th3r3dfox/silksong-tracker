@@ -1,4 +1,3 @@
-import { assertArray } from "complete-common";
 import {
   getCategoryView,
   isObtainedIn,
@@ -38,6 +37,8 @@ import { notifyProgressChanged } from "../progress-events.ts";
 import type { Category } from "../types/Category.ts";
 import type { Item } from "../types/Item.ts";
 
+const ROMAN_ACTS = { 1: "I", 2: "II", 3: "III" } as const;
+
 /** For each manual tracking key, the functions that re-render the sections containing that item. */
 const sectionRenderers = new Map<string, Array<() => unknown>>();
 
@@ -60,11 +61,6 @@ export function updateTabProgress(): void {
   resetVirtualBlocks();
 
   for (const { title, categories } of CATEGORY_GROUPS) {
-    assertArray(
-      categories,
-      "The contents of one of the JSON files was not an array.",
-    );
-
     const categoryHeader = document.createElement("h2");
     categoryHeader.className = "category-header";
     categoryHeader.textContent = title;
@@ -330,10 +326,9 @@ function renderGenericGrid(
     }
 
     // Act label (ACT I / II / III).
-    const romanActs = { 1: "I", 2: "II", 3: "III" };
     const actLabel = document.createElement("span");
     actLabel.className = `act-label act-${item.act}`;
-    actLabel.textContent = `ACT ${romanActs[item.act]}`;
+    actLabel.textContent = `ACT ${ROMAN_ACTS[item.act]}`;
     div.append(actLabel);
 
     div.dataset["flag"] = flag;

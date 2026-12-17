@@ -107,12 +107,12 @@ export function getStoredActFilter(): readonly Act[] {
       `The "${LOCAL_STORAGE_KEY}" localStorage value must be an array instead of: ${actFilterString}`,
     );
 
-    const arrayValid = currentActFilter.every((act) =>
-      includes(DEFAULT_ACT_FILTER, act),
-    );
+    const arrayValid =
+      currentActFilter.length > 0
+      && currentActFilter.every((act) => includes(DEFAULT_ACT_FILTER, act));
     if (!arrayValid) {
       throw new TypeError(
-        `The "${LOCAL_STORAGE_KEY}" localStorage value must be an array of valid acts instead of: ${actFilterString}`,
+        `The "${LOCAL_STORAGE_KEY}" localStorage value must be a non-empty array of valid acts instead of: ${actFilterString}`,
       );
     }
 

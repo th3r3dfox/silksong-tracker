@@ -3,7 +3,8 @@
 
 import { parseArgs } from "node:util";
 import { analyzeSave } from "../src/analysis/analyze-save.ts";
-import { CATEGORY_GROUPS, getManualKey } from "../src/analysis/items.ts";
+import { getCategoryView } from "../src/analysis/category.ts";
+import { CATEGORY_GROUPS } from "../src/analysis/items.ts";
 import { loadSave } from "./load-save.ts";
 
 const STATUS_LABELS = {
@@ -11,6 +12,8 @@ const STATUS_LABELS = {
   inProgress: "[~]",
   missing: "[ ]",
 } as const;
+
+const ALL_ACTS = [1, 2, 3] as const;
 
 const { values, positionals } = parseArgs({
   allowPositionals: true,
@@ -49,31 +52,25 @@ for (const { title, categories } of CATEGORY_GROUPS) {
   console.log(`\n== ${title} ==`);
 
   for (const category of categories) {
-    const items = category.items.filter(
-      (item) => item.mode === undefined || item.mode === mode,
+    const { cards, obtained, total } = getCategoryView(
+      analysis,
+      category.items,
+      { acts: ALL_ACTS, showMissingOnly: false },
     );
-    const results = items.map((item) => ({
-      item,
-      result: analysis.items[getManualKey(item)],
-    }));
-    const obtained = results.filter(
-      ({ result }) => result?.countsAsObtained === true,
-    ).length;
 
-    console.log(`\n${category.label} (${obtained}/${items.length})`);
+    console.log(`\n${category.label} (${obtained}/${total})`);
 
-    for (const { item, result } of results) {
-      const status = result?.status ?? "missing";
-      if (values.missing && status === "done") {
+    for (const { item, result } of cards) {
+      if (values.missing && result.status === "done") {
         continue;
       }
 
       const value =
-        typeof result?.value === "number" || typeof result?.value === "string"
+        typeof result.value === "number" || typeof result.value === "string"
           ? ` = ${result.value}`
           : "";
       console.log(
-        `  ${STATUS_LABELS[status]} ${item.label} (${item.type}:${item.id})${value}`,
+        `  ${STATUS_LABELS[result.status]} ${item.label} (${item.type}:${item.id})${value}`,
       );
     }
   }

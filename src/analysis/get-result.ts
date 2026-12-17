@@ -68,7 +68,7 @@ export function getItemResult(
     }
 
     case "quest": {
-      if (value === "completed" || value === true) {
+      if (value === "completed") {
         return DONE;
       }
       return value === "accepted" ? IN_PROGRESS : MISSING;

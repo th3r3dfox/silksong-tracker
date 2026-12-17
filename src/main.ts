@@ -194,6 +194,7 @@ function initInfoModal() {
   document.addEventListener("keydown", (e) => {
     if (e.key === "Escape") {
       closeInfoModalFunc();
+      uploadOverlay.classList.add("hidden");
     }
   });
 }

@@ -108,27 +108,19 @@ export function getSaveDataValue(
     case "sceneBool": {
       const { scene, flag, required } = item;
 
-      const normalizedScene = normalizeStringWithUnderscores(scene);
-      const normalizedFlag = normalizeStringWithUnderscores(flag);
-
-      const sceneFlags = saveDataFlags[normalizedScene];
-      if (isObject(sceneFlags)) {
-        const value = sceneFlags[normalizedFlag];
-
-        if (
-          flag === "Shell Fossil Mimic"
-          || flag === "Shell Fossil Mimic AppearVariant"
-        ) {
-          const sceneValue = checkSceneValue(sceneDataExpanded, scene, flag);
-          return required === sceneValue;
-        }
-
-        if (value !== undefined) {
-          return value;
-        }
+      if (
+        flag === "Shell Fossil Mimic"
+        || flag === "Shell Fossil Mimic AppearVariant"
+      ) {
+        return required === checkSceneValue(sceneDataExpanded, scene, flag);
       }
 
-      return false;
+      const sceneFlags = saveDataFlags[normalizeStringWithUnderscores(scene)];
+      if (!isObject(sceneFlags)) {
+        return false;
+      }
+
+      return sceneFlags[normalizeStringWithUnderscores(flag)] ?? false;
     }
 
     case "sceneInt": {
@@ -225,11 +217,10 @@ export function getSaveDataValue(
         return "deposited";
       }
 
-      if (Data["HasSeenInRelicBoard"] === true) {
-        return "collected";
-      }
-
-      if (Data["IsCollected"] === true) {
+      if (
+        Data["HasSeenInRelicBoard"] === true
+        || Data["IsCollected"] === true
+      ) {
         return "collected";
       }
 

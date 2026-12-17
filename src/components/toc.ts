@@ -2,6 +2,7 @@ import { getHTMLElements, tocList } from "../elements.ts";
 
 let tocObserver: IntersectionObserver | undefined;
 let isManualScroll = false; // prevent observer interference
+let manualScrollTimeout: ReturnType<typeof setTimeout> | undefined;
 
 /**
  * The header ID of the TOC category that the user collapsed by clicking on it while it was open.
@@ -27,6 +28,9 @@ export function buildDynamicTOC(): void {
   let currentCategory: HTMLLIElement | undefined;
   let currentSubList: HTMLUListElement | undefined;
 
+  // A category can have the same name as its group (e.g. "Bosses"), so IDs are made unique.
+  const usedIds = new Set<string>();
+
   for (const header of headers) {
     const tag = header.tagName.toLowerCase();
     const text = getHeadingText(header);
@@ -39,8 +43,14 @@ export function buildDynamicTOC(): void {
         .toLowerCase()
         .replaceAll(/\s+/g, "-")
         .replaceAll(/[^\w-]/g, "");
-      header.id = `section-${cleanId}`;
+      const baseId = `section-${cleanId}`;
+      let id = baseId;
+      for (let i = 2; usedIds.has(id); i++) {
+        id = `${baseId}-${i}`;
+      }
+      header.id = id;
     }
+    usedIds.add(header.id);
 
     if (tag === "h2") {
       const li = document.createElement("li");
@@ -197,7 +207,8 @@ export function initScrollSpy(): void {
     targetElement.scrollIntoView({ behavior: "instant" });
 
     // Reenable observer slightly after scroll completes.
-    setTimeout(() => {
+    clearTimeout(manualScrollTimeout);
+    manualScrollTimeout = setTimeout(() => {
       isManualScroll = false;
     }, 800); // adjust if your scroll is slower/faster
   };
