@@ -2,184 +2,201 @@ import { getItemResultIn } from "../analysis/category.ts";
 import { resolveIconSrc, resolveMapImageSrc } from "../asset-paths.ts";
 import { BASE_PATH } from "../constants.ts";
 import { infoContent, infoOverlay } from "../elements.ts";
-import { escapeHTML } from "../strings.ts";
 import type { Item } from "../types/Item.ts";
 import { getActiveAnalysis } from "./manual-mode.ts";
 import { attachPanZoom } from "./pan-zoom.ts";
 
-export function showItemModal(item: Item): void {
-  const mapSrc = resolveMapImageSrc(item.map ?? "");
+function createElement<K extends keyof HTMLElementTagNameMap>(
+  tagName: K,
+  className: string,
+  ...children: ReadonlyArray<Node | string>
+): HTMLElementTagNameMap[K] {
+  const element = document.createElement(tagName);
+  element.className = className;
+  element.append(...children);
+  return element;
+}
 
-  const pinIconSrc = resolveIconSrc(item.icon);
+function createImage(src: string, className: string, alt = "") {
+  const img = createElement("img", className);
+  img.src = src;
+  img.alt = alt;
+  img.draggable = false;
+  return img;
+}
 
-  infoContent.innerHTML = `
-    <button id="modalCloseBtn" class="modal-close">✕</button>
-    <img src="${escapeHTML(pinIconSrc)}" alt="${escapeHTML(item.label)}" class="info-image">
-    <h2 class="info-title">${escapeHTML(item.label)}</h2>
+/** A paragraph such as "<strong>Cost:</strong> 100 rosaries". */
+function createExtra(label: string, text: string) {
+  return createElement(
+    "p",
+    "info-extra",
+    createElement("strong", "", `${label}:`),
+    ` ${text}`,
+  );
+}
 
-    <p class="info-description">${escapeHTML(item.description ?? "")}</p>
+function createCloseButton() {
+  const button = createElement("button", "modal-close", "\u{2715}");
+  button.type = "button";
+  button.addEventListener("click", () => {
+    infoOverlay.classList.add("hidden");
+  });
+  return button;
+}
 
-    ${
-      item.type === "journal"
-      && typeof item.hornetDescription === "string"
-      && item.hornetDescription.trim() !== ""
-        ? `
-        <img src="${BASE_PATH}/assets/ui/divider_journal.png" alt="divider" class="journal-divider" />
-        <p class="hornet-description">${escapeHTML(item.hornetDescription)}</p>
-      `
-        : ""
-    }
-
-    ${
-      item.type === "level" && item.obtain !== undefined
-        ? `<p class="info-extra"><strong>Obtained:</strong> ${escapeHTML(item.obtain)}</p>`
-        : ""
-    }
-    ${
-      item.type === "level" && item.cost !== undefined
-        ? `<p class="info-extra"><strong>Cost:</strong> ${escapeHTML(item.cost)}</p>`
-        : ""
-    }
-    ${(() => {
-      const { secrets } = getItemResultIn(getActiveAnalysis(), item);
-      if (secrets.length === 0) {
-        return "";
-      }
-      const found = secrets.filter((secret) => secret.found).length;
-      const rows = secrets
-        .map(
-          (secret, index) =>
-            `<li class="${secret.found ? "secret-found" : "secret-missing"}">${secret.found ? "&#10003;" : "&#10007;"} Secret area ${index + 1}</li>`,
-        )
-        .join("");
-      return `<p class="info-extra"><strong>Secret areas:</strong> ${found}/${secrets.length} revealed</p><ul class="secret-list">${rows}</ul>`;
-    })()}
-    ${
-      item.type === "collectable" && item.use !== undefined
-        ? `<p class="info-extra"><strong>Use:</strong> ${escapeHTML(item.use)}</p>`
-        : ""
-    }
-
-${(() => {
-  if (item.mapViewer === undefined && mapSrc === "") {
-    return "";
+function createSecretAreas(item: Item): readonly HTMLElement[] {
+  const { secrets } = getItemResultIn(getActiveAnalysis(), item);
+  if (secrets.length === 0) {
+    return [];
   }
 
-  if (item.mapViewer) {
-    const pinHtml =
-      item.showOnMap === true
-        ? `
-        <img
-          src="${escapeHTML(pinIconSrc)}"
-          class="custom-map-pin"
-          style="left:${item.mapViewer.x * 100}%; top:${item.mapViewer.y * 100}%;"
-          alt=""
-          draggable="false"
-        />
-      `
-        : "";
+  const found = secrets.filter((secret) => secret.found).length;
+  const rows = secrets.map((secret, index) =>
+    createElement(
+      "li",
+      secret.found ? "secret-found" : "secret-missing",
+      `${secret.found ? "\u{2713}" : "\u{2717}"} Secret area ${index + 1}`,
+    ),
+  );
 
-    return `
-  <div class="info-map-wrapper">
-    <div class="custom-map-viewer">
-      <div class="custom-map-inner">
-        <img
-          src="${escapeHTML(resolveMapImageSrc(item.mapViewer.src))}"
-          class="custom-map-image"
-          draggable="false"
-          loading="lazy"
-        />
-        ${pinHtml}
-      </div>
-    </div>
-  </div>
-`;
+  return [
+    createExtra("Secret areas", `${found}/${secrets.length} revealed`),
+    createElement("ul", "secret-list", ...rows),
+  ];
+}
+
+function createMapViewer(
+  mapViewer: NonNullable<Item["mapViewer"]>,
+  pinIconSrc: string,
+  showPin: boolean,
+): HTMLElement {
+  const img = createImage(
+    resolveMapImageSrc(mapViewer.src),
+    "custom-map-image",
+  );
+  img.loading = "lazy";
+
+  const inner = createElement("div", "custom-map-inner", img);
+  if (showPin) {
+    const pin = createImage(pinIconSrc, "custom-map-pin");
+    pin.style.left = `${mapViewer.x * 100}%`;
+    pin.style.top = `${mapViewer.y * 100}%`;
+    inner.append(pin);
   }
 
-  return `
-    <div class="info-map-wrapper">
-      <div class="map-loading-overlay">
-        <span class="map-loading-text">Loading map...</span>
-      </div>
-      <iframe
-        src="${escapeHTML(mapSrc)}"
-        class="info-map-embed"
-        loading="lazy"
-        referrerpolicy="no-referrer-when-downgrade"
-        allowfullscreen>
-      </iframe>
-    </div>
-  `;
-})()}
+  const viewer = createElement("div", "custom-map-viewer", inner);
 
-    ${
-      item.link === ""
-        ? ""
-        : `
-        <div class="info-link-wrapper">
-          <a href="${escapeHTML(item.link)}" target="_blank" class="info-link">More info</a>
-        </div>
-      `
+  const view = attachPanZoom(viewer, inner, {
+    maxScale: 6,
+    getMinScale: () => 0.2,
+  });
+  view.scale = mapViewer.zoom ?? 1;
+  view.apply();
+
+  const centerOnXY = () => {
+    if (img.naturalWidth === 0 || viewer.clientWidth === 0) {
+      return;
     }
-  `;
 
-  infoOverlay.classList.remove("hidden");
+    view.x =
+      (img.naturalWidth * view.scale) / 2
+      - img.naturalWidth * mapViewer.x * view.scale;
+    view.y =
+      (img.naturalHeight * view.scale) / 2
+      - img.naturalHeight * mapViewer.y * view.scale;
+    view.apply();
+  };
 
-  const mapEmbed = infoContent.querySelector(".info-map-embed");
-  mapEmbed?.addEventListener(
+  // The viewer is only measurable once it is in the document.
+  const onReady = () => {
+    setTimeout(centerOnXY, 10);
+  };
+  if (img.complete && img.naturalWidth > 0) {
+    onReady();
+  } else {
+    img.addEventListener("load", onReady, { once: true });
+  }
+
+  return createElement("div", "info-map-wrapper", viewer);
+}
+
+function createMapEmbed(mapSrc: string): HTMLElement {
+  const loadingOverlay = createElement(
+    "div",
+    "map-loading-overlay",
+    createElement("span", "map-loading-text", "Loading map..."),
+  );
+
+  const iframe = createElement("iframe", "info-map-embed");
+  iframe.src = mapSrc;
+  iframe.loading = "lazy";
+  iframe.referrerPolicy = "no-referrer-when-downgrade";
+  iframe.allowFullscreen = true;
+  iframe.addEventListener(
     "load",
     () => {
-      infoContent.querySelector(".map-loading-overlay")?.remove();
+      loadingOverlay.remove();
     },
     { once: true },
   );
 
-  if (item.mapViewer) {
-    const viewer = infoContent.querySelector<HTMLElement>(".custom-map-viewer");
-    const inner = infoContent.querySelector<HTMLElement>(".custom-map-inner");
-    const img =
-      infoContent.querySelector<HTMLImageElement>(".custom-map-image");
+  return createElement("div", "info-map-wrapper", loadingOverlay, iframe);
+}
 
-    if (viewer && inner && img) {
-      const { x, y } = item.mapViewer;
-      const view = attachPanZoom(viewer, inner, {
-        maxScale: 6,
-        getMinScale: () => 0.2,
-      });
-      view.scale = item.mapViewer.zoom ?? 1;
-      view.apply();
+export function showItemModal(item: Item): void {
+  const pinIconSrc = resolveIconSrc(item.icon);
+  const children: Array<Node | string> = [
+    createCloseButton(),
+    createImage(pinIconSrc, "info-image", item.label),
+    createElement("h2", "info-title", item.label),
+    createElement("p", "info-description", item.description ?? ""),
+  ];
 
-      const centerOnXY = () => {
-        if (img.naturalWidth === 0 || viewer.clientWidth === 0) {
-          return;
-        }
-
-        view.x =
-          (img.naturalWidth * view.scale) / 2
-          - img.naturalWidth * x * view.scale;
-        view.y =
-          (img.naturalHeight * view.scale) / 2
-          - img.naturalHeight * y * view.scale;
-        view.apply();
-      };
-
-      const onReady = () => {
-        setTimeout(centerOnXY, 10);
-      };
-
-      if (img.complete && img.naturalWidth > 0) {
-        onReady();
-      } else {
-        img.addEventListener("load", onReady, { once: true });
-      }
-    }
+  if (
+    item.type === "journal"
+    && item.hornetDescription !== undefined
+    && item.hornetDescription.trim() !== ""
+  ) {
+    children.push(
+      createImage(
+        `${BASE_PATH}/assets/ui/divider_journal.png`,
+        "journal-divider",
+        "divider",
+      ),
+      createElement("p", "hornet-description", item.hornetDescription),
+    );
   }
 
-  // Attach listener to the *newly created* close button.
-  const modalCloseBtn = infoContent.querySelector("#modalCloseBtn");
-  if (modalCloseBtn) {
-    modalCloseBtn.addEventListener("click", () => {
-      infoOverlay.classList.add("hidden");
-    });
+  if (item.type === "level" && item.obtain !== undefined) {
+    children.push(createExtra("Obtained", item.obtain));
   }
+  if (item.type === "level" && item.cost !== undefined) {
+    children.push(createExtra("Cost", item.cost));
+  }
+
+  children.push(...createSecretAreas(item));
+
+  if (item.type === "collectable" && item.use !== undefined) {
+    children.push(createExtra("Use", item.use));
+  }
+
+  const mapSrc = resolveMapImageSrc(item.map ?? "");
+  if (item.mapViewer !== undefined) {
+    children.push(
+      createMapViewer(item.mapViewer, pinIconSrc, item.showOnMap === true),
+    );
+  } else if (mapSrc !== "") {
+    children.push(createMapEmbed(mapSrc));
+  }
+
+  if (item.link !== "") {
+    const link = createElement("a", "info-link", "More info");
+    link.href = item.link;
+    link.target = "_blank";
+    link.rel = "noopener";
+    children.push(createElement("div", "info-link-wrapper", link));
+  }
+
+  infoContent.replaceChildren(...children);
+  infoOverlay.classList.remove("hidden");
 }

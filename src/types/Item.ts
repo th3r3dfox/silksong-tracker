@@ -28,8 +28,6 @@ interface ItemBase {
 
   /** Overrides the completion percentage of the category (e.g. 0 for starting items). */
   readonly completionPercent?: number;
-
-  unlockedFromUrl?: boolean;
 }
 
 /** Item tracked by a simple flag. */
@@ -179,11 +177,7 @@ interface LevelCheck {
 }
 
 type ItemCheck =
-  | FlagCheck
-  | FlagIntCheck
-  | SceneBoolCheck
-  | SceneVisitedCheck
-  | LevelCheck;
+  FlagCheck | FlagIntCheck | SceneBoolCheck | SceneVisitedCheck | LevelCheck;
 
 interface ItemAnyOf extends ItemBase {
   readonly type: "anyOf";

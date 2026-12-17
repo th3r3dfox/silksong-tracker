@@ -14,6 +14,7 @@
     // Needed to share code with the app in "src", which imports with ".ts" extensions.
     "allowImportingTsExtensions": true,
     "noEmit": true,
+    "rootDir": "..",
   },
 
   "include": ["./**/*.ts"],

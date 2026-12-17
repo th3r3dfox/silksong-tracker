@@ -2,7 +2,7 @@ import loader from "@monaco-editor/loader";
 import type * as monaco from "monaco-editor";
 import { getHTMLElement } from "../elements.ts";
 import { getSaveData } from "../save-store.ts";
-import { showToast } from "../utils.ts";
+import { copyToClipboard, showToast } from "../utils.ts";
 
 const rawSaveDataCopy = getHTMLElement("raw-save-data-copy");
 const rawSaveJsonDataDownload = getHTMLElement("raw-save-json-data-download");
@@ -20,25 +20,19 @@ export function initRawSaveData(): void {
   rawSaveDataCopy.addEventListener("click", () => {
     const saveData = getSaveData();
     if (saveData === undefined) {
-      showToast("❌ No save loaded yet.");
+      showToast("No save loaded yet.");
       return;
     }
 
-    navigator.clipboard
-      .writeText(formatSaveData(saveData))
-      .then(() => {
-        showToast("📋 JSON copied to clipboard.");
-      })
-      .catch(() => {
-        showToast("❌ Copy failed.");
-      });
+    // eslint-disable-next-line @typescript-eslint/no-floating-promises
+    copyToClipboard(formatSaveData(saveData), "JSON copied to clipboard.");
   });
 
   // Download JSON file
   rawSaveJsonDataDownload.addEventListener("click", () => {
     const saveData = getSaveData();
     if (saveData === undefined) {
-      showToast("❌ No save loaded yet.");
+      showToast("No save loaded yet.");
       return;
     }
     const blob = new Blob([formatSaveData(saveData)], {
@@ -57,34 +51,39 @@ async function createEditor(): Promise<monaco.editor.IStandaloneCodeEditor> {
   try {
     const monacoInstance = await loader.init();
     return monacoInstance.editor.create(rawSaveDataOutput, {
-      value: "",
-      language: "javascript", // using javascript for JSON syntax highlighting - for some reason folding doesn't work with json
-      minimap: { enabled: false },
-      theme: "vs-dark",
-      fontSize: 14,
-      lineNumbers: "on",
-      renderWhitespace: "selection",
-      formatOnPaste: true,
-      formatOnType: false,
-      wordWrap: "on",
-      bracketPairColorization: { enabled: true },
+      bracketPairColorization: {
+        enabled: true,
+      },
+      contextmenu: true,
+      find: {
+        seedSearchStringFromSelection: "always",
+        autoFindInSelection: "never",
+        addExtraSpaceOnTop: false,
+      },
       folding: true,
       foldingHighlight: true,
-      showFoldingControls: "always",
+      fontSize: 14,
+      formatOnPaste: true,
+      formatOnType: false,
+      // We use JavaScript for JSON syntax highlighting, since folding does not work with JSON.
+      language: "javascript",
+      lineNumbers: "on",
       matchBrackets: "always",
-      contextmenu: true,
-      readOnly: true,
-      find: {
-        addExtraSpaceOnTop: false,
-        autoFindInSelection: "never",
-        seedSearchStringFromSelection: "always",
+      minimap: {
+        enabled: false,
       },
+      readOnly: true,
+      renderWhitespace: "selection",
+      showFoldingControls: "always",
+      theme: "vs-dark",
+      value: "",
+      wordWrap: "on",
     });
   } catch (error) {
     // Allow the next render to try again.
     editorPromise = undefined;
     console.error("Failed to initialize Monaco editor:", error);
-    showToast("❌ Failed to initialize code editor");
+    showToast("Failed to initialize the code editor.");
     throw error;
   }
 }

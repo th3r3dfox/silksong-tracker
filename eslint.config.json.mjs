@@ -11,12 +11,12 @@ import { defineConfig } from "eslint/config";
 
 export default defineConfig([
   {
+    files: ["**/*.json"],
+    language: "json/json",
+
     plugins: {
       json: ESLintPluginJSON,
     },
-
-    files: ["**/*.json"],
-    language: "json/json",
 
     // https://github.com/eslint/json?tab=readme-ov-file#rules
     rules: {

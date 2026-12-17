@@ -16,11 +16,17 @@ const STATUS_LABELS = {
 const ALL_ACTS = [1, 2, 3] as const;
 
 const { values, positionals } = parseArgs({
-  allowPositionals: true,
   options: {
-    json: { type: "boolean", default: false },
-    missing: { type: "boolean", default: false },
+    json: {
+      default: false,
+      type: "boolean",
+    },
+    missing: {
+      default: false,
+      type: "boolean",
+    },
   },
+  allowPositionals: true,
 });
 
 const [filePath] = positionals;
@@ -48,14 +54,17 @@ if (stats !== undefined) {
   );
 }
 
-for (const { title, categories } of CATEGORY_GROUPS) {
+for (const { categories, title } of CATEGORY_GROUPS) {
   console.log(`\n== ${title} ==`);
 
   for (const category of categories) {
     const { cards, obtained, total } = getCategoryView(
       analysis,
       category.items,
-      { acts: ALL_ACTS, showMissingOnly: false },
+      {
+        acts: ALL_ACTS,
+        showMissingOnly: false,
+      },
     );
 
     console.log(`\n${category.label} (${obtained}/${total})`);

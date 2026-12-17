@@ -129,7 +129,7 @@ export function getCategoryView(
   for (const item of items) {
     const result = getItemResultIn(analysis, item);
     const isDone = result.status === "done";
-    if (options.showMissingOnly && isDone) {
+    if (isDone && options.showMissingOnly) {
       continue;
     }
 
@@ -141,5 +141,10 @@ export function getCategoryView(
     });
   }
 
-  return { items, cards, obtained, total };
+  return {
+    items,
+    cards,
+    obtained,
+    total,
+  };
 }

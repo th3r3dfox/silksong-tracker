@@ -1,3 +1,4 @@
+import { isArray } from "complete-common";
 import type { SaveAnalysis } from "../analysis/analyze-save.ts";
 import {
   analyzeManualMarks,
@@ -50,7 +51,10 @@ function getManualAnalysis(): SaveAnalysis {
   }
 
   const analysis = analyzeManualMarks(markedItems, saveAnalysis);
-  manualAnalysis = { analysis, saveAnalysis };
+  manualAnalysis = {
+    analysis,
+    saveAnalysis,
+  };
   return analysis;
 }
 
@@ -112,14 +116,16 @@ function loadMarkedItems(): readonly string[] {
     return [];
   }
 
+  let parsed: unknown;
   try {
-    const parsed: unknown = JSON.parse(stored);
-    return Array.isArray(parsed)
-      ? parsed.filter((value) => typeof value === "string")
-      : [];
+    parsed = JSON.parse(stored);
   } catch {
     return [];
   }
+
+  return isArray(parsed)
+    ? parsed.filter((value) => typeof value === "string")
+    : [];
 }
 
 function saveMarkedItems() {

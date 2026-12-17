@@ -16,39 +16,51 @@ export default defineConfig(
       // which is less confusing. However, it does not seem possible to configure
       // "n/file-extension-in-import" to work with ".ts" file extensions. Thus, we use
       // "import-x/extensions" instead.
-      "n/file-extension-in-import": "off",
       "import-x/extensions": ["warn", "ignorePackages", { fix: true }],
+
+      // We temporarily allow circular references.
+      "import-x/no-cycle": "off",
+
+      // See the comment for "import-x/extensions".
+      "n/file-extension-in-import": "off",
 
       // This codebase mutates parameters in several places.
       "no-param-reassign": "off",
 
-      // We temporarily allow circular references.
-      "import-x/no-cycle": "off",
+      // Each module keeps its own state (such as the loaded save or whether its listeners are
+      // registered) in top-level variables.
+      "unicorn/no-top-level-assignment-in-function": "off",
     },
   },
   {
     // Save analysis must stay free of the DOM so that it can run in tests and scripts.
     files: ["src/analysis/**/*.ts"],
     rules: {
+      "no-restricted-globals": [
+        "warn",
+        {
+          message: "Analysis code must not use the DOM.",
+          name: "document",
+        },
+        {
+          message: "Analysis code must not use the DOM.",
+          name: "window",
+        },
+      ],
       "no-restricted-imports": [
         "warn",
         {
           patterns: [
             {
-              regex: String.raw`(^|/)(elements|render-tab|save-data|save-store|utils)\.ts$`,
               message: "Analysis code must not depend on the DOM or app state.",
+              regex: String.raw`(^|/)(elements|render-tab|save-data|save-store|utils)\.ts$`,
             },
             {
-              regex: String.raw`(^|/)(tabs|components)/`,
               message: "Analysis code must not depend on the DOM or app state.",
+              regex: "(^|/)(tabs|components)/",
             },
           ],
         },
-      ],
-      "no-restricted-globals": [
-        "warn",
-        { name: "document", message: "Analysis code must not use the DOM." },
-        { name: "window", message: "Analysis code must not use the DOM." },
       ],
     },
   },
@@ -56,6 +68,13 @@ export default defineConfig(
     files: ["**/*.test.ts"],
     rules: {
       "import-x/no-extraneous-dependencies": "off",
+    },
+  },
+  {
+    // Tests build and change fake save files in place.
+    files: ["**/*.test.ts", "src/analysis/test-fixtures.ts"],
+    rules: {
+      "complete/type-declaration-immutability": "off",
     },
   },
 );

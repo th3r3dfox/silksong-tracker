@@ -1377,10 +1377,6 @@ input[type="checkbox"]:hover {
   }
 }
 
-html {
-  font-display: swap;
-}
-
 .overlay:not(.hidden) {
   opacity: 1;
   visibility: visible;

@@ -27,7 +27,7 @@ function initWorldMapListeners() {
 }
 
 function renderWorldMapPins() {
-  mapPinsOverlay.innerHTML = "";
+  mapPinsOverlay.replaceChildren();
 
   const currentSrc = worldMap.getAttribute("src") ?? "";
   const currentResolved = resolveMapImageSrc(currentSrc);
@@ -135,13 +135,15 @@ function fuzzyMatch(text: string, pattern: string): boolean {
   let firstMatch = -1;
   let lastMatch = -1;
   for (let ti = 0; ti < t.length && pi < p.length; ti++) {
-    if (t[ti] === p[pi]) {
-      if (firstMatch === -1) {
-        firstMatch = ti;
-      }
-      lastMatch = ti;
-      pi++;
+    if (t[ti] !== p[pi]) {
+      continue;
     }
+
+    if (firstMatch === -1) {
+      firstMatch = ti;
+    }
+    lastMatch = ti;
+    pi++;
   }
   if (pi < p.length) {
     return false;
@@ -152,7 +154,7 @@ function fuzzyMatch(text: string, pattern: string): boolean {
 }
 
 function generateFilterCheckboxes() {
-  mapFilters.innerHTML = "";
+  mapFilters.replaceChildren();
 
   const allItems = collectAllItems();
   const uniqueCategories = new Set<string>();

@@ -1,7 +1,7 @@
 import { BASE_PATH } from "./constants.ts";
 
-export function resolveIconSrc(icon: string | undefined): string {
-  const clean = (icon ?? "").trim();
+export function resolveIconSrc(icon = ""): string {
+  const clean = icon.trim();
   if (clean === "") {
     return "";
   }

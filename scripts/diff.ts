@@ -12,11 +12,17 @@ import { loadSave } from "./load-save.ts";
 const USAGE = "Usage: npm run diff -- <before> <after> [--flags] [--json]";
 
 const { values, positionals } = parseArgs({
-  allowPositionals: true,
   options: {
-    flags: { type: "boolean", default: false },
-    json: { type: "boolean", default: false },
+    flags: {
+      default: false,
+      type: "boolean",
+    },
+    json: {
+      default: false,
+      type: "boolean",
+    },
   },
+  allowPositionals: true,
 });
 
 const [beforePath, afterPath] = positionals;
@@ -40,7 +46,14 @@ const flagChanges = values.flags ? diffRawFlags(beforeSave, afterSave) : [];
 
 if (values.json) {
   console.log(
-    JSON.stringify({ items: itemChanges, flags: flagChanges }, undefined, 2),
+    JSON.stringify(
+      {
+        flags: flagChanges,
+        items: itemChanges,
+      },
+      undefined,
+      2,
+    ),
   );
   process.exit(0);
 }
@@ -54,7 +67,7 @@ function formatResult(result: ItemResult | undefined): string {
     return "absent";
   }
 
-  const { status, value, secrets } = result;
+  const { value, secrets, status } = result;
   const parts: string[] = [status];
   if (typeof value === "number" || typeof value === "string") {
     parts.push(`value ${value}`);

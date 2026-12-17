@@ -34,10 +34,10 @@ function getResults(rawSave: Readonly<Record<string, unknown>>) {
       saveDataFlags,
     );
     return {
-      value,
-      unlocked: countsAsObtained,
-      isDone: status === "done",
       isAccepted: status === "inProgress",
+      isDone: status === "done",
+      unlocked: countsAsObtained,
+      value,
     };
   };
 }
@@ -58,7 +58,7 @@ describe("baseline", () => {
       const getResult = getResults(rawSave);
       const lines = new Set<string>();
       for (const item of collectAllItems()) {
-        const { unlocked, isDone, isAccepted } = getResult(item);
+        const { isAccepted, isDone, unlocked } = getResult(item);
         lines.add(
           `${getManualKey(item)} unlocked=${unlocked} done=${isDone} accepted=${isAccepted}`,
         );
@@ -77,8 +77,10 @@ describe("relic collected but not deposited", () => {
   (rawSave["playerData"] as { Relics: unknown }).Relics = {
     savedData: [
       {
+        Data: {
+          IsCollected: true,
+        },
         Name: relic.type === "relic" ? relic.flag : "",
-        Data: { IsCollected: true },
       },
     ],
   };
@@ -104,7 +106,15 @@ describe("journal entry", () => {
     (
       rawSave["playerData"] as { EnemyJournalKillData: unknown }
     ).EnemyJournalKillData = {
-      list: [{ Name: flag, Record: { Kills: kills, HasBeenSeen: true } }],
+      list: [
+        {
+          Name: flag,
+          Record: {
+            HasBeenSeen: true,
+            Kills: kills,
+          },
+        },
+      ],
     };
     return getResults(rawSave)(entry);
   }

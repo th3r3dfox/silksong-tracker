@@ -1,72 +1,75 @@
 import type { ReadonlyRecord } from "complete-common";
 import { z } from "zod";
 
-const objectWithSavedData = z.object({
-  savedData: z.array(
-    z.object({
-      Data: z.record(z.string(), z.unknown()),
-      Name: z.string(),
+const savedDataEntry = z
+  .object({
+    Data: z.record(z.string(), z.unknown()).readonly(),
+    Name: z.string(),
+  })
+  .readonly();
+
+const objectWithSavedData = z
+  .object({ savedData: z.array(savedDataEntry).readonly() })
+  .readonly();
+
+export type ObjectWithSavedData = z.infer<typeof objectWithSavedData>;
+
+const journalRecord = z
+  .object({
+    HasBeenSeen: z.boolean(),
+    Kills: z.int(),
+  })
+  .readonly();
+
+const journalEntry = z
+  .object({
+    Name: z.string(),
+    Record: journalRecord,
+  })
+  .readonly();
+
+/** A number in older saves and a string in newer ones. */
+const permadeathMode = z.literal([0, 1, 2, 3, "Off", "On", "Dead"]);
+
+const playerData = z
+  .object({
+    BallowGivenKey: z.boolean(),
+    Collectables: objectWithSavedData,
+    CollectedDustCageKey: z.boolean(),
+    collectedWardBossKey: z.boolean(),
+    collectedWardKey: z.boolean(),
+    completionPercentage: z.int(),
+    EnemyJournalKillData: z.object({
+      list: z.array(journalEntry).readonly(),
     }),
-  ),
-});
+    geo: z.int(),
+    HasSlabKeyA: z.boolean(),
+    HasSlabKeyB: z.boolean(),
+    HasSlabKeyC: z.boolean(),
+    MateriumCollected: objectWithSavedData,
+    MementosDeposited: objectWithSavedData,
+    MerchantEnclaveSimpleKey: z.boolean(),
+    permadeathMode: permadeathMode.optional(),
+    playTime: z.number(),
+    PurchasedArchitectKey: z.boolean(),
+    PurchasedBonebottomFaithToken: z.boolean(),
+    QuestCompletionData: objectWithSavedData,
+    Relics: objectWithSavedData,
+    scenesVisited: z.array(z.string()).readonly(),
+    ShellShards: z.int(),
+    ToolEquips: objectWithSavedData,
+    Tools: objectWithSavedData,
+  })
+  .readonly();
 
-// We use `interface` over a `type` for cleaner type hovers.
-// eslint-disable-next-line @typescript-eslint/no-empty-object-type
-export interface ObjectWithSavedData
-  extends z.infer<typeof objectWithSavedData> {}
+const silksongSaveSchema = z
+  .object({
+    playerData,
+    sceneData: z.looseObject({}).readonly(),
+  })
+  .readonly();
 
-const silksongSaveSchema = z.object({
-  playerData: z
-    .object({
-      Collectables: objectWithSavedData,
-      completionPercentage: z.int(),
-      EnemyJournalKillData: z.object({
-        list: z.array(
-          z.object({
-            Name: z.string(),
-            Record: z.object({
-              Kills: z.int(),
-              HasBeenSeen: z.boolean(),
-            }),
-          }),
-        ),
-      }),
-      MateriumCollected: objectWithSavedData,
-      MementosDeposited: objectWithSavedData,
-      geo: z.int(),
-      permadeathMode: z
-        .union([
-          z.union([z.literal(0), z.literal(1), z.literal(2), z.literal(3)]), // num
-          z.union([z.literal("Off"), z.literal("On"), z.literal("Dead")]), // string
-        ])
-        .optional(),
-      playTime: z.number(),
-      QuestCompletionData: objectWithSavedData,
-      Relics: objectWithSavedData,
-      scenesVisited: z.array(z.string()),
-      ShellShards: z.int(),
-      ToolEquips: objectWithSavedData,
-      Tools: objectWithSavedData,
-
-      // Keys
-      PurchasedBonebottomFaithToken: z.boolean(),
-      CollectedDustCageKey: z.boolean(),
-      MerchantEnclaveSimpleKey: z.boolean(),
-      BallowGivenKey: z.boolean(),
-      collectedWardKey: z.boolean(),
-      collectedWardBossKey: z.boolean(),
-      HasSlabKeyC: z.boolean(),
-      HasSlabKeyA: z.boolean(),
-      HasSlabKeyB: z.boolean(),
-      PurchasedArchitectKey: z.boolean(),
-    })
-    .readonly(),
-  sceneData: z.looseObject({}).readonly(),
-});
-
-// We use `interface` over a `type` for cleaner type hovers.
-// eslint-disable-next-line @typescript-eslint/no-empty-object-type
-export interface SilksongSave extends z.infer<typeof silksongSaveSchema> {}
+export type SilksongSave = z.infer<typeof silksongSaveSchema>;
 
 export async function parseSilksongSave(
   saveFile: ReadonlyRecord<string, unknown>,

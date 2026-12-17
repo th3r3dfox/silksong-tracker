@@ -13,7 +13,7 @@ export function renderSaveHeader(analysis: SaveAnalysis | undefined): void {
   const stats = analysis?.stats;
   if (stats === undefined) {
     modeBanner.classList.add("hidden");
-    modeBanner.innerHTML = "";
+    modeBanner.replaceChildren();
     completionValue.textContent = "0%";
     playtimeValue.textContent = "0h 00m";
     rosariesValue.textContent = "0";
@@ -29,9 +29,15 @@ export function renderSaveHeader(analysis: SaveAnalysis | undefined): void {
   shardsValue.textContent = stats.shellShards.toString();
 
   const isSteelSoul = analysis?.mode === "steel";
-  modeBanner.innerHTML = isSteelSoul
-    ? `<img src="${BASE_PATH}/assets/icons/Steel_Soul_Icon.png" alt="Steel Soul" class="mode-icon"> STEEL SOUL SAVE LOADED`
-    : "NORMAL SAVE LOADED";
+  if (isSteelSoul) {
+    const icon = document.createElement("img");
+    icon.src = `${BASE_PATH}/assets/icons/Steel_Soul_Icon.png`;
+    icon.alt = "Steel Soul";
+    icon.className = "mode-icon";
+    modeBanner.replaceChildren(icon, " STEEL SOUL SAVE LOADED");
+  } else {
+    modeBanner.replaceChildren("NORMAL SAVE LOADED");
+  }
   modeBanner.classList.remove("hidden");
   modeBanner.classList.toggle("steel", isSteelSoul);
 }

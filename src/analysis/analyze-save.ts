@@ -89,9 +89,9 @@ function getManualResult(
 ): ItemResult {
   return {
     value: undefined,
+    secrets: saveResult?.secrets ?? [],
     status: marked ? "done" : "missing",
     countsAsObtained: marked,
-    secrets: saveResult?.secrets ?? [],
   };
 }
 
@@ -125,7 +125,10 @@ export function setManualMark(
   const current = analysis.items[key];
   return {
     ...analysis,
-    items: { ...analysis.items, [key]: getManualResult(marked, current) },
+    items: {
+      ...analysis.items,
+      [key]: getManualResult(marked, current),
+    },
   };
 }
 

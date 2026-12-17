@@ -11,9 +11,9 @@ import { updateTabRawSaveData } from "./tabs/raw-save.ts";
 
 const TAB_TO_UPDATE_FUNCTION = {
   allprogress: updateTabProgress,
-  rawsave: updateTabRawSaveData,
-  map: updateTabMap,
   credits: updateTabCredits,
+  map: updateTabMap,
+  rawsave: updateTabRawSaveData,
 } as const;
 
 export const TABS = Object.keys(TAB_TO_UPDATE_FUNCTION) as ReadonlyArray<
@@ -49,12 +49,14 @@ export function renderActiveTab(): void {
     return;
   }
 
-  const result = TAB_TO_UPDATE_FUNCTION[activeTab]();
+  // eslint-disable-next-line @typescript-eslint/no-floating-promises
+  updateTab(activeTab);
+}
 
-  // Handle promise if the function returns one.
-  if (result instanceof Promise) {
-    result.catch((error: unknown) => {
-      console.error(`Error updating ${activeTab} tab:`, error);
-    });
+async function updateTab(tab: Tab) {
+  try {
+    await TAB_TO_UPDATE_FUNCTION[tab]();
+  } catch (error) {
+    console.error(`Error updating ${tab} tab:`, error);
   }
 }

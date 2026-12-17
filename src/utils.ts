@@ -19,3 +19,25 @@ export function showToast(message: string): void {
     toast.remove();
   }, 2500);
 }
+
+export async function copyToClipboard(
+  text: string,
+  successMessage: string,
+): Promise<void> {
+  try {
+    await navigator.clipboard.writeText(text);
+  } catch (error) {
+    console.error("Clipboard error:", error);
+    showToast("Unable to copy to the clipboard.");
+    return;
+  }
+
+  showToast(successMessage);
+}
+
+/** Creates a Font Awesome icon, such as "fa-arrow-up". */
+export function createIcon(name: string): HTMLElement {
+  const icon = document.createElement("i");
+  icon.className = `fa-solid ${name}`;
+  return icon;
+}

@@ -31,7 +31,11 @@ export function diffAnalyses(
     const beforeResult = before.items[key];
     const afterResult = after.items[key];
     if (JSON.stringify(beforeResult) !== JSON.stringify(afterResult)) {
-      changes.push({ key, before: beforeResult, after: afterResult });
+      changes.push({
+        key,
+        before: beforeResult,
+        after: afterResult,
+      });
     }
   }
 
@@ -119,7 +123,11 @@ function diffMaps(
     const beforeValue = before.get(path);
     const afterValue = after.get(path);
     if (JSON.stringify(beforeValue) !== JSON.stringify(afterValue)) {
-      changes.push({ path, before: beforeValue, after: afterValue });
+      changes.push({
+        path,
+        before: beforeValue,
+        after: afterValue,
+      });
     }
   }
 

@@ -90,5 +90,8 @@ export function getCategoryCompletion<T extends CompletionItem>(
       Math.floor(obtainedItems / completionItemsNeeded) * completionPercent;
   }
 
-  return { obtained, total };
+  return {
+    obtained,
+    total,
+  };
 }

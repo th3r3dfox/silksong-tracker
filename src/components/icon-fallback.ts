@@ -22,5 +22,5 @@ function handleIconLoadError(event: Event) {
 /** Shows a placeholder for any item icon that fails to load. */
 export function initIconFallback(): void {
   // The "error" event does not bubble, so it has to be caught in the capture phase.
-  document.addEventListener("error", handleIconLoadError, true);
+  document.addEventListener("error", handleIconLoadError, { capture: true });
 }

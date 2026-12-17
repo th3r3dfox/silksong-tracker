@@ -5,15 +5,15 @@ import type { Item } from "./Item.ts";
  * of JSON data files and organize items into logical sections. (e.g. "Bosses", "Main Wishes", etc.)
  */
 export interface Category {
-  label: string;
-  description: string;
-  items: Item[];
+  readonly label: string;
+  readonly description: string;
+  readonly items: readonly Item[];
 
   /** How much each item adds to the in-game completion percentage. */
-  completionPercent?: number;
+  readonly completionPercent?: number;
 
   /**
    * How many items are needed for one upgrade that adds "completionPercent" (e.g. 4 mask shards).
    */
-  completionItemsNeeded?: number;
+  readonly completionItemsNeeded?: number;
 }

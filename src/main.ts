@@ -25,15 +25,15 @@ import { renderActiveTab } from "./render-tab.ts";
 import { clearAllData, handleSaveFile } from "./save-data.ts";
 import { initWorldMapPins } from "./tabs/map-pins.ts";
 import { initRawSaveData } from "./tabs/raw-save.ts";
-import { showToast } from "./utils.ts";
+import { copyToClipboard, showToast } from "./utils.ts";
 
 const WINDOWS_SAVE_PATH = String.raw`%USERPROFILE%\AppData\LocalLow\Team Cherry\Hollow Knight Silksong`;
 
 const SAVE_PATHS: ReadonlyMap<string, string> = new Map([
-  ["windows", WINDOWS_SAVE_PATH],
-  ["mac", "~/Library/Application Support/unity.Team-Cherry.Silksong"],
   ["linux", "~/.config/unity3d/Team Cherry/Hollow Knight Silksong"],
+  ["mac", "~/Library/Application Support/unity.Team-Cherry.Silksong"],
   ["steam", WINDOWS_SAVE_PATH],
+  ["windows", WINDOWS_SAVE_PATH],
 ]);
 
 const STEAM_CLOUD_URL =
@@ -110,10 +110,12 @@ function initUploadModal() {
     fileInput.click();
   });
   dropzone.addEventListener("keydown", (e) => {
-    if (e.key === "Enter" || e.key === " ") {
-      e.preventDefault();
-      fileInput.click();
+    if (!(e.key === "Enter" || e.key === " ")) {
+      return;
     }
+
+    e.preventDefault();
+    fileInput.click();
   });
 
   for (const type of ["dragenter", "dragover"]) {
@@ -162,19 +164,12 @@ function initUploadModal() {
           return;
         }
 
-        showToast(`❌ No path available for: ${key}`);
+        showToast(`No path available for: ${key}`);
         return;
       }
 
-      navigator.clipboard
-        .writeText(path)
-        .then(() => {
-          showToast("📋 Path copied to clipboard!");
-        })
-        .catch((error: unknown) => {
-          console.error("Clipboard error:", error);
-          showToast("❌ Unable to copy path.");
-        });
+      // eslint-disable-next-line @typescript-eslint/no-floating-promises
+      copyToClipboard(path, "Path copied to clipboard!");
     });
   }
 }
@@ -192,10 +187,12 @@ function initInfoModal() {
   });
 
   document.addEventListener("keydown", (e) => {
-    if (e.key === "Escape") {
-      closeInfoModalFunc();
-      uploadOverlay.classList.add("hidden");
+    if (e.key !== "Escape") {
+      return;
     }
+
+    closeInfoModalFunc();
+    uploadOverlay.classList.add("hidden");
   });
 }
 

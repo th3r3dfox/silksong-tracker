@@ -21,6 +21,7 @@ const config = {
     "eslint", // This is provided by "complete-lint".
     "eslint-config-complete", // This is provided by "complete-lint".
     "complete-lint", // This is a linting meta-package.
+    "complete-tsconfig", // This is provided by "complete-lint".
   ],
 };
 

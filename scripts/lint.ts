@@ -19,16 +19,13 @@ const REPO_ROOT = path.resolve(import.meta.dirname, "..");
  * allowed to have non-ASCII characters.
  */
 const ALLOWED_UNICODE_MAP = new ReadonlyMap<string, readonly string[]>([
-  ["index.html", ["✕"]],
-  ["item-modal.ts", ["✕"]],
-  ["main.ts", ["📋", "❌"]],
-  ["overview.md", ["│", "├", "└", "─"]],
-  ["raw-save.ts", ["📋", "❌"]],
-  ["WhatDidIPickUp.cs", ["’"]],
+  ["index.html", ["\u{2715}"]],
+  ["overview.md", ["\u{2502}", "\u{251C}", "\u{2514}", "\u{2500}"]],
+  ["WhatDidIPickUp.cs", ["\u{2019}"]],
 ]);
 
 async function getDataJSONFilePaths(): Promise<readonly string[]> {
-  const repoRoot = path.join(import.meta.dirname, "..");
+  const repoRoot = path.resolve(import.meta.dirname, "..");
   const dataPath = path.join(repoRoot, "src", "data");
   const filePaths = await getFilePathsInDirectory(dataPath);
 
@@ -42,7 +39,7 @@ const CHECK_JSON_SCHEMA_COMMANDS: readonly string[] = await (async () => {
   const jsonFilePaths = await getDataJSONFilePaths();
 
   return jsonFilePaths.map((jsonFilePath) => {
-    const { name, dir } = path.parse(jsonFilePath);
+    const { dir, name } = path.parse(jsonFilePath);
     const schemaFilePath = path.join(dir, `${name}.schema.json`);
     return `ajv validate -c ajv-formats -d ${jsonFilePath} -s ${schemaFilePath}`;
   });
@@ -53,33 +50,34 @@ async function checkForIllegalCharacters() {
   const ignoredExtensionsGlob = ignoredExtensions.map(
     (extension) => `**/*.${extension}`,
   );
-  const ignore = [...ignoredExtensionsGlob, "scripts/lint.ts"]; // We must also ignore this file.
   const filePaths = await globby("**", {
-    cwd: REPO_ROOT,
     absolute: true,
+    cwd: REPO_ROOT,
     gitignore: true,
-    ignore,
+    ignore: ignoredExtensionsGlob,
   });
 
   const fileInfos = await Promise.all(
     filePaths.map(async (filePath) => ({
-      filePath,
       fileContents: await readFile(filePath),
+      filePath,
     })),
   );
 
   for (const fileInfo of fileInfos) {
-    const { filePath, fileContents } = fileInfo;
+    const { fileContents, filePath } = fileInfo;
 
-    if (!isASCII(fileContents)) {
-      const fileName = path.basename(filePath);
-      const allowedEmoji = ALLOWED_UNICODE_MAP.get(fileName) ?? [];
-      for (const character of fileContents) {
-        if (!isASCII(character) && !includes(allowedEmoji, character)) {
-          throw new Error(
-            `The character of "${character}" is not allowed in file "${filePath}". Please remove it. Alternatively, if this character is needed, add it to the unicode whitelist in the "lint.ts" file.`,
-          );
-        }
+    if (isASCII(fileContents)) {
+      continue;
+    }
+
+    const fileName = path.basename(filePath);
+    const allowedEmoji = ALLOWED_UNICODE_MAP.get(fileName) ?? [];
+    for (const character of fileContents) {
+      if (!isASCII(character) && !includes(allowedEmoji, character)) {
+        throw new Error(
+          `The character of "${character}" is not allowed in file "${filePath}". Please remove it. Alternatively, if this character is needed, add it to the unicode whitelist in the "lint.ts" file.`,
+        );
       }
     }
   }

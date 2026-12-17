@@ -13,7 +13,7 @@ export async function loadSave(
   const rawSave: unknown =
     path.extname(filePath).toLowerCase() === ".json"
       ? JSON.parse(fileContents.toString("utf8"))
-      : decodeSilksongSave(new Uint8Array(fileContents).buffer);
+      : decodeSilksongSave(Uint8Array.from(fileContents).buffer);
 
   if (!isObject(rawSave) || (await parseSilksongSave(rawSave)) === undefined) {
     console.error(`Not a valid Silksong save file: ${filePath}`);

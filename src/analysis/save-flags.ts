@@ -33,24 +33,25 @@ export function getSaveFileFlags(
       return;
     }
 
-    if (isObject(node)) {
-      const { SceneName, ID, Value } = node;
+    if (!isObject(node)) {
+      return;
+    }
 
-      if (SceneName !== undefined && ID !== undefined && Value !== undefined) {
-        assertString(SceneName, 'The "SceneName" property is not a string.');
-        assertString(ID, 'The "ID" property is not a string.');
-        if (typeof Value !== "number" && typeof Value !== "boolean") {
-          throw new TypeError(
-            `The "Value" property has an unknown type of: ${typeof Value}`,
-          );
-        }
-
-        mark(SceneName, ID, Value);
+    const { SceneName, ID, Value } = node;
+    if (SceneName !== undefined && ID !== undefined && Value !== undefined) {
+      assertString(SceneName, 'The "SceneName" property is not a string.');
+      assertString(ID, 'The "ID" property is not a string.');
+      if (typeof Value !== "number" && typeof Value !== "boolean") {
+        throw new TypeError(
+          `The "Value" property has an unknown type of: ${typeof Value}`,
+        );
       }
 
-      for (const value of Object.values(node)) {
-        walk(value);
-      }
+      mark(SceneName, ID, Value);
+    }
+
+    for (const value of Object.values(node)) {
+      walk(value);
     }
   }
 

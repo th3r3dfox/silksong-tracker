@@ -36,8 +36,13 @@ import { allProgressGrid, tocList } from "../elements.ts";
 import { notifyProgressChanged } from "../progress-events.ts";
 import type { Category } from "../types/Category.ts";
 import type { Item } from "../types/Item.ts";
+import { createIcon } from "../utils.ts";
 
-const ROMAN_ACTS = { 1: "I", 2: "II", 3: "III" } as const;
+const ROMAN_ACTS = {
+  1: "I",
+  2: "II",
+  3: "III",
+} as const;
 
 /** For each manual tracking key, the functions that re-render the sections containing that item. */
 const sectionRenderers = new Map<string, Array<() => unknown>>();
@@ -56,11 +61,11 @@ export function updateTabProgress(): void {
   initProgressListeners();
   const spoilerOn = showSpoilers.checked;
   const showMissingOnly = showOnlyMissing.checked;
-  allProgressGrid.innerHTML = "";
+  allProgressGrid.replaceChildren();
   sectionRenderers.clear();
   resetVirtualBlocks();
 
-  for (const { title, categories } of CATEGORY_GROUPS) {
+  for (const { categories, title } of CATEGORY_GROUPS) {
     const categoryHeader = document.createElement("h2");
     categoryHeader.className = "category-header";
     categoryHeader.textContent = title;
@@ -132,7 +137,9 @@ export function updateTabProgress(): void {
         }
 
         if (heading.id !== "") {
-          const tocLink = tocList.querySelector(`a[href="#${heading.id}"]`);
+          const tocLink = tocList.querySelector(
+            `a[href="#${CSS.escape(heading.id)}"]`,
+          );
           if (tocLink !== null) {
             tocLink.textContent = getHeadingText(heading);
           }
@@ -146,15 +153,22 @@ export function updateTabProgress(): void {
         block.cardCount = visible;
         section.style.display = showMissingOnly && visible === 0 ? "none" : "";
 
-        return { filteredItems: view.items, visible };
+        return {
+          filteredItems: view.items,
+          visible,
+        };
       };
 
       // Blocks start unmounted; the observer mounts the ones near the viewport.
-      const block = createVirtualBlock(section, subgrid, renderSection);
+      const block = createVirtualBlock(section, subgrid, (mountedBlock) => {
+        renderSection(mountedBlock);
+      });
 
       for (const item of items) {
         const renderers = sectionRenderers.get(getManualKey(item)) ?? [];
-        renderers.push(() => renderSection(block));
+        renderers.push(() => {
+          renderSection(block);
+        });
         sectionRenderers.set(getManualKey(item), renderers);
       }
 
@@ -202,13 +216,15 @@ function initProgressListeners() {
   allProgressGrid.addEventListener("mouseout", handleGridMouseOut);
 }
 
+// DOM elements are mutable.
+// eslint-disable-next-line complete/type-declaration-immutability
 interface CardData {
-  item: Item;
-  img: HTMLImageElement;
-  iconPath: string;
-  lockedPath: string;
+  readonly item: Item;
+  readonly img: HTMLImageElement;
+  readonly iconPath: string;
+  readonly lockedPath: string;
   /** Whether the real icon is shown while hovering (locked cards only). */
-  revealOnHover: boolean;
+  readonly revealOnHover: boolean;
 }
 
 const cardData = new WeakMap<Element, CardData>();
@@ -226,7 +242,12 @@ function getCardFromEvent(
   }
 
   const data = cardData.get(card);
-  return data === undefined ? undefined : { card, data };
+  return data === undefined
+    ? undefined
+    : {
+        card,
+        data,
+      };
 }
 
 function handleGridClick(event: MouseEvent) {
@@ -254,10 +275,12 @@ function handleGridMouseOver(event: MouseEvent) {
   }
 
   const { card, data } = found;
-  if (data.revealOnHover && card.classList.contains("locked")) {
-    data.img.src = data.iconPath;
-    card.classList.remove("locked");
+  if (!(data.revealOnHover && card.classList.contains("locked"))) {
+    return;
   }
+
+  data.img.src = data.iconPath;
+  card.classList.remove("locked");
 }
 
 function handleGridMouseOut(event: MouseEvent) {
@@ -270,8 +293,8 @@ function handleGridMouseOut(event: MouseEvent) {
   const movedWithinCard =
     event.relatedTarget instanceof Node && card.contains(event.relatedTarget);
   if (
-    !data.revealOnHover
-    || movedWithinCard
+    movedWithinCard
+    || !data.revealOnHover
     || card.classList.contains("locked")
   ) {
     return;
@@ -279,8 +302,8 @@ function handleGridMouseOut(event: MouseEvent) {
 
   data.img.src = data.lockedPath;
 
-  // eslint-disable-next-line no-void
-  void data.img.offsetWidth;
+  // Reading the layout forces a reflow, so that the transition to the locked state plays again.
+  data.img.getBoundingClientRect();
 
   card.classList.add("locked");
 }
@@ -295,7 +318,7 @@ function renderGenericGrid(
   cards: ReturnType<typeof getCategoryView>["cards"],
   spoilerOn: boolean,
 ): number {
-  containerElement.innerHTML = "";
+  containerElement.replaceChildren();
 
   const manual = isManualMode();
   const tracking = getActiveAnalysis() !== undefined;
@@ -321,7 +344,7 @@ function renderGenericGrid(
       const upgradeIcon = document.createElement("span");
       upgradeIcon.className = "upgrade-icon";
       upgradeIcon.title = "Upgrade of another tool";
-      upgradeIcon.innerHTML = '<i class="fa-solid fa-arrow-up"></i>';
+      upgradeIcon.append(createIcon("fa-arrow-up"));
       div.append(upgradeIcon);
     }
 
@@ -350,7 +373,7 @@ function renderGenericGrid(
       const unob = document.createElement("span");
       unob.className = "missable-icon unobtainable-icon";
       unob.title = "Mutually exclusive item  only one of these can be obtained";
-      unob.innerHTML = '<i class="fa-solid fa-code-branch"></i>';
+      unob.append(createIcon("fa-code-branch"));
       div.append(unob);
     }
 
@@ -378,7 +401,7 @@ function renderGenericGrid(
     } else if (isAccepted) {
       img.src = iconPath;
       div.classList.add("accepted");
-    } else if (item.unobtainable === true && tracking) {
+    } else if (tracking && item.unobtainable === true) {
       img.src = iconPath;
       div.classList.add("unobtainable");
     } else if (spoilerOn) {
@@ -406,12 +429,14 @@ function renderGenericGrid(
     }
 
     // Journal counter
-    if (item.type === "journal" && !manual) {
+    if (!manual && item.type === "journal") {
       const current = Number.isFinite(Number(value)) ? Number(value) : 0;
       const counter = document.createElement("span");
       counter.className = "journal-counter";
       counter.textContent =
-        current >= item.required ? `${current}` : `${current}/${item.required}`;
+        current >= item.required
+          ? String(current)
+          : `${current}/${item.required}`;
       div.append(counter);
     }
 
@@ -424,11 +449,17 @@ function renderGenericGrid(
       infoButton.className = "manual-info-btn";
       infoButton.title = "Show details";
       infoButton.setAttribute("aria-label", `Show details for ${item.label}`);
-      infoButton.innerHTML = '<i class="fa-solid fa-circle-info"></i>';
+      infoButton.append(createIcon("fa-circle-info"));
       div.append(infoButton);
     }
 
-    cardData.set(div, { item, img, iconPath, lockedPath, revealOnHover });
+    cardData.set(div, {
+      item,
+      img,
+      iconPath,
+      lockedPath,
+      revealOnHover,
+    });
     containerElement.append(div);
     renderedCount++;
   }

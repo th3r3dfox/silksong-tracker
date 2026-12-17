@@ -1,6 +1,6 @@
 /** Helper function to lower case a string, replace all whitespace with a single space, and trim. */
 export function normalizeString(string: string): string {
-  return string.toLowerCase().replaceAll(/\s+/g, " ").trim();
+  return string.toLowerCase().replaceAll(/\s+/gv, " ").trim();
 }
 
 /**
@@ -10,8 +10,8 @@ export function normalizeString(string: string): string {
 export function normalizeStringWithUnderscores(string: string): string {
   return string
     .trim()
-    .replaceAll(/\s+/g, "_")
-    .replaceAll(/[^\w.]/g, "_");
+    .replaceAll(/\s+/gv, "_")
+    .replaceAll(/[^\w.]/gv, "_");
 }
 
 /** Escapes text for use inside HTML, including inside double-quoted attributes. */

@@ -18,7 +18,7 @@ export function getHeadingText(heading: Element): string {
 }
 
 export function buildDynamicTOC(): void {
-  tocList.innerHTML = "";
+  tocList.replaceChildren();
 
   const headers = getHTMLElements(
     document,
@@ -41,8 +41,8 @@ export function buildDynamicTOC(): void {
     if (header.id === "") {
       const cleanId = text
         .toLowerCase()
-        .replaceAll(/\s+/g, "-")
-        .replaceAll(/[^\w-]/g, "");
+        .replaceAll(/\s+/gv, "-")
+        .replaceAll(/[^\w\-]/gv, "");
       const baseId = `section-${cleanId}`;
       let id = baseId;
       for (let i = 2; usedIds.has(id); i++) {
@@ -81,23 +81,6 @@ export function buildDynamicTOC(): void {
       currentSubList.append(subLi);
     }
   }
-
-  if (document.querySelector(".toc-legend")) {
-    return;
-  }
-
-  // Append legend block at the bottom of the TOC.
-  const legendBlock = document.createElement("div");
-  legendBlock.className = "toc-legend";
-  legendBlock.innerHTML = `
-    <div class="legend-title">Legend</div>
-    <ul class="legend-list">
-      <li><i class="fa-solid fa-arrow-up"></i> Upgrade of another tool</li>
-      <li><i class="fa-solid fa-code-branch"></i> Mutually exclusive item</li>
-      <li><span class="legend-missable">!</span> Missable item</li>
-    </ul>
-  `;
-  tocList.parentElement?.append(legendBlock);
 }
 
 export function initScrollSpy(): void {
@@ -166,8 +149,8 @@ export function initScrollSpy(): void {
       }
     },
     {
-      threshold: 0.6, // At least 60% visible is required
       rootMargin: "-10% 0px -40% 0px", // Delays the change slightly
+      threshold: 0.6, // At least 60% visible is required
     },
   );
 

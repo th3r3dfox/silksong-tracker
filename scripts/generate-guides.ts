@@ -18,13 +18,16 @@ import type { Item } from "../src/types/Item.ts";
 type DataFileName = keyof typeof DATA_FILES;
 
 interface Guide {
-  slug: string;
-  label: string;
-  section: string;
-  description: string;
-  title?: string;
-  completionTotal?: number;
-  groups: ReadonlyArray<{ label: string; items: readonly Item[] }>;
+  readonly slug: string;
+  readonly label: string;
+  readonly section: string;
+  readonly description: string;
+  readonly title?: string;
+  readonly completionTotal?: number;
+  readonly groups: ReadonlyArray<{
+    readonly label: string;
+    readonly items: readonly Item[];
+  }>;
 }
 
 const SITE_URL = `https://th3r3dfox.github.io${BASE_PATH}`;
@@ -36,8 +39,8 @@ const EXCLUDED_CATEGORIES = new ReadonlySet<string>(["Materium"]);
 // Names that match what players search for better than the internal category names.
 const LABEL_OVERRIDES: ReadonlyMap<string, string> = new Map([
   ["Cylinder", "Psalm Cylinders"],
-  ["Silk Spools", "Spool Fragments"],
   ["Silkeater", "Silkeaters"],
+  ["Silk Spools", "Spool Fragments"],
 ]);
 
 const MODE_TAGS: ReadonlyMap<string, string> = new Map([
@@ -58,8 +61,8 @@ function slugify(text: string): string {
   return text
     .toLowerCase()
     .replaceAll("'", "")
-    .replaceAll(/[^\da-z]+/g, "-")
-    .replaceAll(/^-|-$/g, "");
+    .replaceAll(/[^\da-z]+/gv, "-")
+    .replaceAll(/^-|-$/gv, "");
 }
 
 /** The completion tag shown on each item that counts towards the in-game percentage. */
@@ -107,12 +110,17 @@ function singleCategoryGuides(
     .map((category) => {
       const label = LABEL_OVERRIDES.get(category.label) ?? category.label;
       return {
-        slug: slugify(label),
+        completionTotal: registerCompletion(category),
+        description: category.description,
+        groups: [
+          {
+            items: category.items,
+            label: "",
+          },
+        ],
         label,
         section,
-        description: category.description,
-        completionTotal: registerCompletion(category),
-        groups: [{ label: "", items: category.items }],
+        slug: slugify(label),
       };
     })
     .filter((guide) => countItems(guide) >= MIN_ITEMS);
@@ -130,8 +138,8 @@ function mergedGuide(
     section,
     description,
     groups: DATA_FILES[fileName].map((category) => ({
-      label: category.label,
       items: category.items,
+      label: category.label,
     })),
   };
 }
@@ -185,10 +193,10 @@ function getGuides(): readonly Guide[] {
 }
 
 function pageTitle(guide: Guide): string {
-  if (guide.title !== undefined) {
-    return guide.title;
-  }
-  return `All ${countItems(guide)} ${guide.label} in Silksong - Locations and Checklist`;
+  return (
+    guide.title
+    ?? `All ${countItems(guide)} ${guide.label} in Silksong - Locations and Checklist`
+  );
 }
 
 function metaDescription(guide: Guide): string {
@@ -206,7 +214,7 @@ function renderHead(
   const scripts = jsonLD
     .map(
       (data) =>
-        `<script type="application/ld+json">${JSON.stringify(data).replaceAll("<", String.raw`<`)}</script>`,
+        `<script type="application/ld+json">${JSON.stringify(data).replaceAll("<", String.raw`\u003c`)}</script>`,
     )
     .join("\n    ");
 
@@ -264,26 +272,29 @@ function renderItem(item: Item, areas: ReadonlyMap<string, string>): string {
   const group = item.group?.trim() === "" ? undefined : item.group;
   const tags = [
     {
-      text: completionTags.get(item),
       className: "tag-gold",
+      text: completionTags.get(item),
     },
     {
-      text: ACT_NAMES.get(item.act),
       className: "",
+      text: ACT_NAMES.get(item.act),
     },
-    { text: area, className: "" },
     {
+      className: "",
+      text: area,
+    },
+    {
+      className: "",
       text:
         group === undefined ? undefined : `Only one ${group} can be obtained`,
-      className: "",
     },
     {
+      className: "",
       text: MODE_TAGS.get(item.mode ?? ""),
-      className: "",
     },
     {
-      text: item.missable === true ? "Missable" : undefined,
       className: "tag-warn",
+      text: item.missable === true ? "Missable" : undefined,
     },
   ]
     .filter((tag) => tag.text !== undefined && tag.text !== "")
@@ -330,29 +341,34 @@ function renderGuide(
       itemListElement: [
         {
           "@type": "ListItem",
-          position: 1,
-          name: "Silksong Tracker",
           item: `${SITE_URL}/`,
+          name: "Silksong Tracker",
+          position: 1,
         },
         {
           "@type": "ListItem",
-          position: 2,
-          name: "Guides",
           item: `${SITE_URL}/guides/`,
+          name: "Guides",
+          position: 2,
         },
-        { "@type": "ListItem", position: 3, name: guide.label, item: url },
+        {
+          "@type": "ListItem",
+          item: url,
+          name: guide.label,
+          position: 3,
+        },
       ],
     },
     {
       "@context": "https://schema.org",
       "@type": "ItemList",
-      name: `${guide.label} in Hollow Knight: Silksong`,
-      numberOfItems: allItems.length,
       itemListElement: allItems.map((item, index) => ({
         "@type": "ListItem",
-        position: index + 1,
         name: item.label,
+        position: index + 1,
       })),
+      name: `${guide.label} in Hollow Knight: Silksong`,
+      numberOfItems: allItems.length,
     },
   ];
 
@@ -452,13 +468,13 @@ function renderIndex(guides: readonly Guide[]): string {
     {
       "@context": "https://schema.org",
       "@type": "CollectionPage",
-      name: title,
-      url,
       isPartOf: {
         "@type": "WebSite",
         name: "Silksong Tracker",
         url: `${SITE_URL}/`,
       },
+      name: title,
+      url,
     },
   ];
 
@@ -485,7 +501,8 @@ function renderIndex(guides: readonly Guide[]): string {
 }
 
 function renderSitemap(guides: readonly Guide[]): string {
-  const today = new Date().toISOString().slice(0, 10);
+  const now = new Date();
+  const today = now.toISOString().slice(0, 10);
   const urls = [
     `${SITE_URL}/`,
     `${SITE_URL}/guides/`,

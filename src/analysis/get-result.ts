@@ -1,3 +1,4 @@
+import { isArray } from "complete-common";
 import type { SilksongSave } from "../save-parser.ts";
 import type { Item } from "../types/Item.ts";
 import { getSecretAreas } from "./get-value.ts";
@@ -10,9 +11,18 @@ export interface ItemStatusResult {
   readonly countsAsObtained: boolean;
 }
 
-const MISSING = { status: "missing", countsAsObtained: false } as const;
-const IN_PROGRESS = { status: "inProgress", countsAsObtained: false } as const;
-const DONE = { status: "done", countsAsObtained: true } as const;
+const MISSING = {
+  countsAsObtained: false,
+  status: "missing",
+} as const;
+const IN_PROGRESS = {
+  countsAsObtained: false,
+  status: "inProgress",
+} as const;
+const DONE = {
+  countsAsObtained: true,
+  status: "done",
+} as const;
 
 function toNumber(value: unknown): number {
   return typeof value === "number" && Number.isFinite(value) ? value : 0;
@@ -82,7 +92,10 @@ export function getItemResult(
         return DONE;
       }
       return value === "collected"
-        ? { status: "inProgress", countsAsObtained: true }
+        ? {
+            status: "inProgress",
+            countsAsObtained: true,
+          }
         : MISSING;
     }
 
@@ -95,7 +108,7 @@ export function getItemResult(
     }
 
     case "anyOf": {
-      const anyOfValues: readonly unknown[] = Array.isArray(value) ? value : [];
+      const anyOfValues: readonly unknown[] = isArray(value) ? value : [];
       return doneIf(
         item.anyOf.some((check, index) =>
           isCheckDone(check, anyOfValues[index]),

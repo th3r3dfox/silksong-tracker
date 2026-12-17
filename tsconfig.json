@@ -22,8 +22,16 @@
     "module": "esnext",
     "moduleResolution": "bundler",
 
-    // Needed to support the `cause` property in the `Error` constructor.
-    "target": "ES2022",
-    "lib": ["DOM", "ES2022"],
+    // Needed to support the "v" flag in regular expressions.
+    "target": "ES2024",
+    "lib": ["DOM", "ES2024"],
+
+    // The types of "@monaco-editor/loader" import this path, which the "exports" field of
+    // "monaco-editor" does not resolve to its type declarations.
+    "paths": {
+      "monaco-editor/esm/vs/editor/editor.api": [
+        "./node_modules/monaco-editor/esm/vs/editor/editor.api.d.ts",
+      ],
+    },
   },
 }

@@ -27,37 +27,41 @@ function removeHeader(bytes: Uint8Array) {
   return withoutHeader.subarray(lengthCount);
 }
 
+function decryptSave(arrayBuffer: ArrayBuffer): unknown {
+  const bytes = new Uint8Array(arrayBuffer);
+
+  // Step 1: Remove Unity/C# header
+  const bytesWithoutHeader = removeHeader(bytes);
+
+  // Step 2: Convert to base64 string (chunked for safety)
+  let b64String = "";
+  const CHUNK_SIZE = 0x80_00;
+  for (let i = 0; i < bytesWithoutHeader.length; i += CHUNK_SIZE) {
+    b64String += String.fromCodePoint(
+      ...bytesWithoutHeader.slice(i, i + CHUNK_SIZE),
+    );
+  }
+
+  // Step 3: Decrypt AES ECB PKCS7
+  const encryptedWords = CryptoJS.enc.Base64.parse(b64String);
+  const cipherParams = CryptoJS.lib.CipherParams.create({
+    ciphertext: encryptedWords,
+  });
+  const key = CryptoJS.enc.Utf8.parse(AES_KEY_STRING);
+
+  const decrypted = CryptoJS.AES.decrypt(cipherParams, key, {
+    mode: CryptoJS.mode.ECB,
+    padding: CryptoJS.pad.Pkcs7,
+  });
+
+  const jsonString = CryptoJS.enc.Utf8.stringify(decrypted);
+  return JSON.parse(jsonString);
+}
+
 /** Decodes a Hollow Knight: Silksong .dat save file. */
 export function decodeSilksongSave(arrayBuffer: ArrayBuffer): unknown {
   try {
-    const bytes = new Uint8Array(arrayBuffer);
-
-    // Step 1: Remove Unity/C# header
-    const bytesWithoutHeader = removeHeader(bytes);
-
-    // Step 2: Convert to base64 string (chunked for safety)
-    let b64String = "";
-    const CHUNK_SIZE = 0x80_00;
-    for (let i = 0; i < bytesWithoutHeader.length; i += CHUNK_SIZE) {
-      b64String += String.fromCodePoint(
-        ...bytesWithoutHeader.slice(i, i + CHUNK_SIZE),
-      );
-    }
-
-    // Step 3: Decrypt AES ECB PKCS7
-    const encryptedWords = CryptoJS.enc.Base64.parse(b64String);
-    const cipherParams = CryptoJS.lib.CipherParams.create({
-      ciphertext: encryptedWords,
-    });
-    const key = CryptoJS.enc.Utf8.parse(AES_KEY_STRING);
-
-    const decrypted = CryptoJS.AES.decrypt(cipherParams, key, {
-      mode: CryptoJS.mode.ECB,
-      padding: CryptoJS.pad.Pkcs7,
-    });
-
-    const jsonString = CryptoJS.enc.Utf8.stringify(decrypted);
-    return JSON.parse(jsonString);
+    return decryptSave(arrayBuffer);
   } catch (error) {
     console.error("[Decode] Failed to decode Silksong save file:", error);
     throw new Error("Failed to decode the Silksong save file.", {

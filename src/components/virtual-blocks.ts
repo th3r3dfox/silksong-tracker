@@ -20,6 +20,8 @@ const GRID_GAP_PX = 12;
 let rowPitchPx = 200;
 let rowPitchCalibrated = false;
 
+// The mount state is changed in place, and the elements are DOM nodes.
+// eslint-disable-next-line complete/type-declaration-immutability
 export interface VirtualBlock {
   readonly section: HTMLElement;
   readonly subgrid: HTMLElement;
@@ -63,6 +65,8 @@ function calibrateRowPitch(subgrid: HTMLElement) {
     return;
   }
 
+  // The computed margin has a unit (e.g. "4px"), which `Number` does not accept.
+  // eslint-disable-next-line unicorn/prefer-number-coercion
   const marginTop = Number.parseFloat(getComputedStyle(card).marginTop);
   rowPitchPx = card.offsetHeight + marginTop + GRID_GAP_PX;
   rowPitchCalibrated = true;
@@ -96,7 +100,7 @@ function unmount(block: VirtualBlock) {
   }
 
   block.subgrid.style.height = `${height}px`;
-  block.subgrid.innerHTML = "";
+  block.subgrid.replaceChildren();
   block.section.dataset["unmounted"] = "";
   block.mounted = false;
 }

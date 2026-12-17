@@ -1,7 +1,7 @@
 import {
-  assertArray,
   assertDefined,
   includes,
+  isArray,
   parseIntSafe,
 } from "complete-common";
 import { getHTMLElement } from "../elements.ts";
@@ -93,38 +93,40 @@ function onChange() {
   renderActiveTab();
 }
 
-/** If there is not a stored value, this function will return the default value. */
+function parseActFilter(actFilterString: string): readonly Act[] | undefined {
+  let actFilter: unknown;
+  try {
+    actFilter = JSON.parse(actFilterString);
+  } catch {
+    return undefined;
+  }
+
+  return isArray(actFilter)
+    && actFilter.length > 0
+    && actFilter.every((act) => includes(DEFAULT_ACT_FILTER, act))
+    ? actFilter
+    : undefined;
+}
+
+/** If there is not a valid stored value, this function will return the default value. */
 export function getStoredActFilter(): readonly Act[] {
   const actFilterString = localStorage.getItem(LOCAL_STORAGE_KEY);
   if (actFilterString === null) {
     return DEFAULT_ACT_FILTER;
   }
 
-  try {
-    const currentActFilter: unknown = JSON.parse(actFilterString);
-    assertArray(
-      currentActFilter,
-      `The "${LOCAL_STORAGE_KEY}" localStorage value must be an array instead of: ${actFilterString}`,
-    );
-
-    const arrayValid =
-      currentActFilter.length > 0
-      && currentActFilter.every((act) => includes(DEFAULT_ACT_FILTER, act));
-    if (!arrayValid) {
-      throw new TypeError(
-        `The "${LOCAL_STORAGE_KEY}" localStorage value must be a non-empty array of valid acts instead of: ${actFilterString}`,
-      );
-    }
-
-    return currentActFilter;
-  } catch (error) {
-    console.warn(error);
-    console.warn(
-      `Rewriting the "${LOCAL_STORAGE_KEY}" localStorage value to default.`,
-    );
-    const defaultActFilterString = JSON.stringify(DEFAULT_ACT_FILTER);
-    localStorage.setItem(LOCAL_STORAGE_KEY, defaultActFilterString);
-
-    return DEFAULT_ACT_FILTER;
+  const actFilter = parseActFilter(actFilterString);
+  if (actFilter !== undefined) {
+    return actFilter;
   }
+
+  console.warn(
+    `The "${LOCAL_STORAGE_KEY}" localStorage value must be a non-empty array of valid acts instead of: ${actFilterString}`,
+  );
+  console.warn(
+    `Rewriting the "${LOCAL_STORAGE_KEY}" localStorage value to default.`,
+  );
+  localStorage.setItem(LOCAL_STORAGE_KEY, JSON.stringify(DEFAULT_ACT_FILTER));
+
+  return DEFAULT_ACT_FILTER;
 }

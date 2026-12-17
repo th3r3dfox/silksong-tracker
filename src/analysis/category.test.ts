@@ -7,12 +7,12 @@ import { getManualKey } from "./items.ts";
 function flagItem(id: string, extra: Partial<Item> = {}): Item {
   return {
     act: 1,
+    flag: id,
     icon: "",
     id,
     label: id,
     link: "",
     type: "flag",
-    flag: id,
     ...extra,
   } as Item;
 }
@@ -25,16 +25,26 @@ function analysisWith(
   for (const [item, status, countsAsObtained] of results) {
     items[getManualKey(item)] = {
       value: undefined,
+      secrets: [],
       status,
       countsAsObtained: countsAsObtained ?? status === "done",
-      secrets: [],
     };
   }
-  return { mode, stats: undefined, items };
+  return {
+    mode,
+    stats: undefined,
+    items,
+  };
 }
 
-const ALL_ACTS = { acts: [1, 2, 3], showMissingOnly: false } as const;
-const MISSING_ONLY = { acts: [1, 2, 3], showMissingOnly: true } as const;
+const ALL_ACTS = {
+  acts: [1, 2, 3],
+  showMissingOnly: false,
+} as const;
+const MISSING_ONLY = {
+  acts: [1, 2, 3],
+  showMissingOnly: true,
+} as const;
 
 describe("getCategoryView", () => {
   const a = flagItem("a");
@@ -52,13 +62,19 @@ describe("getCategoryView", () => {
       [upgrade, "done"],
     ]);
     const view = getCategoryView(analysis, [a, b, upgrade], ALL_ACTS);
-    expect(view).toMatchObject({ obtained: 1, total: 2 });
+    expect(view).toMatchObject({
+      obtained: 1,
+      total: 2,
+    });
     expect(view.cards).toHaveLength(3);
   });
 
   test("counts nothing as obtained without an analysis", () => {
     const view = getCategoryView(undefined, [a, b], ALL_ACTS);
-    expect(view).toMatchObject({ obtained: 0, total: 2 });
+    expect(view).toMatchObject({
+      obtained: 0,
+      total: 2,
+    });
   });
 
   test("hides obtained items in missing-only mode", () => {
@@ -72,16 +88,28 @@ describe("getCategoryView", () => {
   });
 
   test("keeps an item that counts as obtained but is not done as a card", () => {
-    const relic = { ...flagItem("relic"), type: "relic" } as Item;
+    const relic = {
+      ...flagItem("relic"),
+      type: "relic",
+    } as Item;
     const analysis = analysisWith([[relic, "inProgress", true]]);
     const view = getCategoryView(analysis, [relic], ALL_ACTS);
-    expect(view).toMatchObject({ obtained: 1, total: 1 });
+    expect(view).toMatchObject({
+      obtained: 1,
+      total: 1,
+    });
     expect(view.cards[0]?.result.status).toBe("inProgress");
   });
 
   describe("mutually exclusive groups", () => {
-    const first = flagItem("first", { group: "g", unobtainable: true });
-    const second = flagItem("second", { group: "g", unobtainable: true });
+    const first = flagItem("first", {
+      group: "g",
+      unobtainable: true,
+    });
+    const second = flagItem("second", {
+      group: "g",
+      unobtainable: true,
+    });
     const analysis = analysisWith([
       [first, "done"],
       [second, "missing"],
@@ -89,7 +117,10 @@ describe("getCategoryView", () => {
 
     test("leave the other items of an obtained group out of the total", () => {
       const view = getCategoryView(analysis, [first, second], ALL_ACTS);
-      expect(view).toMatchObject({ obtained: 1, total: 1 });
+      expect(view).toMatchObject({
+        obtained: 1,
+        total: 1,
+      });
       expect(view.cards.map((card) => card.excludedByGroup)).toStrictEqual([
         false,
         true,
@@ -97,14 +128,20 @@ describe("getCategoryView", () => {
     });
 
     test("hide the other items in missing-only mode, even when the act filter hides the obtained one", () => {
-      const firstInAct2 = { ...first, act: 2 } as Item;
+      const firstInAct2 = {
+        ...first,
+        act: 2,
+      } as Item;
       const view = getCategoryView(
         analysisWith([
           [firstInAct2, "done"],
           [second, "missing"],
         ]),
         [firstInAct2, second],
-        { acts: [1], showMissingOnly: true },
+        {
+          acts: [1],
+          showMissingOnly: true,
+        },
       );
       expect(view.items).toStrictEqual([]);
     });
@@ -120,6 +157,6 @@ describe("matchesMode", () => {
 
   test("shows mode items only for a save of that mode", () => {
     expect(matchesMode(analysisWith([], "steel"), steelOnly)).toBe(true);
-    expect(matchesMode(analysisWith([], "normal"), steelOnly)).toBe(false);
+    expect(matchesMode(analysisWith([]), steelOnly)).toBe(false);
   });
 });

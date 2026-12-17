@@ -1,4 +1,6 @@
 /** The position of content panned and zoomed inside a viewport, centered by default. */
+// The position is changed in place by the callers and the event listeners.
+// eslint-disable-next-line complete/type-declaration-immutability
 export interface PanZoomView {
   scale: number;
   x: number;

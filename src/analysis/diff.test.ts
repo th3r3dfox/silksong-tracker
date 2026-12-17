@@ -30,7 +30,11 @@ function createChangedSave() {
   sceneInt.Value = 7;
   save.playerData["geo"] = 999;
 
-  return { before, after, journalName: journalEntry.Name };
+  return {
+    after,
+    before,
+    journalName: journalEntry.Name,
+  };
 }
 
 describe("diffAnalyses", () => {
@@ -40,7 +44,7 @@ describe("diffAnalyses", () => {
   });
 
   test("finds the journal entries whose kills changed", () => {
-    const { before, after, journalName } = createChangedSave();
+    const { after, before, journalName } = createChangedSave();
     const changedKeys = diffAnalyses(
       analyzeSave(before),
       analyzeSave(after),
@@ -59,7 +63,7 @@ describe("diffAnalyses", () => {
 
 describe("diffRawFlags", () => {
   test("finds changed player data, list entries and scene values", () => {
-    const { before, after, journalName } = createChangedSave();
+    const { after, before, journalName } = createChangedSave();
     const paths = diffRawFlags(before, after).map((change) => change.path);
 
     expect(paths).toContain("playerData.geo");

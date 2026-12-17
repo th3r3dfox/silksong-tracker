@@ -10,20 +10,62 @@ interface Credit {
 }
 
 const CONTRIBUTORS = [
-  { name: "th3r3dfox", github: "th3r3dfox" },
-  { name: "Zamiell", github: "Zamiell" },
-  { name: "theezeb", github: "theezeb" },
-  { name: "BrickOyster", github: "BrickOyster" },
-  { name: "ArEyeses79", github: "ArEyeses79" },
-  { name: "Ben-Miller0", github: "Ben-Miller0" },
-  { name: "Count-MHM", github: "Count-MHM" },
-  { name: "Wyverald", github: "Wyverald" },
-  { name: "weytools", github: "weytools" },
-  { name: "dctabansi", github: "dctabansi" },
-  { name: "niclake", github: "niclake" },
-  { name: "EndergamerHUN", github: "EndergamerHUN" },
-  { name: "saiki-k", github: "saiki-k" },
-  { name: "DouglasAR01", github: "DouglasAR01" },
+  {
+    github: "th3r3dfox",
+    name: "th3r3dfox",
+  },
+  {
+    github: "Zamiell",
+    name: "Zamiell",
+  },
+  {
+    github: "theezeb",
+    name: "theezeb",
+  },
+  {
+    github: "BrickOyster",
+    name: "BrickOyster",
+  },
+  {
+    github: "ArEyeses79",
+    name: "ArEyeses79",
+  },
+  {
+    github: "Ben-Miller0",
+    name: "Ben-Miller0",
+  },
+  {
+    github: "Count-MHM",
+    name: "Count-MHM",
+  },
+  {
+    github: "Wyverald",
+    name: "Wyverald",
+  },
+  {
+    github: "weytools",
+    name: "weytools",
+  },
+  {
+    github: "dctabansi",
+    name: "dctabansi",
+  },
+  {
+    github: "niclake",
+    name: "niclake",
+  },
+  {
+    github: "EndergamerHUN",
+    name: "EndergamerHUN",
+  },
+  {
+    github: "saiki-k",
+    name: "saiki-k",
+  },
+  {
+    github: "DouglasAR01",
+    name: "DouglasAR01",
+  },
 ] as const;
 
 /** People from the community who helped with testing, data or feedback. */
@@ -52,7 +94,7 @@ export function updateTabCredits(): void {
 }
 
 function fillList(list: HTMLElement, credits: readonly Credit[]) {
-  list.innerHTML = "";
+  list.replaceChildren();
 
   for (const credit of credits) {
     const item = document.createElement("li");

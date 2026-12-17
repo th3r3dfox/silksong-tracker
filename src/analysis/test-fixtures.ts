@@ -109,12 +109,14 @@ function setItemState(save: SaveBuilder, item: Item, random: () => number) {
       if (random() < 0.6) {
         save.scenesVisited.push(item.scene);
       }
-      for (const secret of item.secrets ?? []) {
-        save.persistentBools.push({
-          SceneName: item.scene,
-          ID: secret,
-          Value: random() < 0.7,
-        });
+      if (item.secrets !== undefined) {
+        for (const secret of item.secrets) {
+          save.persistentBools.push({
+            SceneName: item.scene,
+            ID: secret,
+            Value: random() < 0.7,
+          });
+        }
       }
       break;
     }
@@ -123,7 +125,9 @@ function setItemState(save: SaveBuilder, item: Item, random: () => number) {
       if (random() < 0.8) {
         save.savedData("Tools").push({
           Name: item.flag,
-          Data: { IsUnlocked: random() < 0.6 },
+          Data: {
+            IsUnlocked: random() < 0.6,
+          },
         });
       }
       break;
@@ -133,7 +137,9 @@ function setItemState(save: SaveBuilder, item: Item, random: () => number) {
       if (random() < 0.8) {
         save.savedData("Collectables").push({
           Name: item.flag,
-          Data: { Amount: pick(random, [0, 1, 2, undefined]) },
+          Data: {
+            Amount: pick(random, [0, 1, 2, undefined]),
+          },
         });
       }
       break;
@@ -160,7 +166,8 @@ function setItemState(save: SaveBuilder, item: Item, random: () => number) {
     }
 
     case "key": {
-      for (const flag of item.flags ?? [item.flag ?? ""]) {
+      const flags = item.flags ?? [item.flag ?? ""];
+      for (const flag of flags) {
         if (flag !== "") {
           playerData[flag] = random() < 0.5;
         }
@@ -201,8 +208,8 @@ function setItemState(save: SaveBuilder, item: Item, random: () => number) {
         save.savedData("MateriumCollected").push({
           Name: item.flag,
           Data: {
-            IsCollected: state !== "none",
             HasSeenInRelicBoard: state === "deposited",
+            IsCollected: state !== "none",
           },
         });
       }
@@ -222,7 +229,14 @@ function setItemState(save: SaveBuilder, item: Item, random: () => number) {
 
     case "anyOf": {
       for (const check of item.anyOf) {
-        setItemState(save, { ...item, ...check } as Item, random);
+        setItemState(
+          save,
+          {
+            ...item,
+            ...check,
+          } as Item,
+          random,
+        );
       }
       break;
     }
@@ -237,21 +251,21 @@ export function createSyntheticSave(
   const savedDataLists = new Map<string, SavedDataEntry[]>();
   const save: SaveBuilder = {
     playerData: {
+      BallowGivenKey: false,
+      CollectedDustCageKey: false,
+      collectedWardBossKey: false,
+      collectedWardKey: false,
       completionPercentage: 42,
       geo: 1234,
-      permadeathMode,
-      playTime: 12_345.6,
-      ShellShards: 321,
-      PurchasedBonebottomFaithToken: false,
-      CollectedDustCageKey: false,
-      MerchantEnclaveSimpleKey: false,
-      BallowGivenKey: false,
-      collectedWardKey: false,
-      collectedWardBossKey: false,
-      HasSlabKeyC: false,
       HasSlabKeyA: false,
       HasSlabKeyB: false,
+      HasSlabKeyC: false,
+      MerchantEnclaveSimpleKey: false,
+      permadeathMode,
+      playTime: 12_345.6,
       PurchasedArchitectKey: false,
+      PurchasedBonebottomFaithToken: false,
+      ShellShards: 321,
     },
     savedData: (key) => {
       let list = savedDataLists.get(key);
@@ -289,7 +303,9 @@ export function createSyntheticSave(
 
   const playerData: Record<string, unknown> = {
     ...save.playerData,
-    EnemyJournalKillData: { list: save.journal },
+    EnemyJournalKillData: {
+      list: save.journal,
+    },
     scenesVisited: save.scenesVisited,
   };
   for (const [key, savedData] of savedDataLists) {
@@ -299,9 +315,15 @@ export function createSyntheticSave(
   return {
     playerData,
     sceneData: {
-      persistentBools: { serializedList: save.persistentBools },
-      persistentInts: { serializedList: save.persistentInts },
-      geoRocks: { serializedList: save.geoRocks },
+      geoRocks: {
+        serializedList: save.geoRocks,
+      },
+      persistentBools: {
+        serializedList: save.persistentBools,
+      },
+      persistentInts: {
+        serializedList: save.persistentInts,
+      },
     },
   };
 }

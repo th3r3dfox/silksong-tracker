@@ -1,3 +1,6 @@
+// The rules are grouped by category, in the same order as the stylelint documentation.
+/* eslint-disable complete/sort-objects */
+
 /** @type {import("stylelint").Config} */
 export default {
   // https://stylelint.io/user-guide/rules
@@ -95,9 +98,6 @@ export default {
 
     // Empty lines
     // - All rules in this category are omitted.
-
-    // Max & min.
-    "declaration-block-single-line-max-declarations": 0,
 
     // Notation
     // - All rules in this category are omitted.

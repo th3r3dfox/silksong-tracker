@@ -18,10 +18,10 @@ export function getSecretAreas(
       : saveDataFlags[normalizeStringWithUnderscores(item.scene)];
 
   return item.secrets.map((id) => ({
-    id,
     found:
       isObject(sceneFlags)
       && sceneFlags[normalizeStringWithUnderscores(id)] === true,
+    id,
   }));
 }
 
@@ -69,13 +69,11 @@ export function getSaveDataValue(
           (element) => normalizeString(element.Name) === normalizedFlag,
         );
 
-      const { Tools, ToolEquips } = playerData;
+      const { ToolEquips, Tools } = playerData;
       const entry = findIn(Tools) ?? findIn(ToolEquips);
-      if (entry === undefined) {
-        return undefined;
-      }
-
-      return entry.Data["IsUnlocked"] === true;
+      return entry === undefined
+        ? undefined
+        : entry.Data["IsUnlocked"] === true;
     }
 
     // Wishes
@@ -106,7 +104,7 @@ export function getSaveDataValue(
 
     // Mask Shards, Heart Pieces etc.
     case "sceneBool": {
-      const { scene, flag, required } = item;
+      const { flag, scene, required } = item;
 
       if (
         flag === "Shell Fossil Mimic"
@@ -116,11 +114,9 @@ export function getSaveDataValue(
       }
 
       const sceneFlags = saveDataFlags[normalizeStringWithUnderscores(scene)];
-      if (!isObject(sceneFlags)) {
-        return false;
-      }
-
-      return sceneFlags[normalizeStringWithUnderscores(flag)] ?? false;
+      return isObject(sceneFlags)
+        ? (sceneFlags[normalizeStringWithUnderscores(flag)] ?? false)
+        : false;
     }
 
     case "sceneInt": {
@@ -135,11 +131,10 @@ export function getSaveDataValue(
     case "geoRock": {
       const sceneFlags =
         saveDataFlags[normalizeStringWithUnderscores(item.scene)];
-      if (!isObject(sceneFlags)) {
-        return false;
-      }
-
-      return sceneFlags[normalizeStringWithUnderscores(item.flag)] === false;
+      return (
+        isObject(sceneFlags)
+        && sceneFlags[normalizeStringWithUnderscores(item.flag)] === false
+      );
     }
 
     case "key": {
@@ -147,22 +142,15 @@ export function getSaveDataValue(
         return item.flags.some((flag) => playerDataExpanded[flag] === true);
       }
       const { flag } = item;
-      if (typeof flag !== "string" || flag === "") {
-        return false;
-      }
-      return playerDataExpanded[flag] === true;
+      return flag !== undefined && playerDataExpanded[flag] === true;
     }
 
     case "quill": {
-      const { flag } = item;
-
-      // If player does not have quill, return 0.
-      if (playerDataExpanded["hasQuill"] !== true) {
-        return 0;
-      }
-
-      // Always return the number, unlock is calculated later.
-      return playerDataExpanded[flag] ?? 0;
+      // Always return the number when the player has the quill, since the unlock is calculated
+      // later.
+      return playerDataExpanded["hasQuill"] === true
+        ? (playerDataExpanded[item.flag] ?? 0)
+        : 0;
     }
 
     // Silk Hearts, Memories etc.
@@ -183,7 +171,7 @@ export function getSaveDataValue(
       const { flag } = item;
 
       const current = playerDataExpanded[flag];
-      return typeof current === "number" ? current >= 1 : false;
+      return typeof current === "number" && current >= 1;
     }
 
     case "journal": {
@@ -199,7 +187,7 @@ export function getSaveDataValue(
     }
 
     case "relic": {
-      const { Relics, MementosDeposited } = playerData;
+      const { MementosDeposited, Relics } = playerData;
 
       const combinedList = [
         ...Relics.savedData,
@@ -254,19 +242,15 @@ export function getSaveDataValue(
     case "device": {
       const { scene, flag, relatedFlag } = item;
 
-      const normalizedScene = normalizeStringWithUnderscores(scene);
-      const normalizedFlag = normalizeStringWithUnderscores(flag);
-
       if (playerDataExpanded[relatedFlag] === true) {
         return "deposited";
       }
 
-      const sceneFlags = saveDataFlags[normalizedScene];
-      if (isObject(sceneFlags) && sceneFlags[normalizedFlag] === true) {
-        return "collected";
-      }
-
-      return false;
+      const sceneFlags = saveDataFlags[normalizeStringWithUnderscores(scene)];
+      const collected =
+        isObject(sceneFlags)
+        && sceneFlags[normalizeStringWithUnderscores(flag)] === true;
+      return collected ? "collected" : false;
     }
 
     case "boss": {
@@ -282,10 +266,10 @@ export function getSaveDataValue(
       for (const check of item.anyOf) {
         const mockItem = {
           ...item,
-          type: check.type,
           flag: "flag" in check ? check.flag : undefined,
-          scene: "scene" in check ? check.scene : undefined,
           required: "required" in check ? check.required : undefined,
+          scene: "scene" in check ? check.scene : undefined,
+          type: check.type,
         } as Item;
 
         const checkResult = getSaveDataValue(saveData, saveDataFlags, mockItem);
