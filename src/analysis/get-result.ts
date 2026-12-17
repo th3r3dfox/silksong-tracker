@@ -2,189 +2,121 @@ import type { SilksongSave } from "../save-parser.ts";
 import type { Item } from "../types/Item.ts";
 import { getSecretAreas } from "./get-value.ts";
 
-/** Whether an item counts toward its category total, given its value from `getSaveDataValue`. */
-export function getUnlocked(
-  item: Item,
-  value: unknown,
-  saveData: SilksongSave | undefined,
-  saveDataFlags: Record<string, unknown> | undefined,
-): boolean {
-  if (item.type === "quest") {
-    return value === "completed" || value === true;
-  }
+type ItemStatus = "missing" | "inProgress" | "done";
 
-  if (item.type === "level") {
-    const numberValue = typeof value === "number" ? value : 0;
-    return numberValue >= item.required;
-  }
-
-  if (item.type === "collectable") {
-    const numberValue = typeof value === "number" ? value : 0;
-    return numberValue > 0;
-  }
-
-  if (item.type === "quill" && typeof value === "number") {
-    return item.id === `QuillState_${value}` && [1, 2, 3].includes(value);
-  }
-
-  if (item.type === "journal") {
-    // Fix: count as complete if numeric progress >= required OR if value is boolean true
-    const numberValue = typeof value === "number" ? value : 0;
-    const { required } = item;
-    return numberValue >= required || value === true;
-  }
-
-  if (item.type === "anyOf") {
-    const anyOfResults: unknown[] = Array.isArray(value) ? value : [];
-    return item.anyOf.some((check, index) => {
-      const someValue = anyOfResults[index];
-
-      const evaluateCheck = (): boolean => {
-        switch (check.type) {
-          case "flag":
-          case "sceneBool":
-          case "sceneVisited": {
-            return someValue === true;
-          }
-
-          case "flagInt": {
-            return typeof someValue === "number" ? someValue >= 1 : false;
-          }
-
-          case "level": {
-            const current = typeof someValue === "number" ? someValue : 0;
-            return current >= check.required;
-          }
-        }
-      };
-
-      return evaluateCheck();
-    });
-  }
-
-  if (item.type === "key") {
-    return value === true;
-  }
-
-  if (item.type === "sceneVisited") {
-    const visitedScenes = saveData?.playerData.scenesVisited ?? [];
-
-    return (
-      Array.isArray(visitedScenes)
-      && visitedScenes.includes(item.scene)
-      && getSecretAreas(item, saveDataFlags).every((secret) => secret.found)
-    );
-  }
-
-  return value === true || value === "collected" || value === "deposited";
+interface ItemStatusResult {
+  readonly status: ItemStatus;
+  /** Whether the item counts toward its category total. */
+  readonly countsAsObtained: boolean;
 }
 
-/** Computes whether an item is done or in progress, given its value from `getSaveDataValue`. */
-export function getItemStatus(
+const MISSING = { status: "missing", countsAsObtained: false } as const;
+const IN_PROGRESS = { status: "inProgress", countsAsObtained: false } as const;
+const DONE = { status: "done", countsAsObtained: true } as const;
+
+function toNumber(value: unknown): number {
+  return typeof value === "number" && Number.isFinite(value) ? value : 0;
+}
+
+function doneIf(condition: boolean): ItemStatusResult {
+  return condition ? DONE : MISSING;
+}
+
+function isCheckDone(
+  check: Extract<Item, { type: "anyOf" }>["anyOf"][number],
+  value: unknown,
+): boolean {
+  switch (check.type) {
+    case "flag":
+    case "sceneBool":
+    case "sceneVisited": {
+      return value === true;
+    }
+
+    case "flagInt": {
+      return toNumber(value) >= 1;
+    }
+
+    case "level": {
+      return toNumber(value) >= check.required;
+    }
+  }
+}
+
+/** Interprets an item's value from `getSaveDataValue`. */
+export function getItemResult(
   item: Item,
   value: unknown,
   saveData: SilksongSave | undefined,
-  saveDataFlags: Record<string, unknown> | undefined,
-): { isDone: boolean; isAccepted: boolean } {
-  let isDone: boolean;
-  let isAccepted = false;
-
+  saveDataFlags: Readonly<Record<string, unknown>> | undefined,
+): ItemStatusResult {
   switch (item.type) {
     case "level": {
-      const current = Number.isFinite(Number(value)) ? Number(value) : 0;
-      isDone = current >= item.required;
-      break;
+      return doneIf(toNumber(value) >= item.required);
     }
 
     case "collectable": {
-      const current = Number.isFinite(Number(value)) ? Number(value) : 0;
-      isDone = current > 0;
-      break;
+      return doneIf(toNumber(value) > 0);
     }
 
     case "quill": {
-      isDone =
+      return doneIf(
         typeof value === "number"
-        && item.id === `QuillState_${value}`
-        && [1, 2, 3].includes(value);
-      break;
+          && item.id === `QuillState_${value}`
+          && [1, 2, 3].includes(value),
+      );
     }
 
     case "quest": {
-      isDone = value === "completed" || value === true;
-      isAccepted = value === "accepted";
-      break;
+      if (value === "completed" || value === true) {
+        return DONE;
+      }
+      return value === "accepted" ? IN_PROGRESS : MISSING;
     }
 
+    // Collected but not yet deposited still counts toward the category total.
     case "relic":
     case "materium":
     case "device": {
-      isDone = value === "deposited";
-      isAccepted = value === "collected";
-      break;
+      if (value === "deposited") {
+        return DONE;
+      }
+      return value === "collected"
+        ? { status: "inProgress", countsAsObtained: true }
+        : MISSING;
     }
 
     case "journal": {
-      const current = Number.isFinite(Number(value)) ? Number(value) : 0;
-      const { required } = item;
-      isDone = current >= required;
-      isAccepted = current > 0 && current < required;
-      break;
+      const kills = toNumber(value);
+      if (kills >= item.required) {
+        return DONE;
+      }
+      return kills > 0 ? IN_PROGRESS : MISSING;
     }
 
     case "anyOf": {
-      const anyOfResults: unknown[] = Array.isArray(value) ? value : [];
-      isDone = item.anyOf.some((check, index) => {
-        const someValue = anyOfResults[index];
-
-        const evaluateCheck = (): boolean => {
-          switch (check.type) {
-            case "flag":
-            case "sceneBool":
-            case "sceneVisited": {
-              return someValue === true;
-            }
-
-            case "flagInt": {
-              return typeof someValue === "number" ? someValue >= 1 : false;
-            }
-
-            case "level": {
-              const current = Number.isFinite(Number(someValue))
-                ? Number(someValue)
-                : 0;
-              return current >= check.required;
-            }
-          }
-        };
-
-        return evaluateCheck();
-      });
-      break;
-    }
-
-    case "key": {
-      isDone = value === true;
-      break;
+      const anyOfValues: readonly unknown[] = Array.isArray(value) ? value : [];
+      return doneIf(
+        item.anyOf.some((check, index) =>
+          isCheckDone(check, anyOfValues[index]),
+        ),
+      );
     }
 
     case "sceneVisited": {
-      const visitedScenes = saveData?.playerData.scenesVisited ?? [];
       const visited =
-        Array.isArray(visitedScenes) && visitedScenes.includes(item.scene);
+        saveData?.playerData.scenesVisited.includes(item.scene) ?? false;
+      if (!visited) {
+        return MISSING;
+      }
       const allSecretsFound = getSecretAreas(item, saveDataFlags).every(
         (secret) => secret.found,
       );
-      isDone = visited && allSecretsFound;
-      isAccepted = visited && !allSecretsFound;
-      break;
+      return allSecretsFound ? DONE : IN_PROGRESS;
     }
 
     default: {
-      isDone = value === true;
-      break;
+      return doneIf(value === true);
     }
   }
-
-  return { isDone, isAccepted };
 }

@@ -1,5 +1,5 @@
 import { assertArray } from "complete-common";
-import { getItemStatus, getUnlocked } from "../analysis/get-result.ts";
+import { getItemResult } from "../analysis/get-result.ts";
 import { getSaveDataValue, getSecretAreas } from "../analysis/get-value.ts";
 import {
   CATEGORY_GROUPS,
@@ -481,12 +481,12 @@ function isItemUnlocked(item: Item): boolean {
   }
 
   const saveDataFlags = getSaveDataFlags();
-  return getUnlocked(
+  return getItemResult(
     item,
     getSaveDataValue(saveData, saveDataFlags, item),
     saveData,
     saveDataFlags,
-  );
+  ).countsAsObtained;
 }
 
 /** Returns the manual tracking keys of every item unlocked in the currently loaded save. */
@@ -498,13 +498,14 @@ export function getUnlockedItemKeysFromSave(): readonly string[] {
 
   const saveDataFlags = getSaveDataFlags();
   const itemKeys = collectAllItems()
-    .filter((item) =>
-      getUnlocked(
-        item,
-        getSaveDataValue(saveData, saveDataFlags, item),
-        saveData,
-        saveDataFlags,
-      ),
+    .filter(
+      (item) =>
+        getItemResult(
+          item,
+          getSaveDataValue(saveData, saveDataFlags, item),
+          saveData,
+          saveDataFlags,
+        ).countsAsObtained,
     )
     .map((item) => getManualKey(item));
 
@@ -875,7 +876,12 @@ function getCardStatus(
     };
   }
 
-  return { value, ...getItemStatus(item, value, saveData, saveDataFlags) };
+  const { status } = getItemResult(item, value, saveData, saveDataFlags);
+  return {
+    value,
+    isDone: status === "done",
+    isAccepted: status === "inProgress",
+  };
 }
 
 interface CardData {

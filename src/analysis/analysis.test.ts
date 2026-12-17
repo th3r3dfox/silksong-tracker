@@ -2,7 +2,7 @@ import { describe, expect, test } from "vitest";
 import type { SilksongSave } from "../save-parser.ts";
 import { getSaveFileFlags, parseSilksongSave } from "../save-parser.ts";
 import type { Item } from "../types/Item.ts";
-import { getItemStatus, getUnlocked } from "./get-result.ts";
+import { getItemResult } from "./get-result.ts";
 import { getSaveDataValue } from "./get-value.ts";
 import { collectAllItems, getManualKey } from "./items.ts";
 import { createSyntheticSave } from "./test-fixtures.ts";
@@ -20,7 +20,7 @@ function getResults(rawSave: Readonly<Record<string, unknown>>) {
 
   return (item: Item) => {
     const value = getSaveDataValue(saveData, saveDataFlags, item);
-    const { isDone, isAccepted } = getItemStatus(
+    const { status, countsAsObtained } = getItemResult(
       item,
       value,
       saveData,
@@ -28,9 +28,9 @@ function getResults(rawSave: Readonly<Record<string, unknown>>) {
     );
     return {
       value,
-      unlocked: getUnlocked(item, value, saveData, saveDataFlags),
-      isDone,
-      isAccepted,
+      unlocked: countsAsObtained,
+      isDone: status === "done",
+      isAccepted: status === "inProgress",
     };
   };
 }
