@@ -52,4 +52,10 @@ export default defineConfig(
       ],
     },
   },
+  {
+    files: ["**/*.test.ts"],
+    rules: {
+      "import-x/no-extraneous-dependencies": "off",
+    },
+  },
 );

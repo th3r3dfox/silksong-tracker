@@ -15,7 +15,8 @@
     "format": "eslint --fix . && prettier --write .",
     "lint": "tsx ./scripts/lint.ts",
     "preview": "vite preview",
-    "start": "vite dev"
+    "start": "vite dev",
+    "test": "vitest run"
   },
   "dependencies": {
     "@monaco-editor/loader": "1.6.1",
@@ -34,6 +35,7 @@
     "globby": "15.0.0",
     "stylelint": "16.25.0",
     "tsx": "4.20.6",
-    "vite": "7.1.11"
+    "vite": "7.1.11",
+    "vitest": "5.1.2"
   }
 }

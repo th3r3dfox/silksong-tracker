@@ -17,9 +17,16 @@ jobs:
       - uses: ./.github/workflows/setup
       - run: npm run lint
 
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: ./.github/workflows/setup
+      - run: npm test
+
   deploy:
     if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
-    needs: [build, lint]
+    needs: [build, lint, test]
     environment:
       name: github-pages
     runs-on: ubuntu-latest
