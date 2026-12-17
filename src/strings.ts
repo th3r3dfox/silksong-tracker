@@ -13,3 +13,12 @@ export function normalizeStringWithUnderscores(string: string): string {
     .replaceAll(/\s+/g, "_")
     .replaceAll(/[^\w.]/g, "_");
 }
+
+/** Escapes text for use inside HTML, including inside double-quoted attributes. */
+export function escapeHTML(text: string): string {
+  return text
+    .replaceAll("&", "&amp;")
+    .replaceAll("<", "&lt;")
+    .replaceAll(">", "&gt;")
+    .replaceAll('"', "&quot;");
+}

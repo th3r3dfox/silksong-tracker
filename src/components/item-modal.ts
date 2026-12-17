@@ -2,6 +2,7 @@ import { getItemResultIn } from "../analysis/category.ts";
 import { resolveIconSrc, resolveMapImageSrc } from "../asset-paths.ts";
 import { BASE_PATH } from "../constants.ts";
 import { infoContent, infoOverlay } from "../elements.ts";
+import { escapeHTML } from "../strings.ts";
 import type { Item } from "../types/Item.ts";
 import { getActiveAnalysis } from "./manual-mode.ts";
 import { attachPanZoom } from "./pan-zoom.ts";
@@ -20,10 +21,10 @@ export function showItemModal(item: Item): void {
 
   infoContent.innerHTML = `
     <button id="modalCloseBtn" class="modal-close">✕</button>
-    <img src="${pinIconSrc}" alt="${item.label}" class="info-image">
-    <h2 class="info-title">${item.label}</h2>
+    <img src="${escapeHTML(pinIconSrc)}" alt="${escapeHTML(item.label)}" class="info-image">
+    <h2 class="info-title">${escapeHTML(item.label)}</h2>
 
-    <p class="info-description">${item.description}</p>
+    <p class="info-description">${escapeHTML(item.description ?? "")}</p>
 
     ${
       item.type === "journal"
@@ -31,19 +32,19 @@ export function showItemModal(item: Item): void {
       && item.hornetDescription.trim() !== ""
         ? `
         <img src="${BASE_PATH}/assets/ui/divider_journal.png" alt="divider" class="journal-divider" />
-        <p class="hornet-description">${item.hornetDescription}</p>
+        <p class="hornet-description">${escapeHTML(item.hornetDescription)}</p>
       `
         : ""
     }
 
     ${
       item.type === "level" && item.obtain !== undefined
-        ? `<p class="info-extra"><strong>Obtained:</strong> ${item.obtain}</p>`
+        ? `<p class="info-extra"><strong>Obtained:</strong> ${escapeHTML(item.obtain)}</p>`
         : ""
     }
     ${
       item.type === "level" && item.cost !== undefined
-        ? `<p class="info-extra"><strong>Cost:</strong> ${item.cost}</p>`
+        ? `<p class="info-extra"><strong>Cost:</strong> ${escapeHTML(item.cost)}</p>`
         : ""
     }
     ${(() => {
@@ -62,7 +63,7 @@ export function showItemModal(item: Item): void {
     })()}
     ${
       item.type === "collectable" && item.use !== undefined
-        ? `<p class="info-extra"><strong>Use:</strong> ${item.use}</p>`
+        ? `<p class="info-extra"><strong>Use:</strong> ${escapeHTML(item.use)}</p>`
         : ""
     }
 
@@ -76,8 +77,8 @@ ${(() => {
       item.showOnMap === true
         ? `
         <img
-          src="${pinIconSrc}"
-  class="custom-map-pin"
+          src="${escapeHTML(pinIconSrc)}"
+          class="custom-map-pin"
           style="left:${item.mapViewer.x * 100}%; top:${item.mapViewer.y * 100}%;"
           alt=""
           draggable="false"
@@ -87,12 +88,11 @@ ${(() => {
 
     return `
   <div class="info-map-wrapper">
-    <div class="custom-map-viewer" id="custom-map-${item.id}">
-      <div class="custom-map-inner" id="custom-map-inner-${item.id}">
+    <div class="custom-map-viewer">
+      <div class="custom-map-inner">
         <img
-          src="${resolveMapImageSrc(item.mapViewer.src)}"
+          src="${escapeHTML(resolveMapImageSrc(item.mapViewer.src))}"
           class="custom-map-image"
-          id="custom-map-img-${item.id}"
           draggable="false"
           loading="lazy"
         />
@@ -109,12 +109,11 @@ ${(() => {
         <span class="map-loading-text">Loading map...</span>
       </div>
       <iframe
-        src="${mapSrc}"
+        src="${escapeHTML(mapSrc ?? "")}"
         class="info-map-embed"
         loading="lazy"
         referrerpolicy="no-referrer-when-downgrade"
-        allowfullscreen
-        onload="this.previousElementSibling.remove()">
+        allowfullscreen>
       </iframe>
     </div>
   `;
@@ -125,7 +124,7 @@ ${(() => {
         ? ""
         : `
         <div class="info-link-wrapper">
-          <a href="${item.link}" target="_blank" class="info-link">More info</a>
+          <a href="${escapeHTML(item.link)}" target="_blank" class="info-link">More info</a>
         </div>
       `
     }
@@ -133,16 +132,20 @@ ${(() => {
 
   infoOverlay.classList.remove("hidden");
 
+  const mapEmbed = infoContent.querySelector(".info-map-embed");
+  mapEmbed?.addEventListener(
+    "load",
+    () => {
+      infoContent.querySelector(".map-loading-overlay")?.remove();
+    },
+    { once: true },
+  );
+
   if (item.mapViewer) {
-    const viewer = document.querySelector<HTMLElement>(
-      `#custom-map-${item.id}`,
-    );
-    const inner = document.querySelector<HTMLElement>(
-      `#custom-map-inner-${item.id}`,
-    );
-    const img = document.querySelector<HTMLImageElement>(
-      `#custom-map-img-${item.id}`,
-    );
+    const viewer = infoContent.querySelector<HTMLElement>(".custom-map-viewer");
+    const inner = infoContent.querySelector<HTMLElement>(".custom-map-inner");
+    const img =
+      infoContent.querySelector<HTMLImageElement>(".custom-map-image");
 
     if (viewer && inner && img) {
       const { x, y } = item.mapViewer;
@@ -180,7 +183,7 @@ ${(() => {
   }
 
   // Attach listener to the *newly created* close button.
-  const modalCloseBtn = document.querySelector("#modalCloseBtn");
+  const modalCloseBtn = infoContent.querySelector("#modalCloseBtn");
   if (modalCloseBtn) {
     modalCloseBtn.addEventListener("click", () => {
       infoOverlay.classList.add("hidden");

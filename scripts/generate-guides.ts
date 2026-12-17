@@ -11,6 +11,7 @@ import {
   getItemCompletionPercent,
 } from "../src/completion.ts";
 import { BASE_PATH } from "../src/constants.ts";
+import { escapeHTML } from "../src/strings.ts";
 import type { Category } from "../src/types/Category.ts";
 import type { Item } from "../src/types/Item.ts";
 
@@ -52,14 +53,6 @@ const ACT_NAMES: ReadonlyMap<number, string> = new Map([
   [2, "Act II"],
   [3, "Act III"],
 ]);
-
-function escapeHTML(text: string): string {
-  return text
-    .replaceAll("&", "&amp;")
-    .replaceAll("<", "&lt;")
-    .replaceAll(">", "&gt;")
-    .replaceAll('"', "&quot;");
-}
 
 function slugify(text: string): string {
   return text
