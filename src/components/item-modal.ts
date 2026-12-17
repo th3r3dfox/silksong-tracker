@@ -4,6 +4,7 @@ import { BASE_PATH } from "../constants.ts";
 import { infoContent, infoOverlay } from "../elements.ts";
 import type { Item } from "../types/Item.ts";
 import { getActiveAnalysis } from "./manual-mode.ts";
+import { attachPanZoom } from "./pan-zoom.ts";
 
 export function showItemModal(item: Item): void {
   let mapSrc: string | undefined;
@@ -145,87 +146,26 @@ ${(() => {
 
     if (viewer && inner && img) {
       const { x, y } = item.mapViewer;
-      let scale = item.mapViewer.zoom ?? 1;
-      let tx = 0;
-      let ty = 0;
-
-      const applyTransform = () => {
-        inner.style.transform = `translate(-50%, -50%) translate3d(${tx}px, ${ty}px, 0) scale(${scale})`;
-      };
+      const view = attachPanZoom(viewer, inner, {
+        maxScale: 6,
+        getMinScale: () => 0.2,
+      });
+      view.scale = item.mapViewer.zoom ?? 1;
+      view.apply();
 
       const centerOnXY = () => {
         if (img.naturalWidth === 0 || viewer.clientWidth === 0) {
           return;
         }
 
-        tx = (img.naturalWidth * scale) / 2 - img.naturalWidth * x * scale;
-        ty = (img.naturalHeight * scale) / 2 - img.naturalHeight * y * scale;
-
-        applyTransform();
+        view.x =
+          (img.naturalWidth * view.scale) / 2
+          - img.naturalWidth * x * view.scale;
+        view.y =
+          (img.naturalHeight * view.scale) / 2
+          - img.naturalHeight * y * view.scale;
+        view.apply();
       };
-
-      viewer.addEventListener(
-        "wheel",
-        (e) => {
-          e.preventDefault();
-          const rect = viewer.getBoundingClientRect();
-
-          const mouseX = e.clientX - rect.left - rect.width / 2;
-          const mouseY = e.clientY - rect.top - rect.height / 2;
-
-          const prevScale = scale;
-          const factor = e.deltaY < 0 ? 1.1 : 1 / 1.1;
-          const newScale = Math.min(6, Math.max(0.2, scale * factor));
-
-          if (newScale !== prevScale) {
-            const actualFactor = newScale / prevScale;
-            tx = mouseX - (mouseX - tx) * actualFactor;
-            ty = mouseY - (mouseY - ty) * actualFactor;
-            scale = newScale;
-          }
-          applyTransform();
-        },
-        { passive: false },
-      );
-
-      let dragging = false;
-      let lastX = 0;
-      let lastY = 0;
-
-      viewer.addEventListener("dragstart", (e) => {
-        e.preventDefault();
-      });
-
-      viewer.addEventListener("pointerdown", (e) => {
-        // Stops the browser from starting a native image drag or text selection.
-        e.preventDefault();
-        dragging = true;
-        lastX = e.clientX;
-        lastY = e.clientY;
-        viewer.setPointerCapture(e.pointerId);
-      });
-
-      viewer.addEventListener("pointermove", (e) => {
-        if (!dragging) {
-          return;
-        }
-        tx += e.clientX - lastX;
-        ty += e.clientY - lastY;
-        lastX = e.clientX;
-        lastY = e.clientY;
-        applyTransform();
-      });
-
-      const stopDrag = (e: PointerEvent) => {
-        dragging = false;
-        try {
-          viewer.releasePointerCapture(e.pointerId);
-        } catch {
-          /* ignore */
-        }
-      };
-      viewer.addEventListener("pointerup", stopDrag);
-      viewer.addEventListener("pointercancel", stopDrag);
 
       const onReady = () => {
         setTimeout(centerOnXY, 10);
