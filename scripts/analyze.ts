@@ -1,14 +1,10 @@
 // Prints the analysis of a save file without opening the browser, for checking flags against the
 // game files. Usage: npm run analyze -- <save.dat | save.json> [--missing] [--json]
 
-import { isObject } from "complete-common";
-import fs from "node:fs";
-import path from "node:path";
 import { parseArgs } from "node:util";
 import { analyzeSave } from "../src/analysis/analyze-save.ts";
 import { CATEGORY_GROUPS, getManualKey } from "../src/analysis/items.ts";
-import { decodeSilksongSave } from "../src/save-decoder.ts";
-import { parseSilksongSave } from "../src/save-parser.ts";
+import { loadSave } from "./load-save.ts";
 
 const STATUS_LABELS = {
   done: "[x]",
@@ -32,17 +28,7 @@ if (filePath === undefined || positionals.length > 1) {
   process.exit(1);
 }
 
-const fileContents = fs.readFileSync(filePath);
-const rawSave: unknown =
-  path.extname(filePath).toLowerCase() === ".json"
-    ? JSON.parse(fileContents.toString("utf8"))
-    : decodeSilksongSave(new Uint8Array(fileContents).buffer);
-
-if (!isObject(rawSave) || (await parseSilksongSave(rawSave)) === undefined) {
-  console.error(`Not a valid Silksong save file: ${filePath}`);
-  process.exit(1);
-}
-
+const rawSave = await loadSave(filePath);
 const analysis = analyzeSave(rawSave);
 
 if (values.json) {

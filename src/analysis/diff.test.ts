@@ -1,0 +1,70 @@
+import { describe, expect, test } from "vitest";
+import { analyzeSave } from "./analyze-save.ts";
+import { diffAnalyses, diffRawFlags } from "./diff.ts";
+import { collectAllItems, getManualKey } from "./items.ts";
+import { createSyntheticSave } from "./test-fixtures.ts";
+
+interface MutableSave {
+  playerData: Record<string, unknown> & {
+    EnemyJournalKillData: {
+      list: Array<{ Name: string; Record: { Kills: number } }>;
+    };
+  };
+  sceneData: {
+    persistentInts: { serializedList: Array<{ Value: number }> };
+  };
+}
+
+function createChangedSave() {
+  const before = createSyntheticSave(1);
+  const after = structuredClone(before);
+  const save = after as unknown as MutableSave;
+
+  const [journalEntry] = save.playerData.EnemyJournalKillData.list;
+  const [sceneInt] = save.sceneData.persistentInts.serializedList;
+  if (journalEntry === undefined || sceneInt === undefined) {
+    throw new Error("The fixture is missing a journal entry or a scene int.");
+  }
+
+  journalEntry.Record.Kills += 5;
+  sceneInt.Value = 7;
+  save.playerData["geo"] = 999;
+
+  return { before, after, journalName: journalEntry.Name };
+}
+
+describe("diffAnalyses", () => {
+  test("finds nothing between a save and itself", () => {
+    const analysis = analyzeSave(createSyntheticSave(2));
+    expect(diffAnalyses(analysis, analysis)).toStrictEqual([]);
+  });
+
+  test("finds the journal entries whose kills changed", () => {
+    const { before, after, journalName } = createChangedSave();
+    const changedKeys = diffAnalyses(
+      analyzeSave(before),
+      analyzeSave(after),
+    ).map((change) => change.key);
+
+    const expectedKeys = collectAllItems()
+      .filter((item) => item.type === "journal" && item.flag === journalName)
+      .map((item) => getManualKey(item));
+
+    expect(expectedKeys.length).toBeGreaterThan(0);
+    for (const key of expectedKeys) {
+      expect(changedKeys).toContain(key);
+    }
+  });
+});
+
+describe("diffRawFlags", () => {
+  test("finds changed player data, list entries and scene values", () => {
+    const { before, after, journalName } = createChangedSave();
+    const paths = diffRawFlags(before, after).map((change) => change.path);
+
+    expect(paths).toContain("playerData.geo");
+    expect(paths).toContain(`playerData.EnemyJournalKillData.${journalName}`);
+    expect(paths.filter((path) => path.startsWith("scene."))).toHaveLength(1);
+    expect(paths).toHaveLength(3);
+  });
+});

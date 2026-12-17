@@ -1,0 +1,87 @@
+// Compares two save files and prints what changed between them, for example over a play session or
+// a single action when looking for an unknown flag. Usage: npm run diff -- <before> <after>
+// [--flags] [--json]
+
+import { parseArgs } from "node:util";
+import type { ItemResult } from "../src/analysis/analyze-save.ts";
+import { analyzeSave } from "../src/analysis/analyze-save.ts";
+import { diffAnalyses, diffRawFlags } from "../src/analysis/diff.ts";
+import { collectAllItems, getManualKey } from "../src/analysis/items.ts";
+import { loadSave } from "./load-save.ts";
+
+const USAGE = "Usage: npm run diff -- <before> <after> [--flags] [--json]";
+
+const { values, positionals } = parseArgs({
+  allowPositionals: true,
+  options: {
+    flags: { type: "boolean", default: false },
+    json: { type: "boolean", default: false },
+  },
+});
+
+const [beforePath, afterPath] = positionals;
+if (
+  beforePath === undefined
+  || afterPath === undefined
+  || positionals.length > 2
+) {
+  console.error(USAGE);
+  process.exit(1);
+}
+
+const beforeSave = await loadSave(beforePath);
+const afterSave = await loadSave(afterPath);
+
+const itemChanges = diffAnalyses(
+  analyzeSave(beforeSave),
+  analyzeSave(afterSave),
+);
+const flagChanges = values.flags ? diffRawFlags(beforeSave, afterSave) : [];
+
+if (values.json) {
+  console.log(
+    JSON.stringify({ items: itemChanges, flags: flagChanges }, undefined, 2),
+  );
+  process.exit(0);
+}
+
+const itemsByKey = new Map(
+  collectAllItems().map((item) => [getManualKey(item), item]),
+);
+
+function formatResult(result: ItemResult | undefined): string {
+  if (result === undefined) {
+    return "absent";
+  }
+
+  const { status, value, secrets } = result;
+  const parts: string[] = [status];
+  if (typeof value === "number" || typeof value === "string") {
+    parts.push(`value ${value}`);
+  }
+  if (secrets.length > 0) {
+    const found = secrets.filter((secret) => secret.found).length;
+    parts.push(`secrets ${found}/${secrets.length}`);
+  }
+
+  return parts.join(", ");
+}
+
+function formatValue(value: unknown): string {
+  return value === undefined ? "absent" : JSON.stringify(value);
+}
+
+console.log(`Items changed: ${itemChanges.length}`);
+for (const { key, before, after } of itemChanges) {
+  const item = itemsByKey.get(key);
+  const name =
+    item === undefined ? key : `${item.label} (${item.type}:${item.id})`;
+  console.log(`  ${name}: ${formatResult(before)} -> ${formatResult(after)}`);
+}
+
+if (values.flags) {
+  console.log(`\nRaw values changed: ${flagChanges.length}`);
+  for (const { path, before, after } of flagChanges) {
+    console.log(`  ${path}: ${formatValue(before)} -> ${formatValue(after)}`);
+  }
+}
