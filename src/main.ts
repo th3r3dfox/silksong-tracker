@@ -1,5 +1,6 @@
 import { initActsDropdown } from "./components/acts-dropdown.ts";
 import { initBackToTop } from "./components/back-to-top.ts";
+import { initIconFallback } from "./components/icon-fallback.ts";
 import {
   clearManualItems,
   initManualMode,
@@ -29,7 +30,7 @@ import {
 } from "./elements.ts";
 import { renderActiveTab } from "./render-tab.ts";
 import { clearAllData, handleSaveFile } from "./save-data.ts";
-import { initWorldMapPins } from "./tabs/progress.ts";
+import { initWorldMapPins } from "./tabs/map-pins.ts";
 import { initRawSaveData } from "./tabs/raw-save.ts";
 import { showToast } from "./utils.ts";
 
@@ -82,6 +83,7 @@ function initComponents() {
 
   // Other
   initBackToTop();
+  initIconFallback();
 }
 
 document.addEventListener("DOMContentLoaded", () => {

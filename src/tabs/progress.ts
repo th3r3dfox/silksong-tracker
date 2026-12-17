@@ -1,21 +1,18 @@
 import { assertArray } from "complete-common";
 import {
   getCategoryView,
-  getItemResultIn,
   isObtainedIn,
   matchesMode,
 } from "../analysis/category.ts";
-import {
-  CATEGORY_GROUPS,
-  collectAllItems,
-  getManualKey,
-} from "../analysis/items.ts";
+import { CATEGORY_GROUPS, getManualKey } from "../analysis/items.ts";
+import { resolveIconSrc } from "../asset-paths.ts";
 import {
   formatPercent,
   getCategoryCompletion,
   getItemCompletionPercent,
 } from "../completion.ts";
 import { getStoredActFilter } from "../components/acts-dropdown.ts";
+import { showItemModal } from "../components/item-modal.ts";
 import {
   getActiveAnalysis,
   isManualMode,
@@ -23,116 +20,26 @@ import {
 } from "../components/manual-mode.ts";
 import { showOnlyMissing } from "../components/show-only-missing.ts";
 import { showSpoilers } from "../components/show-spoilers.ts";
+import {
+  buildDynamicTOC,
+  getHeadingText,
+  initScrollSpy,
+} from "../components/toc.ts";
+import type { VirtualBlock } from "../components/virtual-blocks.ts";
+import {
+  createVirtualBlock,
+  estimateVirtualBlockHeights,
+  observeVirtualBlock,
+  resetVirtualBlocks,
+} from "../components/virtual-blocks.ts";
 import { BASE_PATH } from "../constants.ts";
-import {
-  allProgressGrid,
-  getHTMLElement,
-  getHTMLElements,
-  infoContent,
-  infoOverlay,
-  tocList,
-} from "../elements.ts";
-import {
-  notifyProgressChanged,
-  onProgressChanged,
-} from "../progress-events.ts";
+import { allProgressGrid, tocList } from "../elements.ts";
+import { notifyProgressChanged } from "../progress-events.ts";
 import type { Category } from "../types/Category.ts";
 import type { Item } from "../types/Item.ts";
 
-let tocObserver: IntersectionObserver | undefined;
-let isManualScroll = false; // prevent observer interference
-
-/**
- * The header ID of the TOC category that the user collapsed by clicking on it while it was open.
- */
-let collapsedTocCategoryId: string | undefined;
-
-/** How far outside the scroll viewport (in px) a block stays rendered. */
-const VIRTUALIZE_MARGIN_PX = 1500;
-
-interface VirtualBlock {
-  mount: () => void;
-  unmount: () => void;
-}
-
-let blockObserver: IntersectionObserver | undefined;
-const virtualBlocks = new WeakMap<Element, VirtualBlock>();
-
 /** For each manual tracking key, the functions that re-render the sections containing that item. */
 const sectionRenderers = new Map<string, Array<() => unknown>>();
-
-/** Matches the `.main-section-block .grid` CSS. */
-const GRID_MIN_COLUMN_PX = 140;
-const GRID_GAP_PX = 12;
-
-/**
- * Height of one row of cards, including the badge space above and the gap. Refined by measuring a
- * real card.
- */
-let rowPitchPx = 200;
-let rowPitchCalibrated = false;
-
-interface HeightEstimate {
-  subgrid: HTMLElement;
-  count: number;
-}
-
-/** Unmounted blocks that were never rendered, so their height is still a guess. */
-const estimatedBlocks = new Set<HeightEstimate>();
-
-function applyHeightEstimates(blocks: Iterable<HeightEstimate>) {
-  const list = [...blocks];
-
-  // Read every width before writing any height to avoid repeated layouts.
-  const widths = list.map((block) => block.subgrid.clientWidth);
-
-  for (const [index, block] of list.entries()) {
-    const width = widths[index] ?? 0;
-    const columns = Math.max(
-      1,
-      Math.floor((width + GRID_GAP_PX) / (GRID_MIN_COLUMN_PX + GRID_GAP_PX)),
-    );
-    const rows = Math.ceil(block.count / columns);
-    block.subgrid.style.height = `${rows * rowPitchPx}px`;
-  }
-}
-
-/** Measures a real card once, so the guessed heights of the other blocks get closer. */
-function calibrateRowPitch(subgrid: HTMLElement) {
-  if (rowPitchCalibrated) {
-    return;
-  }
-
-  const card = subgrid.firstElementChild;
-  if (!(card instanceof HTMLElement)) {
-    return;
-  }
-
-  const marginTop = Number.parseFloat(getComputedStyle(card).marginTop);
-  rowPitchPx = card.offsetHeight + marginTop + GRID_GAP_PX;
-  rowPitchCalibrated = true;
-  applyHeightEstimates(estimatedBlocks);
-}
-
-/**
- * Replaces a block's cards with a fixed-height placeholder so the layout and scroll position stay
- * the same while the DOM stays small.
- *
- * @returns Whether the block was collapsed.
- */
-function collapseBlock(section: HTMLElement, subgrid: HTMLElement): boolean {
-  const { height } = subgrid.getBoundingClientRect();
-
-  // A hidden tab or section measures 0; keep the cards instead of collapsing to nothing.
-  if (height === 0) {
-    return false;
-  }
-
-  subgrid.style.height = `${height}px`;
-  subgrid.innerHTML = "";
-  section.dataset["unmounted"] = "";
-  return true;
-}
 
 /** The completion percentage and tooltip of each item that counts towards completion. */
 const completionBadges = new Map<Item, { percent: number; tooltip: string }>();
@@ -144,45 +51,13 @@ function getCompletionTooltip(category: Category, percent: number): string {
     : `Every ${needed} add ${formatPercent(percent * needed)} to the in-game completion percentage`;
 }
 
-function getHeadingText(heading: Element): string {
-  const percent = heading.querySelector(".category-percent");
-  const text = heading.textContent;
-  return (
-    percent === null ? text : text.replace(percent.textContent, "")
-  ).trim();
-}
-
 export function updateTabProgress(): void {
   initProgressListeners();
   const spoilerOn = showSpoilers.checked;
   const showMissingOnly = showOnlyMissing.checked;
   allProgressGrid.innerHTML = "";
   sectionRenderers.clear();
-  estimatedBlocks.clear();
-
-  blockObserver?.disconnect();
-  blockObserver = new IntersectionObserver(
-    (entries: readonly IntersectionObserverEntry[]) => {
-      for (const entry of entries) {
-        const block = virtualBlocks.get(entry.target);
-        if (block === undefined) {
-          continue;
-        }
-
-        if (entry.isIntersecting) {
-          block.mount();
-        } else {
-          block.unmount();
-        }
-      }
-    },
-    {
-      // The page scrolls inside <main>, not the window, so it must be the root for the margin to
-      // extend past the scroll container's clip.
-      root: getHTMLElement("main"),
-      rootMargin: `${VIRTUALIZE_MARGIN_PX}px 0px`,
-    },
-  );
+  resetVirtualBlocks();
 
   for (const { title, categories } of CATEGORY_GROUPS) {
     assertArray(
@@ -239,13 +114,8 @@ export function updateTabProgress(): void {
       const subgrid = document.createElement("div");
       subgrid.className = "grid";
 
-      // Blocks start unmounted; the observer mounts the ones near the viewport.
-      let mounted = false;
-      const estimate: HeightEstimate = { subgrid, count: 0 };
-      section.dataset["unmounted"] = "";
-
       // This closure depends on the variables of the current loop iteration.
-      const renderSection = () => {
+      const renderSection = (block: VirtualBlock) => {
         const analysis = getActiveAnalysis();
         const view = getCategoryView(analysis, items, {
           acts: getStoredActFilter(),
@@ -274,40 +144,25 @@ export function updateTabProgress(): void {
 
         // A manual toggle re-renders every section containing the item, including off-screen ones,
         // which only need their count updated.
-        const visible = mounted
+        const visible = block.mounted
           ? renderGenericGrid(subgrid, view.cards, spoilerOn)
           : view.cards.length;
-        estimate.count = visible;
+        block.cardCount = visible;
         section.style.display = showMissingOnly && visible === 0 ? "none" : "";
 
         return { filteredItems: view.items, visible };
       };
 
-      virtualBlocks.set(section, {
-        mount: () => {
-          if (mounted) {
-            return;
-          }
-
-          mounted = true;
-          estimatedBlocks.delete(estimate);
-          subgrid.style.height = "";
-          delete section.dataset["unmounted"];
-          renderSection();
-          calibrateRowPitch(subgrid);
-        },
-        unmount: () => {
-          mounted &&= !collapseBlock(section, subgrid);
-        },
-      });
+      // Blocks start unmounted; the observer mounts the ones near the viewport.
+      const block = createVirtualBlock(section, subgrid, renderSection);
 
       for (const item of items) {
         const renderers = sectionRenderers.get(getManualKey(item)) ?? [];
-        renderers.push(renderSection);
+        renderers.push(() => renderSection(block));
         sectionRenderers.set(getManualKey(item), renderers);
       }
 
-      const { filteredItems, visible } = renderSection();
+      const { filteredItems, visible } = renderSection(block);
 
       if (filteredItems.length === 0 || (showMissingOnly && visible === 0)) {
         continue;
@@ -315,12 +170,11 @@ export function updateTabProgress(): void {
 
       section.append(subgrid);
       allProgressGrid.append(section);
-      estimatedBlocks.add(estimate);
-      blockObserver.observe(section);
+      observeVirtualBlock(block);
     }
   }
 
-  applyHeightEstimates(estimatedBlocks);
+  estimateVirtualBlockHeights();
 
   buildDynamicTOC();
   initScrollSpy();
@@ -340,8 +194,6 @@ function onManualToggle(item: Item) {
 
 let progressListenerRegistered = false;
 
-const PLACEHOLDER_ICON_PATH = `${BASE_PATH}/assets/icons/placeholder.png`;
-
 function initProgressListeners() {
   if (progressListenerRegistered) {
     return;
@@ -352,384 +204,6 @@ function initProgressListeners() {
   allProgressGrid.addEventListener("click", handleGridClick);
   allProgressGrid.addEventListener("mouseover", handleGridMouseOver);
   allProgressGrid.addEventListener("mouseout", handleGridMouseOut);
-
-  // The "error" event does not bubble, so it has to be caught in the capture phase.
-  document.addEventListener("error", handleIconLoadError, true);
-}
-
-function handleIconLoadError(event: Event) {
-  const img = event.target;
-  if (!(img instanceof HTMLImageElement)) {
-    return;
-  }
-
-  const isItemIcon =
-    img.closest(".boss") !== null
-    || img.classList.contains("info-image")
-    || img.classList.contains("map-pin");
-  if (!isItemIcon || img.getAttribute("src") === PLACEHOLDER_ICON_PATH) {
-    return;
-  }
-
-  img.src = PLACEHOLDER_ICON_PATH;
-}
-
-let mapListenerRegistered = false;
-
-function initWorldMapListeners() {
-  if (mapListenerRegistered) {
-    return;
-  }
-  mapListenerRegistered = true;
-
-  onProgressChanged(renderWorldMapPins);
-}
-
-function buildDynamicTOC() {
-  tocList.innerHTML = "";
-
-  const headers = getHTMLElements(
-    document,
-    "#allprogress-grid h2, #allprogress-grid h3",
-  );
-
-  let currentCategory: HTMLLIElement | undefined;
-  let currentSubList: HTMLUListElement | undefined;
-
-  for (const header of headers) {
-    const tag = header.tagName.toLowerCase();
-    const text = getHeadingText(header);
-    if (text === "") {
-      continue;
-    }
-
-    if (header.id === "") {
-      const cleanId = text
-        .toLowerCase()
-        .replaceAll(/\s+/g, "-")
-        .replaceAll(/[^\w-]/g, "");
-      header.id = `section-${cleanId}`;
-    }
-
-    if (tag === "h2") {
-      const li = document.createElement("li");
-      li.className = "toc-category";
-      li.dataset["manual"] = "false";
-
-      const a = document.createElement("a");
-      a.href = `#${header.id}`;
-      a.textContent = text;
-
-      li.append(a);
-      currentSubList = document.createElement("ul");
-      currentSubList.className = "toc-sublist hidden";
-      li.append(currentSubList);
-      tocList.append(li);
-      currentCategory = li;
-    } else if (
-      tag === "h3"
-      && currentCategory !== undefined
-      && currentSubList !== undefined
-    ) {
-      const subLi = document.createElement("li");
-      subLi.className = "toc-item";
-      const a = document.createElement("a");
-      a.href = `#${header.id}`;
-      a.textContent = text;
-      subLi.append(a);
-      currentSubList.append(subLi);
-    }
-  }
-
-  if (document.querySelector(".toc-legend")) {
-    return;
-  }
-
-  // Append legend block at the bottom of the TOC.
-  const legendBlock = document.createElement("div");
-  legendBlock.className = "toc-legend";
-  legendBlock.innerHTML = `
-    <div class="legend-title">Legend</div>
-    <ul class="legend-list">
-      <li><i class="fa-solid fa-arrow-up"></i> Upgrade of another tool</li>
-      <li><i class="fa-solid fa-code-branch"></i> Mutually exclusive item</li>
-      <li><span class="legend-missable">!</span> Missable item</li>
-    </ul>
-  `;
-  tocList.parentElement?.append(legendBlock);
-}
-
-function resolveIconSrc(icon: string | undefined): string {
-  const clean = (icon ?? "").trim();
-  if (clean === "") {
-    return "";
-  }
-
-  if (clean.startsWith("http") || clean.startsWith("/")) {
-    return clean;
-  }
-
-  if (clean.startsWith("assets/")) {
-    return `${BASE_PATH}/${clean}`;
-  }
-
-  return `${BASE_PATH}/assets/${clean}`;
-}
-
-function resolveMapImageSrc(src: string): string {
-  const clean = src.trim();
-  if (clean === "") {
-    return "";
-  }
-
-  if (clean.startsWith("http") || clean.startsWith("/")) {
-    return clean;
-  }
-
-  return `${BASE_PATH}/${clean}`;
-}
-
-function showGenericModal(item: Item) {
-  let mapSrc: string | undefined;
-  if (item.map === undefined || item.map === "") {
-    mapSrc = undefined;
-  } else if (item.map.startsWith("http")) {
-    mapSrc = item.map;
-  } else {
-    mapSrc = `${BASE_PATH}/${item.map}`;
-  }
-
-  const pinIconSrc = resolveIconSrc(item.icon);
-
-  infoContent.innerHTML = `
-    <button id="modalCloseBtn" class="modal-close">✕</button>
-    <img src="${pinIconSrc}" alt="${item.label}" class="info-image">
-    <h2 class="info-title">${item.label}</h2>
-
-    <p class="info-description">${item.description}</p>
-
-    ${
-      item.type === "journal"
-      && typeof item.hornetDescription === "string"
-      && item.hornetDescription.trim() !== ""
-        ? `
-        <img src="${BASE_PATH}/assets/ui/divider_journal.png" alt="divider" class="journal-divider" />
-        <p class="hornet-description">${item.hornetDescription}</p>
-      `
-        : ""
-    }
-
-    ${
-      item.type === "level" && item.obtain !== undefined
-        ? `<p class="info-extra"><strong>Obtained:</strong> ${item.obtain}</p>`
-        : ""
-    }
-    ${
-      item.type === "level" && item.cost !== undefined
-        ? `<p class="info-extra"><strong>Cost:</strong> ${item.cost}</p>`
-        : ""
-    }
-    ${(() => {
-      const { secrets } = getItemResultIn(getActiveAnalysis(), item);
-      if (secrets.length === 0) {
-        return "";
-      }
-      const found = secrets.filter((secret) => secret.found).length;
-      const rows = secrets
-        .map(
-          (secret, index) =>
-            `<li class="${secret.found ? "secret-found" : "secret-missing"}">${secret.found ? "&#10003;" : "&#10007;"} Secret area ${index + 1}</li>`,
-        )
-        .join("");
-      return `<p class="info-extra"><strong>Secret areas:</strong> ${found}/${secrets.length} revealed</p><ul class="secret-list">${rows}</ul>`;
-    })()}
-    ${
-      item.type === "collectable" && item.use !== undefined
-        ? `<p class="info-extra"><strong>Use:</strong> ${item.use}</p>`
-        : ""
-    }
-
-${(() => {
-  if (item.mapViewer === undefined && (mapSrc === undefined || mapSrc === "")) {
-    return "";
-  }
-
-  if (item.mapViewer) {
-    const pinHtml =
-      item.showOnMap === true
-        ? `
-        <img
-          src="${pinIconSrc}"
-  class="custom-map-pin"
-          style="left:${item.mapViewer.x * 100}%; top:${item.mapViewer.y * 100}%;"
-          alt=""
-          draggable="false"
-        />
-      `
-        : "";
-
-    return `
-  <div class="info-map-wrapper">
-    <div class="custom-map-viewer" id="custom-map-${item.id}">
-      <div class="custom-map-inner" id="custom-map-inner-${item.id}">
-        <img
-          src="${resolveMapImageSrc(item.mapViewer.src)}"
-          class="custom-map-image"
-          id="custom-map-img-${item.id}"
-          draggable="false"
-          loading="lazy"
-        />
-        ${pinHtml}
-      </div>
-    </div>
-  </div>
-`;
-  }
-
-  return `
-    <div class="info-map-wrapper">
-      <div class="map-loading-overlay">
-        <span class="map-loading-text">Loading map...</span>
-      </div>
-      <iframe
-        src="${mapSrc}"
-        class="info-map-embed"
-        loading="lazy"
-        referrerpolicy="no-referrer-when-downgrade"
-        allowfullscreen
-        onload="this.previousElementSibling.remove()">
-      </iframe>
-    </div>
-  `;
-})()}
-
-    ${
-      item.link === ""
-        ? ""
-        : `
-        <div class="info-link-wrapper">
-          <a href="${item.link}" target="_blank" class="info-link">More info</a>
-        </div>
-      `
-    }
-  `;
-
-  infoOverlay.classList.remove("hidden");
-
-  if (item.mapViewer) {
-    const viewer = document.querySelector<HTMLElement>(
-      `#custom-map-${item.id}`,
-    );
-    const inner = document.querySelector<HTMLElement>(
-      `#custom-map-inner-${item.id}`,
-    );
-    const img = document.querySelector<HTMLImageElement>(
-      `#custom-map-img-${item.id}`,
-    );
-
-    if (viewer && inner && img) {
-      const { x, y } = item.mapViewer;
-      let scale = item.mapViewer.zoom ?? 1;
-      let tx = 0;
-      let ty = 0;
-
-      const applyTransform = () => {
-        inner.style.transform = `translate(-50%, -50%) translate3d(${tx}px, ${ty}px, 0) scale(${scale})`;
-      };
-
-      const centerOnXY = () => {
-        if (img.naturalWidth === 0 || viewer.clientWidth === 0) {
-          return;
-        }
-
-        tx = (img.naturalWidth * scale) / 2 - img.naturalWidth * x * scale;
-        ty = (img.naturalHeight * scale) / 2 - img.naturalHeight * y * scale;
-
-        applyTransform();
-      };
-
-      viewer.addEventListener(
-        "wheel",
-        (e) => {
-          e.preventDefault();
-          const rect = viewer.getBoundingClientRect();
-
-          const mouseX = e.clientX - rect.left - rect.width / 2;
-          const mouseY = e.clientY - rect.top - rect.height / 2;
-
-          const prevScale = scale;
-          const factor = e.deltaY < 0 ? 1.1 : 1 / 1.1;
-          const newScale = Math.min(6, Math.max(0.2, scale * factor));
-
-          if (newScale !== prevScale) {
-            const actualFactor = newScale / prevScale;
-            tx = mouseX - (mouseX - tx) * actualFactor;
-            ty = mouseY - (mouseY - ty) * actualFactor;
-            scale = newScale;
-          }
-          applyTransform();
-        },
-        { passive: false },
-      );
-
-      let dragging = false;
-      let lastX = 0;
-      let lastY = 0;
-
-      viewer.addEventListener("dragstart", (e) => {
-        e.preventDefault();
-      });
-
-      viewer.addEventListener("pointerdown", (e) => {
-        // Stops the browser from starting a native image drag or text selection.
-        e.preventDefault();
-        dragging = true;
-        lastX = e.clientX;
-        lastY = e.clientY;
-        viewer.setPointerCapture(e.pointerId);
-      });
-
-      viewer.addEventListener("pointermove", (e) => {
-        if (!dragging) {
-          return;
-        }
-        tx += e.clientX - lastX;
-        ty += e.clientY - lastY;
-        lastX = e.clientX;
-        lastY = e.clientY;
-        applyTransform();
-      });
-
-      const stopDrag = (e: PointerEvent) => {
-        dragging = false;
-        try {
-          viewer.releasePointerCapture(e.pointerId);
-        } catch {
-          /* ignore */
-        }
-      };
-      viewer.addEventListener("pointerup", stopDrag);
-      viewer.addEventListener("pointercancel", stopDrag);
-
-      const onReady = () => {
-        setTimeout(centerOnXY, 10);
-      };
-
-      if (img.complete && img.naturalWidth > 0) {
-        onReady();
-      } else {
-        img.addEventListener("load", onReady, { once: true });
-      }
-    }
-  }
-
-  // Attach listener to the *newly created* close button.
-  const modalCloseBtn = document.querySelector("#modalCloseBtn");
-  if (modalCloseBtn) {
-    modalCloseBtn.addEventListener("click", () => {
-      infoOverlay.classList.add("hidden");
-    });
-  }
 }
 
 interface CardData {
@@ -770,7 +244,7 @@ function handleGridClick(event: MouseEvent) {
     event.target.closest(".manual-info-btn") !== null
     || !card.classList.contains("manual-toggle")
   ) {
-    showGenericModal(data.item);
+    showItemModal(data.item);
     return;
   }
 
@@ -966,388 +440,4 @@ function renderGenericGrid(
   }
 
   return renderedCount;
-}
-
-function initScrollSpy() {
-  const tocLinks = getHTMLElements(document, ".toc-item a, .toc-category > a");
-
-  // Prevent duplicate observers
-  if (tocObserver !== undefined) {
-    tocObserver.disconnect();
-  }
-
-  // The TOC is rebuilt together with the grid, so these lookups can be done once instead of on
-  // every section change.
-  const linksByTargetId = new Map<string, Element>();
-  for (const link of tocLinks) {
-    const href = link.getAttribute("href");
-    if (href !== null && href.startsWith("#")) {
-      linksByTargetId.set(href.slice(1), link);
-    }
-  }
-
-  const tocCategories = getHTMLElements(document, ".toc-category").map(
-    (category) => ({
-      category,
-      sublist: category.querySelector(".toc-sublist"),
-    }),
-  );
-
-  const updateTocState = (targetId: string) => {
-    const match = linksByTargetId.get(targetId);
-    if (match === undefined) {
-      return;
-    }
-
-    const parentCategory = match.closest(".toc-category");
-
-    // A collapsed category stays collapsed until the user leaves it.
-    if (getTocCategoryId(parentCategory) !== collapsedTocCategoryId) {
-      collapsedTocCategoryId = undefined;
-    }
-
-    // Toggling with an explicit state does not touch the DOM when nothing changes.
-    for (const link of tocLinks) {
-      link.classList.toggle("active", link === match);
-    }
-
-    for (const { category, sublist } of tocCategories) {
-      const isOpen =
-        category === parentCategory && collapsedTocCategoryId === undefined;
-      category.classList.toggle("open", isOpen);
-      sublist?.classList.toggle("hidden", !isOpen);
-    }
-  };
-
-  // Create IntersectionObserver for automatic scroll highlighting.
-  tocObserver = new IntersectionObserver(
-    (entries: readonly IntersectionObserverEntry[]) => {
-      if (isManualScroll) {
-        return;
-      } // Skip updates during manual scroll
-
-      for (const entry of entries) {
-        if (entry.isIntersecting) {
-          updateTocState(entry.target.id);
-          break;
-        }
-      }
-    },
-    {
-      threshold: 0.6, // At least 60% visible is required
-      rootMargin: "-10% 0px -40% 0px", // Delays the change slightly
-    },
-  );
-
-  const handleTocClick = (event: Event) => {
-    event.preventDefault();
-
-    const link = event.currentTarget as HTMLAnchorElement;
-    const href = link.getAttribute("href");
-    if (href === null || !href.startsWith("#")) {
-      return;
-    }
-
-    const targetId = href.replace("#", "");
-
-    const category = link.parentElement;
-    if (
-      category !== null
-      && category.classList.contains("toc-category")
-      && category.classList.contains("open")
-    ) {
-      collapsedTocCategoryId = targetId;
-      category.classList.remove("open");
-      category.querySelector(".toc-sublist")?.classList.add("hidden");
-      return;
-    }
-
-    collapsedTocCategoryId = undefined;
-    const targetElement = document.querySelector<HTMLElement>(`#${targetId}`); // adding # to get by id
-    if (!targetElement) {
-      return;
-    }
-
-    // Prevent observer from overriding click highlight.
-    isManualScroll = true;
-    updateTocState(targetId);
-
-    targetElement.scrollIntoView({ behavior: "instant" });
-
-    // Reenable observer slightly after scroll completes.
-    setTimeout(() => {
-      isManualScroll = false;
-    }, 800); // adjust if your scroll is slower/faster
-  };
-
-  // Attach click listeners
-  for (const link of tocLinks) {
-    link.removeEventListener("click", handleTocClick); // Prevent duplicate
-    link.addEventListener("click", handleTocClick);
-  }
-
-  // Observe all headers
-  const headers = getHTMLElements(
-    document,
-    "#allprogress-grid h2, #allprogress-grid h3",
-  );
-  for (const section of headers) {
-    tocObserver.observe(section);
-  }
-}
-
-function getTocCategoryId(category: Element | null): string | undefined {
-  const href = category?.querySelector(":scope > a")?.getAttribute("href");
-  return href?.startsWith("#") === true ? href.slice(1) : undefined;
-}
-
-function renderWorldMapPins() {
-  const img = document.querySelector<HTMLImageElement>("#worldMap");
-  const overlay = document.querySelector<HTMLDivElement>("#mapPinsOverlay");
-  const searchInput = document.querySelector<HTMLInputElement>("#map-search");
-  const searchCount = document.querySelector<HTMLElement>("#map-search-count");
-
-  if (searchInput) {
-    searchInput.addEventListener("input", renderWorldMapPins);
-  }
-  if (!img || !overlay) {
-    return;
-  }
-
-  overlay.innerHTML = "";
-
-  const currentSrc = img.getAttribute("src") ?? "";
-  const currentResolved = resolveMapImageSrc(currentSrc);
-  const searchTerm = searchInput ? searchInput.value.trim().toLowerCase() : "";
-
-  const items = collectAllItems();
-  const activeFilters = new Set<string>();
-
-  // eslint-disable-next-line unicorn/prefer-spread
-  const nodes = Array.from(
-    document.querySelectorAll<HTMLInputElement>("#map-filters input:checked"),
-  );
-
-  for (const el of nodes) {
-    const val = el.dataset["category"];
-    if (typeof val === "string") {
-      activeFilters.add(val);
-    }
-  }
-
-  let matchCount = 0;
-
-  for (const item of items) {
-    if (
-      item.showOnMap !== true
-      || typeof item.mapCategory !== "string"
-      || !activeFilters.has(item.mapCategory)
-    ) {
-      continue;
-    }
-
-    if (searchTerm !== "" && !fuzzyMatch(item.label, searchTerm)) {
-      continue;
-    }
-
-    if (!item.mapViewer) {
-      continue;
-    }
-
-    const itemMapResolved = resolveMapImageSrc(item.mapViewer.src);
-    if (itemMapResolved !== currentResolved) {
-      continue;
-    }
-
-    const pinSrc = resolveIconSrc(item.icon);
-    if (pinSrc === "") {
-      continue;
-    }
-
-    matchCount++;
-
-    const pin = document.createElement("img");
-    pin.className = "map-pin";
-    pin.src = pinSrc;
-    pin.alt = "";
-    pin.draggable = false;
-    pin.style.left = `${item.mapViewer.x * 100}%`;
-    pin.style.top = `${item.mapViewer.y * 100}%`;
-
-    if (isObtainedIn(getActiveAnalysis(), item)) {
-      pin.classList.add("obtained");
-    }
-
-    pin.addEventListener("click", (e) => {
-      e.preventDefault();
-      e.stopPropagation();
-      showGenericModal(item);
-    });
-
-    overlay.append(pin);
-  }
-
-  if (searchCount) {
-    searchCount.textContent =
-      searchTerm === ""
-        ? ""
-        : `${matchCount} result${matchCount === 1 ? "" : "s"}`;
-  }
-}
-
-function formatLabel(slug: string): string {
-  return slug
-    .split("-")
-    .map((word) => word.charAt(0).toUpperCase() + word.slice(1))
-    .join(" ");
-}
-
-function fuzzyMatch(text: string, pattern: string): boolean {
-  if (pattern === "") {
-    return true;
-  }
-  const t = text.toLowerCase();
-  const p = pattern.toLowerCase();
-
-  // Always prefer substring match first.
-  if (t.includes(p)) {
-    return true;
-  }
-
-  // Only allow fuzzy for patterns of 3+ chars to avoid noise.
-  if (p.length < 3) {
-    return false;
-  }
-
-  let pi = 0;
-  let firstMatch = -1;
-  let lastMatch = -1;
-  for (let ti = 0; ti < t.length && pi < p.length; ti++) {
-    if (t[ti] === p[pi]) {
-      if (firstMatch === -1) {
-        firstMatch = ti;
-      }
-      lastMatch = ti;
-      pi++;
-    }
-  }
-  if (pi < p.length) {
-    return false;
-  }
-
-  const spanRatio = (lastMatch - firstMatch + 1) / t.length;
-  return spanRatio < 0.5;
-}
-
-function generateFilterCheckboxes() {
-  const container = document.querySelector<HTMLElement>("#map-filters");
-  if (!container) {
-    return;
-  }
-
-  container.innerHTML = "";
-
-  const allItems = collectAllItems();
-  const uniqueCategories = new Set<string>();
-
-  for (const item of allItems) {
-    if (
-      typeof item.mapCategory === "string"
-      && item.mapCategory.trim() !== ""
-    ) {
-      uniqueCategories.add(item.mapCategory);
-    }
-  }
-
-  const categoriesList = [...uniqueCategories];
-
-  for (const category of categoriesList) {
-    const label = document.createElement("label");
-    label.className = "filter-item";
-
-    const input = document.createElement("input");
-    input.type = "checkbox";
-    input.dataset["category"] = category;
-    input.checked = true;
-
-    const span = document.createElement("span");
-    span.textContent = formatLabel(category);
-
-    label.append(input, span);
-    container.append(label);
-  }
-}
-export function initWorldMapPins(): void {
-  initWorldMapListeners();
-
-  const select = document.querySelector<HTMLSelectElement>("#map-act-select");
-  const img = document.querySelector<HTMLImageElement>("#worldMap");
-  const overlay = document.querySelector<HTMLDivElement>("#mapPinsOverlay");
-  const pinsToggle = document.querySelector<HTMLInputElement>("#show-map-pins");
-
-  if (!select || !img || !overlay) {
-    return;
-  }
-
-  generateFilterCheckboxes();
-
-  if (pinsToggle) {
-    const applyPinsVisibility = () => {
-      overlay.classList.toggle("hidden", !pinsToggle.checked);
-    };
-    pinsToggle.addEventListener("change", applyPinsVisibility);
-    applyPinsVisibility();
-  }
-
-  // eslint-disable-next-line unicorn/prefer-spread
-  const categoryFilters = Array.from(
-    document.querySelectorAll<HTMLInputElement>("#map-filters input"),
-  );
-
-  for (const input of categoryFilters) {
-    input.addEventListener("change", () => {
-      renderWorldMapPins();
-    });
-  }
-
-  document.querySelector("#hide-all-filters")?.addEventListener("click", () => {
-    for (const categoryFilter of categoryFilters) {
-      categoryFilter.checked = false;
-    }
-    renderWorldMapPins();
-  });
-
-  document.querySelector("#show-all-filters")?.addEventListener("click", () => {
-    for (const categoryFilter of categoryFilters) {
-      categoryFilter.checked = true;
-    }
-    renderWorldMapPins();
-  });
-
-  const setMapFromSelect = () => {
-    const v = select.value.trim();
-    img.src =
-      v.startsWith("http") || v.startsWith("/") ? v : resolveMapImageSrc(v);
-  };
-
-  select.addEventListener("change", () => {
-    setMapFromSelect();
-    img.addEventListener(
-      "load",
-      () => {
-        renderWorldMapPins();
-      },
-      { once: true },
-    );
-  });
-
-  img.addEventListener("load", () => {
-    renderWorldMapPins();
-  });
-
-  if (img.complete) {
-    renderWorldMapPins();
-  } else {
-    setMapFromSelect();
-  }
 }

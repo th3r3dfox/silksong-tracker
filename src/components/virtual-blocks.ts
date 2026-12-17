@@ -1,0 +1,159 @@
+import { getHTMLElement } from "../elements.ts";
+
+/**
+ * Keeps only the card grids near the viewport in the DOM. Blocks start unmounted with an estimated
+ * height, get their cards when they scroll near the viewport, and collapse back to a fixed-height
+ * placeholder when they scroll away, so the layout and scroll position stay the same.
+ */
+
+/** How far outside the scroll viewport (in px) a block stays rendered. */
+const VIRTUALIZE_MARGIN_PX = 1500;
+
+/** Matches the `.main-section-block .grid` CSS. */
+const GRID_MIN_COLUMN_PX = 140;
+const GRID_GAP_PX = 12;
+
+/**
+ * Height of one row of cards, including the badge space above and the gap. Refined by measuring a
+ * real card.
+ */
+let rowPitchPx = 200;
+let rowPitchCalibrated = false;
+
+export interface VirtualBlock {
+  readonly section: HTMLElement;
+  readonly subgrid: HTMLElement;
+  mounted: boolean;
+  /** The number of cards, used to estimate the height while the block was never rendered. */
+  cardCount: number;
+  readonly render: (block: VirtualBlock) => void;
+}
+
+let blockObserver: IntersectionObserver | undefined;
+const virtualBlocks = new WeakMap<Element, VirtualBlock>();
+
+/** Unmounted blocks that were never rendered, so their height is still a guess. */
+const estimatedBlocks = new Set<VirtualBlock>();
+
+function applyHeightEstimates() {
+  const blocks = [...estimatedBlocks];
+
+  // Read every width before writing any height to avoid repeated layouts.
+  const widths = blocks.map((block) => block.subgrid.clientWidth);
+
+  for (const [index, block] of blocks.entries()) {
+    const width = widths[index] ?? 0;
+    const columns = Math.max(
+      1,
+      Math.floor((width + GRID_GAP_PX) / (GRID_MIN_COLUMN_PX + GRID_GAP_PX)),
+    );
+    const rows = Math.ceil(block.cardCount / columns);
+    block.subgrid.style.height = `${rows * rowPitchPx}px`;
+  }
+}
+
+/** Measures a real card once, so the guessed heights of the other blocks get closer. */
+function calibrateRowPitch(subgrid: HTMLElement) {
+  if (rowPitchCalibrated) {
+    return;
+  }
+
+  const card = subgrid.firstElementChild;
+  if (!(card instanceof HTMLElement)) {
+    return;
+  }
+
+  const marginTop = Number.parseFloat(getComputedStyle(card).marginTop);
+  rowPitchPx = card.offsetHeight + marginTop + GRID_GAP_PX;
+  rowPitchCalibrated = true;
+  applyHeightEstimates();
+}
+
+function mount(block: VirtualBlock) {
+  if (block.mounted) {
+    return;
+  }
+
+  block.mounted = true;
+  estimatedBlocks.delete(block);
+  block.subgrid.style.height = "";
+  delete block.section.dataset["unmounted"];
+  block.render(block);
+  calibrateRowPitch(block.subgrid);
+}
+
+/** Replaces a block's cards with a placeholder of the same height. */
+function unmount(block: VirtualBlock) {
+  if (!block.mounted) {
+    return;
+  }
+
+  const { height } = block.subgrid.getBoundingClientRect();
+
+  // A hidden tab or section measures 0; keep the cards instead of collapsing to nothing.
+  if (height === 0) {
+    return;
+  }
+
+  block.subgrid.style.height = `${height}px`;
+  block.subgrid.innerHTML = "";
+  block.section.dataset["unmounted"] = "";
+  block.mounted = false;
+}
+
+/** Forgets the previous blocks, before the grid is rebuilt. */
+export function resetVirtualBlocks(): void {
+  estimatedBlocks.clear();
+  blockObserver?.disconnect();
+  blockObserver = new IntersectionObserver(
+    (entries: readonly IntersectionObserverEntry[]) => {
+      for (const entry of entries) {
+        const block = virtualBlocks.get(entry.target);
+        if (block === undefined) {
+          continue;
+        }
+
+        if (entry.isIntersecting) {
+          mount(block);
+        } else {
+          unmount(block);
+        }
+      }
+    },
+    {
+      // The page scrolls inside <main>, not the window, so it must be the root for the margin to
+      // extend past the scroll container's clip.
+      root: getHTMLElement("main"),
+      rootMargin: `${VIRTUALIZE_MARGIN_PX}px 0px`,
+    },
+  );
+}
+
+/** Creates an unmounted block. `render` is called when the block mounts. */
+export function createVirtualBlock(
+  section: HTMLElement,
+  subgrid: HTMLElement,
+  render: (block: VirtualBlock) => void,
+): VirtualBlock {
+  const block: VirtualBlock = {
+    section,
+    subgrid,
+    mounted: false,
+    cardCount: 0,
+    render,
+  };
+  section.dataset["unmounted"] = "";
+  virtualBlocks.set(section, block);
+  return block;
+}
+
+/** Starts mounting the block once it is in the document. */
+export function observeVirtualBlock(block: VirtualBlock): void {
+  estimatedBlocks.add(block);
+  blockObserver?.observe(block.section);
+}
+
+/** Sets the guessed height of every block that was never rendered. */
+export function estimateVirtualBlockHeights(): void {
+  applyHeightEstimates();
+}

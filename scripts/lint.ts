@@ -20,11 +20,10 @@ const REPO_ROOT = path.resolve(import.meta.dirname, "..");
  */
 const ALLOWED_UNICODE_MAP = new ReadonlyMap<string, readonly string[]>([
   ["index.html", ["✕"]],
+  ["item-modal.ts", ["✕"]],
   ["main.ts", ["📋", "❌"]],
   ["overview.md", ["│", "├", "└", "─"]],
-  ["progress.ts", ["✕", "↑", "🔒"]],
   ["raw-save.ts", ["📋", "❌"]],
-  ["save-data.ts", ["✅", "❌"]],
   ["WhatDidIPickUp.cs", ["’"]],
 ]);
 
