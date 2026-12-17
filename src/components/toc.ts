@@ -1,4 +1,5 @@
 import { getHTMLElements, tocList } from "../elements.ts";
+import { createHeadingId } from "../strings.ts";
 
 let tocObserver: IntersectionObserver | undefined;
 let isManualScroll = false; // prevent observer interference
@@ -28,7 +29,6 @@ export function buildDynamicTOC(): void {
   let currentCategory: HTMLLIElement | undefined;
   let currentSubList: HTMLUListElement | undefined;
 
-  // A category can have the same name as its group (e.g. "Bosses"), so IDs are made unique.
   const usedIds = new Set<string>();
 
   for (const header of headers) {
@@ -38,17 +38,11 @@ export function buildDynamicTOC(): void {
       continue;
     }
 
+    // The label is the first text node; the progress count and percentage come after it. The ID
+    // does not include them, so that it stays the same when the progress changes.
     if (header.id === "") {
-      const cleanId = text
-        .toLowerCase()
-        .replaceAll(/\s+/gv, "-")
-        .replaceAll(/[^\w\-]/gv, "");
-      const baseId = `section-${cleanId}`;
-      let id = baseId;
-      for (let i = 2; usedIds.has(id); i++) {
-        id = `${baseId}-${i}`;
-      }
-      header.id = id;
+      const label = header.firstChild?.textContent?.trim() ?? text;
+      header.id = createHeadingId(label, usedIds);
     }
     usedIds.add(header.id);
 
