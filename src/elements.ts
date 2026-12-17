@@ -14,7 +14,7 @@ export function getHTMLElement(id: string): HTMLElement {
 
 /**
  * Helper function to get an HTML input element and throw an error if it does not exist or if it is
- * not an intput element.
+ * not an input element.
  */
 export function getHTMLInputElement(id: string): HTMLInputElement {
   const element = getHTMLElement(id);
@@ -86,5 +86,5 @@ export const hideMapFiltersButton = getHTMLElement("toggle-map-filters");
 export const showMapFiltersButton = getHTMLElement(
   "toggle-map-filters-collapsed",
 );
-export const logoLink = getHTMLElement("logo-link") as HTMLAnchorElement;
-export const clearDataBtn = getHTMLElement("clearDataBtn") as HTMLAnchorElement;
+export const logoLink = getHTMLElement("logo-link");
+export const clearDataBtn = getHTMLElement("clearDataBtn");

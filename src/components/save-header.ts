@@ -24,7 +24,7 @@ export function renderSaveHeader(analysis: SaveAnalysis | undefined): void {
   completionValue.textContent = `${stats.completionPercent}%`;
   const hours = Math.floor(stats.playTimeSeconds / 3600);
   const mins = Math.floor((stats.playTimeSeconds % 3600) / 60);
-  playtimeValue.textContent = `${hours}h ${mins}m`;
+  playtimeValue.textContent = `${hours}h ${mins.toString().padStart(2, "0")}m`;
   rosariesValue.textContent = stats.rosaries.toString();
   shardsValue.textContent = stats.shellShards.toString();
 

@@ -75,10 +75,19 @@ export function updateTabMap(): void {
     view.apply();
   };
 
+  // Hiding the tab shrinks the wrapper to 0, so only refit when it comes back at a new size;
+  // otherwise switching tabs would throw away the user's position.
+  let lastWidth = wrapper.clientWidth;
+  let lastHeight = wrapper.clientHeight;
   const observer = new ResizeObserver(() => {
-    if (wrapper.clientWidth > 0) {
-      fitToScreen();
+    const width = wrapper.clientWidth;
+    const height = wrapper.clientHeight;
+    if (width === 0 || (width === lastWidth && height === lastHeight)) {
+      return;
     }
+    lastWidth = width;
+    lastHeight = height;
+    fitToScreen();
   });
   observer.observe(wrapper);
 

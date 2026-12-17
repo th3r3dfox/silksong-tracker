@@ -48,6 +48,7 @@ function renderWorldMapPins() {
     }
   }
 
+  const analysis = getActiveAnalysis();
   let matchCount = 0;
 
   for (const item of items) {
@@ -87,7 +88,7 @@ function renderWorldMapPins() {
     pin.style.left = `${item.mapViewer.x * 100}%`;
     pin.style.top = `${item.mapViewer.y * 100}%`;
 
-    if (isObtainedIn(getActiveAnalysis(), item)) {
+    if (isObtainedIn(analysis, item)) {
       pin.classList.add("obtained");
     }
 
@@ -212,12 +213,9 @@ export function initWorldMapPins(): void {
   });
 
   const setMapFromSelect = () => {
-    const value = mapActSelector.value.trim();
-    worldMap.src =
-      value.startsWith("http") || value.startsWith("/")
-        ? value
-        : resolveMapImageSrc(value);
-    worldMap.alt = `Pharloom Map - Act ${mapActSelector.selectedIndex === 0 ? "2" : "3"}`;
+    worldMap.src = resolveMapImageSrc(mapActSelector.value);
+    const selectedLabel = mapActSelector.selectedOptions[0]?.text.trim() ?? "";
+    worldMap.alt = `Map of Pharloom - ${selectedLabel}`;
   };
 
   mapActSelector.addEventListener("change", setMapFromSelect);
