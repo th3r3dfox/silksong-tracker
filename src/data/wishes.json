@@ -674,6 +674,7 @@
           "id": "bone-bottom-repairs",
           "label": "Bone Bottom Repairs",
           "link": "https://hollowknight.wiki/w/Bone_Bottom_Repairs",
+          "missable": true,
           "type": "quest"
         },
         {
@@ -684,6 +685,7 @@
           "id": "a-lifesaving-bridge",
           "label": "A Lifesaving Bridge",
           "link": "https://hollowknight.wiki/w/A_Lifesaving_Bridge",
+          "missable": true,
           "type": "quest"
         },
         {

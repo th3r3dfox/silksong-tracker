@@ -701,6 +701,7 @@
           "id": "materium-extractor-machine-pins",
           "label": "Steel Spines",
           "link": "https://hollowknight.wiki/w/Steel_Spines",
+          "missable": true,
           "type": "materium"
         },
         {
@@ -1399,6 +1400,7 @@
             "y": 0.708,
             "zoom": 2.0
           },
+          "missable": true,
           "showOnMap": true,
           "type": "collectable",
           "use": "Can be used from the inventory to gain 60 shell shards."
@@ -2252,6 +2254,7 @@
             "y": 0.7302,
             "zoom": 2.0
           },
+          "missable": true,
           "scene": "Tut_03",
           "showOnMap": true,
           "type": "sceneBool"
@@ -2423,13 +2426,14 @@
             "y": 0.6771,
             "zoom": 2.0
           },
+          "missable": true,
           "scene": "Ant_05b",
           "showOnMap": true,
           "type": "sceneBool"
         },
         {
           "act": 1,
-          "description": "Wave arena in Hunter's March Treasure Vault (Ant_21). The exit closes until every wave is cleared.",
+          "description": "Wave arena in Hunter's March Treasure Vault (Ant_21). The exit closes until every wave is cleared. The reward is Curveclaw.",
           "flag": "Battle Scene Extra",
           "icon": "scenes/huntersmarch/Ant_21.png",
           "id": "arena-ant-21-battle-scene-extra",
@@ -2442,6 +2446,7 @@
             "y": 0.6512,
             "zoom": 2.0
           },
+          "missable": true,
           "scene": "Ant_21",
           "showOnMap": true,
           "type": "sceneBool"
@@ -2461,6 +2466,7 @@
             "y": 0.564,
             "zoom": 2.0
           },
+          "missable": true,
           "scene": "Shellwood_01b",
           "showOnMap": true,
           "type": "sceneBool"
@@ -2561,7 +2567,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 2,
+          "act": 3,
           "description": "Wave arena in Cogwork Core East Silk Spool & Gauntlet (Cog_07). The exit closes until every wave is cleared.",
           "flag": "Battle Scene",
           "icon": "scenes/cogworkcore/Cog_07.png",
@@ -4766,6 +4772,7 @@
             "y": 0.6475,
             "zoom": 2.0
           },
+          "missable": true,
           "required": 2,
           "scene": "Mosstown_02",
           "showOnMap": true,
@@ -4786,6 +4793,7 @@
             "y": 0.647,
             "zoom": 2.0
           },
+          "missable": true,
           "required": 1,
           "scene": "Mosstown_02",
           "showOnMap": true,
@@ -5006,6 +5014,7 @@
             "y": 0.7809,
             "zoom": 2.0
           },
+          "missable": true,
           "required": 2,
           "scene": "Dock_06_Church",
           "showOnMap": true,
@@ -5046,6 +5055,7 @@
             "y": 0.7799,
             "zoom": 2.0
           },
+          "missable": true,
           "required": 1,
           "scene": "Dock_06_Church",
           "showOnMap": true,
@@ -5306,6 +5316,7 @@
             "y": 0.7382,
             "zoom": 2.0
           },
+          "missable": true,
           "required": 2,
           "scene": "Bone_East_14b",
           "showOnMap": true,
@@ -5326,6 +5337,7 @@
             "y": 0.7379,
             "zoom": 2.0
           },
+          "missable": true,
           "required": 1,
           "scene": "Bone_East_14b",
           "showOnMap": true,
@@ -6026,6 +6038,7 @@
             "y": 0.5805,
             "zoom": 2.0
           },
+          "missable": true,
           "required": 2,
           "scene": "Room_CrowCourt",
           "showOnMap": true,
@@ -6046,6 +6059,7 @@
             "y": 0.5804,
             "zoom": 2.0
           },
+          "missable": true,
           "required": 2,
           "scene": "Room_CrowCourt",
           "showOnMap": true,
@@ -6066,6 +6080,7 @@
             "y": 0.5799,
             "zoom": 2.0
           },
+          "missable": true,
           "required": 1,
           "scene": "Room_CrowCourt",
           "showOnMap": true,
@@ -6086,6 +6101,7 @@
             "y": 0.5799,
             "zoom": 2.0
           },
+          "missable": true,
           "required": 1,
           "scene": "Room_CrowCourt",
           "showOnMap": true,
@@ -6106,6 +6122,7 @@
             "y": 0.5751,
             "zoom": 2.0
           },
+          "missable": true,
           "required": 1,
           "scene": "Room_CrowCourt",
           "showOnMap": true,
@@ -6126,6 +6143,7 @@
             "y": 0.5756,
             "zoom": 2.0
           },
+          "missable": true,
           "required": 1,
           "scene": "Room_CrowCourt",
           "showOnMap": true,
@@ -6146,6 +6164,7 @@
             "y": 0.5754,
             "zoom": 2.0
           },
+          "missable": true,
           "required": 1,
           "scene": "Room_CrowCourt",
           "showOnMap": true,
@@ -6266,6 +6285,7 @@
             "y": 0.5046,
             "zoom": 2.0
           },
+          "missable": true,
           "required": 1,
           "scene": "Dust_02",
           "showOnMap": true,
@@ -6286,6 +6306,7 @@
             "y": 0.5044,
             "zoom": 2.0
           },
+          "missable": true,
           "required": 1,
           "scene": "Dust_02",
           "showOnMap": true,
@@ -6386,6 +6407,7 @@
             "y": 0.3743,
             "zoom": 2.0
           },
+          "missable": true,
           "required": 2,
           "scene": "Song_01",
           "showOnMap": true,
@@ -6426,6 +6448,7 @@
             "y": 0.3746,
             "zoom": 2.0
           },
+          "missable": true,
           "required": 2,
           "scene": "Song_01",
           "showOnMap": true,
@@ -7046,6 +7069,7 @@
             "y": 0.4659,
             "zoom": 2.0
           },
+          "missable": true,
           "required": 1,
           "scene": "Shadow_05",
           "showOnMap": true,
@@ -7066,6 +7090,7 @@
             "y": 0.232,
             "zoom": 2.0
           },
+          "missable": true,
           "required": 1,
           "scene": "Hang_06_bank",
           "showOnMap": true,
@@ -7086,6 +7111,7 @@
             "y": 0.2317,
             "zoom": 2.0
           },
+          "missable": true,
           "required": 2,
           "scene": "Hang_06_bank",
           "showOnMap": true,
@@ -7106,6 +7132,7 @@
             "y": 0.2316,
             "zoom": 2.0
           },
+          "missable": true,
           "required": 2,
           "scene": "Hang_06_bank",
           "showOnMap": true,
@@ -7126,6 +7153,7 @@
             "y": 0.2315,
             "zoom": 2.0
           },
+          "missable": true,
           "required": 2,
           "scene": "Hang_06_bank",
           "showOnMap": true,
@@ -7146,6 +7174,7 @@
             "y": 0.231,
             "zoom": 2.0
           },
+          "missable": true,
           "required": 1,
           "scene": "Hang_06_bank",
           "showOnMap": true,
@@ -7166,6 +7195,7 @@
             "y": 0.235,
             "zoom": 2.0
           },
+          "missable": true,
           "required": 1,
           "scene": "Hang_06_bank",
           "showOnMap": true,
@@ -7557,6 +7587,7 @@
             "y": 0.691,
             "zoom": 2.0
           },
+          "missable": true,
           "scene": "Bone_East_04b",
           "showOnMap": true,
           "type": "sceneBool"
@@ -7917,6 +7948,7 @@
             "y": 0.7142,
             "zoom": 2.0
           },
+          "missable": true,
           "scene": "Bone_East_16",
           "showOnMap": true,
           "type": "sceneBool"
@@ -7936,6 +7968,7 @@
             "y": 0.7138,
             "zoom": 2.0
           },
+          "missable": true,
           "scene": "Bone_East_17b",
           "showOnMap": true,
           "type": "sceneBool"
@@ -10622,6 +10655,7 @@
             "y": 0.3124,
             "zoom": 2.0
           },
+          "missable": true,
           "scene": "Library_01",
           "showOnMap": true,
           "type": "sceneBool"
@@ -11293,6 +11327,7 @@
             "y": 0.6879,
             "zoom": 2.0
           },
+          "missable": true,
           "scene": "Bone_08",
           "showOnMap": true,
           "type": "geoRock"
@@ -11312,6 +11347,7 @@
             "y": 0.6879,
             "zoom": 2.0
           },
+          "missable": true,
           "scene": "Bone_08",
           "showOnMap": true,
           "type": "geoRock"
@@ -11915,6 +11951,7 @@
             "zoom": 2.0
           },
           "maximum": 0,
+          "missable": true,
           "scene": "Bonetown",
           "showOnMap": true,
           "type": "sceneInt"
@@ -12455,6 +12492,7 @@
             "zoom": 2.0
           },
           "maximum": 0,
+          "missable": true,
           "scene": "Ant_04",
           "showOnMap": true,
           "type": "sceneInt"
@@ -12475,6 +12513,7 @@
             "zoom": 2.0
           },
           "maximum": 0,
+          "missable": true,
           "scene": "Ant_04",
           "showOnMap": true,
           "type": "sceneInt"
@@ -12852,6 +12891,7 @@
             "y": 0.501,
             "zoom": 2.0
           },
+          "missable": true,
           "scene": "Shellwood_26",
           "showOnMap": true,
           "type": "sceneBool"
@@ -14937,6 +14977,7 @@
             "y": 0.6975,
             "zoom": 2.0
           },
+          "missable": true,
           "scene": "Bonetown",
           "showOnMap": true,
           "type": "sceneBool"
@@ -15507,6 +15548,7 @@
             "y": 0.6752,
             "zoom": 2.0
           },
+          "missable": true,
           "scene": "Ant_05b",
           "showOnMap": true,
           "type": "sceneBool"
@@ -16087,6 +16129,7 @@
             "y": 0.3223,
             "zoom": 2.0
           },
+          "missable": true,
           "scene": "Song_27",
           "showOnMap": true,
           "type": "sceneBool"
@@ -16448,6 +16491,7 @@
             "y": 0.2395,
             "zoom": 2.0
           },
+          "missable": true,
           "scene": "Cog_Dancers",
           "showOnMap": true,
           "type": "sceneBool"
@@ -16714,6 +16758,7 @@
             "y": 0.1263,
             "zoom": 2.0
           },
+          "missable": true,
           "scene": "Tube_Hub",
           "showOnMap": true,
           "type": "sceneBool"
@@ -18993,6 +19038,7 @@
             "y": 0.7845,
             "zoom": 2.0
           },
+          "missable": true,
           "scene": "Dock_06_Church",
           "showOnMap": true,
           "type": "sceneBool"
@@ -19145,6 +19191,7 @@
             "y": 0.2335,
             "zoom": 2.0
           },
+          "missable": true,
           "scene": "Hang_06_bank",
           "showOnMap": true,
           "type": "sceneBool"
@@ -19164,6 +19211,7 @@
             "y": 0.2335,
             "zoom": 2.0
           },
+          "missable": true,
           "scene": "Hang_06_bank",
           "showOnMap": true,
           "type": "sceneBool"
@@ -19183,6 +19231,7 @@
             "y": 0.2375,
             "zoom": 2.0
           },
+          "missable": true,
           "scene": "Hang_06_bank",
           "showOnMap": true,
           "type": "sceneBool"
