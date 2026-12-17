@@ -44,6 +44,11 @@ export function attachPanZoom(
     (event) => {
       event.preventDefault();
 
+      // A horizontal scroll (e.g. on a trackpad) has no zoom direction.
+      if (event.deltaY === 0) {
+        return;
+      }
+
       // Zoom around the mouse position, measured from the center of the viewport.
       const rect = viewport.getBoundingClientRect();
       const mouseX = event.clientX - rect.left - rect.width / 2;

@@ -148,6 +148,10 @@ function initUploadModal() {
 
   fileInput.addEventListener("change", () => {
     const file = fileInput.files?.[0];
+
+    // Otherwise, choosing the same file again (e.g. after playing more) would not fire "change".
+    fileInput.value = "";
+
     // eslint-disable-next-line @typescript-eslint/no-floating-promises
     handleSaveFile(file);
   });
@@ -160,7 +164,7 @@ function initUploadModal() {
 
       if (path === undefined) {
         if (key === "steam cloud") {
-          window.open(STEAM_CLOUD_URL, "_blank");
+          window.open(STEAM_CLOUD_URL, "_blank", "noopener");
           return;
         }
 

@@ -3,7 +3,7 @@ import { isObject } from "complete-common";
 import type { SaveAnalysis } from "./analysis/analyze-save.ts";
 import { analyzeSave } from "./analysis/analyze-save.ts";
 import { renderSaveHeader } from "./components/save-header.ts";
-import { fileInput, uploadOverlay } from "./elements.ts";
+import { uploadOverlay } from "./elements.ts";
 import { notifyProgressChanged } from "./progress-events.ts";
 import { renderActiveTab } from "./render-tab.ts";
 import { decodeSilksongSave } from "./save-decoder.ts";
@@ -81,8 +81,6 @@ export function clearAllData(): void {
   globalThis.history.pushState({}, "", cleanUrl);
 
   renderSaveHeader(undefined);
-
-  fileInput.value = "";
 
   renderActiveTab();
   notifyProgressChanged();

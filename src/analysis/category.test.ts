@@ -145,6 +145,31 @@ describe("getCategoryView", () => {
       );
       expect(view.items).toStrictEqual([]);
     });
+
+    test("leave the other items out of the total when the act filter hides the obtained one", () => {
+      const firstInAct2 = {
+        ...first,
+        act: 2,
+      } as Item;
+      const view = getCategoryView(
+        analysisWith([
+          [firstInAct2, "done"],
+          [second, "missing"],
+        ]),
+        [firstInAct2, second],
+        {
+          acts: [1],
+          showMissingOnly: false,
+        },
+      );
+      expect(view).toMatchObject({
+        obtained: 0,
+        total: 0,
+      });
+      expect(view.cards.map((card) => card.excludedByGroup)).toStrictEqual([
+        true,
+      ]);
+    });
   });
 });
 

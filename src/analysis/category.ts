@@ -105,8 +105,6 @@ export function getCategoryView(
           && !isExcludedByGroup(item, categoryObtainedGroups))),
   );
 
-  const obtainedGroups = getObtainedGroups(analysis, items);
-
   let obtained = 0;
   let total = 0;
   for (const item of items) {
@@ -115,7 +113,11 @@ export function getCategoryView(
     }
 
     const isObtained = isObtainedIn(analysis, item);
-    if (tracking && !isObtained && isExcludedByGroup(item, obtainedGroups)) {
+    if (
+      tracking
+      && !isObtained
+      && isExcludedByGroup(item, categoryObtainedGroups)
+    ) {
       continue;
     }
 
@@ -137,7 +139,7 @@ export function getCategoryView(
       item,
       result,
       excludedByGroup:
-        tracking && !isDone && isExcludedByGroup(item, obtainedGroups),
+        tracking && !isDone && isExcludedByGroup(item, categoryObtainedGroups),
     });
   }
 

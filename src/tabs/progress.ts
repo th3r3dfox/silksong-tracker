@@ -372,7 +372,8 @@ function renderGenericGrid(
     if (item.unobtainable === true) {
       const unob = document.createElement("span");
       unob.className = "missable-icon unobtainable-icon";
-      unob.title = "Mutually exclusive item  only one of these can be obtained";
+      unob.title =
+        "Mutually exclusive item - only one of these can be obtained";
       unob.append(createIcon("fa-code-branch"));
       div.append(unob);
     }

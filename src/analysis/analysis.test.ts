@@ -194,3 +194,36 @@ describe("analyzeManualMarks", () => {
     expect(getObtainedItemKeys(updated)).toHaveLength(obtainedKeys.length - 1);
   });
 });
+
+describe("getItemResult", () => {
+  test("an anyOf item is done when one of its flagInt checks is set", () => {
+    const item = {
+      type: "anyOf",
+      anyOf: [
+        {
+          type: "flagInt",
+          flag: "a",
+        },
+        {
+          type: "flagInt",
+          flag: "b",
+        },
+      ],
+      act: 1,
+      icon: "",
+      id: "any",
+      label: "any",
+      link: "",
+    } as const satisfies Item;
+    const saveData = {
+      playerData: {
+        a: 0,
+        b: 2,
+      },
+      sceneData: {},
+    } as unknown as SilksongSave;
+
+    const value = getSaveDataValue(saveData, {}, item);
+    expect(getItemResult(item, value, saveData, {}).status).toBe("done");
+  });
+});

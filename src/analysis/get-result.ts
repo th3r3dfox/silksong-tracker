@@ -37,14 +37,12 @@ function isCheckDone(
   value: unknown,
 ): boolean {
   switch (check.type) {
+    // "getSaveDataValue" already compares "flagInt" values, so they are booleans here too.
     case "flag":
+    case "flagInt":
     case "sceneBool":
     case "sceneVisited": {
       return value === true;
-    }
-
-    case "flagInt": {
-      return toNumber(value) >= 1;
     }
 
     case "level": {

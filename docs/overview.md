@@ -11,20 +11,24 @@ The project is entirely client-side, structured as follows:
 ```txt
 silksong-tracker/
 │
-├── index.html            # Main UI and layout
+├── index.html              # Main UI and layout
 │
 ├── src/
-│   ├── main.js           # Core logic and rendering
-│   ├── save-decoder.js   # Binary decoding and AES decryption
-│   ├── ...
-|   |
-|   └── data/
-|       ├── main.json     # Database of items, upgrades, and skills
-|       ├── bosses.json   # Optional boss data
-│       └── ...
+│   ├── main.ts             # Entry point that sets up every component
+│   ├── save-decoder.ts     # Binary decoding and AES decryption
+│   ├── save-parser.ts      # Save validation with Zod
+│   ├── analysis/           # Turns a save into the status of every item (no DOM)
+│   ├── components/         # Header, sidebar, modals and other UI pieces
+│   ├── tabs/               # Progress, Map, Raw Save and Credits tabs
+│   ├── types/              # Types of the data files
+│   └── data/
+│       ├── main.json       # Database of items, upgrades, and skills
+│       ├── bosses.json     # Boss data
+│       └── ...             # Each data file has a matching ".schema.json"
 │
-├── public/               # Files copied to the website build output
-└── docs/                 # Documentation
+├── scripts/                # Lint, guide generation and save analysis scripts
+├── public/                 # Files copied to the website build output
+└── docs/                   # Documentation
 ```
 
 ## Data Flow
@@ -35,15 +39,16 @@ silksong-tracker/
 2. The file is read using the File API and converted to a `Uint8Array`.
 3. The bytes are passed to the decoder, which returns a JavaScript object.
 
-### Save Decoding (`SaveDecoder.js`)
+### Save Decoding (`save-decoder.ts`)
 
-The Silksong save file is a C# serialized, AES-encrypted, and zlib-compressed binary. Decoding happens in four main steps:
+The Silksong save file is a C# serialized string holding Base64 text of AES-encrypted JSON. Decoding happens in four steps:
 
-| Step | Function              | Description                                            |
-| ---- | --------------------- | ------------------------------------------------------ |
-| 1    | `removeHeader(bytes)` | Removes Unity/C# binary header.                        |
-| 2    | Base64 reconstruction | Rebuilds the Base64 string from byte data.             |
-| 3    | AES decryption        | Decrypts using a static key defined in `constants.js`. |
+| Step | Function              | Description                                                |
+| ---- | --------------------- | ---------------------------------------------------------- |
+| 1    | `removeHeader(bytes)` | Removes the C# header and the length prefix of the string. |
+| 2    | Base64 reconstruction | Rebuilds the Base64 string from byte data.                 |
+| 3    | AES decryption        | Decrypts (AES-ECB) using a static key in the same file.    |
+| 4    | JSON parsing          | Parses the decrypted text into a JavaScript object.        |
 
 **Decoded output example:**
 
@@ -64,7 +69,7 @@ The Silksong save file is a C# serialized, AES-encrypted, and zlib-compressed bi
 
 ### Save Parsing
 
-The object is passed to the parser, which validates that it has the correct fields using Zod.
+The object is passed to the parser (`save-parser.ts`), which validates that it has the correct fields using Zod. A decrypted `.json` save can also be uploaded directly, which skips decoding.
 
 ## Flag Recognition Logic
 
@@ -87,33 +92,26 @@ These names come directly from the game's C# code (Unity serialization). When th
 
 ### How Flags Are Used by the Tracker
 
-Each entry in `main.json` includes a `flag` field that tells the app which save value to check.
+Each item in the data files has a `type` and usually a `flag` field that tell the app which save value to check (and, for scene-based types, a `scene` field).
 
-Example item:
+Example item from `main.json`:
 
 ```json
 {
-  "id": "everbloom",
-  "label": "Everbloom",
-  "flag": "Collectable Item Pickup",
-  "type": "collectable"
+  "act": 1,
+  "flag": "hasDash",
+  "id": "ability-swift-step",
+  "label": "Swift Step",
+  "type": "flag"
 }
 ```
 
-When a save is decoded, the tracker compares each `flag` in the static JSON data with the decoded `saveData` object.
+When a save is loaded, `analyzeSave` (`src/analysis/analyze-save.ts`) works out the status of every item in two steps:
 
-The key logic:
+1. `getSaveDataValue` (`get-value.ts`) reads the raw value for the item's type: a `playerData` field for `flag`, an entry in a `savedData` list for tools, collectables, wishes and relics, a scene flag for `sceneBool`, and so on.
+2. `getItemResult` (`get-result.ts`) turns that value into a status of `missing`, `inProgress` or `done`.
 
-```js
-const value =
-  item.type?.startsWith("region") || item.region
-    ? save[item.region]?.[item.flag]
-    : save[item.flag];
-```
-
-This checks whether the flag exists either globally or within a specific scene.
-
-If the flag exists and is `true`, the item is marked as obtained.
+For a `flag` item, the item is obtained if the flag is `true`.
 
 ### Example Flag Mapping
 

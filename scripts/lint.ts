@@ -25,8 +25,7 @@ const ALLOWED_UNICODE_MAP = new ReadonlyMap<string, readonly string[]>([
 ]);
 
 async function getDataJSONFilePaths(): Promise<readonly string[]> {
-  const repoRoot = path.resolve(import.meta.dirname, "..");
-  const dataPath = path.join(repoRoot, "src", "data");
+  const dataPath = path.join(REPO_ROOT, "src", "data");
   const filePaths = await getFilePathsInDirectory(dataPath);
 
   return filePaths.filter(
