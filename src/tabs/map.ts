@@ -1,5 +1,14 @@
 import type { PanZoomView } from "../components/pan-zoom.ts";
 import { attachPanZoom } from "../components/pan-zoom.ts";
+import {
+  hideMapFiltersButton,
+  mapFiltersBody,
+  mapSidebar,
+  mapWrapper,
+  showMapFiltersButton,
+  worldMap,
+  worldMapStage,
+} from "../elements.ts";
 
 const MAX_SCALE = 6;
 
@@ -15,13 +24,9 @@ export function updateTabMap(): void {
     return;
   }
 
-  const img = document.querySelector<HTMLImageElement>("#worldMap");
-  const stage = document.querySelector<HTMLElement>("#worldMapStage");
-  const wrapper = document.querySelector<HTMLElement>(".map-wrapper");
-
-  if (!img || !stage || !wrapper) {
-    return;
-  }
+  const img = worldMap;
+  const stage = worldMapStage;
+  const wrapper = mapWrapper;
 
   img.draggable = false;
   img.style.userSelect = "none";
@@ -85,25 +90,16 @@ export function updateTabMap(): void {
     });
   }
 
-  const toggleHide = document.querySelector<HTMLButtonElement>(
-    "#toggle-map-filters",
-  );
-  const toggleShow = document.querySelector<HTMLButtonElement>(
-    "#toggle-map-filters-collapsed",
-  );
-  const filtersBody = document.querySelector<HTMLElement>("#map-filters-body");
-  const sidebar = document.querySelector<HTMLElement>(".map-sidebar");
+  hideMapFiltersButton.addEventListener("click", closeFilters);
+  showMapFiltersButton.addEventListener("click", openFilters);
+}
 
-  const openFilters = () => {
-    filtersBody?.classList.add("open");
-    sidebar?.classList.remove("collapsed");
-  };
+function openFilters() {
+  mapFiltersBody.classList.add("open");
+  mapSidebar.classList.remove("collapsed");
+}
 
-  const closeFilters = () => {
-    filtersBody?.classList.remove("open");
-    sidebar?.classList.add("collapsed");
-  };
-
-  toggleHide?.addEventListener("click", closeFilters);
-  toggleShow?.addEventListener("click", openFilters);
+function closeFilters() {
+  mapFiltersBody.classList.remove("open");
+  mapSidebar.classList.add("collapsed");
 }

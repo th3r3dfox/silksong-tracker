@@ -24,9 +24,7 @@ import {
   getHTMLElements,
   infoOverlay,
   logoLink,
-  mapActSelector,
   uploadOverlay,
-  worldMap,
 } from "./elements.ts";
 import { renderActiveTab } from "./render-tab.ts";
 import { clearAllData, handleSaveFile } from "./save-data.ts";
@@ -135,19 +133,6 @@ document.addEventListener("DOMContentLoaded", () => {
     // eslint-disable-next-line @typescript-eslint/no-floating-promises
     handleSaveFile(firstFile);
   });
-
-  // Map Act Selector.
-  const img = worldMap as HTMLImageElement;
-  if (mapActSelector instanceof HTMLSelectElement) {
-    mapActSelector.addEventListener(
-      "change",
-      function onMapSelectChange(this: HTMLSelectElement) {
-        img.src = this.value;
-        img.alt = `Pharloom Map - Act ${this.selectedIndex === 0 ? "2" : "3"}`;
-        img.id = "worldMap";
-      },
-    );
-  }
 
   const paths: Record<string, string> = {
     windows: String.raw`%USERPROFILE%\AppData\LocalLow\Team Cherry\Hollow Knight Silksong`,

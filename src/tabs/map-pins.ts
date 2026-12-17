@@ -3,6 +3,16 @@ import { collectAllItems } from "../analysis/items.ts";
 import { resolveIconSrc, resolveMapImageSrc } from "../asset-paths.ts";
 import { showItemModal } from "../components/item-modal.ts";
 import { getActiveAnalysis } from "../components/manual-mode.ts";
+import {
+  hideAllMapFilters,
+  mapActSelector,
+  mapFilters,
+  mapPinsOverlay,
+  mapSearch,
+  mapSearchCount,
+  showAllMapFilters,
+  worldMap,
+} from "../elements.ts";
 import { onProgressChanged } from "../progress-events.ts";
 
 let mapListenerRegistered = false;
@@ -17,30 +27,18 @@ function initWorldMapListeners() {
 }
 
 function renderWorldMapPins() {
-  const img = document.querySelector<HTMLImageElement>("#worldMap");
-  const overlay = document.querySelector<HTMLDivElement>("#mapPinsOverlay");
-  const searchInput = document.querySelector<HTMLInputElement>("#map-search");
-  const searchCount = document.querySelector<HTMLElement>("#map-search-count");
+  mapPinsOverlay.innerHTML = "";
 
-  if (searchInput) {
-    searchInput.addEventListener("input", renderWorldMapPins);
-  }
-  if (!img || !overlay) {
-    return;
-  }
-
-  overlay.innerHTML = "";
-
-  const currentSrc = img.getAttribute("src") ?? "";
+  const currentSrc = worldMap.getAttribute("src") ?? "";
   const currentResolved = resolveMapImageSrc(currentSrc);
-  const searchTerm = searchInput ? searchInput.value.trim().toLowerCase() : "";
+  const searchTerm = mapSearch.value.trim().toLowerCase();
 
   const items = collectAllItems();
   const activeFilters = new Set<string>();
 
   // eslint-disable-next-line unicorn/prefer-spread
   const nodes = Array.from(
-    document.querySelectorAll<HTMLInputElement>("#map-filters input:checked"),
+    mapFilters.querySelectorAll<HTMLInputElement>("input:checked"),
   );
 
   for (const el of nodes) {
@@ -99,15 +97,13 @@ function renderWorldMapPins() {
       showItemModal(item);
     });
 
-    overlay.append(pin);
+    mapPinsOverlay.append(pin);
   }
 
-  if (searchCount) {
-    searchCount.textContent =
-      searchTerm === ""
-        ? ""
-        : `${matchCount} result${matchCount === 1 ? "" : "s"}`;
-  }
+  mapSearchCount.textContent =
+    searchTerm === ""
+      ? ""
+      : `${matchCount} result${matchCount === 1 ? "" : "s"}`;
 }
 
 function formatLabel(slug: string): string {
@@ -155,12 +151,7 @@ function fuzzyMatch(text: string, pattern: string): boolean {
 }
 
 function generateFilterCheckboxes() {
-  const container = document.querySelector<HTMLElement>("#map-filters");
-  if (!container) {
-    return;
-  }
-
-  container.innerHTML = "";
+  mapFilters.innerHTML = "";
 
   const allItems = collectAllItems();
   const uniqueCategories = new Set<string>();
@@ -189,78 +180,52 @@ function generateFilterCheckboxes() {
     span.textContent = formatLabel(category);
 
     label.append(input, span);
-    container.append(label);
+    mapFilters.append(label);
   }
 }
 export function initWorldMapPins(): void {
   initWorldMapListeners();
-
-  const select = document.querySelector<HTMLSelectElement>("#map-act-select");
-  const img = document.querySelector<HTMLImageElement>("#worldMap");
-  const overlay = document.querySelector<HTMLDivElement>("#mapPinsOverlay");
-  const pinsToggle = document.querySelector<HTMLInputElement>("#show-map-pins");
-
-  if (!select || !img || !overlay) {
-    return;
-  }
-
   generateFilterCheckboxes();
 
-  if (pinsToggle) {
-    const applyPinsVisibility = () => {
-      overlay.classList.toggle("hidden", !pinsToggle.checked);
-    };
-    pinsToggle.addEventListener("change", applyPinsVisibility);
-    applyPinsVisibility();
-  }
+  mapSearch.addEventListener("input", renderWorldMapPins);
 
   // eslint-disable-next-line unicorn/prefer-spread
   const categoryFilters = Array.from(
-    document.querySelectorAll<HTMLInputElement>("#map-filters input"),
+    mapFilters.querySelectorAll<HTMLInputElement>("input"),
   );
 
   for (const input of categoryFilters) {
-    input.addEventListener("change", () => {
-      renderWorldMapPins();
-    });
+    input.addEventListener("change", renderWorldMapPins);
   }
 
-  document.querySelector("#hide-all-filters")?.addEventListener("click", () => {
+  const setAllFilters = (checked: boolean) => {
     for (const categoryFilter of categoryFilters) {
-      categoryFilter.checked = false;
+      categoryFilter.checked = checked;
     }
     renderWorldMapPins();
+  };
+  hideAllMapFilters.addEventListener("click", () => {
+    setAllFilters(false);
   });
-
-  document.querySelector("#show-all-filters")?.addEventListener("click", () => {
-    for (const categoryFilter of categoryFilters) {
-      categoryFilter.checked = true;
-    }
-    renderWorldMapPins();
+  showAllMapFilters.addEventListener("click", () => {
+    setAllFilters(true);
   });
 
   const setMapFromSelect = () => {
-    const v = select.value.trim();
-    img.src =
-      v.startsWith("http") || v.startsWith("/") ? v : resolveMapImageSrc(v);
+    const value = mapActSelector.value.trim();
+    worldMap.src =
+      value.startsWith("http") || value.startsWith("/")
+        ? value
+        : resolveMapImageSrc(value);
+    worldMap.alt = `Pharloom Map - Act ${mapActSelector.selectedIndex === 0 ? "2" : "3"}`;
   };
 
-  select.addEventListener("change", () => {
-    setMapFromSelect();
-    img.addEventListener(
-      "load",
-      () => {
-        renderWorldMapPins();
-      },
-      { once: true },
-    );
-  });
+  mapActSelector.addEventListener("change", setMapFromSelect);
 
-  img.addEventListener("load", () => {
-    renderWorldMapPins();
-  });
+  // The pins depend on which map image is shown.
+  worldMap.addEventListener("load", renderWorldMapPins);
 
-  if (img.complete) {
+  if (worldMap.complete) {
     renderWorldMapPins();
   } else {
     setMapFromSelect();
