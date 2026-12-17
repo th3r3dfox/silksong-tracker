@@ -5047,6 +5047,7 @@
             "y": 0.7799,
             "zoom": 2.0
           },
+          "missable": true,
           "required": 1,
           "scene": "Dock_06_Church",
           "showOnMap": true,
