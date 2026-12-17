@@ -351,6 +351,7 @@
             "y": 0.736,
             "zoom": 2.0
           },
+          "missable": true,
           "showOnMap": true,
           "type": "quest"
         },
