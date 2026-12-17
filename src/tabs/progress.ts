@@ -1,6 +1,10 @@
 import { assertArray } from "complete-common";
-import type { ItemResult } from "../analysis/analyze-save.ts";
-import { getResultWithoutSave } from "../analysis/analyze-save.ts";
+import {
+  getCategoryView,
+  getItemResultIn,
+  isObtainedIn,
+  matchesMode,
+} from "../analysis/category.ts";
 import {
   CATEGORY_GROUPS,
   collectAllItems,
@@ -242,19 +246,23 @@ export function updateTabProgress(): void {
 
       // This closure depends on the variables of the current loop iteration.
       const renderSection = () => {
-        const filteredItems = getFilteredItems(items, showMissingOnly);
-        const { obtained, total } = getCategoryProgress(filteredItems);
-        count.textContent = ` ${obtained}/${total}`;
+        const analysis = getActiveAnalysis();
+        const view = getCategoryView(analysis, items, {
+          acts: getStoredActFilter(),
+          showMissingOnly,
+        });
+        count.textContent = ` ${view.obtained}/${view.total}`;
 
         if (percentSpan !== undefined) {
           const completion = getCategoryCompletion(
             category,
-            items.filter(matchMode),
-            isItemUnlocked,
+            items.filter((item) => matchesMode(analysis, item)),
+            (item) => isObtainedIn(analysis, item),
           );
-          percentSpan.textContent = isTracking()
-            ? `${formatPercent(completion.obtained)} / ${formatPercent(completion.total)}`
-            : formatPercent(completion.total);
+          percentSpan.textContent =
+            analysis === undefined
+              ? formatPercent(completion.total)
+              : `${formatPercent(completion.obtained)} / ${formatPercent(completion.total)}`;
         }
 
         if (heading.id !== "") {
@@ -267,12 +275,12 @@ export function updateTabProgress(): void {
         // A manual toggle re-renders every section containing the item, including off-screen ones,
         // which only need their count updated.
         const visible = mounted
-          ? renderGenericGrid(subgrid, filteredItems, spoilerOn)
-          : countVisibleItems(filteredItems);
+          ? renderGenericGrid(subgrid, view.cards, spoilerOn)
+          : view.cards.length;
         estimate.count = visible;
         section.style.display = showMissingOnly && visible === 0 ? "none" : "";
 
-        return { filteredItems, visible };
+        return { filteredItems: view.items, visible };
       };
 
       virtualBlocks.set(section, {
@@ -316,84 +324,6 @@ export function updateTabProgress(): void {
 
   buildDynamicTOC();
   initScrollSpy();
-}
-
-function getFilteredItems(
-  items: readonly Item[],
-  showMissingOnly: boolean,
-): readonly Item[] {
-  const tracking = isTracking();
-
-  const obtainedGroups = new Set<string>();
-  if (tracking) {
-    for (const i of items) {
-      if (typeof i.group === "string" && i.group !== "" && isItemUnlocked(i)) {
-        obtainedGroups.add(i.group);
-      }
-    }
-  }
-
-  const actFilter = getStoredActFilter();
-
-  const filteredItems = items.filter(
-    (item: Item) => actFilter.includes(item.act) && matchMode(item),
-  );
-
-  if (!showMissingOnly || !tracking) {
-    return filteredItems;
-  }
-
-  return filteredItems.filter((item: Item) => {
-    if (isItemUnlocked(item)) {
-      return false;
-    }
-
-    return !(
-      item.unobtainable === true
-      && typeof item.group === "string"
-      && obtainedGroups.has(item.group)
-    );
-  });
-}
-
-function getCategoryProgress(filteredItems: readonly Item[]): {
-  obtained: number;
-  total: number;
-} {
-  const tracking = isTracking();
-
-  let obtained = 0;
-  let total = 0;
-
-  for (const item of filteredItems) {
-    const unlocked = isItemUnlocked(item);
-
-    if (item.type === "tool" && item.upgradeOf !== undefined) {
-      continue;
-    }
-
-    if (!tracking) {
-      total++;
-      continue;
-    }
-
-    if (
-      item.unobtainable === true
-      && typeof item.group === "string"
-      && item.group.trim() !== ""
-      && filteredItems.some((i) => i.group === item.group && isItemUnlocked(i))
-      && !unlocked
-    ) {
-      continue;
-    }
-
-    total++;
-    if (unlocked) {
-      obtained++;
-    }
-  }
-
-  return { obtained, total };
 }
 
 function onManualToggle(item: Item) {
@@ -453,24 +383,6 @@ function initWorldMapListeners() {
   mapListenerRegistered = true;
 
   onProgressChanged(renderWorldMapPins);
-}
-
-/** Whether there is any progress to show, either from a loaded save or from manual tracking. */
-function isTracking(): boolean {
-  return getActiveAnalysis() !== undefined;
-}
-
-/** The result of an item in the active analysis, or its result before any save is loaded. */
-function getActiveResult(item: Item): ItemResult {
-  return (
-    getActiveAnalysis()?.items[getManualKey(item)] ?? getResultWithoutSave(item)
-  );
-}
-
-function isItemUnlocked(item: Item): boolean {
-  return (
-    getActiveAnalysis()?.items[getManualKey(item)]?.countsAsObtained ?? false
-  );
 }
 
 function buildDynamicTOC() {
@@ -618,7 +530,7 @@ function showGenericModal(item: Item) {
         : ""
     }
     ${(() => {
-      const { secrets } = getActiveResult(item);
+      const { secrets } = getItemResultIn(getActiveAnalysis(), item);
       if (secrets.length === 0) {
         return "";
       }
@@ -903,22 +815,6 @@ function handleGridMouseOut(event: MouseEvent) {
   card.classList.add("locked");
 }
 
-/** Counts the cards that `renderGenericGrid` would render, without creating any DOM. */
-function countVisibleItems(items: readonly Item[]): number {
-  if (!showOnlyMissing.checked) {
-    return items.length;
-  }
-
-  let count = 0;
-  for (const item of items) {
-    if (getActiveResult(item).status !== "done") {
-      count++;
-    }
-  }
-
-  return count;
-}
-
 /**
  * Renders a grid of items (e.g. bosses, relics, tools, etc.) with their unlock states.
  *
@@ -926,28 +822,17 @@ function countVisibleItems(items: readonly Item[]): number {
  */
 function renderGenericGrid(
   containerElement: HTMLElement,
-  items: readonly Item[],
+  cards: ReturnType<typeof getCategoryView>["cards"],
   spoilerOn: boolean,
 ): number {
   containerElement.innerHTML = "";
 
   const manual = isManualMode();
-  const tracking = isTracking();
-
-  const obtainedGroups = new Set<string>();
-  for (const i of items) {
-    if (
-      typeof i.group === "string"
-      && i.group.trim() !== ""
-      && isItemUnlocked(i)
-    ) {
-      obtainedGroups.add(i.group);
-    }
-  }
+  const tracking = getActiveAnalysis() !== undefined;
 
   let renderedCount = 0;
 
-  for (const item of items) {
+  for (const { item, result, excludedByGroup } of cards) {
     let flag: string | undefined;
     if (item.type === "sceneVisited" || item.type === "anyOf") {
       flag = undefined;
@@ -988,7 +873,7 @@ function renderGenericGrid(
     img.loading = "lazy";
     img.decoding = "async";
 
-    const { value, status } = getActiveResult(item);
+    const { value, status } = result;
     const isDone = status === "done";
     const isAccepted = status === "inProgress";
 
@@ -1001,19 +886,8 @@ function renderGenericGrid(
       div.append(unob);
     }
 
-    if (
-      tracking
-      && item.unobtainable === true
-      && typeof item.group === "string"
-      && obtainedGroups.has(item.group)
-      && !isDone
-    ) {
+    if (excludedByGroup) {
       div.classList.add("unobtainable", "done");
-    }
-
-    // Hide done items if "Only Missing" is checked.
-    if (showOnlyMissing.checked && isDone) {
-      continue;
     }
 
     // Missable icon
@@ -1227,19 +1101,6 @@ function getTocCategoryId(category: Element | null): string | undefined {
   return href?.startsWith("#") === true ? href.slice(1) : undefined;
 }
 
-function matchMode(item: Item) {
-  const { mode } = item;
-
-  // No mode -> always visible.
-  if (mode === undefined) {
-    return true;
-  }
-
-  // Before loading a save, show all.
-  const saveMode = getActiveAnalysis()?.mode;
-  return saveMode === undefined || mode === saveMode;
-}
-
 function renderWorldMapPins() {
   const img = document.querySelector<HTMLImageElement>("#worldMap");
   const overlay = document.querySelector<HTMLDivElement>("#mapPinsOverlay");
@@ -1313,7 +1174,7 @@ function renderWorldMapPins() {
     pin.style.left = `${item.mapViewer.x * 100}%`;
     pin.style.top = `${item.mapViewer.y * 100}%`;
 
-    if (isItemUnlocked(item)) {
+    if (isObtainedIn(getActiveAnalysis(), item)) {
       pin.classList.add("obtained");
     }
 
