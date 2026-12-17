@@ -35,7 +35,7 @@ export default defineConfig(
         {
           patterns: [
             {
-              regex: String.raw`(^|/)(elements|render-tab|save-data|save-store)\.ts$`,
+              regex: String.raw`(^|/)(elements|render-tab|save-data|save-store|utils)\.ts$`,
               message: "Analysis code must not depend on the DOM or app state.",
             },
             {

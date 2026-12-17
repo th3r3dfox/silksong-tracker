@@ -1,7 +1,7 @@
 import { isArray, isObject } from "complete-common";
 import type { ObjectWithSavedData, SilksongSave } from "../save-parser.ts";
+import { normalizeString, normalizeStringWithUnderscores } from "../strings.ts";
 import type { Item } from "../types/Item.ts";
-import { normalizeString, normalizeStringWithUnderscores } from "../utils.ts";
 
 /** Returns the secret areas of a room and whether each one has been revealed. */
 export function getSecretAreas(

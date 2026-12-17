@@ -11,6 +11,7 @@
   "license": "MIT",
   "type": "module",
   "scripts": {
+    "analyze": "tsx ./scripts/analyze.ts",
     "build": "vite build && tsx ./scripts/generate-guides.ts",
     "format": "eslint --fix . && prettier --write .",
     "lint": "tsx ./scripts/lint.ts",
