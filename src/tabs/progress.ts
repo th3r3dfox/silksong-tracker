@@ -43,6 +43,11 @@ import type { Item } from "../types/Item.ts";
 let tocObserver: IntersectionObserver | undefined;
 let isManualScroll = false; // prevent observer interference
 
+/**
+ * The header ID of the TOC category that the user collapsed by clicking on it while it was open.
+ */
+let collapsedTocCategoryId: string | undefined;
+
 /** How far outside the scroll viewport (in px) a block stays rendered. */
 const VIRTUALIZE_MARGIN_PX = 1500;
 
@@ -635,25 +640,6 @@ function buildDynamicTOC() {
       const a = document.createElement("a");
       a.href = `#${header.id}`;
       a.textContent = text;
-      a.addEventListener("click", (e) => {
-        e.preventDefault();
-        const target = getHTMLElement(header.id);
-        target.scrollIntoView({
-          behavior: "instant",
-          block: "start",
-        });
-
-        const wasOpen = li.classList.contains("open");
-        const tocCategories = getHTMLElements(document, ".toc-category");
-        for (const cat of tocCategories) {
-          cat.classList.remove("open");
-          cat.querySelector(".toc-sublist")?.classList.add("hidden");
-        }
-        if (!wasOpen) {
-          li.classList.add("open");
-          li.querySelector(".toc-sublist")?.classList.remove("hidden");
-        }
-      });
 
       li.append(a);
       currentSubList = document.createElement("ul");
@@ -1401,13 +1387,19 @@ function initScrollSpy() {
 
     const parentCategory = match.closest(".toc-category");
 
+    // A collapsed category stays collapsed until the user leaves it.
+    if (getTocCategoryId(parentCategory) !== collapsedTocCategoryId) {
+      collapsedTocCategoryId = undefined;
+    }
+
     // Toggling with an explicit state does not touch the DOM when nothing changes.
     for (const link of tocLinks) {
       link.classList.toggle("active", link === match);
     }
 
     for (const { category, sublist } of tocCategories) {
-      const isOpen = category === parentCategory;
+      const isOpen =
+        category === parentCategory && collapsedTocCategoryId === undefined;
       category.classList.toggle("open", isOpen);
       sublist?.classList.toggle("hidden", !isOpen);
     }
@@ -1436,14 +1428,27 @@ function initScrollSpy() {
   const handleTocClick = (event: Event) => {
     event.preventDefault();
 
-    const href = (event.currentTarget as HTMLAnchorElement).getAttribute(
-      "href",
-    );
+    const link = event.currentTarget as HTMLAnchorElement;
+    const href = link.getAttribute("href");
     if (href === null || !href.startsWith("#")) {
       return;
     }
 
     const targetId = href.replace("#", "");
+
+    const category = link.parentElement;
+    if (
+      category !== null
+      && category.classList.contains("toc-category")
+      && category.classList.contains("open")
+    ) {
+      collapsedTocCategoryId = targetId;
+      category.classList.remove("open");
+      category.querySelector(".toc-sublist")?.classList.add("hidden");
+      return;
+    }
+
+    collapsedTocCategoryId = undefined;
     const targetElement = document.querySelector<HTMLElement>(`#${targetId}`); // adding # to get by id
     if (!targetElement) {
       return;
@@ -1475,6 +1480,11 @@ function initScrollSpy() {
   for (const section of headers) {
     tocObserver.observe(section);
   }
+}
+
+function getTocCategoryId(category: Element | null): string | undefined {
+  const href = category?.querySelector(":scope > a")?.getAttribute("href");
+  return href?.startsWith("#") === true ? href.slice(1) : undefined;
 }
 
 function matchMode(item: Item) {
