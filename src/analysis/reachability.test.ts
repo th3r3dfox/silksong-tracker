@@ -1,4 +1,5 @@
 import { describe, expect, test } from "vitest";
+import evidenceJSON from "../data/logic/leaves-evidence.json" with { type: "json" };
 import leavesJSON from "../data/logic/leaves.json" with { type: "json" };
 import locationsJSON from "../data/logic/locations.json" with { type: "json" };
 import { analyzeManualMarks } from "./analyze-save.ts";
@@ -23,6 +24,10 @@ describe("logic data", () => {
       (id) => !ITEM_IDS.has(id),
     );
     expect(unknown).toStrictEqual([]);
+  });
+
+  test("every leaf has its evidence", () => {
+    expect(Object.keys(evidenceJSON)).toStrictEqual(Object.keys(leavesJSON));
   });
 
   test("leaf items are tracker items", () => {

@@ -13,6 +13,8 @@ import { readFile, writeFile } from "complete-node";
 import path from "node:path";
 import { z } from "zod";
 import { ALL_ITEMS, getItemScene } from "../src/analysis/items.ts";
+import type { CompiledLogic } from "../src/analysis/logic-schema.ts";
+import { stringsSchema } from "../src/analysis/logic-schema.ts";
 
 const REPO_ROOT = path.resolve(import.meta.dirname, "..");
 const LOGIC_DIR = path.join(REPO_ROOT, "src", "data", "logic");
@@ -54,7 +56,6 @@ const CREST_REQUIRED_LEAVES = [
   "Needle Strike",
 ] as const;
 
-const stringsSchema = z.array(z.string()).readonly();
 const itemCountSchema = z.object({
   items: stringsSchema,
   minimum: z.int(),
@@ -100,17 +101,6 @@ interface Alternative {
   readonly itemCounts: ReadonlyArray<Readonly<z.infer<typeof itemCountSchema>>>;
   readonly requireCrest: boolean;
   readonly requireSpear: boolean;
-}
-
-/** The compiled form of one alternative. Numbers are indexes into the symbol table. */
-interface CompiledAlternative {
-  readonly a?: readonly number[];
-  readonly c?: ReadonlyArray<readonly [readonly number[], number]>;
-  readonly k?: 1;
-  readonly m?: number;
-  readonly o?: readonly number[];
-  readonly r?: readonly string[];
-  readonly s?: 1;
 }
 
 const ALWAYS_TRUE = {
@@ -393,7 +383,7 @@ function compileAlternative(
   alternative: Alternative,
   symbolIndexes: ReadonlyMap<string, number>,
   leafIndexes: ReadonlyMap<string, number>,
-): CompiledAlternative {
+): CompiledLogic["rules"][number][number] {
   const getSymbols = (names: readonly string[]) =>
     names.map((name) => getIndex(symbolIndexes, name));
   const counts = alternative.itemCounts.map(
@@ -576,7 +566,7 @@ function getLeaves(
   return [...leafNames].toSorted();
 }
 
-function compileLogic(compiler: LogicCompiler, used: UsedLogic) {
+function compileLogic(compiler: LogicCompiler, used: UsedLogic): CompiledLogic {
   const leaves = getLeaves(compiler, used);
   const nodes = [...used.usedNodes]
     .filter((name) => compiler.isNode(name))
@@ -598,7 +588,7 @@ function compileLogic(compiler: LogicCompiler, used: UsedLogic) {
 
   const compile = (
     alternatives: readonly Alternative[],
-  ): readonly CompiledAlternative[] =>
+  ): CompiledLogic["rules"][number] =>
     alternatives.map((alternative) =>
       compileAlternative(alternative, symbolIndexes, leafIndexes),
     );

@@ -1,0 +1,107 @@
+// The format of the files in "src/data/logic". "compiled.json" is written by
+// "scripts/compile-logic.ts" and read by "reachability.ts".
+
+import { z } from "zod";
+import { MODES } from "../types/Mode.ts";
+
+const symbolsSchema = z.array(z.int()).readonly();
+export const stringsSchema = z.array(z.string()).readonly();
+const countSchema = z.tuple([symbolsSchema, z.int()]).readonly();
+
+const alternativeSchema = z.object({
+  /** Symbols that must all be met. */
+  a: symbolsSchema.optional(),
+  /** Leaves whose summed counts must reach a minimum. */
+  c: z.array(countSchema).readonly().optional(),
+  /** Requires any crest. */
+  k: z.literal(1).optional(),
+  /** How many symbols of `o` must be met (default 1). */
+  m: z.int().optional(),
+  /** Symbols of which at least `m` must be met. */
+  o: symbolsSchema.optional(),
+  /** Locations that must be reachable. */
+  r: stringsSchema.optional(),
+  /** Requires Silkspear with a crest other than Architect. */
+  s: z.literal(1).optional(),
+});
+
+export type Alternative = z.infer<typeof alternativeSchema>;
+
+const alternativesSchema = z.array(alternativeSchema).readonly();
+
+export const logicSchema = z.object({
+  crestLeaves: symbolsSchema,
+  crestRequiredLeaves: symbolsSchema,
+  leaves: stringsSchema,
+  locations: z.record(z.string(), alternativesSchema),
+  /** The room nodes of each scene. -1 stands for a node that is always reachable. */
+  rooms: z.record(z.string(), symbolsSchema),
+  rules: z.array(alternativesSchema).readonly(),
+  silkspearLeaf: z.int(),
+  /** Where the logic comes from, for credit. */
+  source: z.string(),
+});
+
+export type CompiledLogic = z.infer<typeof logicSchema>;
+
+const fieldValueSchema = z.union([z.string(), z.number()]);
+const fieldValuesSchema = z.object({
+  field: z.string(),
+  values: z.array(fieldValueSchema).readonly(),
+});
+const sceneFlagSchema = z.object({
+  id: z.string(),
+  scene: z.string(),
+});
+const crestSlotSchema = z.object({
+  crest: z.string(),
+  slotIndex: z.int(),
+});
+
+/** Adds the kind of a leaf, which the JSON leaves out, so that a leaf can be read with a switch. */
+function leafKind<const K extends string, S extends z.ZodRawShape>(
+  kind: K,
+  shape: S,
+) {
+  return z.object(shape).transform((leaf) => ({
+    ...leaf,
+    kind,
+  }));
+}
+
+const baseLeafSchema = z.union([
+  /** The number of these tracker items that count as obtained. */
+  leafKind("items", { items: stringsSchema }),
+  leafKind("playerDataBool", { playerDataBool: z.string() }),
+  leafKind("playerDataInt", {
+    offset: z.int().optional(),
+    playerDataInt: z.string(),
+  }),
+  /** 1 unless the player data field has one of these values. */
+  leafKind("playerDataNotIn", { playerDataNotIn: fieldValuesSchema }),
+  /** The amount of a collectable held. */
+  leafKind("collectable", { collectable: z.string() }),
+  leafKind("tool", { tool: z.string() }),
+  leafKind("sceneBool", { sceneBool: sceneFlagSchema }),
+  /** Whether a slot of an unlocked crest is unlocked. */
+  leafKind("crestSlot", { crestSlot: crestSlotSchema }),
+  /** The number of unlocked slots of these crests (the unlocked ones). */
+  leafKind("crestSlotCount", { crestSlotCount: stringsSchema }),
+  leafKind("mode", { mode: z.enum(MODES) }),
+  leafKind("value", { value: z.boolean() }),
+]);
+
+export type BaseLeaf = z.infer<typeof baseLeafSchema>;
+
+/** "scale" is the count that a met member stands for, instead of its own count. */
+const anyOfMemberSchema = z.intersection(
+  baseLeafSchema,
+  z.object({ scale: z.int().optional() }),
+);
+
+export const leafSchema = z.union([
+  baseLeafSchema,
+  leafKind("anyOf", { anyOf: z.array(anyOfMemberSchema).readonly() }),
+]);
+
+export type Leaf = z.infer<typeof leafSchema>;

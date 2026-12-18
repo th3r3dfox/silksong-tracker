@@ -5,10 +5,11 @@ import leavesJSON from "../data/logic/leaves.json" with { type: "json" };
 import locationsJSON from "../data/logic/locations.json" with { type: "json" };
 import type { Item } from "../types/Item.ts";
 import type { Mode } from "../types/Mode.ts";
-import { MODES } from "../types/Mode.ts";
 import type { SaveAnalysis } from "./analyze-save.ts";
 import type { ItemResult } from "./evaluate-item.ts";
 import { ALL_ITEMS, getItemKey, getItemScene } from "./items.ts";
+import type { Alternative, BaseLeaf, Leaf } from "./logic-schema.ts";
+import { leafSchema, logicSchema, stringsSchema } from "./logic-schema.ts";
 import type { SaveContext } from "./save-context.ts";
 import {
   getCollectableAmount,
@@ -22,111 +23,8 @@ import {
  * Silksong Archipelago Randomizer (compiled by "scripts/compile-logic.ts").
  */
 
-const symbolsSchema = z.array(z.int()).readonly();
-const stringsSchema = z.array(z.string()).readonly();
-const countSchema = z.tuple([symbolsSchema, z.int()]).readonly();
-
-const alternativeSchema = z.object({
-  /** Symbols that must all be met. */
-  a: symbolsSchema.optional(),
-  /** Leaves whose summed counts must reach a minimum. */
-  c: z.array(countSchema).readonly().optional(),
-  /** Requires any crest. */
-  k: z.literal(1).optional(),
-  /** How many symbols of `o` must be met (default 1). */
-  m: z.int().optional(),
-  /** Symbols of which at least `m` must be met. */
-  o: symbolsSchema.optional(),
-  /** Locations that must be reachable. */
-  r: stringsSchema.optional(),
-  /** Requires Silkspear with a crest other than Architect. */
-  s: z.literal(1).optional(),
-});
-
-type Alternative = z.infer<typeof alternativeSchema>;
-
-const alternativesSchema = z.array(alternativeSchema).readonly();
-
-const logicSchema = z.object({
-  crestLeaves: symbolsSchema,
-  crestRequiredLeaves: symbolsSchema,
-  leaves: stringsSchema,
-  locations: z.record(z.string(), alternativesSchema),
-  /** The room nodes of each scene. -1 stands for a node that is always reachable. */
-  rooms: z.record(z.string(), symbolsSchema),
-  rules: z.array(alternativesSchema).readonly(),
-  silkspearLeaf: z.int(),
-});
-
-const fieldValueSchema = z.union([z.string(), z.number()]);
-const fieldValuesSchema = z.object({
-  field: z.string(),
-  values: z.array(fieldValueSchema).readonly(),
-});
-const sceneFlagSchema = z.object({
-  id: z.string(),
-  scene: z.string(),
-});
-const crestSlotSchema = z.object({
-  crest: z.string(),
-  slotIndex: z.int(),
-});
-
-/** Adds the kind of a leaf, which the JSON leaves out, so that a leaf can be read with a switch. */
-function leafKind<const K extends string, S extends z.ZodRawShape>(
-  kind: K,
-  shape: S,
-) {
-  return z.object(shape).transform((leaf) => ({
-    ...leaf,
-    kind,
-  }));
-}
-
-const baseLeafSchema = z.union([
-  /** The number of these tracker items that count as obtained. */
-  leafKind("items", { items: stringsSchema }),
-  leafKind("playerDataBool", { playerDataBool: z.string() }),
-  leafKind("playerDataInt", {
-    offset: z.int().optional(),
-    playerDataInt: z.string(),
-  }),
-  /** 1 unless the player data field has one of these values. */
-  leafKind("playerDataNotIn", { playerDataNotIn: fieldValuesSchema }),
-  /** The amount of a collectable held. */
-  leafKind("collectable", { collectable: z.string() }),
-  leafKind("tool", { tool: z.string() }),
-  leafKind("sceneBool", { sceneBool: sceneFlagSchema }),
-  /** Whether a slot of an unlocked crest is unlocked. */
-  leafKind("crestSlot", { crestSlot: crestSlotSchema }),
-  /** The number of unlocked slots of these crests (the unlocked ones). */
-  leafKind("crestSlotCount", { crestSlotCount: stringsSchema }),
-  leafKind("mode", { mode: z.enum(MODES) }),
-  leafKind("value", { value: z.boolean() }),
-]);
-
-type BaseLeaf = z.infer<typeof baseLeafSchema>;
-
-/** "scale" is the count that a met member stands for, instead of its own count. */
-const anyOfMemberSchema = z.intersection(
-  baseLeafSchema,
-  z.object({ scale: z.int().optional() }),
-);
-
-const leafSchema = z.union([
-  baseLeafSchema,
-  leafKind("anyOf", { anyOf: z.array(anyOfMemberSchema).readonly() }),
-]);
-
-const leafEntrySchema = z.intersection(
-  leafSchema,
-  z.object({ evidence: z.string() }),
-);
-
-type Leaf = z.infer<typeof leafSchema>;
-
 const LOGIC = logicSchema.parse(logicJSON);
-const LEAVES = z.record(z.string(), leafEntrySchema).parse(leavesJSON);
+const LEAVES = z.record(z.string(), leafSchema).parse(leavesJSON);
 const LOCATIONS = z.record(z.string(), stringsSchema).parse(locationsJSON);
 
 /**
