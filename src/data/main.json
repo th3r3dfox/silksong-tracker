@@ -2053,7 +2053,7 @@
         },
         {
           "act": 1,
-          "description": "Purchased from Frey for 880 Rosaries after completing the My Missing Courier wish.",
+          "description": "Purchased from Frey in Bellhart for 880 Rosaries after completing the My Missing Courier wish.",
           "flag": "Multibind",
           "icon": "icons/Multibinder.png",
           "id": "blue-multibinder",
@@ -2062,8 +2062,8 @@
           "mapCategory": "blue-tools",
           "mapViewer": {
             "src": "assets/ui/labelled_map_act3.png",
-            "x": 0.606,
-            "y": 0.255,
+            "x": 0.441,
+            "y": 0.602,
             "zoom": 2.0
           },
           "showOnMap": true,
