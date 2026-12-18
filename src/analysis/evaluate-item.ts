@@ -138,6 +138,61 @@ function hasVisited(save: SaveContext | undefined, scene: string): boolean {
   return save?.saveData.playerData.scenesVisited.includes(scene) ?? false;
 }
 
+type MateriumItem = Extract<Item, { type: "materium" }>;
+type PlayerDataTest = NonNullable<
+  MateriumItem["playerDataTests"]
+>[number][number];
+
+function isPlayerDataTestFulfilled(
+  test: PlayerDataTest,
+  save: SaveContext,
+): boolean {
+  const value = getPlayerValue(save, test.field);
+  if ("value" in test) {
+    const isTrue = value === true;
+    return isTrue === test.value;
+  }
+  return toNumber(value) > test.moreThan;
+}
+
+/** Mirrors `MateriumItem.IsCollected` of the game, which does not save most entries. */
+function isMateriumCollected(
+  item: MateriumItem,
+  save: SaveContext | undefined,
+): boolean {
+  if (save === undefined) {
+    return false;
+  }
+
+  if (save.materium.get(item.flag)?.["IsCollected"] === true) {
+    return true;
+  }
+
+  const { playerDataTests } = item;
+  if (
+    playerDataTests !== undefined
+    && playerDataTests.every((group) =>
+      group.some((test) => !isPlayerDataTestFulfilled(test, save)),
+    )
+  ) {
+    return false;
+  }
+
+  if (item.quests !== undefined) {
+    return item.quests.some(
+      (quest) => save.quests.get(quest)?.["IsCompleted"] === true,
+    );
+  }
+
+  if (item.tools !== undefined) {
+    return item.tools.some(
+      (tool) => save.tools.get(tool)?.["IsUnlocked"] === true,
+    );
+  }
+
+  return item.collectedByDefault === true || playerDataTests !== undefined;
+}
+
 /** Returns the secret areas of a room and whether each one has been revealed. */
 function getSecretAreas(
   item: Item,
@@ -255,11 +310,7 @@ function evaluateStatus(
     }
 
     case "materium": {
-      const data = save?.materium.get(item.flag);
-      if (data?.["HasSeenInRelicBoard"] === true) {
-        return DONE;
-      }
-      return data?.["IsCollected"] === true ? COLLECTED : MISSING;
+      return doneIf(isMateriumCollected(item, save));
     }
 
     case "device": {

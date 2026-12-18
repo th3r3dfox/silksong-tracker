@@ -356,48 +356,48 @@ materium:materium-shell-shard:Shell Shards unlocked=true done=true accepted=fals
 materium:materium-rosaries:Rosaries unlocked=true done=true accepted=false
 materium:materium-shell-rosaries:Shell Rosaries unlocked=false done=false accepted=false
 materium:materium-pearl-rosaries:Pearl Rosaries unlocked=false done=false accepted=false
-materium:materium-mossberry:Mossberry unlocked=true done=false accepted=true
-materium:materium-mossberry-stew:Mossberry Stew unlocked=true done=false accepted=true
-materium:materium-pilgrim-shawl:Pilgrim Shawl unlocked=false done=false accepted=false
-materium:materium-smeltstone:Flintstone unlocked=true done=false accepted=true
+materium:materium-mossberry:Mossberry unlocked=true done=true accepted=false
+materium:materium-mossberry-stew:Mossberry Stew unlocked=true done=true accepted=false
+materium:materium-pilgrim-shawl:Pilgrim Shawl unlocked=true done=true accepted=false
+materium:materium-smeltstone:Flintstone unlocked=true done=true accepted=false
 materium:materium-rock-roller-item:Flintgem unlocked=false done=false accepted=false
-materium:materium-tool-metal:Craftmetal unlocked=true done=false accepted=true
-materium:materium-common-spine:Spine Core unlocked=true done=false accepted=true
-materium:materium-skull-king-fragment:Crown Fragment unlocked=false done=false accepted=false
+materium:materium-tool-metal:Craftmetal unlocked=true done=true accepted=false
+materium:materium-common-spine:Spine Core unlocked=true done=true accepted=false
+materium:materium-skull-king-fragment:Crown Fragment unlocked=true done=true accepted=false
 materium:materium-beastfly-remains:Horn Fragment unlocked=false done=false accepted=false
-materium:materium-silver-bellclapper:Silver Bell unlocked=false done=false accepted=false
-materium:materium-pale-oil:Pale Oil unlocked=false done=false accepted=false
+materium:materium-silver-bellclapper:Silver Bell unlocked=true done=true accepted=false
+materium:materium-pale-oil:Pale Oil unlocked=true done=true accepted=false
 materium:materium-lifeblood:Plasmium unlocked=false done=false accepted=false
-materium:materium-plasmium-blood:Plasmified Blood unlocked=true done=false accepted=true
-materium:materium-crow-feathers:Ragpelt unlocked=true done=false accepted=true
+materium:materium-plasmium-blood:Plasmified Blood unlocked=true done=true accepted=false
+materium:materium-crow-feathers:Ragpelt unlocked=true done=true accepted=false
 materium:materium-shell-flower:Pollip Heart unlocked=false done=false accepted=false
 materium:materium-roach-corpse-item:Roach Guts unlocked=false done=false accepted=false
 materium:materium-courier-supplies-generic:Courier's Swag unlocked=false done=false accepted=false
-materium:materium-courier-supplies-slave:Queen's Egg unlocked=true done=false accepted=true
-materium:materium-courier-supplies-mask-maker:Liquid Lacquer unlocked=false done=false accepted=false
+materium:materium-courier-supplies-slave:Queen's Egg unlocked=true done=true accepted=false
+materium:materium-courier-supplies-mask-maker:Liquid Lacquer unlocked=true done=true accepted=false
 materium:materium-courier-supplies-gourmand:Courier's Rasher unlocked=true done=true accepted=false
 materium:materium-vintage-nectar:Vintage Nectar unlocked=true done=true accepted=false
 materium:materium-pickled-roach-egg:Pickled Muckmaggot unlocked=false done=false accepted=false
 materium:materium-crustnut:Crustnut unlocked=true done=true accepted=false
 materium:materium-extractor-machine-pins:Steel Spines unlocked=false done=false accepted=false
-materium:materium-song-pilgrim-cloak:Choir Cloak unlocked=true done=false accepted=true
-materium:materium-magnetite:Magnetite unlocked=true done=false accepted=true
+materium:materium-song-pilgrim-cloak:Choir Cloak unlocked=true done=true accepted=false
+materium:materium-magnetite:Magnetite unlocked=true done=true accepted=false
 materium:materium-broodmother-remains:Broodmother's Eye unlocked=false done=false accepted=false
 materium:materium-enemy-morsel-seared:Seared Organ unlocked=false done=false accepted=false
 materium:materium-enemy-morsel-shredded:Shredded Organ unlocked=false done=false accepted=false
 materium:materium-enemy-morsel-speared:Skewered Organ unlocked=true done=true accepted=false
 materium:materium-voltstone:Voltridian unlocked=false done=false accepted=false
-materium:materium-snare-soul-bell-hermit:Hermit's Soul unlocked=false done=false accepted=false
-materium:materium-snare-soul-churchkeeper:Maiden's Soul unlocked=false done=false accepted=false
+materium:materium-snare-soul-bell-hermit:Hermit's Soul unlocked=true done=true accepted=false
+materium:materium-snare-soul-churchkeeper:Maiden's Soul unlocked=true done=true accepted=false
 materium:materium-snare-soul-swamp-bug:Seeker's Soul unlocked=true done=true accepted=false
-materium:materium-coral-heart:Encrusted Heart unlocked=true done=false accepted=true
-materium:materium-flower-heart:Pollen Heart unlocked=true done=false accepted=true
-materium:materium-hunter-heart:Hunter's Heart unlocked=true done=false accepted=true
+materium:materium-coral-heart:Encrusted Heart unlocked=true done=true accepted=false
+materium:materium-flower-heart:Pollen Heart unlocked=true done=true accepted=false
+materium:materium-hunter-heart:Hunter's Heart unlocked=true done=true accepted=false
 materium:materium-clover-heart:Conjoined Heart unlocked=false done=false accepted=false
 materium:materium-pearl:Pearl unlocked=false done=false accepted=false
-materium:materium-salt:Salt unlocked=false done=false accepted=false
-materium:materium-groll-egg:Groll Egg unlocked=false done=false accepted=false
-materium:materium-groll-plume:Groll Plume unlocked=false done=false accepted=false
+materium:materium-salt:Salt unlocked=true done=true accepted=false
+materium:materium-groll-egg:Groll Egg unlocked=true done=true accepted=false
+materium:materium-groll-plume:Groll Plume unlocked=true done=true accepted=false
 relic:memento-hunter:Hunter's Memento unlocked=false done=false accepted=false
 relic:memento-grey:Grey Memento unlocked=false done=false accepted=false
 relic:memento-guardian:Guardian's Memento unlocked=false done=false accepted=false

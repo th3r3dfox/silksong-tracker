@@ -351,7 +351,7 @@ relic:psalm-cylinder-high-halls:Psalm Cylinder - High Halls unlocked=false done=
 relic:psalm-cylinder-underworks:Psalm Cylinder - Underworks unlocked=false done=false accepted=false
 relic:psalm-cylinder-drowned-depths:Psalm Cylinder - Drowned Depths unlocked=false done=false accepted=false
 relic:sacred-cylinder:Sacred Cylinder unlocked=false done=false accepted=false
-materium:materium-silk:Silk unlocked=false done=false accepted=false
+materium:materium-silk:Silk unlocked=true done=true accepted=false
 materium:materium-shell-shard:Shell Shards unlocked=false done=false accepted=false
 materium:materium-rosaries:Rosaries unlocked=false done=false accepted=false
 materium:materium-shell-rosaries:Shell Rosaries unlocked=false done=false accepted=false

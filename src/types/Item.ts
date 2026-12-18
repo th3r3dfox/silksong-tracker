@@ -180,9 +180,39 @@ const relicItem = z.strictObject({
   type: z.literal("relic"),
 });
 
+/** A player data test of the game. A number test passes when the value is more than `moreThan`. */
+const playerDataTest = z.union([
+  z.strictObject({
+    field: z.string(),
+    value: z.boolean(),
+  }),
+  z.strictObject({
+    field: z.string(),
+    moreThan: z.int(),
+  }),
+]);
+
+/**
+ * The game also counts an entry as collected, without saving it, when its conditions are met. These
+ * mirror `MateriumItem.IsCollected` of the game.
+ */
 const materiumItem = z.strictObject({
   ...itemBase,
+  collectedByDefault: z.literal(true).optional(),
   flag: z.string(),
+
+  /** Passes when every test of any group passes. */
+  playerDataTests: z
+    .array(z.array(playerDataTest).min(1).readonly())
+    .min(1)
+    .optional(),
+
+  /** Collected once any of these quests is completed. */
+  quests: z.array(z.string()).min(1).optional(),
+
+  /** Collected once any of these tools is unlocked. */
+  tools: z.array(z.string()).min(1).optional(),
+
   type: z.literal("materium"),
 });
 
