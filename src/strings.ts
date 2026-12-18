@@ -7,6 +7,15 @@ export function escapeHTML(text: string): string {
     .replaceAll('"', "&quot;");
 }
 
+/** Converts a label to a slug for URLs and IDs, such as "Hunter's Journal" to "hunters-journal". */
+export function slugify(text: string): string {
+  return text
+    .toLowerCase()
+    .replaceAll("'", "")
+    .replaceAll(/[^\da-z]+/gv, "-")
+    .replaceAll(/^-|-$/gv, "");
+}
+
 /**
  * Creates an HTML ID for a heading from its label. If the ID is already taken, a number is added
  * (e.g. "section-bosses-2"), since a category can have the same name as its group.
@@ -15,11 +24,7 @@ export function createHeadingId(
   label: string,
   usedIds: ReadonlySet<string>,
 ): string {
-  const cleanId = label
-    .toLowerCase()
-    .replaceAll(/\s+/gv, "-")
-    .replaceAll(/[^\w\-]/gv, "");
-  const baseId = `section-${cleanId}`;
+  const baseId = `section-${slugify(label)}`;
 
   let id = baseId;
   for (let i = 2; usedIds.has(id); i++) {

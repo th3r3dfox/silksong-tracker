@@ -13,7 +13,7 @@ import {
 import { DATA_FILES } from "../src/analysis/items.ts";
 import { getAssetSrc } from "../src/asset-paths.ts";
 import { BASE_PATH } from "../src/constants.ts";
-import { escapeHTML } from "../src/strings.ts";
+import { escapeHTML, slugify } from "../src/strings.ts";
 import { ACT_ROMAN_NUMERALS } from "../src/types/Act.ts";
 import type { Category } from "../src/types/Category.ts";
 import type { Item } from "../src/types/Item.ts";
@@ -53,14 +53,6 @@ const MODE_TAGS: ReadonlyMap<string, string> = new Map([
 
 const ROOT_DIR = path.resolve(import.meta.dirname, "..");
 const DIST_DIR = path.join(ROOT_DIR, "dist");
-
-function slugify(text: string): string {
-  return text
-    .toLowerCase()
-    .replaceAll("'", "")
-    .replaceAll(/[^\da-z]+/gv, "-")
-    .replaceAll(/^-|-$/gv, "");
-}
 
 /** Returns the completion total of a category, if it counts at all. */
 function getCompletionTotal(category: Category): number | undefined {
