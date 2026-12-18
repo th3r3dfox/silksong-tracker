@@ -12,7 +12,7 @@
           "label": "Moss Grotto #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.215,
             "y": 0.75
           },
@@ -28,7 +28,7 @@
           "label": "Moss Grotto #2",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.184,
             "y": 0.765
           },
@@ -44,7 +44,7 @@
           "label": "Moss Grotto #3",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.234,
             "y": 0.75
           },
@@ -59,7 +59,7 @@
           "label": "Moss Grotto #4",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.185,
             "y": 0.73
           },
@@ -74,7 +74,7 @@
           "label": "Moss Grotto #5",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.17,
             "y": 0.73
           },
@@ -89,7 +89,7 @@
           "label": "Moss Grotto #6",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.17,
             "y": 0.73
           },
@@ -104,7 +104,7 @@
           "label": "Memory Red #7",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.17,
             "y": 0.73
           },
@@ -125,7 +125,7 @@
           "label": "Bone Bottom #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.216,
             "y": 0.711
           },
@@ -141,7 +141,7 @@
           "label": "Bellway #2",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.245,
             "y": 0.722
           },
@@ -156,7 +156,7 @@
           "label": "Bone Bottom #3",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.141,
             "y": 0.718
           },
@@ -172,7 +172,7 @@
           "label": "chapel wanderer #4",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.118,
             "y": 0.728
           },
@@ -188,7 +188,7 @@
           "label": "Bone Bottom #5",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.269,
             "y": 0.697
           },
@@ -203,7 +203,7 @@
           "label": "Bone Bottom #6",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.254,
             "y": 0.69
           },
@@ -218,7 +218,7 @@
           "label": "Bone Bottom #7",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.243,
             "y": 0.681
           },
@@ -233,7 +233,7 @@
           "label": "Bone Bottom #8",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.245,
             "y": 0.669
           },
@@ -249,7 +249,7 @@
           "label": "Bone Bottom #9",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.25,
             "y": 0.654
           },
@@ -265,7 +265,7 @@
           "label": "Bone Bottom #10",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.272,
             "y": 0.664
           },
@@ -280,7 +280,7 @@
           "label": "Bone Bottom #11",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.284,
             "y": 0.658
           },
@@ -295,7 +295,7 @@
           "label": "Bone Bottom #12",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.215,
             "y": 0.673
           },
@@ -310,7 +310,7 @@
           "label": "Bone Bottom #13",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.081,
             "y": 0.736
           },
@@ -332,7 +332,7 @@
           "label": "The Marrow #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.285,
             "y": 0.708
           },
@@ -347,7 +347,7 @@
           "label": "The Marrow #2",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.319,
             "y": 0.71
           },
@@ -362,7 +362,7 @@
           "label": "The Marrow #3",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.351,
             "y": 0.717
           },
@@ -377,7 +377,7 @@
           "label": "The Marrow #4",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.397,
             "y": 0.709
           },
@@ -392,7 +392,7 @@
           "label": "The Marrow #5",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.439,
             "y": 0.716
           },
@@ -407,7 +407,7 @@
           "label": "The Marrow #6",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.296,
             "y": 0.68
           },
@@ -422,7 +422,7 @@
           "label": "The Marrow #7",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.296,
             "y": 0.67
           },
@@ -437,7 +437,7 @@
           "label": "The Marrow #8",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.304,
             "y": 0.67
           },
@@ -452,7 +452,7 @@
           "label": "The Marrow #9",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.328,
             "y": 0.669
           },
@@ -467,7 +467,7 @@
           "label": "The Marrow #10",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.34,
             "y": 0.667
           },
@@ -482,7 +482,7 @@
           "label": "The Marrow #11",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.328,
             "y": 0.692
           },
@@ -497,7 +497,7 @@
           "label": "The Marrow #12",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.362,
             "y": 0.699
           },
@@ -512,7 +512,7 @@
           "label": "The Marrow #13",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.359,
             "y": 0.7
           },
@@ -527,7 +527,7 @@
           "label": "The Marrow #14",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.392,
             "y": 0.694
           },
@@ -543,7 +543,7 @@
           "label": "The Marrow #15",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.372,
             "y": 0.672
           },
@@ -558,7 +558,7 @@
           "label": "The Marrow #15",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.402,
             "y": 0.669
           },
@@ -574,7 +574,7 @@
           "label": "The Marrow #16",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.39,
             "y": 0.649
           },
@@ -589,7 +589,7 @@
           "label": "The Marrow #17",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.42,
             "y": 0.687
           },
@@ -605,7 +605,7 @@
           "label": "The Marrow #18",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.425,
             "y": 0.695
           },
@@ -620,7 +620,7 @@
           "label": "The Marrow #19",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.326,
             "y": 0.645
           },
@@ -635,7 +635,7 @@
           "label": "The Marrow #20",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.347,
             "y": 0.649
           },
@@ -650,7 +650,7 @@
           "label": "The Marrow #21",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.342,
             "y": 0.763
           },
@@ -671,7 +671,7 @@
           "label": "Deep Docks #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.488,
             "y": 0.72
           },
@@ -686,7 +686,7 @@
           "label": "Deep Docks #2",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.504,
             "y": 0.707
           },
@@ -701,7 +701,7 @@
           "label": "Deep Docks #3",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.528,
             "y": 0.695
           },
@@ -716,7 +716,7 @@
           "label": "Deep Docks #4",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.573,
             "y": 0.686
           },
@@ -732,7 +732,7 @@
           "label": "Deep Docks #5",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.586,
             "y": 0.69
           },
@@ -747,7 +747,7 @@
           "label": "Deep Docks #6",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.603,
             "y": 0.683
           },
@@ -762,7 +762,7 @@
           "label": "Deep Docks #7",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.515,
             "y": 0.72
           },
@@ -777,7 +777,7 @@
           "label": "Bellway #8",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.499,
             "y": 0.736
           },
@@ -792,7 +792,7 @@
           "label": "Deep Docks #9",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.476,
             "y": 0.734
           },
@@ -807,7 +807,7 @@
           "label": "Deep Docks #10",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.527,
             "y": 0.72
           },
@@ -822,7 +822,7 @@
           "label": "Deep Docks #11",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.551,
             "y": 0.711
           },
@@ -837,7 +837,7 @@
           "label": "Deep Docks #12",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.548,
             "y": 0.727
           },
@@ -852,7 +852,7 @@
           "label": "Deep Docks #13",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.576,
             "y": 0.727
           },
@@ -867,7 +867,7 @@
           "label": "Deep Docks #14",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.533,
             "y": 0.748
           },
@@ -883,7 +883,7 @@
           "label": "Deep Docks #15",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.516,
             "y": 0.769
           },
@@ -898,7 +898,7 @@
           "label": "Deep Docks #16",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.539,
             "y": 0.766
           },
@@ -913,7 +913,7 @@
           "label": "Deep Docks #17",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.5,
             "y": 0.786
           },
@@ -928,7 +928,7 @@
           "label": "Deep Docks #18",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.525,
             "y": 0.787
           },
@@ -943,7 +943,7 @@
           "label": "Deep Docks #19",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.535,
             "y": 0.794
           },
@@ -958,7 +958,7 @@
           "label": "Deep Docks #20",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.526,
             "y": 0.802
           },
@@ -973,7 +973,7 @@
           "label": "Deep Docks #21",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.544,
             "y": 0.794
           },
@@ -988,7 +988,7 @@
           "label": "Deep Docks #22",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.559,
             "y": 0.812
           },
@@ -1004,7 +1004,7 @@
           "label": "Deep Docks #23",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.591,
             "y": 0.803
           },
@@ -1019,7 +1019,7 @@
           "label": "Deep Docks #24",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.592,
             "y": 0.808
           },
@@ -1034,7 +1034,7 @@
           "label": "Deep Docks #25",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.58,
             "y": 0.764
           },
@@ -1049,7 +1049,7 @@
           "label": "Deep Docks #26",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.55,
             "y": 0.784
           },
@@ -1064,7 +1064,7 @@
           "label": "Deep Docks #27",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.617,
             "y": 0.761
           },
@@ -1080,7 +1080,7 @@
           "label": "Deep Docks #28",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.648,
             "y": 0.747
           },
@@ -1095,7 +1095,7 @@
           "label": "Deep Docks #29",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.642,
             "y": 0.758
           },
@@ -1110,7 +1110,7 @@
           "label": "Deep Docks #30",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.646,
             "y": 0.775
           },
@@ -1132,7 +1132,7 @@
           "label": "Far Fields #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.603,
             "y": 0.725
           },
@@ -1147,7 +1147,7 @@
           "label": "Far Fields #2",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.651,
             "y": 0.726
           },
@@ -1162,7 +1162,7 @@
           "label": "Far Fields #3",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.634,
             "y": 0.714
           },
@@ -1177,7 +1177,7 @@
           "label": "Far Fields #4",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.655,
             "y": 0.704
           },
@@ -1192,7 +1192,7 @@
           "label": "Far Fields #5",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.655,
             "y": 0.686
           },
@@ -1207,7 +1207,7 @@
           "label": "Far Fields #6",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.62,
             "y": 0.696
           },
@@ -1222,7 +1222,7 @@
           "label": "Far Fields #7",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.683,
             "y": 0.71
           },
@@ -1238,7 +1238,7 @@
           "label": "Far Fields #8",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.671,
             "y": 0.744
           },
@@ -1253,7 +1253,7 @@
           "label": "Far Fields #9",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.695,
             "y": 0.733
           },
@@ -1268,7 +1268,7 @@
           "label": "Far Fields #10",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.712,
             "y": 0.75
           },
@@ -1283,7 +1283,7 @@
           "label": "Far Fields #11",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.749,
             "y": 0.741
           },
@@ -1298,7 +1298,7 @@
           "label": "Far Fields #12",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.749,
             "y": 0.744
           },
@@ -1313,7 +1313,7 @@
           "label": "Far Fields #13",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.783,
             "y": 0.754
           },
@@ -1328,7 +1328,7 @@
           "label": "Far Fields #14",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.832,
             "y": 0.754
           },
@@ -1343,7 +1343,7 @@
           "label": "Far Fields #15",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.821,
             "y": 0.75
           },
@@ -1359,7 +1359,7 @@
           "label": "Far Fields #16",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.873,
             "y": 0.757
           },
@@ -1374,7 +1374,7 @@
           "label": "Far Fields #17",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.721,
             "y": 0.73
           },
@@ -1389,7 +1389,7 @@
           "label": "Far Fields #18",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.751,
             "y": 0.714
           },
@@ -1404,7 +1404,7 @@
           "label": "Bellway #19",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.708,
             "y": 0.719
           },
@@ -1419,7 +1419,7 @@
           "label": "Far Fields #20",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.701,
             "y": 0.7
           },
@@ -1434,7 +1434,7 @@
           "label": "Far Fields #21",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.736,
             "y": 0.678
           },
@@ -1449,7 +1449,7 @@
           "label": "Far Fields #22",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.71,
             "y": 0.675
           },
@@ -1464,7 +1464,7 @@
           "label": "Far Fields #23",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.71,
             "y": 0.68
           },
@@ -1479,7 +1479,7 @@
           "label": "Far Fields #24",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.736,
             "y": 0.67
           },
@@ -1494,7 +1494,7 @@
           "label": "Far Fields #25",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.762,
             "y": 0.668
           },
@@ -1509,7 +1509,7 @@
           "label": "Far Fields #26",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.802,
             "y": 0.668
           },
@@ -1524,7 +1524,7 @@
           "label": "SprintMaster Cave #27",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.878,
             "y": 0.664
           },
@@ -1539,7 +1539,7 @@
           "label": "Far Fields #28",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.799,
             "y": 0.648
           },
@@ -1554,7 +1554,7 @@
           "label": "Far Fields #29",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.777,
             "y": 0.627
           },
@@ -1569,7 +1569,7 @@
           "label": "Far Fields #30",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.801,
             "y": 0.635
           },
@@ -1584,7 +1584,7 @@
           "label": "Far Fields #31",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.801,
             "y": 0.635
           },
@@ -1599,7 +1599,7 @@
           "label": "Far Fields #32",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.813,
             "y": 0.633
           },
@@ -1614,7 +1614,7 @@
           "label": "Far Fields #33",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.727,
             "y": 0.636
           },
@@ -1629,7 +1629,7 @@
           "label": "Far Fields #34",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.684,
             "y": 0.649
           },
@@ -1650,7 +1650,7 @@
           "label": "Hunter's March #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.445,
             "y": 0.683
           },
@@ -1665,7 +1665,7 @@
           "label": "Hunter's March #2",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.473,
             "y": 0.676
           },
@@ -1680,7 +1680,7 @@
           "label": "Hunter's March #3",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.5,
             "y": 0.664
           },
@@ -1695,7 +1695,7 @@
           "label": "Hunter's March #4",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.538,
             "y": 0.664
           },
@@ -1710,7 +1710,7 @@
           "label": "Hunter's March #5",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.567,
             "y": 0.666
           },
@@ -1725,7 +1725,7 @@
           "label": "Hunter's March #6",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.598,
             "y": 0.656
           },
@@ -1740,7 +1740,7 @@
           "label": "Hunter's March #7",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.579,
             "y": 0.674
           },
@@ -1756,7 +1756,7 @@
           "label": "Hunter's March #8",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.623,
             "y": 0.672
           },
@@ -1771,7 +1771,7 @@
           "label": "Hunter's March #9",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.653,
             "y": 0.663
           },
@@ -1786,7 +1786,7 @@
           "label": "Hunter's March #10",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.586,
             "y": 0.648
           },
@@ -1801,7 +1801,7 @@
           "label": "Hunter's March #11",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.57,
             "y": 0.638
           },
@@ -1816,7 +1816,7 @@
           "label": "Hunter's March #12",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.586,
             "y": 0.628
           },
@@ -1831,7 +1831,7 @@
           "label": "Hunter's March #13",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.614,
             "y": 0.649
           },
@@ -1846,7 +1846,7 @@
           "label": "Hunter's March #14",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.65,
             "y": 0.64
           },
@@ -1867,7 +1867,7 @@
           "label": "Weavenest Atla #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.263,
             "y": 0.75
           },
@@ -1882,7 +1882,7 @@
           "label": "Weavenest Atla #2",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.282,
             "y": 0.764
           },
@@ -1897,7 +1897,7 @@
           "label": "Weavenest Atla #3",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.297,
             "y": 0.75
           },
@@ -1912,7 +1912,7 @@
           "label": "Weavenest Atla #4",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.298,
             "y": 0.755
           },
@@ -1927,7 +1927,7 @@
           "label": "Weavenest Atla #5",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.312,
             "y": 0.757
           },
@@ -1942,7 +1942,7 @@
           "label": "Weavenest Atla #6",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.298,
             "y": 0.785
           },
@@ -1957,7 +1957,7 @@
           "label": "Weavenest Atla #7",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.266,
             "y": 0.778
           },
@@ -1972,7 +1972,7 @@
           "label": "Weavenest Atla #8",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.218,
             "y": 0.78
           },
@@ -1987,7 +1987,7 @@
           "label": "Weavenest Atla #9",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.258,
             "y": 0.769
           },
@@ -2002,7 +2002,7 @@
           "label": "Weavenest Atla #10",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.269,
             "y": 0.759
           },
@@ -2023,7 +2023,7 @@
           "label": "Wormways #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.178,
             "y": 0.673
           },
@@ -2038,7 +2038,7 @@
           "label": "Wormways #2",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.153,
             "y": 0.661
           },
@@ -2053,7 +2053,7 @@
           "label": "Wormways #3",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.173,
             "y": 0.664
           },
@@ -2068,7 +2068,7 @@
           "label": "Wormways #4",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.173,
             "y": 0.643
           },
@@ -2083,7 +2083,7 @@
           "label": "Wormways #6",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.137,
             "y": 0.654
           },
@@ -2098,7 +2098,7 @@
           "label": "Wormways #7",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.133,
             "y": 0.631
           },
@@ -2113,7 +2113,7 @@
           "label": "Wormways #8",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.066,
             "y": 0.66
           },
@@ -2128,7 +2128,7 @@
           "label": "Wormways #9",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.13,
             "y": 0.671
           },
@@ -2143,7 +2143,7 @@
           "label": "Wormways #10",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.132,
             "y": 0.683
           },
@@ -2158,7 +2158,7 @@
           "label": "Wormways #11",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.107,
             "y": 0.687
           },
@@ -2173,7 +2173,7 @@
           "label": "Wormways #12",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.083,
             "y": 0.687
           },
@@ -2194,7 +2194,7 @@
           "label": "Shellwood #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.304,
             "y": 0.632
           },
@@ -2209,7 +2209,7 @@
           "label": "Shellwood #2",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.341,
             "y": 0.618
           },
@@ -2224,7 +2224,7 @@
           "label": "Shellwood #3",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.373,
             "y": 0.619
           },
@@ -2239,7 +2239,7 @@
           "label": "Shellwood #4",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.306,
             "y": 0.582
           },
@@ -2254,7 +2254,7 @@
           "label": "Shellwood #5",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.272,
             "y": 0.6
           },
@@ -2269,7 +2269,7 @@
           "label": "Shellwood #6",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.279,
             "y": 0.587
           },
@@ -2284,7 +2284,7 @@
           "label": "Shellwood #7",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.229,
             "y": 0.599
           },
@@ -2299,7 +2299,7 @@
           "label": "Shellwood #8",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.238,
             "y": 0.581
           },
@@ -2314,7 +2314,7 @@
           "label": "Shellwood #9",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.242,
             "y": 0.556
           },
@@ -2329,7 +2329,7 @@
           "label": "Shellwood #10",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.261,
             "y": 0.555
           },
@@ -2344,7 +2344,7 @@
           "label": "Shellwood #11",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.282,
             "y": 0.557
           },
@@ -2359,7 +2359,7 @@
           "label": "Shellwood #12",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.331,
             "y": 0.566
           },
@@ -2374,7 +2374,7 @@
           "label": "Shellwood #13",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.325,
             "y": 0.6
           },
@@ -2389,7 +2389,7 @@
           "label": "Shellwood #14",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.349,
             "y": 0.591
           },
@@ -2404,7 +2404,7 @@
           "label": "Shellwood #15",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.328,
             "y": 0.584
           },
@@ -2419,7 +2419,7 @@
           "label": "Shellwood #16",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.328,
             "y": 0.584
           },
@@ -2434,7 +2434,7 @@
           "label": "Shellwood #17",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.381,
             "y": 0.597
           },
@@ -2449,7 +2449,7 @@
           "label": "Shellwood #18",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.367,
             "y": 0.564
           },
@@ -2465,7 +2465,7 @@
           "label": "Shellwood #19",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.397,
             "y": 0.563
           },
@@ -2480,7 +2480,7 @@
           "label": "Shellwood #20",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.39,
             "y": 0.542
           },
@@ -2495,7 +2495,7 @@
           "label": "Shellwood #21",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.347,
             "y": 0.551
           },
@@ -2510,7 +2510,7 @@
           "label": "Shellwood #22",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.323,
             "y": 0.553
           },
@@ -2525,7 +2525,7 @@
           "label": "Shellwood #23",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.298,
             "y": 0.536
           },
@@ -2540,7 +2540,7 @@
           "label": "Shellwood #24",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.351,
             "y": 0.536
           },
@@ -2555,7 +2555,7 @@
           "label": "Shellwood #25",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.352,
             "y": 0.523
           },
@@ -2570,7 +2570,7 @@
           "label": "Shellwood #26",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.257,
             "y": 0.48
           },
@@ -2585,7 +2585,7 @@
           "label": "Shellwood #27",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.257,
             "y": 0.48
           },
@@ -2600,7 +2600,7 @@
           "label": "Shellwood #28",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.287,
             "y": 0.48
           },
@@ -2615,7 +2615,7 @@
           "label": "Shellwood #29",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.328,
             "y": 0.488
           },
@@ -2637,7 +2637,7 @@
           "label": "Bellhart #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.41,
             "y": 0.605
           },
@@ -2653,7 +2653,7 @@
           "label": "Bellhart #2",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.406,
             "y": 0.593
           },
@@ -2668,7 +2668,7 @@
           "label": "Bellhart #3",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.436,
             "y": 0.6
           },
@@ -2684,7 +2684,7 @@
           "label": "Bellhart #4",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.436,
             "y": 0.6
           },
@@ -2699,7 +2699,7 @@
           "label": "Bellhart #5",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.436,
             "y": 0.6
           },
@@ -2714,7 +2714,7 @@
           "label": "Bellhart #6",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.436,
             "y": 0.6
           },
@@ -2729,7 +2729,7 @@
           "label": "Bellhart #7",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.436,
             "y": 0.6
           },
@@ -2744,7 +2744,7 @@
           "label": "Bellhart #8",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.434,
             "y": 0.645
           },
@@ -2759,7 +2759,7 @@
           "label": "Bellhart #9",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.46,
             "y": 0.604
           },
@@ -2774,7 +2774,7 @@
           "label": "Bellhart #10",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.432,
             "y": 0.574
           },
@@ -2789,7 +2789,7 @@
           "label": "Bellhart #11",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.432,
             "y": 0.574
           },
@@ -2804,7 +2804,7 @@
           "label": "Bellhart #12",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.43,
             "y": 0.558
           },
@@ -2820,7 +2820,7 @@
           "label": "Bellhart #13",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.426,
             "y": 0.498
           },
@@ -2841,7 +2841,7 @@
           "label": "Greymoor #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.494,
             "y": 0.602
           },
@@ -2856,7 +2856,7 @@
           "label": "Greymoor #2",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.502,
             "y": 0.572
           },
@@ -2871,7 +2871,7 @@
           "label": "Greymoor #3",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.482,
             "y": 0.576
           },
@@ -2886,7 +2886,7 @@
           "label": "Greymoor #4",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.482,
             "y": 0.576
           },
@@ -2901,7 +2901,7 @@
           "label": "Greymoor #5",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.473,
             "y": 0.551
           },
@@ -2916,7 +2916,7 @@
           "label": "Greymoor #6",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.473,
             "y": 0.551
           },
@@ -2931,7 +2931,7 @@
           "label": "Greymoor #7",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.471,
             "y": 0.531
           },
@@ -2946,7 +2946,7 @@
           "label": "Greymoor #8",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.52,
             "y": 0.551
           },
@@ -2961,7 +2961,7 @@
           "label": "Greymoor #9",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.544,
             "y": 0.535
           },
@@ -2976,7 +2976,7 @@
           "label": "Greymoor #10",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.539,
             "y": 0.552
           },
@@ -2991,7 +2991,7 @@
           "label": "Greymoor #11",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.541,
             "y": 0.568
           },
@@ -3006,7 +3006,7 @@
           "label": "Greymoor #12",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.572,
             "y": 0.59
           },
@@ -3021,7 +3021,7 @@
           "label": "Greymoor #13",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.541,
             "y": 0.602
           },
@@ -3036,7 +3036,7 @@
           "label": "Greymoor #14",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.565,
             "y": 0.548
           },
@@ -3051,7 +3051,7 @@
           "label": "Greymoor #15",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.587,
             "y": 0.552
           },
@@ -3066,7 +3066,7 @@
           "label": "Greymoor #16",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.588,
             "y": 0.57
           },
@@ -3081,7 +3081,7 @@
           "label": "Greymoor #17",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.588,
             "y": 0.57
           },
@@ -3096,7 +3096,7 @@
           "label": "Greymoor #18",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.616,
             "y": 0.54
           },
@@ -3111,7 +3111,7 @@
           "label": "Greymoor #19",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.638,
             "y": 0.554
           },
@@ -3126,7 +3126,7 @@
           "label": "Greymoor #20",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.636,
             "y": 0.566
           },
@@ -3141,7 +3141,7 @@
           "label": "Greymoor #21",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.638,
             "y": 0.581
           },
@@ -3156,7 +3156,7 @@
           "label": "Greymoor #22",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.683,
             "y": 0.563
           },
@@ -3171,7 +3171,7 @@
           "label": "Greymoor #23",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.703,
             "y": 0.563
           },
@@ -3186,7 +3186,7 @@
           "label": "Greymoor #24",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.717,
             "y": 0.553
           },
@@ -3201,7 +3201,7 @@
           "label": "Greymoor #25",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.741,
             "y": 0.53
           },
@@ -3216,7 +3216,7 @@
           "label": "Greymoor #26",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.741,
             "y": 0.568
           },
@@ -3231,7 +3231,7 @@
           "label": "Greymoor #27",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.773,
             "y": 0.561
           },
@@ -3250,7 +3250,7 @@
           "label": "Greymoor #28",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.774,
             "y": 0.575
           },
@@ -3265,7 +3265,7 @@
           "label": "Greymoor #29",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.774,
             "y": 0.575
           },
@@ -3281,7 +3281,7 @@
           "label": "Greymoor #30",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.773,
             "y": 0.513
           },
@@ -3303,7 +3303,7 @@
           "label": "Blasted Steps #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.166,
             "y": 0.557
           },
@@ -3318,7 +3318,7 @@
           "label": "Blasted Steps #2",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.128,
             "y": 0.528
           },
@@ -3333,7 +3333,7 @@
           "label": "Blasted Steps #3",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.17,
             "y": 0.529
           },
@@ -3348,7 +3348,7 @@
           "label": "Blasted Steps #4",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.215,
             "y": 0.501
           },
@@ -3363,7 +3363,7 @@
           "label": "Blasted Steps #5",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.236,
             "y": 0.506
           },
@@ -3378,7 +3378,7 @@
           "label": "Blasted Steps #6",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.259,
             "y": 0.508
           },
@@ -3393,7 +3393,7 @@
           "label": "Blasted Steps #7",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.179,
             "y": 0.495
           },
@@ -3408,7 +3408,7 @@
           "label": "Blasted Steps #8",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.147,
             "y": 0.495
           },
@@ -3423,7 +3423,7 @@
           "label": "Blasted Steps #9",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.116,
             "y": 0.493
           },
@@ -3438,7 +3438,7 @@
           "label": "Blasted Steps #10",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.103,
             "y": 0.49
           },
@@ -3453,7 +3453,7 @@
           "label": "Blasted Steps #11",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.238,
             "y": 0.453
           },
@@ -3469,7 +3469,7 @@
           "label": "Blasted Steps #12",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.279,
             "y": 0.429
           },
@@ -3484,7 +3484,7 @@
           "label": "Blasted Steps #13",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.194,
             "y": 0.459
           },
@@ -3499,7 +3499,7 @@
           "label": "Blasted Steps #14",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.179,
             "y": 0.453
           },
@@ -3514,7 +3514,7 @@
           "label": "Blasted Steps #15",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.156,
             "y": 0.465
           },
@@ -3529,7 +3529,7 @@
           "label": "Blasted Steps #16",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.132,
             "y": 0.466
           },
@@ -3544,7 +3544,7 @@
           "label": "Blasted Steps #17",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.19,
             "y": 0.44
           },
@@ -3559,7 +3559,7 @@
           "label": "Blasted Steps #18",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.171,
             "y": 0.443
           },
@@ -3580,7 +3580,7 @@
           "label": "Wisp Thicket #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.524,
             "y": 0.508
           },
@@ -3595,7 +3595,7 @@
           "label": "Wisp Thicket #2",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.539,
             "y": 0.486
           },
@@ -3610,7 +3610,7 @@
           "label": "Wisp Thicket #3",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.572,
             "y": 0.493
           },
@@ -3626,7 +3626,7 @@
           "label": "Wisp Thicket #4",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.48,
             "y": 0.505
           },
@@ -3641,7 +3641,7 @@
           "label": "Wisp Thicket #5",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.485,
             "y": 0.474
           },
@@ -3656,7 +3656,7 @@
           "label": "Wisp Thicket #6",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.454,
             "y": 0.476
           },
@@ -3677,7 +3677,7 @@
           "label": "Sinner's Road #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.621,
             "y": 0.528
           },
@@ -3692,7 +3692,7 @@
           "label": "Sinner's Road #2",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.652,
             "y": 0.508
           },
@@ -3707,7 +3707,7 @@
           "label": "Sinner's Road #3",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.684,
             "y": 0.526
           },
@@ -3723,7 +3723,7 @@
           "label": "Sinner's Road #4",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.695,
             "y": 0.539
           },
@@ -3738,7 +3738,7 @@
           "label": "Sinner's Road #5",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.696,
             "y": 0.507
           },
@@ -3753,7 +3753,7 @@
           "label": "Sinner's Road #6",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.672,
             "y": 0.5
           },
@@ -3768,7 +3768,7 @@
           "label": "Sinner's Road #7",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.682,
             "y": 0.49
           },
@@ -3783,7 +3783,7 @@
           "label": "Sinner's Road #8",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.619,
             "y": 0.51
           },
@@ -3798,7 +3798,7 @@
           "label": "Sinner's Road #9",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.652,
             "y": 0.476
           },
@@ -3813,7 +3813,7 @@
           "label": "Sinner's Road #10",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.588,
             "y": 0.465
           },
@@ -3828,7 +3828,7 @@
           "label": "Sinner's Road #11",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.714,
             "y": 0.49
           },
@@ -3843,7 +3843,7 @@
           "label": "Sinner's Road #12",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.726,
             "y": 0.49
           },
@@ -3858,7 +3858,7 @@
           "label": "Sinner's Road #13",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.734,
             "y": 0.509
           },
@@ -3880,7 +3880,7 @@
           "label": "Verdania #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.819,
             "y": 0.569
           },
@@ -3895,7 +3895,7 @@
           "label": "Verdania #2",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.831,
             "y": 0.568
           },
@@ -3910,7 +3910,7 @@
           "label": "Verdania #3",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.872,
             "y": 0.563
           },
@@ -3925,7 +3925,7 @@
           "label": "Verdania #4",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.869,
             "y": 0.578
           },
@@ -3940,7 +3940,7 @@
           "label": "Verdania #5",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.845,
             "y": 0.552
           },
@@ -3955,7 +3955,7 @@
           "label": "Verdania #6",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.819,
             "y": 0.544
           },
@@ -3970,7 +3970,7 @@
           "label": "Verdania #7",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.822,
             "y": 0.522
           },
@@ -3985,7 +3985,7 @@
           "label": "Verdania #8",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.84,
             "y": 0.5
           },
@@ -4000,7 +4000,7 @@
           "label": "Verdania #9",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.864,
             "y": 0.51
           },
@@ -4015,7 +4015,7 @@
           "label": "Verdania #10",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.885,
             "y": 0.529
           },
@@ -4030,7 +4030,7 @@
           "label": "Verdania #11",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.871,
             "y": 0.524
           },
@@ -4045,7 +4045,7 @@
           "label": "Verdania #12",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.885,
             "y": 0.51
           },
@@ -4060,7 +4060,7 @@
           "label": "Verdania #13",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.915,
             "y": 0.528
           },
@@ -4075,7 +4075,7 @@
           "label": "Verdania #14",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.952,
             "y": 0.537
           },
@@ -4096,7 +4096,7 @@
           "label": "Sand Of Karak #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.086,
             "y": 0.455
           },
@@ -4111,7 +4111,7 @@
           "label": "Sand Of Karak #2",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.118,
             "y": 0.427
           },
@@ -4126,7 +4126,7 @@
           "label": "Sand Of Karak #3",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.086,
             "y": 0.408
           },
@@ -4141,7 +4141,7 @@
           "label": "Sand Of Karak #4",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.18,
             "y": 0.384
           },
@@ -4156,7 +4156,7 @@
           "label": "Sand Of Karak #5",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.178,
             "y": 0.344
           },
@@ -4171,7 +4171,7 @@
           "label": "Sand Of Karak #6",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.164,
             "y": 0.4
           },
@@ -4186,7 +4186,7 @@
           "label": "Sand Of Karak #7",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.157,
             "y": 0.381
           },
@@ -4202,7 +4202,7 @@
           "label": "Sand Of Karak #8",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.153,
             "y": 0.361
           },
@@ -4217,7 +4217,7 @@
           "label": "Sand Of Karak #9",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.094,
             "y": 0.352
           },
@@ -4232,7 +4232,7 @@
           "label": "Sand Of Karak #10",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.094,
             "y": 0.352
           },
@@ -4247,7 +4247,7 @@
           "label": "Sand Of Karak #11",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.094,
             "y": 0.352
           },
@@ -4262,7 +4262,7 @@
           "label": "Sand Of Karak #13",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.201,
             "y": 0.4
           },
@@ -4277,7 +4277,7 @@
           "label": "Sand Of Karak #14",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.222,
             "y": 0.376
           },
@@ -4292,7 +4292,7 @@
           "label": "Sand Of Karak #15",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.242,
             "y": 0.397
           },
@@ -4307,7 +4307,7 @@
           "label": "Sand Of Karak #16",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.274,
             "y": 0.389
           },
@@ -4323,7 +4323,7 @@
           "label": "Sand Of Karak #17",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.291,
             "y": 0.389
           },
@@ -4344,7 +4344,7 @@
           "label": "Grand Gate #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.303,
             "y": 0.427
           },
@@ -4359,7 +4359,7 @@
           "label": "Grand Gate #2",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.335,
             "y": 0.413
           },
@@ -4374,7 +4374,7 @@
           "label": "Grand Gate #3",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.351,
             "y": 0.402
           },
@@ -4389,7 +4389,7 @@
           "label": "Grand Gate #4",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.351,
             "y": 0.451
           },
@@ -4410,7 +4410,7 @@
           "label": "Choral Chambers #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.369,
             "y": 0.38
           },
@@ -4425,7 +4425,7 @@
           "label": "Choral Chambers #2",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.403,
             "y": 0.38
           },
@@ -4440,7 +4440,7 @@
           "label": "Choral Chambers #3",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.373,
             "y": 0.344
           },
@@ -4456,7 +4456,7 @@
           "label": "Choral Chambers #4",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.364,
             "y": 0.329
           },
@@ -4471,7 +4471,7 @@
           "label": "Choral Chambers #5",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.379,
             "y": 0.319
           },
@@ -4487,7 +4487,7 @@
           "label": "Choral Chambers #6",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.35,
             "y": 0.298
           },
@@ -4502,7 +4502,7 @@
           "label": "Choral Chambers #7",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.4,
             "y": 0.282
           },
@@ -4517,7 +4517,7 @@
           "label": "Choral Chambers #8",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.416,
             "y": 0.3
           },
@@ -4532,7 +4532,7 @@
           "label": "Choral Chambers #8",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.435,
             "y": 0.302
           },
@@ -4547,7 +4547,7 @@
           "label": "Choral Chambers #9",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.407,
             "y": 0.312
           },
@@ -4567,7 +4567,7 @@
           "label": "Choral Chambers #10",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.457,
             "y": 0.327
           },
@@ -4582,7 +4582,7 @@
           "label": "Choral Chambers #11",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.419,
             "y": 0.342
           },
@@ -4597,7 +4597,7 @@
           "label": "Choral Chambers #12",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.438,
             "y": 0.326
           },
@@ -4612,7 +4612,7 @@
           "label": "Choral Chambers #13",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.388,
             "y": 0.29
           },
@@ -4627,7 +4627,7 @@
           "label": "Choral Chambers #14",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.417,
             "y": 0.285
           },
@@ -4642,7 +4642,7 @@
           "label": "Choral Chambers #15",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.389,
             "y": 0.276
           },
@@ -4657,7 +4657,7 @@
           "label": "Choral Chambers #16",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.388,
             "y": 0.265
           },
@@ -4672,7 +4672,7 @@
           "label": "Choral Chambers #17",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.417,
             "y": 0.27
           },
@@ -4687,7 +4687,7 @@
           "label": "Choral Chambers #18",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.412,
             "y": 0.251
           },
@@ -4702,7 +4702,7 @@
           "label": "Choral Chambers #19",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.389,
             "y": 0.235
           },
@@ -4717,7 +4717,7 @@
           "label": "Choral Chambers #20",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.47,
             "y": 0.249
           },
@@ -4732,7 +4732,7 @@
           "label": "Choral Chambers #21",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.455,
             "y": 0.27
           },
@@ -4755,7 +4755,7 @@
           "label": "Choral Chambers #22",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.485,
             "y": 0.295
           },
@@ -4770,7 +4770,7 @@
           "label": "Choral Chambers #23",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.483,
             "y": 0.312
           },
@@ -4785,7 +4785,7 @@
           "label": "Choral Chambers #24",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.505,
             "y": 0.321
           },
@@ -4800,7 +4800,7 @@
           "label": "Choral Chambers #25",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.55,
             "y": 0.325
           },
@@ -4815,7 +4815,7 @@
           "label": "Choral Chambers #26",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.535,
             "y": 0.343
           },
@@ -4830,7 +4830,7 @@
           "label": "Choral Chambers #27",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.571,
             "y": 0.346
           },
@@ -4845,7 +4845,7 @@
           "label": "Choral Chambers #28",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.55,
             "y": 0.261
           },
@@ -4860,7 +4860,7 @@
           "label": "Choral Chambers #29",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.534,
             "y": 0.259
           },
@@ -4875,7 +4875,7 @@
           "label": "Choral Chambers #30",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.612,
             "y": 0.25
           },
@@ -4890,7 +4890,7 @@
           "label": "Choral Chambers #31",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.613,
             "y": 0.256
           },
@@ -4905,7 +4905,7 @@
           "label": "Choral Chambers #32",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.658,
             "y": 0.257
           },
@@ -4921,7 +4921,7 @@
           "label": "Choral Chambers #33",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.658,
             "y": 0.257
           },
@@ -4943,7 +4943,7 @@
           "label": "The Slab #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.301,
             "y": 0.3
           },
@@ -4958,7 +4958,7 @@
           "label": "The Slab #2",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.281,
             "y": 0.281
           },
@@ -4974,7 +4974,7 @@
           "label": "The Slab #3",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.291,
             "y": 0.347
           },
@@ -4989,7 +4989,7 @@
           "label": "The Slab #4",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.263,
             "y": 0.341
           },
@@ -5004,7 +5004,7 @@
           "label": "The Slab #5",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.291,
             "y": 0.328
           },
@@ -5019,7 +5019,7 @@
           "label": "The Slab #6",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.307,
             "y": 0.324
           },
@@ -5034,7 +5034,7 @@
           "label": "The Slab #7",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.305,
             "y": 0.337
           },
@@ -5049,7 +5049,7 @@
           "label": "The Slab #8",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.305,
             "y": 0.337
           },
@@ -5064,7 +5064,7 @@
           "label": "The Slab #9",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.265,
             "y": 0.327
           },
@@ -5079,7 +5079,7 @@
           "label": "The Slab #10",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.267,
             "y": 0.314
           },
@@ -5094,7 +5094,7 @@
           "label": "The Slab #11",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.292,
             "y": 0.314
           },
@@ -5109,7 +5109,7 @@
           "label": "The Slab #12",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.291,
             "y": 0.307
           },
@@ -5124,7 +5124,7 @@
           "label": "The Slab #13",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.26,
             "y": 0.298
           },
@@ -5139,7 +5139,7 @@
           "label": "The Slab #14",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.26,
             "y": 0.286
           },
@@ -5154,7 +5154,7 @@
           "label": "The Slab #14",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.261,
             "y": 0.283
           },
@@ -5169,7 +5169,7 @@
           "label": "The Slab #15",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.3,
             "y": 0.284
           },
@@ -5185,7 +5185,7 @@
           "label": "The Slab #16",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.298,
             "y": 0.289
           },
@@ -5200,7 +5200,7 @@
           "label": "The Slab #17",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.297,
             "y": 0.274
           },
@@ -5215,7 +5215,7 @@
           "label": "The Slab #18",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.261,
             "y": 0.274
           },
@@ -5230,7 +5230,7 @@
           "label": "The Slab #19",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.266,
             "y": 0.262
           },
@@ -5245,7 +5245,7 @@
           "label": "The Slab #20",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.257,
             "y": 0.229
           },
@@ -5260,7 +5260,7 @@
           "label": "The Slab #21",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.256,
             "y": 0.247
           },
@@ -5275,7 +5275,7 @@
           "label": "The Slab #22",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.299,
             "y": 0.239
           },
@@ -5290,7 +5290,7 @@
           "label": "The Slab #23",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.298,
             "y": 0.261
           },
@@ -5305,7 +5305,7 @@
           "label": "The Slab #14",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.32,
             "y": 0.248
           },
@@ -5326,7 +5326,7 @@
           "label": "Moutn Fay #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.232,
             "y": 0.31
           },
@@ -5342,7 +5342,7 @@
           "label": "Moutn Fay #2",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.196,
             "y": 0.324
           },
@@ -5357,7 +5357,7 @@
           "label": "Moutn Fay #3",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.172,
             "y": 0.327
           },
@@ -5372,7 +5372,7 @@
           "label": "Moutn Fay #4",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.169,
             "y": 0.288
           },
@@ -5387,7 +5387,7 @@
           "label": "Moutn Fay #5",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.12,
             "y": 0.289
           },
@@ -5402,7 +5402,7 @@
           "label": "Moutn Fay #6",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.082,
             "y": 0.291
           },
@@ -5418,7 +5418,7 @@
           "label": "Moutn Fay #7",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.102,
             "y": 0.305
           },
@@ -5434,7 +5434,7 @@
           "label": "Moutn Fay #8",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.067,
             "y": 0.293
           },
@@ -5449,7 +5449,7 @@
           "label": "Moutn Fay #9",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.107,
             "y": 0.237
           },
@@ -5464,7 +5464,7 @@
           "label": "Moutn Fay #10",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.139,
             "y": 0.265
           },
@@ -5479,7 +5479,7 @@
           "label": "Moutn Fay #11",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.168,
             "y": 0.251
           },
@@ -5494,7 +5494,7 @@
           "label": "Moutn Fay #12",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.194,
             "y": 0.232
           },
@@ -5510,7 +5510,7 @@
           "label": "Moutn Fay #13",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.194,
             "y": 0.232
           },
@@ -5525,7 +5525,7 @@
           "label": "Moutn Fay #14",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.139,
             "y": 0.203
           },
@@ -5540,7 +5540,7 @@
           "label": "Moutn Fay #15",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.117,
             "y": 0.175
           },
@@ -5555,7 +5555,7 @@
           "label": "Moutn Fay #16",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.1,
             "y": 0.156
           },
@@ -5570,7 +5570,7 @@
           "label": "Moutn Fay #17",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.241,
             "y": 0.153
           },
@@ -5585,7 +5585,7 @@
           "label": "Moutn Fay #18",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.227,
             "y": 0.144
           },
@@ -5600,7 +5600,7 @@
           "label": "Moutn Fay #19",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.234,
             "y": 0.198
           },
@@ -5615,7 +5615,7 @@
           "label": "Moutn Fay #20",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.288,
             "y": 0.219
           },
@@ -5636,7 +5636,7 @@
           "label": "Underworks #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.369,
             "y": 0.474
           },
@@ -5651,7 +5651,7 @@
           "label": "Underworks #2",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.381,
             "y": 0.457
           },
@@ -5666,7 +5666,7 @@
           "label": "Underworks #3",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.397,
             "y": 0.496
           },
@@ -5681,7 +5681,7 @@
           "label": "Underworks #4",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.368,
             "y": 0.45
           },
@@ -5696,7 +5696,7 @@
           "label": "Underworks #5",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.4,
             "y": 0.403
           },
@@ -5712,7 +5712,7 @@
           "label": "Underworks #6",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.4,
             "y": 0.419
           },
@@ -5727,7 +5727,7 @@
           "label": "Underworks #7",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.436,
             "y": 0.423
           },
@@ -5742,7 +5742,7 @@
           "label": "Underworks #8",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.441,
             "y": 0.411
           },
@@ -5762,7 +5762,7 @@
           "label": "Underworks #9",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.397,
             "y": 0.437
           },
@@ -5777,7 +5777,7 @@
           "label": "Underworks #10",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.417,
             "y": 0.443
           },
@@ -5792,7 +5792,7 @@
           "label": "Underworks #11",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.404,
             "y": 0.451
           },
@@ -5808,7 +5808,7 @@
           "label": "Underworks #12",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.44,
             "y": 0.448
           },
@@ -5823,7 +5823,7 @@
           "label": "Underworks #13",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.436,
             "y": 0.439
           },
@@ -5838,7 +5838,7 @@
           "label": "Underworks #14",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.462,
             "y": 0.446
           },
@@ -5853,7 +5853,7 @@
           "label": "Underworks #15",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.438,
             "y": 0.465
           },
@@ -5868,7 +5868,7 @@
           "label": "Underworks #16",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.479,
             "y": 0.42
           },
@@ -5883,7 +5883,7 @@
           "label": "Underworks #17",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.474,
             "y": 0.433
           },
@@ -5898,7 +5898,7 @@
           "label": "Underworks #18",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.48,
             "y": 0.447
           },
@@ -5913,7 +5913,7 @@
           "label": "Underworks #19",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.499,
             "y": 0.428
           },
@@ -5928,7 +5928,7 @@
           "label": "Underworks #20",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.486,
             "y": 0.432
           },
@@ -5943,7 +5943,7 @@
           "label": "Underworks #21",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.484,
             "y": 0.457
           },
@@ -5958,7 +5958,7 @@
           "label": "Underworks #22",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.529,
             "y": 0.413
           },
@@ -5974,7 +5974,7 @@
           "label": "Underworks #23",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.515,
             "y": 0.407
           },
@@ -5989,7 +5989,7 @@
           "label": "Underworks #24",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.527,
             "y": 0.432
           },
@@ -6004,7 +6004,7 @@
           "label": "Underworks #25",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.553,
             "y": 0.431
           },
@@ -6019,7 +6019,7 @@
           "label": "Underworks #26",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.517,
             "y": 0.448
           },
@@ -6034,7 +6034,7 @@
           "label": "Underworks #27",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.531,
             "y": 0.458
           },
@@ -6049,7 +6049,7 @@
           "label": "Underworks #28",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.571,
             "y": 0.411
           },
@@ -6064,7 +6064,7 @@
           "label": "Underworks #29",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.596,
             "y": 0.376
           },
@@ -6079,7 +6079,7 @@
           "label": "Underworks #30",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.622,
             "y": 0.394
           },
@@ -6095,7 +6095,7 @@
           "label": "Underworks #31",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.654,
             "y": 0.374
           },
@@ -6116,7 +6116,7 @@
           "label": "Whiteward #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.474,
             "y": 0.342
           },
@@ -6131,7 +6131,7 @@
           "label": "Whiteward #2",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.433,
             "y": 0.359
           },
@@ -6146,7 +6146,7 @@
           "label": "Whiteward #3",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.444,
             "y": 0.384
           },
@@ -6161,7 +6161,7 @@
           "label": "Whiteward #4",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.434,
             "y": 0.394
           },
@@ -6176,7 +6176,7 @@
           "label": "Whiteward #5",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.51,
             "y": 0.351
           },
@@ -6191,7 +6191,7 @@
           "label": "Whiteward #6",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.492,
             "y": 0.36
           },
@@ -6206,7 +6206,7 @@
           "label": "Whiteward #7",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.53,
             "y": 0.37
           },
@@ -6221,7 +6221,7 @@
           "label": "Whiteward #8",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.519,
             "y": 0.366
           },
@@ -6236,7 +6236,7 @@
           "label": "Whiteward #9",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.529,
             "y": 0.358
           },
@@ -6251,7 +6251,7 @@
           "label": "Whiteward #10",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.551,
             "y": 0.386
           },
@@ -6273,7 +6273,7 @@
           "label": "Bilewater #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.618,
             "y": 0.424
           },
@@ -6288,7 +6288,7 @@
           "label": "Bilewater #2",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.622,
             "y": 0.447
           },
@@ -6303,7 +6303,7 @@
           "label": "Bilewater #3",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.671,
             "y": 0.448
           },
@@ -6318,7 +6318,7 @@
           "label": "Bilewater #4",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.691,
             "y": 0.447
           },
@@ -6333,7 +6333,7 @@
           "label": "Bilewater #5",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.701,
             "y": 0.43
           },
@@ -6348,7 +6348,7 @@
           "label": "Bilewater #6",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.696,
             "y": 0.399
           },
@@ -6364,7 +6364,7 @@
           "label": "Bilewater #7",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.686,
             "y": 0.384
           },
@@ -6379,7 +6379,7 @@
           "label": "Bilewater #8",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.728,
             "y": 0.428
           },
@@ -6394,7 +6394,7 @@
           "label": "Bilewater #9",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.745,
             "y": 0.409
           },
@@ -6409,7 +6409,7 @@
           "label": "Bilewater #10",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.754,
             "y": 0.43
           },
@@ -6424,7 +6424,7 @@
           "label": "Bilewater #11",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.75,
             "y": 0.419
           },
@@ -6439,7 +6439,7 @@
           "label": "Bilewater #12",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.794,
             "y": 0.453
           },
@@ -6454,7 +6454,7 @@
           "label": "Bilewater #13",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.775,
             "y": 0.443
           },
@@ -6469,7 +6469,7 @@
           "label": "Bilewater #14",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.754,
             "y": 0.469
           },
@@ -6484,7 +6484,7 @@
           "label": "Bilewater #15",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.849,
             "y": 0.468
           },
@@ -6499,7 +6499,7 @@
           "label": "Bilewater #16",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.743,
             "y": 0.362
           },
@@ -6514,7 +6514,7 @@
           "label": "Bilewater #17",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.754,
             "y": 0.384
           },
@@ -6529,7 +6529,7 @@
           "label": "Bilewater #18",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.82,
             "y": 0.363
           },
@@ -6544,7 +6544,7 @@
           "label": "Bilewater #19",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.711,
             "y": 0.347
           },
@@ -6559,7 +6559,7 @@
           "label": "Bilewater #20",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.727,
             "y": 0.344
           },
@@ -6575,7 +6575,7 @@
           "label": "Bilewater #21",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.77,
             "y": 0.342
           },
@@ -6590,7 +6590,7 @@
           "label": "Bilewater #22",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.827,
             "y": 0.341
           },
@@ -6609,7 +6609,7 @@
           "label": "Bilewater #23",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.713,
             "y": 0.308
           },
@@ -6624,7 +6624,7 @@
           "label": "Bilewater #24",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.752,
             "y": 0.328
           },
@@ -6639,7 +6639,7 @@
           "label": "Bilewater #25",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.82,
             "y": 0.319
           },
@@ -6655,7 +6655,7 @@
           "label": "Bilewater #26",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.764,
             "y": 0.296
           },
@@ -6670,7 +6670,7 @@
           "label": "Bilewater #27",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.752,
             "y": 0.295
           },
@@ -6685,7 +6685,7 @@
           "label": "Bilewater #28",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.796,
             "y": 0.294
           },
@@ -6700,7 +6700,7 @@
           "label": "Bilewater #29",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.848,
             "y": 0.314
           },
@@ -6715,7 +6715,7 @@
           "label": "Bilewater #30",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.868,
             "y": 0.318
           },
@@ -6730,7 +6730,7 @@
           "label": "Bilewater #31",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.876,
             "y": 0.288
           },
@@ -6751,7 +6751,7 @@
           "label": "High Halls #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.412,
             "y": 0.214
           },
@@ -6766,7 +6766,7 @@
           "label": "High Halls #2",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.432,
             "y": 0.199
           },
@@ -6781,7 +6781,7 @@
           "label": "High Halls #3",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.423,
             "y": 0.218
           },
@@ -6796,7 +6796,7 @@
           "label": "High Halls #4",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.431,
             "y": 0.167
           },
@@ -6811,7 +6811,7 @@
           "label": "High Halls #5",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.448,
             "y": 0.185
           },
@@ -6826,7 +6826,7 @@
           "label": "High Halls #6",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.45,
             "y": 0.217
           },
@@ -6841,7 +6841,7 @@
           "label": "High Halls #7",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.469,
             "y": 0.195
           },
@@ -6857,7 +6857,7 @@
           "label": "High Halls #8",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.457,
             "y": 0.195
           },
@@ -6873,7 +6873,7 @@
           "label": "High Halls #9",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.461,
             "y": 0.227
           },
@@ -6888,7 +6888,7 @@
           "label": "High Halls #10",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.455,
             "y": 0.228
           },
@@ -6903,7 +6903,7 @@
           "label": "High Halls #11",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.482,
             "y": 0.228
           },
@@ -6918,7 +6918,7 @@
           "label": "High Halls #12",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.463,
             "y": 0.238
           },
@@ -6933,7 +6933,7 @@
           "label": "High Halls #13",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.453,
             "y": 0.236
           },
@@ -6953,7 +6953,7 @@
           "label": "High Halls #14",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.483,
             "y": 0.238
           },
@@ -6968,7 +6968,7 @@
           "label": "High Halls #15",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.436,
             "y": 0.238
           },
@@ -6983,7 +6983,7 @@
           "label": "High Halls #16",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.415,
             "y": 0.237
           },
@@ -7004,7 +7004,7 @@
           "label": "Cogwork Core #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.505,
             "y": 0.25
           },
@@ -7019,7 +7019,7 @@
           "label": "Cogwork Core #2",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.512,
             "y": 0.26
           },
@@ -7034,7 +7034,7 @@
           "label": "Cogwork Core #3",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.505,
             "y": 0.282
           },
@@ -7049,7 +7049,7 @@
           "label": "Cogwork Core #4",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.529,
             "y": 0.313
           },
@@ -7064,7 +7064,7 @@
           "label": "Cogwork Core #5",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.527,
             "y": 0.274
           },
@@ -7079,7 +7079,7 @@
           "label": "Cogwork Core #6",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.48,
             "y": 0.277
           },
@@ -7094,7 +7094,7 @@
           "label": "Cogwork Core #7",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.483,
             "y": 0.265
           },
@@ -7109,7 +7109,7 @@
           "label": "Cogwork Core #8",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.498,
             "y": 0.26
           },
@@ -7124,7 +7124,7 @@
           "label": "Cogwork Core #9",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.505,
             "y": 0.199
           },
@@ -7139,7 +7139,7 @@
           "label": "Cogwork Core #10",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.505,
             "y": 0.16
           },
@@ -7154,7 +7154,7 @@
           "label": "Cogwork Core #11",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.505,
             "y": 0.16
           },
@@ -7169,7 +7169,7 @@
           "label": "Cogwork Core #12",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.522,
             "y": 0.171
           },
@@ -7190,7 +7190,7 @@
           "label": "Memorium #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.544,
             "y": 0.21
           },
@@ -7205,7 +7205,7 @@
           "label": "Memorium #2",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.533,
             "y": 0.215
           },
@@ -7221,7 +7221,7 @@
           "label": "Memorium #3",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.535,
             "y": 0.191
           },
@@ -7236,7 +7236,7 @@
           "label": "Memorium #4",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.566,
             "y": 0.235
           },
@@ -7252,7 +7252,7 @@
           "label": "Memorium #5",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.567,
             "y": 0.223
           },
@@ -7267,7 +7267,7 @@
           "label": "Memorium #6",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.567,
             "y": 0.212
           },
@@ -7282,7 +7282,7 @@
           "label": "Memorium #7",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.567,
             "y": 0.201
           },
@@ -7297,7 +7297,7 @@
           "label": "Memorium #8",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.567,
             "y": 0.189
           },
@@ -7312,7 +7312,7 @@
           "label": "Memorium #9",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.563,
             "y": 0.179
           },
@@ -7327,7 +7327,7 @@
           "label": "Memorium #10",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.592,
             "y": 0.216
           },
@@ -7342,7 +7342,7 @@
           "label": "Memorium #11",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.603,
             "y": 0.224
           },
@@ -7357,7 +7357,7 @@
           "label": "Memorium #12",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.632,
             "y": 0.233
           },
@@ -7379,7 +7379,7 @@
           "label": "Whispering Vaults #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.572,
             "y": 0.33
           },
@@ -7395,7 +7395,7 @@
           "label": "Whispering Vaults #2",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.599,
             "y": 0.32
           },
@@ -7410,7 +7410,7 @@
           "label": "Whispering Vaults #3",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.622,
             "y": 0.316
           },
@@ -7426,7 +7426,7 @@
           "label": "Whispering Vaults #4",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.605,
             "y": 0.333
           },
@@ -7441,7 +7441,7 @@
           "label": "Whispering Vaults #5",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.602,
             "y": 0.288
           },
@@ -7456,7 +7456,7 @@
           "label": "Whispering Vaults #6",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.58,
             "y": 0.266
           },
@@ -7471,7 +7471,7 @@
           "label": "Whispering Vaults #7",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.578,
             "y": 0.295
           },
@@ -7487,7 +7487,7 @@
           "label": "Whispering Vaults #8",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.579,
             "y": 0.312
           },
@@ -7502,7 +7502,7 @@
           "label": "Whispering Vaults #9",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.64,
             "y": 0.283
           },
@@ -7517,7 +7517,7 @@
           "label": "Whispering Vaults #10",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.651,
             "y": 0.292
           },
@@ -7532,7 +7532,7 @@
           "label": "Whispering Vaults #11",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.638,
             "y": 0.318
           },
@@ -7547,7 +7547,7 @@
           "label": "Whispering Vaults #12",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.649,
             "y": 0.348
           },
@@ -7563,7 +7563,7 @@
           "label": "Whispering Vaults #13",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.655,
             "y": 0.32
           },
@@ -7578,7 +7578,7 @@
           "label": "Whispering Vaults #14",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.676,
             "y": 0.299
           },
@@ -7599,7 +7599,7 @@
           "label": "Putrified Duct #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.706,
             "y": 0.231
           },
@@ -7614,7 +7614,7 @@
           "label": "Putrified Duct #2",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.742,
             "y": 0.238
           },
@@ -7629,7 +7629,7 @@
           "label": "Putrified Duct #3",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.732,
             "y": 0.246
           },
@@ -7644,7 +7644,7 @@
           "label": "Putrified Duct #4",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.708,
             "y": 0.269
           },
@@ -7659,7 +7659,7 @@
           "label": "Putrified Duct #5",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.708,
             "y": 0.269
           },
@@ -7674,7 +7674,7 @@
           "label": "Putrified Duct #6",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.754,
             "y": 0.213
           },
@@ -7689,7 +7689,7 @@
           "label": "Putrified Duct #7",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.795,
             "y": 0.251
           },
@@ -7704,7 +7704,7 @@
           "label": "Putrified Duct #8",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.756,
             "y": 0.25
           },
@@ -7720,7 +7720,7 @@
           "label": "Putrified Duct #9",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.783,
             "y": 0.264
           },
@@ -7735,7 +7735,7 @@
           "label": "Putrified Duct #10",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.861,
             "y": 0.266
           },
@@ -7756,7 +7756,7 @@
           "label": "The Cradle #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.504,
             "y": 0.132
           },
@@ -7771,7 +7771,7 @@
           "label": "The Cradle #2",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.504,
             "y": 0.132
           },
@@ -7786,7 +7786,7 @@
           "label": "The Cradle #3",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.504,
             "y": 0.132
           },
@@ -7801,7 +7801,7 @@
           "label": "The Cradle #4",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.533,
             "y": 0.125
           },
@@ -7817,7 +7817,7 @@
           "label": "The Cradle #5",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.504,
             "y": 0.104
           },
@@ -7832,7 +7832,7 @@
           "label": "The Cradle #6",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.504,
             "y": 0.104
           },
@@ -7847,7 +7847,7 @@
           "label": "The Cradle #7",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.482,
             "y": 0.1
           },
@@ -7862,7 +7862,7 @@
           "label": "The Cradle #8",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.482,
             "y": 0.1
           },
@@ -7877,7 +7877,7 @@
           "label": "The Cradle #9",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.503,
             "y": 0.074
           },
@@ -7893,7 +7893,7 @@
           "label": "The Cradle #10",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.503,
             "y": 0.074
           },
@@ -7908,7 +7908,7 @@
           "label": "The Cradle #11",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.501,
             "y": 0.051
           },
@@ -7923,7 +7923,7 @@
           "label": "The Cradle #12",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.501,
             "y": 0.051
           },
@@ -7938,7 +7938,7 @@
           "label": "The Cradle #13",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.501,
             "y": 0.051
           },
@@ -7953,7 +7953,7 @@
           "label": "The Cradle #14",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.501,
             "y": 0.051
           },
@@ -7974,7 +7974,7 @@
           "label": "The Abyss #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.592,
             "y": 0.882
           },
@@ -7989,7 +7989,7 @@
           "label": "The Abyss #2",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.592,
             "y": 0.882
           },
@@ -8004,7 +8004,7 @@
           "label": "The Abyss #3",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.583,
             "y": 0.89
           },
@@ -8019,7 +8019,7 @@
           "label": "The Abyss #4",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.547,
             "y": 0.896
           },
@@ -8034,7 +8034,7 @@
           "label": "The Abyss #5",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.493,
             "y": 0.897
           },
@@ -8049,7 +8049,7 @@
           "label": "The Abyss #6",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.494,
             "y": 0.875
           },
@@ -8064,7 +8064,7 @@
           "label": "The Abyss #7",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.526,
             "y": 0.862
           },
@@ -8079,7 +8079,7 @@
           "label": "The Abyss #8",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.481,
             "y": 0.828
           },
@@ -8094,7 +8094,7 @@
           "label": "The Abyss #9",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.439,
             "y": 0.913
           },
@@ -8109,7 +8109,7 @@
           "label": "The Abyss #10",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.457,
             "y": 0.926
           },
@@ -8124,7 +8124,7 @@
           "label": "The Abyss #11",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.418,
             "y": 0.941
           },
@@ -8139,7 +8139,7 @@
           "label": "The Abyss #12",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.466,
             "y": 0.946
           },
@@ -8154,7 +8154,7 @@
           "label": "The Abyss #13",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.49,
             "y": 0.946
           },
@@ -8169,7 +8169,7 @@
           "label": "The Abyss #14",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.527,
             "y": 0.932
           },
@@ -8184,7 +8184,7 @@
           "label": "The Abyss #15",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.502,
             "y": 0.948
           },
@@ -8199,7 +8199,7 @@
           "label": "The Abyss #16",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.502,
             "y": 0.948
           },
@@ -8214,7 +8214,7 @@
           "label": "The Abyss #17",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.502,
             "y": 0.948
           },
@@ -8229,7 +8229,7 @@
           "label": "The Abyss #18",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
-            "src": "assets/ui/scene's_name_map.png",
+            "src": "assets/ui/scene's_name_map.webp",
             "x": 0.562,
             "y": 0.929
           },

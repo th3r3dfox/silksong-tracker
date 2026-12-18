@@ -1,7 +1,14 @@
 // The Web Crypto API does not support AES-ECB, since it is considered insecure. However, that is
 // what Unity uses, so we use the "crypto-js" external library to handle the decryption.
 
-import CryptoJS from "crypto-js";
+// Only the modules that are needed are imported, since the full library includes many unused
+// ciphers.
+import AES from "crypto-js/aes.js";
+import CryptoJS from "crypto-js/core.js";
+import Base64 from "crypto-js/enc-base64.js";
+import Utf8 from "crypto-js/enc-utf8.js";
+import ECB from "crypto-js/mode-ecb.js";
+import Pkcs7 from "crypto-js/pad-pkcs7.js";
 
 const CSHARP_HEADER = new Uint8Array([
   0, 1, 0, 0, 0, 255, 255, 255, 255, 1, 0, 0, 0, 0, 0, 0, 0, 6, 1, 0, 0, 0,
@@ -43,18 +50,18 @@ function decryptSave(arrayBuffer: ArrayBuffer): unknown {
   }
 
   // Step 3: Decrypt AES ECB PKCS7
-  const encryptedWords = CryptoJS.enc.Base64.parse(b64String);
+  const encryptedWords = Base64.parse(b64String);
   const cipherParams = CryptoJS.lib.CipherParams.create({
     ciphertext: encryptedWords,
   });
-  const key = CryptoJS.enc.Utf8.parse(AES_KEY_STRING);
+  const key = Utf8.parse(AES_KEY_STRING);
 
-  const decrypted = CryptoJS.AES.decrypt(cipherParams, key, {
-    mode: CryptoJS.mode.ECB,
-    padding: CryptoJS.pad.Pkcs7,
+  const decrypted = AES.decrypt(cipherParams, key, {
+    mode: ECB,
+    padding: Pkcs7,
   });
 
-  const jsonString = CryptoJS.enc.Utf8.stringify(decrypted);
+  const jsonString = Utf8.stringify(decrypted);
   return JSON.parse(jsonString);
 }
 

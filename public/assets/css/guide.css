@@ -2,7 +2,7 @@
 
 @font-face {
   font-family: "TrajanPro";
-  src: url("../fonts/TrajanPro-Regular.ttf") format("truetype");
+  src: url("../fonts/TrajanPro-Regular.woff2") format("woff2");
   font-weight: normal;
   font-style: normal;
   font-display: swap;

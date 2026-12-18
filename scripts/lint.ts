@@ -46,7 +46,15 @@ const CHECK_JSON_SCHEMA_COMMANDS: readonly string[] = await (async () => {
 })();
 
 async function checkForIllegalCharacters() {
-  const ignoredExtensions = ["otf", "png", "svg", "ttf", "woff2", "dll"];
+  const ignoredExtensions = [
+    "dll",
+    "otf",
+    "png",
+    "svg",
+    "ttf",
+    "webp",
+    "woff2",
+  ];
   const ignoredExtensionsGlob = ignoredExtensions.map(
     (extension) => `**/*.${extension}`,
   );
