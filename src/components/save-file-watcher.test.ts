@@ -189,6 +189,45 @@ describe("watching", () => {
     expect(mocks.handleSaveFile).not.toHaveBeenCalled();
     expect(mocks.storeSaveFileHandle).not.toHaveBeenCalled();
   });
+
+  test("continues when another file that is opened cannot be loaded", async () => {
+    const handle = new FakeHandle();
+    const watcher = await openPageWithFile(handle);
+    const unreadable = new FakeHandle();
+    unreadable.getFile.mockRejectedValue(new Error("The file is gone."));
+    await watcher.loadDroppedFile(
+      undefined,
+      Promise.resolve(unreadable as unknown as FileSystemHandle),
+    );
+
+    mocks.handleSaveFile.mockResolvedValue(false);
+    await watcher.loadDroppedFile(
+      undefined,
+      Promise.resolve(new FakeHandle() as unknown as FileSystemHandle),
+    );
+    await watcher.loadUnwatchedFile(undefined);
+    expect(mocks.deleteStoredSaveFileHandle).not.toHaveBeenCalled();
+
+    mocks.handleSaveFile.mockClear();
+    handle.lastModified = 2;
+    await waitForPoll();
+    expect(mocks.handleSaveFile).toHaveBeenCalledExactlyOnceWith(
+      { lastModified: 2 },
+      "update",
+    );
+  });
+
+  test("stops when a file without a handle is loaded", async () => {
+    const handle = new FakeHandle();
+    const watcher = await openPageWithFile(handle);
+    await watcher.loadUnwatchedFile(undefined);
+    expect(mocks.deleteStoredSaveFileHandle).toHaveBeenCalledOnce();
+
+    mocks.handleSaveFile.mockClear();
+    handle.lastModified = 2;
+    await waitForPoll();
+    expect(mocks.handleSaveFile).not.toHaveBeenCalled();
+  });
 });
 
 describe("Reload button", () => {

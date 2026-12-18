@@ -92,7 +92,10 @@ async function checkForChanges() {
   }
 }
 
-/** Reads the save from a handle and keeps watching it if it is a valid save. */
+/**
+ * Reads the save from a handle and watches it if it is a valid save. Otherwise, the previous file
+ * is still watched, since its progress is still shown.
+ */
 async function loadFromHandle(handle: FileSystemFileHandle) {
   let file: File;
   try {
@@ -100,13 +103,11 @@ async function loadFromHandle(handle: FileSystemFileHandle) {
   } catch (error) {
     console.error("[save] Failed to read the save file:", error);
     showToast("The save file could not be read. Please upload it again.");
-    forgetSaveFile();
     return;
   }
 
   const loaded = await handleSaveFile(file);
   if (!loaded) {
-    forgetSaveFile();
     return;
   }
 
@@ -209,10 +210,14 @@ export async function loadDroppedFile(
   await loadUnwatchedFile(file);
 }
 
-/** Loads a file that the browser cannot keep a handle to, and stops watching the previous one. */
+/**
+ * Loads a file that the browser cannot keep a handle to, and stops watching the previous one if the
+ * new one is a valid save.
+ */
 export async function loadUnwatchedFile(file: File | undefined): Promise<void> {
-  forgetSaveFile();
-  await handleSaveFile(file);
+  if (await handleSaveFile(file)) {
+    forgetSaveFile();
+  }
 }
 
 /** Forgets the save file and clears its progress. */
