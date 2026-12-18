@@ -14,7 +14,7 @@ silksong-tracker/
 ├── index.html              # Main UI and layout
 │
 ├── src/
-│   ├── main.ts             # Entry point that sets up every component
+│   ├── main.ts             # Entry point that initializes every component
 │   ├── save-decoder.ts     # Binary decoding and AES decryption
 │   ├── save-parser.ts      # Save validation with Zod
 │   ├── analysis/           # Turns a save into the status of every item (no DOM)

@@ -5,7 +5,7 @@ import {
   resolveMapImageSrc,
 } from "../asset-paths.ts";
 import { BASE_PATH } from "../constants.ts";
-import { infoContent, infoOverlay } from "../elements.ts";
+import { closeInfoModal, infoContent, infoOverlay } from "../elements.ts";
 import type { Item } from "../types/Item.ts";
 import { getActiveAnalysis } from "./manual-mode.ts";
 import { attachPanZoom } from "./pan-zoom.ts";
@@ -44,9 +44,7 @@ function createExtra(label: string, text: string) {
 function createCloseButton() {
   const button = createElement("button", "modal-close", "\u{2715}");
   button.type = "button";
-  button.addEventListener("click", () => {
-    infoOverlay.classList.add("hidden");
-  });
+  button.addEventListener("click", closeItemModal);
   return button;
 }
 
@@ -210,4 +208,22 @@ export function showItemModal(item: Item): void {
 
   infoContent.replaceChildren(...children);
   infoOverlay.classList.remove("hidden");
+}
+
+export function initItemModal(): void {
+  closeInfoModal.addEventListener("click", closeItemModal);
+  infoOverlay.addEventListener("click", (e) => {
+    if (e.target === infoOverlay) {
+      closeItemModal();
+    }
+  });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") {
+      closeItemModal();
+    }
+  });
+}
+
+function closeItemModal() {
+  infoOverlay.classList.add("hidden");
 }
