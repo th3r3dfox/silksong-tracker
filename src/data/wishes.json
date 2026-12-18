@@ -57,7 +57,7 @@
         },
         {
           "act": 2,
-          "description": "Learn the threefold melody and open the path to the Citadel's crest.",
+          "description": "Learn the Threefold Melody and open the path to the Citadel's crest.",
           "flag": "Citadel Ascent Melodies",
           "icon": "quest/Seek_Quest_Icon.png",
           "id": "pharlooms-crown-2",
@@ -108,7 +108,7 @@
         },
         {
           "act": 3,
-          "description": "Confront the caretaker and his family in the Ruined Chapel beside Bone Bottom.",
+          "description": "Confront the Caretaker and his family in the Ruined Chapel beside Bone Bottom.",
           "flag": "Black Thread Pt1 Shamans",
           "icon": "quest/Fall_Quest_Icon.png",
           "id": "awaiting-the-end",
@@ -138,7 +138,7 @@
         },
         {
           "act": 3,
-          "description": "Find aid in the Deep Docks to access its diving bell and descend beneath Pharloom.",
+          "description": "Find aid in Deep Docks to access its diving bell and descend beneath Pharloom.",
           "flag": "Diving Bell Pt2 Ballow",
           "icon": "quest/Fall_Quest_Icon.png",
           "id": "the-dark-below-2",
@@ -245,7 +245,7 @@
         },
         {
           "act": 1,
-          "description": "Retrieve pale oil from the Citadel.",
+          "description": "Retrieve Pale Oil from the Citadel.",
           "flag": "A Pinsmiths Tools",
           "icon": "quest/wayfarer.png",
           "id": "pinmasters-oil",
@@ -256,7 +256,7 @@
         },
         {
           "act": 1,
-          "description": "Search for traces of the courier Tipp and track his location.",
+          "description": "Search for traces of the courier, Tipp, and track his location.",
           "flag": "Save Courier Short",
           "icon": "quest/wayfarer.png",
           "id": "my-missing-courier",
@@ -266,7 +266,7 @@
         },
         {
           "act": 2,
-          "description": "Search for traces of the courier Pill and track his location.",
+          "description": "Search for traces of the courier, Pill, and track his location.",
           "flag": "Save Courier Tall",
           "icon": "quest/wayfarer.png",
           "id": "my-missing-brother",
@@ -306,7 +306,7 @@
         },
         {
           "act": 2,
-          "description": "Bind the twisted bud.",
+          "description": "Bind the Twisted Bud.",
           "flag": "Wood Witch Curse",
           "icon": "quest/wayfarer.png",
           "id": "rite-of-rebirth",
@@ -316,7 +316,7 @@
         },
         {
           "act": 2,
-          "description": "Acquire steel spines from Crull and Benjin in Sinner's Road so Yarnaby can remove the parasite.",
+          "description": "Acquire Steel Spines from Crull and Benjin in Sinner's Road so Yarnaby can remove the parasite.",
           "flag": "Doctor Curse Cure",
           "icon": "quest/wayfarer.png",
           "id": "infestation-operation",
@@ -336,7 +336,7 @@
         },
         {
           "act": 2,
-          "description": "Track the second sentinel by their markers left near Songclave.",
+          "description": "Track the Second Sentinel by their markers left near Songclave.",
           "flag": "Song Knight",
           "icon": "quest/wayfarer.png",
           "id": "final-audience",
@@ -346,7 +346,7 @@
         },
         {
           "act": 2,
-          "description": "Meet with the caretaker in Songclave.",
+          "description": "Meet with Caretaker in Songclave.",
           "flag": "Soul Snare Pre",
           "icon": "quest/wayfarer.png",
           "id": "silk-and-soul-1",
@@ -366,7 +366,7 @@
         },
         {
           "act": 3,
-          "description": "Travel to Pinstress's home at the far edge of the Blasted Steps and accept her challenge.",
+          "description": "Travel to Pinstress's home at the far edge of Blasted Steps and accept her challenge.",
           "flag": "Pinstress Battle Pre",
           "icon": "quest/wayfarer.png",
           "id": "fatal-resolve-1",
@@ -386,7 +386,7 @@
         },
         {
           "act": 3,
-          "description": "Return to the Citadel's stage, beside the Whispering Vaults.",
+          "description": "Return to the Citadel's Stage, beside the Whispering Vaults.",
           "flag": "Tormented Trobbio",
           "icon": "quest/wayfarer.png",
           "id": "pain-anguish-and-misery",
@@ -512,7 +512,7 @@
       "items": [
         {
           "act": 1,
-          "description": "Speak to the druid in Mosshome.",
+          "description": "Speak to the Druid in Mosshome.",
           "flag": "Mossberry Collection Pre",
           "icon": "quest/Gather.png",
           "id": "berry-picking-1",
@@ -522,7 +522,7 @@
         },
         {
           "act": 1,
-          "description": "Collect 3 mossberries.",
+          "description": "Collect 3 Mossberries.",
           "flag": "Mossberry Collection 1",
           "icon": "quest/Gather.png",
           "id": "berry-picking-2",
@@ -542,7 +542,7 @@
         },
         {
           "act": 1,
-          "description": "Collect silver bells in the Bellvein tunnels above and below Bellhart.",
+          "description": "Collect Silver Bells in the Bellvein tunnels above and below Bellhart.",
           "flag": "Shiny Bell Goomba",
           "icon": "quest/Gather.png",
           "id": "silver-bells",
@@ -608,7 +608,7 @@
       "items": [
         {
           "act": 1,
-          "description": "Hunt haunted pilgrims of Pharloom and collect pilgrim shawls from their bodies.",
+          "description": "Hunt haunted pilgrims of Pharloom and collect Pilgrim Shawls from their bodies.",
           "flag": "Pilgrim Rags",
           "icon": "quest/Hunt_Wishes.png",
           "id": "garb-of-the-pilgrims",
@@ -619,7 +619,7 @@
         },
         {
           "act": 1,
-          "description": "Hunt Hokers in the far fields and collect spine cores.",
+          "description": "Hunt Hokers in the Far Fields and collect Spine Cores.",
           "flag": "Brolly Get",
           "icon": "quest/Hunt_Wishes.png",
           "id": "flexile-spines",
@@ -629,7 +629,7 @@
         },
         {
           "act": 1,
-          "description": "Track down Flintbeetles in the Marrow and defeat them to collect flintgems. Flintbeetles can be tracked by their stone-sheddings and aromatic dung.",
+          "description": "Track down Flintbeetles in the Marrow and defeat them to collect Flintgems. Flintbeetles can be tracked by their stone-sheddings and their aromatic dung.",
           "flag": "Rock Rollers",
           "icon": "quest/Hunt_Wishes.png",
           "id": "volatile-flintbeetles",
@@ -650,7 +650,7 @@
         },
         {
           "act": 1,
-          "description": "Hunt Crawbugs in Greymoor and collect their ragpelt.",
+          "description": "Hunt Crawbugs in Greymoor and collect their Ragpelt.",
           "flag": "Crow Feathers",
           "icon": "quest/Hunt_Wishes.png",
           "id": "crawbug-clearing",
@@ -660,7 +660,7 @@
         },
         {
           "act": 1,
-          "description": "Hunt the Muckroaches of Sinner's Road and collect roach guts from their bodies.",
+          "description": "Hunt the Muckroaches of Sinner's Road and collect Roach Guts from their bodies.",
           "flag": "Roach Killing",
           "icon": "quest/Hunt_Wishes.png",
           "id": "roach-guts",
@@ -671,7 +671,7 @@
         },
         {
           "act": 2,
-          "description": "Hunt pin-wielding Choirbugs of the Citadel and collect fine pins.",
+          "description": "Hunt pin-wielding Choirbugs of the Citadel and collect Fine Pins.",
           "flag": "Fine Pins",
           "icon": "quest/Hunt_Wishes.png",
           "id": "fine-pins",
@@ -681,7 +681,7 @@
         },
         {
           "act": 2,
-          "description": "Hunt cloaked Choirbugs of the Citadel and collect choir cloaks from their bodies.",
+          "description": "Hunt cloaked Choirbugs of the Citadel and collect Choir Cloaks from their bodies.",
           "flag": "Song Pilgrim Cloaks",
           "icon": "quest/Hunt_Wishes.png",
           "id": "cloaks-of-the-choir",
@@ -713,7 +713,7 @@
         },
         {
           "act": 3,
-          "description": "Destroy void masses throughout Pharloom.",
+          "description": "Destroy Void Masses throughout Pharloom.",
           "flag": "Destroy Thread Cores",
           "icon": "quest/Hunt_Wishes.png",
           "id": "dark-hearts",
@@ -948,7 +948,7 @@
         },
         {
           "act": 2,
-          "description": "Deliver liquid lacquer to the Mask Maker upon Mount Fay.",
+          "description": "Deliver Liquid Lacquer to the Mask Maker upon Mount Fay.",
           "flag": "Courier Delivery Mask Maker",
           "icon": "quest/Delivery.png",
           "id": "liquid-lacquer",

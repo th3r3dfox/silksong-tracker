@@ -36,7 +36,7 @@ This project is written in [TypeScript](https://www.typescriptlang.org/) and use
 - Install [Git](https://git-scm.com/), if you do not already have it installed.
 - Install [Visual Studio Code](https://code.visualstudio.com/), if you do not already have it installed. (We recommend using Visual Studio Code, but feel free to use a different editor if you know what you are doing.)
 - Install [Node.js](https://nodejs.org/en), if you do not already have it installed.
-- Create a GitHub account and login, if you have not already.
+- Create a GitHub account and log in, if you have not already.
 - [Fork](https://github.com/th3r3dfox/silksong-tracker/fork) this repository.
 - [Clone](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository) your fork.
 - Open a new shell/terminal and `cd` to the cloned repository directory.
@@ -62,7 +62,7 @@ npm run lint
 
 ## Credits
 
-Inspired by [ReznorMichael's](https://github.com/ReznoRMichael) [Hollow Knight Save Analyzer](https://reznormichael.github.io/hollow-knight-completion-check/).
+Inspired by [ReznoRMichael's](https://github.com/ReznoRMichael) [Hollow Knight Save Analyzer](https://reznormichael.github.io/hollow-knight-completion-check/).
 
 ## Legal
 

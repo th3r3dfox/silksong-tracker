@@ -2,7 +2,7 @@
   "$schema": "./data.schema.json",
   "categories": [
     {
-      "description": "Long-Horned beast of Pharloom's lowlands. Relies on its horn both to impale and to wrench the ground beneath it, flinging dangerous debris.",
+      "description": "Long-horned beast of Pharloom's lowlands. Relies on its horn both to impale and to wrench the ground beneath it, flinging dangerous debris.",
       "items": [
         {
           "act": 1,

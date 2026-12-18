@@ -281,7 +281,7 @@
         {
           "act": 1,
           "area": "Blasted Steps",
-          "description": "The Last Judge is located in the north east of the Blasted Steps. All five Bellshrines must be activated before The Last Judge can be fought.",
+          "description": "The Last Judge is located in the northeast of the Blasted Steps. All five Bellshrines must be activated before The Last Judge can be fought.",
           "flag": "defeatedLastJudge",
           "icon": "boss/Last_Judge.png",
           "id": "last_judge",
@@ -525,7 +525,7 @@
         {
           "act": 3,
           "area": "Bone Bottom",
-          "description": "Summoned Saviour can be found southwest of Bonegrave, a sub area of Moss Grotto, behind a breakable wall. It is only accessible in Steel Soul Mode and after finding three resting sites for the A Vassal Lost Task.",
+          "description": "Summoned Saviour can be found southwest of Bonegrave, a sub-area of Moss Grotto, behind a breakable wall. It is only accessible in Steel Soul Mode and after finding three resting sites for the A Vassal Lost wish.",
           "flag": "Abyss Mass",
           "icon": "boss/Summoned_Saviour.png",
           "id": "summoned_saviour",
@@ -543,7 +543,7 @@
         {
           "act": 2,
           "area": "Whiteward",
-          "description": "The Unravelled can be found in a locked room in the south-west of Whiteward, requiring Surgeon's Key to access.",
+          "description": "The Unravelled can be found in a locked room in the southwest of Whiteward, requiring Surgeon's Key to access.",
           "flag": "wardBossDefeated",
           "icon": "boss/The_Unravelled.png",
           "id": "the_unravelled",
@@ -738,7 +738,7 @@
         {
           "act": 2,
           "area": "Sands of Karak",
-          "description": "The Raging Conchfly boss can be found in the north-west area of the Sands of Karak.",
+          "description": "The Raging Conchfly boss can be found in the northwest area of the Sands of Karak.",
           "flag": "defeatedCoralDrillerSolo",
           "icon": "boss/Great_Conchfly.png",
           "id": "raging_conchfly",

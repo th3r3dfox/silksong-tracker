@@ -92,7 +92,7 @@ tool:red-conchcutter:Conchcutter unlocked=false done=false accepted=false
 tool:red-delvers-drill:Delver's Drill unlocked=true done=true accepted=false
 tool:red-cogwork-wheel:Cogwork Wheel unlocked=false done=false accepted=false
 tool:red-voltvessels:Voltvessels unlocked=false done=false accepted=false
-tool:red-cogfly:CogFly unlocked=false done=false accepted=false
+tool:red-cogfly:Cogfly unlocked=false done=false accepted=false
 tool:red-rosary-cannon:Rosary Cannon unlocked=true done=true accepted=false
 tool:red-flintslate:Flintslate unlocked=false done=false accepted=false
 tool:red-plasmium-phial:Plasmium Phial unlocked=false done=false accepted=false
@@ -466,7 +466,7 @@ flag:map-dauntilus-map:Dauntilus Map unlocked=false done=false accepted=false
 quill:QuillState_1:Quill (White) unlocked=false done=false accepted=false
 quill:QuillState_2:Quill (Red) unlocked=false done=false accepted=false
 quill:QuillState_3:Quill (Purple) unlocked=false done=false accepted=false
-flag:pin-bench:Bench Pin unlocked=false done=false accepted=false
+flag:pin-bench:Bench Pins unlocked=false done=false accepted=false
 flag:pin-shop:Vendor Pins unlocked=true done=true accepted=false
 flag:pin-stag:Bellway Pins unlocked=true done=true accepted=false
 flag:pin-tube:Ventrica Pins unlocked=false done=false accepted=false
@@ -2001,7 +2001,7 @@ sceneVisited:scene-memory-red:Memory Red #7 unlocked=true done=true accepted=fal
 sceneVisited:scene-bonetown:Bone Bottom #1 unlocked=true done=true accepted=false
 sceneVisited:scene-bonetown-station:Bellway #2 unlocked=false done=false accepted=false
 sceneVisited:scene-bonegrave:Bone Bottom #3 unlocked=true done=true accepted=false
-sceneVisited:scene-chapel-wanderer:chapel wanderer #4 unlocked=false done=false accepted=true
+sceneVisited:scene-chapel-wanderer:Chapel of the Wanderer #4 unlocked=false done=false accepted=true
 sceneVisited:scene-bone-01b:Bone Bottom #5 unlocked=false done=false accepted=false
 sceneVisited:scene-bone-11b:Bone Bottom #6 unlocked=true done=true accepted=false
 sceneVisited:scene-bone-11:Bone Bottom #7 unlocked=false done=false accepted=false
@@ -2089,7 +2089,7 @@ sceneVisited:scene-farfields-10room:Far Fields #23 unlocked=true done=true accep
 sceneVisited:scene-farfields-18c:Far Fields #24 unlocked=true done=true accepted=false
 sceneVisited:scene-farfields-18:Far Fields #25 unlocked=false done=false accepted=false
 sceneVisited:scene-farfields-18b:Far Fields #26 unlocked=true done=true accepted=false
-sceneVisited:scene-farfields-sprintmaster:SprintMaster Cave #27 unlocked=false done=false accepted=false
+sceneVisited:scene-farfields-sprintmaster:Sprintmaster Cave #27 unlocked=false done=false accepted=false
 sceneVisited:scene-farfields-26:Far Fields #28 unlocked=false done=false accepted=false
 sceneVisited:scene-farfields-27:Far Fields #29 unlocked=false done=false accepted=false
 sceneVisited:scene-farfields-memoryantqueen:Far Fields #30 unlocked=true done=true accepted=false

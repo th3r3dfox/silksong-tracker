@@ -401,7 +401,7 @@
       "label": "Cylinder"
     },
     {
-      "description": "Crystallized essences of Pharloom's forces, gathered to empower tools and relics.",
+      "description": "Crystallised essences of Pharloom's forces, gathered to empower tools and relics.",
       "items": [
         {
           "act": 1,
@@ -2043,7 +2043,7 @@
           "flag": "hasPinBench",
           "icon": "completion/Bench_Pins.png",
           "id": "pin-bench",
-          "label": "Bench Pin",
+          "label": "Bench Pins",
           "link": "https://hollowknight.wiki/w/Map_and_Quill_(Silksong)#Pins",
           "type": "flag"
         },
@@ -3194,7 +3194,7 @@
         },
         {
           "act": 1,
-          "description": "Bench in Shellwood Lower Toll bench (Shellwood_08c). Pay the rosary toll to unlock it.",
+          "description": "Bench in Shellwood Lower Toll Bench (Shellwood_08c). Pay the rosary toll to unlock it.",
           "flag": "bell_toll_machine",
           "icon": "completion/Bench.png",
           "id": "bench-shellwood-08c-1",
@@ -6664,7 +6664,7 @@
         },
         {
           "act": 1,
-          "description": "Breakable wall, often hidden. Hit it to open the passage. Room: Is this still Deep Docks West (Bone_East_04b).",
+          "description": "Breakable wall, often hidden. Hit it to open the passage. Room: Is this still Deep Docks? West (Bone_East_04b).",
           "flag": "Breakable Wall (1)",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bone-east-04b-breakable-wall-1",
@@ -6692,7 +6692,7 @@
               "type": "flag"
             }
           ],
-          "description": "Blast rock wall. Hit it and step back: it explodes after a moment. Some can only be broken from one side. Room: Is this still Deep Docks West (Bone_East_04b).",
+          "description": "Blast rock wall. Hit it and step back: it explodes after a moment. Some can only be broken from one side. Room: Is this still Deep Docks? West (Bone_East_04b).",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bone-east-04b-explode-wall",
           "label": "Blast Rock: Deep Docks #1",
@@ -7484,7 +7484,7 @@
               "type": "flag"
             }
           ],
-          "description": "Blast rock wall. Hit it and step back: it explodes after a moment. Some can only be broken from one side. Room: Greyroots Basement Tall room (Mosstown_03).",
+          "description": "Blast rock wall. Hit it and step back: it explodes after a moment. Some can only be broken from one side. Room: Greyroots Basement Tall Room (Mosstown_03).",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-mosstown-03-explode-wall",
           "label": "Blast Rock: Shellwood #1",
@@ -7498,7 +7498,7 @@
         },
         {
           "act": 1,
-          "description": "Wall of twigs. Hit it to clear the passage. Room: Greyroots Basement Tall room (Mosstown_03).",
+          "description": "Wall of twigs. Hit it to clear the passage. Room: Greyroots Basement Tall Room (Mosstown_03).",
           "flag": "Shellwood Twig Wall",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-mosstown-03-shellwood-twig-wall",
@@ -7610,7 +7610,7 @@
         },
         {
           "act": 1,
-          "description": "Wall of twigs. Hit it to clear the passage. Room: Shellwood Lower Toll bench (Shellwood_08c).",
+          "description": "Wall of twigs. Hit it to clear the passage. Room: Shellwood Lower Toll Bench (Shellwood_08c).",
           "flag": "Shellwood Twig Wall",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-shellwood-08c-shellwood-twig-wall",
@@ -11398,7 +11398,7 @@
         },
         {
           "act": 1,
-          "description": "Rosary rock in The Marrow side house (Bone_14). Hit it several times until it breaks and drops its rosaries.",
+          "description": "Rosary rock in The Marrow Side House (Bone_14). Hit it several times until it breaks and drops its rosaries.",
           "flag": "Geo Rock 1",
           "icon": "completion/Rosary_Rock.png",
           "id": "rock-bone-14-geo-rock-1",
@@ -12398,7 +12398,7 @@
         },
         {
           "act": 1,
-          "description": "Loose rosary lying in The Marrow side house (Bone_14). Walk over it to pick it up.",
+          "description": "Loose rosary lying in The Marrow Side House (Bone_14). Walk over it to pick it up.",
           "flag": "Geo Small Persistent (2)",
           "icon": "completion/Rosaries_large.png",
           "id": "loose-rosary-bone-14-geo-small-persistent-2",
@@ -12414,7 +12414,7 @@
         },
         {
           "act": 1,
-          "description": "Loose rosary lying in The Marrow side house (Bone_14). Walk over it to pick it up.",
+          "description": "Loose rosary lying in The Marrow Side House (Bone_14). Walk over it to pick it up.",
           "flag": "Geo Small Persistent (1)",
           "icon": "completion/Rosaries_large.png",
           "id": "loose-rosary-bone-14-geo-small-persistent-1",
@@ -12430,7 +12430,7 @@
         },
         {
           "act": 1,
-          "description": "Loose rosary lying in The Marrow side house (Bone_14). Walk over it to pick it up.",
+          "description": "Loose rosary lying in The Marrow Side House (Bone_14). Walk over it to pick it up.",
           "flag": "Geo Small Persistent",
           "icon": "completion/Rosaries_large.png",
           "id": "loose-rosary-bone-14-geo-small-persistent",
@@ -13512,7 +13512,7 @@
       "items": [
         {
           "act": 1,
-          "description": "Shell shard deposit in Moss Grotto Center (Tut_01). Hit it until it stops dropping shell shards.",
+          "description": "Shell shard deposit in Moss Grotto Centre (Tut_01). Hit it until it stops dropping shell shards.",
           "flag": "Shell Shard Fossil Large Uni",
           "icon": "completion/Shards_large.png",
           "id": "shell-fossil-tut-01-shell-shard-fossil-large-uni",
@@ -13700,7 +13700,7 @@
         },
         {
           "act": 1,
-          "description": "Shell shard deposit in The Marrow side house (Bone_14). Hit it until it stops dropping shell shards.",
+          "description": "Shell shard deposit in The Marrow Side House (Bone_14). Hit it until it stops dropping shell shards.",
           "flag": "Shell Shard Fossil Tiny Bumpy",
           "icon": "completion/Shards_large.png",
           "id": "shell-fossil-bone-14-shell-shard-fossil-tiny-bumpy",
@@ -13717,7 +13717,7 @@
         },
         {
           "act": 1,
-          "description": "Shell shard deposit in The Marrow side house (Bone_14). Hit it until it stops dropping shell shards.",
+          "description": "Shell shard deposit in The Marrow Side House (Bone_14). Hit it until it stops dropping shell shards.",
           "flag": "Shell Shard Fossil Tiny Front",
           "icon": "completion/Shards_large.png",
           "id": "shell-fossil-bone-14-shell-shard-fossil-tiny-front",
@@ -13853,7 +13853,7 @@
         },
         {
           "act": 1,
-          "description": "Shell shard deposit in Deep Docks Chains Center (Dock_02b). Hit it until it stops dropping shell shards.",
+          "description": "Shell shard deposit in Deep Docks Chains Centre (Dock_02b). Hit it until it stops dropping shell shards.",
           "flag": "Shell Shard Fossil Tiny Bumpy",
           "icon": "completion/Shards_large.png",
           "id": "shell-fossil-dock-02b-shell-shard-fossil-tiny-bumpy",
@@ -13870,7 +13870,7 @@
         },
         {
           "act": 1,
-          "description": "Shell shard deposit in Deep Docks Chains Center (Dock_02b). Hit it until it stops dropping shell shards.",
+          "description": "Shell shard deposit in Deep Docks Chains Centre (Dock_02b). Hit it until it stops dropping shell shards.",
           "flag": "Shell Shard Fossil Tiny Egg",
           "icon": "completion/Shards_large.png",
           "id": "shell-fossil-dock-02b-shell-shard-fossil-tiny-egg",
@@ -13887,7 +13887,7 @@
         },
         {
           "act": 1,
-          "description": "Shell shard deposit in Deep Docks Chains Center (Dock_02b). Hit it until it stops dropping shell shards.",
+          "description": "Shell shard deposit in Deep Docks Chains Centre (Dock_02b). Hit it until it stops dropping shell shards.",
           "flag": "Shell Shard Fossil Tiny Front",
           "icon": "completion/Shards_large.png",
           "id": "shell-fossil-dock-02b-shell-shard-fossil-tiny-front",
@@ -13904,7 +13904,7 @@
         },
         {
           "act": 1,
-          "description": "Shell shard deposit in Deep Docks Chains Center (Dock_02b), a barrel. Hit it until it stops dropping shell shards.",
+          "description": "Shell shard deposit in Deep Docks Chains Centre (Dock_02b), a barrel. Hit it until it stops dropping shell shards.",
           "flag": "Song Shard Barrel",
           "icon": "completion/Shard_Barrel.png",
           "id": "shell-fossil-dock-02b-song-shard-barrel",
@@ -14195,7 +14195,7 @@
         },
         {
           "act": 1,
-          "description": "Shell shard deposit in Greyroots Basement Tall room (Mosstown_03). Hit it until it stops dropping shell shards.",
+          "description": "Shell shard deposit in Greyroots Basement Tall Room (Mosstown_03). Hit it until it stops dropping shell shards.",
           "flag": "Shell Shard Fossil Tiny Bumpy",
           "icon": "completion/Shards_large.png",
           "id": "shell-fossil-mosstown-03-shell-shard-fossil-tiny-bumpy",
@@ -14212,7 +14212,7 @@
         },
         {
           "act": 1,
-          "description": "Shell shard deposit in Greyroots Basement Tall room (Mosstown_03). Hit it until it stops dropping shell shards.",
+          "description": "Shell shard deposit in Greyroots Basement Tall Room (Mosstown_03). Hit it until it stops dropping shell shards.",
           "flag": "Shell Shard Fossil Tiny Egg",
           "icon": "completion/Shards_large.png",
           "id": "shell-fossil-mosstown-03-shell-shard-fossil-tiny-egg",
@@ -14229,7 +14229,7 @@
         },
         {
           "act": 1,
-          "description": "Shell shard deposit in Greyroots Basement Tall room (Mosstown_03). Hit it until it stops dropping shell shards.",
+          "description": "Shell shard deposit in Greyroots Basement Tall Room (Mosstown_03). Hit it until it stops dropping shell shards.",
           "flag": "Shell Shard Fossil Tiny Front",
           "icon": "completion/Shards_large.png",
           "id": "shell-fossil-mosstown-03-shell-shard-fossil-tiny-front",
@@ -14263,7 +14263,7 @@
         },
         {
           "act": 1,
-          "description": "Shell shard deposit in Shellwood Right Side Big room (Shellwood_01). Hit it until it breaks.",
+          "description": "Shell shard deposit in Shellwood Right Side Big Room (Shellwood_01). Hit it until it breaks.",
           "flag": "Shell Shard Fossil Shellwood",
           "icon": "completion/Shards_large.png",
           "id": "shell-fossil-shellwood-01-shell-shard-fossil-shellwood",
@@ -14279,7 +14279,7 @@
         },
         {
           "act": 1,
-          "description": "Shell shard deposit in Shellwood Right Side Big room (Shellwood_01). Hit it until it breaks.",
+          "description": "Shell shard deposit in Shellwood Right Side Big Room (Shellwood_01). Hit it until it breaks.",
           "flag": "Shell Shard Fossil Shellwood (1)",
           "icon": "completion/Shards_large.png",
           "id": "shell-fossil-shellwood-01-shell-shard-fossil-shellwood-1",
@@ -14295,7 +14295,7 @@
         },
         {
           "act": 1,
-          "description": "Shell shard deposit in Shellwood Right Side Big room (Shellwood_01). Hit it until it stops dropping shell shards.",
+          "description": "Shell shard deposit in Shellwood Right Side Big Room (Shellwood_01). Hit it until it stops dropping shell shards.",
           "flag": "Shell Shard Fossil Tiny Bumpy",
           "icon": "completion/Shards_large.png",
           "id": "shell-fossil-shellwood-01-shell-shard-fossil-tiny-bumpy",
@@ -14312,7 +14312,7 @@
         },
         {
           "act": 1,
-          "description": "Shell shard deposit in Shellwood Right Side Big room (Shellwood_01). Hit it until it stops dropping shell shards.",
+          "description": "Shell shard deposit in Shellwood Right Side Big Room (Shellwood_01). Hit it until it stops dropping shell shards.",
           "flag": "Shell Shard Fossil Tiny Bumpy (1)",
           "icon": "completion/Shards_large.png",
           "id": "shell-fossil-shellwood-01-shell-shard-fossil-tiny-bumpy-1",
@@ -14329,7 +14329,7 @@
         },
         {
           "act": 1,
-          "description": "Shell shard deposit in Shellwood Right Side Big room (Shellwood_01). Hit it until it stops dropping shell shards.",
+          "description": "Shell shard deposit in Shellwood Right Side Big Room (Shellwood_01). Hit it until it stops dropping shell shards.",
           "flag": "Shell Shard Fossil Tiny Front",
           "icon": "completion/Shards_large.png",
           "id": "shell-fossil-shellwood-01-shell-shard-fossil-tiny-front",
@@ -16472,7 +16472,7 @@
         },
         {
           "act": 1,
-          "description": "Loose shell shard lying in Deep Docks Chains Center (Dock_02b). Walk over it to pick it up.",
+          "description": "Loose shell shard lying in Deep Docks Chains Centre (Dock_02b). Walk over it to pick it up.",
           "flag": "Shell Shard 02 Persistent",
           "icon": "completion/Shards_large.png",
           "id": "shell-shard-dock-02b-shell-shard-02-persistent",
@@ -16488,7 +16488,7 @@
         },
         {
           "act": 1,
-          "description": "Loose shell shard lying in Deep Docks Chains Center (Dock_02b). Walk over it to pick it up.",
+          "description": "Loose shell shard lying in Deep Docks Chains Centre (Dock_02b). Walk over it to pick it up.",
           "flag": "Shell Shard 03 Persistent",
           "icon": "completion/Shards_large.png",
           "id": "shell-shard-dock-02b-shell-shard-03-persistent",
@@ -16991,7 +16991,7 @@
         },
         {
           "act": 1,
-          "description": "Lever in Deep Docks Chains Center (Dock_02b). Hit it to open a gate, lift or shortcut.",
+          "description": "Lever in Deep Docks Chains Centre (Dock_02b). Hit it to open a gate, lift or shortcut.",
           "flag": "Song_lever_side",
           "icon": "completion/Lever.png",
           "id": "lever-dock-02b-song-lever-side",
@@ -19179,7 +19179,7 @@
         },
         {
           "act": 2,
-          "description": "Coral crust blocking the way in Sands of Karak Right Side Tall room (Coral_26). Hit it until it crumbles.",
+          "description": "Coral crust blocking the way in Sands of Karak Right Side Tall Room (Coral_26). Hit it until it crumbles.",
           "flag": "Coral Crust Wall Tall",
           "icon": "completion/Coral_Wall.png",
           "id": "coral-wall-coral-26-coral-crust-wall-tall",
@@ -20351,7 +20351,7 @@
       "items": [
         {
           "act": 1,
-          "description": "Chest in Moss Grotto Center (Tut_01). Open it to get what is inside.",
+          "description": "Chest in Moss Grotto Centre (Tut_01). Open it to get what is inside.",
           "flag": "Bone Chest",
           "icon": "completion/Chest.png",
           "id": "chest-tut-01-bone-chest",

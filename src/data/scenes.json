@@ -169,7 +169,7 @@
           "description": "Chapel_Wanderer .",
           "icon": "scenes/bonetown/Bonegrave.png",
           "id": "scene-chapel-wanderer",
-          "label": "chapel wanderer #4",
+          "label": "Chapel of the Wanderer #4",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.webp",
@@ -1521,7 +1521,7 @@
           "description": "Sprintmaster_Cave .",
           "icon": "scenes/farfields/Sprintmaster_Cave.png",
           "id": "scene-farfields-sprintmaster",
-          "label": "SprintMaster Cave #27",
+          "label": "Sprintmaster Cave #27",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.webp",

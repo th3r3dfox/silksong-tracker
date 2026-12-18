@@ -1621,7 +1621,7 @@
           "flag": "Cogwork Flier",
           "icon": "icons/Cogfly.png",
           "id": "red-cogfly",
-          "label": "CogFly",
+          "label": "Cogfly",
           "link": "https://hollowknight.wiki/w/Cogfly",
           "mapCategory": "red-tools",
           "mapViewer": {
