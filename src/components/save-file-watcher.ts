@@ -3,7 +3,7 @@
 // to update the progress automatically whenever the game writes the save.
 
 import { getHTMLElementOfType } from "../elements.ts";
-import { handleSaveFile } from "../save-data.ts";
+import { clearAllData, handleSaveFile } from "../save-data.ts";
 import { runInBackground, showToast } from "../utils.ts";
 
 /** How often the save file is checked for changes. */
@@ -216,7 +216,7 @@ async function reloadSaveFile() {
 }
 
 /** Stops watching the save file and forgets it, such as when another file is loaded. */
-export function forgetSaveFile(): void {
+function forgetSaveFile() {
   stopPolling();
   setWatchedHandle(undefined);
   runInBackground(
@@ -301,8 +301,19 @@ export async function loadDroppedFile(
     return;
   }
 
+  await loadUnwatchedFile(file);
+}
+
+/** Loads a file that the browser cannot keep a handle to, and stops watching the previous one. */
+export async function loadUnwatchedFile(file: File | undefined): Promise<void> {
   forgetSaveFile();
   await handleSaveFile(file);
+}
+
+/** Forgets the save file and clears its progress. */
+export function clearSaveFile(): void {
+  forgetSaveFile();
+  clearAllData();
 }
 
 export function initSaveFileWatcher(): void {

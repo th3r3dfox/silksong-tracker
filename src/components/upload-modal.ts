@@ -5,12 +5,11 @@ import {
   getHTMLInputElement,
   uploadOverlay,
 } from "../elements.ts";
-import { handleSaveFile } from "../save-data.ts";
 import { copyToClipboard, runInBackground, showToast } from "../utils.ts";
 import {
-  forgetSaveFile,
   getDroppedFileHandle,
   loadDroppedFile,
+  loadUnwatchedFile,
   pickSaveFile,
 } from "./save-file-watcher.ts";
 
@@ -87,9 +86,8 @@ export function initUploadModal(): void {
     // Otherwise, choosing the same file again (e.g. after playing more) would not fire "change".
     fileInput.value = "";
 
-    forgetSaveFile();
     runInBackground(
-      handleSaveFile(file),
+      loadUnwatchedFile(file),
       "[save] Failed to load the save file",
     );
   });
