@@ -3,15 +3,16 @@
 // to update the progress automatically whenever the game writes the save.
 
 import { getHTMLElementOfType } from "../elements.ts";
+import {
+  deleteStoredSaveFileHandle,
+  getStoredSaveFileHandle,
+  storeSaveFileHandle,
+} from "../file-handle-store.ts";
 import { clearAllData, handleSaveFile } from "../save-data.ts";
 import { runInBackground, showToast } from "../utils.ts";
 
 /** How often the save file is checked for changes. */
 const POLL_INTERVAL_MS = 2000;
-
-const DATABASE_NAME = "silksong-tracker";
-const STORE_NAME = "fileHandles";
-const SAVE_FILE_KEY = "saveFile";
 
 const reloadSaveButton = getHTMLElementOfType("reload-save", HTMLButtonElement);
 
@@ -50,51 +51,6 @@ function getShowOpenFilePicker(): ShowOpenFilePicker | undefined {
   return typeof showOpenFilePicker === "function"
     ? (showOpenFilePicker.bind(globalThis) as ShowOpenFilePicker)
     : undefined;
-}
-
-async function openDatabase(): Promise<IDBDatabase> {
-  return await new Promise((resolve, reject) => {
-    const request = indexedDB.open(DATABASE_NAME, 1);
-    request.addEventListener("upgradeneeded", () => {
-      request.result.createObjectStore(STORE_NAME);
-    });
-    request.addEventListener("success", () => {
-      resolve(request.result);
-    });
-    request.addEventListener("error", () => {
-      reject(request.error ?? new Error("Failed to open the database."));
-    });
-  });
-}
-
-async function runStoreRequest<T>(
-  mode: IDBTransactionMode,
-  createRequest: (store: IDBObjectStore) => IDBRequest<T>,
-): Promise<T> {
-  const database = await openDatabase();
-  try {
-    return await new Promise((resolve, reject) => {
-      const store = database
-        .transaction(STORE_NAME, mode)
-        .objectStore(STORE_NAME);
-      const request = createRequest(store);
-      request.addEventListener("success", () => {
-        resolve(request.result);
-      });
-      request.addEventListener("error", () => {
-        reject(request.error ?? new Error("The database request failed."));
-      });
-    });
-  } finally {
-    database.close();
-  }
-}
-
-async function getStoredHandle(): Promise<FileSystemFileHandle | undefined> {
-  const stored = await runStoreRequest<unknown>("readonly", (store) =>
-    store.get(SAVE_FILE_KEY),
-  );
-  return stored instanceof FileSystemFileHandle ? stored : undefined;
 }
 
 async function hasReadPermission(
@@ -196,7 +152,7 @@ async function loadFromHandle(handle: FileSystemFileHandle) {
   ({ lastModified } = file);
   startPolling();
   runInBackground(
-    runStoreRequest("readwrite", (store) => store.put(handle, SAVE_FILE_KEY)),
+    storeSaveFileHandle(handle),
     "[save] Failed to store the save file handle",
   );
 }
@@ -220,7 +176,7 @@ function forgetSaveFile() {
   stopPolling();
   setWatchedHandle(undefined);
   runInBackground(
-    runStoreRequest("readwrite", (store) => store.delete(SAVE_FILE_KEY)),
+    deleteStoredSaveFileHandle(),
     "[save] Failed to forget the save file handle",
   );
 }
@@ -345,7 +301,7 @@ export function initSaveFileWatcher(): void {
 async function restoreStoredHandle() {
   let handle: FileSystemFileHandle | undefined;
   try {
-    handle = await getStoredHandle();
+    handle = await getStoredSaveFileHandle();
   } catch (error) {
     console.error("[save] Failed to get the stored save file:", error);
     return;

@@ -5,13 +5,13 @@ import { ReadonlySet } from "complete-common";
 import fs from "node:fs";
 import path from "node:path";
 import { getItemArea } from "../src/analysis/areas.ts";
-import { DATA_FILES } from "../src/analysis/items.ts";
-import { getAssetSrc } from "../src/asset-paths.ts";
 import {
   formatPercent,
   getCategoryCompletion,
   getCompletionPercents,
-} from "../src/completion.ts";
+} from "../src/analysis/completion.ts";
+import { DATA_FILES } from "../src/analysis/items.ts";
+import { getAssetSrc } from "../src/asset-paths.ts";
 import { BASE_PATH } from "../src/constants.ts";
 import { escapeHTML } from "../src/strings.ts";
 import { ACT_ROMAN_NUMERALS } from "../src/types/Act.ts";

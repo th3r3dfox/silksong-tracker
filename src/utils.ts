@@ -51,3 +51,16 @@ export function createElement<K extends keyof HTMLElementTagNameMap>(
 export function createIcon(name: string): HTMLElement {
   return createElement("i", `fa-solid ${name}`);
 }
+
+/** Creates an image that cannot be dragged, such as a map or the icon of a pin. */
+export function createImage(
+  src: string,
+  className: string,
+  alt = "",
+): HTMLImageElement {
+  const img = createElement("img", className);
+  img.src = src;
+  img.alt = alt;
+  img.draggable = false;
+  return img;
+}

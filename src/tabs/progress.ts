@@ -3,8 +3,11 @@ import {
   isObtainedIn,
   matchesMode,
 } from "../analysis/category.ts";
+import {
+  formatPercent,
+  getCategoryCompletion,
+} from "../analysis/completion.ts";
 import { CATEGORY_GROUPS, getItemKey } from "../analysis/items.ts";
-import { formatPercent, getCategoryCompletion } from "../completion.ts";
 import { getStoredActFilter } from "../components/acts-dropdown.ts";
 import { getAreaFilter } from "../components/area-filter.ts";
 import { createItemCard, initItemCardEvents } from "../components/item-card.ts";

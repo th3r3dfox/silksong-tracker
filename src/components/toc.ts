@@ -1,4 +1,4 @@
-import { tocList } from "../elements.ts";
+import { getHTMLElement } from "../elements.ts";
 import { createHeadingId } from "../strings.ts";
 import { createElement } from "../utils.ts";
 
@@ -17,6 +17,8 @@ interface TocSection {
 export interface TocGroup extends TocSection {
   readonly sections: readonly TocSection[];
 }
+
+const tocList = getHTMLElement("toc-list");
 
 /** How long the scroll spy waits after a click before following the scroll again. */
 const MANUAL_SCROLL_MS = 800;

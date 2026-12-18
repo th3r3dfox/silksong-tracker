@@ -2,7 +2,6 @@ import {
   dropzone,
   getHTMLElement,
   getHTMLElementOfType,
-  getHTMLElements,
   uploadOverlay,
 } from "../elements.ts";
 import { copyToClipboard, runInBackground, showToast } from "../utils.ts";
@@ -17,13 +16,14 @@ import {
 const fileInput = getHTMLElementOfType("fileInput", HTMLInputElement);
 const closeUploadModal = getHTMLElement("closeUploadModal");
 
-const WINDOWS_SAVE_PATH = String.raw`%USERPROFILE%\AppData\LocalLow\Team Cherry\Hollow Knight Silksong`;
-
+/** Keyed by the `data-platform` attribute of the buttons. */
 const SAVE_PATHS: ReadonlyMap<string, string> = new Map([
   ["linux", "~/.config/unity3d/Team Cherry/Hollow Knight Silksong"],
   ["mac", "~/Library/Application Support/unity.Team-Cherry.Silksong"],
-  ["steam", WINDOWS_SAVE_PATH],
-  ["windows", WINDOWS_SAVE_PATH],
+  [
+    "windows",
+    String.raw`%USERPROFILE%\AppData\LocalLow\Team Cherry\Hollow Knight Silksong`,
+  ],
 ]);
 
 const STEAM_CLOUD_URL =
@@ -92,19 +92,18 @@ export function initUploadModal(): void {
   }
   window.addEventListener("focus", refreshCursor);
 
-  const pills = getHTMLElements(document, ".pill");
+  const pills = document.querySelectorAll<HTMLElement>(".pill[data-platform]");
   for (const btn of pills) {
     btn.addEventListener("click", () => {
-      const key = btn.textContent.trim().toLowerCase();
-      const path = SAVE_PATHS.get(key);
+      const platform = btn.dataset["platform"] ?? "";
+      if (platform === "steam-cloud") {
+        window.open(STEAM_CLOUD_URL, "_blank", "noopener");
+        return;
+      }
 
+      const path = SAVE_PATHS.get(platform);
       if (path === undefined) {
-        if (key === "steam cloud") {
-          window.open(STEAM_CLOUD_URL, "_blank", "noopener");
-          return;
-        }
-
-        showToast(`No path available for: ${key}`);
+        showToast(`No path available for: ${platform}`);
         return;
       }
 

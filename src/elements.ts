@@ -40,7 +40,6 @@ export function getHTMLElements(
 }
 
 export const dropzone = getHTMLElement("dropzone");
-export const tocList = getHTMLElement("toc-list");
 export const uploadOverlay = getHTMLElement("uploadOverlay");
 export const worldMap = getHTMLElementOfType("worldMap", HTMLImageElement);
 export const mainElement = getHTMLElement("main");

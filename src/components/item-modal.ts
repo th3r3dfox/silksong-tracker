@@ -3,8 +3,8 @@ import { getAssetSrc, getItemMapSrc } from "../asset-paths.ts";
 import { getHTMLElement } from "../elements.ts";
 import { getActiveAnalysis } from "../manual-marks.ts";
 import type { Item } from "../types/Item.ts";
-import { createElement } from "../utils.ts";
-import { createImage, createMapPin } from "./map-pin.ts";
+import { createElement, createImage } from "../utils.ts";
+import { createMapPin } from "./map-pin.ts";
 import { initModalClose } from "./modal.ts";
 import { attachPanZoom } from "./pan-zoom.ts";
 

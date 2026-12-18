@@ -1,7 +1,10 @@
 import type { getCategoryView } from "../analysis/category.ts";
+import {
+  formatPercent,
+  getCompletionPercents,
+} from "../analysis/completion.ts";
 import { CATEGORY_GROUPS, isToolUpgrade } from "../analysis/items.ts";
 import { getAssetSrc } from "../asset-paths.ts";
-import { formatPercent, getCompletionPercents } from "../completion.ts";
 import { ACT_ROMAN_NUMERALS } from "../types/Act.ts";
 import type { Category } from "../types/Category.ts";
 import type { Item } from "../types/Item.ts";

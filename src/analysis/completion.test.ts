@@ -1,6 +1,6 @@
 import { describe, expect, test } from "vitest";
+import type { Item } from "../types/Item.ts";
 import { getCategoryCompletion } from "./completion.ts";
-import type { Item } from "./types/Item.ts";
 
 function flagItem(id: string, extra: Partial<Item> = {}): Item {
   return {

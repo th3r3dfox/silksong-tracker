@@ -1,10 +1,10 @@
 // Shared by the tracker and by the script that generates the guide pages, so it must not use the
 // DOM or the save data.
 
-import { sumByGroup } from "./analysis/groups.ts";
-import { isToolUpgrade } from "./analysis/items.ts";
-import type { Category } from "./types/Category.ts";
-import type { Item } from "./types/Item.ts";
+import type { Category } from "../types/Category.ts";
+import type { Item } from "../types/Item.ts";
+import { sumByGroup } from "./groups.ts";
+import { isToolUpgrade } from "./items.ts";
 
 type CompletionCategory = Pick<
   Category,

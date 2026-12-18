@@ -100,10 +100,6 @@ export async function handleSaveFile(
 
 export function clearAllData(): void {
   clearLoadedSave();
-
-  const cleanUrl = globalThis.location.origin + globalThis.location.pathname;
-  globalThis.history.pushState({}, "", cleanUrl);
-
   renderSaveHeader(undefined);
 
   refreshProgress();
