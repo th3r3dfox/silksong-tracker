@@ -37,7 +37,8 @@ const virtualBlocks = new WeakMap<Element, VirtualBlock>();
 /** Unmounted blocks that were never rendered, so their height is still a guess. */
 const estimatedBlocks = new Set<VirtualBlock>();
 
-function applyHeightEstimates() {
+/** Sets the guessed height of every block that was never rendered. */
+export function estimateVirtualBlockHeights(): void {
   const blocks = [...estimatedBlocks];
 
   // Read every width before writing any height to avoid repeated layouts.
@@ -70,7 +71,7 @@ function calibrateRowPitch(subgrid: HTMLElement) {
   const marginTop = Number.parseFloat(getComputedStyle(card).marginTop);
   rowPitchPx = card.offsetHeight + marginTop + GRID_GAP_PX;
   rowPitchCalibrated = true;
-  applyHeightEstimates();
+  estimateVirtualBlockHeights();
 }
 
 function mount(block: VirtualBlock) {
@@ -155,9 +156,4 @@ export function createVirtualBlock(
 export function observeVirtualBlock(block: VirtualBlock): void {
   estimatedBlocks.add(block);
   blockObserver?.observe(block.section);
-}
-
-/** Sets the guessed height of every block that was never rendered. */
-export function estimateVirtualBlockHeights(): void {
-  applyHeightEstimates();
 }
