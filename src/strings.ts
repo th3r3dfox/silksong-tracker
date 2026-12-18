@@ -42,6 +42,13 @@ export function formatSlug(slug: string): string {
     .join(" ");
 }
 
+/** Formats a play time such as 3725 seconds as "1h 02m". */
+export function formatPlayTime(seconds: number): string {
+  const hours = Math.floor(seconds / 3600);
+  const minutes = Math.floor((seconds % 3600) / 60);
+  return `${hours}h ${minutes.toString().padStart(2, "0")}m`;
+}
+
 /**
  * Matches a substring, or for patterns of 3 or more characters, the characters of the pattern in
  * order within a short span of the text. `pattern` must already be in lower case.

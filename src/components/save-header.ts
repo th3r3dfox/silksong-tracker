@@ -1,7 +1,7 @@
 import type { SaveAnalysis } from "../analysis/analyze-save.ts";
-import { formatPlayTime } from "../analysis/analyze-save.ts";
 import { getAssetSrc } from "../asset-paths.ts";
 import { createImage, getHTMLElement } from "../elements.ts";
+import { formatPlayTime } from "../strings.ts";
 
 const shardsValue = getHTMLElement("shards-value");
 const rosariesValue = getHTMLElement("rosaries-value");

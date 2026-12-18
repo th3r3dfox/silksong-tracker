@@ -2,9 +2,10 @@
 // game files. Usage: npm run analyze -- <save.dat | save.json> [--missing] [--json]
 
 import { parseArgs } from "node:util";
-import { analyzeSave, formatPlayTime } from "../src/analysis/analyze-save.ts";
+import { analyzeSave } from "../src/analysis/analyze-save.ts";
 import { getCategoryView } from "../src/analysis/category.ts";
 import { CATEGORY_GROUPS } from "../src/analysis/items.ts";
+import { formatPlayTime } from "../src/strings.ts";
 import { ACTS } from "../src/types/Act.ts";
 import { loadSave } from "./load-save.ts";
 

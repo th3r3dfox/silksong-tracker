@@ -297,6 +297,7 @@ class Solver {
   private readonly hasCrest: boolean;
   private readonly hasSpear: boolean;
   private readonly crestRequired: ReadonlySet<number>;
+  private readonly reachableLocations = new Map<string, boolean>();
 
   constructor(input: ReachabilityInput) {
     this.counts = LOGIC.leaves.map((name) => {
@@ -394,14 +395,14 @@ class Solver {
     return (
       countsMet
       && (alternative.r ?? []).every((name) =>
-        this.isLocationReachable(name, locationStack),
+        this.checkLocation(name, locationStack),
       )
     );
   }
 
-  isLocationReachable(
+  private checkLocation(
     name: string,
-    locationStack: readonly string[] = [],
+    locationStack: readonly string[],
   ): boolean {
     if (locationStack.includes(name)) {
       return false;
@@ -409,6 +410,16 @@ class Solver {
     const alternatives = LOGIC.locations[name] ?? [];
     const stack = [...locationStack, name];
     return alternatives.some((alternative) => this.isMet(alternative, stack));
+  }
+
+  /** Only called once the nodes are solved, so the result can be cached. */
+  isLocationReachable(name: string): boolean {
+    let reachable = this.reachableLocations.get(name);
+    if (reachable === undefined) {
+      reachable = this.checkLocation(name, []);
+      this.reachableLocations.set(name, reachable);
+    }
+    return reachable;
   }
 
   isRoomReachable(scene: string): boolean | undefined {

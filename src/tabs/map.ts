@@ -31,22 +31,18 @@ function renderMap() {
     return;
   }
 
-  const img = worldMap;
-  const stage = worldMapStage;
-  const wrapper = mapWrapper;
-
   let minScale = 1;
 
   /** Undefined while the map or the tab is not laid out. */
   const getWrapperSize = () =>
-    wrapper.clientWidth === 0 || img.naturalWidth === 0
+    mapWrapper.clientWidth === 0 || worldMap.naturalWidth === 0
       ? undefined
       : {
-          height: wrapper.clientHeight,
-          width: wrapper.clientWidth,
+          height: mapWrapper.clientHeight,
+          width: mapWrapper.clientWidth,
         };
 
-  const view = attachPanZoom(wrapper, stage, {
+  const view = attachPanZoom(mapWrapper, worldMapStage, {
     getMinScale: () => minScale,
     constrain: (current) => {
       const size = getWrapperSize();
@@ -57,11 +53,11 @@ function renderMap() {
       // Keep the map from being dragged out of view.
       const limitX = Math.max(
         0,
-        (img.naturalWidth * current.scale) / 2 - size.width / 2,
+        (worldMap.naturalWidth * current.scale) / 2 - size.width / 2,
       );
       const limitY = Math.max(
         0,
-        (img.naturalHeight * current.scale) / 2 - size.height / 2,
+        (worldMap.naturalHeight * current.scale) / 2 - size.height / 2,
       );
       current.x = Math.max(-limitX, Math.min(limitX, current.x));
       current.y = Math.max(-limitY, Math.min(limitY, current.y));
@@ -77,8 +73,10 @@ function renderMap() {
     }
 
     minScale =
-      Math.min(size.width / img.naturalWidth, size.height / img.naturalHeight)
-      * FIT_RATIO;
+      Math.min(
+        size.width / worldMap.naturalWidth,
+        size.height / worldMap.naturalHeight,
+      ) * FIT_RATIO;
     view.scale = minScale;
     view.x = 0;
     view.y = 0;
@@ -87,11 +85,11 @@ function renderMap() {
 
   // Hiding the tab shrinks the wrapper to 0, so only refit when it comes back at a new size;
   // otherwise switching tabs would throw away the user's position.
-  let lastWidth = wrapper.clientWidth;
-  let lastHeight = wrapper.clientHeight;
+  let lastWidth = mapWrapper.clientWidth;
+  let lastHeight = mapWrapper.clientHeight;
   const observer = new ResizeObserver(() => {
-    const width = wrapper.clientWidth;
-    const height = wrapper.clientHeight;
+    const width = mapWrapper.clientWidth;
+    const height = mapWrapper.clientHeight;
     if (width === 0 || (width === lastWidth && height === lastHeight)) {
       return;
     }
@@ -99,12 +97,12 @@ function renderMap() {
     lastHeight = height;
     fitToScreen();
   });
-  observer.observe(wrapper);
+  observer.observe(mapWrapper);
 
-  if (img.complete) {
+  if (worldMap.complete) {
     fitToScreen();
   } else {
-    img.addEventListener("load", () => {
+    worldMap.addEventListener("load", () => {
       fitToScreen();
     });
   }

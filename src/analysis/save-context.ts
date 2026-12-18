@@ -22,6 +22,7 @@ export interface SaveContext {
   readonly sceneInts: SceneValues<number>;
   /** The number of hits left of each rosary rock. */
   readonly geoRocks: SceneValues<number>;
+  readonly scenesVisited: ReadonlySet<string>;
 }
 
 /** When a name is listed more than once, the first entry wins. */
@@ -65,6 +66,7 @@ export function createSaveContext(saveData: SilksongSave): SaveContext {
     sceneBools: indexSceneList(sceneData.persistentBools),
     sceneInts: indexSceneList(sceneData.persistentInts),
     geoRocks: indexSceneList(sceneData.geoRocks),
+    scenesVisited: new Set(playerData.scenesVisited),
   };
 }
 
@@ -117,5 +119,5 @@ export function hasVisited(
   save: SaveContext | undefined,
   scene: string,
 ): boolean {
-  return save?.saveData.playerData.scenesVisited.includes(scene) ?? false;
+  return save?.scenesVisited.has(scene) ?? false;
 }

@@ -48,8 +48,7 @@ export function initActsDropdown(): void {
   document.addEventListener("click", (event) => {
     const { target } = event;
     if (
-      target !== null
-      && target instanceof Node
+      target instanceof Node
       && !actsDropdownButton.contains(target)
       && !actsDropdownMenu.contains(target)
     ) {
