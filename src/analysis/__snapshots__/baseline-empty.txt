@@ -1025,6 +1025,73 @@ sceneBool:wall-bay-ship-08-one-way-wall-4:One-Way Wall: Undersea #7 unlocked=fal
 sceneBool:wall-bay-ship-08-plank-wall-cluster-ship-pipes-5:Plank Wall: Undersea #9 unlocked=false done=false accepted=false
 flag:wall-bay-05-lower-left:Breakable Wall: Pharloom Bay #5 unlocked=false done=false accepted=false
 flag:wall-bay-05-lower-right:Breakable Wall: Pharloom Bay #6 unlocked=false done=false accepted=false
+sceneBool:wall-abyss-03-shaman-collapse-wall:Breakable Wall: The Abyss #1 unlocked=false done=false accepted=false
+sceneBool:wall-abyss-09-abyss-collapse-wall:Breakable Wall: The Abyss #2 unlocked=false done=false accepted=false
+sceneBool:wall-abyss-09-explode-wall-4-alt:Blast Rock: The Abyss #3 unlocked=false done=false accepted=false
+sceneBool:wall-abyss-11-abyss-collapse-wall-bot:Breakable Wall: The Abyss #3 unlocked=false done=false accepted=false
+sceneBool:wall-abyss-13-abyss-collapse-wall:Breakable Wall: The Abyss #4 unlocked=false done=false accepted=false
+sceneBool:wall-aqueduct-04-drop-planks:Shortcut: Putrified Duct #1 unlocked=false done=false accepted=false
+sceneBool:wall-aqueduct-05-breakable-wall:Breakable Wall: Putrified Duct #6 unlocked=false done=false accepted=false
+sceneBool:wall-arborium-01-moss-vine-cluster:Vine Wall: Memorium #1 unlocked=false done=false accepted=false
+sceneBool:wall-arborium-04-moss-vine-cluster:Vine Wall: Memorium #2 unlocked=false done=false accepted=false
+sceneBool:wall-arborium-04-moss-vine-cluster-1:Vine Wall: Memorium #3 unlocked=false done=false accepted=false
+sceneBool:wall-arborium-04-moss-vine-cluster-2:Vine Wall: Memorium #4 unlocked=false done=false accepted=false
+sceneBool:wall-arborium-09-moss-vine-cluster:Vine Wall: Memorium #5 unlocked=false done=false accepted=false
+sceneBool:wall-arborium-09-moss-vine-cluster-1:Vine Wall: Memorium #6 unlocked=false done=false accepted=false
+sceneBool:wall-belltown-04-bell-wall-tall:Breakable Wall: Bellhart #1 unlocked=false done=false accepted=false
+sceneBool:wall-belltown-04-bell-wall-tall-1:Breakable Wall: Bellhart #2 unlocked=false done=false accepted=false
+sceneBool:wall-belltown-04-bell-wall-tall-2:Breakable Wall: Bellhart #3 unlocked=false done=false accepted=false
+sceneBool:wall-belltown-04-bell-wall-tall-3:Breakable Wall: Bellhart #4 unlocked=false done=false accepted=false
+sceneBool:wall-belltown-04-bell-wall-tall-4:Breakable Wall: Bellhart #5 unlocked=false done=false accepted=false
+sceneBool:wall-bellway-04-plank-wall-cluster:Plank Wall: Greymoor #1 unlocked=false done=false accepted=false
+sceneBool:wall-bone-east-07-explode-wall-7-boneeast07-openedmidroof:Blast Rock: Far Fields #20 unlocked=false done=false accepted=false
+sceneBool:wall-bonegrave-moss-vine-cluster:Vine Wall: Bone Bottom #1 unlocked=false done=false accepted=false
+sceneBool:wall-clover-02c-moss-vine-cluster:Vine Wall: Verdania #1 unlocked=false done=false accepted=false
+sceneBool:wall-cog-10-destroyed-plank-wall-cluster-metal:Plank Wall: Cogwork Core #1 unlocked=false done=false accepted=false
+sceneBool:wall-cog-10-destroyed-plank-wall-cluster-metal-1:Plank Wall: Cogwork Core #2 unlocked=false done=false accepted=false
+sceneBool:wall-cog-10-destroyed-plank-wall-cluster-metal-2:Plank Wall: Cogwork Core #3 unlocked=false done=false accepted=false
+sceneBool:wall-cradle-02-breakable-blocker-struts:Breakable Wall: The Cradle #3 unlocked=false done=false accepted=false
+sceneBool:wall-cradle-destroyed-challenge-bench-plank-wall-cluster:Plank Wall: The Cradle #1 unlocked=false done=false accepted=false
+sceneBool:wall-dock-03c-breakable-wall-silhouette:Breakable Wall: Deep Docks #5 unlocked=false done=false accepted=false
+sceneBool:wall-dock-03d-breakable-wall-silhouette:Breakable Wall: Deep Docks #6 unlocked=false done=false accepted=false
+sceneBool:wall-dust-11-breakable-wall:Breakable Wall: Sinner's Road #4 unlocked=false done=false accepted=false
+sceneBool:wall-dust-12-break-wall-dustpen-cage:Breakable Wall: Sinner's Road #5 unlocked=false done=false accepted=false
+sceneBool:wall-greymoor-16-greystore-floor-shortcut-1:Shortcut: Greymoor #1 unlocked=false done=false accepted=false
+sceneBool:wall-greymoor-16-plank-wall-cluster:Plank Wall: Greymoor #2 unlocked=false done=false accepted=false
+sceneBool:wall-greymoor-17-plank-wall-cluster:Plank Wall: Greymoor #3 unlocked=false done=false accepted=false
+sceneBool:wall-greymoor-20c-greystore-floor-shortcut:Shortcut: Greymoor #2 unlocked=false done=false accepted=false
+sceneBool:wall-library-11b-plank-wall-cluster-metal-1:Plank Wall: Underworks #1 unlocked=false done=false accepted=false
+sceneBool:wall-library-12-breakable-blocker-struts:Breakable Wall: Underworks #8 unlocked=false done=false accepted=false
+sceneBool:wall-peak-06-charm-break-wall:Breakable Wall: Mount Fay #2 unlocked=false done=false accepted=false
+sceneBool:wall-shadow-01-drop-planks:Shortcut: Bilewater #1 unlocked=false done=false accepted=false
+sceneBool:wall-shadow-11-plank-wall-cluster-swamp:Plank Wall: Bilewater #1 unlocked=false done=false accepted=false
+sceneBool:wall-shadow-11-plank-wall-cluster-swamp-1:Plank Wall: Bilewater #2 unlocked=false done=false accepted=false
+sceneBool:wall-shadow-11-plank-wall-cluster-swamp-2:Plank Wall: Bilewater #3 unlocked=false done=false accepted=false
+sceneBool:wall-shadow-20-witch-cluster-vine:Vine Wall: Bilewater #1 unlocked=false done=false accepted=false
+sceneBool:wall-shadow-20-witch-cluster-vine-1:Vine Wall: Bilewater #2 unlocked=false done=false accepted=false
+sceneBool:wall-shadow-20-witch-cluster-vine-2:Vine Wall: Bilewater #3 unlocked=false done=false accepted=false
+sceneBool:wall-shadow-20-drop-planks-horizontal:Shortcut: Bilewater #2 unlocked=false done=false accepted=false
+sceneBool:wall-shadow-20-plank-wall-cluster:Plank Wall: Bilewater #4 unlocked=false done=false accepted=false
+sceneBool:wall-shellwood-13-bell-wall-tall:Breakable Wall: Shellwood #1 unlocked=false done=false accepted=false
+sceneBool:wall-shellwood-13-bell-wall-tall-1:Breakable Wall: Shellwood #2 unlocked=false done=false accepted=false
+sceneBool:wall-shellwood-13-bell-wall-tall-2:Breakable Wall: Shellwood #3 unlocked=false done=false accepted=false
+sceneBool:wall-shellwood-25-witch-cluster-vine:Vine Wall: Shellwood #1 unlocked=false done=false accepted=false
+sceneBool:wall-shellwood-25-witch-cluster-vine-1:Vine Wall: Shellwood #2 unlocked=false done=false accepted=false
+sceneBool:wall-shellwood-25-witch-cluster-vine-2:Vine Wall: Shellwood #3 unlocked=false done=false accepted=false
+sceneBool:wall-song-25-moss-vine-cluster:Vine Wall: Choral Chambers #1 unlocked=false done=false accepted=false
+sceneBool:wall-tut-01-moss-vine-cluster:Vine Wall: Moss Grotto #1 unlocked=false done=false accepted=false
+sceneBool:wall-tut-01-moss-vine-cluster-1:Vine Wall: Moss Grotto #2 unlocked=false done=false accepted=false
+sceneBool:wall-tut-01-moss-vine-cluster-3:Vine Wall: Moss Grotto #3 unlocked=false done=false accepted=false
+sceneBool:wall-tut-03-moss-vine-cluster:Vine Wall: Moss Grotto #4 unlocked=false done=false accepted=false
+sceneBool:wall-tut-03-moss-vine-cluster-1:Vine Wall: Moss Grotto #5 unlocked=false done=false accepted=false
+sceneBool:wall-tut-05-snail-collapse-wall:Breakable Wall: Moss Grotto #1 unlocked=false done=false accepted=false
+sceneBool:wall-tut-05-snail-collapse-wall-1:Breakable Wall: Moss Grotto #2 unlocked=false done=false accepted=false
+sceneBool:wall-tut-05-snail-collapse-wall-2:Breakable Wall: Moss Grotto #3 unlocked=false done=false accepted=false
+sceneBool:wall-under-05-cog-05-shortcut:Shortcut: Underworks #1 unlocked=false done=false accepted=false
+sceneBool:wall-weave-03-moss-vine-cluster-1:Vine Wall: Weavenest Atla #1 unlocked=false done=false accepted=false
+sceneBool:wall-weave-03-moss-vine-cluster-2:Vine Wall: Weavenest Atla #2 unlocked=false done=false accepted=false
+sceneBool:wall-wisp-02-plank-wall-cluster-swamp:Plank Wall: Wisp Thicket #1 unlocked=false done=false accepted=false
+sceneBool:wall-wisp-03-plank-wall-cluster:Plank Wall: Greymoor #4 unlocked=false done=false accepted=false
 sceneInt:rosary-cache-bonetown-rosary-shrine-small:Rosary Shrine: Bone Bottom #1 unlocked=false done=false accepted=false
 sceneInt:rosary-cache-bone-01b-rosary-shrine-small:Rosary Shrine: Bone Bottom #2 unlocked=false done=false accepted=false
 sceneInt:rosary-cache-bone-10-rosary-shrine-small:Rosary Shrine: The Marrow #1 unlocked=false done=false accepted=false

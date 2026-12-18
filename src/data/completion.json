@@ -12076,6 +12076,1251 @@
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "breakable-walls",
           "type": "flag"
+        },
+        {
+          "act": 3,
+          "description": "Breakable wall. Hit it until it breaks. Room: The Abyss (Abyss_03).",
+          "flag": "Shaman_Collapse_Wall",
+          "icon": "completion/Breakable_Wall.png",
+          "id": "wall-abyss-03-shaman-collapse-wall",
+          "label": "Breakable Wall: The Abyss #1",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.5764,
+            "y": 0.8631,
+            "zoom": 2.0
+          },
+          "scene": "Abyss_03",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 3,
+          "description": "Breakable wall. Hit it until it breaks. Room: Abyss Escape (Abyss_09).",
+          "flag": "Abyss_Collapse_Wall",
+          "icon": "completion/Breakable_Wall.png",
+          "id": "wall-abyss-09-abyss-collapse-wall",
+          "label": "Breakable Wall: The Abyss #2",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.5001,
+            "y": 0.6397,
+            "zoom": 2.0
+          },
+          "scene": "Abyss_09",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 3,
+          "description": "Blast rock wall. Hit it and step back: it explodes after a moment. Some can only be broken from one side. Room: Abyss Escape (Abyss_09).",
+          "flag": "explode_wall 4",
+          "icon": "completion/Breakable_Wall.png",
+          "id": "wall-abyss-09-explode-wall-4-alt",
+          "label": "Blast Rock: The Abyss #3",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.504,
+            "y": 0.7358,
+            "zoom": 2.0
+          },
+          "scene": "Abyss_09",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 3,
+          "description": "Breakable wall. Hit it until it breaks. Room: The Abyss (Abyss_11).",
+          "flag": "Abyss_Collapse_Wall_bot",
+          "icon": "completion/Breakable_Wall.png",
+          "id": "wall-abyss-11-abyss-collapse-wall-bot",
+          "label": "Breakable Wall: The Abyss #3",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.4948,
+            "y": 0.8767,
+            "zoom": 2.0
+          },
+          "scene": "Abyss_11",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 3,
+          "description": "Breakable wall. Hit it until it breaks. Room: The Abyss (Abyss_13).",
+          "flag": "Abyss_Collapse_Wall",
+          "icon": "completion/Breakable_Wall.png",
+          "id": "wall-abyss-13-abyss-collapse-wall",
+          "label": "Breakable Wall: The Abyss #4",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.4991,
+            "y": 0.8584,
+            "zoom": 2.0
+          },
+          "scene": "Abyss_13",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 2,
+          "description": "Shortcut that stays open once it has been opened. Room: Putrified Ducts Connection To Bilewater (Aqueduct_04).",
+          "flag": "drop_planks",
+          "icon": "completion/Breakable_Wall.png",
+          "id": "wall-aqueduct-04-drop-planks",
+          "label": "Shortcut: Putrified Duct #1",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.7359,
+            "y": 0.2847,
+            "zoom": 2.0
+          },
+          "scene": "Aqueduct_04",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 2,
+          "description": "Breakable wall. Hit it until it breaks. Room: Putrified Duct (Aqueduct_05).",
+          "flag": "Breakable Wall",
+          "icon": "completion/Breakable_Wall.png",
+          "id": "wall-aqueduct-05-breakable-wall",
+          "label": "Breakable Wall: Putrified Duct #6",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.9206,
+            "y": 0.2665,
+            "zoom": 2.0
+          },
+          "scene": "Aqueduct_05",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 2,
+          "description": "Wall of vines. Hit it until it breaks to clear the passage. Room: Memorium (Arborium_01).",
+          "flag": "Moss Vine Cluster",
+          "icon": "completion/Breakable_Wall.png",
+          "id": "wall-arborium-01-moss-vine-cluster",
+          "label": "Vine Wall: Memorium #1",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.5477,
+            "y": 0.2195,
+            "zoom": 2.0
+          },
+          "scene": "Arborium_01",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 2,
+          "description": "Wall of vines. Hit it until it breaks to clear the passage. Room: Memorium (Arborium_04).",
+          "flag": "Moss Vine Cluster",
+          "icon": "completion/Breakable_Wall.png",
+          "id": "wall-arborium-04-moss-vine-cluster",
+          "label": "Vine Wall: Memorium #2",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.559,
+            "y": 0.2364,
+            "zoom": 2.0
+          },
+          "scene": "Arborium_04",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 2,
+          "description": "Wall of vines. Hit it until it breaks to clear the passage. Room: Memorium (Arborium_04).",
+          "flag": "Moss Vine Cluster (1)",
+          "icon": "completion/Breakable_Wall.png",
+          "id": "wall-arborium-04-moss-vine-cluster-1",
+          "label": "Vine Wall: Memorium #3",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.5719,
+            "y": 0.2363,
+            "zoom": 2.0
+          },
+          "scene": "Arborium_04",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 2,
+          "description": "Wall of vines. Hit it until it breaks to clear the passage. Room: Memorium (Arborium_04).",
+          "flag": "Moss Vine Cluster (2)",
+          "icon": "completion/Breakable_Wall.png",
+          "id": "wall-arborium-04-moss-vine-cluster-2",
+          "label": "Vine Wall: Memorium #4",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.567,
+            "y": 0.2355,
+            "zoom": 2.0
+          },
+          "scene": "Arborium_04",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 2,
+          "description": "Wall of vines. Hit it until it breaks to clear the passage. Room: Memorium (Arborium_09).",
+          "flag": "Moss Vine Cluster",
+          "icon": "completion/Breakable_Wall.png",
+          "id": "wall-arborium-09-moss-vine-cluster",
+          "label": "Vine Wall: Memorium #5",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.5434,
+            "y": 0.2344,
+            "zoom": 2.0
+          },
+          "scene": "Arborium_09",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 2,
+          "description": "Wall of vines. Hit it until it breaks to clear the passage. Room: Memorium (Arborium_09).",
+          "flag": "Moss Vine Cluster (1)",
+          "icon": "completion/Breakable_Wall.png",
+          "id": "wall-arborium-09-moss-vine-cluster-1",
+          "label": "Vine Wall: Memorium #6",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.5315,
+            "y": 0.2294,
+            "zoom": 2.0
+          },
+          "scene": "Arborium_09",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Breakable wall. Hit it until it breaks. Room: Bellhart (Belltown_04).",
+          "flag": "Bell Wall Tall",
+          "icon": "completion/Breakable_Wall.png",
+          "id": "wall-belltown-04-bell-wall-tall",
+          "label": "Breakable Wall: Bellhart #1",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.4172,
+            "y": 0.5653,
+            "zoom": 2.0
+          },
+          "scene": "Belltown_04",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Breakable wall. Hit it until it breaks. Room: Bellhart (Belltown_04).",
+          "flag": "Bell Wall Tall (1)",
+          "icon": "completion/Breakable_Wall.png",
+          "id": "wall-belltown-04-bell-wall-tall-1",
+          "label": "Breakable Wall: Bellhart #2",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.436,
+            "y": 0.5473,
+            "zoom": 2.0
+          },
+          "scene": "Belltown_04",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Breakable wall. Hit it until it breaks. Room: Bellhart (Belltown_04).",
+          "flag": "Bell Wall Tall (2)",
+          "icon": "completion/Breakable_Wall.png",
+          "id": "wall-belltown-04-bell-wall-tall-2",
+          "label": "Breakable Wall: Bellhart #3",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.4281,
+            "y": 0.5626,
+            "zoom": 2.0
+          },
+          "scene": "Belltown_04",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Breakable wall. Hit it until it breaks. Room: Bellhart (Belltown_04).",
+          "flag": "Bell Wall Tall (3)",
+          "icon": "completion/Breakable_Wall.png",
+          "id": "wall-belltown-04-bell-wall-tall-3",
+          "label": "Breakable Wall: Bellhart #4",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.4268,
+            "y": 0.5376,
+            "zoom": 2.0
+          },
+          "scene": "Belltown_04",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Breakable wall. Hit it until it breaks. Room: Bellhart (Belltown_04).",
+          "flag": "Bell Wall Tall (4)",
+          "icon": "completion/Breakable_Wall.png",
+          "id": "wall-belltown-04-bell-wall-tall-4",
+          "label": "Breakable Wall: Bellhart #5",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.4326,
+            "y": 0.5407,
+            "zoom": 2.0
+          },
+          "scene": "Belltown_04",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Wall of wooden planks. Hit it until it breaks. Room: Greymoor (Bellway_04).",
+          "flag": "plank_wall_cluster",
+          "icon": "completion/Breakable_Wall.png",
+          "id": "wall-bellway-04-plank-wall-cluster",
+          "label": "Plank Wall: Greymoor #1",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.5691,
+            "y": 0.5881,
+            "zoom": 2.0
+          },
+          "scene": "Bellway_04",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Blast rock wall. Hit it and step back: it explodes after a moment. Some can only be broken from one side. Room: Far Fields Wind Shaft (Bone_East_07).",
+          "flag": "explode_wall (7) - boneEast07_openedMidRoof",
+          "icon": "completion/Breakable_Wall.png",
+          "id": "wall-bone-east-07-explode-wall-7-boneeast07-openedmidroof",
+          "label": "Blast Rock: Far Fields #20",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.6793,
+            "y": 0.7027,
+            "zoom": 2.0
+          },
+          "scene": "Bone_East_07",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Wall of vines. Hit it until it breaks to clear the passage. Room: Bonegrave (Bonegrave).",
+          "flag": "Moss Vine Cluster",
+          "icon": "completion/Breakable_Wall.png",
+          "id": "wall-bonegrave-moss-vine-cluster",
+          "label": "Vine Wall: Bone Bottom #1",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.1531,
+            "y": 0.7204,
+            "zoom": 2.0
+          },
+          "scene": "Bonegrave",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 3,
+          "description": "Wall of vines. Hit it until it breaks to clear the passage. Room: Verdania (Clover_02c).",
+          "flag": "Moss Vine Cluster",
+          "icon": "completion/Breakable_Wall.png",
+          "id": "wall-clover-02c-moss-vine-cluster",
+          "label": "Vine Wall: Verdania #1",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.8539,
+            "y": 0.5592,
+            "zoom": 2.0
+          },
+          "scene": "Clover_02c",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 3,
+          "description": "Wall of wooden planks. Hit it until it breaks. Room: Cogwork Core (Cog_10_Destroyed).",
+          "flag": "plank_wall_cluster_metal",
+          "icon": "completion/Breakable_Wall.png",
+          "id": "wall-cog-10-destroyed-plank-wall-cluster-metal",
+          "label": "Plank Wall: Cogwork Core #1",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.5235,
+            "y": 0.186,
+            "zoom": 2.0
+          },
+          "scene": "Cog_10_Destroyed",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 3,
+          "description": "Wall of wooden planks. Hit it until it breaks. Room: Cogwork Core (Cog_10_Destroyed).",
+          "flag": "plank_wall_cluster_metal (1)",
+          "icon": "completion/Breakable_Wall.png",
+          "id": "wall-cog-10-destroyed-plank-wall-cluster-metal-1",
+          "label": "Plank Wall: Cogwork Core #2",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.5219,
+            "y": 0.2253,
+            "zoom": 2.0
+          },
+          "scene": "Cog_10_Destroyed",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 3,
+          "description": "Wall of wooden planks. Hit it until it breaks. Room: Cogwork Core (Cog_10_Destroyed).",
+          "flag": "plank_wall_cluster_metal (2)",
+          "icon": "completion/Breakable_Wall.png",
+          "id": "wall-cog-10-destroyed-plank-wall-cluster-metal-2",
+          "label": "Plank Wall: Cogwork Core #3",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.5195,
+            "y": 0.2293,
+            "zoom": 2.0
+          },
+          "scene": "Cog_10_Destroyed",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 3,
+          "description": "Breakable wall. Hit it until it breaks. Room: The Cradle (Cradle_02).",
+          "flag": "breakable blocker struts",
+          "icon": "completion/Breakable_Wall.png",
+          "id": "wall-cradle-02-breakable-blocker-struts",
+          "label": "Breakable Wall: The Cradle #3",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.4844,
+            "y": 0.1139,
+            "zoom": 2.0
+          },
+          "scene": "Cradle_02",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 3,
+          "description": "Wall of wooden planks. Hit it until it breaks. Room: The Cradle (Cradle_Destroyed_Challenge_Bench).",
+          "flag": "plank_wall_cluster",
+          "icon": "completion/Breakable_Wall.png",
+          "id": "wall-cradle-destroyed-challenge-bench-plank-wall-cluster",
+          "label": "Plank Wall: The Cradle #1",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "breakable-walls",
+          "scene": "Cradle_Destroyed_Challenge_Bench",
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Breakable wall. Hit it until it breaks. Room: Deep Docks Chains Lower East (Dock_03c).",
+          "flag": "Breakable Wall_Silhouette",
+          "icon": "completion/Breakable_Wall.png",
+          "id": "wall-dock-03c-breakable-wall-silhouette",
+          "label": "Breakable Wall: Deep Docks #5",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.6658,
+            "y": 0.7425,
+            "zoom": 2.0
+          },
+          "scene": "Dock_03c",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Breakable wall. Hit it until it breaks. Room: Deep Docks (Dock_03d).",
+          "flag": "Breakable Wall_Silhouette",
+          "icon": "completion/Breakable_Wall.png",
+          "id": "wall-dock-03d-breakable-wall-silhouette",
+          "label": "Breakable Wall: Deep Docks #6",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.6636,
+            "y": 0.7381,
+            "zoom": 2.0
+          },
+          "scene": "Dock_03d",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Breakable wall. Hit it until it breaks. Room: Sinner's Road Styx Room (Dust_11).",
+          "flag": "Breakable Wall",
+          "icon": "completion/Breakable_Wall.png",
+          "id": "wall-dust-11-breakable-wall",
+          "label": "Breakable Wall: Sinner's Road #4",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.7551,
+            "y": 0.514,
+            "zoom": 2.0
+          },
+          "scene": "Dust_11",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Breakable wall. Hit it until it breaks. Room: Sinner's Road (Dust_12).",
+          "flag": "Break Wall Dustpen Cage",
+          "icon": "completion/Breakable_Wall.png",
+          "id": "wall-dust-12-break-wall-dustpen-cage",
+          "label": "Breakable Wall: Sinner's Road #5",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.7285,
+            "y": 0.4918,
+            "zoom": 2.0
+          },
+          "scene": "Dust_12",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Shortcut that stays open once it has been opened. Room: Greymoor Rat Tunnel (Greymoor_16).",
+          "flag": "greystore_floor_shortcut (1)",
+          "icon": "completion/Breakable_Wall.png",
+          "id": "wall-greymoor-16-greystore-floor-shortcut-1",
+          "label": "Shortcut: Greymoor #1",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.5433,
+            "y": 0.5991,
+            "zoom": 2.0
+          },
+          "scene": "Greymoor_16",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Wall of wooden planks. Hit it until it breaks. Room: Greymoor Rat Tunnel (Greymoor_16).",
+          "flag": "plank_wall_cluster",
+          "icon": "completion/Breakable_Wall.png",
+          "id": "wall-greymoor-16-plank-wall-cluster",
+          "label": "Plank Wall: Greymoor #2",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.559,
+            "y": 0.5978,
+            "zoom": 2.0
+          },
+          "scene": "Greymoor_16",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Wall of wooden planks. Hit it until it breaks. Room: Greymoor (Greymoor_17).",
+          "flag": "plank_wall_cluster",
+          "icon": "completion/Breakable_Wall.png",
+          "id": "wall-greymoor-17-plank-wall-cluster",
+          "label": "Plank Wall: Greymoor #3",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.7393,
+            "y": 0.534,
+            "zoom": 2.0
+          },
+          "scene": "Greymoor_17",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Shortcut that stays open once it has been opened. Room: Greymoor (Greymoor_20c).",
+          "flag": "greystore_floor_shortcut",
+          "icon": "completion/Breakable_Wall.png",
+          "id": "wall-greymoor-20c-greystore-floor-shortcut",
+          "label": "Shortcut: Greymoor #2",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.4801,
+            "y": 0.566,
+            "zoom": 2.0
+          },
+          "scene": "Greymoor_20c",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 2,
+          "description": "Wall of wooden planks. Hit it until it breaks. Room: Underworks (Library_11b).",
+          "flag": "plank_wall_cluster_metal (1)",
+          "icon": "completion/Breakable_Wall.png",
+          "id": "wall-library-11b-plank-wall-cluster-metal-1",
+          "label": "Plank Wall: Underworks #1",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.5649,
+            "y": 0.4576,
+            "zoom": 2.0
+          },
+          "scene": "Library_11b",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 2,
+          "description": "Breakable wall. Hit it until it breaks. Room: Underworks Exhaust Organ Transit (Library_12).",
+          "flag": "breakable blocker struts",
+          "icon": "completion/Breakable_Wall.png",
+          "id": "wall-library-12-breakable-blocker-struts",
+          "label": "Breakable Wall: Underworks #8",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.643,
+            "y": 0.3825,
+            "zoom": 2.0
+          },
+          "scene": "Library_12",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 2,
+          "description": "Breakable wall. Hit it until it breaks. Room: Mount Fay (Peak_06).",
+          "flag": "charm_break_wall",
+          "icon": "completion/Breakable_Wall.png",
+          "id": "wall-peak-06-charm-break-wall",
+          "label": "Breakable Wall: Mount Fay #2",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.1928,
+            "y": 0.1877,
+            "zoom": 2.0
+          },
+          "scene": "Peak_06",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Shortcut that stays open once it has been opened. Room: Bilewater Upper Bloatroach Tower (Shadow_01).",
+          "flag": "drop_planks",
+          "icon": "completion/Breakable_Wall.png",
+          "id": "wall-shadow-01-drop-planks",
+          "label": "Shortcut: Bilewater #1",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.7321,
+            "y": 0.2955,
+            "zoom": 2.0
+          },
+          "scene": "Shadow_01",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Wall of wooden planks. Hit it until it breaks. Room: Bilewater (Shadow_11).",
+          "flag": "plank_wall_cluster_swamp",
+          "icon": "completion/Breakable_Wall.png",
+          "id": "wall-shadow-11-plank-wall-cluster-swamp",
+          "label": "Plank Wall: Bilewater #1",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.7548,
+            "y": 0.3654,
+            "zoom": 2.0
+          },
+          "scene": "Shadow_11",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Wall of wooden planks. Hit it until it breaks. Room: Bilewater (Shadow_11).",
+          "flag": "plank_wall_cluster_swamp (1)",
+          "icon": "completion/Breakable_Wall.png",
+          "id": "wall-shadow-11-plank-wall-cluster-swamp-1",
+          "label": "Plank Wall: Bilewater #2",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.7548,
+            "y": 0.3606,
+            "zoom": 2.0
+          },
+          "scene": "Shadow_11",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Wall of wooden planks. Hit it until it breaks. Room: Bilewater (Shadow_11).",
+          "flag": "plank_wall_cluster_swamp (2)",
+          "icon": "completion/Breakable_Wall.png",
+          "id": "wall-shadow-11-plank-wall-cluster-swamp-2",
+          "label": "Plank Wall: Bilewater #3",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.7545,
+            "y": 0.3505,
+            "zoom": 2.0
+          },
+          "scene": "Shadow_11",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Wall of vines. Hit it until it breaks to clear the passage. Room: Bilewater West Secret Rooms (Shadow_20).",
+          "flag": "Witch_Cluster_Vine",
+          "icon": "completion/Breakable_Wall.png",
+          "id": "wall-shadow-20-witch-cluster-vine",
+          "label": "Vine Wall: Bilewater #1",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.6638,
+            "y": 0.395,
+            "zoom": 2.0
+          },
+          "scene": "Shadow_20",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Wall of vines. Hit it until it breaks to clear the passage. Room: Bilewater West Secret Rooms (Shadow_20).",
+          "flag": "Witch_Cluster_Vine (1)",
+          "icon": "completion/Breakable_Wall.png",
+          "id": "wall-shadow-20-witch-cluster-vine-1",
+          "label": "Vine Wall: Bilewater #2",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.6694,
+            "y": 0.395,
+            "zoom": 2.0
+          },
+          "scene": "Shadow_20",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Wall of vines. Hit it until it breaks to clear the passage. Room: Bilewater West Secret Rooms (Shadow_20).",
+          "flag": "Witch_Cluster_Vine (2)",
+          "icon": "completion/Breakable_Wall.png",
+          "id": "wall-shadow-20-witch-cluster-vine-2",
+          "label": "Vine Wall: Bilewater #3",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.666,
+            "y": 0.404,
+            "zoom": 2.0
+          },
+          "scene": "Shadow_20",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Shortcut that stays open once it has been opened. Room: Bilewater West Secret Rooms (Shadow_20).",
+          "flag": "drop_planks_horizontal",
+          "icon": "completion/Breakable_Wall.png",
+          "id": "wall-shadow-20-drop-planks-horizontal",
+          "label": "Shortcut: Bilewater #2",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.6898,
+            "y": 0.4107,
+            "zoom": 2.0
+          },
+          "scene": "Shadow_20",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Wall of wooden planks. Hit it until it breaks. Room: Bilewater West Secret Rooms (Shadow_20).",
+          "flag": "plank_wall_cluster",
+          "icon": "completion/Breakable_Wall.png",
+          "id": "wall-shadow-20-plank-wall-cluster",
+          "label": "Plank Wall: Bilewater #4",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.6807,
+            "y": 0.4021,
+            "zoom": 2.0
+          },
+          "scene": "Shadow_20",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Breakable wall. Hit it until it breaks. Room: Shellwood (Shellwood_13).",
+          "flag": "Bell Wall Tall",
+          "icon": "completion/Breakable_Wall.png",
+          "id": "wall-shellwood-13-bell-wall-tall",
+          "label": "Breakable Wall: Shellwood #1",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.4146,
+            "y": 0.5361,
+            "zoom": 2.0
+          },
+          "scene": "Shellwood_13",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Breakable wall. Hit it until it breaks. Room: Shellwood (Shellwood_13).",
+          "flag": "Bell Wall Tall (1)",
+          "icon": "completion/Breakable_Wall.png",
+          "id": "wall-shellwood-13-bell-wall-tall-1",
+          "label": "Breakable Wall: Shellwood #2",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.4073,
+            "y": 0.5367,
+            "zoom": 2.0
+          },
+          "scene": "Shellwood_13",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Breakable wall. Hit it until it breaks. Room: Shellwood (Shellwood_13).",
+          "flag": "Bell Wall Tall (2)",
+          "icon": "completion/Breakable_Wall.png",
+          "id": "wall-shellwood-13-bell-wall-tall-2",
+          "label": "Breakable Wall: Shellwood #3",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.4031,
+            "y": 0.5363,
+            "zoom": 2.0
+          },
+          "scene": "Shellwood_13",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Wall of vines. Hit it until it breaks to clear the passage. Room: Shellwood Diddy Basement Main (Shellwood_25).",
+          "flag": "Witch_Cluster_Vine",
+          "icon": "completion/Breakable_Wall.png",
+          "id": "wall-shellwood-25-witch-cluster-vine",
+          "label": "Vine Wall: Shellwood #1",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.3325,
+            "y": 0.6123,
+            "zoom": 2.0
+          },
+          "scene": "Shellwood_25",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Wall of vines. Hit it until it breaks to clear the passage. Room: Shellwood Diddy Basement Main (Shellwood_25).",
+          "flag": "Witch_Cluster_Vine (1)",
+          "icon": "completion/Breakable_Wall.png",
+          "id": "wall-shellwood-25-witch-cluster-vine-1",
+          "label": "Vine Wall: Shellwood #2",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.3813,
+            "y": 0.6184,
+            "zoom": 2.0
+          },
+          "scene": "Shellwood_25",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Wall of vines. Hit it until it breaks to clear the passage. Room: Shellwood Diddy Basement Main (Shellwood_25).",
+          "flag": "Witch_Cluster_Vine (2)",
+          "icon": "completion/Breakable_Wall.png",
+          "id": "wall-shellwood-25-witch-cluster-vine-2",
+          "label": "Vine Wall: Shellwood #3",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.3288,
+            "y": 0.6209,
+            "zoom": 2.0
+          },
+          "scene": "Shellwood_25",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 2,
+          "description": "Wall of vines. Hit it until it breaks to clear the passage. Room: Choral Chambers (Song_25).",
+          "flag": "Moss Vine Cluster",
+          "icon": "completion/Breakable_Wall.png",
+          "id": "wall-song-25-moss-vine-cluster",
+          "label": "Vine Wall: Choral Chambers #1",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.5436,
+            "y": 0.2434,
+            "zoom": 2.0
+          },
+          "scene": "Song_25",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Wall of vines. Hit it until it breaks to clear the passage. Room: Moss Grotto (Tut_01).",
+          "flag": "Moss Vine Cluster",
+          "icon": "completion/Breakable_Wall.png",
+          "id": "wall-tut-01-moss-vine-cluster",
+          "label": "Vine Wall: Moss Grotto #1",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.2042,
+            "y": 0.7705,
+            "zoom": 2.0
+          },
+          "scene": "Tut_01",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Wall of vines. Hit it until it breaks to clear the passage. Room: Moss Grotto (Tut_01).",
+          "flag": "Moss Vine Cluster (1)",
+          "icon": "completion/Breakable_Wall.png",
+          "id": "wall-tut-01-moss-vine-cluster-1",
+          "label": "Vine Wall: Moss Grotto #2",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.2055,
+            "y": 0.7357,
+            "zoom": 2.0
+          },
+          "scene": "Tut_01",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Wall of vines. Hit it until it breaks to clear the passage. Room: Moss Grotto (Tut_01).",
+          "flag": "Moss Vine Cluster (3)",
+          "icon": "completion/Breakable_Wall.png",
+          "id": "wall-tut-01-moss-vine-cluster-3",
+          "label": "Vine Wall: Moss Grotto #3",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.2143,
+            "y": 0.7483,
+            "zoom": 2.0
+          },
+          "scene": "Tut_01",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Wall of vines. Hit it until it breaks to clear the passage. Room: Moss Grotto (Tut_03).",
+          "flag": "Moss Vine Cluster",
+          "icon": "completion/Breakable_Wall.png",
+          "id": "wall-tut-03-moss-vine-cluster",
+          "label": "Vine Wall: Moss Grotto #4",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.1881,
+            "y": 0.7319,
+            "zoom": 2.0
+          },
+          "scene": "Tut_03",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Wall of vines. Hit it until it breaks to clear the passage. Room: Moss Grotto (Tut_03).",
+          "flag": "Moss Vine Cluster (1)",
+          "icon": "completion/Breakable_Wall.png",
+          "id": "wall-tut-03-moss-vine-cluster-1",
+          "label": "Vine Wall: Moss Grotto #5",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.1909,
+            "y": 0.7312,
+            "zoom": 2.0
+          },
+          "scene": "Tut_03",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Breakable wall. Hit it until it breaks. Room: Moss Grotto (Tut_05).",
+          "flag": "Snail_Collapse_wall",
+          "icon": "completion/Breakable_Wall.png",
+          "id": "wall-tut-05-snail-collapse-wall",
+          "label": "Breakable Wall: Moss Grotto #1",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "breakable-walls",
+          "scene": "Tut_05",
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Breakable wall. Hit it until it breaks. Room: Moss Grotto (Tut_05).",
+          "flag": "Snail_Collapse_wall (1)",
+          "icon": "completion/Breakable_Wall.png",
+          "id": "wall-tut-05-snail-collapse-wall-1",
+          "label": "Breakable Wall: Moss Grotto #2",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "breakable-walls",
+          "scene": "Tut_05",
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Breakable wall. Hit it until it breaks. Room: Moss Grotto (Tut_05).",
+          "flag": "Snail_Collapse_wall (2)",
+          "icon": "completion/Breakable_Wall.png",
+          "id": "wall-tut-05-snail-collapse-wall-2",
+          "label": "Breakable Wall: Moss Grotto #3",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "breakable-walls",
+          "scene": "Tut_05",
+          "type": "sceneBool"
+        },
+        {
+          "act": 2,
+          "description": "Shortcut that stays open once it has been opened. Room: Underworks (Under_05).",
+          "flag": "cog_05_shortcut",
+          "icon": "completion/Breakable_Wall.png",
+          "id": "wall-under-05-cog-05-shortcut",
+          "label": "Shortcut: Underworks #1",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.4614,
+            "y": 0.4527,
+            "zoom": 2.0
+          },
+          "scene": "Under_05",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Wall of vines. Hit it until it breaks to clear the passage. Room: Weavenest Atla (Weave_03).",
+          "flag": "Moss Vine Cluster (1)",
+          "icon": "completion/Breakable_Wall.png",
+          "id": "wall-weave-03-moss-vine-cluster-1",
+          "label": "Vine Wall: Weavenest Atla #1",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.2475,
+            "y": 0.767,
+            "zoom": 2.0
+          },
+          "scene": "Weave_03",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Wall of vines. Hit it until it breaks to clear the passage. Room: Weavenest Atla (Weave_03).",
+          "flag": "Moss Vine Cluster (2)",
+          "icon": "completion/Breakable_Wall.png",
+          "id": "wall-weave-03-moss-vine-cluster-2",
+          "label": "Vine Wall: Weavenest Atla #2",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.1792,
+            "y": 0.769,
+            "zoom": 2.0
+          },
+          "scene": "Weave_03",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Wall of wooden planks. Hit it until it breaks. Room: Wisp Thicket (Wisp_02).",
+          "flag": "plank_wall_cluster_swamp",
+          "icon": "completion/Breakable_Wall.png",
+          "id": "wall-wisp-02-plank-wall-cluster-swamp",
+          "label": "Plank Wall: Wisp Thicket #1",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.4772,
+            "y": 0.4962,
+            "zoom": 2.0
+          },
+          "scene": "Wisp_02",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Wall of wooden planks. Hit it until it breaks. Room: Greymoor (Wisp_03).",
+          "flag": "plank_wall_cluster",
+          "icon": "completion/Breakable_Wall.png",
+          "id": "wall-wisp-03-plank-wall-cluster",
+          "label": "Plank Wall: Greymoor #4",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.4698,
+            "y": 0.5375,
+            "zoom": 2.0
+          },
+          "scene": "Wisp_03",
+          "showOnMap": true,
+          "type": "sceneBool"
         }
       ],
       "label": "Breakable Walls"
