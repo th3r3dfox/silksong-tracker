@@ -21,8 +21,8 @@ export default defineConfig(
       // See the comment for "import-x/extensions".
       "n/file-extension-in-import": "off",
 
-      // This codebase mutates parameters in several places.
-      "no-param-reassign": "off",
+      // Functions often set properties on the DOM elements and state objects they are given.
+      "no-param-reassign": ["warn", { props: false }],
 
       // Each module keeps its own state (such as the loaded save or whether its listeners are
       // registered) in top-level variables.

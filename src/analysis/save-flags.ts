@@ -35,16 +35,16 @@ export function getSaveFileFlags(
   const flags: Record<string, Record<string, boolean>> = {};
 
   function mark(scene: string, id: string, value: number | boolean) {
-    scene = normalizeStringWithUnderscores(scene);
-    id = normalizeStringWithUnderscores(id);
+    const sceneKey = normalizeStringWithUnderscores(scene);
+    const idKey = normalizeStringWithUnderscores(id);
 
-    let flagsScene = flags[scene];
+    let flagsScene = flags[sceneKey];
     if (flagsScene === undefined) {
       flagsScene = {};
-      flags[scene] = flagsScene;
+      flags[sceneKey] = flagsScene;
     }
 
-    flagsScene[id] = Boolean(value);
+    flagsScene[idKey] = Boolean(value);
   }
 
   walkObjects(root, (node) => {
