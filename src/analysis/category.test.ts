@@ -77,6 +77,16 @@ describe("getCategoryView", () => {
     });
   });
 
+  test("shows only the items of the selected area", () => {
+    const inArea = flagItem("in-area", { area: "Far Fields" });
+    const elsewhere = flagItem("elsewhere", { area: "Greymoor" });
+    const view = getCategoryView(undefined, [inArea, elsewhere, a], {
+      ...ALL_ACTS,
+      area: "Far Fields",
+    });
+    expect(view.items).toStrictEqual([inArea]);
+  });
+
   test("hides obtained items in missing-only mode", () => {
     const analysis = analysisWith([
       [a, "done"],

@@ -30,6 +30,9 @@
                       "enum": [1, 2, 3],
                       "type": "number"
                     },
+                    "area": {
+                      "type": "string"
+                    },
                     "completionPercent": {
                       "type": "number"
                     },
@@ -109,6 +112,9 @@
                       "enum": [1, 2, 3],
                       "type": "number"
                     },
+                    "area": {
+                      "type": "string"
+                    },
                     "completionPercent": {
                       "type": "number"
                     },
@@ -187,6 +193,9 @@
                     "act": {
                       "enum": [1, 2, 3],
                       "type": "number"
+                    },
+                    "area": {
+                      "type": "string"
                     },
                     "completionPercent": {
                       "type": "number"
@@ -279,6 +288,9 @@
                       "enum": [1, 2, 3],
                       "type": "number"
                     },
+                    "area": {
+                      "type": "string"
+                    },
                     "completionPercent": {
                       "type": "number"
                     },
@@ -361,6 +373,9 @@
                     "act": {
                       "enum": [1, 2, 3],
                       "type": "number"
+                    },
+                    "area": {
+                      "type": "string"
                     },
                     "completionPercent": {
                       "type": "number"
@@ -535,6 +550,9 @@
                       "readOnly": true,
                       "type": "array"
                     },
+                    "area": {
+                      "type": "string"
+                    },
                     "completionPercent": {
                       "type": "number"
                     },
@@ -610,6 +628,9 @@
                     "act": {
                       "enum": [1, 2, 3],
                       "type": "number"
+                    },
+                    "area": {
+                      "type": "string"
                     },
                     "completionPercent": {
                       "type": "number"
@@ -693,6 +714,9 @@
                     "act": {
                       "enum": [1, 2, 3],
                       "type": "number"
+                    },
+                    "area": {
+                      "type": "string"
                     },
                     "completionPercent": {
                       "type": "number"
@@ -787,6 +811,9 @@
                       "enum": [1, 2, 3],
                       "type": "number"
                     },
+                    "area": {
+                      "type": "string"
+                    },
                     "completionPercent": {
                       "type": "number"
                     },
@@ -869,6 +896,9 @@
                       "enum": [1, 2, 3],
                       "type": "number"
                     },
+                    "area": {
+                      "type": "string"
+                    },
                     "completionPercent": {
                       "type": "number"
                     },
@@ -950,6 +980,9 @@
                     "act": {
                       "enum": [1, 2, 3],
                       "type": "number"
+                    },
+                    "area": {
+                      "type": "string"
                     },
                     "completionPercent": {
                       "type": "number"
@@ -1042,6 +1075,9 @@
                       "enum": [1, 2, 3],
                       "type": "number"
                     },
+                    "area": {
+                      "type": "string"
+                    },
                     "completionPercent": {
                       "type": "number"
                     },
@@ -1120,6 +1156,9 @@
                     "act": {
                       "enum": [1, 2, 3],
                       "type": "number"
+                    },
+                    "area": {
+                      "type": "string"
                     },
                     "completionPercent": {
                       "type": "number"
@@ -1205,6 +1244,9 @@
                     "act": {
                       "enum": [1, 2, 3],
                       "type": "number"
+                    },
+                    "area": {
+                      "type": "string"
                     },
                     "completionPercent": {
                       "type": "number"
@@ -1298,6 +1340,9 @@
                       "enum": [1, 2, 3],
                       "type": "number"
                     },
+                    "area": {
+                      "type": "string"
+                    },
                     "completionPercent": {
                       "type": "number"
                     },
@@ -1380,6 +1425,9 @@
                       "enum": [1, 2, 3],
                       "type": "number"
                     },
+                    "area": {
+                      "type": "string"
+                    },
                     "completionPercent": {
                       "type": "number"
                     },
@@ -1458,6 +1506,9 @@
                     "act": {
                       "enum": [1, 2, 3],
                       "type": "number"
+                    },
+                    "area": {
+                      "type": "string"
                     },
                     "completionPercent": {
                       "type": "number"
@@ -1545,6 +1596,9 @@
                     "act": {
                       "enum": [1, 2, 3],
                       "type": "number"
+                    },
+                    "area": {
+                      "type": "string"
                     },
                     "completionPercent": {
                       "type": "number"

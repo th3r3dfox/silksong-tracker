@@ -2462,3 +2462,9 @@ h1.app-name {
   font-weight: 600;
   white-space: nowrap;
 }
+
+#area-filter option {
+  background: var(--bg-3);
+  color: var(--ink-1);
+  text-transform: none;
+}

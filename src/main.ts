@@ -1,4 +1,5 @@
 import { initActsDropdown } from "./components/acts-dropdown.ts";
+import { initAreaFilter } from "./components/area-filter.ts";
 import { initBackToTop } from "./components/back-to-top.ts";
 import { initIconFallback } from "./components/icon-fallback.ts";
 import { initManualMode } from "./components/manual-mode.ts";
@@ -45,6 +46,7 @@ function main() {
 function initComponents() {
   // Top-nav
   initActsDropdown();
+  initAreaFilter();
   initShowOnlyMissing();
   initShowSpoilers();
   initManualMode();

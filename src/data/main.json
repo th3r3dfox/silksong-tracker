@@ -195,6 +195,7 @@
         },
         {
           "act": 2,
+          "area": "Choral Chambers",
           "description": "Sold by Jubilana in Songclave for 750 Rosaries. Complete The Wandering Merchant wish.",
           "flag": "MerchantEnclaveShellFragment",
           "icon": "icons/MaskShard.png",
@@ -369,6 +370,7 @@
         },
         {
           "act": 3,
+          "area": "Far Fields",
           "description": "In east Far Fields. Reward from the Sprintmaster Fastest in Pharloom wish.",
           "flag": "Sprintmaster Race",
           "icon": "icons/MaskShard.png",
@@ -549,6 +551,7 @@
         },
         {
           "act": 2,
+          "area": "Blasted Steps",
           "description": "Given by the Flea Caravan upon their ascent to the Grand Gate. (Requires 12 fleas and Last Judge defeated.)",
           "flag": "MetCaravanTroupeLeaderJudge",
           "icon": "icons/Spool_Fragment.png",
@@ -690,6 +693,7 @@
         },
         {
           "act": 2,
+          "area": "Blasted Steps",
           "description": "Sold by Grindle for 680 Rosaries.",
           "flag": "purchasedGrindleSpoolPiece",
           "icon": "icons/Spool_Fragment.png",
@@ -779,6 +783,7 @@
         },
         {
           "act": 2,
+          "area": "Weavenest Atla",
           "description": "Unlock by binding 6 Crests and using 15 Memory Lockets.",
           "flag": "HasBoundCrestUpgrader",
           "icon": "icons/Eva.png",
@@ -813,6 +818,7 @@
         },
         {
           "act": 1,
+          "area": "Greymoor",
           "description": "Attack with heavy, arcing slashes and reap additional Silk from enemies.",
           "flag": "Reaper",
           "icon": "icons/Reaper_Crest.png",
@@ -843,6 +849,7 @@
         },
         {
           "act": 1,
+          "area": "Hunter's March",
           "description": "Tear foes with savage slashes. Bind to enter a wild fury and steal life from prey.",
           "flag": "Warrior",
           "icon": "icons/Beast_Crest.png",
@@ -858,6 +865,7 @@
         },
         {
           "act": 2,
+          "area": "Greymoor",
           "description": "Whip the needle in sweeping swings. Leech the life of foes through twisted roots.",
           "flag": "Witch",
           "icon": "icons/Witch_Crest.png",
@@ -873,6 +881,7 @@
         },
         {
           "act": 2,
+          "area": "Underworks",
           "description": "Spin the needle as a screw, shredding foes. Spend Silk to rapidly craft new tools from shell shards.",
           "flag": "Toolmaster",
           "icon": "icons/Architect_Crest.png",
@@ -921,6 +930,7 @@
       "items": [
         {
           "act": 1,
+          "area": "Bone Bottom",
           "description": "Deadly Weaver technique. Throw the needle forward with force amplified by coiled Silk.",
           "flag": "Silk Spear",
           "icon": "icons/Silkspear.png",
@@ -936,6 +946,7 @@
         },
         {
           "act": 1,
+          "area": "Greymoor",
           "description": "Deadly Weaver technique. Cast the needle in a whirl of Silk around oneself, lashing foes.",
           "flag": "Thread Sphere",
           "icon": "icons/Thread_Storm.png",
@@ -951,6 +962,7 @@
         },
         {
           "act": 1,
+          "area": "Bilewater",
           "description": "Deflective technique of a creature spun from thread. Bind Silk around the needle to deflect enemy attacks and instantly strike back.",
           "flag": "Parry",
           "icon": "icons/Cross_Stitch.png",
@@ -966,6 +978,7 @@
         },
         {
           "act": 1,
+          "area": "Wormways",
           "description": "Deadly Weaver technique. Pierce through enemies in a blur of blade and Silk.",
           "flag": "Silk Charge",
           "icon": "icons/Sharpdart.png",
@@ -981,6 +994,7 @@
         },
         {
           "act": 2,
+          "area": "The Slab",
           "description": "Forgotten Weaver technique. Sew rending runes upon one's enemies.",
           "flag": "Silk Bomb",
           "icon": "icons/Rune_Rage.png",
@@ -996,6 +1010,7 @@
         },
         {
           "act": 3,
+          "area": "The Cradle",
           "description": "Technique taken from the primal source of Silk. Spin talons from thread that seek out enemies.",
           "flag": "Silk Boss Needle",
           "icon": "icons/Pale_Nails.png",
@@ -1031,6 +1046,7 @@
         },
         {
           "act": 1,
+          "area": "Far Fields",
           "description": "Bought from Mort in Far Fields for 220 Rosaries (Act 1/2) or from Grindle in Blasted Steps (Act 3).",
           "flag": "PurchasedPilgrimsRestToolPouch",
           "icon": "icons/Tool_Pouch.png",
@@ -1072,6 +1088,7 @@
         },
         {
           "act": 1,
+          "area": "Greymoor",
           "description": "Reward for completing Nuu's Wish: Bugs of Pharloom.",
           "flag": "Journal",
           "icon": "icons/Tool_Pouch.png",
@@ -1123,6 +1140,7 @@
         },
         {
           "act": 1,
+          "area": "Deep Docks",
           "description": "Bought from Forge Daughter in Deep Docks for 180 Rosaries.",
           "flag": "PurchasedForgeToolKit",
           "icon": "icons/Crafting_Kit.png",
@@ -1138,6 +1156,7 @@
         },
         {
           "act": 1,
+          "area": "Bellhart",
           "description": "Reward for completing the Crawbug Clearing wish.",
           "flag": "Crow Feathers Pre",
           "icon": "icons/Crafting_Kit.png",
@@ -1153,6 +1172,7 @@
         },
         {
           "act": 2,
+          "area": "Underworks",
           "description": "Bought from Twelfth Architect in Underworks for 450 Rosaries.",
           "flag": "PurchasedArchitectToolKit",
           "icon": "icons/Crafting_Kit.png",
@@ -1168,6 +1188,7 @@
         },
         {
           "act": 2,
+          "area": "Blasted Steps",
           "description": "Bought from Grindle in Blasted Steps for 700 Rosaries.",
           "flag": "purchasedGrindleToolKit",
           "icon": "icons/Crafting_Kit.png",
@@ -1190,6 +1211,7 @@
       "items": [
         {
           "act": 1,
+          "area": "Deep Docks",
           "description": "Fabled Weaver talent. Dash forward and sprint with unnatural speed, as though gliding upon Silk.",
           "flag": "hasDash",
           "icon": "icons/Swift_Step.png",
@@ -1205,6 +1227,7 @@
         },
         {
           "act": 1,
+          "area": "Shellwood",
           "description": "Ancient Weaver technique. Cling to sheer surfaces and leap off to rapidly scale heights.",
           "flag": "hasWalljump",
           "icon": "icons/Cling_Grip.png",
@@ -1220,6 +1243,7 @@
         },
         {
           "act": 1,
+          "area": "Bellhart",
           "description": "Holy Weaver talent. Play ancient melodies by stringing Silk along the needle.",
           "flag": "hasNeedolin",
           "icon": "icons/Needolin.png",
@@ -1235,6 +1259,7 @@
         },
         {
           "act": 2,
+          "area": "Underworks",
           "description": "Advanced Weaver talent. Throw the Silk-strung needle like a harpoon and charge towards it.",
           "flag": "hasHarpoonDash",
           "icon": "icons/Clawline.png",
@@ -1250,6 +1275,7 @@
         },
         {
           "act": 3,
+          "area": "The Abyss",
           "description": "Ancient Weaver talent. Throw the needle upward and launch to tremendous heights.",
           "flag": "hasSuperJump",
           "icon": "icons/Silk_Soar.png",
@@ -1265,6 +1291,7 @@
         },
         {
           "act": 1,
+          "area": "Blasted Steps",
           "description": "Charge power in the needle, then release as a deadly attack.",
           "flag": "hasChargeSlash",
           "icon": "icons/Needle_Strike.png",
@@ -1302,6 +1329,7 @@
         },
         {
           "act": 1,
+          "area": "Greymoor",
           "description": "Located in Greymoor at Craw Lake. In the Secret Room, entered by walking through the wall.",
           "flag": "Tri Pin",
           "icon": "icons/Threefold_Pin.png",
@@ -1317,6 +1345,7 @@
         },
         {
           "act": 1,
+          "area": "Deep Docks",
           "description": "Purchased from Forge Daughter in Deep Docks for 140 Rosaries and 1 Craftmetal.",
           "flag": "sting shard",
           "icon": "icons/Sting_Shard.png",
@@ -1332,6 +1361,7 @@
         },
         {
           "act": 1,
+          "area": "Sinner's Road",
           "description": "Reward for completing the Roach Guts wish.",
           "flag": "Tack",
           "icon": "icons/Tacks.png",
@@ -1348,6 +1378,7 @@
         },
         {
           "act": 2,
+          "area": "Bilewater",
           "description": "Reward for completing the Trail's End wish.",
           "flag": "Shakra Ring",
           "icon": "icons/Throwing_Ring.png",
@@ -1364,6 +1395,7 @@
         },
         {
           "act": 1,
+          "area": "Bellhart",
           "description": "Located in Shellwood above the main entrance to Bellhart, blocked by a Wood Wasp nest.",
           "flag": "Harpoon",
           "icon": "icons/Longpin.png",
@@ -1380,6 +1412,7 @@
         },
         {
           "act": 1,
+          "area": "Hunter's March",
           "description": "Purchased from Mottled Skarr in Hunter's March for 140 Rosaries. Alternatively, if Mottled Skarr is dead, it can be found locked behind a gauntlet north of his original location.",
           "flag": "Curve Claws",
           "icon": "icons/Curveclaw.png",
@@ -1396,6 +1429,7 @@
         },
         {
           "act": 3,
+          "area": "Far Fields",
           "description": "Obtained by giving the Curveclaw to a Mottled Skarr Scout in Act 3, in the target practice room above the Far Fields Bellway station.",
           "flag": "Curve Claws Upgraded",
           "icon": "icons/Curvesickle.png",
@@ -1413,6 +1447,7 @@
         },
         {
           "act": 1,
+          "area": "Greymoor",
           "description": "Crafted in a hidden room in northwest Greymoor for 1 Craftmetal.",
           "flag": "Pimpilo",
           "icon": "icons/Pimpillo.png",
@@ -1429,6 +1464,7 @@
         },
         {
           "act": 2,
+          "area": "Whiteward",
           "description": "Obtained by repairing the Ruined Tool found in Weavenest Murglin. Repairing at Twelfth Architect for 140 Rosaries and 1 Craftmetal provides this variant.",
           "flag": "WebShot Architect",
           "group": "Silkshot",
@@ -1447,6 +1483,7 @@
         },
         {
           "act": 1,
+          "area": "Deep Docks",
           "description": "Obtained by repairing the Ruined Tool found in Weavenest Murglin. Repairing at Forge Daughter for 240 Rosaries and 1 Craftmetal provides this variant.",
           "flag": "WebShot Forge",
           "group": "Silkshot",
@@ -1465,6 +1502,7 @@
         },
         {
           "act": 2,
+          "area": "Mount Fay",
           "description": "Obtained by repairing the Ruined Tool found in Weavenest Murglin. Repairing at a room near the peak of Mount Fay for 1 Craftmetal provides this variant.",
           "flag": "WebShot Weaver",
           "group": "Silkshot",
@@ -1483,6 +1521,7 @@
         },
         {
           "act": 2,
+          "area": "Sand Of Karak",
           "description": "Found inside the Coral Tower in Sands of Karak.",
           "flag": "Conch Drill",
           "icon": "icons/Conchcutter.png",
@@ -1499,6 +1538,7 @@
         },
         {
           "act": 2,
+          "area": "Underworks",
           "description": "Found on a crafting table in the southwest of the Underworks.",
           "flag": "Screw Attack",
           "icon": "icons/Delver's_Drill.png",
@@ -1515,6 +1555,7 @@
         },
         {
           "act": 2,
+          "area": "Whiteward",
           "description": "Purchased at Twelfth Architect for 360 Rosaries and 1 Craftmetal.",
           "flag": "Cogwork Saw",
           "icon": "icons/Cogwork_Wheel.png",
@@ -1531,6 +1572,7 @@
         },
         {
           "act": 2,
+          "area": "Memorium",
           "description": "Found behind a hidden wall in the northeast of Memorium.",
           "flag": "Lightning Rod",
           "icon": "icons/Voltvessels.png",
@@ -1547,6 +1589,7 @@
         },
         {
           "act": 2,
+          "area": "High Halls",
           "description": "Crafted in a room in High Halls for 1 Craftmetal.",
           "flag": "Cogwork Flier",
           "icon": "icons/Cogfly.png",
@@ -1563,6 +1606,7 @@
         },
         {
           "act": 2,
+          "area": "High Halls",
           "description": "Found behind a locked door in High Halls east of the sub-area The Forum.",
           "flag": "Rosary Cannon",
           "icon": "icons/Rosary_Cannon.png",
@@ -1579,6 +1623,7 @@
         },
         {
           "act": 1,
+          "area": "Deep Docks",
           "description": "Found in Deep Docks, beyond the Simple Key door.",
           "flag": "Flintstone",
           "icon": "icons/Flintslate.png",
@@ -1595,6 +1640,7 @@
         },
         {
           "act": 1,
+          "area": "Wormways",
           "description": "Reward for completing the Alchemist's Assistant wish.",
           "flag": "Lifeblood Syringe",
           "icon": "icons/Plasmium_Phial.png",
@@ -1611,6 +1657,7 @@
         },
         {
           "act": 1,
+          "area": "Greymoor",
           "description": "Obtained from the Flea Caravan after completing the The Lost Fleas wish.",
           "flag": "Flea Brew",
           "icon": "icons/Flea_Brew.png",
@@ -1688,6 +1735,7 @@
         },
         {
           "act": 1,
+          "area": "Deep Docks",
           "description": "Purchased from Forge Daughter for 110 Rosaries and 1 Craftmetal.",
           "flag": "Lava Charm",
           "icon": "icons/Magma_Bell.png",
@@ -1704,6 +1752,7 @@
         },
         {
           "act": 1,
+          "area": "Deep Docks",
           "description": "Found on a body in Far Fields.",
           "flag": "Bell Bind",
           "icon": "icons/Warding_Bell.png",
@@ -1720,6 +1769,7 @@
         },
         {
           "act": 1,
+          "area": "Shellwood",
           "description": "Reward for completing the Rite of the Pollip wish.",
           "flag": "Poison Pouch",
           "icon": "icons/Pollip_Pouch.png",
@@ -1736,6 +1786,7 @@
         },
         {
           "act": 1,
+          "area": "Hunter's March",
           "description": "Purchased from Mottled Skarr for 260 Rosaries. Can also be found next to his body if he died before it was purchased.",
           "flag": "Fractured Mask",
           "icon": "icons/Fractured_Mask.png",
@@ -1768,6 +1819,7 @@
         },
         {
           "act": 1,
+          "area": "Weavenest Atla",
           "description": "Found in Weavenest Atla after defeating a pair of Moss Mothers.",
           "flag": "White Ring",
           "icon": "icons/Weavelight.png",
@@ -1784,6 +1836,7 @@
         },
         {
           "act": 2,
+          "area": "Underworks",
           "description": "Purchased from Twelfth Architect for 230 Rosaries and 1 Craftmetal.",
           "flag": "Brolly Spike",
           "icon": "icons/Sawtooth_Circlet.png",
@@ -1816,6 +1869,7 @@
         },
         {
           "act": 2,
+          "area": "Choral Chambers",
           "description": "Bought from Jubilana for 720 Rosaries.",
           "flag": "Spool Extender",
           "icon": "icons/Spool_Extender.png",
@@ -1832,6 +1886,7 @@
         },
         {
           "act": 2,
+          "area": "High Halls",
           "description": "Reward for completing the Final Audience wish.",
           "flag": "Reserve Bind",
           "icon": "icons/Reserve_Bind.png",
@@ -1848,6 +1903,7 @@
         },
         {
           "act": 2,
+          "area": "Whispering Vaults",
           "description": "Reward for defeating Trobbio in The Stage.",
           "flag": "Dazzle Bind",
           "icon": "icons/Claw_Mirror.png",
@@ -1876,6 +1932,7 @@
         },
         {
           "act": 2,
+          "area": "Mount Fay",
           "description": "Found in a hidden room in southwest Mount Fay.",
           "flag": "Revenge Crystal",
           "icon": "icons/Memory_Crystal.png",
@@ -1892,6 +1949,7 @@
         },
         {
           "act": 2,
+          "area": "Blasted Steps",
           "description": "Bought from Grindle for 740 Rosaries.",
           "flag": "Thief Claw",
           "icon": "icons/Snitch_Pick.png",
@@ -1908,6 +1966,7 @@
         },
         {
           "act": 2,
+          "area": "Mount Fay",
           "description": "Reward for defeating Voltvyrm in Voltnest.",
           "flag": "Zap Imbuement",
           "icon": "icons/Volt_Filament.png",
@@ -1924,6 +1983,7 @@
         },
         {
           "act": 2,
+          "area": "Bilewater",
           "description": "Found behind a breakable ceiling in Bilewater.",
           "flag": "Quick Sling",
           "icon": "icons/Quick_Sling.png",
@@ -1940,6 +2000,7 @@
         },
         {
           "act": 2,
+          "area": "Putrified Duct",
           "description": "Found in a secret passage within Putrified Ducts.",
           "flag": "Maggot Charm",
           "icon": "icons/Wreath_of_Purity.png",
@@ -1956,6 +2017,7 @@
         },
         {
           "act": 2,
+          "area": "Putrified Duct",
           "description": "Reward for completing the Broodfeast wish or the Runtfeast wish.",
           "flag": "Longneedle",
           "icon": "icons/Longclaw.png",
@@ -1972,6 +2034,7 @@
         },
         {
           "act": 2,
+          "area": "Bellhart",
           "description": "Reward for defeating Father of the Flame in Wisp Thicket.",
           "flag": "Wisp Lantern",
           "icon": "icons/Wispfire_Lantern.png",
@@ -1988,6 +2051,7 @@
         },
         {
           "act": 2,
+          "area": "Putrified Duct",
           "description": "Reward from Fleamaster Mooshka after finding all 30 Fleas.",
           "flag": "Flea Charm",
           "icon": "icons/Egg_of_Flealia.png",
@@ -2004,6 +2068,7 @@
         },
         {
           "act": 3,
+          "area": "Mount Fay",
           "description": "Reward for defeating Pinstress.",
           "flag": "Pinstress Tool",
           "icon": "icons/Pin_Badge.png",
@@ -2049,6 +2114,7 @@
       "items": [
         {
           "act": 1,
+          "area": "The Marrow",
           "description": "Purchased from Shakra for 70 Rosaries.",
           "flag": "Compass",
           "icon": "icons/Compass.png",
@@ -2065,6 +2131,7 @@
         },
         {
           "act": 1,
+          "area": "The Marrow",
           "description": "Found in The Marrow.",
           "flag": "Bone Necklace",
           "icon": "icons/Shard_Pendant.png",
@@ -2097,6 +2164,7 @@
         },
         {
           "act": 1,
+          "area": "Far Fields",
           "description": "Purchased from Mort for 160 Rosaries. In Act 3 it can be found next to his body if it has not been purchased yet.",
           "flag": "Weighted Anklet",
           "icon": "icons/Weighted_Belt.png",
@@ -2113,6 +2181,7 @@
         },
         {
           "act": 1,
+          "area": "Sinner's Road",
           "description": "Found in Sinner's Road.",
           "flag": "Barbed Wire",
           "icon": "icons/Barbed_Bracelet.png",
@@ -2129,6 +2198,7 @@
         },
         {
           "act": 1,
+          "area": "Wormways",
           "description": "Found in the Wormways.",
           "flag": "Dead Mans Purse",
           "icon": "icons/Dead_Bugs_Purse.png",
@@ -2146,6 +2216,7 @@
         },
         {
           "act": 1,
+          "area": "Wormways",
           "description": "Found on a corpse in the northeast portion of the Wormways during Steel Soul mode, replacing the Dead Bug's Purse.",
           "flag": "Shell Satchel",
           "icon": "icons/Shell_Satchel.png",
@@ -2163,6 +2234,7 @@
         },
         {
           "act": 1,
+          "area": "Blasted Steps",
           "description": "Act 1: Given by Lumble the Lucky after beating his game 10 times. Act 2: Found beside Lumble the Lucky's corpse in Blasted Steps. Act 3: Purchased from Grindle for 300 Rosaries.",
           "flag": "Magnetite Dice",
           "icon": "icons/Magnetite_Dice.png",
@@ -2179,6 +2251,7 @@
         },
         {
           "act": 2,
+          "area": "Whiteward",
           "description": "Purchased from Twelfth Architect for 140 Rosaries and 1 Craftmetal.",
           "flag": "Scuttlebrace",
           "icon": "icons/Scuttlebrace.png",
@@ -2227,6 +2300,7 @@
         },
         {
           "act": 1,
+          "area": "Far Fields",
           "description": "Found inside Weavenest Cindril in Far Fields.",
           "flag": "Sprintmaster",
           "icon": "icons/Silkspeed_Anklets.png",
@@ -2243,6 +2317,7 @@
         },
         {
           "act": 2,
+          "area": "Blasted Steps",
           "description": "Purchased from Grindle for 350 Rosaries.",
           "flag": "Thief Charm",
           "icon": "icons/Thiefs_Mark.png",

@@ -6,6 +6,7 @@
       "items": [
         {
           "act": 1,
+          "area": "The Marrow",
           "description": "The Bell Beast is initially found trapped in Silk at The Marrow's Bellway Station.",
           "flag": "defeatedBellBeast",
           "icon": "boss/Bell_Beast.png",
@@ -36,6 +37,7 @@
         },
         {
           "act": 2,
+          "area": "The Slab",
           "description": "Broodmother can be found in a cave in the Slab after accepting the Grand Hunt wish in Songclave.",
           "flag": "defeatedBroodMother",
           "icon": "boss/Broodmother.png",
@@ -51,6 +53,7 @@
         },
         {
           "act": 2,
+          "area": "Cogwork Core",
           "description": "Cogwork Dancers are found in Cogwork Core.",
           "flag": "defeatedCogworkDancers",
           "icon": "boss/Cogwork_Dancers.png",
@@ -81,6 +84,7 @@
         },
         {
           "act": 3,
+          "area": "Sand Of Karak",
           "description": "Crust King Khann can be found atop the Coral Tower after using Elegy of the Deep on his corpse in the west of Sands of Karak.",
           "flag": "defeatedCoralKing",
           "icon": "boss/Crust_King_Khann.png",
@@ -96,6 +100,7 @@
         },
         {
           "act": 2,
+          "area": "Sinner's Road",
           "description": "Eastern end of Sinner's Road, requires Faydown Cloak.",
           "flag": "defeatedRoachkeeperChef",
           "icon": "boss/Disgraced_Chef_Lugoli.png",
@@ -111,6 +116,7 @@
         },
         {
           "act": 2,
+          "area": "Bellhart",
           "description": "Father of the Flame can be found in Wisp Thicket.",
           "flag": "defeatedWispPyreEffigy",
           "icon": "boss/Father_of_the_Flame.png",
@@ -126,6 +132,7 @@
         },
         {
           "act": 2,
+          "area": "The Slab",
           "description": "First Sinner can be found in the lower area of the Slab, accessible after obtaining the Key of Apostate.",
           "flag": "defeatedFirstWeaver",
           "icon": "boss/First_Sinner.png",
@@ -141,6 +148,7 @@
         },
         {
           "act": 2,
+          "area": "Deep Docks",
           "description": "Forebrothers Signis & Gron can be found in the southern region of Deep Docks. The route to them is barred by a locked door that can only be opened by hanging on the nearby Clawline hook. Hornet must then navigate across the lower Deep Docks, dodging around Gron's attacks before finally reaching their arena.",
           "flag": "defeatedDockForemen",
           "icon": "boss/Forebrothers_Signis_&_Gron.png",
@@ -156,6 +164,7 @@
         },
         {
           "act": 1,
+          "area": "Far Fields",
           "description": "Fourth Chorus is found in a large central area of the Far Fields.",
           "flag": "defeatedSongGolem",
           "icon": "boss/Fourth_Chorus.png",
@@ -171,6 +180,7 @@
         },
         {
           "act": 2,
+          "area": "Choral Chambers",
           "description": "They can be first met in Greymoor, in a small outcropping to the upper left of the Bellway Station. They can also be seen in Sinner's Road briefly, in the long room right above where Disgraced Chef Lugoli can be found, having beaten a Roachkeeper. In Act 3, they can be found in The Marrow, Mosshome, Far Fields, Greymoor, Sinner's Road, Shellwood, or Blasted Steps.",
           "flag": "Garmond_Zaza",
           "icon": "boss/Garmond_&_Zaza.png",
@@ -188,6 +198,7 @@
         },
         {
           "act": 2,
+          "area": "The Cradle",
           "description": "Grand Mother Silk is located at the top of The Cradle which is unlocked after defeating Lace in her second encounter.",
           "flag": "Silk Boss",
           "icon": "boss/Grand_Mother_Silk.png",
@@ -204,6 +215,7 @@
         },
         {
           "act": 1,
+          "area": "Blasted Steps",
           "description": "The Great Conchflies can be found below the Blasted Steps Bellway, west of the central tall room, the entrance marked by a blue banner displaying crossed pins.",
           "flag": "defeatedCoralDrillers",
           "icon": "boss/Great_Conchflies.png",
@@ -219,6 +231,7 @@
         },
         {
           "act": 2,
+          "area": "Bilewater",
           "description": "Bilehaven, in the upper area of Bilewater.",
           "flag": "DefeatedSwampShaman",
           "icon": "boss/Groal_the_Great.png",
@@ -234,6 +247,7 @@
         },
         {
           "act": 3,
+          "area": "Far Fields",
           "description": "Gurr the Outcast can be found in Far Fields after promising the The Hidden Hunter wish.",
           "flag": "defeatedAntTrapper",
           "icon": "boss/Gurr_the_Outcast.png",
@@ -249,6 +263,7 @@
         },
         {
           "act": 1,
+          "area": "Deep Docks",
           "description": "Lace's first encounter is within the Deep Docks.",
           "flag": "defeatedLace1",
           "icon": "boss/Lace.png",
@@ -264,6 +279,7 @@
         },
         {
           "act": 1,
+          "area": "Blasted Steps",
           "description": "The Last Judge is located in the north east of the Blasted Steps. All five Bellshrines must be activated before The Last Judge can be fought.",
           "flag": "defeatedLastJudge",
           "icon": "boss/Last_Judge.png",
@@ -279,6 +295,7 @@
         },
         {
           "act": 1,
+          "area": "Greymoor",
           "description": "It is typically fought at the west edge of Greymoor, guarding the entrance to Bellhart. If skipped, it can later be fought west of the Greymoor Bellway instead.",
           "flag": "defeatedVampireGnatBoss",
           "icon": "boss/Moorwing.png",
@@ -294,6 +311,7 @@
         },
         {
           "act": 1,
+          "area": "Moss Grotto",
           "description": "Moss Mother is found in the Ruined Chapel, a sub-area of the Moss Grotto, and in a hidden section of Weavenest Atla. One can also be found within Moss Grotto itself, corrupted by Void in Act 3.",
           "flag": "defeatedMossMother",
           "icon": "boss/Moss_Mother.png",
@@ -309,6 +327,7 @@
         },
         {
           "act": 3,
+          "area": "Shellwood",
           "description": "Nyleth is found in a section behind a breakable wall on the left of the lift shaft of the Grand Gate. To access her, Shrine Guardian Seth must first be defeated.",
           "flag": "defeatedFlowerQueen",
           "icon": "boss/Nyleth.png",
@@ -324,6 +343,7 @@
         },
         {
           "act": 3,
+          "area": "Verdania",
           "description": "The Palestag can be found in Lost Verdania. (This is missable if you kill the Clover Dancers before Palestag.)",
           "flag": "defeatedWhiteCloverstag",
           "icon": "boss/Palestag.png",
@@ -340,6 +360,7 @@
         },
         {
           "act": 1,
+          "area": "Bilewater",
           "description": "The Phantom can be found in Exhaust Organ, in Bilewater, accessed through The Mist in Sinner's Road from the west or Bilewater from the east.",
           "flag": "defeatedPhantom",
           "icon": "boss/Phantom.png",
@@ -355,6 +376,7 @@
         },
         {
           "act": 3,
+          "area": "Mount Fay",
           "description": "Pinstress can be found west of the Great Conchflies boss area in Blasted Steps. From the boss area, travel west. Her floating home will be found near the western edge of a large outdoor area. During Fatal Resolve, she can be found in Mount Fay, in the same area as the bench halfway up the mountain.",
           "flag": "PinstressPeakBattleAccepted",
           "icon": "boss/Pinstress.png",
@@ -370,6 +392,7 @@
         },
         {
           "act": 3,
+          "area": "Wormways",
           "description": "Plasmified Zango can be found in a secret room within western Wormways during Act 3.",
           "flag": "Blue Assistant",
           "icon": "boss/Plasmified_Zango.png",
@@ -386,6 +409,7 @@
         },
         {
           "act": 1,
+          "area": "Hunter's March",
           "description": "Savage Beastfly can be found in Hunter's March and in Far Fields, where Fourth Chorus was fought, during the Savage Beastfly wish.",
           "flag": "defeatedBoneFlyerGiant",
           "icon": "boss/Savage_Beastfly.png",
@@ -401,6 +425,7 @@
         },
         {
           "act": 2,
+          "area": "High Halls",
           "description": "Second Sentinel first appears as a statue in the west portion of the Cogwork Core.",
           "flag": "defeatedSongChevalierBoss",
           "icon": "boss/Second_Sentinel.png",
@@ -416,6 +441,7 @@
         },
         {
           "act": 2,
+          "area": "Greymoor",
           "description": "Once the Wish Trail's End is completed, Shakra can be met just outside the Greymoor entrance to Bellhart by ringing her post, where she will challenge Hornet to a friendly duel.",
           "flag": "Shakra",
           "icon": "boss/Shakra.png",
@@ -433,6 +459,7 @@
         },
         {
           "act": 3,
+          "area": "Shellwood",
           "description": "Seth is fought in a hidden area in Grand Gate, accessed through a breakable wall in the lift shaft. After his defeat, he becomes an NPC that will visit Greymoor, Shellwood, Grand Gate (if the Everbloom has not been obtained), and lastly Fleatopia.",
           "flag": "defeatedSeth",
           "icon": "boss/Shrine_Guardian_Seth.png",
@@ -448,6 +475,7 @@
         },
         {
           "act": 1,
+          "area": "Shellwood",
           "description": "Sister Splinter is a boss located at the top of Shellwood.",
           "flag": "defeatedSplinterQueen",
           "icon": "boss/Sister_Splinter.png",
@@ -463,6 +491,7 @@
         },
         {
           "act": 3,
+          "area": "Far Fields",
           "description": "Skarrsinger Karmelita is found in the northeast of Far Fields. The path to her starts at her statue in Hunter's March in a hidden passage requiring the Silk Soar skill to enter.",
           "flag": "defeatedAntQueen",
           "icon": "boss/Skarrsinger_Karmelita.png",
@@ -478,6 +507,7 @@
         },
         {
           "act": 1,
+          "area": "The Marrow",
           "description": "Skull Tyrant can be found in The Marrow. A second one may appear in Bone Bottom.",
           "flag": "skullKingDefeated",
           "icon": "boss/Skull_Tyrant.png",
@@ -493,6 +523,7 @@
         },
         {
           "act": 3,
+          "area": "Bone Bottom",
           "description": "Summoned Saviour can be found southwest of Bonegrave, a sub area of Moss Grotto, behind a breakable wall. It is only accessible in Steel Soul Mode and after finding three resting sites for the A Vassal Lost Task.",
           "flag": "Abyss Mass",
           "icon": "boss/Summoned_Saviour.png",
@@ -510,6 +541,7 @@
         },
         {
           "act": 2,
+          "area": "Whiteward",
           "description": "The Unravelled can be found in a locked room in the south-west of Whiteward, requiring Surgeon's Key to access.",
           "flag": "wardBossDefeated",
           "icon": "boss/The_Unravelled.png",
@@ -525,6 +557,7 @@
         },
         {
           "act": 2,
+          "area": "Whispering Vaults",
           "description": "Trobbio is located in The Stage between Choral Chambers and Whispering Vaults.",
           "flag": "defeatedTrobbio",
           "icon": "boss/Trobbio.png",
@@ -540,6 +573,7 @@
         },
         {
           "act": 2,
+          "area": "Mount Fay",
           "description": "Voltvyrm is found in Voltnest within Sands of Karak.",
           "flag": "defeatedZapCoreEnemy",
           "icon": "boss/Voltvyrm.png",
@@ -555,6 +589,7 @@
         },
         {
           "act": 3,
+          "area": "Sand Of Karak",
           "description": "Located in a hidden zone inside of Sands of Karak, requiring Silk Soar to reach. They stand vigil like a statue. Using the Needolin wakes them and begins the fight.",
           "flag": "defeatedGreyWarrior",
           "icon": "boss/Watcher_at_the_Edge.png",
@@ -570,6 +605,7 @@
         },
         {
           "act": 1,
+          "area": "Bellhart",
           "description": "Widow can be found in Bellhart above the town after entering and traversing the Bell Veins area. The entrance is found in the upper right corner of Shellwood, though an additional route - just to the right of Shellwood's right-most bench - can be unlocked after reaching the tunnel above Widow's arena.",
           "flag": "spinnerDefeated",
           "icon": "boss/Widow.png",
@@ -651,6 +687,7 @@
       "items": [
         {
           "act": 3,
+          "area": "Verdania",
           "description": "The Clover Dancers are encountered at the very top of Lost Verdania, after collecting 12 memory orbs throughout the map.",
           "flag": "defeatedCloverDancers",
           "icon": "boss/Clover_Dancers.png",
@@ -666,6 +703,7 @@
         },
         {
           "act": 3,
+          "area": "Blasted Steps",
           "description": "Lost Garmond can be found in the Blasted Steps, in a room west of the Bellway. He can only be fought during the Hero's Call wish.",
           "flag": "garmondBlackThreadDefeated",
           "icon": "boss/Lost_Garmond.png",
@@ -697,6 +735,7 @@
         },
         {
           "act": 2,
+          "area": "Sand Of Karak",
           "description": "The Raging Conchfly boss can be found in the north-west area of the Sands of Karak.",
           "flag": "defeatedCoralDrillerSolo",
           "icon": "boss/Great_Conchfly.png",
@@ -712,6 +751,7 @@
         },
         {
           "act": 3,
+          "area": "Whispering Vaults",
           "description": "Tormented Trobbio is located in the Stage, after promising the Pain, Anguish and Misery wish.",
           "flag": "defeatedTormentedTrobbio",
           "icon": "boss/Tormented_Trobbio.png",

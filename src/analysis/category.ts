@@ -2,10 +2,13 @@ import type { Act } from "../types/Act.ts";
 import type { Item } from "../types/Item.ts";
 import type { ItemResult, SaveAnalysis } from "./analyze-save.ts";
 import { getResultWithoutSave } from "./analyze-save.ts";
+import { getItemArea } from "./areas.ts";
 import { getManualKey } from "./items.ts";
 
 interface CategoryViewOptions {
   readonly acts: readonly Act[];
+  /** Only show the items of this area. */
+  readonly area?: string;
   readonly showMissingOnly: boolean;
 }
 
@@ -98,6 +101,7 @@ export function getCategoryView(
   const items = categoryItems.filter(
     (item) =>
       options.acts.includes(item.act)
+      && (options.area === undefined || getItemArea(item) === options.area)
       && matchesMode(analysis, item)
       && (!options.showMissingOnly
         || !tracking

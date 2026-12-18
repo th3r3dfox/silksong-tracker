@@ -6,6 +6,7 @@
       "items": [
         {
           "act": 1,
+          "area": "Far Fields",
           "description": "Far Fields church (either in shopkeeper room or before opening gate might be missable).",
           "flag": "churchRhinoKilled",
           "icon": "mini-bosses/Rhinogrund.png",
@@ -851,6 +852,7 @@
         },
         {
           "act": 3,
+          "area": "Sinner's Road",
           "description": "Sinner's Road.",
           "flag": "silkFarmAbyssCoresCleared",
           "icon": "mini-bosses/Void_Mass.png",

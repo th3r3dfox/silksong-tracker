@@ -11,6 +11,7 @@ import {
   getItemCompletionPercent,
 } from "../completion.ts";
 import { getStoredActFilter } from "../components/acts-dropdown.ts";
+import { getAreaFilter } from "../components/area-filter.ts";
 import { showItemModal } from "../components/item-modal.ts";
 import {
   getActiveAnalysis,
@@ -120,6 +121,7 @@ export function updateTabProgress(): void {
         const analysis = getActiveAnalysis();
         const view = getCategoryView(analysis, items, {
           acts: getStoredActFilter(),
+          area: getAreaFilter(),
           showMissingOnly,
         });
         count.textContent = ` ${view.obtained}/${view.total}`;

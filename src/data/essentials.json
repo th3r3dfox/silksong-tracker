@@ -16,6 +16,7 @@
         },
         {
           "act": 1,
+          "area": "Far Fields",
           "description": "The Seamstress in the Far Fields will sew an array of spines into Hornet's cloak as a reward for completing the Flexile Spines wish. Hokers must be attacked in order to collect the 25 necessary Spine Cores.",
           "flag": "hasBrolly",
           "icon": "icons/Drifter's_Cloak.png",
@@ -31,6 +32,7 @@
         },
         {
           "act": 2,
+          "area": "Mount Fay",
           "description": "The Faydown Cloak can be acquired at the peak of Mount Fay, which involves a series of platforming challenges using the Clawline to cross large gaps, bounce off obstacles, and gain altitude, all while working under the time pressure from the mountain's freezing climate. Upon reaching the peak, Hornet must play her Needolin to call down a Fayforn that will grant her this item.",
           "flag": "hasDoubleJump",
           "icon": "icons/Faydown_Drifter's_Cloak.png",
@@ -67,6 +69,7 @@
         },
         {
           "act": 1,
+          "area": "Sinner's Road",
           "description": "Found in Sinner's Road.",
           "flag": "CollectedDustCageKey",
           "icon": "icons/Simple_Key.png",
@@ -124,6 +127,7 @@
         },
         {
           "act": 3,
+          "area": "Deep Docks",
           "description": "Found and used in the Deep Docks.",
           "flag": "BallowGivenKey",
           "icon": "icons/Diving_Bell_Key.png",
@@ -154,6 +158,7 @@
         },
         {
           "act": 2,
+          "area": "Whiteward",
           "description": "Found on the corpse of a Surgeon in the Whiteward.",
           "flag": "collectedWardBossKey",
           "icon": "icons/Surgeon's_Key.png",
@@ -169,6 +174,7 @@
         },
         {
           "act": 2,
+          "area": "Putrified Duct",
           "description": "Found in the Putrified Ducts region.",
           "flag": "HasSlabKeyC",
           "icon": "icons/Key_of_Apostate.png",
@@ -184,6 +190,7 @@
         },
         {
           "act": 1,
+          "area": "The Slab",
           "description": "Found and used in the Slab.",
           "flag": "HasSlabKeyA",
           "icon": "icons/Key_of_Indolent.png",
@@ -199,6 +206,7 @@
         },
         {
           "act": 1,
+          "area": "The Slab",
           "description": "Found and used in the Slab.",
           "flag": "HasSlabKeyB",
           "icon": "icons/Key_of_Heretic.png",
@@ -301,6 +309,7 @@
         },
         {
           "act": 1,
+          "area": "Far Fields",
           "description": "Purchased from Mort in Far Fields for 150 Rosaries, or from Grindle in Blasted Steps for 250 Rosaries if not purchased before Act 3 begins.",
           "flag": "PurchasedPilgrimsRestMemoryLocket",
           "icon": "icons/Memory_Locket.png",
@@ -332,6 +341,7 @@
         },
         {
           "act": 1,
+          "area": "Weavenest Atla",
           "description": "Bone Bottom, awarded after completing the Volatile Flintbeetles wish.",
           "flag": "Rock Rollers",
           "icon": "icons/Memory_Locket.png",
@@ -643,6 +653,7 @@
         },
         {
           "act": 2,
+          "area": "Choral Chambers",
           "description": "Reward for completing the Great Taste of Pharloom wish.",
           "flag": "Great Gourmand",
           "icon": "icons/Pale_Oil.png",
@@ -658,6 +669,7 @@
         },
         {
           "act": 3,
+          "area": "Putrified Duct",
           "description": "Reward for completing the Ecstasy of the End wish.",
           "flag": "Flea Games Pre",
           "icon": "icons/Pale_Oil.png",
@@ -811,6 +823,7 @@
       "items": [
         {
           "act": 1,
+          "area": "The Marrow",
           "description": "The Marrow. Can be reached after a few platforming from the beginning of the room.",
           "flag": "SavedFlea_Bone_06",
           "icon": "icons/fleas.png",
@@ -826,6 +839,7 @@
         },
         {
           "act": 1,
+          "area": "Deep Docks",
           "description": "Deep Docks. Behind a breakable wall in the leftside of the Deep Docks bellway station.",
           "flag": "SavedFlea_Dock_16",
           "icon": "icons/fleas.png",
@@ -841,6 +855,7 @@
         },
         {
           "act": 1,
+          "area": "Deep Docks",
           "description": "Deep Docks. Run left from Swift Step and hit the lever in the upper right corner of the room.",
           "flag": "SavedFlea_Bone_East_05",
           "icon": "icons/fleas.png",
@@ -856,6 +871,7 @@
         },
         {
           "act": 2,
+          "area": "Deep Docks",
           "description": "Deep Docks.",
           "flag": "SavedFlea_Dock_03d",
           "icon": "icons/fleas.png",
@@ -871,6 +887,7 @@
         },
         {
           "act": 1,
+          "area": "Hunter's March",
           "description": "Hunter's March. Can be reached after a series of pogo.",
           "flag": "SavedFlea_Ant_03",
           "icon": "icons/fleas.png",
@@ -886,6 +903,7 @@
         },
         {
           "act": 1,
+          "area": "Far Fields",
           "description": "Far Fields. The flea is inside a cage. There is a cage trap just in front of the flea.",
           "flag": "SavedFlea_Bone_East_17b",
           "icon": "icons/fleas.png",
@@ -901,6 +919,7 @@
         },
         {
           "act": 1,
+          "area": "Far Fields",
           "description": "Far Fields. Can't be accessed through Pilgrim's Rest because of a locked gate, instead the player must access a secret area in Far Fields's Bellway station to reach inside. The locked gate can be opened with a lever, opening the area.",
           "flag": "SavedFlea_Bone_East_10_Church",
           "icon": "icons/fleas.png",
@@ -916,6 +935,7 @@
         },
         {
           "act": 1,
+          "area": "Wormways",
           "description": "Wormways. The Flea is being carried by an Aknid, defeat it to rescue the flea.",
           "flag": "SavedFlea_Crawl_06",
           "icon": "icons/fleas.png",
@@ -931,6 +951,7 @@
         },
         {
           "act": 1,
+          "area": "Greymoor",
           "description": "Greymoor. Pogo off of the balloons and hug the rightside wall.",
           "flag": "SavedFlea_Greymoor_15b",
           "icon": "icons/fleas.png",
@@ -946,6 +967,7 @@
         },
         {
           "act": 1,
+          "area": "Greymoor",
           "description": "Greymoor. Reach the top of the right tower in Greymoor.",
           "flag": "SavedFlea_Greymoor_06",
           "icon": "icons/fleas.png",
@@ -961,6 +983,7 @@
         },
         {
           "act": 1,
+          "area": "Greymoor",
           "description": "Greymoor. This flea is Kratt, who is an NPC rather than a normal lost flea.",
           "flag": "CaravanLechReturnedToCaravan",
           "icon": "icons/Kratt.png",
@@ -976,6 +999,7 @@
         },
         {
           "act": 1,
+          "area": "Bellhart",
           "description": "Bellhart. Defeat Sister Splinter (Or obtain Cling Grip through a skip otherwise), and head right. Located in the upper most tunnel of the Bellveins in bellhart.",
           "flag": "SavedFlea_Belltown_04",
           "icon": "icons/fleas.png",
@@ -991,6 +1015,7 @@
         },
         {
           "act": 1,
+          "area": "Shellwood",
           "description": "Shellwood. Located below some platforms with stationary enemies.",
           "flag": "SavedFlea_Shellwood_03",
           "icon": "icons/fleas.png",
@@ -1006,6 +1031,7 @@
         },
         {
           "act": 1,
+          "area": "Blasted Steps",
           "description": "Blasted Steps. Located at the top of the room to the left of Blasted Steps's bellway station.",
           "flag": "SavedFlea_Coral_35",
           "icon": "icons/fleas.png",
@@ -1021,6 +1047,7 @@
         },
         {
           "act": 1,
+          "area": "Sinner's Road",
           "description": "Sinner's Road. A Muckroach is wandering around nearby and will attack when Hornet rescuing the flea.",
           "flag": "SavedFlea_Dust_12",
           "icon": "icons/fleas.png",
@@ -1036,6 +1063,7 @@
         },
         {
           "act": 1,
+          "area": "Bilewater",
           "description": "Bilewater. Located behind a breakable wall.",
           "flag": "SavedFlea_Shadow_28",
           "icon": "icons/fleas.png",
@@ -1051,6 +1079,7 @@
         },
         {
           "act": 1,
+          "area": "Bilewater",
           "description": "Bilewater. Located left of the upper entrance to the Exhaust Organ.",
           "flag": "SavedFlea_Dust_09",
           "icon": "icons/fleas.png",
@@ -1066,6 +1095,7 @@
         },
         {
           "act": 2,
+          "area": "Bilewater",
           "description": "Bilewater. Located above of the secret bench room in Bilewater.",
           "flag": "SavedFlea_Shadow_10",
           "icon": "icons/fleas.png",
@@ -1081,6 +1111,7 @@
         },
         {
           "act": 2,
+          "area": "Underworks",
           "description": "Underworks. Can't be initially reached from Underworks. Can be reached after passing a passage from Wisp Thicket and a challenging area with saw cubes.",
           "flag": "SavedFlea_Under_23",
           "icon": "icons/fleas.png",
@@ -1096,6 +1127,7 @@
         },
         {
           "act": 2,
+          "area": "Underworks",
           "description": "Underworks.",
           "flag": "SavedFlea_Under_21",
           "icon": "icons/fleas.png",
@@ -1111,6 +1143,7 @@
         },
         {
           "act": 2,
+          "area": "Choral Chambers",
           "description": "Choral Chambers.",
           "flag": "SavedFlea_Song_14",
           "icon": "icons/fleas.png",
@@ -1126,6 +1159,7 @@
         },
         {
           "act": 2,
+          "area": "Choral Chambers",
           "description": "Choral Chambers. Behind a breakable wall.",
           "flag": "SavedFlea_Song_11",
           "icon": "icons/fleas.png",
@@ -1141,6 +1175,7 @@
         },
         {
           "act": 2,
+          "area": "Memorium",
           "description": "Memorium. Huge Flea fight. Must be defeated after being freed.",
           "flag": "tamedGiantFlea",
           "icon": "icons/Huge_Flea.png",
@@ -1156,6 +1191,7 @@
         },
         {
           "act": 1,
+          "area": "The Slab",
           "description": "The Slab.",
           "flag": "SavedFlea_Slab_Cell",
           "icon": "icons/fleas.png",
@@ -1171,6 +1207,7 @@
         },
         {
           "act": 2,
+          "area": "The Slab",
           "description": "The Slab.",
           "flag": "SavedFlea_Slab_06",
           "icon": "icons/fleas.png",
@@ -1186,6 +1223,7 @@
         },
         {
           "act": 2,
+          "area": "Mount Fay",
           "description": "Mount Fay. The flea is frozen within an ice cube.",
           "flag": "SavedFlea_Peak_05c",
           "icon": "icons/fleas.png",
@@ -1201,6 +1239,7 @@
         },
         {
           "act": 2,
+          "area": "Sand Of Karak",
           "description": "Sands of Karak.",
           "flag": "SavedFlea_Coral_24",
           "icon": "icons/fleas.png",
@@ -1216,6 +1255,7 @@
         },
         {
           "act": 2,
+          "area": "Putrified Duct",
           "description": "Putrified Ducts. Can be reached after a series of platforming and getting pulled up by several Barnak.",
           "flag": "MetTroupeHunterWild",
           "icon": "icons/Vog.png",
@@ -1231,6 +1271,7 @@
         },
         {
           "act": 2,
+          "area": "Choral Chambers",
           "description": "Choral Chambers.",
           "flag": "SavedFlea_Library_09",
           "icon": "icons/fleas.png",
@@ -1246,6 +1287,7 @@
         },
         {
           "act": 2,
+          "area": "Whispering Vaults",
           "description": "Whispering Vaults.",
           "flag": "SavedFlea_Library_01",
           "icon": "icons/fleas.png",

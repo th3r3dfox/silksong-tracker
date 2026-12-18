@@ -71,6 +71,10 @@ export const mapActSelector = getHTMLElementOfType(
   "map-act-select",
   HTMLSelectElement,
 );
+export const areaFilter = getHTMLElementOfType(
+  "area-filter",
+  HTMLSelectElement,
+);
 export const worldMap = getHTMLElementOfType("worldMap", HTMLImageElement);
 export const worldMapStage = getHTMLElement("worldMapStage");
 export const mapWrapper = getHTMLElement("map-wrapper");

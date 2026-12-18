@@ -6,6 +6,7 @@
       "items": [
         {
           "act": 1,
+          "area": "Bone Bottom",
           "description": "On a high-up ledge. Left from Mosshome.",
           "flag": "Seal Chit Aspid_01",
           "icon": "completion/Choral_Commandment.png",
@@ -22,6 +23,7 @@
         },
         {
           "act": 2,
+          "area": "Whiteward",
           "description": "Top-Left Room of Whiteward.",
           "flag": "Seal Chit Ward Corpse",
           "icon": "completion/Choral_Commandment.png",
@@ -38,6 +40,7 @@
         },
         {
           "act": 3,
+          "area": "Whiteward",
           "description": "At the end of a room above the Hidden Passage in Whiteward, easiest to reach via Silk Soar.",
           "flag": "Seal Chit Silk Siphon",
           "icon": "completion/Choral_Commandment.png",
@@ -54,6 +57,7 @@
         },
         {
           "act": 2,
+          "area": "Choral Chambers",
           "description": "Can be purchased from Jubilana (Songclave) for 210 Rosaries. Requires 'The Lost Merchant Wish' completed.",
           "flag": "Seal Chit City Merchant",
           "icon": "completion/Choral_Commandment.png",
@@ -86,6 +90,7 @@
         },
         {
           "act": 2,
+          "area": "Shellwood",
           "description": "Shellwood Witch Tunnel. Requires Cling Grip.",
           "flag": "Weaver Totem Witch",
           "icon": "completion/Weaver_Effigy.png",
@@ -102,6 +107,7 @@
         },
         {
           "act": 2,
+          "area": "The Slab",
           "description": "Bottom right of the Slab. Found on a corpse.",
           "flag": "Weaver Totem Slab_Bottom",
           "icon": "completion/Weaver_Effigy.png",
@@ -118,6 +124,7 @@
         },
         {
           "act": 1,
+          "area": "Greymoor",
           "description": "Greymore Secret Room. Swim all the way to the right.",
           "flag": "Bone Record Greymoor_flooded_corridor",
           "icon": "completion/Bone_Scroll.png",
@@ -150,6 +157,7 @@
         },
         {
           "act": 2,
+          "area": "Underworks",
           "description": "Left side of Underworks, behind a breakable wall.",
           "flag": "Bone Record Understore_Map_Room",
           "icon": "completion/Bone_Scroll.png",
@@ -166,6 +174,7 @@
         },
         {
           "act": 2,
+          "area": "Wisp Thicket",
           "description": "Top of Wisp Thicket platform challenge.",
           "flag": "Bone Record Wisp Top",
           "icon": "completion/Bone_Scroll.png",
@@ -198,6 +207,7 @@
         },
         {
           "act": 1,
+          "area": "Far Fields",
           "description": "Secret room in Far Fields Weaver nest (Sprint Challenge).",
           "flag": "Weaver Record Sprint_Challenge",
           "icon": "completion/Rune_Harp.png",
@@ -214,6 +224,7 @@
         },
         {
           "act": 3,
+          "area": "High Halls",
           "description": "Found where Conductor Ballador would be in Act 3.",
           "flag": "Weaver Record Conductor",
           "icon": "completion/Rune_Harp.png",
@@ -230,6 +241,7 @@
         },
         {
           "act": 3,
+          "area": "The Abyss",
           "description": "Behind a platforming sequence in the Abyss.",
           "flag": "Ancient Egg Abyss Middle",
           "icon": "completion/Arcane_Egg_Silksong.png",
@@ -276,6 +288,7 @@
       "items": [
         {
           "act": 2,
+          "area": "Blasted Steps",
           "description": "Sold by Grindle for 240 Rosaries (Blasted Steps).",
           "flag": "Psalm Cylinder Grindle",
           "icon": "completion/Psalm_Cylinder.png",
@@ -291,6 +304,7 @@
         },
         {
           "act": 2,
+          "area": "Whispering Vaults",
           "description": "Obtained from Vaultkeeper Cardinius in the Whispering Vaults.",
           "flag": "Psalm Cylinder Librarian",
           "icon": "completion/Psalm_Cylinder.png",
@@ -306,6 +320,7 @@
         },
         {
           "act": 2,
+          "area": "Choral Chambers",
           "description": "At the end of a parkour challenge at the top of the Whispering Vaults. Requires Clawline.",
           "flag": "Psalm Cylinder Library Roof",
           "icon": "completion/Psalm_Cylinder.png",
@@ -322,6 +337,7 @@
         },
         {
           "act": 2,
+          "area": "High Halls",
           "description": "Behind a breakable wall in High Halls. Requires Clawline.",
           "flag": "Psalm Cylinder Hang",
           "icon": "completion/Psalm_Cylinder.png",
@@ -338,6 +354,7 @@
         },
         {
           "act": 2,
+          "area": "Underworks",
           "description": "Behind a breakable wall at the top of Underworks.",
           "flag": "Psalm Cylinder Ward",
           "icon": "completion/Psalm_Cylinder.png",
@@ -366,6 +383,7 @@
         },
         {
           "act": 2,
+          "area": "Whispering Vaults",
           "description": "Whispering Vaults: part of the Vaultkeeper's Melody objective.",
           "flag": "Librarian Melody Cylinder",
           "icon": "completion/Sacred_Cylinder.png",
@@ -865,6 +883,7 @@
       "items": [
         {
           "act": 3,
+          "area": "Greymoor",
           "description": "Given by Nuu after completing most of the entries in the Hunter's Journal.",
           "flag": "Hunter Memento",
           "icon": "completion/Memento_Hunters.png",
@@ -880,6 +899,7 @@
         },
         {
           "act": 3,
+          "area": "Sand Of Karak",
           "description": "Dropped by Watcher at the Edge after defeating them in combat.",
           "flag": "Grey Memento",
           "icon": "completion/Memento_Grey.png",
@@ -895,6 +915,7 @@
         },
         {
           "act": 3,
+          "area": "Putrified Duct",
           "description": "A token awarded by the Guardian for triumph in the Flea Games.",
           "flag": "Memento Seth",
           "icon": "completion/Memento_Guardian.png",
@@ -910,6 +931,7 @@
         },
         {
           "act": 3,
+          "area": "Far Fields",
           "description": "Gifted by the Sprintmaster after proving unmatched agility.",
           "flag": "Sprintmaster Memento",
           "icon": "completion/Memento_Sprintmaster.png",
@@ -970,6 +992,7 @@
         },
         {
           "act": 3,
+          "area": "Shellwood",
           "description": "Awarded after defeating Nyleth in Shellwood. (This is missable since you can only get one heart-related memento.)",
           "flag": "Flower Heart",
           "group": "BossHeart",
@@ -987,6 +1010,7 @@
         },
         {
           "act": 3,
+          "area": "Sand Of Karak",
           "description": "Awarded after defeating Crust King Khann in Coral Tower. (This is missable since you can only get one heart-related memento per save file.)",
           "flag": "Coral Heart",
           "group": "BossHeart",
@@ -1021,6 +1045,7 @@
         },
         {
           "act": 3,
+          "area": "Verdania",
           "description": "Awarded after defeating the Clover Dancers in Lost Verdania. (This is missable since you can only get one heart-related memento per save file.)",
           "flag": "Clover Heart",
           "group": "BossHeart",
@@ -1102,6 +1127,7 @@
         },
         {
           "act": 1,
+          "area": "Bone Bottom",
           "description": "Moss Grotto (Mosshome): Held by a flying enemy(Aknid).",
           "flag": "mosstownAspidBerryCollected",
           "icon": "completion/Mossberry.png",
@@ -1426,6 +1452,7 @@
         },
         {
           "act": 2,
+          "area": "Underworks",
           "description": "Obtained from a Lore Tablet.",
           "flag": "HasCitadelUnderstoreMap",
           "icon": "completion/Underworks_Map.png",
@@ -1451,6 +1478,7 @@
         },
         {
           "act": 1,
+          "area": "The Slab",
           "description": "Obtained from the shell of a dead bug.",
           "flag": "HasSlabMap",
           "icon": "completion/The_Slab_Map.png",
@@ -1486,6 +1514,7 @@
         },
         {
           "act": 3,
+          "area": "Verdania",
           "description": "Obtained from an abandoned camp.",
           "flag": "HasCloverMap",
           "icon": "completion/Verdania_Map.png",
@@ -1501,6 +1530,7 @@
         },
         {
           "act": 3,
+          "area": "The Abyss",
           "description": "Obtained from a Lore Tablet.",
           "flag": "HasAbyssMap",
           "icon": "completion/Weavenest_Atla_Map.png",
@@ -1516,6 +1546,7 @@
         },
         {
           "act": 2,
+          "area": "Cogwork Core",
           "description": "Obtained from a mechanism.",
           "flag": "HasCogMap",
           "icon": "completion/Cogwork_Core_Map.png",
@@ -1531,6 +1562,7 @@
         },
         {
           "act": 2,
+          "area": "Whispering Vaults",
           "description": "Obtained from a map machine.",
           "flag": "HasLibraryMap",
           "icon": "completion/Whispering_Vaults_Map.png",
@@ -1546,6 +1578,7 @@
         },
         {
           "act": 3,
+          "area": "The Cradle",
           "description": "Obtained from a map machine in Act 2. Found next to a broken map machine in Act 3.",
           "flag": "HasCradleMap",
           "icon": "completion/The_Cradle_Map.png",
@@ -1561,6 +1594,7 @@
         },
         {
           "act": 2,
+          "area": "Memorium",
           "description": "Obtained from a map machine.",
           "flag": "HasArboriumMap",
           "icon": "completion/Memorium_Map.png",
@@ -1576,6 +1610,7 @@
         },
         {
           "act": 2,
+          "area": "Putrified Duct",
           "description": "Obtained from a desk.",
           "flag": "HasAqueductMap",
           "icon": "completion/Underworks_Map.png",
@@ -1591,6 +1626,7 @@
         },
         {
           "act": 1,
+          "area": "Weavenest Atla",
           "description": "Obtained from a Lore Tablet.",
           "flag": "HasWeavehomeMap",
           "icon": "completion/Weavenest_Atla_Map.png",
@@ -1656,6 +1692,7 @@
         },
         {
           "act": 2,
+          "area": "High Halls",
           "description": "Obtained from a map machine.",
           "flag": "HasHangMap",
           "icon": "completion/High_Halls_Map.png",
@@ -1671,6 +1708,7 @@
         },
         {
           "act": 1,
+          "area": "Choral Chambers",
           "description": "Obtained from a map machine.",
           "flag": "HasHallsMap",
           "icon": "completion/Choral_Chambers_Map.png",
@@ -1686,6 +1724,7 @@
         },
         {
           "act": 1,
+          "area": "Choral Chambers",
           "description": "Obtained from a map machine.",
           "flag": "HasHallsMap",
           "icon": "completion/Choral_Chambers_Map.png",
@@ -1701,6 +1740,7 @@
         },
         {
           "act": 2,
+          "area": "Grand Gate",
           "description": "Obtained from a map machine.",
           "flag": "HasSongGateMap",
           "icon": "completion/Choral_Chambers_Map.png",
@@ -1716,6 +1756,7 @@
         },
         {
           "act": 2,
+          "area": "Whiteward",
           "description": "Obtained from a map machine.",
           "flag": "HasWardMap",
           "icon": "completion/Whiteward_Map.png",
@@ -2585,6 +2626,7 @@
         },
         {
           "act": 1,
+          "area": "Hunter's March",
           "description": "Wave arena in Hunter's March Treasure Vault (Ant_21). The exit closes until every wave is cleared.",
           "flag": "ant21_InitBattleCompleted",
           "icon": "scenes/huntersmarch/Ant_21.png",
@@ -2600,6 +2642,7 @@
         },
         {
           "act": 3,
+          "area": "Cogwork Core",
           "description": "Wave arena in Cogwork Core Second Sentinel (Cog_10). The exit closes until every wave is cleared.",
           "flag": "completedCog10_abyssBattle",
           "icon": "scenes/cogworkcore/Cog_10.png",
@@ -2615,6 +2658,7 @@
         },
         {
           "act": 1,
+          "area": "Far Fields",
           "description": "Far Fields, lava challenge arena. Break the blast rock at the entrance first.",
           "flag": "completedLavaChallenge",
           "icon": "scenes/farfields/Bone_East_14b_lava_room.png",
@@ -2630,6 +2674,7 @@
         },
         {
           "act": 2,
+          "area": "Whispering Vaults",
           "description": "Whispering Vaults, second arena in the main hall. Unlocks after the first arena and releasing the mosquitoes.",
           "flag": "completedLibraryAcolyteBattle",
           "icon": "scenes/whisperingvaults/Library_02.png",
@@ -2645,6 +2690,7 @@
         },
         {
           "act": 2,
+          "area": "Whispering Vaults",
           "description": "Whispering Vaults, first arena in the main hall.",
           "flag": "completedLibraryEntryBattle",
           "icon": "scenes/whisperingvaults/Library_02.png",
@@ -2710,6 +2756,7 @@
         },
         {
           "act": 2,
+          "area": "Choral Chambers",
           "description": "Wave arena in Choral Chambers Outside Spa (Song_04). The exit closes until every wave is cleared.",
           "flag": "song_04_battleCompleted",
           "icon": "scenes/choralchambers/Song_04.png",
@@ -2725,6 +2772,7 @@
         },
         {
           "act": 2,
+          "area": "Underworks",
           "description": "Wave arena in Underworks Western Gauntlet (Under_07). The exit closes until every wave is cleared.",
           "flag": "under07_battleCompleted",
           "icon": "scenes/underworks/Under_07.png",
@@ -3853,6 +3901,7 @@
         },
         {
           "act": 1,
+          "area": "Hunter's March",
           "description": "Hunter's March. The bench is trapped: hit the nearby lever to defuse the trap before resting.",
           "flag": "antBenchTrapDefused",
           "icon": "completion/Bench.png",
@@ -3868,6 +3917,7 @@
         },
         {
           "act": 1,
+          "area": "Sinner's Road",
           "description": "Sinner's Road bench room. The bench is clogged: clear it and pay 40 rosaries to fix it.",
           "flag": "FixedDustBellBench",
           "icon": "completion/Bench.png",
@@ -17628,6 +17678,7 @@
         },
         {
           "act": 1,
+          "area": "Far Fields",
           "description": "Lever in Far Fields Pilgrim's Rest Church (Bone_East_10_Church). Hit it to open a gate, lift or shortcut.",
           "flag": "Bone_East_10_Church",
           "icon": "completion/Lever.png",

@@ -17,6 +17,12 @@ const mapViewer = z
 const itemBase = {
   act: z.literal([1, 2, 3]),
 
+  /**
+   * The area of an item whose scene is not in the Rooms list, worked out from the room that
+   * contains its map pin.
+   */
+  area: z.string().optional(),
+
   /** Overrides the completion percentage of the category (e.g. 0 for starting items). */
   completionPercent: z.number().optional(),
 
