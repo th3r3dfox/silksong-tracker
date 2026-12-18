@@ -31,8 +31,15 @@ import type { Item } from "../types/Item.ts";
 
 const allProgressGrid = getHTMLElement("allprogress-grid");
 
-/** For each item key, the functions that re-render the sections containing that item. */
-const sectionRenderers = new Map<string, Array<() => unknown>>();
+// The blocks are mutable.
+// eslint-disable-next-line complete/type-declaration-immutability
+interface RenderedSection {
+  readonly itemKeys: ReadonlySet<string>;
+  readonly block: VirtualBlock;
+  readonly render: () => void;
+}
+
+let renderedSections: RenderedSection[] = [];
 
 /** The table of contents link of each category heading. */
 let tocLinks: ReadonlyMap<HTMLElement, HTMLAnchorElement> = new Map();
@@ -52,8 +59,7 @@ interface ViewOptions {
 }
 
 /**
- * Creates the section of a category and registers it to be re-rendered when one of its items is
- * toggled.
+ * Creates the section of a category and registers it to be re-rendered when an item is toggled.
  *
  * @returns Undefined if the filters leave nothing to show in the category.
  */
@@ -123,12 +129,13 @@ function createCategorySection(
     renderSection(mountedBlock);
   });
 
-  for (const item of items) {
-    const itemKey = getItemKey(item);
-    const renderers = sectionRenderers.get(itemKey) ?? [];
-    renderers.push(() => renderSection(block));
-    sectionRenderers.set(itemKey, renderers);
-  }
+  renderedSections.push({
+    itemKeys: new Set(items.map((item) => getItemKey(item))),
+    block,
+    render: () => {
+      renderSection(block);
+    },
+  });
 
   if (renderSection(block) === 0) {
     return undefined;
@@ -153,7 +160,7 @@ export function updateTabProgress(): void {
     spoilerOn: showSpoilers.checked,
   };
   allProgressGrid.replaceChildren();
-  sectionRenderers.clear();
+  renderedSections = [];
   tocLinks = new Map();
   resetVirtualBlocks();
 
@@ -184,12 +191,16 @@ export function updateTabProgress(): void {
 }
 
 function onManualToggle(item: Item) {
-  toggleManualItem(getItemKey(item));
+  const itemKey = getItemKey(item);
+  toggleManualItem(itemKey);
 
-  // Only re-render the sections that contain this item, since rebuilding the whole tab is slow.
-  const renderers = sectionRenderers.get(getItemKey(item)) ?? [];
-  for (const renderSection of renderers) {
-    renderSection();
+  // Rebuilding the whole tab is slow, so only the sections that can change are re-rendered: the
+  // ones that contain this item, for their count, and the mounted ones, since any item can change
+  // which cards are out of reach.
+  for (const { itemKeys, block, render } of renderedSections) {
+    if (block.mounted || itemKeys.has(itemKey)) {
+      render();
+    }
   }
 
   notifyProgressChanged();
