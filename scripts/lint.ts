@@ -55,6 +55,8 @@ const DISPLAY_PROPERTIES = new ReadonlySet<string>([
   "use",
 ]);
 
+const PLACEHOLDER_ICON = "icons/placeholder.png";
+
 async function getDataJSONFilePaths(): Promise<readonly string[]> {
   const dataPath = path.join(REPO_ROOT, "src", "data");
   const filePaths = await getFilePathsInDirectory(dataPath);
@@ -203,7 +205,14 @@ async function checkItemImages() {
   const publicFiles = new ReadonlySet(filePaths);
 
   const missing = new Set<string>();
-  for (const { icon, mapViewer } of ALL_ITEMS) {
+  for (const item of ALL_ITEMS) {
+    const { icon, mapViewer } = item;
+    if (icon === PLACEHOLDER_ICON) {
+      throw new Error(
+        `Item "${getItemKey(item)}" uses the placeholder icon, which is only for icons that fail to load. Please add a real icon for it.`,
+      );
+    }
+
     for (const src of [`assets/${icon}`, mapViewer?.src]) {
       if (src !== undefined && !publicFiles.has(src)) {
         missing.add(src);
