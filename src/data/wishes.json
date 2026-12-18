@@ -740,7 +740,7 @@
         },
         {
           "act": 2,
-          "description": "Track down the savage Beastfly in the Far Fields and defeat it.",
+          "description": "Track down the Savage Beastfly in the Far Fields and defeat it.",
           "flag": "Beastfly Hunt",
           "icon": "quest/Grand_Hunt_Quest_Icon.png",
           "id": "savage-beastfly",
