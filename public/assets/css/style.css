@@ -15,12 +15,12 @@
 }
 
 main {
+  flex: 1;
+  min-height: 0;
   padding: 24px;
-  height: calc(100vh - 44px);
   overflow-y: auto;
   box-sizing: border-box;
   background: var(--bg-1);
-  min-height: calc(100vh - 44px);
   color: var(--ink-2);
   z-index: 3;
   scrollbar-width: thin;
@@ -120,6 +120,9 @@ body {
 }
 
 .main-wrapper {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
   margin-left: 220px;
 }
 
@@ -129,8 +132,10 @@ body {
   justify-content: space-between;
   top: 0;
   z-index: 10;
-  height: 44px;
-  padding: 0 14px;
+  gap: 14px;
+  min-height: 44px;
+  padding: 6px 14px;
+  box-sizing: border-box;
   background: #18191b;
   border-bottom: 1px solid rgba(255, 255, 255, 0.05);
   box-shadow: 0 1px 0 rgba(255, 255, 255, 0.04);
@@ -141,7 +146,8 @@ body {
   margin-left: auto;
   display: flex;
   align-items: center;
-  gap: 14px;
+  justify-content: flex-end;
+  gap: 8px 14px;
   flex-wrap: wrap;
 }
 
@@ -1448,7 +1454,7 @@ main::-webkit-scrollbar-thumb:hover {
 
 .toc-container {
   position: fixed;
-  top: 44px;
+  top: var(--topbar-rendered-height, 44px);
   right: 0;
   bottom: 0;
   width: 260px;
@@ -1626,9 +1632,7 @@ main::-webkit-scrollbar-thumb:hover {
 }
 
 #modeBanner {
-  position: absolute;
-  top: 9px;
-  left: 14px;
+  flex-shrink: 0;
   background: var(--gold-bg);
   border: 2px solid var(--gold-border);
   color: var(--gold);

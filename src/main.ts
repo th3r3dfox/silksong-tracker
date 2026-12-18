@@ -10,6 +10,7 @@ import { initSaveFileWatcher } from "./components/save-file-watcher.ts";
 import { initShowOnlyMissing } from "./components/show-only-missing.ts";
 import { initShowSpoilers } from "./components/show-spoilers.ts";
 import { initSidebarItems } from "./components/sidebar-items.ts";
+import { initTopbar } from "./components/topbar.ts";
 import { initUploadModal } from "./components/upload-modal.ts";
 import { initUploadSave } from "./components/upload-save.ts";
 import { initRenderTab, renderActiveTab } from "./render-tab.ts";
@@ -28,6 +29,7 @@ function initComponents() {
   initRenderTab();
 
   // Top-nav
+  initTopbar();
   initActsDropdown();
   initAreaFilter();
   initShowOnlyMissing();
