@@ -110,7 +110,6 @@ function createCategorySection(
       const cardOptions = {
         manual: isManualMode(),
         spoilerOn: viewOptions.spoilerOn,
-        tracking: analysis !== undefined,
       };
       subgrid.replaceChildren(
         ...view.cards.map((card) => createItemCard(card, cardOptions)),

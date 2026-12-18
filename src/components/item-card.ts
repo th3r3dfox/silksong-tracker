@@ -12,7 +12,6 @@ const LOCKED_ICON_SRC = getAssetSrc("icons/locked.png");
 
 export interface CardOptions {
   readonly manual: boolean;
-  readonly tracking: boolean;
   readonly spoilerOn: boolean;
 }
 
@@ -39,8 +38,8 @@ function getCompletionTooltip(category: Category, percent: number): string {
 }
 
 function getCardState(
-  { item, result }: CategoryCard,
-  { tracking, spoilerOn }: CardOptions,
+  { result, excludedByGroup }: CategoryCard,
+  { spoilerOn }: CardOptions,
 ): CardState {
   if (result.status === "done") {
     return "done";
@@ -48,7 +47,7 @@ function getCardState(
   if (result.status === "inProgress") {
     return "accepted";
   }
-  if (tracking && item.group !== undefined) {
+  if (excludedByGroup) {
     return "unobtainable";
   }
   return spoilerOn ? "unlocked" : "locked";
