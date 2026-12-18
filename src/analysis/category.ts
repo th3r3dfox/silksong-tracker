@@ -26,9 +26,7 @@ export interface CategoryCard {
 }
 
 interface CategoryView {
-  /** The items that pass the act, mode and missing-only filters. */
-  readonly items: readonly Item[];
-  /** The cards to show: the filtered items, without the done ones in missing-only mode. */
+  /** The items that pass the act, area, mode and missing-only filters. */
   readonly cards: readonly CategoryCard[];
   readonly obtained: number;
   readonly total: number;
@@ -128,8 +126,6 @@ export function getCategoryView(
         !options.showMissingOnly || (!obtained && !excludedByGroup),
     );
 
-  const items = shown.map(({ item }) => item);
-
   const { obtained, total } = sumByGroup(
     shown
       .filter(
@@ -143,23 +139,14 @@ export function getCategoryView(
 
   const outOfReach =
     analysis === undefined ? undefined : getOutOfReachItemKeysIn(analysis);
-  const cards: CategoryCard[] = [];
-  for (const { excludedByGroup, item } of shown) {
-    const result = getItemResultIn(analysis, item);
-    if (options.showMissingOnly && result.status === "done") {
-      continue;
-    }
-
-    cards.push({
-      item,
-      result,
-      excludedByGroup,
-      outOfReach: outOfReach?.has(getItemKey(item)) === true,
-    });
-  }
+  const cards = shown.map(({ excludedByGroup, item }): CategoryCard => ({
+    item,
+    result: getItemResultIn(analysis, item),
+    excludedByGroup,
+    outOfReach: outOfReach?.has(getItemKey(item)) === true,
+  }));
 
   return {
-    items,
     cards,
     obtained,
     total,

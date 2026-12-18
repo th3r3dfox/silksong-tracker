@@ -85,7 +85,7 @@ describe("getCategoryView", () => {
       ...ALL_ACTS,
       area: "Far Fields",
     });
-    expect(view.items).toStrictEqual([inArea]);
+    expect(view.cards.map((card) => card.item)).toStrictEqual([inArea]);
   });
 
   test("hides obtained items in missing-only mode", () => {
@@ -94,7 +94,6 @@ describe("getCategoryView", () => {
       [b, "missing"],
     ]);
     const view = getCategoryView(analysis, [a, b], MISSING_ONLY);
-    expect(view.items).toStrictEqual([b]);
     expect(view.cards.map((card) => card.item)).toStrictEqual([b]);
   });
 
@@ -168,7 +167,7 @@ describe("getCategoryView", () => {
           showMissingOnly: true,
         },
       );
-      expect(view.items).toStrictEqual([]);
+      expect(view.cards.map((card) => card.item)).toStrictEqual([]);
     });
 
     test("leave the other items out of the total when the act filter hides the obtained one", () => {

@@ -115,10 +115,7 @@ function createCategorySection(
     section.style.display =
       visible === 0 && viewOptions.showMissingOnly ? "none" : "";
 
-    return {
-      filteredItems: view.items,
-      visible,
-    };
+    return visible;
   };
 
   // Blocks start unmounted; the observer mounts the ones near the viewport.
@@ -133,11 +130,7 @@ function createCategorySection(
     sectionRenderers.set(itemKey, renderers);
   }
 
-  const { filteredItems, visible } = renderSection(block);
-  if (
-    filteredItems.length === 0
-    || (visible === 0 && viewOptions.showMissingOnly)
-  ) {
+  if (renderSection(block) === 0) {
     return undefined;
   }
 
