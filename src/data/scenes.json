@@ -6866,7 +6866,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Hang_14 .",
           "icon": "scenes/highhalls/Hang_16.png",
           "id": "scene-highhalls-14",
