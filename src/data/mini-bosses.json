@@ -2,12 +2,12 @@
   "$schema": "./data.schema.json",
   "categories": [
     {
-      "description": "Long-Horned beast of Pharloom's lowlands. Relies on its horn to both impale and to wrench the ground beneath it, flinging dangerous debris.",
+      "description": "Long-Horned beast of Pharloom's lowlands. Relies on its horn both to impale and to wrench the ground beneath it, flinging dangerous debris.",
       "items": [
         {
           "act": 1,
           "area": "Far Fields",
-          "description": "Far Fields church (either in shopkeeper room or before opening gate might be missable).",
+          "description": "Far Fields church (either in the shopkeeper room or before opening the gate, might be missable).",
           "flag": "churchRhinoKilled",
           "icon": "mini-bosses/Rhinogrund.png",
           "id": "Rhinogrund-1",
@@ -39,7 +39,7 @@
         },
         {
           "act": 3,
-          "description": "Far Fields (act 3).",
+          "description": "Far Fields (Act 3).",
           "flag": "Rhino",
           "icon": "mini-bosses/Rhinogrund.png",
           "id": "Rhinogrund-3",
@@ -78,7 +78,7 @@
         },
         {
           "act": 2,
-          "description": "Bilewater (after shakra leaves).",
+          "description": "Bilewater (after Shakra leaves).",
           "flag": "Rosary Pilgrim",
           "icon": "mini-bosses/Covetous_Pilgrim.png",
           "id": "Covetous_Pilgrim_2",
@@ -94,7 +94,7 @@
         },
         {
           "act": 3,
-          "description": "Bone bottom Chapel of the Wanderer at Bonegrave.",
+          "description": "Bone Bottom: Chapel of the Wanderer at Bonegrave.",
           "flag": "Rosary Pilgrim",
           "icon": "mini-bosses/Covetous_Pilgrim.png",
           "id": "Covetous_Pilgrim_3",
@@ -112,7 +112,7 @@
       "label": "Covetous Pilgrim"
     },
     {
-      "description": "Clumps of creatures bound together by the Black-thread, their presence in a room can be heard by sounds of howling wind and faint garbled voices.",
+      "description": "Clumps of creatures bound together by the black thread. Their presence in a room can be heard by the sounds of howling wind and faint garbled voices.",
       "items": [
         {
           "act": 3,
@@ -912,7 +912,7 @@
         },
         {
           "act": 2,
-          "description": "Sands of Karak: Near the Eastmost bench of the zone, go left, drop down and look for a suspicious-looking Shell Shard cache.",
+          "description": "Sands of Karak: Near the easternmost bench of the zone, go left, drop down and look for a suspicious-looking Shell Shard cache.",
           "flag": "Shell Fossil Mimic",
           "icon": "mini-bosses/Shardillard.png",
           "id": "Shardillard_3",
@@ -966,7 +966,7 @@
         },
         {
           "act": 2,
-          "description": "Far Fields: On the upper side of a spinal bone platform. If the spinal bone is broken go straight up. Otherwise, it is accessible by coming around top, from the direction of the Weavenest to the right.",
+          "description": "Far Fields: On the upper side of a spinal bone platform. If the spinal bone is broken go straight up. Otherwise, it is accessible by coming around the top, from the direction of the Weavenest to the right.",
           "flag": "Shell Fossil Mimic",
           "icon": "mini-bosses/Shardillard.png",
           "id": "Shardillard_6",

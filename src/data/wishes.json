@@ -67,7 +67,7 @@
         },
         {
           "act": 2,
-          "description": "Rise above the Citadel and confront the one who haunts the land of Pharloom.",
+          "description": "Rise above the Citadel and confront the one who haunts the lands of Pharloom.",
           "flag": "Citadel Ascent Lift",
           "icon": "quest/Seek_Quest_Icon.png",
           "id": "pharlooms-crown-3",
@@ -416,7 +416,7 @@
         },
         {
           "act": 3,
-          "description": "Achieve high score in the Flea Games and become Grand Champion.",
+          "description": "Achieve the high score in all Flea Games and become the Grand Champion.",
           "flag": "Flea Games",
           "icon": "quest/wayfarer.png",
           "id": "ecstasy-of-the-end-2",
@@ -671,7 +671,7 @@
         },
         {
           "act": 2,
-          "description": "Hunt pin-welding Choirbugs of the Citadel and collect fine pins.",
+          "description": "Hunt pin-wielding Choirbugs of the Citadel and collect fine pins.",
           "flag": "Fine Pins",
           "icon": "quest/Hunt_Wishes.png",
           "id": "fine-pins",
@@ -958,7 +958,7 @@
         },
         {
           "act": 3,
-          "description": "Deliver supplies to Flick at the Survivor's Camp.",
+          "description": "Deliver supplies to Flick at the Survivors' Camp.",
           "flag": "Courier Delivery Fixer",
           "icon": "quest/Delivery.png",
           "id": "survivor-supplies",
@@ -994,7 +994,7 @@
         },
         {
           "act": 3,
-          "description": "Meet with the Sprintmaster Swift at the furthest border of the Far Fields.",
+          "description": "Meet with Sprintmaster Swift at the furthest border of the Far Fields.",
           "flag": "Sprintmaster Pre",
           "icon": "quest/Sprint_Quest_Icon.png",
           "id": "fastest-in-pharloom-1",

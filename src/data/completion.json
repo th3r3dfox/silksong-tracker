@@ -125,7 +125,7 @@
         {
           "act": 1,
           "area": "Greymoor",
-          "description": "Greymore Secret Room. Swim all the way to the right.",
+          "description": "Greymoor Secret Room. Swim all the way to the right.",
           "flag": "Bone Record Greymoor_flooded_corridor",
           "icon": "completion/Bone_Scroll.png",
           "id": "bone-scroll-1",
@@ -191,7 +191,7 @@
         },
         {
           "act": 1,
-          "description": "On a high-up ledge in Weavernest Atla.",
+          "description": "On a high-up ledge in Weavenest Atla.",
           "flag": "Weaver Record Weave_08",
           "icon": "completion/Rune_Harp.png",
           "id": "rune-harp-1",
@@ -208,7 +208,7 @@
         {
           "act": 1,
           "area": "Far Fields",
-          "description": "Secret room in Far Fields Weaver nest (Sprint Challenge).",
+          "description": "Secret room in Far Fields Weavenest (Sprint Challenge).",
           "flag": "Weaver Record Sprint_Challenge",
           "icon": "completion/Rune_Harp.png",
           "id": "rune-harp-2",
@@ -673,7 +673,7 @@
         },
         {
           "act": 1,
-          "description": "Dropped by Muckroachs during the Roach Guts wish.",
+          "description": "Dropped by Muckroaches during the Roach Guts wish.",
           "flag": "Roach Corpse Item",
           "icon": "completion/Roach_Guts.png",
           "id": "materium-roach-corpse-item",
@@ -1049,7 +1049,7 @@
         },
         {
           "act": 3,
-          "area": "Sand Of Karak",
+          "area": "Sands of Karak",
           "description": "Dropped by Watcher at the Edge after defeating them in combat.",
           "flag": "Grey Memento",
           "icon": "completion/Memento_Grey.png",
@@ -1065,7 +1065,7 @@
         },
         {
           "act": 3,
-          "area": "Putrified Duct",
+          "area": "Putrified Ducts",
           "description": "A token awarded by the Guardian for triumph in the Flea Games.",
           "flag": "Memento Seth",
           "icon": "completion/Memento_Guardian.png",
@@ -1162,7 +1162,7 @@
         },
         {
           "act": 3,
-          "area": "Sand Of Karak",
+          "area": "Sands of Karak",
           "description": "Reward for defeating Crust King Khann in Coral Tower. (This is missable since you can only get one heart-related memento per save file.)",
           "flag": "Coral Heart",
           "group": "BossHeart",
@@ -1263,7 +1263,7 @@
         {
           "act": 1,
           "area": "Bone Bottom",
-          "description": "Moss Grotto (Bone Bottom): Held by a flying enemy high above the settlement. Moves into a room east of here in ACT 3.",
+          "description": "Moss Grotto (Bone Bottom): Held by a flying enemy high above the settlement. Moves into a room east of here in Act 3.",
           "flag": "bonetownAspidBerryCollected",
           "icon": "completion/Mossberry.png",
           "id": "mossberry-3",
@@ -1279,7 +1279,7 @@
         {
           "act": 1,
           "area": "Bone Bottom",
-          "description": "Moss Grotto (Mosshome): Held by a flying enemy(Aknid).",
+          "description": "Moss Grotto (Mosshome): Held by a flying enemy (Aknid).",
           "flag": "mosstownAspidBerryCollected",
           "icon": "completion/Mossberry.png",
           "id": "mossberry-4",
@@ -1295,7 +1295,7 @@
         {
           "act": 1,
           "area": "Bone Bottom",
-          "description": "Moss Grotto (Bonegrave): Held by an enemy flying(Aknid) high above this area.",
+          "description": "Moss Grotto (Bonegrave): Held by a flying enemy (Aknid) high above this area.",
           "flag": "bonegraveAspidBerryCollected",
           "icon": "completion/Mossberry.png",
           "id": "mossberry-5",
@@ -1433,7 +1433,7 @@
         },
         {
           "act": 2,
-          "description": "Chroal Chambers: East of the Great Gourmand's dining room.",
+          "description": "Choral Chambers: East of the Great Gourmand's dining room.",
           "flag": "Silk Grub Large Cocoon",
           "icon": "completion/Silkeater.png",
           "id": "Silkeater-6",
@@ -1484,7 +1484,7 @@
         },
         {
           "act": 1,
-          "description": "In the eastern area of Blasted Steps, east of where Shakra appears ( This Silkeater is replaced by Steel Seer Zi in Steel Soul Mode.).",
+          "description": "In the eastern area of Blasted Steps, east of where Shakra appears. (This Silkeater is replaced by Steel Seer Zi in Steel Soul Mode.)",
           "flag": "Silk Grub Large Cocoon",
           "icon": "completion/Silkeater.png",
           "id": "Silkeater-9",
@@ -1555,7 +1555,7 @@
         },
         {
           "act": 1,
-          "description": "Sold by Shakra. These docks, I thought them small when I first passed. Now I feel the structure's true bulk hides below the molten lake.",
+          "description": "Sold by Shakra. These docks, I thought them small when first I passed. Now I feel the structure's true bulk hides below the molten lake.",
           "flag": "HasDocksMap",
           "icon": "completion/Deep_Docks_Map.png",
           "id": "map-docks",
@@ -1763,12 +1763,12 @@
         },
         {
           "act": 2,
-          "area": "Putrified Duct",
+          "area": "Putrified Ducts",
           "description": "Obtained from a desk.",
           "flag": "HasAqueductMap",
           "icon": "completion/Underworks_Map.png",
           "id": "map-aqueduct",
-          "label": "Putrefied Ducts Map",
+          "label": "Putrified Ducts Map",
           "link": "https://hollowknight.wiki/w/Map_and_Quill_(Silksong)#Maps",
           "mapCategory": "maps",
           "mapViewer": {
@@ -1839,7 +1839,7 @@
           "flag": "HasDustpensMap",
           "icon": "completion/Sinner's_Road_Map.png",
           "id": "map-dustpens",
-          "label": "Sinners Road Map",
+          "label": "Sinner's Road Map",
           "link": "https://hollowknight.wiki/w/Map_and_Quill_(Silksong)#Maps",
           "type": "flag"
         },
@@ -2299,7 +2299,7 @@
           "flag": "UnlockedAqueductStation",
           "icon": "completion/Bellways.png",
           "id": "station-aqueduct",
-          "label": "Putrefied Ducts Station",
+          "label": "Putrified Ducts Station",
           "link": "https://hollowknight.wiki/w/Fast_Travel_(Silksong)",
           "type": "flag"
         },
@@ -2383,7 +2383,7 @@
       "label": "Ventrica Stations"
     },
     {
-      "description": "Special single-instance items gathered and deposited the Bellhome in Bellhart before it can be used.",
+      "description": "Special single-instance items that must be constructed in the Bellhome in Bellhart before they can be used.",
       "items": [
         {
           "act": 2,
@@ -3406,7 +3406,7 @@
           "flag": "bell_toll_machine",
           "icon": "completion/Bench.png",
           "id": "bench-bellway-aqueduct-1",
-          "label": "Bench: Putrified Duct #1",
+          "label": "Bench: Putrified Ducts #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "benches",
           "mapViewer": {
@@ -3809,7 +3809,7 @@
           "flag": "Collectable Item Pickup",
           "icon": "completion/Rosary_Necklace.png",
           "id": "rosary-item-aqueduct-01-collectable-item-pickup",
-          "label": "Frayed Rosary String: Putrified Duct #1",
+          "label": "Frayed Rosary String: Putrified Ducts #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "rosary-items",
           "mapViewer": {
@@ -8206,7 +8206,7 @@
           "flag": "Breakable Wall",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-coral-23-breakable-wall",
-          "label": "Breakable Wall: Sand Of Karak #1",
+          "label": "Breakable Wall: Sands of Karak #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "breakable-walls",
           "mapViewer": {
@@ -9311,7 +9311,7 @@
           "flag": "Breakable Wall Aqueduct Start",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-aqueduct-01-breakable-wall-aqueduct-start",
-          "label": "Breakable Wall: Putrified Duct #1",
+          "label": "Breakable Wall: Putrified Ducts #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "breakable-walls",
           "mapViewer": {
@@ -9327,7 +9327,7 @@
           "flag": "Breakable Wall",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-aqueduct-02-breakable-wall",
-          "label": "Breakable Wall: Putrified Duct #2",
+          "label": "Breakable Wall: Putrified Ducts #2",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "breakable-walls",
           "mapViewer": {
@@ -9343,7 +9343,7 @@
           "flag": "Breakable Wall bot mid",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-aqueduct-04-breakable-wall-bot-mid",
-          "label": "Breakable Wall: Putrified Duct #3",
+          "label": "Breakable Wall: Putrified Ducts #3",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "breakable-walls",
           "mapViewer": {
@@ -9359,7 +9359,7 @@
           "flag": "One Way Wall",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-aqueduct-04-one-way-wall",
-          "label": "One-Way Wall: Putrified Duct #1",
+          "label": "One-Way Wall: Putrified Ducts #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "breakable-walls",
           "mapViewer": {
@@ -9375,7 +9375,7 @@
           "flag": "Breakable Wall_Silhouette",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-aqueduct-08-breakable-wall-silhouette",
-          "label": "Breakable Wall: Putrified Duct #4",
+          "label": "Breakable Wall: Putrified Ducts #4",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "breakable-walls",
           "mapViewer": {
@@ -9391,7 +9391,7 @@
           "flag": "Breakable Wall",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-aqueduct-03-breakable-wall",
-          "label": "Breakable Wall: Putrified Duct #5",
+          "label": "Breakable Wall: Putrified Ducts #5",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "breakable-walls",
           "mapViewer": {
@@ -10038,7 +10038,7 @@
           "flag": "drop_planks",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-aqueduct-04-drop-planks",
-          "label": "Shortcut: Putrified Duct #1",
+          "label": "Shortcut: Putrified Ducts #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "breakable-walls",
           "mapViewer": {
@@ -10050,11 +10050,11 @@
         },
         {
           "act": 2,
-          "description": "Breakable wall. Hit it until it breaks. Room: Putrified Duct (Aqueduct_05).",
+          "description": "Breakable wall. Hit it until it breaks. Room: Putrified Ducts (Aqueduct_05).",
           "flag": "Breakable Wall",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-aqueduct-05-breakable-wall",
-          "label": "Breakable Wall: Putrified Duct #6",
+          "label": "Breakable Wall: Putrified Ducts #6",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "breakable-walls",
           "mapViewer": {
@@ -11772,7 +11772,7 @@
           "flag": "Geo Rock 1",
           "icon": "completion/Rosary_Rock.png",
           "id": "rock-aqueduct-08-geo-rock-1",
-          "label": "Rosary Rock: Putrified Duct #1",
+          "label": "Rosary Rock: Putrified Ducts #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "rosary-rocks",
           "mapViewer": {
@@ -11788,7 +11788,7 @@
           "flag": "Geo Rock 1 (1)",
           "icon": "completion/Rosary_Rock.png",
           "id": "rock-aqueduct-08-geo-rock-1-1",
-          "label": "Rosary Rock: Putrified Duct #2",
+          "label": "Rosary Rock: Putrified Ducts #2",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "rosary-rocks",
           "mapViewer": {
@@ -11804,7 +11804,7 @@
           "flag": "Geo Rock 3",
           "icon": "completion/Rosary_Rock.png",
           "id": "rock-aqueduct-08-geo-rock-3",
-          "label": "Rosary Rock: Putrified Duct #3",
+          "label": "Rosary Rock: Putrified Ducts #3",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "rosary-rocks",
           "mapViewer": {
@@ -14911,7 +14911,7 @@
           "flag": "Shell Shard Fossil Coral Conch",
           "icon": "completion/Shards_large.png",
           "id": "shell-fossil-coral-40-shell-shard-fossil-coral-conch",
-          "label": "Shell Shard Fossil: Sand Of Karak #1",
+          "label": "Shell Shard Fossil: Sands of Karak #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "shell-shard-fossils",
           "mapViewer": {
@@ -14928,7 +14928,7 @@
           "flag": "Shell Shard Fossil Coral Conch (1)",
           "icon": "completion/Shards_large.png",
           "id": "shell-fossil-coral-40-shell-shard-fossil-coral-conch-1",
-          "label": "Shell Shard Fossil: Sand Of Karak #2",
+          "label": "Shell Shard Fossil: Sands of Karak #2",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "shell-shard-fossils",
           "mapViewer": {
@@ -14945,7 +14945,7 @@
           "flag": "Shell Shard Fossil Coral Conch",
           "icon": "completion/Shards_large.png",
           "id": "shell-fossil-coral-41-shell-shard-fossil-coral-conch",
-          "label": "Shell Shard Fossil: Sand Of Karak #3",
+          "label": "Shell Shard Fossil: Sands of Karak #3",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "shell-shard-fossils",
           "mapViewer": {
@@ -14962,7 +14962,7 @@
           "flag": "Shell Shard Fossil Tiny Egg",
           "icon": "completion/Shards_large.png",
           "id": "shell-fossil-coral-27-shell-shard-fossil-tiny-egg",
-          "label": "Shell Shard Fossil: Sand Of Karak #4",
+          "label": "Shell Shard Fossil: Sands of Karak #4",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "shell-shard-fossils",
           "mapViewer": {
@@ -14979,7 +14979,7 @@
           "flag": "Shell Shard Fossil Tiny Front",
           "icon": "completion/Shards_large.png",
           "id": "shell-fossil-coral-27-shell-shard-fossil-tiny-front",
-          "label": "Shell Shard Fossil: Sand Of Karak #5",
+          "label": "Shell Shard Fossil: Sands of Karak #5",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "shell-shard-fossils",
           "mapViewer": {
@@ -14996,7 +14996,7 @@
           "flag": "Shell Shard Fossil Tiny Bumpy",
           "icon": "completion/Shards_large.png",
           "id": "shell-fossil-coral-24-shell-shard-fossil-tiny-bumpy",
-          "label": "Shell Shard Fossil: Sand Of Karak #6",
+          "label": "Shell Shard Fossil: Sands of Karak #6",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "shell-shard-fossils",
           "mapViewer": {
@@ -15013,7 +15013,7 @@
           "flag": "Shell Shard Fossil Tiny Egg",
           "icon": "completion/Shards_large.png",
           "id": "shell-fossil-coral-24-shell-shard-fossil-tiny-egg",
-          "label": "Shell Shard Fossil: Sand Of Karak #7",
+          "label": "Shell Shard Fossil: Sands of Karak #7",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "shell-shard-fossils",
           "mapViewer": {
@@ -15030,7 +15030,7 @@
           "flag": "Shell Shard Fossil Tiny Egg",
           "icon": "completion/Shards_large.png",
           "id": "shell-fossil-coral-38-shell-shard-fossil-tiny-egg",
-          "label": "Shell Shard Fossil: Sand Of Karak #8",
+          "label": "Shell Shard Fossil: Sands of Karak #8",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "shell-shard-fossils",
           "mapViewer": {
@@ -15047,7 +15047,7 @@
           "flag": "Shell Shard Fossil Tiny Front",
           "icon": "completion/Shards_large.png",
           "id": "shell-fossil-coral-38-shell-shard-fossil-tiny-front",
-          "label": "Shell Shard Fossil: Sand Of Karak #9",
+          "label": "Shell Shard Fossil: Sands of Karak #9",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "shell-shard-fossils",
           "mapViewer": {
@@ -15064,7 +15064,7 @@
           "flag": "Shell Shard Fossil Tiny Front (1)",
           "icon": "completion/Shards_large.png",
           "id": "shell-fossil-coral-38-shell-shard-fossil-tiny-front-1",
-          "label": "Shell Shard Fossil: Sand Of Karak #10",
+          "label": "Shell Shard Fossil: Sands of Karak #10",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "shell-shard-fossils",
           "mapViewer": {
@@ -15081,7 +15081,7 @@
           "flag": "Shell Shard Fossil Tiny Front (2)",
           "icon": "completion/Shards_large.png",
           "id": "shell-fossil-coral-38-shell-shard-fossil-tiny-front-2",
-          "label": "Shell Shard Fossil: Sand Of Karak #11",
+          "label": "Shell Shard Fossil: Sands of Karak #11",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "shell-shard-fossils",
           "mapViewer": {
@@ -15846,7 +15846,7 @@
           "flag": "Shell Shard Fossil Tiny Egg",
           "icon": "completion/Shards_large.png",
           "id": "shell-fossil-aqueduct-01-shell-shard-fossil-tiny-egg",
-          "label": "Shell Shard Fossil: Putrified Duct #1",
+          "label": "Shell Shard Fossil: Putrified Ducts #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "shell-shard-fossils",
           "mapViewer": {
@@ -15863,7 +15863,7 @@
           "flag": "Shell Shard Fossil Tiny Front",
           "icon": "completion/Shards_large.png",
           "id": "shell-fossil-aqueduct-01-shell-shard-fossil-tiny-front",
-          "label": "Shell Shard Fossil: Putrified Duct #2",
+          "label": "Shell Shard Fossil: Putrified Ducts #2",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "shell-shard-fossils",
           "mapViewer": {
@@ -15880,7 +15880,7 @@
           "flag": "Shell Shard Fossil Tiny Egg",
           "icon": "completion/Shards_large.png",
           "id": "shell-fossil-aqueduct-04-shell-shard-fossil-tiny-egg",
-          "label": "Shell Shard Fossil: Putrified Duct #3",
+          "label": "Shell Shard Fossil: Putrified Ducts #3",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "shell-shard-fossils",
           "mapViewer": {
@@ -15897,7 +15897,7 @@
           "flag": "Shell Shard Fossil Tiny Egg (1)",
           "icon": "completion/Shards_large.png",
           "id": "shell-fossil-aqueduct-04-shell-shard-fossil-tiny-egg-1",
-          "label": "Shell Shard Fossil: Putrified Duct #4",
+          "label": "Shell Shard Fossil: Putrified Ducts #4",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "shell-shard-fossils",
           "mapViewer": {
@@ -15914,7 +15914,7 @@
           "flag": "Shell Shard Fossil Tiny Egg (2)",
           "icon": "completion/Shards_large.png",
           "id": "shell-fossil-aqueduct-04-shell-shard-fossil-tiny-egg-2",
-          "label": "Shell Shard Fossil: Putrified Duct #5",
+          "label": "Shell Shard Fossil: Putrified Ducts #5",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "shell-shard-fossils",
           "mapViewer": {
@@ -15931,7 +15931,7 @@
           "flag": "Shell Shard Fossil Tiny Front",
           "icon": "completion/Shards_large.png",
           "id": "shell-fossil-aqueduct-04-shell-shard-fossil-tiny-front",
-          "label": "Shell Shard Fossil: Putrified Duct #6",
+          "label": "Shell Shard Fossil: Putrified Ducts #6",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "shell-shard-fossils",
           "mapViewer": {
@@ -15948,7 +15948,7 @@
           "flag": "Shell Shard Fossil Tiny Front (1)",
           "icon": "completion/Shards_large.png",
           "id": "shell-fossil-aqueduct-04-shell-shard-fossil-tiny-front-1",
-          "label": "Shell Shard Fossil: Putrified Duct #7",
+          "label": "Shell Shard Fossil: Putrified Ducts #7",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "shell-shard-fossils",
           "mapViewer": {
@@ -15965,7 +15965,7 @@
           "flag": "Shell Shard Fossil Dustpen Short",
           "icon": "completion/Shards_large.png",
           "id": "shell-fossil-aqueduct-05-shell-shard-fossil-dustpen-short",
-          "label": "Shell Shard Fossil: Putrified Duct #8",
+          "label": "Shell Shard Fossil: Putrified Ducts #8",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "shell-shard-fossils",
           "mapViewer": {
@@ -15982,7 +15982,7 @@
           "flag": "Shell Shard Fossil Dustpen Tall",
           "icon": "completion/Shards_large.png",
           "id": "shell-fossil-aqueduct-05-shell-shard-fossil-dustpen-tall",
-          "label": "Shell Shard Fossil: Putrified Duct #9",
+          "label": "Shell Shard Fossil: Putrified Ducts #9",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "shell-shard-fossils",
           "mapViewer": {
@@ -15999,7 +15999,7 @@
           "flag": "Shell Shard Fossil Dustpen Tall (1)",
           "icon": "completion/Shards_large.png",
           "id": "shell-fossil-aqueduct-05-shell-shard-fossil-dustpen-tall-1",
-          "label": "Shell Shard Fossil: Putrified Duct #10",
+          "label": "Shell Shard Fossil: Putrified Ducts #10",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "shell-shard-fossils",
           "mapViewer": {
@@ -16016,7 +16016,7 @@
           "flag": "Shell Shard Fossil Dustpen Tall (2)",
           "icon": "completion/Shards_large.png",
           "id": "shell-fossil-aqueduct-05-shell-shard-fossil-dustpen-tall-2",
-          "label": "Shell Shard Fossil: Putrified Duct #11",
+          "label": "Shell Shard Fossil: Putrified Ducts #11",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "shell-shard-fossils",
           "mapViewer": {
@@ -18287,7 +18287,7 @@
           "flag": "Coral Crust Wall Tall (1)",
           "icon": "completion/Coral_Wall.png",
           "id": "coral-wall-coral-35b-coral-crust-wall-tall-1",
-          "label": "Coral Wall: Sand Of Karak #1",
+          "label": "Coral Wall: Sands of Karak #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "coral-walls",
           "mapViewer": {
@@ -18303,7 +18303,7 @@
           "flag": "Coral Crust Wall Tall (2)",
           "icon": "completion/Coral_Wall.png",
           "id": "coral-wall-coral-35b-coral-crust-wall-tall-2",
-          "label": "Coral Wall: Sand Of Karak #2",
+          "label": "Coral Wall: Sands of Karak #2",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "coral-walls",
           "mapViewer": {
@@ -18319,7 +18319,7 @@
           "flag": "Coral Crust Wall Mid",
           "icon": "completion/Coral_Wall.png",
           "id": "coral-wall-coral-41-coral-crust-wall-mid",
-          "label": "Coral Wall: Sand Of Karak #3",
+          "label": "Coral Wall: Sands of Karak #3",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "coral-walls",
           "mapViewer": {
@@ -18335,7 +18335,7 @@
           "flag": "Coral Crust Wall Mid (1)",
           "icon": "completion/Coral_Wall.png",
           "id": "coral-wall-coral-41-coral-crust-wall-mid-1",
-          "label": "Coral Wall: Sand Of Karak #4",
+          "label": "Coral Wall: Sands of Karak #4",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "coral-walls",
           "mapViewer": {
@@ -18351,7 +18351,7 @@
           "flag": "Coral Crust Wall Mid (10)",
           "icon": "completion/Coral_Wall.png",
           "id": "coral-wall-coral-41-coral-crust-wall-mid-10",
-          "label": "Coral Wall: Sand Of Karak #5",
+          "label": "Coral Wall: Sands of Karak #5",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "coral-walls",
           "mapViewer": {
@@ -18367,7 +18367,7 @@
           "flag": "Coral Crust Wall Mid (11)",
           "icon": "completion/Coral_Wall.png",
           "id": "coral-wall-coral-41-coral-crust-wall-mid-11",
-          "label": "Coral Wall: Sand Of Karak #6",
+          "label": "Coral Wall: Sands of Karak #6",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "coral-walls",
           "mapViewer": {
@@ -18383,7 +18383,7 @@
           "flag": "Coral Crust Wall Mid (12)",
           "icon": "completion/Coral_Wall.png",
           "id": "coral-wall-coral-41-coral-crust-wall-mid-12",
-          "label": "Coral Wall: Sand Of Karak #7",
+          "label": "Coral Wall: Sands of Karak #7",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "coral-walls",
           "mapViewer": {
@@ -18399,7 +18399,7 @@
           "flag": "Coral Crust Wall Mid (13)",
           "icon": "completion/Coral_Wall.png",
           "id": "coral-wall-coral-41-coral-crust-wall-mid-13",
-          "label": "Coral Wall: Sand Of Karak #8",
+          "label": "Coral Wall: Sands of Karak #8",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "coral-walls",
           "mapViewer": {
@@ -18415,7 +18415,7 @@
           "flag": "Coral Crust Wall Mid (15)",
           "icon": "completion/Coral_Wall.png",
           "id": "coral-wall-coral-41-coral-crust-wall-mid-15",
-          "label": "Coral Wall: Sand Of Karak #9",
+          "label": "Coral Wall: Sands of Karak #9",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "coral-walls",
           "mapViewer": {
@@ -18431,7 +18431,7 @@
           "flag": "Coral Crust Wall Mid (16)",
           "icon": "completion/Coral_Wall.png",
           "id": "coral-wall-coral-41-coral-crust-wall-mid-16",
-          "label": "Coral Wall: Sand Of Karak #10",
+          "label": "Coral Wall: Sands of Karak #10",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "coral-walls",
           "mapViewer": {
@@ -18447,7 +18447,7 @@
           "flag": "Coral Crust Wall Mid (2)",
           "icon": "completion/Coral_Wall.png",
           "id": "coral-wall-coral-41-coral-crust-wall-mid-2",
-          "label": "Coral Wall: Sand Of Karak #11",
+          "label": "Coral Wall: Sands of Karak #11",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "coral-walls",
           "mapViewer": {
@@ -18463,7 +18463,7 @@
           "flag": "Coral Crust Wall Mid (20)",
           "icon": "completion/Coral_Wall.png",
           "id": "coral-wall-coral-41-coral-crust-wall-mid-20",
-          "label": "Coral Wall: Sand Of Karak #12",
+          "label": "Coral Wall: Sands of Karak #12",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "coral-walls",
           "mapViewer": {
@@ -18479,7 +18479,7 @@
           "flag": "Coral Crust Wall Mid (21)",
           "icon": "completion/Coral_Wall.png",
           "id": "coral-wall-coral-41-coral-crust-wall-mid-21",
-          "label": "Coral Wall: Sand Of Karak #13",
+          "label": "Coral Wall: Sands of Karak #13",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "coral-walls",
           "mapViewer": {
@@ -18495,7 +18495,7 @@
           "flag": "Coral Crust Wall Mid (23)",
           "icon": "completion/Coral_Wall.png",
           "id": "coral-wall-coral-41-coral-crust-wall-mid-23",
-          "label": "Coral Wall: Sand Of Karak #14",
+          "label": "Coral Wall: Sands of Karak #14",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "coral-walls",
           "mapViewer": {
@@ -18511,7 +18511,7 @@
           "flag": "Coral Crust Wall Mid (24)",
           "icon": "completion/Coral_Wall.png",
           "id": "coral-wall-coral-41-coral-crust-wall-mid-24",
-          "label": "Coral Wall: Sand Of Karak #15",
+          "label": "Coral Wall: Sands of Karak #15",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "coral-walls",
           "mapViewer": {
@@ -18527,7 +18527,7 @@
           "flag": "Coral Crust Wall Mid (26)",
           "icon": "completion/Coral_Wall.png",
           "id": "coral-wall-coral-41-coral-crust-wall-mid-26",
-          "label": "Coral Wall: Sand Of Karak #16",
+          "label": "Coral Wall: Sands of Karak #16",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "coral-walls",
           "mapViewer": {
@@ -18543,7 +18543,7 @@
           "flag": "Coral Crust Wall Mid (27)",
           "icon": "completion/Coral_Wall.png",
           "id": "coral-wall-coral-41-coral-crust-wall-mid-27",
-          "label": "Coral Wall: Sand Of Karak #17",
+          "label": "Coral Wall: Sands of Karak #17",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "coral-walls",
           "mapViewer": {
@@ -18559,7 +18559,7 @@
           "flag": "Coral Crust Wall Mid (28)",
           "icon": "completion/Coral_Wall.png",
           "id": "coral-wall-coral-41-coral-crust-wall-mid-28",
-          "label": "Coral Wall: Sand Of Karak #18",
+          "label": "Coral Wall: Sands of Karak #18",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "coral-walls",
           "mapViewer": {
@@ -18575,7 +18575,7 @@
           "flag": "Coral Crust Wall Mid (3)",
           "icon": "completion/Coral_Wall.png",
           "id": "coral-wall-coral-41-coral-crust-wall-mid-3",
-          "label": "Coral Wall: Sand Of Karak #19",
+          "label": "Coral Wall: Sands of Karak #19",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "coral-walls",
           "mapViewer": {
@@ -18591,7 +18591,7 @@
           "flag": "Coral Crust Wall Mid (31)",
           "icon": "completion/Coral_Wall.png",
           "id": "coral-wall-coral-41-coral-crust-wall-mid-31",
-          "label": "Coral Wall: Sand Of Karak #20",
+          "label": "Coral Wall: Sands of Karak #20",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "coral-walls",
           "mapViewer": {
@@ -18607,7 +18607,7 @@
           "flag": "Coral Crust Wall Mid (33)",
           "icon": "completion/Coral_Wall.png",
           "id": "coral-wall-coral-41-coral-crust-wall-mid-33",
-          "label": "Coral Wall: Sand Of Karak #21",
+          "label": "Coral Wall: Sands of Karak #21",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "coral-walls",
           "mapViewer": {
@@ -18623,7 +18623,7 @@
           "flag": "Coral Crust Wall Mid (35)",
           "icon": "completion/Coral_Wall.png",
           "id": "coral-wall-coral-41-coral-crust-wall-mid-35",
-          "label": "Coral Wall: Sand Of Karak #22",
+          "label": "Coral Wall: Sands of Karak #22",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "coral-walls",
           "mapViewer": {
@@ -18639,7 +18639,7 @@
           "flag": "Coral Crust Wall Mid (36)",
           "icon": "completion/Coral_Wall.png",
           "id": "coral-wall-coral-41-coral-crust-wall-mid-36",
-          "label": "Coral Wall: Sand Of Karak #23",
+          "label": "Coral Wall: Sands of Karak #23",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "coral-walls",
           "mapViewer": {
@@ -18655,7 +18655,7 @@
           "flag": "Coral Crust Wall Mid (37)",
           "icon": "completion/Coral_Wall.png",
           "id": "coral-wall-coral-41-coral-crust-wall-mid-37",
-          "label": "Coral Wall: Sand Of Karak #24",
+          "label": "Coral Wall: Sands of Karak #24",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "coral-walls",
           "mapViewer": {
@@ -18671,7 +18671,7 @@
           "flag": "Coral Crust Wall Mid (38)",
           "icon": "completion/Coral_Wall.png",
           "id": "coral-wall-coral-41-coral-crust-wall-mid-38",
-          "label": "Coral Wall: Sand Of Karak #25",
+          "label": "Coral Wall: Sands of Karak #25",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "coral-walls",
           "mapViewer": {
@@ -18687,7 +18687,7 @@
           "flag": "Coral Crust Wall Mid (39)",
           "icon": "completion/Coral_Wall.png",
           "id": "coral-wall-coral-41-coral-crust-wall-mid-39",
-          "label": "Coral Wall: Sand Of Karak #26",
+          "label": "Coral Wall: Sands of Karak #26",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "coral-walls",
           "mapViewer": {
@@ -18703,7 +18703,7 @@
           "flag": "Coral Crust Wall Mid (4)",
           "icon": "completion/Coral_Wall.png",
           "id": "coral-wall-coral-41-coral-crust-wall-mid-4",
-          "label": "Coral Wall: Sand Of Karak #27",
+          "label": "Coral Wall: Sands of Karak #27",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "coral-walls",
           "mapViewer": {
@@ -18719,7 +18719,7 @@
           "flag": "Coral Crust Wall Mid (40)",
           "icon": "completion/Coral_Wall.png",
           "id": "coral-wall-coral-41-coral-crust-wall-mid-40",
-          "label": "Coral Wall: Sand Of Karak #28",
+          "label": "Coral Wall: Sands of Karak #28",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "coral-walls",
           "mapViewer": {
@@ -18735,7 +18735,7 @@
           "flag": "Coral Crust Wall Mid (41)",
           "icon": "completion/Coral_Wall.png",
           "id": "coral-wall-coral-41-coral-crust-wall-mid-41",
-          "label": "Coral Wall: Sand Of Karak #29",
+          "label": "Coral Wall: Sands of Karak #29",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "coral-walls",
           "mapViewer": {
@@ -18751,7 +18751,7 @@
           "flag": "Coral Crust Wall Mid (44)",
           "icon": "completion/Coral_Wall.png",
           "id": "coral-wall-coral-41-coral-crust-wall-mid-44",
-          "label": "Coral Wall: Sand Of Karak #30",
+          "label": "Coral Wall: Sands of Karak #30",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "coral-walls",
           "mapViewer": {
@@ -18767,7 +18767,7 @@
           "flag": "Coral Crust Wall Mid (45)",
           "icon": "completion/Coral_Wall.png",
           "id": "coral-wall-coral-41-coral-crust-wall-mid-45",
-          "label": "Coral Wall: Sand Of Karak #31",
+          "label": "Coral Wall: Sands of Karak #31",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "coral-walls",
           "mapViewer": {
@@ -18783,7 +18783,7 @@
           "flag": "Coral Crust Wall Mid (46)",
           "icon": "completion/Coral_Wall.png",
           "id": "coral-wall-coral-41-coral-crust-wall-mid-46",
-          "label": "Coral Wall: Sand Of Karak #32",
+          "label": "Coral Wall: Sands of Karak #32",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "coral-walls",
           "mapViewer": {
@@ -18799,7 +18799,7 @@
           "flag": "Coral Crust Wall Mid (7)",
           "icon": "completion/Coral_Wall.png",
           "id": "coral-wall-coral-41-coral-crust-wall-mid-7",
-          "label": "Coral Wall: Sand Of Karak #33",
+          "label": "Coral Wall: Sands of Karak #33",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "coral-walls",
           "mapViewer": {
@@ -18815,7 +18815,7 @@
           "flag": "Coral Crust Wall Mid (8)",
           "icon": "completion/Coral_Wall.png",
           "id": "coral-wall-coral-41-coral-crust-wall-mid-8",
-          "label": "Coral Wall: Sand Of Karak #34",
+          "label": "Coral Wall: Sands of Karak #34",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "coral-walls",
           "mapViewer": {
@@ -18831,7 +18831,7 @@
           "flag": "Coral Crust Wall Mid (9)",
           "icon": "completion/Coral_Wall.png",
           "id": "coral-wall-coral-41-coral-crust-wall-mid-9",
-          "label": "Coral Wall: Sand Of Karak #35",
+          "label": "Coral Wall: Sands of Karak #35",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "coral-walls",
           "mapViewer": {
@@ -18847,7 +18847,7 @@
           "flag": "Coral Crust Wall Small",
           "icon": "completion/Coral_Wall.png",
           "id": "coral-wall-coral-41-coral-crust-wall-small",
-          "label": "Coral Wall: Sand Of Karak #36",
+          "label": "Coral Wall: Sands of Karak #36",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "coral-walls",
           "mapViewer": {
@@ -18863,7 +18863,7 @@
           "flag": "Coral Crust Wall Sphere",
           "icon": "completion/Coral_Wall.png",
           "id": "coral-wall-coral-41-coral-crust-wall-sphere",
-          "label": "Coral Wall: Sand Of Karak #37",
+          "label": "Coral Wall: Sands of Karak #37",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "coral-walls",
           "mapViewer": {
@@ -18879,7 +18879,7 @@
           "flag": "Coral Crust Wall Sphere (1)",
           "icon": "completion/Coral_Wall.png",
           "id": "coral-wall-coral-41-coral-crust-wall-sphere-1",
-          "label": "Coral Wall: Sand Of Karak #38",
+          "label": "Coral Wall: Sands of Karak #38",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "coral-walls",
           "mapViewer": {
@@ -18895,7 +18895,7 @@
           "flag": "Coral Crust Wall Sphere (3)",
           "icon": "completion/Coral_Wall.png",
           "id": "coral-wall-coral-41-coral-crust-wall-sphere-3",
-          "label": "Coral Wall: Sand Of Karak #39",
+          "label": "Coral Wall: Sands of Karak #39",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "coral-walls",
           "mapViewer": {
@@ -18911,7 +18911,7 @@
           "flag": "Coral Crust Wall Sphere (4)",
           "icon": "completion/Coral_Wall.png",
           "id": "coral-wall-coral-41-coral-crust-wall-sphere-4",
-          "label": "Coral Wall: Sand Of Karak #40",
+          "label": "Coral Wall: Sands of Karak #40",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "coral-walls",
           "mapViewer": {
@@ -18927,7 +18927,7 @@
           "flag": "Coral Crust Wall Sphere (5)",
           "icon": "completion/Coral_Wall.png",
           "id": "coral-wall-coral-41-coral-crust-wall-sphere-5",
-          "label": "Coral Wall: Sand Of Karak #41",
+          "label": "Coral Wall: Sands of Karak #41",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "coral-walls",
           "mapViewer": {
@@ -18943,7 +18943,7 @@
           "flag": "Coral Crust Wall Sphere (6)",
           "icon": "completion/Coral_Wall.png",
           "id": "coral-wall-coral-41-coral-crust-wall-sphere-6",
-          "label": "Coral Wall: Sand Of Karak #42",
+          "label": "Coral Wall: Sands of Karak #42",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "coral-walls",
           "mapViewer": {
@@ -18959,7 +18959,7 @@
           "flag": "Coral Crust Wall Sphere (7)",
           "icon": "completion/Coral_Wall.png",
           "id": "coral-wall-coral-41-coral-crust-wall-sphere-7",
-          "label": "Coral Wall: Sand Of Karak #43",
+          "label": "Coral Wall: Sands of Karak #43",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "coral-walls",
           "mapViewer": {
@@ -18975,7 +18975,7 @@
           "flag": "Coral Crust Wall Sphere (9)",
           "icon": "completion/Coral_Wall.png",
           "id": "coral-wall-coral-41-coral-crust-wall-sphere-9",
-          "label": "Coral Wall: Sand Of Karak #44",
+          "label": "Coral Wall: Sands of Karak #44",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "coral-walls",
           "mapViewer": {
@@ -18991,7 +18991,7 @@
           "flag": "Coral Crust Wall Tall",
           "icon": "completion/Coral_Wall.png",
           "id": "coral-wall-coral-41-coral-crust-wall-tall",
-          "label": "Coral Wall: Sand Of Karak #45",
+          "label": "Coral Wall: Sands of Karak #45",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "coral-walls",
           "mapViewer": {
@@ -19007,7 +19007,7 @@
           "flag": "Coral Crust Wall Tall (1)",
           "icon": "completion/Coral_Wall.png",
           "id": "coral-wall-coral-41-coral-crust-wall-tall-1",
-          "label": "Coral Wall: Sand Of Karak #46",
+          "label": "Coral Wall: Sands of Karak #46",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "coral-walls",
           "mapViewer": {
@@ -19023,7 +19023,7 @@
           "flag": "Coral Crust Wall Tall (3)",
           "icon": "completion/Coral_Wall.png",
           "id": "coral-wall-coral-41-coral-crust-wall-tall-3",
-          "label": "Coral Wall: Sand Of Karak #47",
+          "label": "Coral Wall: Sands of Karak #47",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "coral-walls",
           "mapViewer": {
@@ -19039,7 +19039,7 @@
           "flag": "Coral Crust Wall Tall (6)",
           "icon": "completion/Coral_Wall.png",
           "id": "coral-wall-coral-41-coral-crust-wall-tall-6",
-          "label": "Coral Wall: Sand Of Karak #48",
+          "label": "Coral Wall: Sands of Karak #48",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "coral-walls",
           "mapViewer": {
@@ -19055,7 +19055,7 @@
           "flag": "Coral Crust Wall Tall (7)",
           "icon": "completion/Coral_Wall.png",
           "id": "coral-wall-coral-41-coral-crust-wall-tall-7",
-          "label": "Coral Wall: Sand Of Karak #49",
+          "label": "Coral Wall: Sands of Karak #49",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "coral-walls",
           "mapViewer": {
@@ -19071,7 +19071,7 @@
           "flag": "Coral Crust Wall Tall",
           "icon": "completion/Coral_Wall.png",
           "id": "coral-wall-coral-24-coral-crust-wall-tall",
-          "label": "Coral Wall: Sand Of Karak #50",
+          "label": "Coral Wall: Sands of Karak #50",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "coral-walls",
           "mapViewer": {
@@ -19087,7 +19087,7 @@
           "flag": "Coral Crust Wall Tall (1)",
           "icon": "completion/Coral_Wall.png",
           "id": "coral-wall-coral-24-coral-crust-wall-tall-1",
-          "label": "Coral Wall: Sand Of Karak #51",
+          "label": "Coral Wall: Sands of Karak #51",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "coral-walls",
           "mapViewer": {
@@ -19103,7 +19103,7 @@
           "flag": "Coral Crust Wall Tall (3)",
           "icon": "completion/Coral_Wall.png",
           "id": "coral-wall-coral-24-coral-crust-wall-tall-3",
-          "label": "Coral Wall: Sand Of Karak #52",
+          "label": "Coral Wall: Sands of Karak #52",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "coral-walls",
           "mapViewer": {
@@ -19119,7 +19119,7 @@
           "flag": "Coral Crust Wall Tall (4)",
           "icon": "completion/Coral_Wall.png",
           "id": "coral-wall-coral-24-coral-crust-wall-tall-4",
-          "label": "Coral Wall: Sand Of Karak #53",
+          "label": "Coral Wall: Sands of Karak #53",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "coral-walls",
           "mapViewer": {
@@ -19135,7 +19135,7 @@
           "flag": "Coral Crust Wall Tall (5)",
           "icon": "completion/Coral_Wall.png",
           "id": "coral-wall-coral-24-coral-crust-wall-tall-5",
-          "label": "Coral Wall: Sand Of Karak #54",
+          "label": "Coral Wall: Sands of Karak #54",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "coral-walls",
           "mapViewer": {
@@ -19151,7 +19151,7 @@
           "flag": "Coral Crust Wall Mid",
           "icon": "completion/Coral_Wall.png",
           "id": "coral-wall-coral-44-coral-crust-wall-mid",
-          "label": "Coral Wall: Sand Of Karak #55",
+          "label": "Coral Wall: Sands of Karak #55",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "coral-walls",
           "mapViewer": {
@@ -19167,7 +19167,7 @@
           "flag": "Coral Crust Wall Mid (1)",
           "icon": "completion/Coral_Wall.png",
           "id": "coral-wall-coral-44-coral-crust-wall-mid-1",
-          "label": "Coral Wall: Sand Of Karak #56",
+          "label": "Coral Wall: Sands of Karak #56",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "coral-walls",
           "mapViewer": {
@@ -19183,7 +19183,7 @@
           "flag": "Coral Crust Wall Tall",
           "icon": "completion/Coral_Wall.png",
           "id": "coral-wall-coral-26-coral-crust-wall-tall",
-          "label": "Coral Wall: Sand Of Karak #57",
+          "label": "Coral Wall: Sands of Karak #57",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "coral-walls",
           "mapViewer": {
@@ -19199,7 +19199,7 @@
           "flag": "Coral Crust Wall Mid",
           "icon": "completion/Coral_Wall.png",
           "id": "coral-wall-coral-38-coral-crust-wall-mid",
-          "label": "Coral Wall: Sand Of Karak #58",
+          "label": "Coral Wall: Sands of Karak #58",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "coral-walls",
           "mapViewer": {
@@ -19215,7 +19215,7 @@
           "flag": "Coral Crust Wall Sphere",
           "icon": "completion/Coral_Wall.png",
           "id": "coral-wall-coral-38-coral-crust-wall-sphere",
-          "label": "Coral Wall: Sand Of Karak #59",
+          "label": "Coral Wall: Sands of Karak #59",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "coral-walls",
           "mapViewer": {
@@ -19231,7 +19231,7 @@
           "flag": "Coral Crust Wall Tall",
           "icon": "completion/Coral_Wall.png",
           "id": "coral-wall-coral-38-coral-crust-wall-tall",
-          "label": "Coral Wall: Sand Of Karak #60",
+          "label": "Coral Wall: Sands of Karak #60",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "coral-walls",
           "mapViewer": {
@@ -19247,7 +19247,7 @@
           "flag": "Coral Crust Wall Tall (1)",
           "icon": "completion/Coral_Wall.png",
           "id": "coral-wall-coral-38-coral-crust-wall-tall-1",
-          "label": "Coral Wall: Sand Of Karak #61",
+          "label": "Coral Wall: Sands of Karak #61",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "coral-walls",
           "mapViewer": {
@@ -19263,7 +19263,7 @@
           "flag": "Coral Crust Wall Tall (2)",
           "icon": "completion/Coral_Wall.png",
           "id": "coral-wall-coral-38-coral-crust-wall-tall-2",
-          "label": "Coral Wall: Sand Of Karak #62",
+          "label": "Coral Wall: Sands of Karak #62",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "coral-walls",
           "mapViewer": {
@@ -19279,7 +19279,7 @@
           "flag": "Coral Crust Wall Sphere (2)",
           "icon": "completion/Coral_Wall.png",
           "id": "coral-wall-bellshrine-coral-coral-crust-wall-sphere-2",
-          "label": "Coral Wall: Sand Of Karak #63",
+          "label": "Coral Wall: Sands of Karak #63",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "coral-walls",
           "mapViewer": {
@@ -19295,7 +19295,7 @@
           "flag": "Coral Crust Wall Sphere (3)",
           "icon": "completion/Coral_Wall.png",
           "id": "coral-wall-bellshrine-coral-coral-crust-wall-sphere-3",
-          "label": "Coral Wall: Sand Of Karak #64",
+          "label": "Coral Wall: Sands of Karak #64",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "coral-walls",
           "mapViewer": {
@@ -19311,7 +19311,7 @@
           "flag": "Coral Crust Wall Sphere (4)",
           "icon": "completion/Coral_Wall.png",
           "id": "coral-wall-bellshrine-coral-coral-crust-wall-sphere-4",
-          "label": "Coral Wall: Sand Of Karak #65",
+          "label": "Coral Wall: Sands of Karak #65",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "coral-walls",
           "mapViewer": {

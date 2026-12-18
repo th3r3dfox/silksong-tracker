@@ -445,13 +445,13 @@ flag:map-cog:Cogwork Core Map unlocked=true done=true accepted=false
 flag:map-library:Whispering Vaults Map unlocked=true done=true accepted=false
 flag:map-cradle:Cradle Map unlocked=false done=false accepted=false
 flag:map-arborium:Memorium Map unlocked=true done=true accepted=false
-flag:map-aqueduct:Putrefied Ducts Map unlocked=false done=false accepted=false
+flag:map-aqueduct:Putrified Ducts Map unlocked=false done=false accepted=false
 flag:map-weavehome:Weavenest Atla Map unlocked=false done=false accepted=false
 flag:map-wilds:Far Fields Map unlocked=false done=false accepted=false
 flag:map-boneforest:The Marrow Map unlocked=false done=false accepted=false
 flag:map-crawl:Wormways Map unlocked=false done=false accepted=false
 flag:map-judgesteps:Blasted Steps Map unlocked=false done=false accepted=false
-flag:map-dustpens:Sinners Road Map unlocked=false done=false accepted=false
+flag:map-dustpens:Sinner's Road Map unlocked=false done=false accepted=false
 flag:map-hang:High Halls Map unlocked=false done=false accepted=false
 flag:map-halls-1:Choral Chambers Map #1 unlocked=false done=false accepted=false
 flag:map-halls-2:Choral Chambers Map #2 unlocked=false done=false accepted=false
@@ -491,7 +491,7 @@ flag:station-city:Grand Bellway Station unlocked=false done=false accepted=false
 flag:station-peak:The Slab Station unlocked=true done=true accepted=false
 flag:station-shellwood:Shellwood Station unlocked=true done=true accepted=false
 flag:station-shadow:Bilewater Station unlocked=false done=false accepted=false
-flag:station-aqueduct:Putrefied Ducts Station unlocked=false done=false accepted=false
+flag:station-aqueduct:Putrified Ducts Station unlocked=false done=false accepted=false
 flag:station-marrow:The Marrow Station unlocked=false done=false accepted=false
 flag:tube-under:Underworks Tube unlocked=false done=false accepted=false
 flag:tube-citybellway:Grand Bellway Tube unlocked=true done=true accepted=false
@@ -562,7 +562,7 @@ sceneBool:bench-bellway-peak-1:Bench: Mount Fay #1 unlocked=true done=true accep
 sceneBool:bench-organ-01-1:Bench: Bilewater #1 unlocked=false done=false accepted=false
 sceneBool:bench-bellway-shadow-1:Bench: Bilewater #2 unlocked=false done=false accepted=false
 sceneBool:bench-cog-bench-1:Bench: Cogwork Core #1 unlocked=false done=false accepted=false
-sceneBool:bench-bellway-aqueduct-1:Bench: Putrified Duct #1 unlocked=false done=false accepted=false
+sceneBool:bench-bellway-aqueduct-1:Bench: Putrified Ducts #1 unlocked=false done=false accepted=false
 flag:bench-ant-17-1:Bench: Hunter's March #1 unlocked=true done=true accepted=false
 sceneBool:bench-dust-10-1:Bench: Sinner's Road #1 unlocked=false done=false accepted=false
 sceneInt:bench-bay-cave-07-1:Bench: Drowned Depths #1 unlocked=true done=true accepted=false
@@ -587,7 +587,7 @@ sceneBool:rosary-item-slab-18-collectable-item-pickup:Frayed Rosary String: The 
 sceneBool:rosary-item-slab-22-collectable-item-pickup:Frayed Rosary String: Mount Fay #1 unlocked=false done=false accepted=false
 sceneBool:rosary-item-under-07c-collectable-item-pickup:Rosary String: Underworks #1 unlocked=false done=false accepted=false
 sceneBool:rosary-item-under-12-collectable-item-pickup:Frayed Rosary String: Underworks #1 unlocked=false done=false accepted=false
-sceneBool:rosary-item-aqueduct-01-collectable-item-pickup:Frayed Rosary String: Putrified Duct #1 unlocked=false done=false accepted=false
+sceneBool:rosary-item-aqueduct-01-collectable-item-pickup:Frayed Rosary String: Putrified Ducts #1 unlocked=false done=false accepted=false
 sceneBool:rosary-item-bay-02-collectable-item-pickup:Rosary Necklace: Pharloom Bay #1 unlocked=false done=false accepted=false
 sceneBool:rosary-item-bay-cave-05-collectable-item-pickup:Pearl Cluster: Drowned Depths #1 unlocked=false done=false accepted=false
 sceneBool:rosary-item-bay-island-collectable-item-pickup:Rosary String: Undersea #1 unlocked=false done=false accepted=false
@@ -850,7 +850,7 @@ sceneBool:wall-dust-11-one-way-wall-1:One-Way Wall: Sinner's Road #3 unlocked=fa
 sceneBool:wall-dust-11-one-way-wall-2:One-Way Wall: Sinner's Road #4 unlocked=true done=true accepted=false
 sceneBool:wall-clover-01-breakable-wall-silhouette:Breakable Wall: Verdania #1 unlocked=false done=false accepted=false
 sceneBool:wall-clover-16-breakable-wall:Breakable Wall: Verdania #2 unlocked=true done=true accepted=false
-sceneBool:wall-coral-23-breakable-wall:Breakable Wall: Sand Of Karak #1 unlocked=true done=true accepted=false
+sceneBool:wall-coral-23-breakable-wall:Breakable Wall: Sands of Karak #1 unlocked=true done=true accepted=false
 sceneBool:wall-song-19-entrance-breakable-wall-entrance-secret:Breakable Wall: Grand Gate #1 unlocked=true done=true accepted=false
 sceneBool:wall-under-01-breakable-wall-1:Breakable Wall: Grand Gate #2 unlocked=true done=true accepted=false
 sceneBool:wall-under-01-shellwood-twig-wall:Twig Wall: Grand Gate #1 unlocked=false done=false accepted=false
@@ -919,12 +919,12 @@ sceneBool:wall-library-04-one-way-wall:One-Way Wall: Whispering Vaults #1 unlock
 sceneBool:wall-library-01-breakable-wall:Breakable Wall: Whispering Vaults #1 unlocked=true done=true accepted=false
 sceneBool:wall-library-14-breakable-wall:Breakable Wall: Whispering Vaults #2 unlocked=false done=false accepted=false
 sceneBool:wall-library-10-breakable-wall:Breakable Wall: Whispering Vaults #3 unlocked=true done=true accepted=false
-sceneBool:wall-aqueduct-01-breakable-wall-aqueduct-start:Breakable Wall: Putrified Duct #1 unlocked=false done=false accepted=false
-sceneBool:wall-aqueduct-02-breakable-wall:Breakable Wall: Putrified Duct #2 unlocked=true done=true accepted=false
-sceneBool:wall-aqueduct-04-breakable-wall-bot-mid:Breakable Wall: Putrified Duct #3 unlocked=false done=false accepted=false
-sceneBool:wall-aqueduct-04-one-way-wall:One-Way Wall: Putrified Duct #1 unlocked=true done=true accepted=false
-sceneBool:wall-aqueduct-08-breakable-wall-silhouette:Breakable Wall: Putrified Duct #4 unlocked=true done=true accepted=false
-sceneBool:wall-aqueduct-03-breakable-wall:Breakable Wall: Putrified Duct #5 unlocked=false done=false accepted=false
+sceneBool:wall-aqueduct-01-breakable-wall-aqueduct-start:Breakable Wall: Putrified Ducts #1 unlocked=false done=false accepted=false
+sceneBool:wall-aqueduct-02-breakable-wall:Breakable Wall: Putrified Ducts #2 unlocked=true done=true accepted=false
+sceneBool:wall-aqueduct-04-breakable-wall-bot-mid:Breakable Wall: Putrified Ducts #3 unlocked=false done=false accepted=false
+sceneBool:wall-aqueduct-04-one-way-wall:One-Way Wall: Putrified Ducts #1 unlocked=true done=true accepted=false
+sceneBool:wall-aqueduct-08-breakable-wall-silhouette:Breakable Wall: Putrified Ducts #4 unlocked=true done=true accepted=false
+sceneBool:wall-aqueduct-03-breakable-wall:Breakable Wall: Putrified Ducts #5 unlocked=false done=false accepted=false
 sceneBool:wall-tube-hub-breakable-wall:Breakable Wall: The Cradle #1 unlocked=true done=true accepted=false
 sceneBool:wall-tube-hub-breakable-wall-silhouette:Breakable Wall: The Cradle #2 unlocked=true done=true accepted=false
 sceneBool:wall-abyss-09-explode-wall-3:Blast Rock: The Abyss #1 unlocked=false done=false accepted=false
@@ -974,8 +974,8 @@ sceneBool:wall-abyss-09-abyss-collapse-wall:Breakable Wall: The Abyss #2 unlocke
 sceneBool:wall-abyss-09-explode-wall-4-alt:Blast Rock: The Abyss #3 unlocked=true done=true accepted=false
 sceneBool:wall-abyss-11-abyss-collapse-wall-bot:Breakable Wall: The Abyss #3 unlocked=true done=true accepted=false
 sceneBool:wall-abyss-13-abyss-collapse-wall:Breakable Wall: The Abyss #4 unlocked=true done=true accepted=false
-sceneBool:wall-aqueduct-04-drop-planks:Shortcut: Putrified Duct #1 unlocked=false done=false accepted=false
-sceneBool:wall-aqueduct-05-breakable-wall:Breakable Wall: Putrified Duct #6 unlocked=true done=true accepted=false
+sceneBool:wall-aqueduct-04-drop-planks:Shortcut: Putrified Ducts #1 unlocked=false done=false accepted=false
+sceneBool:wall-aqueduct-05-breakable-wall:Breakable Wall: Putrified Ducts #6 unlocked=true done=true accepted=false
 sceneBool:wall-arborium-01-moss-vine-cluster:Vine Wall: Memorium #1 unlocked=false done=false accepted=false
 sceneBool:wall-arborium-04-moss-vine-cluster:Vine Wall: Memorium #2 unlocked=true done=true accepted=false
 sceneBool:wall-arborium-04-moss-vine-cluster-1:Vine Wall: Memorium #3 unlocked=false done=false accepted=false
@@ -1082,9 +1082,9 @@ geoRock:rock-shadow-05-geo-rock-deepnest:Rosary Rock: Bilewater #3 unlocked=fals
 geoRock:rock-shadow-14-geo-rock-1:Rosary Rock: Bilewater #4 unlocked=false done=false accepted=false
 geoRock:rock-shadow-19-geo-rock-1:Rosary Rock: Bilewater #5 unlocked=false done=false accepted=false
 geoRock:rock-shadow-19-geo-rock-3:Rosary Rock: Bilewater #6 unlocked=false done=false accepted=false
-geoRock:rock-aqueduct-08-geo-rock-1:Rosary Rock: Putrified Duct #1 unlocked=false done=false accepted=false
-geoRock:rock-aqueduct-08-geo-rock-1-1:Rosary Rock: Putrified Duct #2 unlocked=true done=true accepted=false
-geoRock:rock-aqueduct-08-geo-rock-3:Rosary Rock: Putrified Duct #3 unlocked=true done=true accepted=false
+geoRock:rock-aqueduct-08-geo-rock-1:Rosary Rock: Putrified Ducts #1 unlocked=false done=false accepted=false
+geoRock:rock-aqueduct-08-geo-rock-1-1:Rosary Rock: Putrified Ducts #2 unlocked=true done=true accepted=false
+geoRock:rock-aqueduct-08-geo-rock-3:Rosary Rock: Putrified Ducts #3 unlocked=true done=true accepted=false
 sceneBool:loose-rosary-aspid-01-geo-small-persistent-2:Loose Rosary: Bone Bottom #1 unlocked=true done=true accepted=false
 sceneBool:loose-rosary-aspid-01-geo-small-persistent-1:Loose Rosary: Bone Bottom #2 unlocked=true done=true accepted=false
 sceneBool:loose-rosary-aspid-01-geo-small-persistent:Loose Rosary: Bone Bottom #3 unlocked=false done=false accepted=false
@@ -1274,17 +1274,17 @@ sceneInt:shell-fossil-dust-04-shell-shard-fossil-tiny-bumpy-1:Shell Shard Fossil
 sceneInt:shell-fossil-dust-04-shell-shard-fossil-tiny-front:Shell Shard Fossil: Sinner's Road #5 unlocked=false done=false accepted=false
 sceneInt:shell-fossil-dust-05-shell-shard-fossil-tiny-egg:Shell Shard Fossil: Sinner's Road #6 unlocked=false done=false accepted=false
 sceneInt:shell-fossil-dust-05-shell-shard-fossil-tiny-front:Shell Shard Fossil: Sinner's Road #7 unlocked=false done=false accepted=false
-sceneInt:shell-fossil-coral-40-shell-shard-fossil-coral-conch:Shell Shard Fossil: Sand Of Karak #1 unlocked=false done=false accepted=false
-sceneInt:shell-fossil-coral-40-shell-shard-fossil-coral-conch-1:Shell Shard Fossil: Sand Of Karak #2 unlocked=false done=false accepted=false
-sceneInt:shell-fossil-coral-41-shell-shard-fossil-coral-conch:Shell Shard Fossil: Sand Of Karak #3 unlocked=false done=false accepted=false
-sceneInt:shell-fossil-coral-27-shell-shard-fossil-tiny-egg:Shell Shard Fossil: Sand Of Karak #4 unlocked=false done=false accepted=false
-sceneInt:shell-fossil-coral-27-shell-shard-fossil-tiny-front:Shell Shard Fossil: Sand Of Karak #5 unlocked=true done=true accepted=false
-sceneInt:shell-fossil-coral-24-shell-shard-fossil-tiny-bumpy:Shell Shard Fossil: Sand Of Karak #6 unlocked=true done=true accepted=false
-sceneInt:shell-fossil-coral-24-shell-shard-fossil-tiny-egg:Shell Shard Fossil: Sand Of Karak #7 unlocked=false done=false accepted=false
-sceneInt:shell-fossil-coral-38-shell-shard-fossil-tiny-egg:Shell Shard Fossil: Sand Of Karak #8 unlocked=true done=true accepted=false
-sceneInt:shell-fossil-coral-38-shell-shard-fossil-tiny-front:Shell Shard Fossil: Sand Of Karak #9 unlocked=false done=false accepted=false
-sceneInt:shell-fossil-coral-38-shell-shard-fossil-tiny-front-1:Shell Shard Fossil: Sand Of Karak #10 unlocked=false done=false accepted=false
-sceneInt:shell-fossil-coral-38-shell-shard-fossil-tiny-front-2:Shell Shard Fossil: Sand Of Karak #11 unlocked=false done=false accepted=false
+sceneInt:shell-fossil-coral-40-shell-shard-fossil-coral-conch:Shell Shard Fossil: Sands of Karak #1 unlocked=false done=false accepted=false
+sceneInt:shell-fossil-coral-40-shell-shard-fossil-coral-conch-1:Shell Shard Fossil: Sands of Karak #2 unlocked=false done=false accepted=false
+sceneInt:shell-fossil-coral-41-shell-shard-fossil-coral-conch:Shell Shard Fossil: Sands of Karak #3 unlocked=false done=false accepted=false
+sceneInt:shell-fossil-coral-27-shell-shard-fossil-tiny-egg:Shell Shard Fossil: Sands of Karak #4 unlocked=false done=false accepted=false
+sceneInt:shell-fossil-coral-27-shell-shard-fossil-tiny-front:Shell Shard Fossil: Sands of Karak #5 unlocked=true done=true accepted=false
+sceneInt:shell-fossil-coral-24-shell-shard-fossil-tiny-bumpy:Shell Shard Fossil: Sands of Karak #6 unlocked=true done=true accepted=false
+sceneInt:shell-fossil-coral-24-shell-shard-fossil-tiny-egg:Shell Shard Fossil: Sands of Karak #7 unlocked=false done=false accepted=false
+sceneInt:shell-fossil-coral-38-shell-shard-fossil-tiny-egg:Shell Shard Fossil: Sands of Karak #8 unlocked=true done=true accepted=false
+sceneInt:shell-fossil-coral-38-shell-shard-fossil-tiny-front:Shell Shard Fossil: Sands of Karak #9 unlocked=false done=false accepted=false
+sceneInt:shell-fossil-coral-38-shell-shard-fossil-tiny-front-1:Shell Shard Fossil: Sands of Karak #10 unlocked=false done=false accepted=false
+sceneInt:shell-fossil-coral-38-shell-shard-fossil-tiny-front-2:Shell Shard Fossil: Sands of Karak #11 unlocked=false done=false accepted=false
 sceneInt:shell-fossil-song-01-song-shard-barrel:Shell Shard Fossil: Choral Chambers #1 unlocked=true done=true accepted=false
 sceneInt:shell-fossil-slab-12-shell-shard-fossil-tiny-bumpy:Shell Shard Fossil: The Slab #1 unlocked=false done=false accepted=false
 sceneInt:shell-fossil-slab-12-shell-shard-fossil-tiny-egg:Shell Shard Fossil: The Slab #2 unlocked=true done=true accepted=false
@@ -1329,17 +1329,17 @@ sceneInt:shell-fossil-arborium-06-shell-shard-fossil-coral-conch:Shell Shard Fos
 sceneInt:shell-fossil-arborium-06-shell-shard-fossil-coral-conch-1:Shell Shard Fossil: Memorium #2 unlocked=true done=true accepted=false
 sceneInt:shell-fossil-library-13-song-shard-barrel:Shell Shard Fossil: Whispering Vaults #1 unlocked=true done=true accepted=false
 sceneInt:shell-fossil-library-07-song-shard-under-chest:Shell Shard Fossil: Whispering Vaults #2 unlocked=true done=true accepted=false
-sceneInt:shell-fossil-aqueduct-01-shell-shard-fossil-tiny-egg:Shell Shard Fossil: Putrified Duct #1 unlocked=false done=false accepted=false
-sceneInt:shell-fossil-aqueduct-01-shell-shard-fossil-tiny-front:Shell Shard Fossil: Putrified Duct #2 unlocked=true done=true accepted=false
-sceneInt:shell-fossil-aqueduct-04-shell-shard-fossil-tiny-egg:Shell Shard Fossil: Putrified Duct #3 unlocked=false done=false accepted=false
-sceneInt:shell-fossil-aqueduct-04-shell-shard-fossil-tiny-egg-1:Shell Shard Fossil: Putrified Duct #4 unlocked=true done=true accepted=false
-sceneInt:shell-fossil-aqueduct-04-shell-shard-fossil-tiny-egg-2:Shell Shard Fossil: Putrified Duct #5 unlocked=false done=false accepted=false
-sceneInt:shell-fossil-aqueduct-04-shell-shard-fossil-tiny-front:Shell Shard Fossil: Putrified Duct #6 unlocked=true done=true accepted=false
-sceneInt:shell-fossil-aqueduct-04-shell-shard-fossil-tiny-front-1:Shell Shard Fossil: Putrified Duct #7 unlocked=false done=false accepted=false
-sceneInt:shell-fossil-aqueduct-05-shell-shard-fossil-dustpen-short:Shell Shard Fossil: Putrified Duct #8 unlocked=true done=true accepted=false
-sceneInt:shell-fossil-aqueduct-05-shell-shard-fossil-dustpen-tall:Shell Shard Fossil: Putrified Duct #9 unlocked=true done=true accepted=false
-sceneInt:shell-fossil-aqueduct-05-shell-shard-fossil-dustpen-tall-1:Shell Shard Fossil: Putrified Duct #10 unlocked=false done=false accepted=false
-sceneInt:shell-fossil-aqueduct-05-shell-shard-fossil-dustpen-tall-2:Shell Shard Fossil: Putrified Duct #11 unlocked=false done=false accepted=false
+sceneInt:shell-fossil-aqueduct-01-shell-shard-fossil-tiny-egg:Shell Shard Fossil: Putrified Ducts #1 unlocked=false done=false accepted=false
+sceneInt:shell-fossil-aqueduct-01-shell-shard-fossil-tiny-front:Shell Shard Fossil: Putrified Ducts #2 unlocked=true done=true accepted=false
+sceneInt:shell-fossil-aqueduct-04-shell-shard-fossil-tiny-egg:Shell Shard Fossil: Putrified Ducts #3 unlocked=false done=false accepted=false
+sceneInt:shell-fossil-aqueduct-04-shell-shard-fossil-tiny-egg-1:Shell Shard Fossil: Putrified Ducts #4 unlocked=true done=true accepted=false
+sceneInt:shell-fossil-aqueduct-04-shell-shard-fossil-tiny-egg-2:Shell Shard Fossil: Putrified Ducts #5 unlocked=false done=false accepted=false
+sceneInt:shell-fossil-aqueduct-04-shell-shard-fossil-tiny-front:Shell Shard Fossil: Putrified Ducts #6 unlocked=true done=true accepted=false
+sceneInt:shell-fossil-aqueduct-04-shell-shard-fossil-tiny-front-1:Shell Shard Fossil: Putrified Ducts #7 unlocked=false done=false accepted=false
+sceneInt:shell-fossil-aqueduct-05-shell-shard-fossil-dustpen-short:Shell Shard Fossil: Putrified Ducts #8 unlocked=true done=true accepted=false
+sceneInt:shell-fossil-aqueduct-05-shell-shard-fossil-dustpen-tall:Shell Shard Fossil: Putrified Ducts #9 unlocked=true done=true accepted=false
+sceneInt:shell-fossil-aqueduct-05-shell-shard-fossil-dustpen-tall-1:Shell Shard Fossil: Putrified Ducts #10 unlocked=false done=false accepted=false
+sceneInt:shell-fossil-aqueduct-05-shell-shard-fossil-dustpen-tall-2:Shell Shard Fossil: Putrified Ducts #11 unlocked=false done=false accepted=false
 sceneInt:shell-fossil-cradle-03-shell-shard-fossil-mid-variant:Shell Shard Fossil: The Cradle #1 unlocked=false done=false accepted=false
 sceneInt:shell-fossil-abyss-03-shell-shard-fossil-tiny-bumpy:Shell Shard Fossil: The Abyss #1 unlocked=false done=false accepted=false
 sceneInt:shell-fossil-abyss-03-shell-shard-fossil-tiny-egg:Shell Shard Fossil: The Abyss #2 unlocked=false done=false accepted=false
@@ -1483,71 +1483,71 @@ sceneBool:lever-bay-island-cog-lever-1:Lever: Undersea #1 unlocked=false done=fa
 sceneBool:lever-bay-island-cog-lever-2:Lever: Undersea #2 unlocked=false done=false accepted=false
 sceneBool:lever-bay-island-cog-lever-3:Lever: Undersea #3 unlocked=false done=false accepted=false
 sceneBool:coral-wall-coral-32-coral-crust-wall-tall:Coral Wall: Blasted Steps #1 unlocked=true done=true accepted=false
-sceneBool:coral-wall-coral-35b-coral-crust-wall-tall-1:Coral Wall: Sand Of Karak #1 unlocked=true done=true accepted=false
-sceneBool:coral-wall-coral-35b-coral-crust-wall-tall-2:Coral Wall: Sand Of Karak #2 unlocked=false done=false accepted=false
-sceneBool:coral-wall-coral-41-coral-crust-wall-mid:Coral Wall: Sand Of Karak #3 unlocked=true done=true accepted=false
-sceneBool:coral-wall-coral-41-coral-crust-wall-mid-1:Coral Wall: Sand Of Karak #4 unlocked=true done=true accepted=false
-sceneBool:coral-wall-coral-41-coral-crust-wall-mid-10:Coral Wall: Sand Of Karak #5 unlocked=false done=false accepted=false
-sceneBool:coral-wall-coral-41-coral-crust-wall-mid-11:Coral Wall: Sand Of Karak #6 unlocked=false done=false accepted=false
-sceneBool:coral-wall-coral-41-coral-crust-wall-mid-12:Coral Wall: Sand Of Karak #7 unlocked=false done=false accepted=false
-sceneBool:coral-wall-coral-41-coral-crust-wall-mid-13:Coral Wall: Sand Of Karak #8 unlocked=true done=true accepted=false
-sceneBool:coral-wall-coral-41-coral-crust-wall-mid-15:Coral Wall: Sand Of Karak #9 unlocked=false done=false accepted=false
-sceneBool:coral-wall-coral-41-coral-crust-wall-mid-16:Coral Wall: Sand Of Karak #10 unlocked=true done=true accepted=false
-sceneBool:coral-wall-coral-41-coral-crust-wall-mid-2:Coral Wall: Sand Of Karak #11 unlocked=true done=true accepted=false
-sceneBool:coral-wall-coral-41-coral-crust-wall-mid-20:Coral Wall: Sand Of Karak #12 unlocked=true done=true accepted=false
-sceneBool:coral-wall-coral-41-coral-crust-wall-mid-21:Coral Wall: Sand Of Karak #13 unlocked=false done=false accepted=false
-sceneBool:coral-wall-coral-41-coral-crust-wall-mid-23:Coral Wall: Sand Of Karak #14 unlocked=true done=true accepted=false
-sceneBool:coral-wall-coral-41-coral-crust-wall-mid-24:Coral Wall: Sand Of Karak #15 unlocked=true done=true accepted=false
-sceneBool:coral-wall-coral-41-coral-crust-wall-mid-26:Coral Wall: Sand Of Karak #16 unlocked=true done=true accepted=false
-sceneBool:coral-wall-coral-41-coral-crust-wall-mid-27:Coral Wall: Sand Of Karak #17 unlocked=true done=true accepted=false
-sceneBool:coral-wall-coral-41-coral-crust-wall-mid-28:Coral Wall: Sand Of Karak #18 unlocked=true done=true accepted=false
-sceneBool:coral-wall-coral-41-coral-crust-wall-mid-3:Coral Wall: Sand Of Karak #19 unlocked=false done=false accepted=false
-sceneBool:coral-wall-coral-41-coral-crust-wall-mid-31:Coral Wall: Sand Of Karak #20 unlocked=false done=false accepted=false
-sceneBool:coral-wall-coral-41-coral-crust-wall-mid-33:Coral Wall: Sand Of Karak #21 unlocked=true done=true accepted=false
-sceneBool:coral-wall-coral-41-coral-crust-wall-mid-35:Coral Wall: Sand Of Karak #22 unlocked=true done=true accepted=false
-sceneBool:coral-wall-coral-41-coral-crust-wall-mid-36:Coral Wall: Sand Of Karak #23 unlocked=false done=false accepted=false
-sceneBool:coral-wall-coral-41-coral-crust-wall-mid-37:Coral Wall: Sand Of Karak #24 unlocked=true done=true accepted=false
-sceneBool:coral-wall-coral-41-coral-crust-wall-mid-38:Coral Wall: Sand Of Karak #25 unlocked=false done=false accepted=false
-sceneBool:coral-wall-coral-41-coral-crust-wall-mid-39:Coral Wall: Sand Of Karak #26 unlocked=false done=false accepted=false
-sceneBool:coral-wall-coral-41-coral-crust-wall-mid-4:Coral Wall: Sand Of Karak #27 unlocked=false done=false accepted=false
-sceneBool:coral-wall-coral-41-coral-crust-wall-mid-40:Coral Wall: Sand Of Karak #28 unlocked=true done=true accepted=false
-sceneBool:coral-wall-coral-41-coral-crust-wall-mid-41:Coral Wall: Sand Of Karak #29 unlocked=true done=true accepted=false
-sceneBool:coral-wall-coral-41-coral-crust-wall-mid-44:Coral Wall: Sand Of Karak #30 unlocked=false done=false accepted=false
-sceneBool:coral-wall-coral-41-coral-crust-wall-mid-45:Coral Wall: Sand Of Karak #31 unlocked=false done=false accepted=false
-sceneBool:coral-wall-coral-41-coral-crust-wall-mid-46:Coral Wall: Sand Of Karak #32 unlocked=true done=true accepted=false
-sceneBool:coral-wall-coral-41-coral-crust-wall-mid-7:Coral Wall: Sand Of Karak #33 unlocked=false done=false accepted=false
-sceneBool:coral-wall-coral-41-coral-crust-wall-mid-8:Coral Wall: Sand Of Karak #34 unlocked=true done=true accepted=false
-sceneBool:coral-wall-coral-41-coral-crust-wall-mid-9:Coral Wall: Sand Of Karak #35 unlocked=false done=false accepted=false
-sceneBool:coral-wall-coral-41-coral-crust-wall-small:Coral Wall: Sand Of Karak #36 unlocked=true done=true accepted=false
-sceneBool:coral-wall-coral-41-coral-crust-wall-sphere:Coral Wall: Sand Of Karak #37 unlocked=true done=true accepted=false
-sceneBool:coral-wall-coral-41-coral-crust-wall-sphere-1:Coral Wall: Sand Of Karak #38 unlocked=true done=true accepted=false
-sceneBool:coral-wall-coral-41-coral-crust-wall-sphere-3:Coral Wall: Sand Of Karak #39 unlocked=false done=false accepted=false
-sceneBool:coral-wall-coral-41-coral-crust-wall-sphere-4:Coral Wall: Sand Of Karak #40 unlocked=true done=true accepted=false
-sceneBool:coral-wall-coral-41-coral-crust-wall-sphere-5:Coral Wall: Sand Of Karak #41 unlocked=true done=true accepted=false
-sceneBool:coral-wall-coral-41-coral-crust-wall-sphere-6:Coral Wall: Sand Of Karak #42 unlocked=false done=false accepted=false
-sceneBool:coral-wall-coral-41-coral-crust-wall-sphere-7:Coral Wall: Sand Of Karak #43 unlocked=true done=true accepted=false
-sceneBool:coral-wall-coral-41-coral-crust-wall-sphere-9:Coral Wall: Sand Of Karak #44 unlocked=true done=true accepted=false
-sceneBool:coral-wall-coral-41-coral-crust-wall-tall:Coral Wall: Sand Of Karak #45 unlocked=false done=false accepted=false
-sceneBool:coral-wall-coral-41-coral-crust-wall-tall-1:Coral Wall: Sand Of Karak #46 unlocked=false done=false accepted=false
-sceneBool:coral-wall-coral-41-coral-crust-wall-tall-3:Coral Wall: Sand Of Karak #47 unlocked=true done=true accepted=false
-sceneBool:coral-wall-coral-41-coral-crust-wall-tall-6:Coral Wall: Sand Of Karak #48 unlocked=false done=false accepted=false
-sceneBool:coral-wall-coral-41-coral-crust-wall-tall-7:Coral Wall: Sand Of Karak #49 unlocked=false done=false accepted=false
-sceneBool:coral-wall-coral-24-coral-crust-wall-tall:Coral Wall: Sand Of Karak #50 unlocked=false done=false accepted=false
-sceneBool:coral-wall-coral-24-coral-crust-wall-tall-1:Coral Wall: Sand Of Karak #51 unlocked=false done=false accepted=false
-sceneBool:coral-wall-coral-24-coral-crust-wall-tall-3:Coral Wall: Sand Of Karak #52 unlocked=false done=false accepted=false
-sceneBool:coral-wall-coral-24-coral-crust-wall-tall-4:Coral Wall: Sand Of Karak #53 unlocked=false done=false accepted=false
-sceneBool:coral-wall-coral-24-coral-crust-wall-tall-5:Coral Wall: Sand Of Karak #54 unlocked=true done=true accepted=false
-sceneBool:coral-wall-coral-44-coral-crust-wall-mid:Coral Wall: Sand Of Karak #55 unlocked=true done=true accepted=false
-sceneBool:coral-wall-coral-44-coral-crust-wall-mid-1:Coral Wall: Sand Of Karak #56 unlocked=false done=false accepted=false
-sceneBool:coral-wall-coral-26-coral-crust-wall-tall:Coral Wall: Sand Of Karak #57 unlocked=true done=true accepted=false
-sceneBool:coral-wall-coral-38-coral-crust-wall-mid:Coral Wall: Sand Of Karak #58 unlocked=true done=true accepted=false
-sceneBool:coral-wall-coral-38-coral-crust-wall-sphere:Coral Wall: Sand Of Karak #59 unlocked=true done=true accepted=false
-sceneBool:coral-wall-coral-38-coral-crust-wall-tall:Coral Wall: Sand Of Karak #60 unlocked=true done=true accepted=false
-sceneBool:coral-wall-coral-38-coral-crust-wall-tall-1:Coral Wall: Sand Of Karak #61 unlocked=false done=false accepted=false
-sceneBool:coral-wall-coral-38-coral-crust-wall-tall-2:Coral Wall: Sand Of Karak #62 unlocked=false done=false accepted=false
-sceneBool:coral-wall-bellshrine-coral-coral-crust-wall-sphere-2:Coral Wall: Sand Of Karak #63 unlocked=false done=false accepted=false
-sceneBool:coral-wall-bellshrine-coral-coral-crust-wall-sphere-3:Coral Wall: Sand Of Karak #64 unlocked=false done=false accepted=false
-sceneBool:coral-wall-bellshrine-coral-coral-crust-wall-sphere-4:Coral Wall: Sand Of Karak #65 unlocked=false done=false accepted=false
+sceneBool:coral-wall-coral-35b-coral-crust-wall-tall-1:Coral Wall: Sands of Karak #1 unlocked=true done=true accepted=false
+sceneBool:coral-wall-coral-35b-coral-crust-wall-tall-2:Coral Wall: Sands of Karak #2 unlocked=false done=false accepted=false
+sceneBool:coral-wall-coral-41-coral-crust-wall-mid:Coral Wall: Sands of Karak #3 unlocked=true done=true accepted=false
+sceneBool:coral-wall-coral-41-coral-crust-wall-mid-1:Coral Wall: Sands of Karak #4 unlocked=true done=true accepted=false
+sceneBool:coral-wall-coral-41-coral-crust-wall-mid-10:Coral Wall: Sands of Karak #5 unlocked=false done=false accepted=false
+sceneBool:coral-wall-coral-41-coral-crust-wall-mid-11:Coral Wall: Sands of Karak #6 unlocked=false done=false accepted=false
+sceneBool:coral-wall-coral-41-coral-crust-wall-mid-12:Coral Wall: Sands of Karak #7 unlocked=false done=false accepted=false
+sceneBool:coral-wall-coral-41-coral-crust-wall-mid-13:Coral Wall: Sands of Karak #8 unlocked=true done=true accepted=false
+sceneBool:coral-wall-coral-41-coral-crust-wall-mid-15:Coral Wall: Sands of Karak #9 unlocked=false done=false accepted=false
+sceneBool:coral-wall-coral-41-coral-crust-wall-mid-16:Coral Wall: Sands of Karak #10 unlocked=true done=true accepted=false
+sceneBool:coral-wall-coral-41-coral-crust-wall-mid-2:Coral Wall: Sands of Karak #11 unlocked=true done=true accepted=false
+sceneBool:coral-wall-coral-41-coral-crust-wall-mid-20:Coral Wall: Sands of Karak #12 unlocked=true done=true accepted=false
+sceneBool:coral-wall-coral-41-coral-crust-wall-mid-21:Coral Wall: Sands of Karak #13 unlocked=false done=false accepted=false
+sceneBool:coral-wall-coral-41-coral-crust-wall-mid-23:Coral Wall: Sands of Karak #14 unlocked=true done=true accepted=false
+sceneBool:coral-wall-coral-41-coral-crust-wall-mid-24:Coral Wall: Sands of Karak #15 unlocked=true done=true accepted=false
+sceneBool:coral-wall-coral-41-coral-crust-wall-mid-26:Coral Wall: Sands of Karak #16 unlocked=true done=true accepted=false
+sceneBool:coral-wall-coral-41-coral-crust-wall-mid-27:Coral Wall: Sands of Karak #17 unlocked=true done=true accepted=false
+sceneBool:coral-wall-coral-41-coral-crust-wall-mid-28:Coral Wall: Sands of Karak #18 unlocked=true done=true accepted=false
+sceneBool:coral-wall-coral-41-coral-crust-wall-mid-3:Coral Wall: Sands of Karak #19 unlocked=false done=false accepted=false
+sceneBool:coral-wall-coral-41-coral-crust-wall-mid-31:Coral Wall: Sands of Karak #20 unlocked=false done=false accepted=false
+sceneBool:coral-wall-coral-41-coral-crust-wall-mid-33:Coral Wall: Sands of Karak #21 unlocked=true done=true accepted=false
+sceneBool:coral-wall-coral-41-coral-crust-wall-mid-35:Coral Wall: Sands of Karak #22 unlocked=true done=true accepted=false
+sceneBool:coral-wall-coral-41-coral-crust-wall-mid-36:Coral Wall: Sands of Karak #23 unlocked=false done=false accepted=false
+sceneBool:coral-wall-coral-41-coral-crust-wall-mid-37:Coral Wall: Sands of Karak #24 unlocked=true done=true accepted=false
+sceneBool:coral-wall-coral-41-coral-crust-wall-mid-38:Coral Wall: Sands of Karak #25 unlocked=false done=false accepted=false
+sceneBool:coral-wall-coral-41-coral-crust-wall-mid-39:Coral Wall: Sands of Karak #26 unlocked=false done=false accepted=false
+sceneBool:coral-wall-coral-41-coral-crust-wall-mid-4:Coral Wall: Sands of Karak #27 unlocked=false done=false accepted=false
+sceneBool:coral-wall-coral-41-coral-crust-wall-mid-40:Coral Wall: Sands of Karak #28 unlocked=true done=true accepted=false
+sceneBool:coral-wall-coral-41-coral-crust-wall-mid-41:Coral Wall: Sands of Karak #29 unlocked=true done=true accepted=false
+sceneBool:coral-wall-coral-41-coral-crust-wall-mid-44:Coral Wall: Sands of Karak #30 unlocked=false done=false accepted=false
+sceneBool:coral-wall-coral-41-coral-crust-wall-mid-45:Coral Wall: Sands of Karak #31 unlocked=false done=false accepted=false
+sceneBool:coral-wall-coral-41-coral-crust-wall-mid-46:Coral Wall: Sands of Karak #32 unlocked=true done=true accepted=false
+sceneBool:coral-wall-coral-41-coral-crust-wall-mid-7:Coral Wall: Sands of Karak #33 unlocked=false done=false accepted=false
+sceneBool:coral-wall-coral-41-coral-crust-wall-mid-8:Coral Wall: Sands of Karak #34 unlocked=true done=true accepted=false
+sceneBool:coral-wall-coral-41-coral-crust-wall-mid-9:Coral Wall: Sands of Karak #35 unlocked=false done=false accepted=false
+sceneBool:coral-wall-coral-41-coral-crust-wall-small:Coral Wall: Sands of Karak #36 unlocked=true done=true accepted=false
+sceneBool:coral-wall-coral-41-coral-crust-wall-sphere:Coral Wall: Sands of Karak #37 unlocked=true done=true accepted=false
+sceneBool:coral-wall-coral-41-coral-crust-wall-sphere-1:Coral Wall: Sands of Karak #38 unlocked=true done=true accepted=false
+sceneBool:coral-wall-coral-41-coral-crust-wall-sphere-3:Coral Wall: Sands of Karak #39 unlocked=false done=false accepted=false
+sceneBool:coral-wall-coral-41-coral-crust-wall-sphere-4:Coral Wall: Sands of Karak #40 unlocked=true done=true accepted=false
+sceneBool:coral-wall-coral-41-coral-crust-wall-sphere-5:Coral Wall: Sands of Karak #41 unlocked=true done=true accepted=false
+sceneBool:coral-wall-coral-41-coral-crust-wall-sphere-6:Coral Wall: Sands of Karak #42 unlocked=false done=false accepted=false
+sceneBool:coral-wall-coral-41-coral-crust-wall-sphere-7:Coral Wall: Sands of Karak #43 unlocked=true done=true accepted=false
+sceneBool:coral-wall-coral-41-coral-crust-wall-sphere-9:Coral Wall: Sands of Karak #44 unlocked=true done=true accepted=false
+sceneBool:coral-wall-coral-41-coral-crust-wall-tall:Coral Wall: Sands of Karak #45 unlocked=false done=false accepted=false
+sceneBool:coral-wall-coral-41-coral-crust-wall-tall-1:Coral Wall: Sands of Karak #46 unlocked=false done=false accepted=false
+sceneBool:coral-wall-coral-41-coral-crust-wall-tall-3:Coral Wall: Sands of Karak #47 unlocked=true done=true accepted=false
+sceneBool:coral-wall-coral-41-coral-crust-wall-tall-6:Coral Wall: Sands of Karak #48 unlocked=false done=false accepted=false
+sceneBool:coral-wall-coral-41-coral-crust-wall-tall-7:Coral Wall: Sands of Karak #49 unlocked=false done=false accepted=false
+sceneBool:coral-wall-coral-24-coral-crust-wall-tall:Coral Wall: Sands of Karak #50 unlocked=false done=false accepted=false
+sceneBool:coral-wall-coral-24-coral-crust-wall-tall-1:Coral Wall: Sands of Karak #51 unlocked=false done=false accepted=false
+sceneBool:coral-wall-coral-24-coral-crust-wall-tall-3:Coral Wall: Sands of Karak #52 unlocked=false done=false accepted=false
+sceneBool:coral-wall-coral-24-coral-crust-wall-tall-4:Coral Wall: Sands of Karak #53 unlocked=false done=false accepted=false
+sceneBool:coral-wall-coral-24-coral-crust-wall-tall-5:Coral Wall: Sands of Karak #54 unlocked=true done=true accepted=false
+sceneBool:coral-wall-coral-44-coral-crust-wall-mid:Coral Wall: Sands of Karak #55 unlocked=true done=true accepted=false
+sceneBool:coral-wall-coral-44-coral-crust-wall-mid-1:Coral Wall: Sands of Karak #56 unlocked=false done=false accepted=false
+sceneBool:coral-wall-coral-26-coral-crust-wall-tall:Coral Wall: Sands of Karak #57 unlocked=true done=true accepted=false
+sceneBool:coral-wall-coral-38-coral-crust-wall-mid:Coral Wall: Sands of Karak #58 unlocked=true done=true accepted=false
+sceneBool:coral-wall-coral-38-coral-crust-wall-sphere:Coral Wall: Sands of Karak #59 unlocked=true done=true accepted=false
+sceneBool:coral-wall-coral-38-coral-crust-wall-tall:Coral Wall: Sands of Karak #60 unlocked=true done=true accepted=false
+sceneBool:coral-wall-coral-38-coral-crust-wall-tall-1:Coral Wall: Sands of Karak #61 unlocked=false done=false accepted=false
+sceneBool:coral-wall-coral-38-coral-crust-wall-tall-2:Coral Wall: Sands of Karak #62 unlocked=false done=false accepted=false
+sceneBool:coral-wall-bellshrine-coral-coral-crust-wall-sphere-2:Coral Wall: Sands of Karak #63 unlocked=false done=false accepted=false
+sceneBool:coral-wall-bellshrine-coral-coral-crust-wall-sphere-3:Coral Wall: Sands of Karak #64 unlocked=false done=false accepted=false
+sceneBool:coral-wall-bellshrine-coral-coral-crust-wall-sphere-4:Coral Wall: Sands of Karak #65 unlocked=false done=false accepted=false
 sceneBool:coral-wall-slab-03-coral-crust-wall-tall-2:Coral Wall: The Slab #1 unlocked=false done=false accepted=false
 sceneBool:coral-wall-slab-12-coral-crust-wall-mid:Coral Wall: The Slab #2 unlocked=true done=true accepted=false
 sceneBool:coral-wall-slab-12-coral-crust-wall-mid-1:Coral Wall: The Slab #3 unlocked=false done=false accepted=false
@@ -2255,22 +2255,22 @@ sceneVisited:scene-verdania-11:Verdania #11 unlocked=false done=false accepted=f
 sceneVisited:scene-verdania-10:Verdania #12 unlocked=true done=true accepted=false
 sceneVisited:scene-verdania-03:Verdania #13 unlocked=true done=true accepted=false
 sceneVisited:scene-verdania-18:Verdania #14 unlocked=false done=false accepted=false
-sceneVisited:scene-sandkarak-coral-25:Sand Of Karak #1 unlocked=true done=true accepted=false
-sceneVisited:scene-sandkarak-coral-23:Sand Of Karak #2 unlocked=true done=true accepted=false
-sceneVisited:scene-sandkarak-coral-39:Sand Of Karak #3 unlocked=false done=false accepted=false
-sceneVisited:scene-sandkarak-coral-35b:Sand Of Karak #4 unlocked=true done=true accepted=false
-sceneVisited:scene-sandkarak-coral-29:Sand Of Karak #5 unlocked=true done=true accepted=false
-sceneVisited:scene-sandkarak-coral-40:Sand Of Karak #6 unlocked=false done=false accepted=false
-sceneVisited:scene-sandkarak-coral-41:Sand Of Karak #7 unlocked=false done=false accepted=false
-sceneVisited:scene-sandkarak-coral-27:Sand Of Karak #8 unlocked=true done=true accepted=false
-sceneVisited:scene-sandkarak-coral-28:Sand Of Karak #9 unlocked=true done=true accepted=false
-sceneVisited:scene-sandkarak-coral-tower:Sand Of Karak #10 unlocked=true done=true accepted=false
-sceneVisited:scene-sandkarak-coral-tower-memory:Sand Of Karak #11 unlocked=false done=false accepted=false
-sceneVisited:scene-sandkarak-coral-24:Sand Of Karak #13 unlocked=true done=true accepted=false
-sceneVisited:scene-sandkarak-coral-44:Sand Of Karak #14 unlocked=true done=true accepted=false
-sceneVisited:scene-sandkarak-coral-26:Sand Of Karak #15 unlocked=true done=true accepted=false
-sceneVisited:scene-sandkarak-coral-38:Sand Of Karak #16 unlocked=false done=false accepted=false
-sceneVisited:scene-sandkarak-coral-bellshrine:Sand Of Karak #17 unlocked=true done=true accepted=false
+sceneVisited:scene-sandkarak-coral-25:Sands of Karak #1 unlocked=true done=true accepted=false
+sceneVisited:scene-sandkarak-coral-23:Sands of Karak #2 unlocked=true done=true accepted=false
+sceneVisited:scene-sandkarak-coral-39:Sands of Karak #3 unlocked=false done=false accepted=false
+sceneVisited:scene-sandkarak-coral-35b:Sands of Karak #4 unlocked=true done=true accepted=false
+sceneVisited:scene-sandkarak-coral-29:Sands of Karak #5 unlocked=true done=true accepted=false
+sceneVisited:scene-sandkarak-coral-40:Sands of Karak #6 unlocked=false done=false accepted=false
+sceneVisited:scene-sandkarak-coral-41:Sands of Karak #7 unlocked=false done=false accepted=false
+sceneVisited:scene-sandkarak-coral-27:Sands of Karak #8 unlocked=true done=true accepted=false
+sceneVisited:scene-sandkarak-coral-28:Sands of Karak #9 unlocked=true done=true accepted=false
+sceneVisited:scene-sandkarak-coral-tower:Sands of Karak #10 unlocked=true done=true accepted=false
+sceneVisited:scene-sandkarak-coral-tower-memory:Sands of Karak #11 unlocked=false done=false accepted=false
+sceneVisited:scene-sandkarak-coral-24:Sands of Karak #13 unlocked=true done=true accepted=false
+sceneVisited:scene-sandkarak-coral-44:Sands of Karak #14 unlocked=true done=true accepted=false
+sceneVisited:scene-sandkarak-coral-26:Sands of Karak #15 unlocked=true done=true accepted=false
+sceneVisited:scene-sandkarak-coral-38:Sands of Karak #16 unlocked=false done=false accepted=false
+sceneVisited:scene-sandkarak-coral-bellshrine:Sands of Karak #17 unlocked=true done=true accepted=false
 sceneVisited:scene-grandgate-10-coral:Grand Gate #1 unlocked=true done=true accepted=false
 sceneVisited:scene-grandgate-19-entrance:Grand Gate #2 unlocked=true done=true accepted=false
 sceneVisited:scene-grandgate-Song_01c:Grand Gate #3 unlocked=true done=true accepted=false
@@ -2480,16 +2480,16 @@ sceneVisited:scene-whispering-05:Whispering Vaults #11 unlocked=true done=true a
 sceneVisited:scene-whispering-10:Whispering Vaults #12 unlocked=false done=false accepted=true
 sceneVisited:scene-whispering-06:Whispering Vaults #13 unlocked=false done=false accepted=false
 sceneVisited:scene-whispering-07:Whispering Vaults #14 unlocked=true done=true accepted=false
-sceneVisited:scene-putrified-01:Putrified Duct #1 unlocked=true done=true accepted=false
-sceneVisited:scene-putrified-02:Putrified Duct #2 unlocked=false done=false accepted=false
-sceneVisited:scene-putrified-07:Putrified Duct #3 unlocked=true done=true accepted=false
-sceneVisited:scene-putrified-04:Putrified Duct #4 unlocked=true done=true accepted=false
-sceneVisited:scene-putrified-huntress:Putrified Duct #5 unlocked=true done=true accepted=false
-sceneVisited:scene-putrified-bellway:Putrified Duct #6 unlocked=false done=false accepted=false
-sceneVisited:scene-putrified-06:Putrified Duct #7 unlocked=true done=true accepted=false
-sceneVisited:scene-putrified-08:Putrified Duct #8 unlocked=false done=false accepted=false
-sceneVisited:scene-putrified-03:Putrified Duct #9 unlocked=false done=false accepted=false
-sceneVisited:scene-putrified-05:Putrified Duct #10 unlocked=true done=true accepted=false
+sceneVisited:scene-putrified-01:Putrified Ducts #1 unlocked=true done=true accepted=false
+sceneVisited:scene-putrified-02:Putrified Ducts #2 unlocked=false done=false accepted=false
+sceneVisited:scene-putrified-07:Putrified Ducts #3 unlocked=true done=true accepted=false
+sceneVisited:scene-putrified-04:Putrified Ducts #4 unlocked=true done=true accepted=false
+sceneVisited:scene-putrified-huntress:Putrified Ducts #5 unlocked=true done=true accepted=false
+sceneVisited:scene-putrified-bellway:Putrified Ducts #6 unlocked=false done=false accepted=false
+sceneVisited:scene-putrified-06:Putrified Ducts #7 unlocked=true done=true accepted=false
+sceneVisited:scene-putrified-08:Putrified Ducts #8 unlocked=false done=false accepted=false
+sceneVisited:scene-putrified-03:Putrified Ducts #9 unlocked=false done=false accepted=false
+sceneVisited:scene-putrified-05:Putrified Ducts #10 unlocked=true done=true accepted=false
 sceneVisited:scene-cradle-silk-heart-lace:The Cradle #1 unlocked=true done=true accepted=false
 sceneVisited:scene-cradle-silk-tower-destroyed:The Cradle #2 unlocked=true done=true accepted=false
 sceneVisited:scene-cradle-silk-tower-01:The Cradle #3 unlocked=true done=true accepted=false

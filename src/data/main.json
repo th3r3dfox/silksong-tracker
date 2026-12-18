@@ -33,7 +33,7 @@
             "x": 0.436,
             "y": 0.6
           },
-          "obtain": "The Needle can be upgraded by Pinmaster Plinney",
+          "obtain": "The Needle can be upgraded by Pinmaster Plinney.",
           "required": 1,
           "type": "level"
         },
@@ -52,7 +52,7 @@
             "x": 0.436,
             "y": 0.6
           },
-          "obtain": "The Needle can be upgraded by Pinmaster Plinney",
+          "obtain": "The Needle can be upgraded by Pinmaster Plinney.",
           "required": 2,
           "type": "level"
         },
@@ -71,7 +71,7 @@
             "x": 0.436,
             "y": 0.6
           },
-          "obtain": "The Needle can be upgraded by Pinmaster Plinney",
+          "obtain": "The Needle can be upgraded by Pinmaster Plinney.",
           "required": 3,
           "type": "level"
         },
@@ -90,7 +90,7 @@
             "x": 0.436,
             "y": 0.6
           },
-          "obtain": "The Needle can be upgraded by Pinmaster Plinney",
+          "obtain": "The Needle can be upgraded by Pinmaster Plinney.",
           "required": 4,
           "type": "level"
         }
@@ -168,7 +168,7 @@
         },
         {
           "act": 1,
-          "description": "In centre of Shellwood. At the end of a platforming challenge behind a breakable wall.",
+          "description": "In the centre of Shellwood. At the end of a platforming challenge behind a breakable wall.",
           "flag": "Heart Piece",
           "icon": "icons/MaskShard.png",
           "id": "mask-shard-5",
@@ -184,7 +184,7 @@
         },
         {
           "act": 1,
-          "description": "In east Weavenest Atla. Requires Cling Grip. Behind breakable wall.",
+          "description": "In east Weavenest Atla. Requires Cling Grip. Behind a breakable wall.",
           "flag": "Heart Piece",
           "icon": "icons/MaskShard.png",
           "id": "mask-shard-6",
@@ -232,7 +232,7 @@
         },
         {
           "act": 2,
-          "description": "Behind moving box puzzle in central Whispering Vaults.",
+          "description": "Behind a moving box puzzle in central Whispering Vaults.",
           "flag": "Heart Piece",
           "icon": "icons/MaskShard.png",
           "id": "mask-shard-9",
@@ -264,7 +264,7 @@
         },
         {
           "act": 2,
-          "description": "Inside bone building in east Far Fields. Requires Clawline and Drifter's Cloak.",
+          "description": "Inside a bone building in east Far Fields. Requires Clawline and Drifter's Cloak.",
           "flag": "Heart Piece (1)",
           "icon": "icons/MaskShard.png",
           "id": "mask-shard-11",
@@ -1552,7 +1552,7 @@
         },
         {
           "act": 2,
-          "area": "Sand Of Karak",
+          "area": "Sands of Karak",
           "description": "Found inside the Coral Tower in Sands of Karak.",
           "flag": "Conch Drill",
           "icon": "icons/Conchcutter.png",
@@ -2010,7 +2010,7 @@
         },
         {
           "act": 2,
-          "area": "Putrified Duct",
+          "area": "Putrified Ducts",
           "description": "Found in a secret passage within Putrified Ducts.",
           "flag": "Maggot Charm",
           "icon": "icons/Wreath_of_Purity.png",
@@ -2026,7 +2026,7 @@
         },
         {
           "act": 2,
-          "area": "Putrified Duct",
+          "area": "Putrified Ducts",
           "description": "Reward for completing the Broodfeast wish or the Runtfeast wish.",
           "flag": "Longneedle",
           "icon": "icons/Longclaw.png",
@@ -2058,7 +2058,7 @@
         },
         {
           "act": 2,
-          "area": "Putrified Duct",
+          "area": "Putrified Ducts",
           "description": "Given by Fleamaster Mooshka after finding all 30 Fleas.",
           "flag": "Flea Charm",
           "icon": "icons/Egg_of_Flealia.png",

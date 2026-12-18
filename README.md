@@ -19,7 +19,7 @@ All data is processed **locally in your browser** - your save file is never uplo
 
 1. Go to [the website for the tracker](https://th3r3dfox.github.io/silksong-tracker/).
 2. Click on the "Upload save" button in the top-right-hand corner.
-3. Click on the box that says "click to browser".
+3. Click on the box that says "click to browse".
 4. Select your save file.
 5. The tracker will decode the save and display the progress by category.
 
@@ -39,7 +39,7 @@ This project is written in [TypeScript](https://www.typescriptlang.org/) and use
 - Create a GitHub account and login, if you have not already.
 - [Fork](https://github.com/th3r3dfox/silksong-tracker/fork) this repository.
 - [Clone](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository) your fork.
-- Open a new shell/termainal and `cd` to the cloned repository directory.
+- Open a new shell/terminal and `cd` to the cloned repository directory.
 - Install the JavaScript/TypeScript dependencies:
   - `npm ci`
 - Start a local version of the website on your computer:
@@ -54,7 +54,7 @@ This project uses [Prettier](https://prettier.io/), an automatic code formatter,
 3. Install [the Prettier extension](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode) for Visual Studio Code.
 4. Install [the ESLint extension](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint) for Visual Studio Code.
 
-Before submitting [a pull request](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests), please make sure that your updated coded passes our lint checks:
+Before submitting [a pull request](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests), please make sure that your updated code passes our lint checks:
 
 ```sh
 npm run lint

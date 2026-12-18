@@ -1124,7 +1124,7 @@
         },
         {
           "act": 2,
-          "description": "Once exulted chef, exiled from the Citadel for repeated culinary crimes.",
+          "description": "Once exalted chef, exiled from the Citadel for repeated culinary crimes.",
           "flag": "Roachkeeper Chef",
           "hornetDescription": "Returned to their home caves, this chef continued to devise delicacies too repulsive for any bug still sane.",
           "icon": "journal/Disgraced_Chef_Lugoli.png",
@@ -1436,7 +1436,7 @@
         },
         {
           "act": 1,
-          "description": "Burrower that nests in the Bellvein and seeks out hard bells to protects its soft body.",
+          "description": "Burrower that nests in the Bellvein and seeks out hard bells to protect its soft body.",
           "flag": "Bell Goomba",
           "hornetDescription": "I would very much like to feel their soft fur, if only they weren't so hostile.",
           "icon": "journal/Furm.png",
@@ -2947,7 +2947,7 @@
           "act": 2,
           "description": "Oversized bug, briefly consumed by anger after its long time caged.",
           "flag": "Giant Flea",
-          "hornetDescription": "I would not have guessed so large and marvelous a flea existed. I am pleased it saw sense before I had to strike a killing blow.",
+          "hornetDescription": "I would not have guessed so large and marvellous a flea existed. I am pleased it saw sense before I had to strike a killing blow.",
           "icon": "journal/Huge_Flea.png",
           "id": "huge-flea",
           "label": "Huge Flea",
@@ -2997,7 +2997,7 @@
         },
         {
           "act": 3,
-          "description": "Blade maiden of a once renown warrior sect, survived long beyond the rest of her order.",
+          "description": "Blade maiden of a once renowned warrior sect, survived long beyond the rest of her order.",
           "flag": "Pinstress Boss",
           "hornetDescription": "I like her. For her willingness to teach and her spirit still strong, despite a long age spent solitary... she has my respect.",
           "icon": "journal/Pinstress.png",

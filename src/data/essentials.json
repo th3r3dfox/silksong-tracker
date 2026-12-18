@@ -186,7 +186,7 @@
         },
         {
           "act": 2,
-          "area": "Putrified Duct",
+          "area": "Putrified Ducts",
           "description": "Found in the Putrified Ducts region.",
           "flag": "HasSlabKeyC",
           "icon": "icons/Key_of_Apostate.png",
@@ -683,7 +683,7 @@
         },
         {
           "act": 3,
-          "area": "Putrified Duct",
+          "area": "Putrified Ducts",
           "description": "Reward for completing the Ecstasy of the End wish.",
           "flag": "Flea Games Pre",
           "icon": "icons/Pale_Oil.png",
@@ -840,7 +840,7 @@
         {
           "act": 1,
           "area": "The Marrow",
-          "description": "The Marrow. Can be reached after a few platforming from the beginning of the room.",
+          "description": "The Marrow. Can be reached after a bit of platforming from the beginning of the room.",
           "flag": "SavedFlea_Bone_06",
           "icon": "icons/fleas.png",
           "id": "lost-flea-1",
@@ -856,7 +856,7 @@
         {
           "act": 1,
           "area": "Deep Docks",
-          "description": "Deep Docks. Behind a breakable wall in the leftside of the Deep Docks bellway station.",
+          "description": "Deep Docks. Behind a breakable wall on the left side of the Deep Docks Bellway station.",
           "flag": "SavedFlea_Dock_16",
           "icon": "icons/fleas.png",
           "id": "lost-flea-2",
@@ -904,7 +904,7 @@
         {
           "act": 1,
           "area": "Hunter's March",
-          "description": "Hunter's March. Can be reached after a series of pogo.",
+          "description": "Hunter's March. Can be reached after a series of pogos.",
           "flag": "SavedFlea_Ant_03",
           "icon": "icons/fleas.png",
           "id": "lost-flea-5",
@@ -936,7 +936,7 @@
         {
           "act": 1,
           "area": "Far Fields",
-          "description": "Far Fields. Can't be accessed through Pilgrim's Rest because of a locked gate, instead the player must access a secret area in Far Fields's Bellway station to reach inside. The locked gate can be opened with a lever, opening the area.",
+          "description": "Far Fields. Can't be accessed through Pilgrim's Rest because of a locked gate. Instead, the player must access a secret area in the Far Fields Bellway station to reach inside. The locked gate can be opened with a lever, opening the area.",
           "flag": "SavedFlea_Bone_East_10_Church",
           "icon": "icons/fleas.png",
           "id": "lost-flea-9",
@@ -952,7 +952,7 @@
         {
           "act": 1,
           "area": "Wormways",
-          "description": "Wormways. The Flea is being carried by an Aknid, defeat it to rescue the flea.",
+          "description": "Wormways. The Flea is being carried by an Aknid. Defeat it to rescue the flea.",
           "flag": "SavedFlea_Crawl_06",
           "icon": "icons/fleas.png",
           "id": "lost-flea-14",
@@ -968,7 +968,7 @@
         {
           "act": 1,
           "area": "Greymoor",
-          "description": "Greymoor. Pogo off of the balloons and hug the rightside wall.",
+          "description": "Greymoor. Pogo off of the balloons and hug the right-side wall.",
           "flag": "SavedFlea_Greymoor_15b",
           "icon": "icons/fleas.png",
           "id": "lost-flea-6",
@@ -1016,7 +1016,7 @@
         {
           "act": 1,
           "area": "Bellhart",
-          "description": "Bellhart. Defeat Sister Splinter (Or obtain Cling Grip through a skip otherwise), and head right. Located in the upper most tunnel of the Bellveins in bellhart.",
+          "description": "Bellhart. Defeat Sister Splinter (or obtain Cling Grip through a skip) and head right. Located in the uppermost tunnel of the Bellvein in Bellhart.",
           "flag": "SavedFlea_Belltown_04",
           "icon": "icons/fleas.png",
           "id": "lost-flea-13",
@@ -1048,7 +1048,7 @@
         {
           "act": 1,
           "area": "Blasted Steps",
-          "description": "Blasted Steps. Located at the top of the room to the left of Blasted Steps's bellway station.",
+          "description": "Blasted Steps. Located at the top of the room to the left of the Blasted Steps Bellway station.",
           "flag": "SavedFlea_Coral_35",
           "icon": "icons/fleas.png",
           "id": "lost-flea-10",
@@ -1064,7 +1064,7 @@
         {
           "act": 1,
           "area": "Sinner's Road",
-          "description": "Sinner's Road. A Muckroach is wandering around nearby and will attack when Hornet rescuing the flea.",
+          "description": "Sinner's Road. A Muckroach is wandering around nearby and will attack while Hornet is rescuing the flea.",
           "flag": "SavedFlea_Dust_12",
           "icon": "icons/fleas.png",
           "id": "lost-flea-11",
@@ -1112,7 +1112,7 @@
         {
           "act": 2,
           "area": "Bilewater",
-          "description": "Bilewater. Located above of the secret bench room in Bilewater.",
+          "description": "Bilewater. Located above the secret bench room in Bilewater.",
           "flag": "SavedFlea_Shadow_10",
           "icon": "icons/fleas.png",
           "id": "lost-flea-27",
@@ -1255,7 +1255,7 @@
         },
         {
           "act": 2,
-          "area": "Sand Of Karak",
+          "area": "Sands of Karak",
           "description": "Sands of Karak.",
           "flag": "SavedFlea_Coral_24",
           "icon": "icons/fleas.png",
@@ -1271,8 +1271,8 @@
         },
         {
           "act": 2,
-          "area": "Putrified Duct",
-          "description": "Putrified Ducts. Can be reached after a series of platforming and getting pulled up by several Barnak.",
+          "area": "Putrified Ducts",
+          "description": "Putrified Ducts. Can be reached after a series of platforming challenges and getting pulled up by several Barnak.",
           "flag": "MetTroupeHunterWild",
           "icon": "icons/Vog.png",
           "id": "lost-flea-30",
