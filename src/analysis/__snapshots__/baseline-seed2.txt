@@ -2334,26 +2334,26 @@ sceneVisited:scene-slab-16b:The Slab #21 unlocked=true done=true accepted=false
 sceneVisited:scene-slab-17:The Slab #22 unlocked=true done=true accepted=false
 sceneVisited:scene-slab-18:The Slab #23 unlocked=false done=false accepted=false
 sceneVisited:scene-slab-21:The Slab #14 unlocked=false done=false accepted=false
-sceneVisited:scene-mountfay-01:Moutn Fay #1 unlocked=false done=false accepted=true
-sceneVisited:scene-mountfay-02:Moutn Fay #2 unlocked=true done=true accepted=false
-sceneVisited:scene-mountfay-peak10:Moutn Fay #3 unlocked=false done=false accepted=false
-sceneVisited:scene-mountfay-04d:Moutn Fay #4 unlocked=false done=false accepted=false
-sceneVisited:scene-mountfay-04:Moutn Fay #5 unlocked=true done=true accepted=false
-sceneVisited:scene-mountfay-Bellway_Peak:Moutn Fay #6 unlocked=true done=true accepted=false
-sceneVisited:scene-mountfay-Bellway_Peak_02:Moutn Fay #7 unlocked=false done=false accepted=false
-sceneVisited:scene-mountfay-04c:Moutn Fay #8 unlocked=false done=false accepted=false
-sceneVisited:scene-mountfay-05:Moutn Fay #9 unlocked=false done=false accepted=false
-sceneVisited:scene-mountfay-05c:Moutn Fay #10 unlocked=true done=true accepted=false
-sceneVisited:scene-mountfay-05e:Moutn Fay #11 unlocked=true done=true accepted=false
-sceneVisited:scene-mountfay-06:Moutn Fay #12 unlocked=true done=true accepted=false
-sceneVisited:scene-mountfay-06b:Moutn Fay #13 unlocked=true done=true accepted=false
-sceneVisited:scene-mountfay-08:Moutn Fay #14 unlocked=false done=false accepted=false
-sceneVisited:scene-mountfay-05d:Moutn Fay #15 unlocked=true done=true accepted=false
-sceneVisited:scene-mountfay-Peak_Mask_Maker:Moutn Fay #16 unlocked=true done=true accepted=false
-sceneVisited:scene-mountfay-08b:Moutn Fay #17 unlocked=true done=true accepted=false
-sceneVisited:scene-mountfay-12:Moutn Fay #18 unlocked=false done=false accepted=false
-sceneVisited:scene-mountfay-07:Moutn Fay #19 unlocked=true done=true accepted=false
-sceneVisited:scene-mountfay-Slab_22:Moutn Fay #20 unlocked=false done=false accepted=false
+sceneVisited:scene-mountfay-01:Mount Fay #1 unlocked=false done=false accepted=true
+sceneVisited:scene-mountfay-02:Mount Fay #2 unlocked=true done=true accepted=false
+sceneVisited:scene-mountfay-peak10:Mount Fay #3 unlocked=false done=false accepted=false
+sceneVisited:scene-mountfay-04d:Mount Fay #4 unlocked=false done=false accepted=false
+sceneVisited:scene-mountfay-04:Mount Fay #5 unlocked=true done=true accepted=false
+sceneVisited:scene-mountfay-Bellway_Peak:Mount Fay #6 unlocked=true done=true accepted=false
+sceneVisited:scene-mountfay-Bellway_Peak_02:Mount Fay #7 unlocked=false done=false accepted=false
+sceneVisited:scene-mountfay-04c:Mount Fay #8 unlocked=false done=false accepted=false
+sceneVisited:scene-mountfay-05:Mount Fay #9 unlocked=false done=false accepted=false
+sceneVisited:scene-mountfay-05c:Mount Fay #10 unlocked=true done=true accepted=false
+sceneVisited:scene-mountfay-05e:Mount Fay #11 unlocked=true done=true accepted=false
+sceneVisited:scene-mountfay-06:Mount Fay #12 unlocked=true done=true accepted=false
+sceneVisited:scene-mountfay-06b:Mount Fay #13 unlocked=true done=true accepted=false
+sceneVisited:scene-mountfay-08:Mount Fay #14 unlocked=false done=false accepted=false
+sceneVisited:scene-mountfay-05d:Mount Fay #15 unlocked=true done=true accepted=false
+sceneVisited:scene-mountfay-Peak_Mask_Maker:Mount Fay #16 unlocked=true done=true accepted=false
+sceneVisited:scene-mountfay-08b:Mount Fay #17 unlocked=true done=true accepted=false
+sceneVisited:scene-mountfay-12:Mount Fay #18 unlocked=false done=false accepted=false
+sceneVisited:scene-mountfay-07:Mount Fay #19 unlocked=true done=true accepted=false
+sceneVisited:scene-mountfay-Slab_22:Mount Fay #20 unlocked=false done=false accepted=false
 sceneVisited:scene-underworks-01b:Underworks #1 unlocked=true done=true accepted=false
 sceneVisited:scene-underworks-02:Underworks #2 unlocked=true done=true accepted=false
 sceneVisited:scene-underworks-14:Underworks #3 unlocked=false done=false accepted=false
