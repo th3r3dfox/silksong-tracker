@@ -778,6 +778,11 @@
                       "enum": ["normal", "steel"],
                       "type": "string"
                     },
+                    "notEqual": {
+                      "maximum": 9007199254740991,
+                      "minimum": -9007199254740991,
+                      "type": "integer"
+                    },
                     "required": {
                       "maximum": 9007199254740991,
                       "minimum": -9007199254740991,

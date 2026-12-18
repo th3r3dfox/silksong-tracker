@@ -120,6 +120,9 @@ const sceneIntItem = z.strictObject({
   /** Maximum value that counts as done (e.g. shell shard fossils count down to 0). */
   maximum: z.int().optional(),
 
+  /** A value that does not count as done (e.g. 0 before a shell bench is hit from either side). */
+  notEqual: z.int().optional(),
+
   /** Minimum value that counts as done. */
   required: z.int().optional(),
 

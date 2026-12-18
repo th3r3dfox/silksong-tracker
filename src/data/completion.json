@@ -3094,68 +3094,8 @@
       "label": "Arenas"
     },
     {
-      "description": "Benches. Toll benches count once the toll is paid, the others once you have visited their room.",
+      "description": "Benches that have to be unlocked before Hornet can rest at them: by paying a rosary toll, ringing a Bellshrine, or clearing what blocks them.",
       "items": [
-        {
-          "act": 1,
-          "description": "Bench in Ruined Chapel (Tut_03).",
-          "icon": "completion/Bench.png",
-          "id": "bench-tut-03-1",
-          "label": "Bench: Moss Grotto #1",
-          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
-          "mapCategory": "benches",
-          "mapViewer": {
-            "x": 0.185,
-            "y": 0.73
-          },
-          "scene": "Tut_03",
-          "type": "sceneVisited"
-        },
-        {
-          "act": 1,
-          "description": "Bench in Ruined Chapel Interior (Tut_04).",
-          "icon": "completion/Bench.png",
-          "id": "bench-tut-04-1",
-          "label": "Bench: Moss Grotto #2",
-          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
-          "mapCategory": "benches",
-          "mapViewer": {
-            "x": 0.17,
-            "y": 0.73
-          },
-          "scene": "Tut_04",
-          "type": "sceneVisited"
-        },
-        {
-          "act": 1,
-          "description": "Bench in Bone Bottom Town (Bonetown), at ground level.",
-          "icon": "completion/Bench.png",
-          "id": "bench-bonetown-1",
-          "label": "Bench: Bone Bottom #1",
-          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
-          "mapCategory": "benches",
-          "mapViewer": {
-            "x": 0.216,
-            "y": 0.711
-          },
-          "scene": "Bonetown",
-          "type": "sceneVisited"
-        },
-        {
-          "act": 1,
-          "description": "Bench in Mosshome Druid (Mosstown_02c).",
-          "icon": "completion/Bench.png",
-          "id": "bench-mosstown-02c-1",
-          "label": "Bench: Bone Bottom #2",
-          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
-          "mapCategory": "benches",
-          "mapViewer": {
-            "x": 0.284,
-            "y": 0.658
-          },
-          "scene": "Mosstown_02c",
-          "type": "sceneVisited"
-        },
         {
           "act": 1,
           "description": "Bench in The Marrow Bell Bench (Bone_01c). Pay the rosary toll to unlock it.",
@@ -3174,48 +3114,19 @@
         },
         {
           "act": 1,
-          "description": "Bench in The Marrow Map Shop (Bone_04).",
-          "icon": "completion/Bench.png",
-          "id": "bench-bone-04-1",
-          "label": "Bench: The Marrow #2",
-          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
-          "mapCategory": "benches",
-          "mapViewer": {
-            "x": 0.296,
-            "y": 0.68
-          },
-          "scene": "Bone_04",
-          "type": "sceneVisited"
-        },
-        {
-          "act": 1,
+          "area": "The Marrow",
           "description": "Bench in The Marrow Bellshrine (Bellshrine). Hit the Bellshrine lever to lower it.",
+          "flag": "bellShrineBoneForest",
           "icon": "completion/Bench.png",
           "id": "bench-bellshrine-1",
-          "label": "Bench: The Marrow #3",
+          "label": "Bench: The Marrow #2",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "benches",
           "mapViewer": {
             "x": 0.328,
             "y": 0.669
           },
-          "scene": "Bellshrine",
-          "type": "sceneVisited"
-        },
-        {
-          "act": 1,
-          "description": "Bench in The Marrow Jail (Bone_12), on the ground floor.",
-          "icon": "completion/Bench.png",
-          "id": "bench-bone-12-1",
-          "label": "Bench: The Marrow #4",
-          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
-          "mapCategory": "benches",
-          "mapViewer": {
-            "x": 0.425,
-            "y": 0.695
-          },
-          "scene": "Bone_12",
-          "type": "sceneVisited"
+          "type": "flag"
         },
         {
           "act": 1,
@@ -3235,7 +3146,9 @@
         },
         {
           "act": 1,
+          "area": "Deep Docks",
           "description": "Bench in Deep Docks Bellshrine (Bellshrine_05). Hit the Bellshrine lever to lower it.",
+          "flag": "bellShrineWilds",
           "icon": "completion/Bench.png",
           "id": "bench-bellshrine-05-1",
           "label": "Bench: Deep Docks #2",
@@ -3245,68 +3158,7 @@
             "x": 0.576,
             "y": 0.727
           },
-          "scene": "Bellshrine_05",
-          "type": "sceneVisited"
-        },
-        {
-          "act": 1,
-          "description": "Bench in Deep Docks Forge (Room_Forge).",
-          "icon": "completion/Bench.png",
-          "id": "bench-room-forge-1",
-          "label": "Bench: Deep Docks #3",
-          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
-          "mapCategory": "benches",
-          "mapViewer": {
-            "x": 0.533,
-            "y": 0.748
-          },
-          "scene": "Room_Forge",
-          "type": "sceneVisited"
-        },
-        {
-          "act": 1,
-          "description": "Bench in Deep Docks Church (Dock_06_Church), at the bottom.",
-          "icon": "completion/Bench.png",
-          "id": "bench-dock-06-church-1",
-          "label": "Bench: Deep Docks #4",
-          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
-          "mapCategory": "benches",
-          "mapViewer": {
-            "x": 0.5,
-            "y": 0.786
-          },
-          "scene": "Dock_06_Church",
-          "type": "sceneVisited"
-        },
-        {
-          "act": 1,
-          "description": "Bench in Deep Docks Sauna (Dock_10).",
-          "icon": "completion/Bench.png",
-          "id": "bench-dock-10-1",
-          "label": "Bench: Deep Docks #5",
-          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
-          "mapCategory": "benches",
-          "mapViewer": {
-            "x": 0.525,
-            "y": 0.787
-          },
-          "scene": "Dock_10",
-          "type": "sceneVisited"
-        },
-        {
-          "act": 1,
-          "description": "Bench in Deep Docks Diving Bell Interior (Room_Diving_Bell).",
-          "icon": "completion/Bench.png",
-          "id": "bench-room-diving-bell-1",
-          "label": "Bench: Deep Docks #6",
-          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
-          "mapCategory": "benches",
-          "mapViewer": {
-            "x": 0.592,
-            "y": 0.808
-          },
-          "scene": "Room_Diving_Bell",
-          "type": "sceneVisited"
+          "type": "flag"
         },
         {
           "act": 1,
@@ -3326,41 +3178,11 @@
         },
         {
           "act": 1,
-          "description": "Bench in Far Fields Pinstress Hut Interior (Bone_East_Umbrella).",
-          "icon": "completion/Bench.png",
-          "id": "bench-bone-east-umbrella-1",
-          "label": "Bench: Far Fields #2",
-          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
-          "mapCategory": "benches",
-          "mapViewer": {
-            "x": 0.749,
-            "y": 0.744
-          },
-          "scene": "Bone_East_Umbrella",
-          "type": "sceneVisited"
-        },
-        {
-          "act": 1,
-          "description": "Bench in Weavenest Cindril (Bone_East_Weavehome), near the entrance.",
-          "icon": "completion/Bench.png",
-          "id": "bench-bone-east-weavehome-1",
-          "label": "Bench: Far Fields #3",
-          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
-          "mapCategory": "benches",
-          "mapViewer": {
-            "x": 0.873,
-            "y": 0.757
-          },
-          "scene": "Bone_East_Weavehome",
-          "type": "sceneVisited"
-        },
-        {
-          "act": 1,
           "description": "Bench in Far Fields Bellway (Bellway_03). Pay the rosary toll to unlock it.",
           "flag": "bell_toll_machine",
           "icon": "completion/Bench.png",
           "id": "bench-bellway-03-1",
-          "label": "Bench: Far Fields #4",
+          "label": "Bench: Far Fields #2",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "benches",
           "mapViewer": {
@@ -3372,86 +3194,11 @@
         },
         {
           "act": 1,
-          "description": "Bench in Sprintmaster Cave (Sprintmaster_Cave).",
-          "icon": "completion/Bench.png",
-          "id": "bench-sprintmaster-cave-1",
-          "label": "Bench: Far Fields #5",
-          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
-          "mapCategory": "benches",
-          "mapViewer": {
-            "x": 0.878,
-            "y": 0.664
-          },
-          "scene": "Sprintmaster_Cave",
-          "type": "sceneVisited"
-        },
-        {
-          "act": 1,
-          "description": "Bench in Far Fields Deep Fort Bench (Bone_East_27).",
-          "icon": "completion/Bench.png",
-          "id": "bench-bone-east-27-1",
-          "label": "Bench: Far Fields #6",
-          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
-          "mapCategory": "benches",
-          "mapViewer": {
-            "x": 0.777,
-            "y": 0.627
-          },
-          "scene": "Bone_East_27",
-          "type": "sceneVisited"
-        },
-        {
-          "act": 1,
-          "description": "Bench in Weavenest Atla Bench (Weave_07).",
-          "icon": "completion/Bench.png",
-          "id": "bench-weave-07-1",
-          "label": "Bench: Weavenest Atla #1",
-          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
-          "mapCategory": "benches",
-          "mapViewer": {
-            "x": 0.266,
-            "y": 0.778
-          },
-          "scene": "Weave_07",
-          "type": "sceneVisited"
-        },
-        {
-          "act": 1,
-          "description": "Bench in Wormways Laboratory (Crawl_08).",
-          "icon": "completion/Bench.png",
-          "id": "bench-crawl-08-1",
-          "label": "Bench: Wormways #1",
-          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
-          "mapCategory": "benches",
-          "mapViewer": {
-            "x": 0.133,
-            "y": 0.631
-          },
-          "scene": "Crawl_08",
-          "type": "sceneVisited"
-        },
-        {
-          "act": 1,
-          "description": "Bench in Greyroots Basement Tall room (Mosstown_03), at the bottom. Needs Cling Grip to reach.",
-          "icon": "completion/Bench.png",
-          "id": "bench-mosstown-03-1",
-          "label": "Bench: Shellwood #1",
-          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
-          "mapCategory": "benches",
-          "mapViewer": {
-            "x": 0.304,
-            "y": 0.632
-          },
-          "scene": "Mosstown_03",
-          "type": "sceneVisited"
-        },
-        {
-          "act": 1,
           "description": "Bench in Shellwood Lower Toll bench (Shellwood_08c). Pay the rosary toll to unlock it.",
           "flag": "bell_toll_machine",
           "icon": "completion/Bench.png",
           "id": "bench-shellwood-08c-1",
-          "label": "Bench: Shellwood #2",
+          "label": "Bench: Shellwood #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "benches",
           "mapViewer": {
@@ -3463,18 +3210,19 @@
         },
         {
           "act": 1,
+          "area": "Shellwood",
           "description": "Bench in Shellwood Bellshrine (Bellshrine_03). Hit the Bellshrine lever to lower it.",
+          "flag": "bellShrineShellwood",
           "icon": "completion/Bench.png",
           "id": "bench-bellshrine-03-1",
-          "label": "Bench: Shellwood #3",
+          "label": "Bench: Shellwood #2",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "benches",
           "mapViewer": {
             "x": 0.261,
             "y": 0.555
           },
-          "scene": "Bellshrine_03",
-          "type": "sceneVisited"
+          "type": "flag"
         },
         {
           "act": 1,
@@ -3482,7 +3230,7 @@
           "flag": "bell_toll_machine",
           "icon": "completion/Bench.png",
           "id": "bench-shellwood-01b-1",
-          "label": "Bench: Shellwood #4",
+          "label": "Bench: Shellwood #3",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "benches",
           "mapViewer": {
@@ -3494,48 +3242,35 @@
         },
         {
           "act": 1,
-          "description": "Bench in Belltown (Belltown), in the lower area.",
+          "area": "Greymoor",
+          "description": "Bench in Greymoor Bellshrine (Bellshrine_02). Hit the Bellshrine lever to lower it.",
+          "flag": "bellShrineGreymoor",
           "icon": "completion/Bench.png",
-          "id": "bench-belltown-1",
-          "label": "Bench: Bellhart #1",
+          "id": "bench-bellshrine-02-1",
+          "label": "Bench: Greymoor #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "benches",
           "mapViewer": {
-            "x": 0.436,
-            "y": 0.6
+            "x": 0.703,
+            "y": 0.563
           },
-          "scene": "Belltown",
-          "type": "sceneVisited"
+          "type": "flag"
         },
         {
           "act": 1,
-          "description": "Bellhart, inside Bellhome, the house you can buy.",
-          "icon": "completion/Bench.png",
-          "id": "bench-belltown-room-spare-1",
-          "label": "Bench: Bellhart #2",
-          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
-          "mapCategory": "benches",
-          "mapViewer": {
-            "x": 0.436,
-            "y": 0.6
-          },
-          "scene": "Belltown_Room_Spare",
-          "type": "sceneVisited"
-        },
-        {
-          "act": 1,
+          "area": "Bellhart",
           "description": "Bellhart, in Widow's arena at the top of the Bellshrine.",
+          "flag": "bellShrineBellhart",
           "icon": "completion/Bench.png",
           "id": "bench-belltown-shrine-1",
-          "label": "Bench: Bellhart #3",
+          "label": "Bench: Bellhart #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "benches",
           "mapViewer": {
             "x": 0.432,
             "y": 0.574
           },
-          "scene": "Belltown_Shrine",
-          "type": "sceneVisited"
+          "type": "flag"
         },
         {
           "act": 1,
@@ -3571,7 +3306,8 @@
         },
         {
           "act": 1,
-          "description": "Bench in Wisp Thicket Bench (Wisp_04).",
+          "description": "Bench in Wisp Thicket Bench (Wisp_04). Break the sack hanging above it to drop the bench.",
+          "flag": "Breakable Hang Sack 3",
           "icon": "completion/Bench.png",
           "id": "bench-wisp-04-1",
           "label": "Bench: Wisp Thicket #1",
@@ -3582,217 +3318,23 @@
             "y": 0.508
           },
           "scene": "Wisp_04",
-          "type": "sceneVisited"
-        },
-        {
-          "act": 3,
-          "description": "Bench in Dead Verdania Bench (Clover_20).",
-          "icon": "completion/Bench.png",
-          "id": "bench-clover-20-1",
-          "label": "Bench: Verdania #1",
-          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
-          "mapCategory": "benches",
-          "mapViewer": {
-            "x": 0.872,
-            "y": 0.563
-          },
-          "scene": "Clover_20",
-          "type": "sceneVisited"
+          "type": "sceneBool"
         },
         {
           "act": 2,
-          "description": "Bench in Choral Chambers Outside Underworks (Under_07b).",
-          "icon": "completion/Bench.png",
-          "id": "bench-under-07b-1",
-          "label": "Bench: Choral Chambers #1",
-          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
-          "mapCategory": "benches",
-          "mapViewer": {
-            "x": 0.403,
-            "y": 0.38
-          },
-          "scene": "Under_07b",
-          "type": "sceneVisited"
-        },
-        {
-          "act": 2,
-          "description": "Bench in Choral Chambers Spa (Song_10), up in the showers.",
-          "icon": "completion/Bench.png",
-          "id": "bench-song-10-1",
-          "label": "Bench: Choral Chambers #2",
-          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
-          "mapCategory": "benches",
-          "mapViewer": {
-            "x": 0.407,
-            "y": 0.312
-          },
-          "scene": "Song_10",
-          "type": "sceneVisited"
-        },
-        {
-          "act": 2,
-          "description": "Bench in High Halls Entrance (Hang_01).",
-          "icon": "completion/Bench.png",
-          "id": "bench-hang-01-1",
-          "label": "Bench: Choral Chambers #3",
-          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
-          "mapCategory": "benches",
-          "mapViewer": {
-            "x": 0.389,
-            "y": 0.235
-          },
-          "scene": "Hang_01",
-          "type": "sceneVisited"
-        },
-        {
-          "act": 2,
-          "description": "Bench in Choral Chambers Below Dining (Song_18), at the top.",
-          "icon": "completion/Bench.png",
-          "id": "bench-song-18-1",
-          "label": "Bench: Choral Chambers #4",
-          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
-          "mapCategory": "benches",
-          "mapViewer": {
-            "x": 0.483,
-            "y": 0.312
-          },
-          "scene": "Song_18",
-          "type": "sceneVisited"
-        },
-        {
-          "act": 1,
-          "description": "Bench in Grand Bellway (Bellway_City).",
-          "icon": "completion/Bench.png",
-          "id": "bench-bellway-city-1",
-          "label": "Bench: Choral Chambers #5",
-          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
-          "mapCategory": "benches",
-          "mapViewer": {
-            "x": 0.571,
-            "y": 0.346
-          },
-          "scene": "Bellway_City",
-          "type": "sceneVisited"
-        },
-        {
-          "act": 2,
-          "description": "Bench in Songclave (Song_Enclave).",
-          "icon": "completion/Bench.png",
-          "id": "bench-song-enclave-1",
-          "label": "Bench: Choral Chambers #6",
-          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
-          "mapCategory": "benches",
-          "mapViewer": {
-            "x": 0.612,
-            "y": 0.25
-          },
-          "scene": "Song_Enclave",
-          "type": "sceneVisited"
-        },
-        {
-          "act": 2,
+          "area": "Choral Chambers",
           "description": "Bench in Songclave Bellshrine (Bellshrine_Enclave). Hit the Bellshrine lever to lower it.",
+          "flag": "bellShrineEnclave",
           "icon": "completion/Bench.png",
           "id": "bench-bellshrine-enclave-1",
-          "label": "Bench: Choral Chambers #7",
+          "label": "Bench: Choral Chambers #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "benches",
           "mapViewer": {
             "x": 0.613,
             "y": 0.256
           },
-          "scene": "Bellshrine_Enclave",
-          "type": "sceneVisited"
-        },
-        {
-          "act": 1,
-          "description": "Bench in Slab Bellway (Slab_06).",
-          "icon": "completion/Bench.png",
-          "id": "bench-slab-06-1",
-          "label": "Bench: The Slab #1",
-          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
-          "mapCategory": "benches",
-          "mapViewer": {
-            "x": 0.265,
-            "y": 0.327
-          },
-          "scene": "Slab_06",
-          "type": "sceneVisited"
-        },
-        {
-          "act": 1,
-          "description": "Bench in Slab Grindle (Slab_20).",
-          "icon": "completion/Bench.png",
-          "id": "bench-slab-20-1",
-          "label": "Bench: The Slab #2",
-          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
-          "mapCategory": "benches",
-          "mapViewer": {
-            "x": 0.297,
-            "y": 0.274
-          },
-          "scene": "Slab_20",
-          "type": "sceneVisited"
-        },
-        {
-          "act": 1,
-          "description": "Bench in Slab Arena (Slab_16).",
-          "icon": "completion/Bench.png",
-          "id": "bench-slab-16-1",
-          "label": "Bench: The Slab #3",
-          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
-          "mapCategory": "benches",
-          "mapViewer": {
-            "x": 0.257,
-            "y": 0.229
-          },
-          "scene": "Slab_16",
-          "type": "sceneVisited"
-        },
-        {
-          "act": 1,
-          "description": "Bench in Slab Arena (Slab_16), in the middle.",
-          "icon": "completion/Bench.png",
-          "id": "bench-slab-16-2",
-          "label": "Bench: The Slab #4",
-          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
-          "mapCategory": "benches",
-          "mapViewer": {
-            "x": 0.257,
-            "y": 0.229
-          },
-          "scene": "Slab_16",
-          "type": "sceneVisited"
-        },
-        {
-          "act": 2,
-          "description": "Bench in Mount Fay Peak Bench (Peak_12).",
-          "icon": "completion/Bench.png",
-          "id": "bench-peak-12-1",
-          "label": "Bench: Mount Fay #1",
-          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
-          "mapCategory": "benches",
-          "mapViewer": {
-            "x": 0.227,
-            "y": 0.144
-          },
-          "scene": "Peak_12",
-          "type": "sceneVisited"
-        },
-        {
-          "act": 2,
-          "description": "Bench in Mount Fay Right Side Middle Room (Peak_07), at the bottom.",
-          "icon": "completion/Bench.png",
-          "id": "bench-peak-07-1",
-          "label": "Bench: Mount Fay #2",
-          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
-          "mapCategory": "benches",
-          "mapViewer": {
-            "x": 0.234,
-            "y": 0.198
-          },
-          "scene": "Peak_07",
-          "type": "sceneVisited"
+          "type": "flag"
         },
         {
           "act": 2,
@@ -3800,7 +3342,7 @@
           "flag": "bell_toll_machine",
           "icon": "completion/Bench.png",
           "id": "bench-bellway-peak-1",
-          "label": "Bench: Mount Fay #3",
+          "label": "Bench: Mount Fay #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "benches",
           "mapViewer": {
@@ -3809,96 +3351,6 @@
           },
           "scene": "Bellway_Peak",
           "type": "sceneBool"
-        },
-        {
-          "act": 2,
-          "description": "Bench in Broken Elevator (Under_01b). Pay the rosary toll each time you rest here.",
-          "icon": "completion/Bench.png",
-          "id": "bench-under-01b-1",
-          "label": "Bench: Underworks #1",
-          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
-          "mapCategory": "benches",
-          "mapViewer": {
-            "x": 0.369,
-            "y": 0.474
-          },
-          "scene": "Under_01b",
-          "type": "sceneVisited"
-        },
-        {
-          "act": 2,
-          "description": "Bench in Broken Elevator (Under_01b). Pay the rosary toll each time you rest here.",
-          "icon": "completion/Bench.png",
-          "id": "bench-under-01b-2",
-          "label": "Bench: Underworks #2",
-          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
-          "mapCategory": "benches",
-          "mapViewer": {
-            "x": 0.369,
-            "y": 0.474
-          },
-          "scene": "Under_01b",
-          "type": "sceneVisited"
-        },
-        {
-          "act": 2,
-          "description": "Bench in Confession Toll (Under_08). Pay the rosary toll each time you rest here.",
-          "icon": "completion/Bench.png",
-          "id": "bench-under-08-1",
-          "label": "Bench: Underworks #3",
-          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
-          "mapCategory": "benches",
-          "mapViewer": {
-            "x": 0.441,
-            "y": 0.411
-          },
-          "scene": "Under_08",
-          "type": "sceneVisited"
-        },
-        {
-          "act": 2,
-          "description": "Bench in Confession Toll (Under_08). Pay the rosary toll each time you rest here.",
-          "icon": "completion/Bench.png",
-          "id": "bench-under-08-2",
-          "label": "Bench: Underworks #4",
-          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
-          "mapCategory": "benches",
-          "mapViewer": {
-            "x": 0.441,
-            "y": 0.411
-          },
-          "scene": "Under_08",
-          "type": "sceneVisited"
-        },
-        {
-          "act": 2,
-          "description": "Bench in Confession Toll (Under_08). Pay the rosary toll each time you rest here.",
-          "icon": "completion/Bench.png",
-          "id": "bench-under-08-3",
-          "label": "Bench: Underworks #5",
-          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
-          "mapCategory": "benches",
-          "mapViewer": {
-            "x": 0.441,
-            "y": 0.411
-          },
-          "scene": "Under_08",
-          "type": "sceneVisited"
-        },
-        {
-          "act": 2,
-          "description": "Bench in Whiteward Entrance (Ward_01), in the top third. Needs the White Key.",
-          "icon": "completion/Bench.png",
-          "id": "bench-ward-01-1",
-          "label": "Bench: Whiteward #1",
-          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
-          "mapCategory": "benches",
-          "mapViewer": {
-            "x": 0.474,
-            "y": 0.342
-          },
-          "scene": "Ward_01",
-          "type": "sceneVisited"
         },
         {
           "act": 1,
@@ -3933,38 +3385,9 @@
           "type": "sceneBool"
         },
         {
-          "act": 1,
-          "description": "Bench in Bilewater East Bench (Shadow_08).",
-          "icon": "completion/Bench.png",
-          "id": "bench-shadow-08-1",
-          "label": "Bench: Bilewater #3",
-          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
-          "mapCategory": "benches",
-          "mapViewer": {
-            "x": 0.827,
-            "y": 0.341
-          },
-          "scene": "Shadow_08",
-          "type": "sceneVisited"
-        },
-        {
-          "act": 2,
-          "description": "Bench in High Halls Ventrica (Hang_06b).",
-          "icon": "completion/Bench.png",
-          "id": "bench-hang-06b-1",
-          "label": "Bench: High Halls #1",
-          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
-          "mapCategory": "benches",
-          "mapViewer": {
-            "x": 0.483,
-            "y": 0.238
-          },
-          "scene": "Hang_06b",
-          "type": "sceneVisited"
-        },
-        {
           "act": 2,
           "description": "Bench in Cogwork Core Bench & Map (Cog_Bench). Hit the switch next to it to unlock it.",
+          "flag": "cog_lever",
           "icon": "completion/Bench.png",
           "id": "bench-cog-bench-1",
           "label": "Bench: Cogwork Core #1",
@@ -3975,37 +3398,7 @@
             "y": 0.26
           },
           "scene": "Cog_Bench",
-          "type": "sceneVisited"
-        },
-        {
-          "act": 2,
-          "description": "Bench in Vaultkeeper Cauldron Entrance (Library_10), on the right side.",
-          "icon": "completion/Bench.png",
-          "id": "bench-library-10-1",
-          "label": "Bench: Whispering Vaults #1",
-          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
-          "mapCategory": "benches",
-          "mapViewer": {
-            "x": 0.649,
-            "y": 0.348
-          },
-          "scene": "Library_10",
-          "type": "sceneVisited"
-        },
-        {
-          "act": 2,
-          "description": "Bench in Huntress (Room_Huntress).",
-          "icon": "completion/Bench.png",
-          "id": "bench-room-huntress-1",
-          "label": "Bench: Putrified Duct #1",
-          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
-          "mapCategory": "benches",
-          "mapViewer": {
-            "x": 0.708,
-            "y": 0.269
-          },
-          "scene": "Room_Huntress",
-          "type": "sceneVisited"
+          "type": "sceneBool"
         },
         {
           "act": 2,
@@ -4013,7 +3406,7 @@
           "flag": "bell_toll_machine",
           "icon": "completion/Bench.png",
           "id": "bench-bellway-aqueduct-1",
-          "label": "Bench: Putrified Duct #2",
+          "label": "Bench: Putrified Duct #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "benches",
           "mapViewer": {
@@ -4022,51 +3415,6 @@
           },
           "scene": "Bellway_Aqueduct",
           "type": "sceneBool"
-        },
-        {
-          "act": 2,
-          "description": "Bench in Fleatopia (Aqueduct_05).",
-          "icon": "completion/Bench.png",
-          "id": "bench-aqueduct-05-1",
-          "label": "Bench: Putrified Duct #3",
-          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
-          "mapCategory": "benches",
-          "mapViewer": {
-            "x": 0.861,
-            "y": 0.266
-          },
-          "scene": "Aqueduct_05",
-          "type": "sceneVisited"
-        },
-        {
-          "act": 3,
-          "description": "Bench in Path of Pain Bench (Cradle_Destroyed_Challenge_Bench).",
-          "icon": "completion/Bench.png",
-          "id": "bench-cradle-destroyed-challenge-bench-1",
-          "label": "Bench: The Cradle #1",
-          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
-          "mapCategory": "benches",
-          "mapViewer": {
-            "x": 0.501,
-            "y": 0.051
-          },
-          "scene": "Cradle_Destroyed_Challenge_Bench",
-          "type": "sceneVisited"
-        },
-        {
-          "act": 3,
-          "description": "Bench in Abyss Final Bench (Abyss_12).",
-          "icon": "completion/Bench.png",
-          "id": "bench-abyss-12-1",
-          "label": "Bench: The Abyss #1",
-          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
-          "mapCategory": "benches",
-          "mapViewer": {
-            "x": 0.49,
-            "y": 0.946
-          },
-          "scene": "Abyss_12",
-          "type": "sceneVisited"
         },
         {
           "act": 1,
@@ -4102,157 +3450,16 @@
         },
         {
           "act": 3,
-          "description": "Bench in Pharloom Bay (Bay_01).",
-          "icon": "completion/Bench.png",
-          "id": "bench-bay-01-1",
-          "label": "Bench: Pharloom Bay #1",
-          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
-          "mapCategory": "benches",
-          "scene": "Bay_01",
-          "type": "sceneVisited"
-        },
-        {
-          "act": 3,
-          "description": "Bench in Pharloom Bay (Bay_House).",
-          "icon": "completion/Bench.png",
-          "id": "bench-bay-house-1",
-          "label": "Bench: Pharloom Bay #2",
-          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
-          "mapCategory": "benches",
-          "scene": "Bay_House",
-          "type": "sceneVisited"
-        },
-        {
-          "act": 3,
-          "description": "Bench in Drowned Depths (Bay_Cave_07).",
+          "description": "Bench in Drowned Depths (Bay_Cave_07). Hit the shell to flip it over into a bench.",
+          "flag": "kelp_camp_pirate_shell_bench",
           "icon": "completion/Bench.png",
           "id": "bench-bay-cave-07-1",
           "label": "Bench: Drowned Depths #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "benches",
+          "notEqual": 0,
           "scene": "Bay_Cave_07",
-          "type": "sceneVisited"
-        },
-        {
-          "act": 3,
-          "description": "Bench in Drowned Depths (Bay_Cave_11).",
-          "icon": "completion/Bench.png",
-          "id": "bench-bay-cave-11-1",
-          "label": "Bench: Drowned Depths #2",
-          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
-          "mapCategory": "benches",
-          "scene": "Bay_Cave_11",
-          "type": "sceneVisited"
-        },
-        {
-          "act": 3,
-          "description": "Bench in Drowned Depths (Bay_Cave_Sub).",
-          "icon": "completion/Bench.png",
-          "id": "bench-bay-cave-sub-1",
-          "label": "Bench: Drowned Depths #3",
-          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
-          "mapCategory": "benches",
-          "scene": "Bay_Cave_Sub",
-          "type": "sceneVisited"
-        },
-        {
-          "act": 3,
-          "description": "Bench in Scourer's Fort (Bay_Fort_01b).",
-          "icon": "completion/Bench.png",
-          "id": "bench-bay-fort-01b-1",
-          "label": "Bench: Scourer's Fort #1",
-          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
-          "mapCategory": "benches",
-          "scene": "Bay_Fort_01b",
-          "type": "sceneVisited"
-        },
-        {
-          "act": 3,
-          "description": "Bench in Scourer's Fort (Bay_Fort_12).",
-          "icon": "completion/Bench.png",
-          "id": "bench-bay-fort-12-1",
-          "label": "Bench: Scourer's Fort #2",
-          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
-          "mapCategory": "benches",
-          "scene": "Bay_Fort_12",
-          "type": "sceneVisited"
-        },
-        {
-          "act": 3,
-          "description": "Bench in Scourer's Fort (Bay_Fort_14).",
-          "icon": "completion/Bench.png",
-          "id": "bench-bay-fort-14-1",
-          "label": "Bench: Scourer's Fort #3",
-          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
-          "mapCategory": "benches",
-          "scene": "Bay_Fort_14",
-          "type": "sceneVisited"
-        },
-        {
-          "act": 3,
-          "description": "Bench in Undersea (Bay_Island_Basement).",
-          "icon": "completion/Bench.png",
-          "id": "bench-bay-island-basement-1",
-          "label": "Bench: Undersea #1",
-          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
-          "mapCategory": "benches",
-          "scene": "Bay_Island_Basement",
-          "type": "sceneVisited"
-        },
-        {
-          "act": 3,
-          "description": "Bench in Undersea (Bay_Island_Tavern_Interior).",
-          "icon": "completion/Bench.png",
-          "id": "bench-bay-island-tavern-interior-1",
-          "label": "Bench: Undersea #2",
-          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
-          "mapCategory": "benches",
-          "scene": "Bay_Island_Tavern_Interior",
-          "type": "sceneVisited"
-        },
-        {
-          "act": 3,
-          "description": "Bench in Undersea (Bay_Mansion_Interior_top).",
-          "icon": "completion/Bench.png",
-          "id": "bench-bay-mansion-interior-top-1",
-          "label": "Bench: Undersea #3",
-          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
-          "mapCategory": "benches",
-          "scene": "Bay_Mansion_Interior_top",
-          "type": "sceneVisited"
-        },
-        {
-          "act": 3,
-          "description": "Bench in Undersea (Bay_Ship_01).",
-          "icon": "completion/Bench.png",
-          "id": "bench-bay-ship-01-1",
-          "label": "Bench: Undersea #4",
-          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
-          "mapCategory": "benches",
-          "scene": "Bay_Ship_01",
-          "type": "sceneVisited"
-        },
-        {
-          "act": 3,
-          "description": "Bench in Undersea (Bay_Ship_09).",
-          "icon": "completion/Bench.png",
-          "id": "bench-bay-ship-09-1",
-          "label": "Bench: Undersea #5",
-          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
-          "mapCategory": "benches",
-          "scene": "Bay_Ship_09",
-          "type": "sceneVisited"
-        },
-        {
-          "act": 3,
-          "description": "Bench in Undersea (Bay_Submersible).",
-          "icon": "completion/Bench.png",
-          "id": "bench-bay-submersible-1",
-          "label": "Bench: Undersea #6",
-          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
-          "mapCategory": "benches",
-          "scene": "Bay_Submersible",
-          "type": "sceneVisited"
+          "type": "sceneInt"
         }
       ],
       "label": "Benches"

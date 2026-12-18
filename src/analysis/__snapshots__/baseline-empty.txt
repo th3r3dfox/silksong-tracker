@@ -543,86 +543,29 @@ sceneBool:arena-bay-ship-06-battle-scene:Arena: Undersea #3 unlocked=false done=
 sceneBool:arena-bay-ship-08-battle-scene:Arena: Undersea #4 unlocked=false done=false accepted=false
 flag:arena-bay-town-assault:Arena: Pharloom Bay Assault unlocked=false done=false accepted=false
 flag:arena-bay-crashed-airship:Arena: Crashed Airship unlocked=false done=false accepted=false
-sceneVisited:bench-tut-03-1:Bench: Moss Grotto #1 unlocked=false done=false accepted=false
-sceneVisited:bench-tut-04-1:Bench: Moss Grotto #2 unlocked=false done=false accepted=false
-sceneVisited:bench-bonetown-1:Bench: Bone Bottom #1 unlocked=false done=false accepted=false
-sceneVisited:bench-mosstown-02c-1:Bench: Bone Bottom #2 unlocked=false done=false accepted=false
 sceneBool:bench-bone-01c-1:Bench: The Marrow #1 unlocked=false done=false accepted=false
-sceneVisited:bench-bone-04-1:Bench: The Marrow #2 unlocked=false done=false accepted=false
-sceneVisited:bench-bellshrine-1:Bench: The Marrow #3 unlocked=false done=false accepted=false
-sceneVisited:bench-bone-12-1:Bench: The Marrow #4 unlocked=false done=false accepted=false
+flag:bench-bellshrine-1:Bench: The Marrow #2 unlocked=false done=false accepted=false
 sceneBool:bench-dock-01-1:Bench: Deep Docks #1 unlocked=false done=false accepted=false
-sceneVisited:bench-bellshrine-05-1:Bench: Deep Docks #2 unlocked=false done=false accepted=false
-sceneVisited:bench-room-forge-1:Bench: Deep Docks #3 unlocked=false done=false accepted=false
-sceneVisited:bench-dock-06-church-1:Bench: Deep Docks #4 unlocked=false done=false accepted=false
-sceneVisited:bench-dock-10-1:Bench: Deep Docks #5 unlocked=false done=false accepted=false
-sceneVisited:bench-room-diving-bell-1:Bench: Deep Docks #6 unlocked=false done=false accepted=false
+flag:bench-bellshrine-05-1:Bench: Deep Docks #2 unlocked=false done=false accepted=false
 sceneBool:bench-bone-east-15-1:Bench: Far Fields #1 unlocked=false done=false accepted=false
-sceneVisited:bench-bone-east-umbrella-1:Bench: Far Fields #2 unlocked=false done=false accepted=false
-sceneVisited:bench-bone-east-weavehome-1:Bench: Far Fields #3 unlocked=false done=false accepted=false
-sceneBool:bench-bellway-03-1:Bench: Far Fields #4 unlocked=false done=false accepted=false
-sceneVisited:bench-sprintmaster-cave-1:Bench: Far Fields #5 unlocked=false done=false accepted=false
-sceneVisited:bench-bone-east-27-1:Bench: Far Fields #6 unlocked=false done=false accepted=false
-sceneVisited:bench-weave-07-1:Bench: Weavenest Atla #1 unlocked=false done=false accepted=false
-sceneVisited:bench-crawl-08-1:Bench: Wormways #1 unlocked=false done=false accepted=false
-sceneVisited:bench-mosstown-03-1:Bench: Shellwood #1 unlocked=false done=false accepted=false
-sceneBool:bench-shellwood-08c-1:Bench: Shellwood #2 unlocked=false done=false accepted=false
-sceneVisited:bench-bellshrine-03-1:Bench: Shellwood #3 unlocked=false done=false accepted=false
-sceneBool:bench-shellwood-01b-1:Bench: Shellwood #4 unlocked=false done=false accepted=false
-sceneVisited:bench-belltown-1:Bench: Bellhart #1 unlocked=false done=false accepted=false
-sceneVisited:bench-belltown-room-spare-1:Bench: Bellhart #2 unlocked=false done=false accepted=false
-sceneVisited:bench-belltown-shrine-1:Bench: Bellhart #3 unlocked=false done=false accepted=false
+sceneBool:bench-bellway-03-1:Bench: Far Fields #2 unlocked=false done=false accepted=false
+sceneBool:bench-shellwood-08c-1:Bench: Shellwood #1 unlocked=false done=false accepted=false
+flag:bench-bellshrine-03-1:Bench: Shellwood #2 unlocked=false done=false accepted=false
+sceneBool:bench-shellwood-01b-1:Bench: Shellwood #3 unlocked=false done=false accepted=false
+flag:bench-bellshrine-02-1:Bench: Greymoor #1 unlocked=false done=false accepted=false
+flag:bench-belltown-shrine-1:Bench: Bellhart #1 unlocked=false done=false accepted=false
 sceneBool:bench-coral-02-1:Bench: Blasted Steps #1 unlocked=false done=false accepted=false
 sceneBool:bench-bellway-08-1:Bench: Blasted Steps #2 unlocked=false done=false accepted=false
-sceneVisited:bench-wisp-04-1:Bench: Wisp Thicket #1 unlocked=false done=false accepted=false
-sceneVisited:bench-clover-20-1:Bench: Verdania #1 unlocked=false done=false accepted=false
-sceneVisited:bench-under-07b-1:Bench: Choral Chambers #1 unlocked=false done=false accepted=false
-sceneVisited:bench-song-10-1:Bench: Choral Chambers #2 unlocked=false done=false accepted=false
-sceneVisited:bench-hang-01-1:Bench: Choral Chambers #3 unlocked=false done=false accepted=false
-sceneVisited:bench-song-18-1:Bench: Choral Chambers #4 unlocked=false done=false accepted=false
-sceneVisited:bench-bellway-city-1:Bench: Choral Chambers #5 unlocked=false done=false accepted=false
-sceneVisited:bench-song-enclave-1:Bench: Choral Chambers #6 unlocked=false done=false accepted=false
-sceneVisited:bench-bellshrine-enclave-1:Bench: Choral Chambers #7 unlocked=false done=false accepted=false
-sceneVisited:bench-slab-06-1:Bench: The Slab #1 unlocked=false done=false accepted=false
-sceneVisited:bench-slab-20-1:Bench: The Slab #2 unlocked=false done=false accepted=false
-sceneVisited:bench-slab-16-1:Bench: The Slab #3 unlocked=false done=false accepted=false
-sceneVisited:bench-slab-16-2:Bench: The Slab #4 unlocked=false done=false accepted=false
-sceneVisited:bench-peak-12-1:Bench: Mount Fay #1 unlocked=false done=false accepted=false
-sceneVisited:bench-peak-07-1:Bench: Mount Fay #2 unlocked=false done=false accepted=false
-sceneBool:bench-bellway-peak-1:Bench: Mount Fay #3 unlocked=false done=false accepted=false
-sceneVisited:bench-under-01b-1:Bench: Underworks #1 unlocked=false done=false accepted=false
-sceneVisited:bench-under-01b-2:Bench: Underworks #2 unlocked=false done=false accepted=false
-sceneVisited:bench-under-08-1:Bench: Underworks #3 unlocked=false done=false accepted=false
-sceneVisited:bench-under-08-2:Bench: Underworks #4 unlocked=false done=false accepted=false
-sceneVisited:bench-under-08-3:Bench: Underworks #5 unlocked=false done=false accepted=false
-sceneVisited:bench-ward-01-1:Bench: Whiteward #1 unlocked=false done=false accepted=false
+sceneBool:bench-wisp-04-1:Bench: Wisp Thicket #1 unlocked=false done=false accepted=false
+flag:bench-bellshrine-enclave-1:Bench: Choral Chambers #1 unlocked=false done=false accepted=false
+sceneBool:bench-bellway-peak-1:Bench: Mount Fay #1 unlocked=false done=false accepted=false
 sceneBool:bench-organ-01-1:Bench: Bilewater #1 unlocked=false done=false accepted=false
 sceneBool:bench-bellway-shadow-1:Bench: Bilewater #2 unlocked=false done=false accepted=false
-sceneVisited:bench-shadow-08-1:Bench: Bilewater #3 unlocked=false done=false accepted=false
-sceneVisited:bench-hang-06b-1:Bench: High Halls #1 unlocked=false done=false accepted=false
-sceneVisited:bench-cog-bench-1:Bench: Cogwork Core #1 unlocked=false done=false accepted=false
-sceneVisited:bench-library-10-1:Bench: Whispering Vaults #1 unlocked=false done=false accepted=false
-sceneVisited:bench-room-huntress-1:Bench: Putrified Duct #1 unlocked=false done=false accepted=false
-sceneBool:bench-bellway-aqueduct-1:Bench: Putrified Duct #2 unlocked=false done=false accepted=false
-sceneVisited:bench-aqueduct-05-1:Bench: Putrified Duct #3 unlocked=false done=false accepted=false
-sceneVisited:bench-cradle-destroyed-challenge-bench-1:Bench: The Cradle #1 unlocked=false done=false accepted=false
-sceneVisited:bench-abyss-12-1:Bench: The Abyss #1 unlocked=false done=false accepted=false
+sceneBool:bench-cog-bench-1:Bench: Cogwork Core #1 unlocked=false done=false accepted=false
+sceneBool:bench-bellway-aqueduct-1:Bench: Putrified Duct #1 unlocked=false done=false accepted=false
 flag:bench-ant-17-1:Bench: Hunter's March #1 unlocked=false done=false accepted=false
 sceneBool:bench-dust-10-1:Bench: Sinner's Road #1 unlocked=false done=false accepted=false
-sceneVisited:bench-bay-01-1:Bench: Pharloom Bay #1 unlocked=false done=false accepted=false
-sceneVisited:bench-bay-house-1:Bench: Pharloom Bay #2 unlocked=false done=false accepted=false
-sceneVisited:bench-bay-cave-07-1:Bench: Drowned Depths #1 unlocked=false done=false accepted=false
-sceneVisited:bench-bay-cave-11-1:Bench: Drowned Depths #2 unlocked=false done=false accepted=false
-sceneVisited:bench-bay-cave-sub-1:Bench: Drowned Depths #3 unlocked=false done=false accepted=false
-sceneVisited:bench-bay-fort-01b-1:Bench: Scourer's Fort #1 unlocked=false done=false accepted=false
-sceneVisited:bench-bay-fort-12-1:Bench: Scourer's Fort #2 unlocked=false done=false accepted=false
-sceneVisited:bench-bay-fort-14-1:Bench: Scourer's Fort #3 unlocked=false done=false accepted=false
-sceneVisited:bench-bay-island-basement-1:Bench: Undersea #1 unlocked=false done=false accepted=false
-sceneVisited:bench-bay-island-tavern-interior-1:Bench: Undersea #2 unlocked=false done=false accepted=false
-sceneVisited:bench-bay-mansion-interior-top-1:Bench: Undersea #3 unlocked=false done=false accepted=false
-sceneVisited:bench-bay-ship-01-1:Bench: Undersea #4 unlocked=false done=false accepted=false
-sceneVisited:bench-bay-ship-09-1:Bench: Undersea #5 unlocked=false done=false accepted=false
-sceneVisited:bench-bay-submersible-1:Bench: Undersea #6 unlocked=false done=false accepted=false
+sceneInt:bench-bay-cave-07-1:Bench: Drowned Depths #1 unlocked=false done=false accepted=false
 sceneBool:rosary-item-tut-01-collectable-item-pickup:Frayed Rosary String: Moss Grotto #1 unlocked=false done=false accepted=false
 sceneBool:rosary-item-mosstown-02-collectable-item-pickup:Frayed Rosary String: Bone Bottom #1 unlocked=false done=false accepted=false
 sceneBool:rosary-item-bone-10-collectable-item-pickup:Frayed Rosary String: The Marrow #1 unlocked=false done=false accepted=false

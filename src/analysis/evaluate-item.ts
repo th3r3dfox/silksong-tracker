@@ -330,7 +330,8 @@ function evaluateStatus(
       return doneIf(
         value !== undefined
           && (item.required === undefined || value >= item.required)
-          && (item.maximum === undefined || value <= item.maximum),
+          && (item.maximum === undefined || value <= item.maximum)
+          && value !== item.notEqual,
       );
     }
 
