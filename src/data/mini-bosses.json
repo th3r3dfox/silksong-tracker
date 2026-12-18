@@ -1045,10 +1045,11 @@
             "y": 0.709,
             "zoom": 2.0
           },
+          "maximum": -1,
           "required": -1,
           "scene": "Bone_East_03",
           "showOnMap": true,
-          "type": "sceneBool"
+          "type": "sceneInt"
         },
         {
           "act": 1,
@@ -1065,10 +1066,11 @@
             "y": 0.533,
             "zoom": 2.0
           },
+          "maximum": -1,
           "required": -1,
           "scene": "Greymoor_17",
           "showOnMap": true,
-          "type": "sceneBool"
+          "type": "sceneInt"
         },
         {
           "act": 2,
@@ -1085,10 +1087,11 @@
             "y": 0.403,
             "zoom": 2.0
           },
+          "maximum": -1,
           "required": -1,
           "scene": "Coral_38",
           "showOnMap": true,
-          "type": "sceneBool"
+          "type": "sceneInt"
         },
         {
           "act": 2,
@@ -1105,10 +1108,11 @@
             "y": 0.64,
             "zoom": 2.0
           },
+          "maximum": -1,
           "required": -1,
           "scene": "Bone_06",
           "showOnMap": true,
-          "type": "sceneBool"
+          "type": "sceneInt"
         },
         {
           "act": 2,
@@ -1125,10 +1129,11 @@
             "y": 0.669,
             "zoom": 2.0
           },
+          "maximum": -1,
           "required": -1,
           "scene": "Bone_14",
           "showOnMap": true,
-          "type": "sceneBool"
+          "type": "sceneInt"
         },
         {
           "act": 2,
@@ -1145,10 +1150,11 @@
             "y": 0.736,
             "zoom": 2.0
           },
+          "maximum": -1,
           "required": -1,
           "scene": "Bone_East_14",
           "showOnMap": true,
-          "type": "sceneBool"
+          "type": "sceneInt"
         }
       ],
       "label": "Shardillard"

@@ -24,6 +24,15 @@ describe("migrateManualKey", () => {
     );
   });
 
+  test("maps the Shardillard kills to their new type", () => {
+    expect(migrateManualKey("sceneBool:Shardillard_1:Kill #1")).toBe(
+      "sceneInt:Shardillard_1",
+    );
+    expect(migrateManualKey("sceneBool:Shardillard_2")).toBe(
+      "sceneInt:Shardillard_2",
+    );
+  });
+
   test("every renamed key points to an existing item", () => {
     const keys = new Set(collectAllItems().map((item) => getManualKey(item)));
     for (const oldKey of [

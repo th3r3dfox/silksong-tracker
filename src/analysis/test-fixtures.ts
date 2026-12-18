@@ -71,19 +71,11 @@ function setItemState(save: SaveBuilder, item: Item, random: () => number) {
     }
 
     case "sceneBool": {
-      if (item.flag.startsWith("Shell Fossil Mimic")) {
-        save.persistentInts.push({
-          SceneName: item.scene,
-          ID: item.flag,
-          Value: pick(random, [item.required, item.required + 1, 0]),
-        });
-      } else {
-        save.persistentBools.push({
-          SceneName: item.scene,
-          ID: item.flag,
-          Value: pick(random, [true, false]),
-        });
-      }
+      save.persistentBools.push({
+        SceneName: item.scene,
+        ID: item.flag,
+        Value: pick(random, [true, false]),
+      });
       break;
     }
 

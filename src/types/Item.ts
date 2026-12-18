@@ -106,6 +106,8 @@ interface ItemCollectable extends ItemBase {
 interface ItemQuill extends ItemBase {
   readonly type: "quill";
   readonly flag: string;
+  /** The value of the quill flag when this quill is owned. */
+  readonly required: number;
 }
 
 interface ItemQuest extends ItemBase {

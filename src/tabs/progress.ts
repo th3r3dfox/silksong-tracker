@@ -364,7 +364,7 @@ function renderGenericGrid(
     img.loading = "lazy";
     img.decoding = "async";
 
-    const { value, status } = result;
+    const { value = 0, status } = result;
     const isDone = status === "done";
     const isAccepted = status === "inProgress";
 
@@ -431,13 +431,10 @@ function renderGenericGrid(
 
     // Journal counter
     if (!manual && item.type === "journal") {
-      const current = Number.isFinite(Number(value)) ? Number(value) : 0;
       const counter = document.createElement("span");
       counter.className = "journal-counter";
       counter.textContent =
-        current >= item.required
-          ? String(current)
-          : `${current}/${item.required}`;
+        value >= item.required ? String(value) : `${value}/${item.required}`;
       div.append(counter);
     }
 

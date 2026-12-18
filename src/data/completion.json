@@ -1998,6 +1998,7 @@
           "label": "Quill (White)",
           "link": "https://hollowknight.wiki/w/Map_and_Quill_(Silksong)#Maps",
           "obtain": "Purchase from Shakra.",
+          "required": 1,
           "showOnMap": true,
           "type": "quill",
           "unobtainable": true
@@ -2013,6 +2014,7 @@
           "label": "Quill (Red)",
           "link": "https://hollowknight.wiki/w/Map_and_Quill_(Silksong)#Maps",
           "obtain": "Take from Trobbio's desk in Act 2 if a Quill is not already owned.",
+          "required": 2,
           "showOnMap": true,
           "type": "quill",
           "unobtainable": true
@@ -2028,6 +2030,7 @@
           "label": "Quill (Purple)",
           "link": "https://hollowknight.wiki/w/Map_and_Quill_(Silksong)#Maps",
           "obtain": "Take from Trobbio's desk in Act 3 if a Quill is not already owned.",
+          "required": 3,
           "showOnMap": true,
           "type": "quill",
           "unobtainable": true

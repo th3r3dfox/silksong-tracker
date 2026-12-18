@@ -321,12 +321,12 @@ sceneBool:Void_Mass_44:Kill #44 unlocked=true done=true accepted=false
 sceneBool:Void_Mass_45:Kill #45 unlocked=true done=true accepted=false
 sceneBool:Void_Mass_46:Kill #46 unlocked=false done=false accepted=false
 flag:Void_Mass_47:Kill #47 unlocked=true done=true accepted=false
-sceneBool:Shardillard_1:Kill #1 unlocked=false done=false accepted=false
-sceneBool:Shardillard_2:Kill #2 unlocked=false done=false accepted=false
-sceneBool:Shardillard_3:Kill #3 unlocked=false done=false accepted=false
-sceneBool:Shardillard_4:Kill #4 unlocked=true done=true accepted=false
-sceneBool:Shardillard_5:Kill #5 unlocked=false done=false accepted=false
-sceneBool:Shardillard_6:Kill #6 unlocked=false done=false accepted=false
+sceneInt:Shardillard_1:Kill #1 unlocked=false done=false accepted=false
+sceneInt:Shardillard_2:Kill #2 unlocked=false done=false accepted=false
+sceneInt:Shardillard_3:Kill #3 unlocked=false done=false accepted=false
+sceneInt:Shardillard_4:Kill #4 unlocked=false done=false accepted=false
+sceneInt:Shardillard_5:Kill #5 unlocked=false done=false accepted=false
+sceneInt:Shardillard_6:Kill #6 unlocked=false done=false accepted=false
 relic:choral-commandment-1:Choral Commandment 1 unlocked=false done=false accepted=false
 relic:choral-commandment-2:Choral Commandment 2 unlocked=false done=false accepted=false
 relic:choral-commandment-3:Choral Commandment 3 unlocked=false done=false accepted=false

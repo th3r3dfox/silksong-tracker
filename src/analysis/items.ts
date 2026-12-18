@@ -96,5 +96,14 @@ export function migrateManualKey(key: string): string {
   }
 
   const [type, id] = key.split(":", 2);
-  return type === undefined || id === undefined ? key : `${type}:${id}`;
+  if (type === undefined || id === undefined) {
+    return key;
+  }
+
+  // The Shardillard kills changed from "sceneBool" to "sceneInt".
+  if (type === "sceneBool" && id.startsWith("Shardillard_")) {
+    return `sceneInt:${id}`;
+  }
+
+  return `${type}:${id}`;
 }

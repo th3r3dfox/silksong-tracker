@@ -67,6 +67,10 @@
                   "required": ["src", "x", "y"],
                   "type": "object"
                 },
+                "maximum": {
+                  "description": "Maximum value for sceneInt items",
+                  "type": "integer"
+                },
                 "missable": {
                   "description": "Whether this boss encounter can be permanently missed",
                   "type": "boolean"
@@ -88,7 +92,7 @@
                   "type": "boolean"
                 },
                 "type": {
-                  "enum": ["boss", "journal", "sceneBool", "flag"],
+                  "enum": ["boss", "journal", "sceneBool", "sceneInt", "flag"],
                   "type": "string"
                 }
               },

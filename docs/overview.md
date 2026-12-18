@@ -106,10 +106,7 @@ Example item from `main.json`:
 }
 ```
 
-When a save is loaded, `analyzeSave` (`src/analysis/analyze-save.ts`) works out the status of every item in two steps:
-
-1. `getSaveDataValue` (`get-value.ts`) reads the raw value for the item's type: a `playerData` field for `flag`, an entry in a `savedData` list for tools, collectables, wishes and relics, a scene flag for `sceneBool`, and so on.
-2. `getItemResult` (`get-result.ts`) turns that value into a status of `missing`, `inProgress` or `done`.
+When a save is loaded, `analyzeSave` (`src/analysis/analyze-save.ts`) works out the status of every item with `evaluateItem` (`evaluate-item.ts`). For each item type, it reads the matching part of the save (a `playerData` field for `flag`, an entry in a `savedData` list for tools, collectables, wishes and relics, a scene flag for `sceneBool`, and so on) and returns a status of `missing`, `inProgress` or `done`.
 
 For a `flag` item, the item is obtained if the flag is `true`.
 

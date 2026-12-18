@@ -3,20 +3,12 @@ import { includes } from "complete-common";
 import type { SilksongSave } from "../save-parser.ts";
 import type { Item } from "../types/Item.ts";
 import type { Mode } from "../types/Mode.ts";
-import type { ItemStatusResult } from "./get-result.ts";
-import { getItemResult } from "./get-result.ts";
-import { getSaveDataValue, getSecretAreas } from "./get-value.ts";
+import type { ItemResult } from "./evaluate-item.ts";
+import { evaluateItem } from "./evaluate-item.ts";
 import { collectAllItems, getManualKey } from "./items.ts";
 import { getSaveFileFlags } from "./save-flags.ts";
 
-export interface ItemResult extends ItemStatusResult {
-  /** Raw value for display: kill count, upgrade level, quest state. */
-  readonly value: unknown;
-  readonly secrets: ReadonlyArray<{
-    readonly id: string;
-    readonly found: boolean;
-  }>;
-}
+export type { ItemResult } from "./evaluate-item.ts";
 
 interface SaveStats {
   readonly completionPercent: number;
@@ -35,22 +27,9 @@ export interface SaveAnalysis {
 
 const STEEL_SOUL_MODES = [1, 2, 3, "On", "Dead"] as const;
 
-function getResult(
-  item: Item,
-  saveData: SilksongSave | undefined,
-  saveDataFlags: ReadonlyRecord<string, unknown> | undefined,
-): ItemResult {
-  const value = getSaveDataValue(saveData, saveDataFlags, item);
-  return {
-    value,
-    ...getItemResult(item, value, saveData, saveDataFlags),
-    secrets: getSecretAreas(item, saveDataFlags),
-  };
-}
-
 /** The result shown for an item before any save is loaded. */
 export function getResultWithoutSave(item: Item): ItemResult {
-  return getResult(item, undefined, undefined);
+  return evaluateItem(item, undefined);
 }
 
 /**
@@ -61,12 +40,15 @@ export function analyzeSave(
   rawSave: ReadonlyRecord<string, unknown>,
 ): SaveAnalysis {
   const saveData = rawSave as unknown as SilksongSave;
-  const saveDataFlags = getSaveFileFlags(rawSave);
+  const save = {
+    flags: getSaveFileFlags(rawSave),
+    saveData,
+  };
   const { playerData } = saveData;
 
   const items: Record<string, ItemResult> = {};
   for (const item of collectAllItems()) {
-    items[getManualKey(item)] ??= getResult(item, saveData, saveDataFlags);
+    items[getManualKey(item)] ??= evaluateItem(item, save);
   }
 
   return {

@@ -74,10 +74,7 @@ for (const { categories, title } of CATEGORY_GROUPS) {
         continue;
       }
 
-      const value =
-        typeof result.value === "number" || typeof result.value === "string"
-          ? ` = ${result.value}`
-          : "";
+      const value = result.value === undefined ? "" : ` = ${result.value}`;
       console.log(
         `  ${STATUS_LABELS[result.status]} ${item.label} (${item.type}:${item.id})${value}`,
       );

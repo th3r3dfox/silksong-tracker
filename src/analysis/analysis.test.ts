@@ -8,8 +8,7 @@ import {
   getObtainedItemKeys,
   setManualMark,
 } from "./analyze-save.ts";
-import { getItemResult } from "./get-result.ts";
-import { getSaveDataValue } from "./get-value.ts";
+import { evaluateItem } from "./evaluate-item.ts";
 import { collectAllItems, getManualKey } from "./items.ts";
 import { getSaveFileFlags } from "./save-flags.ts";
 import { createSyntheticSave } from "./test-fixtures.ts";
@@ -22,17 +21,13 @@ const FIXTURES = {
 } as const;
 
 function getResults(rawSave: Readonly<Record<string, unknown>>) {
-  const saveData = rawSave as unknown as SilksongSave;
-  const saveDataFlags = getSaveFileFlags(rawSave);
+  const save = {
+    flags: getSaveFileFlags(rawSave),
+    saveData: rawSave as unknown as SilksongSave,
+  };
 
   return (item: Item) => {
-    const value = getSaveDataValue(saveData, saveDataFlags, item);
-    const { status, countsAsObtained } = getItemResult(
-      item,
-      value,
-      saveData,
-      saveDataFlags,
-    );
+    const { value, status, countsAsObtained } = evaluateItem(item, save);
     return {
       isAccepted: status === "inProgress",
       isDone: status === "done",
@@ -87,7 +82,6 @@ describe("relic collected but not deposited", () => {
 
   test("counts toward the category total but is not done", () => {
     const result = getResults(rawSave)(relic);
-    expect(result.value).toBe("collected");
     expect(result.unlocked).toBe(true);
     expect(result.isDone).toBe(false);
     expect(result.isAccepted).toBe(true);
@@ -195,7 +189,7 @@ describe("analyzeManualMarks", () => {
   });
 });
 
-describe("getItemResult", () => {
+describe("evaluateItem", () => {
   test("an anyOf item is done when one of its flagInt checks is set", () => {
     const item = {
       type: "anyOf",
@@ -223,7 +217,11 @@ describe("getItemResult", () => {
       sceneData: {},
     } as unknown as SilksongSave;
 
-    const value = getSaveDataValue(saveData, {}, item);
-    expect(getItemResult(item, value, saveData, {}).status).toBe("done");
+    expect(
+      evaluateItem(item, {
+        saveData,
+        flags: {},
+      }).status,
+    ).toBe("done");
   });
 });
