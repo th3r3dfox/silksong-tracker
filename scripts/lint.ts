@@ -187,7 +187,6 @@ function checkSharedItemKeys(
       const key = `${item.type}:${item.id}`;
       const tracking = JSON.stringify([
         record["flag"],
-        record["flags"],
         record["scene"],
         record["required"],
         record["maximum"],

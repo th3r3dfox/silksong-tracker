@@ -75,6 +75,10 @@ export function getManualKey(item: Item): string {
   return `${item.type}:${item.id}`;
 }
 
+const MANUAL_KEYS: ReadonlySet<string> = new Set(
+  ALL_ITEMS.map((item) => getManualKey(item)),
+);
+
 /** Old keys of items whose ID was changed after the keys stopped including the label. */
 const RENAMED_ITEM_KEYS: ReadonlyMap<string, string> = new Map([
   ["flag:lost-flea-27:Lost Flea #25", "flag:lost-flea-23"],
@@ -101,6 +105,11 @@ export function migrateManualKey(key: string): string {
   const [type, id] = key.split(":", 2);
   if (type === undefined || id === undefined) {
     return key;
+  }
+
+  // The "boss" and "key" types were replaced by "flag" and "anyOf".
+  if (type === "boss" || type === "key") {
+    return MANUAL_KEYS.has(`anyOf:${id}`) ? `anyOf:${id}` : `flag:${id}`;
   }
 
   // The Silk Hearts changed from "sceneVisited" to "anyOf".

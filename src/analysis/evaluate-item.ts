@@ -168,15 +168,6 @@ function evaluateStatus(
       return doneIf(isCheckDone(item, save));
     }
 
-    case "boss": {
-      return doneIf(getPlayerValue(save, item.flag) === true);
-    }
-
-    case "key": {
-      const flags = item.flags ?? (item.flag === undefined ? [] : [item.flag]);
-      return doneIf(flags.some((flag) => getPlayerValue(save, flag) === true));
-    }
-
     case "level": {
       return {
         ...doneIf(isCheckDone(item, save)),

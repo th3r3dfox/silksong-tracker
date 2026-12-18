@@ -66,7 +66,7 @@
             "x": 0.243,
             "y": 0.711
           },
-          "type": "key"
+          "type": "flag"
         },
         {
           "act": 1,
@@ -82,7 +82,7 @@
             "x": 0.714,
             "y": 0.442
           },
-          "type": "key"
+          "type": "flag"
         },
         {
           "act": 2,
@@ -98,7 +98,7 @@
             "x": 0.627,
             "y": 0.244
           },
-          "type": "key"
+          "type": "flag"
         },
         {
           "act": 2,
@@ -125,7 +125,7 @@
           "label": "Simple Key #5",
           "link": "https://hollowknight.wiki/w/Simple_Key_(Silksong)",
           "mapCategory": "keys",
-          "type": "key"
+          "type": "flag"
         },
         {
           "act": 3,
@@ -141,13 +141,22 @@
             "x": 0.592,
             "y": 0.797
           },
-          "type": "key"
+          "type": "flag"
         },
         {
           "act": 2,
+          "anyOf": [
+            {
+              "flag": "collectedWardKey",
+              "type": "flag"
+            },
+            {
+              "flag": "MerchantEnclaveWardKey",
+              "type": "flag"
+            }
+          ],
           "area": "Choral Chambers",
           "description": "Found at the far right edge of Songclave.",
-          "flags": ["collectedWardKey", "MerchantEnclaveWardKey"],
           "icon": "icons/White_Key.png",
           "id": "key-white",
           "label": "White Key",
@@ -157,7 +166,7 @@
             "x": 0.628,
             "y": 0.256
           },
-          "type": "key"
+          "type": "anyOf"
         },
         {
           "act": 2,
@@ -173,7 +182,7 @@
             "x": 0.524,
             "y": 0.358
           },
-          "type": "key"
+          "type": "flag"
         },
         {
           "act": 2,
@@ -189,7 +198,7 @@
             "x": 0.688,
             "y": 0.262
           },
-          "type": "key"
+          "type": "flag"
         },
         {
           "act": 1,
@@ -205,7 +214,7 @@
             "x": 0.259,
             "y": 0.274
           },
-          "type": "key"
+          "type": "flag"
         },
         {
           "act": 1,
@@ -221,7 +230,7 @@
             "x": 0.257,
             "y": 0.244
           },
-          "type": "key"
+          "type": "flag"
         },
         {
           "act": 2,
@@ -237,7 +246,7 @@
             "x": 0.522,
             "y": 0.396
           },
-          "type": "key"
+          "type": "flag"
         },
         {
           "act": 3,
@@ -248,7 +257,7 @@
           "label": "Brig Key",
           "link": "https://hollowknight.wiki/w/Brig_Key",
           "mapCategory": "keys",
-          "type": "key"
+          "type": "flag"
         },
         {
           "act": 3,
@@ -259,7 +268,7 @@
           "label": "Bedchamber Key",
           "link": "https://hollowknight.wiki/w/Bedchamber_Key",
           "mapCategory": "keys",
-          "type": "key"
+          "type": "flag"
         },
         {
           "act": 3,

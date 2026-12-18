@@ -162,16 +162,6 @@ const questItem = z.strictObject({
   type: z.literal("quest"),
 });
 
-const keyFlags = z.array(z.string()).readonly();
-
-/** Obtained when any of the flags is set. */
-const keyItem = z.strictObject({
-  ...itemBase,
-  flag: z.string().optional(),
-  flags: keyFlags.optional(),
-  type: z.literal("key"),
-});
-
 const journalItem = z.strictObject({
   ...itemBase,
   flag: z.string(),
@@ -206,12 +196,6 @@ const deviceItem = z.strictObject({
   type: z.literal("device"),
 });
 
-const bossItem = z.strictObject({
-  ...itemBase,
-  flag: z.string(),
-  type: z.literal("boss"),
-});
-
 export const itemSchema = z
   .discriminatedUnion("type", [
     flagCheck.extend(itemBase),
@@ -229,12 +213,10 @@ export const itemSchema = z
     collectableItem,
     quillItem,
     questItem,
-    keyItem,
     journalItem,
     relicItem,
     materiumItem,
     deviceItem,
-    bossItem,
   ])
   .readonly();
 

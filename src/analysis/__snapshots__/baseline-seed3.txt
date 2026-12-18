@@ -141,20 +141,20 @@ tool:yellow-trextant:Trextant unlocked=false done=false accepted=false
 flag:ability-hunters-cloak:Hunter's Cloak unlocked=false done=false accepted=false
 flag:ability-drifters-cloak:Drifter's Cloak unlocked=false done=false accepted=false
 flag:ability-faydown-cloak:Faydown Cloak unlocked=false done=false accepted=false
-key:key-simple-1:Simple Key #1 unlocked=false done=false accepted=false
-key:key-simple-2:Simple Key #2 unlocked=true done=true accepted=false
-key:key-simple-3:Simple Key #3 unlocked=false done=false accepted=false
+flag:key-simple-1:Simple Key #1 unlocked=false done=false accepted=false
+flag:key-simple-2:Simple Key #2 unlocked=true done=true accepted=false
+flag:key-simple-3:Simple Key #3 unlocked=false done=false accepted=false
 sceneBool:key-simple-4:Simple Key #4 unlocked=true done=true accepted=false
-key:key-simple-5:Simple Key #5 unlocked=true done=true accepted=false
-key:key-gate:Diving Bell Key unlocked=false done=false accepted=false
-key:key-white:White Key unlocked=true done=true accepted=false
-key:key-surgeon:Surgeon's Key unlocked=false done=false accepted=false
-key:key-apostate:Key of Apostate unlocked=false done=false accepted=false
-key:key-indolent:Key of Indolent unlocked=false done=false accepted=false
-key:key-heretic:Key of Heretic unlocked=false done=false accepted=false
-key:key-architect:Architect's Key unlocked=false done=false accepted=false
-key:key-brig:Brig Key unlocked=true done=true accepted=false
-key:key-bedchamber:Bedchamber Key unlocked=false done=false accepted=false
+flag:key-simple-5:Simple Key #5 unlocked=true done=true accepted=false
+flag:key-gate:Diving Bell Key unlocked=false done=false accepted=false
+anyOf:key-white:White Key unlocked=true done=true accepted=false
+flag:key-surgeon:Surgeon's Key unlocked=false done=false accepted=false
+flag:key-apostate:Key of Apostate unlocked=false done=false accepted=false
+flag:key-indolent:Key of Indolent unlocked=false done=false accepted=false
+flag:key-heretic:Key of Heretic unlocked=false done=false accepted=false
+flag:key-architect:Architect's Key unlocked=false done=false accepted=false
+flag:key-brig:Brig Key unlocked=true done=true accepted=false
+flag:key-bedchamber:Bedchamber Key unlocked=false done=false accepted=false
 sceneBool:key-researcher:Researcher's Key unlocked=true done=true accepted=false
 sceneBool:memory-locket-1:Memory Locket 1 unlocked=true done=true accepted=false
 sceneBool:memory-locket-2:Memory Locket 2 unlocked=false done=false accepted=false
@@ -220,55 +220,55 @@ flag:lost-flea-21:Lost Flea #27 unlocked=false done=false accepted=false
 flag:lost-flea-30:Lost Flea #28 (Vog) unlocked=false done=false accepted=false
 flag:lost-flea-19:Lost Flea #29 unlocked=false done=false accepted=false
 flag:lost-flea-25:Lost Flea #30 unlocked=false done=false accepted=false
-boss:bell_beast:Bell Beast unlocked=false done=false accepted=false
-boss:bell_eater:Bell Eater unlocked=false done=false accepted=false
-boss:broodmother:Broodmother unlocked=true done=true accepted=false
-boss:cogwork_dancers:Cogwork Dancers unlocked=false done=false accepted=false
-boss:crawfather:Crawfather unlocked=true done=true accepted=false
-boss:khann:Crust King Khann unlocked=false done=false accepted=false
-boss:lugoli:Disgraced Chef Lugoli unlocked=false done=false accepted=false
-boss:father_flame:Father of the Flame unlocked=false done=false accepted=false
-boss:first_sinner:First Sinner unlocked=false done=false accepted=false
-boss:forebrothers:Forebrothers Signis & Gron unlocked=false done=false accepted=false
-boss:fourth_chorus:Fourth Chorus unlocked=true done=true accepted=false
+flag:bell_beast:Bell Beast unlocked=false done=false accepted=false
+flag:bell_eater:Bell Eater unlocked=false done=false accepted=false
+flag:broodmother:Broodmother unlocked=true done=true accepted=false
+flag:cogwork_dancers:Cogwork Dancers unlocked=false done=false accepted=false
+flag:crawfather:Crawfather unlocked=true done=true accepted=false
+flag:khann:Crust King Khann unlocked=false done=false accepted=false
+flag:lugoli:Disgraced Chef Lugoli unlocked=false done=false accepted=false
+flag:father_flame:Father of the Flame unlocked=false done=false accepted=false
+flag:first_sinner:First Sinner unlocked=false done=false accepted=false
+flag:forebrothers:Forebrothers Signis & Gron unlocked=false done=false accepted=false
+flag:fourth_chorus:Fourth Chorus unlocked=true done=true accepted=false
 journal:garmond_zaza:Garmond and Zaza unlocked=true done=true accepted=false
 journal:grand_mother_silk:Grand Mother Silk unlocked=false done=false accepted=false
-boss:great_conchflies:Great Conchflies unlocked=false done=false accepted=false
-boss:groal_the_great:Groal the Great unlocked=false done=false accepted=false
-boss:gurr_outcast:Gurr the Outcast unlocked=false done=false accepted=false
-boss:lace:Lace unlocked=true done=true accepted=false
-boss:last_judge:Last Judge unlocked=true done=true accepted=false
-boss:moorwing:Moorwing unlocked=false done=false accepted=false
-boss:moss_mother:Moss Mother unlocked=false done=false accepted=false
-boss:nyleth:Nyleth unlocked=true done=true accepted=false
-boss:palestag:Palestag unlocked=true done=true accepted=false
-boss:phantom:Phantom unlocked=true done=true accepted=false
-boss:pinstress:Pinstress unlocked=true done=true accepted=false
+flag:great_conchflies:Great Conchflies unlocked=false done=false accepted=false
+flag:groal_the_great:Groal the Great unlocked=false done=false accepted=false
+flag:gurr_outcast:Gurr the Outcast unlocked=false done=false accepted=false
+flag:lace:Lace unlocked=true done=true accepted=false
+flag:last_judge:Last Judge unlocked=true done=true accepted=false
+flag:moorwing:Moorwing unlocked=false done=false accepted=false
+flag:moss_mother:Moss Mother unlocked=false done=false accepted=false
+flag:nyleth:Nyleth unlocked=true done=true accepted=false
+flag:palestag:Palestag unlocked=true done=true accepted=false
+flag:phantom:Phantom unlocked=true done=true accepted=false
+flag:pinstress:Pinstress unlocked=true done=true accepted=false
 journal:plasmified_zango:Plasmified Zango unlocked=true done=true accepted=false
-boss:savage_beastfly:Savage Beastfly unlocked=true done=true accepted=false
-boss:second_sentinel:Second Sentinel unlocked=true done=true accepted=false
+flag:savage_beastfly:Savage Beastfly unlocked=true done=true accepted=false
+flag:second_sentinel:Second Sentinel unlocked=true done=true accepted=false
 journal:shakra:Shakra unlocked=true done=true accepted=false
-boss:seth:Shrine Guardian Seth unlocked=false done=false accepted=false
-boss:sister_splinter:Sister Splinter unlocked=false done=false accepted=false
-boss:karmelita:Skarrsinger Karmelita unlocked=true done=true accepted=false
-boss:skull_tyrant:Skull Tyrant unlocked=false done=false accepted=false
+flag:seth:Shrine Guardian Seth unlocked=false done=false accepted=false
+flag:sister_splinter:Sister Splinter unlocked=false done=false accepted=false
+flag:karmelita:Skarrsinger Karmelita unlocked=true done=true accepted=false
+flag:skull_tyrant:Skull Tyrant unlocked=false done=false accepted=false
 journal:summoned_saviour:Summoned Saviour unlocked=true done=true accepted=false
-boss:the_unravelled:The Unravelled unlocked=true done=true accepted=false
-boss:trobbio:Trobbio unlocked=false done=false accepted=false
-boss:voltvyrm:Voltvyrm unlocked=false done=false accepted=false
-boss:watcher_edge:Watcher at the Edge unlocked=false done=false accepted=false
-boss:widow:Widow unlocked=false done=false accepted=false
+flag:the_unravelled:The Unravelled unlocked=true done=true accepted=false
+flag:trobbio:Trobbio unlocked=false done=false accepted=false
+flag:voltvyrm:Voltvyrm unlocked=false done=false accepted=false
+flag:watcher_edge:Watcher at the Edge unlocked=false done=false accepted=false
+flag:widow:Widow unlocked=false done=false accepted=false
 journal:plasmalax:Plasmalax unlocked=false done=false accepted=false
 journal:plasmidia:Plasmidia unlocked=true done=true accepted=false
 journal:abersham_the_insatiable:Abersham the Insatiable unlocked=true done=true accepted=false
 journal:dreadclaw:Dreadclaw unlocked=true done=true accepted=false
 journal:captain_blueblood:Captain Blueblood unlocked=true done=true accepted=false
-boss:clover_dancers:Clover Dancers unlocked=true done=true accepted=false
-boss:lost_garmond:Lost Garmond unlocked=false done=false accepted=false
+flag:clover_dancers:Clover Dancers unlocked=true done=true accepted=false
+flag:lost_garmond:Lost Garmond unlocked=false done=false accepted=false
 journal:lost_lace:Lost Lace unlocked=true done=true accepted=false
-boss:raging_conchfly:Raging Conchfly unlocked=false done=false accepted=false
-boss:tormented_trobbio:Tormented Trobbio unlocked=true done=true accepted=false
-boss:Rhinogrund-1:Kill #1 unlocked=false done=false accepted=false
+flag:raging_conchfly:Raging Conchfly unlocked=false done=false accepted=false
+flag:tormented_trobbio:Tormented Trobbio unlocked=true done=true accepted=false
+flag:Rhinogrund-1:Kill #1 unlocked=false done=false accepted=false
 sceneBool:Rhinogrund-2:Kill #2 unlocked=true done=true accepted=false
 sceneBool:Rhinogrund-3:Kill #3 unlocked=true done=true accepted=false
 sceneBool:Covetous_Pilgrim_1:Kill #1 unlocked=true done=true accepted=false

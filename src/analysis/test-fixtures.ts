@@ -53,8 +53,7 @@ function setItemState(save: SaveBuilder, item: Item, random: () => number) {
   const { playerData } = save;
 
   switch (item.type) {
-    case "flag":
-    case "boss": {
+    case "flag": {
       const value = pick(random, [true, false, undefined]);
       if (value !== undefined) {
         playerData[item.flag] = value;
@@ -155,16 +154,6 @@ function setItemState(save: SaveBuilder, item: Item, random: () => number) {
             IsCompleted: state === "completed",
           },
         });
-      }
-      break;
-    }
-
-    case "key": {
-      const flags = item.flags ?? [item.flag ?? ""];
-      for (const flag of flags) {
-        if (flag !== "") {
-          playerData[flag] = random() < 0.5;
-        }
       }
       break;
     }

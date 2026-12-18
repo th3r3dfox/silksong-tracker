@@ -42,6 +42,12 @@ describe("migrateManualKey", () => {
     );
   });
 
+  test("maps the boss and key items to their new types", () => {
+    expect(migrateManualKey("key:key-white:White Key")).toBe("anyOf:key-white");
+    expect(migrateManualKey("key:key-gate")).toBe("flag:key-gate");
+    expect(migrateManualKey("boss:lace")).toBe("flag:lace");
+  });
+
   test("every renamed key points to an existing item", () => {
     const keys = new Set(ALL_ITEMS.map((item) => getManualKey(item)));
     for (const oldKey of [

@@ -19,7 +19,7 @@
             "y": 0.678
           },
           "missable": true,
-          "type": "boss"
+          "type": "flag"
         },
         {
           "act": 2,
