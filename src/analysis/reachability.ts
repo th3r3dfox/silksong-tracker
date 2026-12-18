@@ -269,6 +269,27 @@ function getLeafCount(leaf: Leaf, input: ReachabilityInput): number {
   return getBaseLeafCount(leaf, input);
 }
 
+/**
+ * For each node, the rules that must be checked again when it becomes reachable: the rules that
+ * name it, and every rule that needs a location, since a location can depend on any node.
+ */
+const RULE_DEPENDENTS: ReadonlyArray<readonly number[]> = (() => {
+  const dependents = LOGIC.rules.map(() => new Set<number>());
+  const locationRules: number[] = [];
+  for (const [ruleIndex, alternatives] of LOGIC.rules.entries()) {
+    for (const alternative of alternatives) {
+      if (alternative.r !== undefined) {
+        locationRules.push(ruleIndex);
+      }
+      const symbols = [...(alternative.a ?? []), ...(alternative.o ?? [])];
+      for (const symbol of symbols) {
+        dependents[symbol - LOGIC.leaves.length]?.add(ruleIndex);
+      }
+    }
+  }
+  return dependents.map((rules) => [...rules, ...locationRules]);
+})();
+
 class Solver {
   private readonly counts: readonly number[];
   private readonly nodeValues: boolean[];
@@ -299,20 +320,29 @@ class Solver {
     this.crestRequired = new Set(LOGIC.crestRequiredLeaves);
     this.nodeValues = LOGIC.rules.map(() => false);
 
-    // The least fixed point: keep marking nodes until nothing changes.
-    let changed = true;
-    while (changed) {
-      changed = false;
-      for (const [index, alternatives] of LOGIC.rules.entries()) {
-        if (
-          this.nodeValues[index] === true
-          || alternatives.every((alternative) => !this.isMet(alternative, []))
-        ) {
+    // The least fixed point: every rule is checked once, then only the rules that depend on a node
+    // that has just been marked are checked again.
+    const queue = LOGIC.rules.map((_alternatives, index) => index);
+    const queued = LOGIC.rules.map(() => true);
+    for (let index = queue.pop(); index !== undefined; index = queue.pop()) {
+      queued[index] = false;
+      const alternatives = LOGIC.rules[index] ?? [];
+      if (
+        this.nodeValues[index] === true
+        || alternatives.every((alternative) => !this.isMet(alternative, []))
+      ) {
+        continue;
+      }
+
+      this.nodeValues[index] = true;
+      const dependents = RULE_DEPENDENTS[index] ?? [];
+      for (const dependent of dependents) {
+        if (queued[dependent] === true || this.nodeValues[dependent] === true) {
           continue;
         }
 
-        this.nodeValues[index] = true;
-        changed = true;
+        queued[dependent] = true;
+        queue.push(dependent);
       }
     }
   }
