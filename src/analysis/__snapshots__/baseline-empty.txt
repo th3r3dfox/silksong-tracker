@@ -566,9 +566,9 @@ sceneVisited:bench-bone-east-27-1:Bench: Far Fields #6 unlocked=false done=false
 sceneVisited:bench-weave-07-1:Bench: Weavenest Atla #1 unlocked=false done=false accepted=false
 sceneVisited:bench-crawl-08-1:Bench: Wormways #1 unlocked=false done=false accepted=false
 sceneVisited:bench-mosstown-03-1:Bench: Shellwood #1 unlocked=false done=false accepted=false
-sceneVisited:bench-shellwood-08c-1:Bench: Shellwood #2 unlocked=false done=false accepted=false
+sceneBool:bench-shellwood-08c-1:Bench: Shellwood #2 unlocked=false done=false accepted=false
 sceneVisited:bench-bellshrine-03-1:Bench: Shellwood #3 unlocked=false done=false accepted=false
-sceneVisited:bench-shellwood-01b-1:Bench: Shellwood #4 unlocked=false done=false accepted=false
+sceneBool:bench-shellwood-01b-1:Bench: Shellwood #4 unlocked=false done=false accepted=false
 sceneVisited:bench-belltown-1:Bench: Bellhart #1 unlocked=false done=false accepted=false
 sceneVisited:bench-belltown-room-spare-1:Bench: Bellhart #2 unlocked=false done=false accepted=false
 sceneVisited:bench-belltown-shrine-1:Bench: Bellhart #3 unlocked=false done=false accepted=false
@@ -589,6 +589,7 @@ sceneVisited:bench-slab-16-1:Bench: The Slab #3 unlocked=false done=false accept
 sceneVisited:bench-slab-16-2:Bench: The Slab #4 unlocked=false done=false accepted=false
 sceneVisited:bench-peak-12-1:Bench: Mount Fay #1 unlocked=false done=false accepted=false
 sceneVisited:bench-peak-07-1:Bench: Mount Fay #2 unlocked=false done=false accepted=false
+sceneBool:bench-bellway-peak-1:Bench: Mount Fay #3 unlocked=false done=false accepted=false
 sceneVisited:bench-under-01b-1:Bench: Underworks #1 unlocked=false done=false accepted=false
 sceneVisited:bench-under-01b-2:Bench: Underworks #2 unlocked=false done=false accepted=false
 sceneVisited:bench-under-08-1:Bench: Underworks #3 unlocked=false done=false accepted=false
@@ -596,7 +597,7 @@ sceneVisited:bench-under-08-2:Bench: Underworks #4 unlocked=false done=false acc
 sceneVisited:bench-under-08-3:Bench: Underworks #5 unlocked=false done=false accepted=false
 sceneVisited:bench-ward-01-1:Bench: Whiteward #1 unlocked=false done=false accepted=false
 sceneBool:bench-organ-01-1:Bench: Bilewater #1 unlocked=false done=false accepted=false
-sceneVisited:bench-bellway-shadow-1:Bench: Bilewater #2 unlocked=false done=false accepted=false
+sceneBool:bench-bellway-shadow-1:Bench: Bilewater #2 unlocked=false done=false accepted=false
 sceneVisited:bench-shadow-08-1:Bench: Bilewater #3 unlocked=false done=false accepted=false
 sceneVisited:bench-hang-06b-1:Bench: High Halls #1 unlocked=false done=false accepted=false
 sceneVisited:bench-cog-bench-1:Bench: Cogwork Core #1 unlocked=false done=false accepted=false
@@ -607,7 +608,7 @@ sceneVisited:bench-aqueduct-05-1:Bench: Putrified Duct #3 unlocked=false done=fa
 sceneVisited:bench-cradle-destroyed-challenge-bench-1:Bench: The Cradle #1 unlocked=false done=false accepted=false
 sceneVisited:bench-abyss-12-1:Bench: The Abyss #1 unlocked=false done=false accepted=false
 flag:bench-ant-17-1:Bench: Hunter's March #1 unlocked=false done=false accepted=false
-flag:bench-dust-10-1:Bench: Sinner's Road #1 unlocked=false done=false accepted=false
+sceneBool:bench-dust-10-1:Bench: Sinner's Road #1 unlocked=false done=false accepted=false
 sceneVisited:bench-bay-01-1:Bench: Pharloom Bay #1 unlocked=false done=false accepted=false
 sceneVisited:bench-bay-house-1:Bench: Pharloom Bay #2 unlocked=false done=false accepted=false
 sceneVisited:bench-bay-cave-07-1:Bench: Drowned Depths #1 unlocked=false done=false accepted=false

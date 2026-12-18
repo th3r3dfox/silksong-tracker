@@ -3297,7 +3297,8 @@
         },
         {
           "act": 1,
-          "description": "Bench in Shellwood Lower Toll bench (Shellwood_08c).",
+          "description": "Bench in Shellwood Lower Toll bench (Shellwood_08c). Pay the rosary toll to unlock it.",
+          "flag": "bell_toll_machine",
           "icon": "completion/Bench.png",
           "id": "bench-shellwood-08c-1",
           "label": "Bench: Shellwood #2",
@@ -3308,7 +3309,7 @@
             "y": 0.599
           },
           "scene": "Shellwood_08c",
-          "type": "sceneVisited"
+          "type": "sceneBool"
         },
         {
           "act": 1,
@@ -3327,7 +3328,8 @@
         },
         {
           "act": 1,
-          "description": "Bench in Shellwood Sister Splinter Bench (Shellwood_01b).",
+          "description": "Bench in Shellwood Sister Splinter Bench (Shellwood_01b). Pay the rosary toll to unlock it.",
+          "flag": "bell_toll_machine",
           "icon": "completion/Bench.png",
           "id": "bench-shellwood-01b-1",
           "label": "Bench: Shellwood #4",
@@ -3338,7 +3340,7 @@
             "y": 0.564
           },
           "scene": "Shellwood_01b",
-          "type": "sceneVisited"
+          "type": "sceneBool"
         },
         {
           "act": 1,
@@ -3644,6 +3646,22 @@
         },
         {
           "act": 2,
+          "description": "Bench in Mount Fay Bellway (Bellway_Peak). Pay the rosary toll to unlock it.",
+          "flag": "bell_toll_machine",
+          "icon": "completion/Bench.png",
+          "id": "bench-bellway-peak-1",
+          "label": "Bench: Mount Fay #3",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "benches",
+          "mapViewer": {
+            "x": 0.082,
+            "y": 0.291
+          },
+          "scene": "Bellway_Peak",
+          "type": "sceneBool"
+        },
+        {
+          "act": 2,
           "description": "Bench in Broken Elevator (Under_01b). Pay the rosary toll to unlock it.",
           "icon": "completion/Bench.png",
           "id": "bench-under-01b-1",
@@ -3750,7 +3768,8 @@
         },
         {
           "act": 1,
-          "description": "Bench in Bilewater Bellway (Bellway_Shadow).",
+          "description": "Bench in Bilewater Bellway (Bellway_Shadow). Pay the rosary toll to unlock it.",
+          "flag": "bell_toll_machine",
           "icon": "completion/Bench.png",
           "id": "bench-bellway-shadow-1",
           "label": "Bench: Bilewater #2",
@@ -3761,7 +3780,7 @@
             "y": 0.447
           },
           "scene": "Bellway_Shadow",
-          "type": "sceneVisited"
+          "type": "sceneBool"
         },
         {
           "act": 1,
@@ -3917,9 +3936,8 @@
         },
         {
           "act": 1,
-          "area": "Sinner's Road",
-          "description": "Sinner's Road bench room. The bench is clogged: clear it and pay 40 Rosaries to fix it.",
-          "flag": "FixedDustBellBench",
+          "description": "Sinner's Road bench room. The bench is clogged: clear it, then pay the rosary toll to unlock it.",
+          "flag": "bell_toll_machine",
           "icon": "completion/Bench.png",
           "id": "bench-dust-10-1",
           "label": "Bench: Sinner's Road #1",
@@ -3929,7 +3947,8 @@
             "x": 0.619,
             "y": 0.51
           },
-          "type": "flag"
+          "scene": "Dust_10",
+          "type": "sceneBool"
         },
         {
           "act": 3,
