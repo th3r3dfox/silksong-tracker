@@ -8,7 +8,7 @@ import {
   getManualKey,
   isToolUpgrade,
 } from "../analysis/items.ts";
-import { getAssetSrc, resolveIconSrc } from "../asset-paths.ts";
+import { getAssetSrc } from "../asset-paths.ts";
 import {
   formatPercent,
   getCategoryCompletion,
@@ -401,7 +401,7 @@ function createItemCard(
   const state = getCardState(card, options);
   div.classList.add(state);
 
-  const iconPath = resolveIconSrc(item.icon);
+  const iconPath = getAssetSrc(item.icon);
   const img = document.createElement("img");
   img.alt = item.label;
   img.loading = "lazy";

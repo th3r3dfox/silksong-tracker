@@ -1,8 +1,8 @@
 import { isObtainedIn } from "../analysis/category.ts";
 import { ALL_ITEMS } from "../analysis/items.ts";
 import {
+  getAssetSrc,
   getItemMapSrc,
-  resolveIconSrc,
   resolveMapImageSrc,
 } from "../asset-paths.ts";
 import { showItemModal } from "../components/item-modal.ts";
@@ -48,7 +48,7 @@ function renderWorldMapPins() {
 
   for (const item of ALL_ITEMS) {
     if (
-      typeof item.mapCategory !== "string"
+      item.mapCategory === undefined
       || !activeFilters.has(item.mapCategory)
     ) {
       continue;
@@ -58,23 +58,16 @@ function renderWorldMapPins() {
       continue;
     }
 
-    if (!item.mapViewer) {
-      continue;
-    }
-
-    const itemMapResolved = getItemMapSrc(item.mapViewer);
-    if (itemMapResolved !== currentResolved) {
-      continue;
-    }
-
-    const pinSrc = resolveIconSrc(item.icon);
-    if (pinSrc === "") {
+    if (
+      item.mapViewer === undefined
+      || getItemMapSrc(item.mapViewer) !== currentResolved
+    ) {
       continue;
     }
 
     matchCount++;
 
-    const pin = createMapPin(item.mapViewer, pinSrc, "map-pin");
+    const pin = createMapPin(item.mapViewer, getAssetSrc(item.icon), "map-pin");
 
     if (isObtainedIn(analysis, item)) {
       pin.classList.add("obtained");
@@ -147,10 +140,7 @@ function generateFilterCheckboxes(): readonly HTMLInputElement[] {
   const uniqueCategories = new Set<string>();
 
   for (const item of ALL_ITEMS) {
-    if (
-      typeof item.mapCategory === "string"
-      && item.mapCategory.trim() !== ""
-    ) {
+    if (item.mapCategory !== undefined) {
       uniqueCategories.add(item.mapCategory);
     }
   }

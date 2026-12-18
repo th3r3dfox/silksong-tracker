@@ -1,10 +1,5 @@
 import { getItemResultIn } from "../analysis/category.ts";
-import {
-  getAssetSrc,
-  getItemMapSrc,
-  resolveIconSrc,
-  resolveMapImageSrc,
-} from "../asset-paths.ts";
+import { getAssetSrc, getItemMapSrc } from "../asset-paths.ts";
 import { getHTMLElement } from "../elements.ts";
 import type { Item } from "../types/Item.ts";
 import { createElement } from "../utils.ts";
@@ -129,7 +124,7 @@ function createMapEmbed(mapSrc: string): HTMLElement {
 }
 
 export function showItemModal(item: Item): void {
-  const pinIconSrc = resolveIconSrc(item.icon);
+  const pinIconSrc = getAssetSrc(item.icon);
   const children: Array<Node | string> = [
     createCloseButton(),
     createImage(pinIconSrc, "info-image", item.label),
@@ -167,9 +162,6 @@ export function showItemModal(item: Item): void {
     children.push(createExtra("Use", item.use));
   }
 
-  const mapSrc = resolveMapImageSrc(
-    item.type === "journal" ? (item.map ?? "") : "",
-  );
   if (item.mapViewer !== undefined) {
     children.push(
       createMapViewer(
@@ -178,17 +170,15 @@ export function showItemModal(item: Item): void {
         item.mapCategory !== undefined,
       ),
     );
-  } else if (mapSrc !== "") {
-    children.push(createMapEmbed(mapSrc));
+  } else if (item.type === "journal" && item.map !== undefined) {
+    children.push(createMapEmbed(item.map));
   }
 
-  if (item.link !== "") {
-    const link = createElement("a", "info-link", "More info");
-    link.href = item.link;
-    link.target = "_blank";
-    link.rel = "noopener";
-    children.push(createElement("div", "info-link-wrapper", link));
-  }
+  const link = createElement("a", "info-link", "More info");
+  link.href = item.link;
+  link.target = "_blank";
+  link.rel = "noopener";
+  children.push(createElement("div", "info-link-wrapper", link));
 
   infoContent.replaceChildren(...children);
   infoOverlay.classList.remove("hidden");

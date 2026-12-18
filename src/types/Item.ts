@@ -29,13 +29,13 @@ const itemBase = {
 
   description: z.string(),
   group: z.string().min(1).optional(),
-  icon: z.string(),
+  icon: z.string().min(1),
   id: z.string(),
   label: z.string(),
   link: url,
 
   /** The map filter of the item. Items with a category and a map position get a pin. */
-  mapCategory: z.string().optional(),
+  mapCategory: z.string().min(1).optional(),
 
   mapViewer: mapViewer.optional(),
   missable: z.boolean().optional(),

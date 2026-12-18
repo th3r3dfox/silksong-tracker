@@ -6,7 +6,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { getItemArea } from "../src/analysis/areas.ts";
 import { DATA_FILES } from "../src/analysis/items.ts";
-import { resolveIconSrc } from "../src/asset-paths.ts";
+import { getAssetSrc } from "../src/asset-paths.ts";
 import {
   formatPercent,
   getCategoryCompletion,
@@ -280,7 +280,7 @@ function renderItem(item: Item): string {
     )
     .join("");
 
-  const icon = `<img src="${escapeHTML(resolveIconSrc(item.icon))}" width="48" height="48" alt="" loading="lazy" />`;
+  const icon = `<img src="${escapeHTML(getAssetSrc(item.icon))}" width="48" height="48" alt="" loading="lazy" />`;
 
   const wikiLink = item.link.startsWith("https://hollowknight.wiki")
     ? ` <a class="wiki-link" href="${escapeHTML(item.link)}" rel="noopener">Wiki</a>`

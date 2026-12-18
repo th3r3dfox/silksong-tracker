@@ -14,16 +14,9 @@ export function getItemMapSrc(
   return resolveMapImageSrc(mapViewer.src ?? WORLD_MAP_SRC);
 }
 
-/** Item icons are paths inside the "assets" folder. */
-export function resolveIconSrc(icon: string): string {
-  const clean = icon.trim();
-  return clean === "" ? "" : getAssetSrc(clean);
-}
-
-/** Map sources are either absolute or relative to the site root (e.g. "assets/ui/map.webp"). */
+/**
+ * Map sources are either absolute paths or relative to the site root (e.g. "assets/ui/map.webp").
+ */
 export function resolveMapImageSrc(src: string): string {
-  const clean = src.trim();
-  return clean === "" || clean.startsWith("http") || clean.startsWith("/")
-    ? clean
-    : `${BASE_PATH}/${clean}`;
+  return src.startsWith("/") ? src : `${BASE_PATH}/${src}`;
 }
