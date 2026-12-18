@@ -319,7 +319,7 @@ export function initSaveFileWatcher(): void {
   restoreStoredHandle();
 }
 
-/** Shows the reload button for the save file of a previous visit. */
+/** Shows the Reload button for the save file of a previous visit, and loads it if possible. */
 async function restoreStoredHandle() {
   let handle: FileSystemFileHandle | undefined;
   try {
@@ -329,7 +329,34 @@ async function restoreStoredHandle() {
     return;
   }
 
-  if (handle !== undefined && watchedHandle === undefined) {
-    setWatchedHandle(handle);
+  if (handle === undefined || watchedHandle !== undefined) {
+    return;
   }
+
+  setWatchedHandle(handle);
+  try {
+    await loadStoredSave(handle);
+  } catch (error) {
+    console.warn("[save] Failed to load the stored save file:", error);
+  }
+}
+
+/**
+ * Loads the save of a previous visit if the browser still allows reading it (e.g. the user chose
+ * "Allow on every visit"). Otherwise, the Reload button asks for permission when it is clicked.
+ */
+async function loadStoredSave(handle: FileSystemFileHandle) {
+  if (!(await hasReadPermission(handle, false))) {
+    return;
+  }
+
+  const file = await handle.getFile();
+
+  // Another file may have been opened in the meantime.
+  if (watchedHandle !== handle || !(await handleSaveFile(file, "restore"))) {
+    return;
+  }
+
+  ({ lastModified } = file);
+  startPolling();
 }
