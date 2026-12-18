@@ -1,6 +1,5 @@
 import type { ReadonlyRecord } from "complete-common";
 import type { ObjectWithSavedData, SilksongSave } from "../save-parser.ts";
-import { normalizeString } from "../strings.ts";
 import type { Item } from "../types/Item.ts";
 import type { SceneValues } from "./scene-values.ts";
 import { indexSceneList } from "./scene-values.ts";
@@ -95,14 +94,9 @@ function isSceneBoolSet(
 function findSavedData(
   lists: ReadonlyArray<ObjectWithSavedData | undefined>,
   name: string,
-  normalize: boolean,
 ): ReadonlyRecord<string, unknown> | undefined {
-  const target = normalize ? normalizeString(name) : name;
   for (const list of lists) {
-    const entry = list?.savedData.find(
-      (element) =>
-        (normalize ? normalizeString(element.Name) : element.Name) === target,
-    );
+    const entry = list?.savedData.find((element) => element.Name === name);
     if (entry !== undefined) {
       return entry.Data;
     }
@@ -187,7 +181,7 @@ function evaluateStatus(
     }
 
     case "collectable": {
-      const data = findSavedData([playerData?.Collectables], item.flag, false);
+      const data = findSavedData([playerData?.Collectables], item.flag);
       const amount = data === undefined ? undefined : toNumber(data["Amount"]);
       return {
         ...doneIf(amount !== undefined && amount > 0),
@@ -199,17 +193,12 @@ function evaluateStatus(
       const data = findSavedData(
         [playerData?.Tools, playerData?.ToolEquips],
         item.flag,
-        true,
       );
       return doneIf(data?.["IsUnlocked"] === true);
     }
 
     case "quest": {
-      const data = findSavedData(
-        [playerData?.QuestCompletionData],
-        item.flag,
-        true,
-      );
+      const data = findSavedData([playerData?.QuestCompletionData], item.flag);
       if (data?.["IsCompleted"] === true) {
         return DONE;
       }
@@ -237,7 +226,6 @@ function evaluateStatus(
       const data = findSavedData(
         [playerData?.Relics, playerData?.MementosDeposited],
         item.flag,
-        false,
       );
       if (data?.["IsDeposited"] === true) {
         return DONE;
@@ -249,11 +237,7 @@ function evaluateStatus(
     }
 
     case "materium": {
-      const data = findSavedData(
-        [playerData?.MateriumCollected],
-        item.flag,
-        false,
-      );
+      const data = findSavedData([playerData?.MateriumCollected], item.flag);
       if (data?.["HasSeenInRelicBoard"] === true) {
         return DONE;
       }
