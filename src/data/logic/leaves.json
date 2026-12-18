@@ -1,0 +1,881 @@
+{
+  "Architect's Key": {
+    "evidence": "MajorKey, grants collectable 'Architect Key' (src/SilksongRandomizer/ItemGrants.cs:273). Tracker key-architect = PurchasedArchitectKey (stays true after use).",
+    "items": ["key-architect"]
+  },
+  "Architect's Melody": {
+    "evidence": "src/SilksongRandomizer/ItemSet.cs Melody grant sets pd.HasMelodyArchitect; silksong-decomp/PlayerData.cs:913.",
+    "playerDataBool": "HasMelodyArchitect"
+  },
+  "Bell: Bellhart": {
+    "evidence": "One bell shrine rung. Logic tests the 5 Bell items summed (>=5, Blasted Steps judge). Native mapping bellShrineBellhart (src/SilksongRandomizer/MapLogicEvaluator.cs:1419-1449); tracker item uses bellShrineBellhart.",
+    "items": ["bench-belltown-shrine-1"]
+  },
+  "Bell: Deep Docks": {
+    "evidence": "One bell shrine rung. Logic tests the 5 Bell items summed (>=5, Blasted Steps judge). Native mapping bellShrineWilds (src/SilksongRandomizer/MapLogicEvaluator.cs:1419-1449); tracker item uses bellShrineWilds.",
+    "items": ["bench-bellshrine-05-1"]
+  },
+  "Bell: Greymoor": {
+    "evidence": "One bell shrine rung. Logic tests the 5 Bell items summed (>=5, Blasted Steps judge). Native mapping bellShrineGreymoor (src/SilksongRandomizer/MapLogicEvaluator.cs:1419-1449); tracker item uses bellShrineGreymoor.",
+    "items": ["bench-bellshrine-02-1"]
+  },
+  "Bell: Shellwood": {
+    "evidence": "One bell shrine rung. Logic tests the 5 Bell items summed (>=5, Blasted Steps judge). Native mapping bellShrineShellwood (src/SilksongRandomizer/MapLogicEvaluator.cs:1419-1449); tracker item uses bellShrineShellwood.",
+    "items": ["bench-bellshrine-03-1"]
+  },
+  "Bell: The Marrow": {
+    "evidence": "One bell shrine rung. Logic tests the 5 Bell items summed (>=5, Blasted Steps judge). Native mapping bellShrineBoneForest (src/SilksongRandomizer/MapLogicEvaluator.cs:1419-1449); tracker item uses bellShrineBoneForest.",
+    "items": ["bench-bellshrine-1"]
+  },
+  "Bellway: Bellhart": {
+    "evidence": "Native mapping in src/SilksongRandomizer/MapLogicEvaluator.cs AddNativeBellways (Unlocked*Station flags); tracker station item uses the same flag.",
+    "items": ["station-belltown"]
+  },
+  "Bellway: Bilewater": {
+    "evidence": "Native mapping in src/SilksongRandomizer/MapLogicEvaluator.cs AddNativeBellways (Unlocked*Station flags); tracker station item uses the same flag.",
+    "items": ["station-shadow"]
+  },
+  "Bellway: Blasted Steps": {
+    "evidence": "Native mapping in src/SilksongRandomizer/MapLogicEvaluator.cs AddNativeBellways (Unlocked*Station flags); tracker station item uses the same flag.",
+    "items": ["station-coraltower"]
+  },
+  "Bellway: Deep Docks": {
+    "evidence": "Native mapping in src/SilksongRandomizer/MapLogicEvaluator.cs AddNativeBellways (Unlocked*Station flags); tracker station item uses the same flag.",
+    "items": ["station-docks"]
+  },
+  "Bellway: Far Fields": {
+    "evidence": "Native mapping in src/SilksongRandomizer/MapLogicEvaluator.cs AddNativeBellways (Unlocked*Station flags); tracker station item uses the same flag.",
+    "items": ["station-boneforest-east"]
+  },
+  "Bellway: Grand Bellway": {
+    "evidence": "Native mapping in src/SilksongRandomizer/MapLogicEvaluator.cs AddNativeBellways (Unlocked*Station flags); tracker station item uses the same flag.",
+    "items": ["station-city"]
+  },
+  "Bellway: Greymoor": {
+    "evidence": "Native mapping in src/SilksongRandomizer/MapLogicEvaluator.cs AddNativeBellways (Unlocked*Station flags); tracker station item uses the same flag.",
+    "items": ["station-greymoor"]
+  },
+  "Bellway: Putrified Ducts": {
+    "evidence": "Native mapping in src/SilksongRandomizer/MapLogicEvaluator.cs AddNativeBellways (Unlocked*Station flags); tracker station item uses the same flag.",
+    "items": ["station-aqueduct"]
+  },
+  "Bellway: Shellwood": {
+    "evidence": "Native mapping in src/SilksongRandomizer/MapLogicEvaluator.cs AddNativeBellways (Unlocked*Station flags); tracker station item uses the same flag.",
+    "items": ["station-shellwood"]
+  },
+  "Bellway: The Slab": {
+    "evidence": "Native mapping in src/SilksongRandomizer/MapLogicEvaluator.cs AddNativeBellways (Unlocked*Station flags); tracker station item uses the same flag.",
+    "items": ["station-peak"]
+  },
+  "Blue Vesticrest": {
+    "evidence": "Eva reward; grant sets UnlockedExtraBlueSlot (src/SilksongRandomizer/ItemSet.cs, MapLogicEvaluator.cs:916); silksong-decomp/PlayerData.cs:3093.",
+    "playerDataBool": "UnlockedExtraBlueSlot"
+  },
+  "Broodmother's Eye": {
+    "evidence": "Grant gives 'Broodmother Remains'. Tracker materium entry: collected, or quest 'Broodmother Hunt' done.",
+    "items": ["materium-broodmother-remains"]
+  },
+  "Clawline": {
+    "evidence": "Randomizer native mapping uses PlayerData.hasHarpoonDash (src/SilksongRandomizer/MapLogicEvaluator.cs:1069-1133); tracker item checks the same flag.",
+    "items": ["ability-clawline"]
+  },
+  "Clawline (Left)": {
+    "evidence": "Directional split item (APWorld/silksong/directional_abilities.py); vanilla Clawline (hasHarpoonDash) works both directions.",
+    "items": ["ability-clawline"]
+  },
+  "Clawline (Right)": {
+    "evidence": "Directional split item (APWorld/silksong/directional_abilities.py); vanilla Clawline (hasHarpoonDash) works both directions.",
+    "items": ["ability-clawline"]
+  },
+  "Cling Grip": {
+    "evidence": "Randomizer native mapping uses PlayerData.hasWalljump (src/SilksongRandomizer/MapLogicEvaluator.cs:1069-1133); tracker item checks the same flag.",
+    "items": ["ability-cling-grip"]
+  },
+  "Cling Grip (Left)": {
+    "evidence": "Directional split item (APWorld/silksong/directional_abilities.py); vanilla Cling Grip (hasWalljump) works both directions.",
+    "items": ["ability-cling-grip"]
+  },
+  "Cling Grip (Right)": {
+    "evidence": "Directional split item (APWorld/silksong/directional_abilities.py); vanilla Cling Grip (hasWalljump) works both directions.",
+    "items": ["ability-cling-grip"]
+  },
+  "Cogfly": {
+    "evidence": "Randomizer item 'Tool:/Silk Skill: Cogfly' is native ToolItem 'Cogwork Flier' (APWorld/silksong/items.py NATIVE_ITEM_NAME_TO_TABLE_NAME; src/SilksongRandomizer/MapLogicEvaluator.cs:1135-1195 counts unlocked native tools). Tracker tool item checks Tools['Cogwork Flier'].IsUnlocked; an upgrade only sets IsHidden on the replaced tool (ToolItem.cs:624-655), so it stays unlocked.",
+    "items": ["red-cogfly"]
+  },
+  "Cogheart Piece": {
+    "anyOf": [
+      {
+        "collectable": "Cog Heart Pieces"
+      },
+      {
+        "items": ["second_sentinel"],
+        "scale": 3
+      }
+    ],
+    "evidence": "Grant gives collectable 'Cog Heart Pieces' (src/SilksongRandomizer/ItemSet.cs); 3 needed for 'Second Sentinel Activation' (room_graph_data.json). Sources: music-box pickups in Song_26, Library_16, Arborium_10 (src/SilksongRandomizer/CollectibleSourceManifest.cs:111-116). UNVERIFIED: the pieces are probably used up when the Sentinel is woken (wokeSongChevalier, silksong-decomp/PlayerData.cs:2373?), and then this undercounts; no persistent pickup flag could be verified. The pieces are spent on the Second Sentinel, so defeating it counts as having all 3."
+  },
+  "Cogwork Wheel": {
+    "evidence": "Randomizer item 'Tool:/Silk Skill: Cogwork Wheel' is native ToolItem 'Cogwork Saw' (APWorld/silksong/items.py NATIVE_ITEM_NAME_TO_TABLE_NAME; src/SilksongRandomizer/MapLogicEvaluator.cs:1135-1195 counts unlocked native tools). Tracker tool item checks Tools['Cogwork Saw'].IsUnlocked; an upgrade only sets IsHidden on the replaced tool (ToolItem.cs:624-655), so it stays unlocked.",
+    "items": ["red-cogwork-wheel"]
+  },
+  "Conchcutter": {
+    "evidence": "Randomizer item 'Tool:/Silk Skill: Conchcutter' is native ToolItem 'Conch Drill' (APWorld/silksong/items.py NATIVE_ITEM_NAME_TO_TABLE_NAME; src/SilksongRandomizer/MapLogicEvaluator.cs:1135-1195 counts unlocked native tools). Tracker tool item checks Tools['Conch Drill'].IsUnlocked; an upgrade only sets IsHidden on the replaced tool (ToolItem.cs:624-655), so it stays unlocked.",
+    "items": ["red-conchcutter"]
+  },
+  "Conductor's Melody": {
+    "evidence": "src/SilksongRandomizer/ItemSet.cs Melody grant sets pd.HasMelodyConductor; silksong-decomp/PlayerData.cs:919.",
+    "playerDataBool": "HasMelodyConductor"
+  },
+  "Conjoined Heart": {
+    "evidence": "Grant gives collectable 'Clover Heart' (src/SilksongRandomizer/ItemSet.cs). Tracker relic item (collected or deposited) or its materium entry; only minimum 1 tested, so double counting is harmless.",
+    "items": ["clover-heart", "materium-clover-heart"]
+  },
+  "Craftmetal": {
+    "evidence": "The 8 Craftmetal sources (APWorld/silksong/locations.py:994-1001) match the tracker's 8 craftmetal items, which record the source (count survives spending).",
+    "items": [
+      "craftmetal-bonebottom",
+      "craftmetal-bone-07",
+      "craftmetal-dock-03",
+      "craftmetal-coral-32",
+      "craftmetal-merchant-enclave",
+      "craftmetal-wisp-05",
+      "craftmetal-under-19b",
+      "craftmetal-aqueduct-05"
+    ]
+  },
+  "Craw Summons": {
+    "anyOf": [
+      {
+        "collectable": "Craw Summons"
+      },
+      {
+        "playerDataBool": "OpenedCrowSummonsDoor"
+      }
+    ],
+    "evidence": "Grant gives collectable 'Craw Summons' (src/SilksongRandomizer/ItemGrants.cs:278-281); it is spent on the Craw Court door, tracked by OpenedCrowSummonsDoor (src/SilksongRandomizer/ReceivedItemReconciliation.cs:249-251; silksong-decomp/PlayerData.cs:1370). Collectable asset name verified in collectableitems.bundle."
+  },
+  "Crest Slot: Architect (Blue 1)": {
+    "crestSlot": {
+      "crest": "Toolmaster",
+      "slotIndex": 3
+    },
+    "evidence": "Native 'Blue slot at -1 2' of crest Toolmaster (APWorld/silksong/items.py:556-575; the client matches slots by type and truncated position, Patches/CrestSlotPatches.cs:51-90). Slot index 3 found by parsing ToolCrest.slots from dataassets/tools/crestitems.bundle (it is a locked slot). Save: playerData.ToolEquips savedData Name=='Toolmaster', Data.IsUnlocked && Data.Slots[3].IsUnlocked (ToolCrestsData.cs; InventoryToolCrestSlot.cs:319). In vanilla it is unlocked with a Memory Locket."
+  },
+  "Crest Slot: Architect (Blue 2)": {
+    "crestSlot": {
+      "crest": "Toolmaster",
+      "slotIndex": 6
+    },
+    "evidence": "Native 'Blue slot at -2 0' of crest Toolmaster (APWorld/silksong/items.py:556-575; the client matches slots by type and truncated position, Patches/CrestSlotPatches.cs:51-90). Slot index 6 found by parsing ToolCrest.slots from dataassets/tools/crestitems.bundle (it is a locked slot). Save: playerData.ToolEquips savedData Name=='Toolmaster', Data.IsUnlocked && Data.Slots[6].IsUnlocked (ToolCrestsData.cs; InventoryToolCrestSlot.cs:319). In vanilla it is unlocked with a Memory Locket."
+  },
+  "Crest Slot: Architect (Yellow 1)": {
+    "crestSlot": {
+      "crest": "Toolmaster",
+      "slotIndex": 4
+    },
+    "evidence": "Native 'Yellow slot at 1 2' of crest Toolmaster (APWorld/silksong/items.py:556-575; the client matches slots by type and truncated position, Patches/CrestSlotPatches.cs:51-90). Slot index 4 found by parsing ToolCrest.slots from dataassets/tools/crestitems.bundle (it is a locked slot). Save: playerData.ToolEquips savedData Name=='Toolmaster', Data.IsUnlocked && Data.Slots[4].IsUnlocked (ToolCrestsData.cs; InventoryToolCrestSlot.cs:319). In vanilla it is unlocked with a Memory Locket."
+  },
+  "Crest Slot: Architect (Yellow 2)": {
+    "crestSlot": {
+      "crest": "Toolmaster",
+      "slotIndex": 5
+    },
+    "evidence": "Native 'Yellow slot at 2 0' of crest Toolmaster (APWorld/silksong/items.py:556-575; the client matches slots by type and truncated position, Patches/CrestSlotPatches.cs:51-90). Slot index 5 found by parsing ToolCrest.slots from dataassets/tools/crestitems.bundle (it is a locked slot). Save: playerData.ToolEquips savedData Name=='Toolmaster', Data.IsUnlocked && Data.Slots[5].IsUnlocked (ToolCrestsData.cs; InventoryToolCrestSlot.cs:319). In vanilla it is unlocked with a Memory Locket."
+  },
+  "Crest Slot: Beast (Yellow 1)": {
+    "crestSlot": {
+      "crest": "Warrior",
+      "slotIndex": 3
+    },
+    "evidence": "Native 'Yellow slot at -1 0' of crest Warrior (APWorld/silksong/items.py:556-575; the client matches slots by type and truncated position, Patches/CrestSlotPatches.cs:51-90). Slot index 3 found by parsing ToolCrest.slots from dataassets/tools/crestitems.bundle (it is a locked slot). Save: playerData.ToolEquips savedData Name=='Warrior', Data.IsUnlocked && Data.Slots[3].IsUnlocked (ToolCrestsData.cs; InventoryToolCrestSlot.cs:319). In vanilla it is unlocked with a Memory Locket."
+  },
+  "Crest Slot: Beast (Yellow 2)": {
+    "crestSlot": {
+      "crest": "Warrior",
+      "slotIndex": 4
+    },
+    "evidence": "Native 'Yellow slot at 1 0' of crest Warrior (APWorld/silksong/items.py:556-575; the client matches slots by type and truncated position, Patches/CrestSlotPatches.cs:51-90). Slot index 4 found by parsing ToolCrest.slots from dataassets/tools/crestitems.bundle (it is a locked slot). Save: playerData.ToolEquips savedData Name=='Warrior', Data.IsUnlocked && Data.Slots[4].IsUnlocked (ToolCrestsData.cs; InventoryToolCrestSlot.cs:319). In vanilla it is unlocked with a Memory Locket."
+  },
+  "Crest Slot: Shaman (Blue 1)": {
+    "crestSlot": {
+      "crest": "Spell",
+      "slotIndex": 3
+    },
+    "evidence": "Native 'Blue slot at -1 0' of crest Spell (APWorld/silksong/items.py:556-575; the client matches slots by type and truncated position, Patches/CrestSlotPatches.cs:51-90). Slot index 3 found by parsing ToolCrest.slots from dataassets/tools/crestitems.bundle (it is a locked slot). Save: playerData.ToolEquips savedData Name=='Spell', Data.IsUnlocked && Data.Slots[3].IsUnlocked (ToolCrestsData.cs; InventoryToolCrestSlot.cs:319). In vanilla it is unlocked with a Memory Locket."
+  },
+  "Crest Slot: Shaman (Blue 2)": {
+    "crestSlot": {
+      "crest": "Spell",
+      "slotIndex": 4
+    },
+    "evidence": "Native 'Blue slot at 1 0' of crest Spell (APWorld/silksong/items.py:556-575; the client matches slots by type and truncated position, Patches/CrestSlotPatches.cs:51-90). Slot index 4 found by parsing ToolCrest.slots from dataassets/tools/crestitems.bundle (it is a locked slot). Save: playerData.ToolEquips savedData Name=='Spell', Data.IsUnlocked && Data.Slots[4].IsUnlocked (ToolCrestsData.cs; InventoryToolCrestSlot.cs:319). In vanilla it is unlocked with a Memory Locket."
+  },
+  "Crest Slot: Wanderer (Blue 1)": {
+    "crestSlot": {
+      "crest": "Wanderer",
+      "slotIndex": 2
+    },
+    "evidence": "Native 'Blue slot at -2 1' of crest Wanderer (APWorld/silksong/items.py:556-575; the client matches slots by type and truncated position, Patches/CrestSlotPatches.cs:51-90). Slot index 2 found by parsing ToolCrest.slots from dataassets/tools/crestitems.bundle (it is a locked slot). Save: playerData.ToolEquips savedData Name=='Wanderer', Data.IsUnlocked && Data.Slots[2].IsUnlocked (ToolCrestsData.cs; InventoryToolCrestSlot.cs:319). In vanilla it is unlocked with a Memory Locket."
+  },
+  "Crest Slot: Wanderer (Blue 2)": {
+    "crestSlot": {
+      "crest": "Wanderer",
+      "slotIndex": 3
+    },
+    "evidence": "Native 'Blue slot at 2 1' of crest Wanderer (APWorld/silksong/items.py:556-575; the client matches slots by type and truncated position, Patches/CrestSlotPatches.cs:51-90). Slot index 3 found by parsing ToolCrest.slots from dataassets/tools/crestitems.bundle (it is a locked slot). Save: playerData.ToolEquips savedData Name=='Wanderer', Data.IsUnlocked && Data.Slots[3].IsUnlocked (ToolCrestsData.cs; InventoryToolCrestSlot.cs:319). In vanilla it is unlocked with a Memory Locket."
+  },
+  "Crest: Architect": {
+    "evidence": "Crest item grants native crest 'Toolmaster' (src/SilksongRandomizer/ItemSet.cs Crests; MapLogicEvaluator.cs:1176-1192 counts unlocked base crests). Tracker reads ToolEquips['Toolmaster'].IsUnlocked.",
+    "items": ["crest-architect"]
+  },
+  "Crest: Beast": {
+    "evidence": "Crest item grants native crest 'Warrior' (src/SilksongRandomizer/ItemSet.cs Crests; MapLogicEvaluator.cs:1176-1192 counts unlocked base crests). Tracker reads ToolEquips['Warrior'].IsUnlocked.",
+    "items": ["crest-beast"]
+  },
+  "Crest: Hunter": {
+    "evidence": "Crest item grants native crest 'Hunter' (src/SilksongRandomizer/ItemSet.cs Crests; MapLogicEvaluator.cs:1176-1192 counts unlocked base crests). Tracker reads ToolEquips['Hunter'].IsUnlocked.",
+    "items": ["crest-hunter"]
+  },
+  "Crest: Reaper": {
+    "evidence": "Crest item grants native crest 'Reaper' (src/SilksongRandomizer/ItemSet.cs Crests; MapLogicEvaluator.cs:1176-1192 counts unlocked base crests). Tracker reads ToolEquips['Reaper'].IsUnlocked.",
+    "items": ["crest-reaper"]
+  },
+  "Crest: Shaman": {
+    "evidence": "Crest item grants native crest 'Spell' (src/SilksongRandomizer/ItemSet.cs Crests; MapLogicEvaluator.cs:1176-1192 counts unlocked base crests). Tracker reads ToolEquips['Spell'].IsUnlocked.",
+    "items": ["crest-shaman"]
+  },
+  "Crest: Wanderer": {
+    "evidence": "Crest item grants native crest 'Wanderer' (src/SilksongRandomizer/ItemSet.cs Crests; MapLogicEvaluator.cs:1176-1192 counts unlocked base crests). Tracker reads ToolEquips['Wanderer'].IsUnlocked.",
+    "items": ["crest-wanderer"]
+  },
+  "Crest: Witch": {
+    "evidence": "Crest item grants native crest 'Witch' (src/SilksongRandomizer/ItemSet.cs Crests; MapLogicEvaluator.cs:1176-1192 counts unlocked base crests). Tracker reads ToolEquips['Witch'].IsUnlocked.",
+    "items": ["crest-witch"]
+  },
+  "Cross Stitch": {
+    "evidence": "Randomizer item 'Tool:/Silk Skill: Cross Stitch' is native ToolItem 'Parry' (APWorld/silksong/items.py NATIVE_ITEM_NAME_TO_TABLE_NAME; src/SilksongRandomizer/MapLogicEvaluator.cs:1135-1195 counts unlocked native tools). Tracker tool item checks Tools['Parry'].IsUnlocked; an upgrade only sets IsHidden on the replaced tool (ToolItem.cs:624-655), so it stays unlocked.",
+    "items": ["cross-stitch"]
+  },
+  "Crown Fragment": {
+    "evidence": "Grant gives 'Skull King Fragment'. Tracker materium entry: collected, or quest 'Skull King' done.",
+    "items": ["materium-skull-king-fragment"]
+  },
+  "Delver's Drill": {
+    "evidence": "Randomizer item 'Tool:/Silk Skill: Delver's Drill' is native ToolItem 'Screw Attack' (APWorld/silksong/items.py NATIVE_ITEM_NAME_TO_TABLE_NAME; src/SilksongRandomizer/MapLogicEvaluator.cs:1135-1195 counts unlocked native tools). Tracker tool item checks Tools['Screw Attack'].IsUnlocked; an upgrade only sets IsHidden on the replaced tool (ToolItem.cs:624-655), so it stays unlocked.",
+    "items": ["red-delvers-drill"]
+  },
+  "Diving Bell Key": {
+    "evidence": "MajorKey 'Diving Bell Key' (always owned in the randomizer unless divingBellKeyRandomization, src/SilksongRandomizer/MapLogicEvaluator.cs:850). Vanilla: tracker key-gate = BallowGivenKey.",
+    "items": ["key-gate"]
+  },
+  "Drifter's Cloak": {
+    "evidence": "Randomizer native mapping uses PlayerData.hasBrolly (src/SilksongRandomizer/MapLogicEvaluator.cs:1069-1133); tracker item checks the same flag.",
+    "items": ["ability-drifters-cloak"]
+  },
+  "Egg of Flealia": {
+    "evidence": "Randomizer item 'Tool:/Silk Skill: Egg of Flealia' is native ToolItem 'Flea Charm' (APWorld/silksong/items.py NATIVE_ITEM_NAME_TO_TABLE_NAME; src/SilksongRandomizer/MapLogicEvaluator.cs:1135-1195 counts unlocked native tools). Tracker tool item checks Tools['Flea Charm'].IsUnlocked; an upgrade only sets IsHidden on the replaced tool (ToolItem.cs:624-655), so it stays unlocked.",
+    "items": ["blue-egg-of-flealia"]
+  },
+  "Elegy of the Deep": {
+    "evidence": "src/SilksongRandomizer/ItemSet.cs Melody grant sets pd.hasNeedolinMemoryPowerup; silksong-decomp/PlayerData.cs:256.",
+    "playerDataBool": "hasNeedolinMemoryPowerup"
+  },
+  "Encrusted Heart": {
+    "evidence": "Grant gives collectable 'Coral Heart' (src/SilksongRandomizer/ItemSet.cs). Tracker relic item (collected or deposited) or its materium entry; only minimum 1 tested, so double counting is harmless.",
+    "items": ["coral-heart", "materium-coral-heart"]
+  },
+  "Eva Crest Point": {
+    "crestSlotCount": [
+      "Reaper",
+      "Wanderer",
+      "Warrior",
+      "Witch",
+      "Toolmaster",
+      "Spell"
+    ],
+    "evidence": "One point per base slot of each unlocked crest plus one per unlocked locked slot, over Reaper/Wanderer/Beast/Witch/Architect/Shaman only, not Hunter (APWorld/silksong/eva.py EVA_CREST_SLOTS/EVA_POINT_SOURCES). Same as the game's CountCrestUnlockPoints (HutongGames.PlayMaker.Actions/CountCrestUnlockPoints.cs), except Hunter is left out. Save: for each listed crest with ToolEquips[crest].IsUnlocked, count its Slots entries with IsUnlocked (non-locked slots are saved as unlocked, ToolCrest.cs:255-261). The asset slot counts (4,4,3,3,3,3 free; 37 total) match eva.py."
+  },
+  "Event: Widow Defeated": {
+    "evidence": "Event from 'Boss: Widow' (APWorld/silksong/wish_events.py); native check is playerData.spinnerDefeated (src/SilksongRandomizer/MapLogicEvaluator.cs IsCheckedLogicSource). Tracker boss 'widow' uses spinnerDefeated.",
+    "items": ["flag:widow"]
+  },
+  "Everbloom": {
+    "evidence": "Grant gives collectable 'White Flower' (src/SilksongRandomizer/ItemSet.cs); tracker everbloom checks it.",
+    "items": ["everbloom"]
+  },
+  "Faydown Cloak": {
+    "evidence": "Randomizer native mapping uses PlayerData.hasDoubleJump (src/SilksongRandomizer/MapLogicEvaluator.cs:1069-1133); tracker item checks the same flag.",
+    "items": ["ability-faydown-cloak"]
+  },
+  "Flea": {
+    "evidence": "Ordinary fleas (native: SavedFleasCount, capped at 27, counting SavedFlea_* fields; src/SilksongRandomizer/MapLogicEvaluator.cs:1488-1510, silksong-decomp/PlayerData.cs:3355). Tracker lost-flea-1..27 are the SavedFlea_* flags. The logic sums this with Kratt/Vog/Huge Flea.",
+    "items": [
+      "lost-flea-1",
+      "lost-flea-2",
+      "lost-flea-3",
+      "lost-flea-4",
+      "lost-flea-5",
+      "lost-flea-6",
+      "lost-flea-7",
+      "lost-flea-8",
+      "lost-flea-9",
+      "lost-flea-10",
+      "lost-flea-11",
+      "lost-flea-12",
+      "lost-flea-13",
+      "lost-flea-14",
+      "lost-flea-15",
+      "lost-flea-16",
+      "lost-flea-17",
+      "lost-flea-18",
+      "lost-flea-19",
+      "lost-flea-20",
+      "lost-flea-21",
+      "lost-flea-22",
+      "lost-flea-23",
+      "lost-flea-24",
+      "lost-flea-25",
+      "lost-flea-26",
+      "lost-flea-27"
+    ]
+  },
+  "Flea (Huge Flea)": {
+    "evidence": "Grant sets tamedGiantFlea (src/SilksongRandomizer/ItemGrants.cs:489-492); tracker uses the same flag.",
+    "items": ["lost-flea-28"]
+  },
+  "Flea (Kratt)": {
+    "evidence": "Grant sets CaravanLechSaved and CaravanLechReturnedToCaravan (src/SilksongRandomizer/ItemGrants.cs:477-482). Tracker lost-flea-29 uses CaravanLechReturnedToCaravan (the native mapping uses CaravanLechSaved, which is set slightly earlier).",
+    "items": ["lost-flea-29"]
+  },
+  "Flea (Vog)": {
+    "evidence": "Grant sets MetTroupeHunterWild (src/SilksongRandomizer/ItemGrants.cs:484-487); tracker uses the same flag.",
+    "items": ["lost-flea-30"]
+  },
+  "Flea Brew": {
+    "evidence": "Randomizer item 'Tool:/Silk Skill: Flea Brew' is native ToolItem 'Flea Brew' (APWorld/silksong/items.py NATIVE_ITEM_NAME_TO_TABLE_NAME; src/SilksongRandomizer/MapLogicEvaluator.cs:1135-1195 counts unlocked native tools). Tracker tool item checks Tools['Flea Brew'].IsUnlocked; an upgrade only sets IsHidden on the replaced tool (ToolItem.cs:624-655), so it stays unlocked.",
+    "items": ["red-flea-brew"]
+  },
+  "Flintslate": {
+    "evidence": "Randomizer item 'Tool:/Silk Skill: Flintslate' is native ToolItem 'Flintstone' (APWorld/silksong/items.py NATIVE_ITEM_NAME_TO_TABLE_NAME; src/SilksongRandomizer/MapLogicEvaluator.cs:1135-1195 counts unlocked native tools). Tracker tool item checks Tools['Flintstone'].IsUnlocked; an upgrade only sets IsHidden on the replaced tool (ToolItem.cs:624-655), so it stays unlocked.",
+    "items": ["red-flintslate"]
+  },
+  "Grass Doll": {
+    "anyOf": [
+      {
+        "collectable": "Ant Trapper Item"
+      },
+      {
+        "items": ["the-hidden-hunter"]
+      }
+    ],
+    "evidence": "Grant gives collectable 'Ant Trapper Item' (src/SilksongRandomizer/ItemSet.cs; asset verified in collectableitems.bundle), handed in for quest 'Ant Trapper' (tracker the-hidden-hunter). No materium entry exists for it."
+  },
+  "Hermit Soul": {
+    "evidence": "Grant gives collectable 'Snare Soul Bell Hermit' (src/SilksongRandomizer/ItemSet.cs). Tracker materium entry is collected once ever obtained (saved IsCollected) or after quest 'Soul Snare'.",
+    "items": ["materium-snare-soul-bell-hermit"]
+  },
+  "Horn Fragment": {
+    "evidence": "Grant gives 'Beastfly Remains' (src/SilksongRandomizer/ItemSet.cs). Tracker materium entry: collected, or quest 'Beastfly Hunt' done (consumes it).",
+    "items": ["materium-beastfly-remains"]
+  },
+  "Hunter's Heart": {
+    "evidence": "Grant gives collectable 'Hunter Heart' (src/SilksongRandomizer/ItemSet.cs). Tracker relic item (collected or deposited) or its materium entry; only minimum 1 tested, so double counting is harmless.",
+    "items": ["hunter-heart", "materium-hunter-heart"]
+  },
+  "Key of Apostate": {
+    "evidence": "Grant sets HasSlabKeyC (src/SilksongRandomizer/ItemSet.cs); tracker uses HasSlabKeyC.",
+    "items": ["key-apostate"]
+  },
+  "Key of Heretic": {
+    "evidence": "Grant sets HasSlabKeyB; native mapping src/SilksongRandomizer/MapLogicEvaluator.cs:974; tracker uses HasSlabKeyB.",
+    "items": ["key-heretic"]
+  },
+  "Key of Indolent": {
+    "evidence": "Grant sets HasSlabKeyA; native mapping src/SilksongRandomizer/MapLogicEvaluator.cs:973; tracker uses HasSlabKeyA.",
+    "items": ["key-indolent"]
+  },
+  "Longpin": {
+    "evidence": "Randomizer item 'Tool:/Silk Skill: Longpin' is native ToolItem 'Harpoon' (APWorld/silksong/items.py NATIVE_ITEM_NAME_TO_TABLE_NAME; src/SilksongRandomizer/MapLogicEvaluator.cs:1135-1195 counts unlocked native tools). Tracker tool item checks Tools['Harpoon'].IsUnlocked; an upgrade only sets IsHidden on the replaced tool (ToolItem.cs:624-655), so it stays unlocked.",
+    "items": ["red-longpin"]
+  },
+  "Magma Bell": {
+    "evidence": "Randomizer item 'Tool:/Silk Skill: Magma Bell' is native ToolItem 'Lava Charm' (APWorld/silksong/items.py NATIVE_ITEM_NAME_TO_TABLE_NAME; src/SilksongRandomizer/MapLogicEvaluator.cs:1135-1195 counts unlocked native tools). Tracker tool item checks Tools['Lava Charm'].IsUnlocked; an upgrade only sets IsHidden on the replaced tool (ToolItem.cs:624-655), so it stays unlocked.",
+    "items": ["blue-magma-bell"]
+  },
+  "Maiden Soul": {
+    "evidence": "Grant gives collectable 'Snare Soul Churchkeeper' (src/SilksongRandomizer/ItemSet.cs). Tracker materium entry is collected once ever obtained (saved IsCollected) or after quest 'Soul Snare'.",
+    "items": ["materium-snare-soul-churchkeeper"]
+  },
+  "Mask Shard": {
+    "evidence": "Mask Shard count (randomizer native: (maxHealthBase-5)*4+heartPieces, src/SilksongRandomizer/MapLogicEvaluator.cs:1373-1378); tracker has all 20 sources.",
+    "items": [
+      "mask-shard-1",
+      "mask-shard-2",
+      "mask-shard-3",
+      "mask-shard-4",
+      "mask-shard-5",
+      "mask-shard-6",
+      "mask-shard-7",
+      "mask-shard-8",
+      "mask-shard-9",
+      "mask-shard-10",
+      "mask-shard-11",
+      "mask-shard-12",
+      "mask-shard-13",
+      "mask-shard-14",
+      "mask-shard-15",
+      "mask-shard-16",
+      "mask-shard-17",
+      "mask-shard-18",
+      "mask-shard-19",
+      "mask-shard-20"
+    ]
+  },
+  "Mossberry": {
+    "evidence": "The 7 Mossberry sources (APWorld/silksong/locations.py:1002-1008) match the tracker's mossberry-1..7 source items.",
+    "items": [
+      "mossberry-1",
+      "mossberry-2",
+      "mossberry-3",
+      "mossberry-4",
+      "mossberry-5",
+      "mossberry-6",
+      "mossberry-7"
+    ]
+  },
+  "Needle Phial": {
+    "evidence": "'Tool: Extractor' -> Needle Phial (APWorld/silksong/items.py:503). No tracker item exists; 'Extractor' verified as a ToolItem asset name in dataassets/tools/toolitems.bundle. Check playerData.Tools savedData Name=='Extractor' Data.IsUnlocked.",
+    "tool": "Extractor"
+  },
+  "Needle Strike": {
+    "evidence": "Randomizer native mapping uses PlayerData.hasChargeSlash (src/SilksongRandomizer/MapLogicEvaluator.cs:1069-1133); tracker item checks the same flag.",
+    "items": ["ability-needle-strike"]
+  },
+  "Needolin": {
+    "evidence": "Randomizer native mapping uses PlayerData.hasNeedolin (src/SilksongRandomizer/MapLogicEvaluator.cs:1069-1133); tracker item checks the same flag.",
+    "items": ["ability-needolin"]
+  },
+  "Option: Steel Soul Off": {
+    "evidence": "The randomizer's Steel Soul option; true for a normal save.",
+    "mode": "normal"
+  },
+  "Option: Steel Soul On": {
+    "evidence": "The randomizer's Steel Soul option; true for a Steel Soul save.",
+    "mode": "steel"
+  },
+  "Pale Nails": {
+    "evidence": "Randomizer item 'Tool:/Silk Skill: Pale Nails' is native ToolItem 'Silk Boss Needle' (APWorld/silksong/items.py NATIVE_ITEM_NAME_TO_TABLE_NAME; src/SilksongRandomizer/MapLogicEvaluator.cs:1135-1195 counts unlocked native tools). Tracker tool item checks Tools['Silk Boss Needle'].IsUnlocked; an upgrade only sets IsHidden on the replaced tool (ToolItem.cs:624-655), so it stays unlocked.",
+    "items": ["pale-nails"]
+  },
+  "Pale Oil": {
+    "evidence": "Pale Oil count ever obtained; the tracker's 3 source items survive spending them on needle upgrades (the randomizer's native count adds nailUpgrades-1 for that reason, src/SilksongRandomizer/MapLogicEvaluator.cs:1017-1039).",
+    "items": ["pale-oil-vaults", "pale-oil-citadel", "pale-oil-flea-games"]
+  },
+  "Pimpillo": {
+    "evidence": "Randomizer item 'Tool:/Silk Skill: Pimpillo' is native ToolItem 'Pimpilo' (APWorld/silksong/items.py NATIVE_ITEM_NAME_TO_TABLE_NAME; src/SilksongRandomizer/MapLogicEvaluator.cs:1135-1195 counts unlocked native tools). Tracker tool item checks Tools['Pimpilo'].IsUnlocked; an upgrade only sets IsHidden on the replaced tool (ToolItem.cs:624-655), so it stays unlocked.",
+    "items": ["red-pimpillo"]
+  },
+  "Pollen Heart": {
+    "evidence": "Grant gives collectable 'Flower Heart' (src/SilksongRandomizer/ItemSet.cs). Tracker relic item (collected or deposited) or its materium entry; only minimum 1 tested, so double counting is harmless.",
+    "items": ["flower-heart", "materium-flower-heart"]
+  },
+  "Pollip Heart": {
+    "anyOf": [
+      {
+        "collectable": "Shell Flower"
+      },
+      {
+        "items": ["rite-of-the-pollip"],
+        "scale": 6
+      }
+    ],
+    "evidence": "Same rule as the randomizer's native count: Shell Flower amount, or all 6 once quest 'Shell Flowers' is completed (src/SilksongRandomizer/MapLogicEvaluator.cs:1041-1067)."
+  },
+  "Progressive Claw Mirror": {
+    "evidence": "Dazzle Bind then Dazzle Bind Upgraded (APWorld/silksong/items.py:487-488). Only minimum 1 tested.",
+    "items": ["blue-claw-mirror", "blue-claw-mirrors"]
+  },
+  "Progressive Crafting Kit": {
+    "evidence": "Grant increments ToolKitUpgrades (src/SilksongRandomizer/ItemGrants.cs:305-320; MapLogicEvaluator.cs:932); silksong-decomp/PlayerData.cs:3111.",
+    "playerDataInt": "ToolKitUpgrades"
+  },
+  "Progressive Curveclaw": {
+    "evidence": "Curve Claws then Curve Claws Upgraded (APWorld/silksong/items.py:507-508). Count = tiers unlocked; base stays IsUnlocked after upgrade (ToolItem.Lock only sets IsHidden, ToolItem.cs:649-655).",
+    "items": ["red-curveclaw", "red-curveclaw-upgrade"]
+  },
+  "Progressive Needle Upgrade": {
+    "evidence": "Vanilla mapping uses playerData.nailUpgrades (src/SilksongRandomizer/MapLogicEvaluator.cs:918-928, ItemGrants.cs:449-471); silksong-decomp/PlayerData.cs:227.",
+    "playerDataInt": "nailUpgrades"
+  },
+  "Progressive Silkheart": {
+    "evidence": "Native mapping uses silkRegenMax (src/SilksongRandomizer/MapLogicEvaluator.cs:1384-1395); incremented by HeroController.cs:7021; silksong-decomp/PlayerData.cs:157.",
+    "playerDataInt": "silkRegenMax"
+  },
+  "Progressive Swift Step": {
+    "evidence": "With split Dash/Sprint, level 1 = Sprint, 2-3 = Dash L/R (APWorld/silksong/directional_abilities.py:12-14, src/SilksongRandomizer/MapLogicEvaluator.cs:874-886); vanilla hasDash gives everything. Logic only tests minimum 1, so 1 when hasDash.",
+    "items": ["ability-swift-step"]
+  },
+  "Progressive Tool Pouch": {
+    "evidence": "Grant increments ToolPouchUpgrades (src/SilksongRandomizer/ItemGrants.cs:322-338; MapLogicEvaluator.cs:937); silksong-decomp/PlayerData.cs:3109.",
+    "playerDataInt": "ToolPouchUpgrades"
+  },
+  "Relic: Arcane Egg": {
+    "evidence": "Relic asset mapping in APWorld/silksong/items.py:575-610 and src/SilksongRandomizer/ItemSet.cs relic grants; tracker relic item with the same asset. Use countsAsObtained (collected or deposited), not status=='done'.",
+    "items": ["arcane-egg"]
+  },
+  "Relic: Bone Scroll (Far Fields)": {
+    "evidence": "Relic asset mapping in APWorld/silksong/items.py:575-610 and src/SilksongRandomizer/ItemSet.cs relic grants; tracker relic item with the same asset. Use countsAsObtained (collected or deposited), not status=='done'.",
+    "items": ["bone-scroll-2"]
+  },
+  "Relic: Bone Scroll (Greymoor)": {
+    "evidence": "Relic asset mapping in APWorld/silksong/items.py:575-610 and src/SilksongRandomizer/ItemSet.cs relic grants; tracker relic item with the same asset. Use countsAsObtained (collected or deposited), not status=='done'.",
+    "items": ["bone-scroll-1"]
+  },
+  "Relic: Bone Scroll (Underworks)": {
+    "evidence": "Relic asset mapping in APWorld/silksong/items.py:575-610 and src/SilksongRandomizer/ItemSet.cs relic grants; tracker relic item with the same asset. Use countsAsObtained (collected or deposited), not status=='done'.",
+    "items": ["bone-scroll-3"]
+  },
+  "Relic: Bone Scroll (Wisp Thicket)": {
+    "evidence": "Relic asset mapping in APWorld/silksong/items.py:575-610 and src/SilksongRandomizer/ItemSet.cs relic grants; tracker relic item with the same asset. Use countsAsObtained (collected or deposited), not status=='done'.",
+    "items": ["bone-scroll-4"]
+  },
+  "Relic: Choral Commandment (Eastern Whiteward)": {
+    "evidence": "Relic asset mapping in APWorld/silksong/items.py:575-610 and src/SilksongRandomizer/ItemSet.cs relic grants; tracker relic item with the same asset. Use countsAsObtained (collected or deposited), not status=='done'.",
+    "items": ["choral-commandment-3"]
+  },
+  "Relic: Choral Commandment (Jubilana)": {
+    "evidence": "Relic asset mapping in APWorld/silksong/items.py:575-610 and src/SilksongRandomizer/ItemSet.cs relic grants; tracker relic item with the same asset. Use countsAsObtained (collected or deposited), not status=='done'.",
+    "items": ["choral-commandment-4"]
+  },
+  "Relic: Choral Commandment (Moss Grotto)": {
+    "evidence": "Relic asset mapping in APWorld/silksong/items.py:575-610 and src/SilksongRandomizer/ItemSet.cs relic grants; tracker relic item with the same asset. Use countsAsObtained (collected or deposited), not status=='done'.",
+    "items": ["choral-commandment-1"]
+  },
+  "Relic: Choral Commandment (Western Whiteward)": {
+    "evidence": "Relic asset mapping in APWorld/silksong/items.py:575-610 and src/SilksongRandomizer/ItemSet.cs relic grants; tracker relic item with the same asset. Use countsAsObtained (collected or deposited), not status=='done'.",
+    "items": ["choral-commandment-2"]
+  },
+  "Relic: Psalm Cylinder (East Whispering Vaults)": {
+    "evidence": "Relic asset mapping in APWorld/silksong/items.py:575-610 and src/SilksongRandomizer/ItemSet.cs relic grants; tracker relic item with the same asset. Use countsAsObtained (collected or deposited), not status=='done'.",
+    "items": ["psalm-cylinder-vaults"]
+  },
+  "Relic: Psalm Cylinder (Grindle)": {
+    "evidence": "Relic asset mapping in APWorld/silksong/items.py:575-610 and src/SilksongRandomizer/ItemSet.cs relic grants; tracker relic item with the same asset. Use countsAsObtained (collected or deposited), not status=='done'.",
+    "items": ["psalm-cylinder-grindle"]
+  },
+  "Relic: Psalm Cylinder (High Halls)": {
+    "evidence": "Relic asset mapping in APWorld/silksong/items.py:575-610 and src/SilksongRandomizer/ItemSet.cs relic grants; tracker relic item with the same asset. Use countsAsObtained (collected or deposited), not status=='done'.",
+    "items": ["psalm-cylinder-high-halls"]
+  },
+  "Relic: Psalm Cylinder (Underworks)": {
+    "evidence": "Relic asset mapping in APWorld/silksong/items.py:575-610 and src/SilksongRandomizer/ItemSet.cs relic grants; tracker relic item with the same asset. Use countsAsObtained (collected or deposited), not status=='done'.",
+    "items": ["psalm-cylinder-underworks"]
+  },
+  "Relic: Psalm Cylinder (Vaultkeeper Cardinius)": {
+    "evidence": "Relic asset mapping in APWorld/silksong/items.py:575-610 and src/SilksongRandomizer/ItemSet.cs relic grants; tracker relic item with the same asset. Use countsAsObtained (collected or deposited), not status=='done'.",
+    "items": ["psalm-cylinder-vaultkeeper"]
+  },
+  "Relic: Rune Harp (High Halls)": {
+    "evidence": "Relic asset mapping in APWorld/silksong/items.py:575-610 and src/SilksongRandomizer/ItemSet.cs relic grants; tracker relic item with the same asset. Use countsAsObtained (collected or deposited), not status=='done'.",
+    "items": ["rune-harp-3"]
+  },
+  "Relic: Rune Harp (Weavenest Atla)": {
+    "evidence": "Relic asset mapping in APWorld/silksong/items.py:575-610 and src/SilksongRandomizer/ItemSet.cs relic grants; tracker relic item with the same asset. Use countsAsObtained (collected or deposited), not status=='done'.",
+    "items": ["rune-harp-1"]
+  },
+  "Relic: Rune Harp (Weavenest Cindril)": {
+    "evidence": "Relic asset mapping in APWorld/silksong/items.py:575-610 and src/SilksongRandomizer/ItemSet.cs relic grants; tracker relic item with the same asset. Use countsAsObtained (collected or deposited), not status=='done'.",
+    "items": ["rune-harp-2"]
+  },
+  "Relic: Sacred Cylinder": {
+    "evidence": "Relic asset mapping in APWorld/silksong/items.py:575-610 and src/SilksongRandomizer/ItemSet.cs relic grants; tracker relic item with the same asset. Use countsAsObtained (collected or deposited), not status=='done'.",
+    "items": ["sacred-cylinder"]
+  },
+  "Relic: Weaver Effigy (Atla, The Slab)": {
+    "evidence": "Relic asset mapping in APWorld/silksong/items.py:575-610 and src/SilksongRandomizer/ItemSet.cs relic grants; tracker relic item with the same asset. Use countsAsObtained (collected or deposited), not status=='done'.",
+    "items": ["weaver-effigy-3"]
+  },
+  "Relic: Weaver Effigy (Camora, Moss Grotto)": {
+    "evidence": "Relic asset mapping in APWorld/silksong/items.py:575-610 and src/SilksongRandomizer/ItemSet.cs relic grants; tracker relic item with the same asset. Use countsAsObtained (collected or deposited), not status=='done'.",
+    "items": ["weaver-effigy-1"]
+  },
+  "Relic: Weaver Effigy (Keelal, Shellwood)": {
+    "evidence": "Relic asset mapping in APWorld/silksong/items.py:575-610 and src/SilksongRandomizer/ItemSet.cs relic grants; tracker relic item with the same asset. Use countsAsObtained (collected or deposited), not status=='done'.",
+    "items": ["weaver-effigy-2"]
+  },
+  "Ruined Tool": {
+    "anyOf": [
+      {
+        "collectable": "Broken SilkShot"
+      },
+      {
+        "items": [
+          "red-silkshot-architect",
+          "red-silkshot-forge",
+          "red-silkshot-weaver"
+        ]
+      }
+    ],
+    "evidence": "Ruined Tool = collectable 'Broken SilkShot' (src/SilksongRandomizer/ItemGrants.cs:20,283-303), spent on one of the three Silkshot repairs, so any repaired Silkshot also means it was obtained."
+  },
+  "Rune Rage": {
+    "evidence": "Randomizer item 'Tool:/Silk Skill: Rune Rage' is native ToolItem 'Silk Bomb' (APWorld/silksong/items.py NATIVE_ITEM_NAME_TO_TABLE_NAME; src/SilksongRandomizer/MapLogicEvaluator.cs:1135-1195 counts unlocked native tools). Tracker tool item checks Tools['Silk Bomb'].IsUnlocked; an upgrade only sets IsHidden on the replaced tool (ToolItem.cs:624-655), so it stays unlocked.",
+    "items": ["rune-rage"]
+  },
+  "Sawtooth Circlet": {
+    "evidence": "Randomizer item 'Tool:/Silk Skill: Sawtooth Circlet' is native ToolItem 'Brolly Spike' (APWorld/silksong/items.py NATIVE_ITEM_NAME_TO_TABLE_NAME; src/SilksongRandomizer/MapLogicEvaluator.cs:1135-1195 counts unlocked native tools). Tracker tool item checks Tools['Brolly Spike'].IsUnlocked; an upgrade only sets IsHidden on the replaced tool (ToolItem.cs:624-655), so it stays unlocked.",
+    "items": ["blue-sawtooth-circlet"]
+  },
+  "Seeker Soul": {
+    "evidence": "Grant gives collectable 'Snare Soul Swamp Bug' (src/SilksongRandomizer/ItemSet.cs). Tracker materium entry is collected once ever obtained (saved IsCollected) or after quest 'Soul Snare'.",
+    "items": ["materium-snare-soul-swamp-bug"]
+  },
+  "Sharpdart": {
+    "evidence": "Randomizer item 'Tool:/Silk Skill: Sharpdart' is native ToolItem 'Silk Charge' (APWorld/silksong/items.py NATIVE_ITEM_NAME_TO_TABLE_NAME; src/SilksongRandomizer/MapLogicEvaluator.cs:1135-1195 counts unlocked native tools). Tracker tool item checks Tools['Silk Charge'].IsUnlocked; an upgrade only sets IsHidden on the replaced tool (ToolItem.cs:624-655), so it stays unlocked.",
+    "items": ["sharpdart"]
+  },
+  "Silk Soar": {
+    "evidence": "Randomizer native mapping uses PlayerData.hasSuperJump (src/SilksongRandomizer/MapLogicEvaluator.cs:1069-1133); tracker item checks the same flag.",
+    "items": ["ability-silk-soar"]
+  },
+  "Silk and Soul Mandatory Wish Completion": {
+    "evidence": "The nine SILK_AND_SOUL_MANDATORY_EVENTS (APWorld/silksong/wish_events.py; Trail's End is handled separately); count completed.",
+    "items": [
+      "flexile-spines",
+      "bone-bottom-repairs",
+      "a-lifesaving-bridge",
+      "crawbug-clearing",
+      "building-up-songclave",
+      "strengthening-songclave",
+      "restoration-of-bellhart",
+      "bellharts-glory",
+      "balm-for-the-wounded"
+    ]
+  },
+  "Silk and Soul Wish Half-Point": {
+    "evidence": "The six courier deliveries in _SILK_AND_SOUL_HALF_POINT_SOURCES (APWorld/silksong/wish_events.py); count completed.",
+    "items": [
+      "delivery-bonebottom",
+      "delivery-pilgrim-rest",
+      "delivery-songclade-supplies",
+      "delivery-fleatopia-supplies",
+      "queens-egg",
+      "liquid-lacquer"
+    ]
+  },
+  "Silk and Soul Wish Point": {
+    "evidence": "One point per completed wish from _SILK_AND_SOUL_FULL_POINT_SOURCES and SILK_AND_SOUL_FULL_POINT_EVENTS (APWorld/silksong/wish_events.py). Tracker wish quests stand in for them (Roach Guts = 'Roach Killing', Alchemist's Assistant = 'Extractor Blue', Broodfeast = 'Huntress Quest', Berry Picking = 'Mossberry Collection 1').",
+    "items": [
+      "final-audience",
+      "an-icon-of-hope",
+      "my-missing-courier",
+      "my-missing-brother",
+      "fine-pins",
+      "roach-guts",
+      "great-taste-of-pharloom",
+      "alchemists-assistant",
+      "quest:savage-beastfly",
+      "broodfeast",
+      "garb-of-the-pilgrims",
+      "the-wandering-merchant",
+      "the-lost-merchant",
+      "cloaks-of-the-choir",
+      "berry-picking-2",
+      "rite-of-the-pollip",
+      "volatile-flintbeetles",
+      "pinmasters-oil",
+      "silver-bells",
+      "the-terrible-tyrant",
+      "the-wailing-mother"
+    ]
+  },
+  "Silk and Soul: Lace Defeated": {
+    "evidence": "Event sourced from 'Boss Completion: defeatedLaceTower' (APWorld/silksong/wish_events.py SILK_AND_SOUL_FIXED_EVENTS); silksong-decomp/PlayerData.cs:2240.",
+    "playerDataBool": "defeatedLaceTower"
+  },
+  "Silkshot (Original)": {
+    "evidence": "Randomizer item 'Tool:/Silk Skill: Silkshot (Original)' is native ToolItem 'WebShot Weaver' (APWorld/silksong/items.py NATIVE_ITEM_NAME_TO_TABLE_NAME; src/SilksongRandomizer/MapLogicEvaluator.cs:1135-1195 counts unlocked native tools). Tracker tool item checks Tools['WebShot Weaver'].IsUnlocked; an upgrade only sets IsHidden on the replaced tool (ToolItem.cs:624-655), so it stays unlocked.",
+    "items": ["red-silkshot-weaver"]
+  },
+  "Silkspear": {
+    "evidence": "Randomizer item 'Tool:/Silk Skill: Silkspear' is native ToolItem 'Silk Spear' (APWorld/silksong/items.py NATIVE_ITEM_NAME_TO_TABLE_NAME; src/SilksongRandomizer/MapLogicEvaluator.cs:1135-1195 counts unlocked native tools). Tracker tool item checks Tools['Silk Spear'].IsUnlocked; an upgrade only sets IsHidden on the replaced tool (ToolItem.cs:624-655), so it stays unlocked.",
+    "items": ["silkspear"]
+  },
+  "Silkspeed Anklets": {
+    "evidence": "Randomizer item 'Tool:/Silk Skill: Silkspeed Anklets' is native ToolItem 'Sprintmaster' (APWorld/silksong/items.py NATIVE_ITEM_NAME_TO_TABLE_NAME; src/SilksongRandomizer/MapLogicEvaluator.cs:1135-1195 counts unlocked native tools). Tracker tool item checks Tools['Sprintmaster'].IsUnlocked; an upgrade only sets IsHidden on the replaced tool (ToolItem.cs:624-655), so it stays unlocked.",
+    "items": ["yellow-silkspeed-anklets"]
+  },
+  "Simple Key (Deep Docks)": {
+    "anyOf": [
+      {
+        "playerDataBool": "openedSongGateDocks"
+      },
+      {
+        "collectable": "Simple Key"
+      }
+    ],
+    "evidence": "Each randomizer Simple Key opens exactly one door: the Deep Docks door, whose opened state is openedSongGateDocks (silksong-decomp/PlayerData.cs:1239) (src/SilksongRandomizer/SimpleKeyDoorManager.cs:44-68,160-200). In vanilla any unspent 'Simple Key' collectable (asset verified in collectableitems.bundle) can open it, hence anyOf."
+  },
+  "Simple Key (Green Prince)": {
+    "anyOf": [
+      {
+        "playerDataBool": "UnlockedDustCage"
+      },
+      {
+        "collectable": "Simple Key"
+      }
+    ],
+    "evidence": "Each randomizer Simple Key opens exactly one door: the Green Prince door, whose opened state is UnlockedDustCage (silksong-decomp/PlayerData.cs:1600) (src/SilksongRandomizer/SimpleKeyDoorManager.cs:44-68,160-200). In vanilla any unspent 'Simple Key' collectable (asset verified in collectableitems.bundle) can open it, hence anyOf."
+  },
+  "Simple Key (Rosary Bank)": {
+    "anyOf": [
+      {
+        "sceneBool": {
+          "id": "bank_door",
+          "scene": "Hang_06"
+        }
+      },
+      {
+        "collectable": "Simple Key"
+      }
+    ],
+    "evidence": "Each randomizer Simple Key opens exactly one door: the Rosary Bank door, whose opened state is SceneData persistent bool Hang_06/bank_door (src/SilksongRandomizer/SimpleKeyDoorManager.cs:44-68,160-200). In vanilla any unspent 'Simple Key' collectable (asset verified in collectableitems.bundle) can open it, hence anyOf."
+  },
+  "Simple Key (Wormways)": {
+    "anyOf": [
+      {
+        "sceneBool": {
+          "id": "aspid_sealed_gate_stone",
+          "scene": "Crawl_02"
+        }
+      },
+      {
+        "collectable": "Simple Key"
+      }
+    ],
+    "evidence": "Each randomizer Simple Key opens exactly one door: the Wormways door, whose opened state is SceneData persistent bool Crawl_02/aspid_sealed_gate_stone (src/SilksongRandomizer/SimpleKeyDoorManager.cs:44-68,160-200). In vanilla any unspent 'Simple Key' collectable (asset verified in collectableitems.bundle) can open it, hence anyOf."
+  },
+  "Snare Setter": {
+    "evidence": "'Tool: Silk Snare' -> Snare Setter (APWorld/silksong/items.py:483). No tracker item; 'Silk Snare' verified as a ToolItem asset in toolitems.bundle. Check Tools['Silk Snare'].IsUnlocked.",
+    "tool": "Silk Snare"
+  },
+  "Spool Fragment": {
+    "evidence": "Spool Fragment count (native: (silkMax-9)*2+silkSpoolParts, src/SilksongRandomizer/MapLogicEvaluator.cs:1380-1382); tracker has all 18 sources.",
+    "items": [
+      "spool-fragment-1",
+      "spool-fragment-2",
+      "spool-fragment-3",
+      "spool-fragment-4",
+      "spool-fragment-5",
+      "spool-fragment-6",
+      "spool-fragment-7",
+      "spool-fragment-8",
+      "spool-fragment-9",
+      "spool-fragment-10",
+      "spool-fragment-11",
+      "spool-fragment-12",
+      "spool-fragment-13",
+      "spool-fragment-14",
+      "spool-fragment-15",
+      "spool-fragment-16",
+      "spool-fragment-17",
+      "spool-fragment-18"
+    ]
+  },
+  "Sting Shard": {
+    "evidence": "Randomizer item 'Tool:/Silk Skill: Sting Shard' is native ToolItem 'Sting Shard' (APWorld/silksong/items.py NATIVE_ITEM_NAME_TO_TABLE_NAME; src/SilksongRandomizer/MapLogicEvaluator.cs:1135-1195 counts unlocked native tools). Tracker tool item checks Tools['Sting Shard'].IsUnlocked; an upgrade only sets IsHidden on the replaced tool (ToolItem.cs:624-655), so it stays unlocked.",
+    "items": ["red-sting-shard"]
+  },
+  "Straight Pin": {
+    "evidence": "Randomizer item 'Tool:/Silk Skill: Straight Pin' is native ToolItem 'Straight Pin' (APWorld/silksong/items.py NATIVE_ITEM_NAME_TO_TABLE_NAME; src/SilksongRandomizer/MapLogicEvaluator.cs:1135-1195 counts unlocked native tools). Tracker tool item checks Tools['Straight Pin'].IsUnlocked; an upgrade only sets IsHidden on the replaced tool (ToolItem.cs:624-655), so it stays unlocked.",
+    "items": ["red-straight-pin"]
+  },
+  "Surgeon's Key": {
+    "evidence": "Grant sets collectedWardBossKey (src/SilksongRandomizer/ItemGrants.cs:264-271, MapLogicEvaluator.cs:976); tracker uses it.",
+    "items": ["key-surgeon"]
+  },
+  "Swift Step": {
+    "evidence": "Randomizer native mapping uses PlayerData.hasDash (src/SilksongRandomizer/MapLogicEvaluator.cs:1069-1133); tracker item checks the same flag.",
+    "items": ["ability-swift-step"]
+  },
+  "Tacks": {
+    "evidence": "Randomizer item 'Tool:/Silk Skill: Tacks' is native ToolItem 'Tack' (APWorld/silksong/items.py NATIVE_ITEM_NAME_TO_TABLE_NAME; src/SilksongRandomizer/MapLogicEvaluator.cs:1135-1195 counts unlocked native tools). Tracker tool item checks Tools['Tack'].IsUnlocked; an upgrade only sets IsHidden on the replaced tool (ToolItem.cs:624-655), so it stays unlocked.",
+    "items": ["red-tacks"]
+  },
+  "Thread Storm": {
+    "evidence": "Randomizer item 'Tool:/Silk Skill: Thread Storm' is native ToolItem 'Thread Sphere' (APWorld/silksong/items.py NATIVE_ITEM_NAME_TO_TABLE_NAME; src/SilksongRandomizer/MapLogicEvaluator.cs:1135-1195 counts unlocked native tools). Tracker tool item checks Tools['Thread Sphere'].IsUnlocked; an upgrade only sets IsHidden on the replaced tool (ToolItem.cs:624-655), so it stays unlocked.",
+    "items": ["thread-storm"]
+  },
+  "Threefold Pin": {
+    "evidence": "Randomizer item 'Tool:/Silk Skill: Threefold Pin' is native ToolItem 'Tri Pin' (APWorld/silksong/items.py NATIVE_ITEM_NAME_TO_TABLE_NAME; src/SilksongRandomizer/MapLogicEvaluator.cs:1135-1195 counts unlocked native tools). Tracker tool item checks Tools['Tri Pin'].IsUnlocked; an upgrade only sets IsHidden on the replaced tool (ToolItem.cs:624-655), so it stays unlocked.",
+    "items": ["red-threefold-pin"]
+  },
+  "Throwing Ring": {
+    "evidence": "Randomizer item 'Tool:/Silk Skill: Throwing Ring' is native ToolItem 'Shakra Ring' (APWorld/silksong/items.py NATIVE_ITEM_NAME_TO_TABLE_NAME; src/SilksongRandomizer/MapLogicEvaluator.cs:1135-1195 counts unlocked native tools). Tracker tool item checks Tools['Shakra Ring'].IsUnlocked; an upgrade only sets IsHidden on the replaced tool (ToolItem.cs:624-655), so it stays unlocked.",
+    "items": ["red-throwing-ring"]
+  },
+  "Twisted Bud": {
+    "anyOf": [
+      {
+        "collectable": "Wood Witch Item"
+      },
+      {
+        "items": ["rite-of-rebirth"]
+      }
+    ],
+    "evidence": "Grant gives collectable 'Wood Witch Item' (src/SilksongRandomizer/ItemSet.cs; asset verified). Assumed handed in for quest 'Wood Witch Curse' (tracker rite-of-rebirth); that link is not verified in code."
+  },
+  "Vaultkeeper's Melody": {
+    "evidence": "src/SilksongRandomizer/ItemSet.cs Melody grant sets pd.HasMelodyLibrarian; silksong-decomp/PlayerData.cs:915.",
+    "playerDataBool": "HasMelodyLibrarian"
+  },
+  "Ventrica: Choral Chambers": {
+    "evidence": "Native mapping in src/SilksongRandomizer/MapLogicEvaluator.cs AddNativeVentrica (Unlocked*Tube flags); tracker tube item uses the same flag.",
+    "items": ["tube-song"]
+  },
+  "Ventrica: Grand Bellway": {
+    "evidence": "Native mapping in src/SilksongRandomizer/MapLogicEvaluator.cs AddNativeVentrica (Unlocked*Tube flags); tracker tube item uses the same flag.",
+    "items": ["tube-citybellway"]
+  },
+  "Ventrica: High Halls": {
+    "evidence": "Native mapping in src/SilksongRandomizer/MapLogicEvaluator.cs AddNativeVentrica (Unlocked*Tube flags); tracker tube item uses the same flag.",
+    "items": ["tube-hang"]
+  },
+  "Ventrica: Memorium": {
+    "evidence": "Native mapping in src/SilksongRandomizer/MapLogicEvaluator.cs AddNativeVentrica (Unlocked*Tube flags); tracker tube item uses the same flag.",
+    "items": ["tube-arborium"]
+  },
+  "Ventrica: Songclave": {
+    "evidence": "Native mapping in src/SilksongRandomizer/MapLogicEvaluator.cs AddNativeVentrica (Unlocked*Tube flags); tracker tube item uses the same flag.",
+    "items": ["tube-enclave"]
+  },
+  "Ventrica: Underworks": {
+    "evidence": "Native mapping in src/SilksongRandomizer/MapLogicEvaluator.cs AddNativeVentrica (Unlocked*Tube flags); tracker tube item uses the same flag.",
+    "items": ["tube-under"]
+  },
+  "Volt Filament": {
+    "evidence": "Randomizer item 'Tool:/Silk Skill: Volt Filament' is native ToolItem 'Zap Imbuement' (APWorld/silksong/items.py NATIVE_ITEM_NAME_TO_TABLE_NAME; src/SilksongRandomizer/MapLogicEvaluator.cs:1135-1195 counts unlocked native tools). Tracker tool item checks Tools['Zap Imbuement'].IsUnlocked; an upgrade only sets IsHidden on the replaced tool (ToolItem.cs:624-655), so it stays unlocked.",
+    "items": ["blue-volt-filament"]
+  },
+  "Voltvessels": {
+    "evidence": "Randomizer item 'Tool:/Silk Skill: Voltvessels' is native ToolItem 'Lightning Rod' (APWorld/silksong/items.py NATIVE_ITEM_NAME_TO_TABLE_NAME; src/SilksongRandomizer/MapLogicEvaluator.cs:1135-1195 counts unlocked native tools). Tracker tool item checks Tools['Lightning Rod'].IsUnlocked; an upgrade only sets IsHidden on the replaced tool (ToolItem.cs:624-655), so it stays unlocked.",
+    "items": ["red-voltvessels"]
+  },
+  "Weavelight": {
+    "evidence": "Randomizer item 'Tool:/Silk Skill: Weavelight' is native ToolItem 'White Ring' (APWorld/silksong/items.py NATIVE_ITEM_NAME_TO_TABLE_NAME; src/SilksongRandomizer/MapLogicEvaluator.cs:1135-1195 counts unlocked native tools). Tracker tool item checks Tools['White Ring'].IsUnlocked; an upgrade only sets IsHidden on the replaced tool (ToolItem.cs:624-655), so it stays unlocked.",
+    "items": ["blue-weavelight"]
+  },
+  "White Key": {
+    "evidence": "Grant sets collectedWardKey (src/SilksongRandomizer/ItemGrants.cs:256-262, MapLogicEvaluator.cs:975); tracker anyOf collectedWardKey/MerchantEnclaveWardKey.",
+    "items": ["key-white"]
+  },
+  "Wispfire Lantern": {
+    "evidence": "Randomizer item 'Tool:/Silk Skill: Wispfire Lantern' is native ToolItem 'Wisp Lantern' (APWorld/silksong/items.py NATIVE_ITEM_NAME_TO_TABLE_NAME; src/SilksongRandomizer/MapLogicEvaluator.cs:1135-1195 counts unlocked native tools). Tracker tool item checks Tools['Wisp Lantern'].IsUnlocked; an upgrade only sets IsHidden on the replaced tool (ToolItem.cs:624-655), so it stays unlocked.",
+    "items": ["blue-wispfire-lantern"]
+  },
+  "Yellow Vesticrest": {
+    "evidence": "Eva reward; grant sets UnlockedExtraYellowSlot (src/SilksongRandomizer/ItemSet.cs, MapLogicEvaluator.cs:915); silksong-decomp/PlayerData.cs:3095.",
+    "playerDataBool": "UnlockedExtraYellowSlot"
+  }
+}

@@ -22,6 +22,8 @@ export interface SaveAnalysis {
   readonly stats: SaveStats | undefined;
   /** Keyed by `getItemKey`. */
   readonly items: ReadonlyRecord<string, ItemResult>;
+  /** The loaded save, which the reachability logic reads. */
+  readonly saveData: SilksongSave | undefined;
 }
 
 const STEEL_SOUL_MODES = [1, 2, 3, "On", "Dead"] as const;
@@ -51,6 +53,7 @@ export function analyzeSave(saveData: SilksongSave): SaveAnalysis {
       shellShards: playerData.ShellShards,
     },
     items,
+    saveData,
   };
 }
 
@@ -84,6 +87,7 @@ export function analyzeManualMarks(
     mode: saveAnalysis?.mode,
     stats: saveAnalysis?.stats,
     items,
+    saveData: saveAnalysis?.saveData,
   };
 }
 

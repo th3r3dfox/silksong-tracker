@@ -82,7 +82,7 @@ export function createItemCard(
   card: CategoryViewCard,
   options: CardOptions,
 ): HTMLDivElement {
-  const { item, result, excludedByGroup } = card;
+  const { item, result, excludedByGroup, outOfReach } = card;
   const div = createElement("div", "item-card");
 
   if (isToolUpgrade(item)) {
@@ -123,6 +123,17 @@ export function createItemCard(
         "missable-icon",
         "!",
         "Missable item - can be permanently lost",
+      ),
+    );
+  }
+
+  if (outOfReach && !excludedByGroup) {
+    div.classList.add("out-of-reach");
+    div.append(
+      createBadge(
+        "out-of-reach-icon",
+        createIcon("fa-lock"),
+        "Out of reach - cannot be reached yet with the abilities and items you have (no tricks or glitches)",
       ),
     );
   }

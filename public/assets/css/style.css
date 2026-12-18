@@ -1229,7 +1229,8 @@ main::-webkit-scrollbar-thumb:hover {
 
 .upgrade-icon,
 .missable-icon,
-.unobtainable-icon {
+.unobtainable-icon,
+.out-of-reach-icon {
   position: absolute;
   top: 5px;
   right: 5px;
@@ -1295,6 +1296,12 @@ main::-webkit-scrollbar-thumb:hover {
     0 0 2px #fff2,
     0 0 1px #000a;
   background: rgba(255, 107, 107, 0.08);
+}
+
+.out-of-reach-icon {
+  inset: auto auto 5px 5px;
+  font-size: 0.95em;
+  color: #ff6b6b;
 }
 
 .unobtainable {
@@ -2228,4 +2235,8 @@ h1.app-name {
   .credit-card-wide {
     grid-column: auto;
   }
+}
+
+.item-card.out-of-reach:not(.done) img {
+  opacity: 0.45;
 }

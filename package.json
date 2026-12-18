@@ -13,6 +13,7 @@
   "scripts": {
     "analyze": "tsx ./scripts/analyze.ts",
     "build": "vite build && tsx ./scripts/generate-guides.ts",
+    "compile-logic": "tsx ./scripts/compile-logic.ts",
     "diff": "tsx ./scripts/diff.ts",
     "format": "eslint --fix . && prettier --write .",
     "generate-schema": "tsx ./scripts/generate-schema.ts",

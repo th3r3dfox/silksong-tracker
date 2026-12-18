@@ -5,6 +5,7 @@ import { getResultWithoutSave } from "./analyze-save.ts";
 import { getItemArea } from "./areas.ts";
 import { sumByGroup } from "./groups.ts";
 import { getItemKey, isToolUpgrade } from "./items.ts";
+import { getOutOfReachItemKeysIn } from "./reachability.ts";
 
 interface CategoryViewOptions {
   readonly acts: readonly Act[];
@@ -18,6 +19,8 @@ interface CategoryCard {
   readonly result: ItemResult;
   /** An item whose group already has another item obtained. */
   readonly excludedByGroup: boolean;
+  /** An item that the randomizer logic says cannot be reached yet. */
+  readonly outOfReach: boolean;
 }
 
 interface CategoryView {
@@ -119,6 +122,8 @@ export function getCategoryView(
     () => 1,
   );
 
+  const outOfReach =
+    analysis === undefined ? undefined : getOutOfReachItemKeysIn(analysis);
   const cards: CategoryCard[] = [];
   for (const { excludedByGroup, item } of shown) {
     const result = getItemResultIn(analysis, item);
@@ -130,6 +135,7 @@ export function getCategoryView(
       item,
       result,
       excludedByGroup,
+      outOfReach: outOfReach?.has(getItemKey(item)) === true,
     });
   }
 
