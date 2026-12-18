@@ -85,7 +85,7 @@
             "x": 0.204,
             "y": 0.696
           },
-          "scene": "Bonetown_upper_room",
+          "scene": "Bonetown",
           "type": "relic"
         },
         {
@@ -947,6 +947,7 @@
         },
         {
           "act": 3,
+          "area": "Greymoor",
           "description": "Awarded after defeating Crawfather in the Court of Craws.",
           "flag": "Crowman Memento",
           "icon": "completion/Memento_Craw.png",
@@ -962,6 +963,7 @@
         },
         {
           "act": 3,
+          "area": "Blasted Steps",
           "description": "Awarded by Garmond - a symbol of perseverance through peril.",
           "flag": "Memento Garmond",
           "icon": "completion/Memento_Heros.png",
@@ -977,6 +979,7 @@
         },
         {
           "act": 3,
+          "area": "The Cradle",
           "description": "Found at the far east corner of the Nameless Town.",
           "flag": "Memento Surface",
           "icon": "completion/Memento_Surface.png",
@@ -1028,6 +1031,7 @@
         },
         {
           "act": 3,
+          "area": "Far Fields",
           "description": "Awarded after defeating Skarrsinger Karmelita in Far Fields. (This is missable since you can only get one heart-related memento per save file.)",
           "flag": "Hunter Heart",
           "group": "BossHeart",
@@ -1112,6 +1116,7 @@
         },
         {
           "act": 1,
+          "area": "Bone Bottom",
           "description": "Moss Grotto (Bone Bottom): Held by a flying enemy high above the settlement. Moves into a room east of here in ACT 3.",
           "flag": "bonetownAspidBerryCollected",
           "icon": "completion/Mossberry.png",
@@ -1143,6 +1148,7 @@
         },
         {
           "act": 1,
+          "area": "Bone Bottom",
           "description": "Moss Grotto (Bonegrave): Held by an enemy flying(Aknid) high above this area.",
           "flag": "bonegraveAspidBerryCollected",
           "icon": "completion/Mossberry.png",
@@ -1369,6 +1375,7 @@
       "items": [
         {
           "act": 1,
+          "area": "Bone Bottom",
           "description": "Gifted to Hornet by Flick the Fixer after completing every Wish from the Bone Bottom Wishwall.",
           "flag": "Fixer Idol",
           "icon": "completion/Hornet_Statuette.png",
@@ -11422,6 +11429,7 @@
         },
         {
           "act": 2,
+          "area": "Choral Chambers",
           "description": "Wall of vines. Hit it until it breaks to clear the passage. Room: Choral Chambers (Song_25).",
           "flag": "Moss Vine Cluster",
           "icon": "completion/Breakable_Wall.png",
