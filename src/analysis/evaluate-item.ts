@@ -1,10 +1,12 @@
 import type { Item } from "../types/Item.ts";
 import type { SaveContext } from "./save-context.ts";
 import {
+  getCollectableAmount,
   getPlayerValue,
   getSceneValue,
   hasVisited,
   isSceneBoolSet,
+  isToolUnlocked,
   toNumber,
 } from "./save-context.ts";
 
@@ -97,9 +99,7 @@ function isMateriumCollected(
   }
 
   if (item.tools !== undefined) {
-    return item.tools.some(
-      (tool) => save.tools.get(tool)?.["IsUnlocked"] === true,
-    );
+    return item.tools.some((tool) => isToolUnlocked(save, tool));
   }
 
   return item.collectedByDefault === true || playerDataTests !== undefined;
@@ -175,8 +175,7 @@ function evaluateStatus(
     }
 
     case "collectable": {
-      const data = save?.collectables.get(item.flag);
-      const amount = data === undefined ? undefined : toNumber(data["Amount"]);
+      const amount = getCollectableAmount(save, item.flag);
       return {
         ...doneIf(amount !== undefined && amount > 0),
         value: amount,
@@ -184,8 +183,7 @@ function evaluateStatus(
     }
 
     case "tool": {
-      const data = save?.tools.get(item.flag);
-      return doneIf(data?.["IsUnlocked"] === true);
+      return doneIf(isToolUnlocked(save, item.flag));
     }
 
     case "quest": {

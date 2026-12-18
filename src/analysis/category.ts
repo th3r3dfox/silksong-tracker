@@ -16,7 +16,7 @@ interface CategoryViewOptions {
   readonly showMissingOnly: boolean;
 }
 
-interface CategoryCard {
+export interface CategoryCard {
   readonly item: Item;
   readonly result: ItemResult;
   /** An item whose group already has another item obtained. */

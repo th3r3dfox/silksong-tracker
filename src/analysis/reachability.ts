@@ -9,7 +9,12 @@ import type { SaveAnalysis } from "./analyze-save.ts";
 import type { ItemResult } from "./evaluate-item.ts";
 import { ALL_ITEMS, getItemKey, getItemScene } from "./items.ts";
 import type { SaveContext } from "./save-context.ts";
-import { getPlayerValue, isSceneBoolSet, toNumber } from "./save-context.ts";
+import {
+  getCollectableAmount,
+  getPlayerValue,
+  isSceneBoolSet,
+  isToolUnlocked,
+} from "./save-context.ts";
 
 /**
  * Works out which items cannot be reached yet with what the save has, using the logic of the
@@ -194,13 +199,10 @@ function getBaseLeafCount(
       : 1;
   }
   if ("collectable" in leaf) {
-    return Math.max(
-      0,
-      toNumber(save.collectables.get(leaf.collectable)?.["Amount"]),
-    );
+    return Math.max(0, getCollectableAmount(save, leaf.collectable) ?? 0);
   }
   if ("tool" in leaf) {
-    return save.tools.get(leaf.tool)?.["IsUnlocked"] === true ? 1 : 0;
+    return isToolUnlocked(save, leaf.tool) ? 1 : 0;
   }
   if ("sceneBool" in leaf) {
     return isSceneBoolSet(save, leaf.sceneBool.scene, leaf.sceneBool.id)

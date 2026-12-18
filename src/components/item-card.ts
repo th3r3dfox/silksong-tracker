@@ -1,4 +1,4 @@
-import type { getCategoryView } from "../analysis/category.ts";
+import type { CategoryCard } from "../analysis/category.ts";
 import { COMPLETION_PERCENTS, formatPercent } from "../analysis/completion.ts";
 import { isToolUpgrade } from "../analysis/items.ts";
 import { getAssetSrc } from "../asset-paths.ts";
@@ -9,8 +9,6 @@ import type { Item } from "../types/Item.ts";
 import { showItemModal } from "./item-modal.ts";
 
 const LOCKED_ICON_SRC = getAssetSrc("icons/locked.png");
-
-type CategoryViewCard = ReturnType<typeof getCategoryView>["cards"][number];
 
 export interface CardOptions {
   readonly manual: boolean;
@@ -41,7 +39,7 @@ function getCompletionTooltip(category: Category, percent: number): string {
 }
 
 function getCardState(
-  { item, result }: CategoryViewCard,
+  { item, result }: CategoryCard,
   { tracking, spoilerOn }: CardOptions,
 ): CardState {
   if (result.status === "done") {
@@ -79,7 +77,7 @@ function createInfoButton(item: Item): HTMLButtonElement {
 }
 
 export function createItemCard(
-  card: CategoryViewCard,
+  card: CategoryCard,
   options: CardOptions,
 ): HTMLDivElement {
   const { item, result, excludedByGroup, outOfReach } = card;

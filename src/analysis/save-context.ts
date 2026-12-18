@@ -81,6 +81,22 @@ export function getPlayerValue(
   return playerData?.[flag];
 }
 
+export function isToolUnlocked(
+  save: SaveContext | undefined,
+  tool: string,
+): boolean {
+  return save?.tools.get(tool)?.["IsUnlocked"] === true;
+}
+
+/** Undefined if the collectable has never been picked up. */
+export function getCollectableAmount(
+  save: SaveContext | undefined,
+  collectable: string,
+): number | undefined {
+  const data = save?.collectables.get(collectable);
+  return data === undefined ? undefined : toNumber(data["Amount"]);
+}
+
 export function getSceneValue<T>(
   values: SceneValues<T> | undefined,
   scene: string,
