@@ -12,7 +12,7 @@
 import { readFile, writeFile } from "complete-node";
 import path from "node:path";
 import { z } from "zod";
-import { DATA_FILES } from "../src/analysis/items.ts";
+import { ALL_ITEMS, getItemScene } from "../src/analysis/items.ts";
 
 const REPO_ROOT = path.resolve(import.meta.dirname, "..");
 const LOGIC_DIR = path.join(REPO_ROOT, "src", "data", "logic");
@@ -359,17 +359,11 @@ function getReachableWithEverything(
 }
 
 function getTrackerScenes(): ReadonlySet<string> {
-  const scenes = new Set<string>();
-  for (const categories of Object.values(DATA_FILES)) {
-    for (const category of categories) {
-      for (const item of category.items) {
-        if ("scene" in item && item.scene !== undefined) {
-          scenes.add(item.scene);
-        }
-      }
-    }
-  }
-  return scenes;
+  return new Set(
+    ALL_ITEMS.map((item) => getItemScene(item)).filter(
+      (scene) => scene !== undefined,
+    ),
+  );
 }
 
 function getNodesByScene(
