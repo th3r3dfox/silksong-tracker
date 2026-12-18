@@ -1,0 +1,168 @@
+@font-face {
+  font-family: "TrajanPro";
+  src: url("/assets/fonts/TrajanPro-Regular.woff2") format("woff2");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "TrajanPro";
+  src: url("/assets/fonts/TrajanPro-Bold.woff2") format("woff2");
+  font-weight: bold;
+  font-style: normal;
+}
+
+.toast {
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #333;
+  color: white;
+  padding: 10px 18px;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  z-index: 9999;
+  box-shadow: 0 0 6px rgba(0, 0, 0, 0.3);
+}
+
+:root {
+  --cursor-image: url("/assets/misc/Cursor_32px.png") 8 8;
+  --bg-1: #0f0f10;
+  --bg-2: #171819;
+  --bg-3: #1f2022;
+
+  --ink-1: #f2f2f3;
+  --ink-2: #cfcfd3;
+  --ink-3: #9aa0a6;
+
+  --stroke: #2a2b2e;
+  --stroke-soft: #242527;
+  --accent: #c56a2d;
+  --accent-hover: #e69b50;
+  --accent-dark: #a95b22;
+
+  --gold: #d7b98a;
+  --gold-border: #8a6a3a;
+  --gold-bg: #181715;
+
+  --green: #2ecc71;
+  --yellow: #f1c40f;
+  --red: #ff4d4d;
+
+  --radius-lg: 12px;
+  --radius-sm: 10px;
+
+  --topbar-height: 44px;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: "TrajanPro", serif;
+  background: var(--bg-1);
+  color: var(--ink-2);
+  overflow: hidden;
+  cursor: var(--cursor-image), auto;
+}
+
+.cursor-refresh,
+.cursor-refresh * {
+  cursor: auto !important;
+}
+
+a,
+button {
+  cursor: var(--cursor-image), pointer;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+  transition:
+    color 0.2s ease,
+    text-shadow 0.2s ease;
+}
+
+a:hover {
+  color: var(--accent-hover);
+  text-shadow: 0 0 8px rgba(197, 106, 45, 0.4);
+}
+
+.btn-primary {
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-weight: 600;
+  transition:
+    background 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.btn-primary:hover {
+  background: var(--accent-dark);
+  box-shadow: 0 0 12px rgba(197, 106, 45, 0.4);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 14px;
+  margin-top: 12px;
+}
+
+.muted {
+  font-size: 0.9em;
+  opacity: 0.6;
+}
+
+.tab > h2 {
+  margin-top: 0;
+  padding-top: 0;
+  margin-bottom: 1.2rem;
+  font-size: 1.5rem;
+  color: var(--ink-1);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.tab {
+  position: relative;
+  z-index: 2;
+  display: block;
+}
+
+input[type="checkbox"] {
+  accent-color: var(--accent);
+  cursor: var(--cursor-image), pointer;
+  width: 16px;
+  height: 16px;
+  border-radius: 3px;
+  border: 1px solid var(--stroke);
+  background-color: var(--bg-2);
+  transition: all 0.2s ease;
+}
+
+input[type="checkbox"]:checked {
+  background-color: var(--accent);
+  border-color: var(--accent);
+}
+
+input[type="checkbox"]:hover {
+  border-color: var(--accent);
+  box-shadow: 0 0 4px var(--accent);
+}
+
+.hidden {
+  display: none !important;
+}
+
+.tab-intro {
+  max-width: 900px;
+  margin: -0.6rem 0 1.5rem;
+  color: var(--ink-3);
+}

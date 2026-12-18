@@ -149,14 +149,23 @@ async function checkMonacoVersion() {
 }
 
 async function checkForUnusedCSS(
-  cssFilePath: string,
+  cssGlob: string,
   contentGlobs: readonly string[],
 ) {
-  const cssPath = path.join(REPO_ROOT, cssFilePath);
+  // The files are joined, since a variable can be used in another file than the one that sets it.
+  const cssFilePaths = await globby(cssGlob, {
+    absolute: true,
+    cwd: REPO_ROOT,
+  });
+  const cssFiles = await Promise.all(
+    cssFilePaths.map(async (cssFilePath) => await readFile(cssFilePath)),
+  );
+  const css = cssFiles.join("\n");
+
   const purgeCSS = new PurgeCSS();
   const results = await purgeCSS.purge({
     content: contentGlobs.map((glob) => path.join(REPO_ROOT, glob)),
-    css: [cssPath],
+    css: [{ raw: css }],
     keyframes: true,
     rejected: true,
     variables: true,
@@ -167,7 +176,6 @@ async function checkForUnusedCSS(
     skippedContentGlobs: [path.join(REPO_ROOT, "src", "**", "*.test.ts")],
   });
 
-  const css = await readFile(cssPath);
   const unused = results.flatMap((result) => [
     ...(result.rejected ?? []),
     // PurgeCSS only reports selectors, so removed keyframes and variables are found by comparing
@@ -352,7 +360,7 @@ await lintCommands(import.meta.dirname, [
   "knip --treat-config-hints-as-errors",
 
   // Use stylelint to lint the CSS.
-  "stylelint ./src/style.css ./public/assets/css/*.css",
+  "stylelint ./src/styles/*.css ./public/assets/css/*.css",
 
   // Ensure that certain characters do not appear in any files.
   // eslint-disable-next-line unicorn/prefer-top-level-await
@@ -366,7 +374,7 @@ await lintCommands(import.meta.dirname, [
   [
     "check for unused CSS",
     // eslint-disable-next-line unicorn/prefer-top-level-await
-    checkForUnusedCSS("src/style.css", ["index.html", "src/**/*.ts"]),
+    checkForUnusedCSS("src/styles/*.css", ["index.html", "src/**/*.ts"]),
   ],
   [
     "check for unused guide CSS",

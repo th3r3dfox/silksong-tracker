@@ -16,5 +16,5 @@ export function initShowSpoilers(): void {
 }
 
 function updateBodyClass() {
-  document.body.classList.toggle("spoiler-on", !showSpoilers.checked);
+  document.body.classList.toggle("spoilers-hidden", !showSpoilers.checked);
 }

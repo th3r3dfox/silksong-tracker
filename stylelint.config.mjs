@@ -118,4 +118,13 @@ export default {
     // Whitespace inside
     "comment-whitespace-inside": "always",
   },
+
+  overrides: [
+    {
+      files: ["src/styles/*.css"],
+
+      // The theme variables are set in one file and used in the others.
+      referenceFiles: ["src/styles/base.css"],
+    },
+  ],
 };

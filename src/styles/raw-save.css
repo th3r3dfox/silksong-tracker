@@ -1,0 +1,80 @@
+.rawsave-container {
+  padding: 20px 25px;
+  color: var(--ink-2);
+  font-family: "Inter", monospace;
+  background: var(--bg-2);
+  border: 1px solid var(--stroke);
+  border-radius: var(--radius-lg);
+  display: flex;
+  flex-direction: column;
+  height: calc(100vh - 150px);
+  overflow: hidden;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.4);
+}
+
+.rawsave-container h2 {
+  font-family: "TrajanPro", serif;
+  color: var(--accent);
+  font-size: 1.1rem;
+  margin-bottom: 15px;
+}
+
+#raw-save-data-output {
+  white-space: pre-wrap;
+  overflow-wrap: break-word;
+  flex: 1;
+  overflow-y: auto;
+  background: var(--bg-1);
+  color: var(--ink-1);
+  font-family: monospace;
+  line-height: 1.4;
+  font-size: 0.9rem;
+  border-radius: 0 0 var(--radius-lg) var(--radius-lg);
+  position: relative;
+}
+
+.rawsave-header {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  background: rgba(31, 32, 34, 0.85);
+  backdrop-filter: blur(6px);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 16px;
+  border-bottom: 1px solid var(--stroke);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+  margin-bottom: 10px;
+}
+
+.rawsave-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.rawsave-btn {
+  background: var(--accent);
+  color: var(--bg-1);
+  border: none;
+  border-radius: var(--radius-sm);
+  padding: 6px 10px;
+  font-family: "Inter", sans-serif;
+  font-size: 0.85rem;
+  cursor: var(--cursor-image), pointer;
+  transition: background 0.2s ease;
+}
+
+.rawsave-btn:hover {
+  background: #e38b48;
+}
+
+.rawsave-header h2 {
+  font-family: "TrajanPro", serif;
+  color: var(--accent);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin: 0;
+  font-size: 1rem;
+}
