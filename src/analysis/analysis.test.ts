@@ -7,8 +7,9 @@ import {
   getObtainedItemKeys,
   setManualMark,
 } from "./analyze-save.ts";
-import { createSaveContext, evaluateItem } from "./evaluate-item.ts";
+import { evaluateItem } from "./evaluate-item.ts";
 import { ALL_ITEMS, getItemKey } from "./items.ts";
+import { createSaveContext } from "./save-context.ts";
 import { createSyntheticSave } from "./test-fixtures.ts";
 
 const FIXTURES = {

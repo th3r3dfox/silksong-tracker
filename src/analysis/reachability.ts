@@ -3,12 +3,13 @@ import { z } from "zod";
 import logicJSON from "../data/logic/compiled.json" with { type: "json" };
 import leavesJSON from "../data/logic/leaves.json" with { type: "json" };
 import locationsJSON from "../data/logic/locations.json" with { type: "json" };
-import type { SilksongSave } from "../save-parser.ts";
 import type { Item } from "../types/Item.ts";
 import type { Mode } from "../types/Mode.ts";
 import type { SaveAnalysis } from "./analyze-save.ts";
 import type { ItemResult } from "./evaluate-item.ts";
 import { ALL_ITEMS, getItemKey } from "./items.ts";
+import type { SaveContext } from "./save-context.ts";
+import { getPlayerValue, isSceneBoolSet, toNumber } from "./save-context.ts";
 
 /**
  * Works out which items cannot be reached yet with what the save has, using the logic of the
@@ -125,7 +126,7 @@ const ITEMS_BY_ID: ReadonlyMap<string, Item | undefined> = (() => {
 /** Everything the logic needs to know about a save. */
 export interface ReachabilityInput {
   readonly items: ReadonlyRecord<string, ItemResult>;
-  readonly saveData: SilksongSave | undefined;
+  readonly save: SaveContext | undefined;
   readonly mode: Mode | undefined;
 }
 
@@ -142,44 +143,14 @@ function isDone(
   return items[getItemKey(item)]?.countsAsObtained === true;
 }
 
-const savedDataEntrySchema = z.object({
-  Data: z.record(z.string(), z.unknown()),
-  Name: z.string(),
-});
-const savedDataListSchema = z.object({
-  savedData: z.array(savedDataEntrySchema),
-});
-const slotSchema = z.object({ IsUnlocked: z.boolean() }).loose();
-const slotsSchema = z.array(slotSchema);
-const sceneBoolSchema = z
-  .object({
-    ID: z.string(),
-    SceneName: z.string(),
-    Value: z.unknown(),
-  })
-  .loose();
-const sceneBoolListSchema = z.object({
-  serializedList: z.array(sceneBoolSchema),
-});
+const slotsSchema = z.array(z.looseObject({ IsUnlocked: z.boolean() }));
 
-type PlayerData = SilksongSave["playerData"];
-
-function getSavedData(
-  playerData: PlayerData | undefined,
-  listName: string,
-  name: string,
-): ReadonlyRecord<string, unknown> | undefined {
-  const parsed = savedDataListSchema.safeParse(playerData?.[listName]);
-  return parsed.success
-    ? parsed.data.savedData.find((entry) => entry.Name === name)?.Data
-    : undefined;
-}
-
-function getUnlockedSlots(
-  playerData: PlayerData | undefined,
+/** The slots of a crest, or none if the crest is not unlocked. */
+function getCrestSlots(
+  save: SaveContext,
   crest: string,
 ): ReadonlyArray<{ IsUnlocked: boolean }> {
-  const data = getSavedData(playerData, "ToolEquips", crest);
+  const data = save.crests.get(crest);
   if (data?.["IsUnlocked"] !== true) {
     return [];
   }
@@ -202,53 +173,42 @@ function getBaseLeafCount(
   }
   // Without a save (manual mode only), what only a save can tell is assumed to be had, so that
   // nothing is shown as out of reach because of it.
-  const playerData = input.saveData?.playerData;
-  if (playerData === undefined) {
+  const { save } = input;
+  if (save === undefined) {
     return Infinity;
   }
   if ("playerDataBool" in leaf) {
-    return playerData[leaf.playerDataBool] === true ? 1 : 0;
+    return getPlayerValue(save, leaf.playerDataBool) === true ? 1 : 0;
   }
   if ("playerDataInt" in leaf) {
-    const value = playerData[leaf.playerDataInt];
+    const value = getPlayerValue(save, leaf.playerDataInt);
     return typeof value === "number"
       ? Math.max(0, value + (leaf.offset ?? 0))
       : 0;
   }
   if ("playerDataNotIn" in leaf) {
-    const value = playerData[leaf.playerDataNotIn.field];
+    const value = getPlayerValue(save, leaf.playerDataNotIn.field);
     return value === undefined
       || leaf.playerDataNotIn.values.some((excluded) => excluded === value)
       ? 0
       : 1;
   }
   if ("collectable" in leaf) {
-    const amount = getSavedData(playerData, "Collectables", leaf.collectable)?.[
-      "Amount"
-    ];
-    return typeof amount === "number" ? Math.max(0, amount) : 0;
+    return Math.max(
+      0,
+      toNumber(save.collectables.get(leaf.collectable)?.["Amount"]),
+    );
   }
   if ("tool" in leaf) {
-    return getSavedData(playerData, "Tools", leaf.tool)?.["IsUnlocked"] === true
-      ? 1
-      : 0;
+    return save.tools.get(leaf.tool)?.["IsUnlocked"] === true ? 1 : 0;
   }
   if ("sceneBool" in leaf) {
-    const list = sceneBoolListSchema.safeParse(
-      input.saveData?.sceneData.persistentBools,
-    );
-    return list.success
-      && list.data.serializedList.some(
-        (entry) =>
-          entry.SceneName === leaf.sceneBool.scene
-          && entry.ID === leaf.sceneBool.id
-          && entry.Value === true,
-      )
+    return isSceneBoolSet(save, leaf.sceneBool.scene, leaf.sceneBool.id)
       ? 1
       : 0;
   }
   if ("crestSlot" in leaf) {
-    const slot = getUnlockedSlots(playerData, leaf.crestSlot.crest)[
+    const slot = getCrestSlots(save, leaf.crestSlot.crest)[
       leaf.crestSlot.slotIndex
     ];
     return slot?.IsUnlocked === true ? 1 : 0;
@@ -257,9 +217,7 @@ function getBaseLeafCount(
     ? leaf.crestSlotCount.reduce(
         (sum, crest) =>
           sum
-          + getUnlockedSlots(playerData, crest).filter(
-            (slot) => slot.IsUnlocked,
-          ).length,
+          + getCrestSlots(save, crest).filter((slot) => slot.IsUnlocked).length,
         0,
       )
     : 0;
