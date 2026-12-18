@@ -14,7 +14,7 @@ export function onRenderRequested(listener: () => void): void {
 }
 
 /**
- * Tells listeners outside the active tab (such as the map pins) that the progress to show has
+ * Tells listeners outside the active tab (such as the Reset button) that the progress to show has
  * changed: a save was loaded or cleared, or a manual mark changed.
  */
 export function notifyProgressChanged(): void {

@@ -1,3 +1,4 @@
+import type { SaveAnalysis } from "../analysis/analyze-save.ts";
 import { isObtainedIn, matchesMode } from "../analysis/category.ts";
 import { ALL_ITEMS } from "../analysis/items.ts";
 import {
@@ -13,7 +14,6 @@ import {
   getHTMLElementOfType,
   worldMap,
 } from "../elements.ts";
-import { onProgressChanged } from "../events.ts";
 import { getActiveAnalysis } from "../manual-marks.ts";
 import { formatSlug, fuzzyMatch } from "../strings.ts";
 import type { Item } from "../types/Item.ts";
@@ -34,11 +34,30 @@ let categoryFilters: readonly HTMLInputElement[] = [];
 
 const pinItems = new WeakMap<Element, Item>();
 
+/** The progress and the map image that the current pins were rendered for. */
+let renderedFor:
+  | { readonly analysis: SaveAnalysis | undefined; readonly mapSrc: string }
+  | undefined;
+
+function getCurrentMapSrc(): string {
+  return resolveMapImageSrc(worldMap.getAttribute("src") ?? "");
+}
+
+/** Renders the pins again if the progress or the map image changed since the last time. */
+export function updateWorldMapPins(): void {
+  if (
+    renderedFor === undefined
+    || renderedFor.analysis !== getActiveAnalysis()
+    || renderedFor.mapSrc !== getCurrentMapSrc()
+  ) {
+    renderWorldMapPins();
+  }
+}
+
 function renderWorldMapPins() {
   mapPinsOverlay.replaceChildren();
 
-  const currentSrc = worldMap.getAttribute("src") ?? "";
-  const currentResolved = resolveMapImageSrc(currentSrc);
+  const currentResolved = getCurrentMapSrc();
   const searchTerm = mapSearch.value.trim().toLowerCase();
 
   const activeFilters = new Set(
@@ -48,6 +67,10 @@ function renderWorldMapPins() {
   );
 
   const analysis = getActiveAnalysis();
+  renderedFor = {
+    analysis,
+    mapSrc: currentResolved,
+  };
   let matchCount = 0;
 
   for (const item of ALL_ITEMS) {
@@ -125,7 +148,6 @@ function onPinClick(event: MouseEvent) {
 
 export function initWorldMapPins(): void {
   mapPinsOverlay.addEventListener("click", onPinClick);
-  onProgressChanged(renderWorldMapPins);
   categoryFilters = generateFilterCheckboxes();
 
   mapSearch.addEventListener("input", renderWorldMapPins);
@@ -156,11 +178,9 @@ export function initWorldMapPins(): void {
   mapActSelector.addEventListener("change", setMapFromSelect);
 
   // The pins depend on which map image is shown.
-  worldMap.addEventListener("load", renderWorldMapPins);
+  worldMap.addEventListener("load", updateWorldMapPins);
 
-  if (worldMap.complete) {
-    renderWorldMapPins();
-  } else {
+  if (!worldMap.complete) {
     setMapFromSelect();
   }
 }
