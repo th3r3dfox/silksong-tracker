@@ -342,7 +342,7 @@
         {
           "act": 1,
           "description": "Bone_01c .",
-          "icon": "scenes/marrow/Bone_01c.png",
+          "icon": "icons/placeholder.png",
           "id": "scene-bone-01c",
           "label": "The Marrow #2",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -372,7 +372,7 @@
         {
           "act": 1,
           "description": "Bone_16 .",
-          "icon": "scenes/marrow/Bone_16.png",
+          "icon": "icons/placeholder.png",
           "id": "scene-bone-16",
           "label": "The Marrow #4",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -666,7 +666,7 @@
         {
           "act": 1,
           "description": "Dock_08 .",
-          "icon": "scenes/deepdocks/Dock_08.png",
+          "icon": "icons/placeholder.png",
           "id": "scene-dock-08",
           "label": "Deep Docks #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -1059,7 +1059,7 @@
         {
           "act": 1,
           "description": "Dock_02b .",
-          "icon": "scenes/deepdocks/Dock_02b.png",
+          "icon": "icons/placeholder.png",
           "id": "scene-dock-dock02b",
           "label": "Deep Docks #27",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -1105,7 +1105,7 @@
         {
           "act": 1,
           "description": "Dock_03c .",
-          "icon": "scenes/deepdocks/Dock_03c.png",
+          "icon": "icons/placeholder.png",
           "id": "scene-dock-dock03c",
           "label": "Deep Docks #30",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -1217,7 +1217,7 @@
         {
           "act": 1,
           "description": "Bone_East_07 .",
-          "icon": "scenes/farfields/Bone_East_07.png",
+          "icon": "icons/placeholder.png",
           "id": "scene-farfields-07",
           "label": "Far Fields #7",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -1459,7 +1459,7 @@
         {
           "act": 1,
           "description": "Bone_East_10_Room .",
-          "icon": "scenes/farfields/Bone_East_10_Room.png",
+          "icon": "icons/placeholder.png",
           "id": "scene-farfields-10room",
           "label": "Far Fields #23",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -1474,7 +1474,7 @@
         {
           "act": 1,
           "description": "Bone_East_18c .",
-          "icon": "scenes/farfields/Bone_East_18c.png",
+          "icon": "icons/placeholder.png",
           "id": "scene-farfields-18c",
           "label": "Far Fields #24",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -1624,7 +1624,7 @@
         {
           "act": 1,
           "description": "Bone_East_11 .",
-          "icon": "scenes/farfields/Bone_East_11.png",
+          "icon": "icons/placeholder.png",
           "id": "scene-farfields-11",
           "label": "Far Fields #34",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -1751,7 +1751,7 @@
         {
           "act": 1,
           "description": "Ant_20 .",
-          "icon": "scenes/huntersmarch/Ant_20.png",
+          "icon": "icons/placeholder.png",
           "id": "scene-huntersmarch-20",
           "label": "Hunter's March #8",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -1766,7 +1766,7 @@
         {
           "act": 1,
           "description": "Ant_19 .",
-          "icon": "scenes/huntersmarch/Ant_19.png",
+          "icon": "icons/placeholder.png",
           "id": "scene-huntersmarch-19",
           "label": "Hunter's March #9",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -2048,7 +2048,7 @@
         {
           "act": 1,
           "description": "Crawl_06 .",
-          "icon": "scenes/wormways/Crawl_06.png",
+          "icon": "icons/placeholder.png",
           "id": "scene-wormways-06",
           "label": "Wormways #3",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -2414,7 +2414,7 @@
         {
           "act": 1,
           "description": "Room_Witch .",
-          "icon": "scenes/shellwood/Room_Witch.png",
+          "icon": "icons/placeholder.png",
           "id": "scene-shellwood-Room-Witch",
           "label": "Shellwood #16",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -2505,7 +2505,7 @@
         {
           "act": 1,
           "description": "Shellwood_10 .",
-          "icon": "scenes/shellwood/Shellwood_10.png",
+          "icon": "icons/placeholder.png",
           "id": "scene-shellwood-10",
           "label": "Shellwood #22",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -2580,7 +2580,7 @@
         {
           "act": 1,
           "description": "Shellwood_11b_Memory .",
-          "icon": "scenes/shellwood/Shellwood_11b_Memory.png",
+          "icon": "icons/placeholder.png",
           "id": "scene-shellwood-memory-11b",
           "label": "Shellwood #27",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -3136,7 +3136,7 @@
         {
           "act": 1,
           "description": "Greymoor_21 .",
-          "icon": "scenes/Greymoor/Greymoor_21.png",
+          "icon": "icons/placeholder.png",
           "id": "scene-greymoor-21",
           "label": "Greymoor #21",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -3403,7 +3403,7 @@
         {
           "act": 1,
           "description": "Coral_11b .",
-          "icon": "scenes/blastedstep/Coral_11b.png",
+          "icon": "icons/placeholder.png",
           "id": "scene-blastedstep-11b",
           "label": "Blasted Steps #8",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -3479,7 +3479,7 @@
         {
           "act": 1,
           "description": "Bellway_08 .",
-          "icon": "scenes/blastedstep/Bellway_08.png",
+          "icon": "icons/placeholder.png",
           "id": "scene-blastedstep-bellway-08",
           "label": "Blasted Steps #13",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -3718,7 +3718,7 @@
         {
           "act": 1,
           "description": "Dust_Barb .",
-          "icon": "scenes/sinnersroad/Dust_Barb.png",
+          "icon": "icons/placeholder.png",
           "id": "scene-sinnersroad-barb",
           "label": "Sinner's Road #4",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -3890,7 +3890,7 @@
         {
           "act": 1,
           "description": "Clover_01b .",
-          "icon": "scenes/Verdania/Clover_01b.png",
+          "icon": "icons/placeholder.png",
           "id": "scene-verdania-01b",
           "label": "Verdania #2",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -4136,7 +4136,7 @@
         {
           "act": 1,
           "description": "Coral_35b .",
-          "icon": "scenes/karaksand/Coral_35b.png",
+          "icon": "icons/placeholder.png",
           "id": "scene-sandkarak-coral-35b",
           "label": "Sand Of Karak #4",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -4652,7 +4652,7 @@
         {
           "act": 1,
           "description": "Song_08 .",
-          "icon": "scenes/choralchambers/Song_08.png",
+          "icon": "icons/placeholder.png",
           "id": "scene-choralchamb-song08",
           "label": "Choral Chambers #16",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -4780,7 +4780,7 @@
         {
           "act": 1,
           "description": "Song_27 .",
-          "icon": "scenes/choralchambers/Song_27.png",
+          "icon": "icons/placeholder.png",
           "id": "scene-choralchamb-song27",
           "label": "Choral Chambers #24",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -4885,7 +4885,7 @@
         {
           "act": 1,
           "description": "Bellshrine_Enclave .",
-          "icon": "scenes/choralchambers/Bellshrine_Enclave.png",
+          "icon": "icons/placeholder.png",
           "id": "scene-choralchamb-bellshrineenclave",
           "label": "Choral Chambers #31",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -4916,7 +4916,7 @@
         {
           "act": 1,
           "description": "Song_Enclave_Tube .",
-          "icon": "scenes/choralchambers/Song_Enclave_Tube.png",
+          "icon": "icons/placeholder.png",
           "id": "scene-choralchamb-Song_Enclave_Tube",
           "label": "Choral Chambers #33",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -5397,7 +5397,7 @@
         {
           "act": 1,
           "description": "Bellway_Peak .",
-          "icon": "scenes/mountfay/Bellway_Peak.png",
+          "icon": "icons/placeholder.png",
           "id": "scene-mountfay-Bellway_Peak",
           "label": "Moutn Fay #6",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -5580,7 +5580,7 @@
         {
           "act": 1,
           "description": "Peak_12 .",
-          "icon": "scenes/mountfay/Peak_12.png",
+          "icon": "icons/placeholder.png",
           "id": "scene-mountfay-12",
           "label": "Moutn Fay #18",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -5757,7 +5757,7 @@
         {
           "act": 1,
           "description": "Under_03b .",
-          "icon": "scenes/underworks/Under_03b.png",
+          "icon": "icons/placeholder.png",
           "id": "scene-underworks-03b",
           "label": "Underworks #9",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -5848,7 +5848,7 @@
         {
           "act": 1,
           "description": "Under_23 .",
-          "icon": "scenes/underworks/Under_23.png",
+          "icon": "icons/placeholder.png",
           "id": "scene-underworks-23",
           "label": "Underworks #15",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -6389,7 +6389,7 @@
         {
           "act": 1,
           "description": "Shadow_23 .",
-          "icon": "scenes/bilewater/Shadow_23.png",
+          "icon": "icons/placeholder.png",
           "id": "scene-bilewater-Shadow_23",
           "label": "Bilewater #9",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -6404,7 +6404,7 @@
         {
           "act": 1,
           "description": "Shadow_03 .",
-          "icon": "scenes/bilewater/Shadow_03.png",
+          "icon": "icons/placeholder.png",
           "id": "scene-bilewater-Shadow_03",
           "label": "Bilewater #10",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -6539,7 +6539,7 @@
         {
           "act": 1,
           "description": "Shadow_14 .",
-          "icon": "scenes/bilewater/Shadow_14.png",
+          "icon": "icons/placeholder.png",
           "id": "scene-bilewater-Shadow_14",
           "label": "Bilewater #19",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -6604,7 +6604,7 @@
         {
           "act": 1,
           "description": "Shadow_15 .",
-          "icon": "scenes/bilewater/Shadow_15.png",
+          "icon": "icons/placeholder.png",
           "id": "scene-bilewater-Shadow_15",
           "label": "Bilewater #23",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -6898,7 +6898,7 @@
         {
           "act": 1,
           "description": "Hang_17b .",
-          "icon": "scenes/highhalls/Hang_17b.png",
+          "icon": "icons/placeholder.png",
           "id": "scene-highhalls-17b",
           "label": "High Halls #11",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",

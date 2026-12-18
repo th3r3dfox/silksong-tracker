@@ -14,7 +14,7 @@ import { globby } from "globby";
 import path from "node:path";
 import { PurgeCSS } from "purgecss";
 import { z } from "zod";
-import { getItemKey } from "../src/analysis/items.ts";
+import { ALL_ITEMS, getItemKey } from "../src/analysis/items.ts";
 import { dataFileSchema } from "../src/types/Category.ts";
 import type { Item } from "../src/types/Item.ts";
 import { getGeneratedSchema, SCHEMA_PATH } from "./data-schema.ts";
@@ -196,6 +196,28 @@ async function checkForUnusedCSS(
   }
 }
 
+/** The browser shows a placeholder for a missing icon, so it would not be noticed otherwise. */
+async function checkItemImages() {
+  const publicPath = path.join(REPO_ROOT, "public");
+  const filePaths = await globby("assets/**", { cwd: publicPath });
+  const publicFiles = new ReadonlySet(filePaths);
+
+  const missing = new Set<string>();
+  for (const { icon, mapViewer } of ALL_ITEMS) {
+    for (const src of [`assets/${icon}`, mapViewer?.src]) {
+      if (src !== undefined && !publicFiles.has(src)) {
+        missing.add(src);
+      }
+    }
+  }
+
+  if (missing.size > 0) {
+    throw new Error(
+      `Images of items that do not exist in "public": ${[...missing].join(", ")}`,
+    );
+  }
+}
+
 async function checkJSONFiles() {
   const jsonFilePaths = await getDataJSONFilePaths();
 
@@ -369,6 +391,10 @@ await lintCommands(import.meta.dirname, [
   // Ensure that the JSON files match the data schema and adhere to certain quality standards.
   // eslint-disable-next-line unicorn/prefer-top-level-await
   ["check JSON files", checkJSONFiles()],
+
+  // Ensure that the icon and the map of every item exist.
+  // eslint-disable-next-line unicorn/prefer-top-level-await
+  ["check item images", checkItemImages()],
 
   // Ensure that the CSS does not contain selectors that nothing uses.
   [
