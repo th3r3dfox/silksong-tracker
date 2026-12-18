@@ -39,44 +39,47 @@ if (filePath === undefined || positionals.length > 1) {
 const { save } = loadSave(filePath);
 const analysis = analyzeSave(save);
 
-if (values.json) {
-  console.log(JSON.stringify(analysis, undefined, 2));
-  process.exit(0);
-}
-
-const { mode, stats } = analysis;
-if (stats !== undefined) {
-  const hours = Math.floor(stats.playTimeSeconds / 3600);
-  const minutes = Math.floor((stats.playTimeSeconds % 3600) / 60);
-  console.log(
-    `Mode: ${mode}, completion: ${stats.completionPercent}%, play time: ${hours}h ${minutes}m, rosaries: ${stats.rosaries}, shell shards: ${stats.shellShards}`,
-  );
-}
-
-for (const { categories, title } of CATEGORY_GROUPS) {
-  console.log(`\n== ${title} ==`);
-
-  for (const category of categories) {
-    const { cards, obtained, total } = getCategoryView(
-      analysis,
-      category.items,
-      {
-        acts: ACTS,
-        showMissingOnly: false,
-      },
+function printAnalysis() {
+  const { mode, stats } = analysis;
+  if (stats !== undefined) {
+    const hours = Math.floor(stats.playTimeSeconds / 3600);
+    const minutes = Math.floor((stats.playTimeSeconds % 3600) / 60);
+    console.log(
+      `Mode: ${mode}, completion: ${stats.completionPercent}%, play time: ${hours}h ${minutes}m, rosaries: ${stats.rosaries}, shell shards: ${stats.shellShards}`,
     );
+  }
 
-    console.log(`\n${category.label} (${obtained}/${total})`);
+  for (const { categories, title } of CATEGORY_GROUPS) {
+    console.log(`\n== ${title} ==`);
 
-    for (const { item, result } of cards) {
-      if (values.missing && result.status === "done") {
-        continue;
-      }
-
-      const value = result.value === undefined ? "" : ` = ${result.value}`;
-      console.log(
-        `  ${STATUS_LABELS[result.status]} ${item.label} (${item.type}:${item.id})${value}`,
+    for (const category of categories) {
+      const { cards, obtained, total } = getCategoryView(
+        analysis,
+        category.items,
+        {
+          acts: ACTS,
+          showMissingOnly: false,
+        },
       );
+
+      console.log(`\n${category.label} (${obtained}/${total})`);
+
+      for (const { item, result } of cards) {
+        if (values.missing && result.status === "done") {
+          continue;
+        }
+
+        const value = result.value === undefined ? "" : ` = ${result.value}`;
+        console.log(
+          `  ${STATUS_LABELS[result.status]} ${item.label} (${item.type}:${item.id})${value}`,
+        );
+      }
     }
   }
+}
+
+if (values.json) {
+  console.log(JSON.stringify(analysis, undefined, 2));
+} else {
+  printAnalysis();
 }

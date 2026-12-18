@@ -46,20 +46,6 @@ const flagChanges = values.flags
   ? diffRawFlags(beforeFile.rawSave, afterFile.rawSave)
   : [];
 
-if (values.json) {
-  console.log(
-    JSON.stringify(
-      {
-        flags: flagChanges,
-        items: itemChanges,
-      },
-      undefined,
-      2,
-    ),
-  );
-  process.exit(0);
-}
-
 const itemsByKey = new Map(
   collectAllItems().map((item) => [getManualKey(item), item]),
 );
@@ -86,17 +72,36 @@ function formatValue(value: unknown): string {
   return value === undefined ? "absent" : JSON.stringify(value);
 }
 
-console.log(`Items changed: ${itemChanges.length}`);
-for (const { key, before, after } of itemChanges) {
-  const item = itemsByKey.get(key);
-  const name =
-    item === undefined ? key : `${item.label} (${item.type}:${item.id})`;
-  console.log(`  ${name}: ${formatResult(before)} -> ${formatResult(after)}`);
-}
+function printChanges() {
+  console.log(`Items changed: ${itemChanges.length}`);
+  for (const { key, before, after } of itemChanges) {
+    const item = itemsByKey.get(key);
+    const name =
+      item === undefined ? key : `${item.label} (${item.type}:${item.id})`;
+    console.log(`  ${name}: ${formatResult(before)} -> ${formatResult(after)}`);
+  }
 
-if (values.flags) {
+  if (!values.flags) {
+    return;
+  }
+
   console.log(`\nRaw values changed: ${flagChanges.length}`);
   for (const { path, before, after } of flagChanges) {
     console.log(`  ${path}: ${formatValue(before)} -> ${formatValue(after)}`);
   }
+}
+
+if (values.json) {
+  console.log(
+    JSON.stringify(
+      {
+        flags: flagChanges,
+        items: itemChanges,
+      },
+      undefined,
+      2,
+    ),
+  );
+} else {
+  printChanges();
 }
