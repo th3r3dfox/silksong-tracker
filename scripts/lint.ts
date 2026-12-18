@@ -90,9 +90,48 @@ async function checkJSONFiles() {
     const json: unknown = JSON.parse(fileContents);
     assertObject(json, `A JSON file was not an object: ${jsonFilePath}`);
     checkRecursive(json, jsonFilePath, []);
+    checkUniqueItemIDs(json, jsonFilePath);
   });
 
   await Promise.all(fileChecks);
+}
+
+/**
+ * Item IDs only need to be unique within a file, since the same boss is listed in both the bosses
+ * file and the journal file.
+ */
+function checkUniqueItemIDs(
+  json: Readonly<Record<string, unknown>>,
+  filePath: string,
+) {
+  const { categories } = json;
+  if (!isArray(categories)) {
+    return;
+  }
+
+  const seenIDs = new Set<string>();
+  for (const category of categories) {
+    if (!isObject(category)) {
+      continue;
+    }
+
+    const { items } = category;
+    if (!isArray(items)) {
+      continue;
+    }
+
+    for (const item of items) {
+      if (!isObject(item) || typeof item["id"] !== "string") {
+        continue;
+      }
+
+      const { id } = item;
+      if (seenIDs.has(id)) {
+        throw new Error(`Duplicate item ID "${id}" in file "${filePath}".`);
+      }
+      seenIDs.add(id);
+    }
+  }
 }
 
 function checkRecursive(

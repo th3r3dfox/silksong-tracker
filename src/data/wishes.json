@@ -943,7 +943,7 @@
           "description": "Deliver supplies to the Fleamaster Mooshka in Fleatopia.",
           "flag": "Courier Delivery Fleatopia",
           "icon": "quest/Delivery.png",
-          "id": "delivery-songclade-supplies",
+          "id": "delivery-fleatopia-supplies",
           "label": "Fleatopia Supplies",
           "link": "https://hollowknight.wiki/w/Fleatopia_Supplies",
           "type": "quest"

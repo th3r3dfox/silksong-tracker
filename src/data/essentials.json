@@ -1414,7 +1414,7 @@
           "description": "The Slab.",
           "flag": "SavedFlea_Slab_06",
           "icon": "icons/fleas.png",
-          "id": "lost-flea-27",
+          "id": "lost-flea-23",
           "label": "Lost Flea #25",
           "link": "https://hollowknight.wiki/w/Flea",
           "mapCategory": "fleas",
