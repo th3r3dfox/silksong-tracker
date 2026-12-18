@@ -49,13 +49,7 @@ main {
   --radius-lg: 12px;
   --radius-sm: 10px;
 
-  --space-1: 8px;
-  --space-2: 12px;
-  --space-3: 16px;
-  --space-4: 24px;
-
   --topbar-height: 44px;
-  --banner-height: 36px; /* actual height of the golden mode banner */
 }
 
 /* ------------------
@@ -2211,10 +2205,6 @@ main::-webkit-scrollbar-thumb:hover {
 
 .secret-list li {
   padding: 2px 0;
-}
-
-.secret-list small {
-  opacity: 0.6;
 }
 
 .secret-found {

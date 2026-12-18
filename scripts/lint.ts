@@ -11,6 +11,7 @@ import {
 import { getFilePathsInDirectory, lintCommands, readFile } from "complete-node";
 import { globby } from "globby";
 import path from "node:path";
+import { PurgeCSS } from "purgecss";
 import { getGeneratedSchema, SCHEMA_PATH } from "./data-schema.ts";
 
 const REPO_ROOT = path.resolve(import.meta.dirname, "..");
@@ -88,6 +89,45 @@ async function checkDataSchemaIsUpToDate() {
   if (JSON.stringify(current) !== JSON.stringify(generated)) {
     throw new Error(
       'The data schema is out of date. Run "npm run generate-schema".',
+    );
+  }
+}
+
+async function checkForUnusedCSS() {
+  const cssPath = path.join(REPO_ROOT, "public", "assets", "css", "style.css");
+  const purgeCSS = new PurgeCSS();
+  const results = await purgeCSS.purge({
+    content: ["index.html", "src/**/*.ts", "scripts/**/*.ts"].map((glob) =>
+      path.join(REPO_ROOT, glob),
+    ),
+    css: [cssPath],
+    keyframes: true,
+    rejected: true,
+    variables: true,
+    safelist: {
+      // Classes that the code builds from a prefix, e.g. `act-${item.act}`.
+      standard: [/^act-\d$/v],
+    },
+    skippedContentGlobs: [path.join(REPO_ROOT, "src", "**", "*.test.ts")],
+  });
+
+  const css = await readFile(cssPath);
+  const unused = results.flatMap((result) => [
+    ...(result.rejected ?? []),
+    // PurgeCSS only reports selectors, so removed keyframes and variables are found by comparing
+    // the purged CSS with the original.
+    ...css
+      .matchAll(/@keyframes\s+(?<name>[\w\-]+)/gv)
+      .map((match) => `@keyframes ${match.groups?.["name"] ?? ""}`)
+      .filter((keyframes) => !result.css.includes(keyframes)),
+    ...css
+      .matchAll(/(?<name>--[a-z][\w\-]*):/giv)
+      .map((match) => match.groups?.["name"] ?? "")
+      .filter((variable) => !result.css.includes(`${variable}:`)),
+  ]);
+  if (unused.length > 0) {
+    throw new Error(
+      `Unused CSS selectors, keyframes or variables: ${unused.join(", ")}`,
     );
   }
 }
@@ -299,6 +339,10 @@ await lintCommands(import.meta.dirname, [
   // Ensure that the JSON files adhere to certain quality standards.
   // eslint-disable-next-line unicorn/prefer-top-level-await
   ["check JSON files", checkJSONFiles()],
+
+  // Ensure that the CSS does not contain selectors that nothing uses.
+  // eslint-disable-next-line unicorn/prefer-top-level-await
+  ["check for unused CSS", checkForUnusedCSS()],
 
   // Ensure that the generated data schema matches the zod schema.
   // eslint-disable-next-line unicorn/prefer-top-level-await
