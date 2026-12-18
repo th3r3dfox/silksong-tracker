@@ -206,6 +206,16 @@
           "link": "https://hollowknight.wiki/w/Acts#Last_Dive",
           "required": 1,
           "type": "journal"
+        },
+        {
+          "act": 3,
+          "description": "Reclaim the shell stolen by the scourers in Scourer's Fort.",
+          "flag": "Bay Crest",
+          "icon": "quest/Seek_Quest_Icon.png",
+          "id": "strength-of-the-sea",
+          "label": "Strength of the Sea",
+          "link": "https://hollowknight.wiki/w/Strength_of_the_Sea",
+          "type": "quest"
         }
       ],
       "label": "Main Wishes"
@@ -413,6 +423,86 @@
           "label": "Ecstasy of the End #2",
           "link": "https://hollowknight.wiki/w/Ecstasy_of_the_End",
           "type": "quest"
+        },
+        {
+          "act": 3,
+          "description": "Speak to Couriers Tipp and Pill in Bellhart.",
+          "flag": "Courier Bay Access Pre",
+          "icon": "quest/wayfarer.png",
+          "id": "forgotten-sea-1",
+          "label": "The Forgotten Sea #1",
+          "link": "https://hollowknight.wiki/w/The_Forgotten_Sea",
+          "type": "quest"
+        },
+        {
+          "act": 3,
+          "description": "Reopen the path between Pharloom and its forgotten sea. A route may have been discovered near Fleatopia.",
+          "flag": "Courier Bay Access",
+          "icon": "quest/wayfarer.png",
+          "id": "forgotten-sea-2",
+          "label": "The Forgotten Sea #2",
+          "link": "https://hollowknight.wiki/w/The_Forgotten_Sea",
+          "type": "quest"
+        },
+        {
+          "act": 3,
+          "description": "Report to Couriers Tipp and Pill in Bellhart.",
+          "flag": "Courier Bay Access Pt2",
+          "icon": "quest/wayfarer.png",
+          "id": "forgotten-sea-3",
+          "label": "The Forgotten Sea #3",
+          "link": "https://hollowknight.wiki/w/The_Forgotten_Sea",
+          "type": "quest"
+        },
+        {
+          "act": 3,
+          "description": "Aid the reelers lost on the seas near Gamorga. Travel to their raft via the Boatbug of Pharloom Bay.",
+          "flag": "Obtain Lightning Shield",
+          "icon": "quest/wayfarer.png",
+          "id": "bugs-adrift",
+          "label": "Bugs Adrift",
+          "link": "https://hollowknight.wiki/w/Bugs_Adrift",
+          "type": "quest"
+        },
+        {
+          "act": 3,
+          "description": "Speak to Meego, atop the Scourer's Fort.",
+          "flag": "Bay Final Treasure Pre",
+          "icon": "quest/wayfarer.png",
+          "id": "sea-of-sorrow-1",
+          "label": "Sea of Sorrow #1",
+          "link": "https://hollowknight.wiki/w/Sea_of_Sorrow",
+          "type": "quest"
+        },
+        {
+          "act": 3,
+          "description": "Find the Lodestone lost in the Undersea's Drowned Depths.",
+          "flag": "Bay Final Treasure",
+          "icon": "quest/wayfarer.png",
+          "id": "sea-of-sorrow-2",
+          "label": "Sea of Sorrow #2",
+          "link": "https://hollowknight.wiki/w/Sea_of_Sorrow",
+          "type": "quest"
+        },
+        {
+          "act": 3,
+          "description": "Return to Meego, atop the Scourer's Fort.",
+          "flag": "Bay Final Treasure 2",
+          "icon": "quest/wayfarer.png",
+          "id": "sea-of-sorrow-3",
+          "label": "Sea of Sorrow #3",
+          "link": "https://hollowknight.wiki/w/Sea_of_Sorrow",
+          "type": "quest"
+        },
+        {
+          "act": 3,
+          "description": "Travel to Hatchery Rock and claim the island's treasure before the Bluebloods.",
+          "flag": "Bay Final Treasure Final",
+          "icon": "quest/wayfarer.png",
+          "id": "sea-of-sorrow-4",
+          "label": "Sea of Sorrow #4",
+          "link": "https://hollowknight.wiki/w/Sea_of_Sorrow",
+          "type": "quest"
         }
       ],
       "label": "Wayfarer Wishes"
@@ -488,6 +578,26 @@
           "id": "advanced-alchemy",
           "label": "Advanced Alchemy",
           "link": "https://hollowknight.wiki/w/Advanced_Alchemy",
+          "type": "quest"
+        },
+        {
+          "act": 3,
+          "description": "Collect 6 Groll Eggs from the cliffs above Pharloom Bay.",
+          "flag": "Bay Gull Eggs",
+          "icon": "quest/Gather.png",
+          "id": "egg-gathering",
+          "label": "Egg Gathering",
+          "link": "https://hollowknight.wiki/w/Egg_Gathering",
+          "type": "quest"
+        },
+        {
+          "act": 3,
+          "description": "Collect 4 Squib Jigs from Pharloom Bay and the nearby islands.",
+          "flag": "Retrieve Fishing Hooks",
+          "icon": "quest/Gather.png",
+          "id": "retrieve-squib-jigs",
+          "label": "Retrieve Squib Jigs",
+          "link": "https://hollowknight.wiki/w/Retrieve_Squib_Jigs",
           "type": "quest"
         }
       ],
@@ -659,6 +769,26 @@
           "label": "The Hidden Hunter",
           "link": "https://hollowknight.wiki/w/The_Hidden_Hunter",
           "type": "quest"
+        },
+        {
+          "act": 3,
+          "description": "Speak to Gurly at the Salty Shell.",
+          "flag": "Giant Gull Hunt Pre",
+          "icon": "quest/Grand_Hunt_Quest_Icon.png",
+          "id": "abersham-hunt-1",
+          "label": "Abersham the Insatiable #1",
+          "link": "https://hollowknight.wiki/w/Abersham_the_Insatiable",
+          "type": "quest"
+        },
+        {
+          "act": 3,
+          "description": "Hunt Abersham the Insatiable atop the Pillars near Pharloom Bay.",
+          "flag": "Giant Gull Hunt",
+          "icon": "quest/Grand_Hunt_Quest_Icon.png",
+          "id": "abersham-hunt-2",
+          "label": "Abersham the Insatiable #2",
+          "link": "https://hollowknight.wiki/w/Abersham_the_Insatiable",
+          "type": "quest"
         }
       ],
       "label": "Grand Hunt Wishes"
@@ -737,6 +867,26 @@
           "id": "strengthening-songclave",
           "label": "Strengthening Songclave",
           "link": "https://hollowknight.wiki/w/Strengthening_Songclave",
+          "type": "quest"
+        },
+        {
+          "act": 3,
+          "description": "Donate 360 Rosaries to the starving bugs of Pharloom Bay.",
+          "flag": "Bay Donation 1",
+          "icon": "quest/donate.png",
+          "id": "mercy-for-the-scoured",
+          "label": "Mercy for the Scoured",
+          "link": "https://hollowknight.wiki/w/Mercy_for_the_Scoured",
+          "type": "quest"
+        },
+        {
+          "act": 3,
+          "description": "Donate 580 Rosaries to rebuild Pharloom Bay after the scourer attack.",
+          "flag": "Bay Donation 2",
+          "icon": "quest/donate.png",
+          "id": "rebuilding-the-bay",
+          "label": "Rebuilding the Bay",
+          "link": "https://hollowknight.wiki/w/Rebuilding_the_Bay",
           "type": "quest"
         }
       ],
@@ -817,6 +967,16 @@
           "label": "Survivor's Camp Supplies",
           "link": "https://hollowknight.wiki/w/Survivor's_Camp_Supplies",
           "type": "quest"
+        },
+        {
+          "act": 3,
+          "description": "Deliver supplies to Brack in Pharloom Bay.",
+          "flag": "Courier Delivery Bay",
+          "icon": "quest/Delivery.png",
+          "id": "pharloom-bay-supplies",
+          "label": "Pharloom Bay Supplies",
+          "link": "https://hollowknight.wiki/w/Pharloom_Bay_Supplies",
+          "type": "quest"
         }
       ],
       "label": "Delivery Wishes"
@@ -870,9 +1030,30 @@
           "flag": "Steel Sentinel",
           "icon": "quest/Steel_Wish_Art.png",
           "id": "a_vassal_lost",
-          "label": "A Vassal Lost",
+          "label": "A Vassal Lost #1",
           "link": "https://hollowknight.wiki/w/A_Vassal_Lost",
           "mode": "steel",
+          "type": "quest"
+        },
+        {
+          "act": 1,
+          "description": "Return to Steel Seer Zi and inform her of Sula's escape.",
+          "flag": "Steel Sentinel Pt2",
+          "icon": "quest/Steel_Wish_Art.png",
+          "id": "a_vassal_lost_2",
+          "label": "A Vassal Lost #2",
+          "link": "https://hollowknight.wiki/w/A_Vassal_Lost",
+          "mode": "steel",
+          "type": "quest"
+        },
+        {
+          "act": 3,
+          "description": "Use the Linecaster to catch 12 species of reelbug from Pharloom's waters.",
+          "flag": "Bay Linecaster",
+          "icon": "quest/Learn_Quest_Icon.png",
+          "id": "reelers-rite",
+          "label": "Reeler's Rite",
+          "link": "https://hollowknight.wiki/w/Reeler's_Rite",
           "type": "quest"
         }
       ],

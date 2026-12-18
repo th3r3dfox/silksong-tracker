@@ -1060,6 +1060,17 @@
           },
           "showOnMap": true,
           "type": "tool"
+        },
+        {
+          "act": 3,
+          "description": "Skewer enemies and follow up with rending cuts. Reward for completing the Strength of the Sea wish.",
+          "flag": "Seafarer",
+          "icon": "icons/Seafarer_Crest.png",
+          "id": "crest-seafarer",
+          "label": "Seafarer Crest",
+          "link": "https://hollowknight.wiki/w/Seafarer_Crest",
+          "mapCategory": "crests",
+          "type": "tool"
         }
       ],
       "label": "Crests"
@@ -1894,6 +1905,28 @@
             "zoom": 2.0
           },
           "showOnMap": true,
+          "type": "tool"
+        },
+        {
+          "act": 3,
+          "description": "Given by the attendant of Saltbreak Manor in the Undersea. Used to catch reelbugs for the Reeler's Rite wish.",
+          "flag": "Linecaster",
+          "icon": "icons/Linecaster.png",
+          "id": "red-linecaster",
+          "label": "Linecaster",
+          "link": "https://hollowknight.wiki/w/Linecaster",
+          "mapCategory": "red-tools",
+          "type": "tool"
+        },
+        {
+          "act": 3,
+          "description": "Found in Scourer's Fort (Bay_Fort_11). Also sold by the shopkeeper of Pharloom Bay for 360 Rosaries.",
+          "flag": "Dustpilo",
+          "icon": "icons/Saltpillo.png",
+          "id": "red-saltpillo",
+          "label": "Saltpillo",
+          "link": "https://hollowknight.wiki/w/Saltpillo",
+          "mapCategory": "red-tools",
 
           "type": "tool"
         }
@@ -1920,7 +1953,6 @@
             "zoom": 2.0
           },
           "showOnMap": true,
-
           "type": "tool"
         },
         {
@@ -2153,6 +2185,18 @@
           "type": "tool"
         },
         {
+          "act": 3,
+          "description": "Obtained by defeating Tormented Trobbio after accepting the Pain, Anguish and Misery wish. Replaces the Claw Mirror.",
+          "flag": "Dazzle Bind Upgraded",
+          "icon": "icons/Claw_Mirrors.png",
+          "id": "blue-claw-mirrors",
+          "label": "Claw Mirrors",
+          "link": "https://hollowknight.wiki/w/Claw_Mirrors",
+          "mapCategory": "blue-tools",
+          "type": "tool",
+          "upgradeOf": "blue-claw-mirror"
+        },
+        {
           "act": 2,
           "description": "Found in a hidden room in southwest Mount Fay.",
           "flag": "Revenge Crystal",
@@ -2320,6 +2364,28 @@
             "zoom": 2.0
           },
           "showOnMap": true,
+          "type": "tool"
+        },
+        {
+          "act": 3,
+          "description": "Reward for completing the Retrieve Squib Jigs wish in Pharloom Bay.",
+          "flag": "Salt Satchel",
+          "icon": "icons/Salt_Satchel.png",
+          "id": "blue-salt-satchel",
+          "label": "Salt Satchel",
+          "link": "https://hollowknight.wiki/w/Salt_Satchel",
+          "mapCategory": "blue-tools",
+          "type": "tool"
+        },
+        {
+          "act": 3,
+          "description": "Found in the Drowned Depths (Bay_Cave_10).",
+          "flag": "Deep Pearl",
+          "icon": "icons/Deep_Pearl.png",
+          "id": "blue-deep-pearl",
+          "label": "Deep Pearl",
+          "link": "https://hollowknight.wiki/w/Deep_Pearl",
+          "mapCategory": "blue-tools",
 
           "type": "tool"
         }
@@ -2576,7 +2642,17 @@
             "zoom": 2.0
           },
           "showOnMap": true,
-
+          "type": "tool"
+        },
+        {
+          "act": 3,
+          "description": "Sold by the shopkeeper of Pharloom Bay for 350 Rosaries.",
+          "flag": "Treasure Tracker",
+          "icon": "icons/Trextant.png",
+          "id": "yellow-trextant",
+          "label": "Trextant",
+          "link": "https://hollowknight.wiki/w/Trextant",
+          "mapCategory": "yellow-tools",
           "type": "tool"
         }
       ],

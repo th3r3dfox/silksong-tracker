@@ -131,6 +131,17 @@
         },
         {
           "act": 3,
+          "description": "Sold by the shopkeeper of Pharloom Bay for 660 Rosaries.",
+          "flag": "PurchasedBaySimpleKey",
+          "icon": "icons/Simple_Key.png",
+          "id": "key-simple-5",
+          "label": "Simple Key #5",
+          "link": "https://hollowknight.wiki/w/Simple_Key_(Silksong)",
+          "mapCategory": "keys",
+          "type": "key"
+        },
+        {
+          "act": 3,
           "description": "Found and used in the Deep Docks.",
           "flag": "BallowGivenKey",
           "icon": "icons/Diving_Bell_Key.png",
@@ -254,6 +265,40 @@
           },
           "showOnMap": true,
           "type": "key"
+        },
+        {
+          "act": 3,
+          "description": "Found in Scourer's Fort. Opens the cells of the fort.",
+          "flag": "collectedFortCellKey",
+          "icon": "icons/Brig_Key.png",
+          "id": "key-brig",
+          "label": "Brig Key",
+          "link": "https://hollowknight.wiki/w/Brig_Key",
+          "mapCategory": "keys",
+          "type": "key"
+        },
+        {
+          "act": 3,
+          "description": "Given by the attendant of Saltbreak Manor in the Undersea.",
+          "flag": "BayMansionAttendantGaveKey",
+          "icon": "icons/Bedchamber_Key.png",
+          "id": "key-bedchamber",
+          "label": "Bedchamber Key",
+          "link": "https://hollowknight.wiki/w/Bedchamber_Key",
+          "mapCategory": "keys",
+          "type": "key"
+        },
+        {
+          "act": 3,
+          "description": "Found in the laboratory of Gamorga (Bay_Island_Lab).",
+          "flag": "Collectable Item Pickup",
+          "icon": "icons/Researchers_Key.png",
+          "id": "key-researcher",
+          "label": "Researcher's Key",
+          "link": "https://hollowknight.wiki/w/Researcher's_Key",
+          "mapCategory": "keys",
+          "scene": "Bay_Island_Lab",
+          "type": "sceneBool"
         }
       ],
       "label": "Keys"
@@ -638,6 +683,40 @@
           "scene": "Bone_East_25",
           "showOnMap": true,
           "type": "sceneBool"
+        },
+        {
+          "act": 3,
+          "description": "Sold by the shopkeeper of Pharloom Bay for 320 Rosaries.",
+          "flag": "PurchasedBayMemoryLocket",
+          "icon": "icons/Memory_Locket.png",
+          "id": "memory-locket-21",
+          "label": "Memory Locket 21",
+          "link": "https://hollowknight.wiki/w/Memory_Locket",
+          "mapCategory": "memory-lockets",
+          "type": "flag"
+        },
+        {
+          "act": 3,
+          "description": "Scourer's Fort, reached by the Seaswimmer (Bay_Fort_Sub).",
+          "flag": "BayFortMemoryLocket",
+          "icon": "icons/Memory_Locket.png",
+          "id": "memory-locket-22",
+          "label": "Memory Locket 22",
+          "link": "https://hollowknight.wiki/w/Memory_Locket",
+          "mapCategory": "memory-lockets",
+          "scene": "Bay_Fort_Sub",
+          "type": "sceneBool"
+        },
+        {
+          "act": 3,
+          "description": "Saltbreak Manor, awarded after completing the Reeler's Rite wish.",
+          "flag": "Bay Linecaster",
+          "icon": "icons/Memory_Locket.png",
+          "id": "memory-locket-23",
+          "label": "Memory Locket 23",
+          "link": "https://hollowknight.wiki/w/Memory_Locket",
+          "mapCategory": "memory-lockets",
+          "type": "quest"
         }
       ],
       "label": "Memory Lockets"

@@ -8769,6 +8769,749 @@
         }
       ],
       "label": "The Abyss"
+    },
+    {
+      "description": ".",
+      "items": [
+        {
+          "act": 3,
+          "description": "Bay_01.",
+          "icon": "completion/Generic_Map.png",
+          "id": "scene-pharloom-bay-bay01",
+          "label": "Pharloom Bay #1",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "scene": "Bay_01",
+          "secrets": ["Remasker New"],
+          "type": "sceneVisited"
+        },
+        {
+          "act": 3,
+          "description": "Bay_02.",
+          "icon": "completion/Generic_Map.png",
+          "id": "scene-pharloom-bay-bay02",
+          "label": "Pharloom Bay #2",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "scene": "Bay_02",
+          "secrets": ["Remasker New", "Remasker New (1)"],
+          "type": "sceneVisited"
+        },
+        {
+          "act": 3,
+          "description": "Bay_03.",
+          "icon": "completion/Generic_Map.png",
+          "id": "scene-pharloom-bay-bay03",
+          "label": "Pharloom Bay #3",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "scene": "Bay_03",
+          "type": "sceneVisited"
+        },
+        {
+          "act": 3,
+          "description": "Bay_04.",
+          "icon": "completion/Generic_Map.png",
+          "id": "scene-pharloom-bay-bay04",
+          "label": "Pharloom Bay #4",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "scene": "Bay_04",
+          "type": "sceneVisited"
+        },
+        {
+          "act": 3,
+          "description": "Bay_05.",
+          "icon": "completion/Generic_Map.png",
+          "id": "scene-pharloom-bay-bay05",
+          "label": "Pharloom Bay #5",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "scene": "Bay_05",
+          "secrets": ["Remasker New"],
+          "type": "sceneVisited"
+        },
+        {
+          "act": 3,
+          "description": "Bay_06.",
+          "icon": "completion/Generic_Map.png",
+          "id": "scene-pharloom-bay-bay06",
+          "label": "Pharloom Bay #6",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "scene": "Bay_06",
+          "type": "sceneVisited"
+        },
+        {
+          "act": 3,
+          "description": "Bay_House.",
+          "icon": "completion/Generic_Map.png",
+          "id": "scene-pharloom-bay-bayhouse",
+          "label": "Pharloom Bay #7",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "scene": "Bay_House",
+          "type": "sceneVisited"
+        },
+        {
+          "act": 3,
+          "description": "Bay_Shop.",
+          "icon": "completion/Generic_Map.png",
+          "id": "scene-pharloom-bay-bayshop",
+          "label": "Pharloom Bay #8",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "scene": "Bay_Shop",
+          "type": "sceneVisited"
+        }
+      ],
+      "label": "Pharloom Bay"
+    },
+    {
+      "description": ".",
+      "items": [
+        {
+          "act": 3,
+          "description": "Bay_Cave_01.",
+          "icon": "completion/Generic_Map.png",
+          "id": "scene-drowned-depths-baycave01",
+          "label": "Drowned Depths #1",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "scene": "Bay_Cave_01",
+          "type": "sceneVisited"
+        },
+        {
+          "act": 3,
+          "description": "Bay_Cave_02.",
+          "icon": "completion/Generic_Map.png",
+          "id": "scene-drowned-depths-baycave02",
+          "label": "Drowned Depths #2",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "scene": "Bay_Cave_02",
+          "type": "sceneVisited"
+        },
+        {
+          "act": 3,
+          "description": "Bay_Cave_03.",
+          "icon": "completion/Generic_Map.png",
+          "id": "scene-drowned-depths-baycave03",
+          "label": "Drowned Depths #3",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "scene": "Bay_Cave_03",
+          "type": "sceneVisited"
+        },
+        {
+          "act": 3,
+          "description": "Bay_Cave_04.",
+          "icon": "completion/Generic_Map.png",
+          "id": "scene-drowned-depths-baycave04",
+          "label": "Drowned Depths #4",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "scene": "Bay_Cave_04",
+          "type": "sceneVisited"
+        },
+        {
+          "act": 3,
+          "description": "Bay_Cave_05.",
+          "icon": "completion/Generic_Map.png",
+          "id": "scene-drowned-depths-baycave05",
+          "label": "Drowned Depths #5",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "scene": "Bay_Cave_05",
+          "secrets": [
+            "Inverse Remasker",
+            "Remasker New Sharp",
+            "Remasker New Sharp (1)",
+            "Remasker New Sharp Ultra"
+          ],
+          "type": "sceneVisited"
+        },
+        {
+          "act": 3,
+          "description": "Bay_Cave_06.",
+          "icon": "completion/Generic_Map.png",
+          "id": "scene-drowned-depths-baycave06",
+          "label": "Drowned Depths #6",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "scene": "Bay_Cave_06",
+          "type": "sceneVisited"
+        },
+        {
+          "act": 3,
+          "description": "Bay_Cave_07.",
+          "icon": "completion/Generic_Map.png",
+          "id": "scene-drowned-depths-baycave07",
+          "label": "Drowned Depths #7",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "scene": "Bay_Cave_07",
+          "type": "sceneVisited"
+        },
+        {
+          "act": 3,
+          "description": "Bay_Cave_08.",
+          "icon": "completion/Generic_Map.png",
+          "id": "scene-drowned-depths-baycave08",
+          "label": "Drowned Depths #8",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "scene": "Bay_Cave_08",
+          "type": "sceneVisited"
+        },
+        {
+          "act": 3,
+          "description": "Bay_Cave_09.",
+          "icon": "completion/Generic_Map.png",
+          "id": "scene-drowned-depths-baycave09",
+          "label": "Drowned Depths #9",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "scene": "Bay_Cave_09",
+          "type": "sceneVisited"
+        },
+        {
+          "act": 3,
+          "description": "Bay_Cave_10.",
+          "icon": "completion/Generic_Map.png",
+          "id": "scene-drowned-depths-baycave10",
+          "label": "Drowned Depths #10",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "scene": "Bay_Cave_10",
+          "type": "sceneVisited"
+        },
+        {
+          "act": 3,
+          "description": "Bay_Cave_11.",
+          "icon": "completion/Generic_Map.png",
+          "id": "scene-drowned-depths-baycave11",
+          "label": "Drowned Depths #11",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "scene": "Bay_Cave_11",
+          "secrets": ["Remasker New Sharp"],
+          "type": "sceneVisited"
+        },
+        {
+          "act": 3,
+          "description": "Bay_Cave_12.",
+          "icon": "completion/Generic_Map.png",
+          "id": "scene-drowned-depths-baycave12",
+          "label": "Drowned Depths #12",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "scene": "Bay_Cave_12",
+          "secrets": ["Remasker New Sharp"],
+          "type": "sceneVisited"
+        },
+        {
+          "act": 3,
+          "description": "Bay_Cave_Sub.",
+          "icon": "completion/Generic_Map.png",
+          "id": "scene-drowned-depths-baycavesub",
+          "label": "Drowned Depths #13",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "scene": "Bay_Cave_Sub",
+          "type": "sceneVisited"
+        }
+      ],
+      "label": "Drowned Depths"
+    },
+    {
+      "description": ".",
+      "items": [
+        {
+          "act": 3,
+          "description": "Bay_Fort_01.",
+          "icon": "completion/Generic_Map.png",
+          "id": "scene-scourers-fort-bayfort01",
+          "label": "Scourer's Fort #1",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "scene": "Bay_Fort_01",
+          "type": "sceneVisited"
+        },
+        {
+          "act": 3,
+          "description": "Bay_Fort_01b.",
+          "icon": "completion/Generic_Map.png",
+          "id": "scene-scourers-fort-bayfort01b",
+          "label": "Scourer's Fort #2",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "scene": "Bay_Fort_01b",
+          "type": "sceneVisited"
+        },
+        {
+          "act": 3,
+          "description": "Bay_Fort_02.",
+          "icon": "completion/Generic_Map.png",
+          "id": "scene-scourers-fort-bayfort02",
+          "label": "Scourer's Fort #3",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "scene": "Bay_Fort_02",
+          "type": "sceneVisited"
+        },
+        {
+          "act": 3,
+          "description": "Bay_Fort_03.",
+          "icon": "completion/Generic_Map.png",
+          "id": "scene-scourers-fort-bayfort03",
+          "label": "Scourer's Fort #4",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "scene": "Bay_Fort_03",
+          "type": "sceneVisited"
+        },
+        {
+          "act": 3,
+          "description": "Bay_Fort_04.",
+          "icon": "completion/Generic_Map.png",
+          "id": "scene-scourers-fort-bayfort04",
+          "label": "Scourer's Fort #5",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "scene": "Bay_Fort_04",
+          "secrets": ["Remasker New Sharp Ultra"],
+          "type": "sceneVisited"
+        },
+        {
+          "act": 3,
+          "description": "Bay_Fort_05.",
+          "icon": "completion/Generic_Map.png",
+          "id": "scene-scourers-fort-bayfort05",
+          "label": "Scourer's Fort #6",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "scene": "Bay_Fort_05",
+          "type": "sceneVisited"
+        },
+        {
+          "act": 3,
+          "description": "Bay_Fort_06.",
+          "icon": "completion/Generic_Map.png",
+          "id": "scene-scourers-fort-bayfort06",
+          "label": "Scourer's Fort #7",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "scene": "Bay_Fort_06",
+          "secrets": ["Remasker New Sharp"],
+          "type": "sceneVisited"
+        },
+        {
+          "act": 3,
+          "description": "Bay_Fort_07.",
+          "icon": "completion/Generic_Map.png",
+          "id": "scene-scourers-fort-bayfort07",
+          "label": "Scourer's Fort #8",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "scene": "Bay_Fort_07",
+          "type": "sceneVisited"
+        },
+        {
+          "act": 3,
+          "description": "Bay_Fort_08.",
+          "icon": "completion/Generic_Map.png",
+          "id": "scene-scourers-fort-bayfort08",
+          "label": "Scourer's Fort #9",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "scene": "Bay_Fort_08",
+          "type": "sceneVisited"
+        },
+        {
+          "act": 3,
+          "description": "Bay_Fort_09.",
+          "icon": "completion/Generic_Map.png",
+          "id": "scene-scourers-fort-bayfort09",
+          "label": "Scourer's Fort #10",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "scene": "Bay_Fort_09",
+          "type": "sceneVisited"
+        },
+        {
+          "act": 3,
+          "description": "Bay_Fort_10.",
+          "icon": "completion/Generic_Map.png",
+          "id": "scene-scourers-fort-bayfort10",
+          "label": "Scourer's Fort #11",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "scene": "Bay_Fort_10",
+          "secrets": ["Remasker New"],
+          "type": "sceneVisited"
+        },
+        {
+          "act": 3,
+          "description": "Bay_Fort_11.",
+          "icon": "completion/Generic_Map.png",
+          "id": "scene-scourers-fort-bayfort11",
+          "label": "Scourer's Fort #12",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "scene": "Bay_Fort_11",
+          "type": "sceneVisited"
+        },
+        {
+          "act": 3,
+          "description": "Bay_Fort_12.",
+          "icon": "completion/Generic_Map.png",
+          "id": "scene-scourers-fort-bayfort12",
+          "label": "Scourer's Fort #13",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "scene": "Bay_Fort_12",
+          "type": "sceneVisited"
+        },
+        {
+          "act": 3,
+          "description": "Bay_Fort_13.",
+          "icon": "completion/Generic_Map.png",
+          "id": "scene-scourers-fort-bayfort13",
+          "label": "Scourer's Fort #14",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "scene": "Bay_Fort_13",
+          "type": "sceneVisited"
+        },
+        {
+          "act": 3,
+          "description": "Bay_Fort_14.",
+          "icon": "completion/Generic_Map.png",
+          "id": "scene-scourers-fort-bayfort14",
+          "label": "Scourer's Fort #15",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "scene": "Bay_Fort_14",
+          "type": "sceneVisited"
+        },
+        {
+          "act": 3,
+          "description": "Bay_Fort_15.",
+          "icon": "completion/Generic_Map.png",
+          "id": "scene-scourers-fort-bayfort15",
+          "label": "Scourer's Fort #16",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "scene": "Bay_Fort_15",
+          "type": "sceneVisited"
+        },
+        {
+          "act": 3,
+          "description": "Bay_Fort_Sub.",
+          "icon": "completion/Generic_Map.png",
+          "id": "scene-scourers-fort-bayfortsub",
+          "label": "Scourer's Fort #17",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "scene": "Bay_Fort_Sub",
+          "type": "sceneVisited"
+        }
+      ],
+      "label": "Scourer's Fort"
+    },
+    {
+      "description": ".",
+      "items": [
+        {
+          "act": 3,
+          "description": "Bay_Armada.",
+          "icon": "completion/Generic_Map.png",
+          "id": "scene-undersea-bayarmada",
+          "label": "Undersea #1",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "scene": "Bay_Armada",
+          "type": "sceneVisited"
+        },
+        {
+          "act": 3,
+          "description": "Bay_Island.",
+          "icon": "completion/Generic_Map.png",
+          "id": "scene-undersea-bayisland",
+          "label": "Undersea #2",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "scene": "Bay_Island",
+          "secrets": [
+            "Inverse Remasker",
+            "Inverse Remasker (1)",
+            "Remasker New",
+            "Remasker New (1)",
+            "Remasker New (2)",
+            "Remasker New Sharp Ultra"
+          ],
+          "type": "sceneVisited"
+        },
+        {
+          "act": 3,
+          "description": "Bay_Island_Basement.",
+          "icon": "completion/Generic_Map.png",
+          "id": "scene-undersea-bayislandbasement",
+          "label": "Undersea #3",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "scene": "Bay_Island_Basement",
+          "type": "sceneVisited"
+        },
+        {
+          "act": 3,
+          "description": "Bay_Island_Basement_03.",
+          "icon": "completion/Generic_Map.png",
+          "id": "scene-undersea-bayislandbasement03",
+          "label": "Undersea #4",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "scene": "Bay_Island_Basement_03",
+          "secrets": ["Remasker New", "Remasker New (1)"],
+          "type": "sceneVisited"
+        },
+        {
+          "act": 3,
+          "description": "Bay_Island_Basement_boss.",
+          "icon": "completion/Generic_Map.png",
+          "id": "scene-undersea-bayislandbasementboss",
+          "label": "Undersea #5",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "scene": "Bay_Island_Basement_boss",
+          "type": "sceneVisited"
+        },
+        {
+          "act": 3,
+          "description": "Bay_Island_Clam.",
+          "icon": "completion/Generic_Map.png",
+          "id": "scene-undersea-bayislandclam",
+          "label": "Undersea #6",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "scene": "Bay_Island_Clam",
+          "secrets": [
+            "Inverse Remasker",
+            "Remasker New",
+            "Remasker New (1)",
+            "Remasker New (2)"
+          ],
+          "type": "sceneVisited"
+        },
+        {
+          "act": 3,
+          "description": "Bay_Island_Lab.",
+          "icon": "completion/Generic_Map.png",
+          "id": "scene-undersea-bayislandlab",
+          "label": "Undersea #7",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "scene": "Bay_Island_Lab",
+          "type": "sceneVisited"
+        },
+        {
+          "act": 3,
+          "description": "Bay_Island_Pillars.",
+          "icon": "completion/Generic_Map.png",
+          "id": "scene-undersea-bayislandpillars",
+          "label": "Undersea #8",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "scene": "Bay_Island_Pillars",
+          "type": "sceneVisited"
+        },
+        {
+          "act": 3,
+          "description": "Bay_Island_Tavern.",
+          "icon": "completion/Generic_Map.png",
+          "id": "scene-undersea-bayislandtavern",
+          "label": "Undersea #9",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "scene": "Bay_Island_Tavern",
+          "type": "sceneVisited"
+        },
+        {
+          "act": 3,
+          "description": "Bay_Island_Tavern_Interior.",
+          "icon": "completion/Generic_Map.png",
+          "id": "scene-undersea-bayislandtaverninterior",
+          "label": "Undersea #10",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "scene": "Bay_Island_Tavern_Interior",
+          "type": "sceneVisited"
+        },
+        {
+          "act": 3,
+          "description": "Bay_Island_Test.",
+          "icon": "completion/Generic_Map.png",
+          "id": "scene-undersea-bayislandtest",
+          "label": "Undersea #11",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "scene": "Bay_Island_Test",
+          "secrets": ["Remasker New"],
+          "type": "sceneVisited"
+        },
+        {
+          "act": 3,
+          "description": "Bay_Island_Twins.",
+          "icon": "completion/Generic_Map.png",
+          "id": "scene-undersea-bayislandtwins",
+          "label": "Undersea #12",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "scene": "Bay_Island_Twins",
+          "secrets": ["Remasker New Sharp", "Remasker New Sharp (1)"],
+          "type": "sceneVisited"
+        },
+        {
+          "act": 3,
+          "description": "Bay_Mansion.",
+          "icon": "completion/Generic_Map.png",
+          "id": "scene-undersea-baymansion",
+          "label": "Undersea #13",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "scene": "Bay_Mansion",
+          "secrets": ["Remasker New", "Remasker New (1)", "Remasker New (2)"],
+          "type": "sceneVisited"
+        },
+        {
+          "act": 3,
+          "description": "Bay_Mansion_Basement.",
+          "icon": "completion/Generic_Map.png",
+          "id": "scene-undersea-baymansionbasement",
+          "label": "Undersea #14",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "scene": "Bay_Mansion_Basement",
+          "type": "sceneVisited"
+        },
+        {
+          "act": 3,
+          "description": "Bay_Mansion_Interior.",
+          "icon": "completion/Generic_Map.png",
+          "id": "scene-undersea-baymansioninterior",
+          "label": "Undersea #15",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "scene": "Bay_Mansion_Interior",
+          "secrets": [
+            "Remasker New",
+            "Remasker New (1)",
+            "Remasker New Sharp Ultra"
+          ],
+          "type": "sceneVisited"
+        },
+        {
+          "act": 3,
+          "description": "Bay_Mansion_Interior_top.",
+          "icon": "completion/Generic_Map.png",
+          "id": "scene-undersea-baymansioninteriortop",
+          "label": "Undersea #16",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "scene": "Bay_Mansion_Interior_top",
+          "secrets": [
+            "Remasker New Sharp Ultra",
+            "Remasker New Sharp Ultra (1)"
+          ],
+          "type": "sceneVisited"
+        },
+        {
+          "act": 3,
+          "description": "Bay_Raft.",
+          "icon": "completion/Generic_Map.png",
+          "id": "scene-undersea-bayraft",
+          "label": "Undersea #17",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "scene": "Bay_Raft",
+          "type": "sceneVisited"
+        },
+        {
+          "act": 3,
+          "description": "Bay_Ship_01.",
+          "icon": "completion/Generic_Map.png",
+          "id": "scene-undersea-bayship01",
+          "label": "Undersea #18",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "scene": "Bay_Ship_01",
+          "secrets": [
+            "Remasker New",
+            "Remasker New Sharp Ultra",
+            "Remasker New Sharp Ultra (3)"
+          ],
+          "type": "sceneVisited"
+        },
+        {
+          "act": 3,
+          "description": "Bay_Ship_02.",
+          "icon": "completion/Generic_Map.png",
+          "id": "scene-undersea-bayship02",
+          "label": "Undersea #19",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "scene": "Bay_Ship_02",
+          "secrets": [
+            "Remasker New Sharp",
+            "Remasker New Sharp (1)",
+            "Remasker New Sharp Ultra",
+            "Remasker New Sharp Ultra (1)",
+            "Remasker New Sharp Ultra (2)"
+          ],
+          "type": "sceneVisited"
+        },
+        {
+          "act": 3,
+          "description": "Bay_Ship_03.",
+          "icon": "completion/Generic_Map.png",
+          "id": "scene-undersea-bayship03",
+          "label": "Undersea #20",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "scene": "Bay_Ship_03",
+          "type": "sceneVisited"
+        },
+        {
+          "act": 3,
+          "description": "Bay_Ship_04.",
+          "icon": "completion/Generic_Map.png",
+          "id": "scene-undersea-bayship04",
+          "label": "Undersea #21",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "scene": "Bay_Ship_04",
+          "secrets": ["Remasker New Sharp"],
+          "type": "sceneVisited"
+        },
+        {
+          "act": 3,
+          "description": "Bay_Ship_05.",
+          "icon": "completion/Generic_Map.png",
+          "id": "scene-undersea-bayship05",
+          "label": "Undersea #22",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "scene": "Bay_Ship_05",
+          "secrets": [
+            "Remasker New Sharp",
+            "Remasker New Sharp (2)",
+            "Remasker New Sharp Ultra"
+          ],
+          "type": "sceneVisited"
+        },
+        {
+          "act": 3,
+          "description": "Bay_Ship_06.",
+          "icon": "completion/Generic_Map.png",
+          "id": "scene-undersea-bayship06",
+          "label": "Undersea #23",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "scene": "Bay_Ship_06",
+          "type": "sceneVisited"
+        },
+        {
+          "act": 3,
+          "description": "Bay_Ship_07.",
+          "icon": "completion/Generic_Map.png",
+          "id": "scene-undersea-bayship07",
+          "label": "Undersea #24",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "scene": "Bay_Ship_07",
+          "secrets": ["Inverse Remasker", "Inverse Remasker (1)"],
+          "type": "sceneVisited"
+        },
+        {
+          "act": 3,
+          "description": "Bay_Ship_08.",
+          "icon": "completion/Generic_Map.png",
+          "id": "scene-undersea-bayship08",
+          "label": "Undersea #25",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "scene": "Bay_Ship_08",
+          "secrets": [
+            "Remasker New",
+            "Remasker New (1)",
+            "Remasker New Sharp",
+            "Remasker New Sharp (1)",
+            "Remasker New Sharp (2)",
+            "Remasker New Sharp Ultra",
+            "Remasker New Sharp Ultra (1)"
+          ],
+          "type": "sceneVisited"
+        },
+        {
+          "act": 3,
+          "description": "Bay_Ship_09.",
+          "icon": "completion/Generic_Map.png",
+          "id": "scene-undersea-bayship09",
+          "label": "Undersea #26",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "scene": "Bay_Ship_09",
+          "type": "sceneVisited"
+        },
+        {
+          "act": 3,
+          "description": "Bay_Treasure_Island.",
+          "icon": "completion/Generic_Map.png",
+          "id": "scene-undersea-baytreasureisland",
+          "label": "Undersea #27",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "scene": "Bay_Treasure_Island",
+          "type": "sceneVisited"
+        }
+      ],
+      "label": "Undersea"
     }
   ]
 }

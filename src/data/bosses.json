@@ -696,6 +696,66 @@
           },
           "showOnMap": true,
           "type": "boss"
+        },
+        {
+          "act": 3,
+          "description": "Plasmalax is the former master alchemist of Gamorga, reformed by Plasmium.",
+          "flag": "Blueblood Whale",
+          "icon": "boss/Plasmalax.png",
+          "id": "plasmalax",
+          "label": "Plasmalax",
+          "link": "https://hollowknight.wiki/w/Plasmalax",
+          "mapCategory": "boss",
+          "required": 1,
+          "type": "journal"
+        },
+        {
+          "act": 3,
+          "description": "Plasmidia is a bug cursed to eternal unlife by Plasmium on Gamorga.",
+          "flag": "Blueblood Angel",
+          "icon": "boss/Plasmidia.png",
+          "id": "plasmidia",
+          "label": "Plasmidia",
+          "link": "https://hollowknight.wiki/w/Plasmidia",
+          "mapCategory": "boss",
+          "required": 1,
+          "type": "journal"
+        },
+        {
+          "act": 3,
+          "description": "Abersham the Insatiable nests atop the Pillars of the Undersea. It is the target of the Abersham the Insatiable wish.",
+          "flag": "Gull Boss",
+          "icon": "boss/Abersham_the_Insatiable.png",
+          "id": "abersham_the_insatiable",
+          "label": "Abersham the Insatiable",
+          "link": "https://hollowknight.wiki/w/Abersham_the_Insatiable",
+          "mapCategory": "boss",
+          "required": 1,
+          "type": "journal"
+        },
+        {
+          "act": 3,
+          "description": "Dreadclaw is a fabled captain sunk to the depths of the Drowned Depths.",
+          "flag": "Pirate Boss Kelp",
+          "icon": "boss/Dreadclaw.png",
+          "id": "dreadclaw",
+          "label": "Dreadclaw",
+          "link": "https://hollowknight.wiki/w/Dreadclaw",
+          "mapCategory": "boss",
+          "required": 1,
+          "type": "journal"
+        },
+        {
+          "act": 3,
+          "description": "Captain Blueblood leads the scourers who raid Pharloom Bay.",
+          "flag": "Pirate Boss",
+          "icon": "boss/Captain_Blueblood.png",
+          "id": "captain_blueblood",
+          "label": "Captain Blueblood",
+          "link": "https://hollowknight.wiki/w/Captain_Blueblood",
+          "mapCategory": "boss",
+          "required": 1,
+          "type": "journal"
         }
       ],
       "label": "Bosses"

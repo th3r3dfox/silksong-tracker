@@ -20,7 +20,12 @@ function createChangedSave() {
   const after = structuredClone(before);
   const save = after as unknown as MutableSave;
 
-  const [journalEntry] = save.playerData.EnemyJournalKillData.list;
+  const journalList = save.playerData.EnemyJournalKillData.list;
+  // Bosses and journal entries can share a name, so pick a name that appears only once.
+  const journalEntry = journalList.find(
+    (entry) =>
+      journalList.filter((other) => other.Name === entry.Name).length === 1,
+  );
   const [sceneInt] = save.sceneData.persistentInts.serializedList;
   if (journalEntry === undefined || sceneInt === undefined) {
     throw new Error("The fixture is missing a journal entry or a scene int.");
