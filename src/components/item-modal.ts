@@ -5,11 +5,11 @@ import { getActiveAnalysis } from "../manual-marks.ts";
 import type { Item } from "../types/Item.ts";
 import { createElement } from "../utils.ts";
 import { createImage, createMapPin } from "./map-pin.ts";
+import { initModalClose } from "./modal.ts";
 import { attachPanZoom } from "./pan-zoom.ts";
 
 const infoContent = getHTMLElement("info-content");
 const infoOverlay = getHTMLElement("info-overlay");
-const closeInfoModal = getHTMLElement("closeInfoModal");
 
 const MAP_VIEWER_ZOOM = 2;
 
@@ -176,17 +176,7 @@ export function showItemModal(item: Item): void {
 }
 
 export function initItemModal(): void {
-  closeInfoModal.addEventListener("click", closeItemModal);
-  infoOverlay.addEventListener("click", (e) => {
-    if (e.target === infoOverlay) {
-      closeItemModal();
-    }
-  });
-  document.addEventListener("keydown", (e) => {
-    if (e.key === "Escape") {
-      closeItemModal();
-    }
-  });
+  initModalClose(infoOverlay, closeItemModal);
 }
 
 function closeItemModal() {

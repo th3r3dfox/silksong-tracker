@@ -10,63 +10,22 @@ interface Credit {
   readonly note?: string;
 }
 
+/** GitHub usernames. */
 const CONTRIBUTORS = [
-  {
-    github: "th3r3dfox",
-    name: "th3r3dfox",
-  },
-  {
-    github: "Zamiell",
-    name: "Zamiell",
-  },
-  {
-    github: "theezeb",
-    name: "theezeb",
-  },
-  {
-    github: "BrickOyster",
-    name: "BrickOyster",
-  },
-  {
-    github: "ArEyeses79",
-    name: "ArEyeses79",
-  },
-  {
-    github: "Ben-Miller0",
-    name: "Ben-Miller0",
-  },
-  {
-    github: "Count-MHM",
-    name: "Count-MHM",
-  },
-  {
-    github: "Wyverald",
-    name: "Wyverald",
-  },
-  {
-    github: "weytools",
-    name: "weytools",
-  },
-  {
-    github: "dctabansi",
-    name: "dctabansi",
-  },
-  {
-    github: "niclake",
-    name: "niclake",
-  },
-  {
-    github: "EndergamerHUN",
-    name: "EndergamerHUN",
-  },
-  {
-    github: "saiki-k",
-    name: "saiki-k",
-  },
-  {
-    github: "DouglasAR01",
-    name: "DouglasAR01",
-  },
+  "th3r3dfox",
+  "Zamiell",
+  "theezeb",
+  "BrickOyster",
+  "ArEyeses79",
+  "Ben-Miller0",
+  "Count-MHM",
+  "Wyverald",
+  "weytools",
+  "dctabansi",
+  "niclake",
+  "EndergamerHUN",
+  "saiki-k",
+  "DouglasAR01",
 ] as const;
 
 /** People from the community who helped with testing, data or feedback. */
@@ -90,7 +49,13 @@ export function updateTabCredits(): void {
   }
   rendered = true;
 
-  fillList(contributorsList, CONTRIBUTORS);
+  fillList(
+    contributorsList,
+    CONTRIBUTORS.map((github) => ({
+      github,
+      name: github,
+    })),
+  );
   fillList(communityList, COMMUNITY);
 }
 

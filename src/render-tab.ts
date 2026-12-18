@@ -1,9 +1,4 @@
-import {
-  assertDefined,
-  assertIs,
-  assertNotNull,
-  includes,
-} from "complete-common";
+import { assertDefined } from "complete-common";
 import { onRenderRequested } from "./events.ts";
 import { updateTabCredits } from "./tabs/credits.ts";
 import { updateTabMap } from "./tabs/map.ts";
@@ -23,30 +18,19 @@ export const TABS = Object.keys(TAB_TO_UPDATE_FUNCTION) as ReadonlyArray<
 >;
 export type Tab = (typeof TABS)[number];
 
+/** Set by the sidebar before the first render. */
+let activeTab: Tab | undefined;
+
+export function setActiveTab(tab: Tab): void {
+  activeTab = tab;
+}
+
 export function initRenderTab(): void {
   onRenderRequested(renderActiveTab);
 }
 
 export function renderActiveTab(): void {
-  // Get the currently active sidebar element.
-  const activeElement = document.querySelector(".sidebar-item.is-active");
-  assertNotNull(activeElement, "Failed to get the active element.");
-  assertIs(
-    activeElement,
-    HTMLAnchorElement,
-    "The active element was not an HTML anchor element.",
-  );
-
-  // Get the active tab name.
-  const activeTab = activeElement.dataset["tab"];
-  assertDefined(
-    activeTab,
-    "Failed to get the name of the active tab from the active element.",
-  );
-  if (!includes(TABS, activeTab)) {
-    throw new TypeError(`The active tab was not valid: ${activeTab}`);
-  }
-
+  assertDefined(activeTab, "The active tab was not set.");
   runInBackground(updateTab(activeTab), `Error updating ${activeTab} tab`);
 }
 

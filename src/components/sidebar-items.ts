@@ -6,7 +6,7 @@ import {
 } from "complete-common";
 import { getHTMLElement, getHTMLElements, mainElement } from "../elements.ts";
 import type { Tab } from "../render-tab.ts";
-import { renderActiveTab, TABS } from "../render-tab.ts";
+import { renderActiveTab, setActiveTab, TABS } from "../render-tab.ts";
 
 const LOCAL_STORAGE_KEY = "activeTab";
 
@@ -63,6 +63,8 @@ function onClick(pointerEvent: PointerEvent) {
 
 /** Marks the sidebar item of a tab as active and shows only that tab's section. */
 function showTab(tab: Tab) {
+  setActiveTab(tab);
+
   for (const sidebarItem of sidebarItems) {
     sidebarItem.classList.toggle(
       "is-active",

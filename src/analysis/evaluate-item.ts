@@ -21,19 +21,62 @@ export interface ItemResult extends ItemStatusResult {
   }>;
 }
 
-/** A save file, with its scene values indexed for lookups. */
+/** The data of each entry of one or more `savedData` lists, by name. */
+type SavedData = ReadonlyMap<string, ReadonlyRecord<string, unknown>>;
+
+/** A save file, with its lists indexed for lookups. */
 export interface SaveContext {
   readonly saveData: SilksongSave;
+  readonly collectables: SavedData;
+  readonly tools: SavedData;
+  readonly quests: SavedData;
+  readonly relics: SavedData;
+  readonly materium: SavedData;
+  /** The kill count of each journal entry. */
+  readonly journalKills: ReadonlyMap<string, number>;
   readonly sceneBools: SceneValues<boolean>;
   readonly sceneInts: SceneValues<number>;
   /** The number of hits left of each rosary rock. */
   readonly geoRocks: SceneValues<number>;
 }
 
+/** When a name is listed more than once, the first entry wins. */
+function indexSavedData(...lists: readonly ObjectWithSavedData[]): SavedData {
+  const index = new Map<string, ReadonlyRecord<string, unknown>>();
+  for (const list of lists) {
+    for (const { Data, Name } of list.savedData) {
+      if (!index.has(Name)) {
+        index.set(Name, Data);
+      }
+    }
+  }
+
+  return index;
+}
+
+function indexJournalKills(
+  playerData: SilksongSave["playerData"],
+): ReadonlyMap<string, number> {
+  const kills = new Map<string, number>();
+  for (const { Name, Record } of playerData.EnemyJournalKillData.list) {
+    if (!kills.has(Name)) {
+      kills.set(Name, Record.Kills);
+    }
+  }
+
+  return kills;
+}
+
 export function createSaveContext(saveData: SilksongSave): SaveContext {
-  const { sceneData } = saveData;
+  const { playerData, sceneData } = saveData;
   return {
     saveData,
+    collectables: indexSavedData(playerData.Collectables),
+    tools: indexSavedData(playerData.Tools, playerData.ToolEquips),
+    quests: indexSavedData(playerData.QuestCompletionData),
+    relics: indexSavedData(playerData.Relics, playerData.MementosDeposited),
+    materium: indexSavedData(playerData.MateriumCollected),
+    journalKills: indexJournalKills(playerData),
     sceneBools: indexSceneList(sceneData.persistentBools),
     sceneInts: indexSceneList(sceneData.persistentInts),
     geoRocks: indexSceneList(sceneData.geoRocks),
@@ -91,20 +134,6 @@ function isSceneBoolSet(
   return getSceneValue(save?.sceneBools, scene, id) === true;
 }
 
-function findSavedData(
-  lists: ReadonlyArray<ObjectWithSavedData | undefined>,
-  name: string,
-): ReadonlyRecord<string, unknown> | undefined {
-  for (const list of lists) {
-    const entry = list?.savedData.find((element) => element.Name === name);
-    if (entry !== undefined) {
-      return entry.Data;
-    }
-  }
-
-  return undefined;
-}
-
 function hasVisited(save: SaveContext | undefined, scene: string): boolean {
   return save?.saveData.playerData.scenesVisited.includes(scene) ?? false;
 }
@@ -153,8 +182,6 @@ function evaluateStatus(
   item: Item,
   save: SaveContext | undefined,
 ): ItemStatusResult & { readonly value?: number } {
-  const playerData = save?.saveData.playerData;
-
   switch (item.type) {
     case "flag":
     case "flagInt":
@@ -181,7 +208,7 @@ function evaluateStatus(
     }
 
     case "collectable": {
-      const data = findSavedData([playerData?.Collectables], item.flag);
+      const data = save?.collectables.get(item.flag);
       const amount = data === undefined ? undefined : toNumber(data["Amount"]);
       return {
         ...doneIf(amount !== undefined && amount > 0),
@@ -190,15 +217,12 @@ function evaluateStatus(
     }
 
     case "tool": {
-      const data = findSavedData(
-        [playerData?.Tools, playerData?.ToolEquips],
-        item.flag,
-      );
+      const data = save?.tools.get(item.flag);
       return doneIf(data?.["IsUnlocked"] === true);
     }
 
     case "quest": {
-      const data = findSavedData([playerData?.QuestCompletionData], item.flag);
+      const data = save?.quests.get(item.flag);
       if (data?.["IsCompleted"] === true) {
         return DONE;
       }
@@ -206,10 +230,7 @@ function evaluateStatus(
     }
 
     case "journal": {
-      const entry = playerData?.EnemyJournalKillData.list.find(
-        (element) => element.Name === item.flag,
-      );
-      const kills = toNumber(entry?.Record.Kills);
+      const kills = save?.journalKills.get(item.flag) ?? 0;
       if (kills >= item.required) {
         return {
           ...DONE,
@@ -223,10 +244,7 @@ function evaluateStatus(
     }
 
     case "relic": {
-      const data = findSavedData(
-        [playerData?.Relics, playerData?.MementosDeposited],
-        item.flag,
-      );
+      const data = save?.relics.get(item.flag);
       if (data?.["IsDeposited"] === true) {
         return DONE;
       }
@@ -237,7 +255,7 @@ function evaluateStatus(
     }
 
     case "materium": {
-      const data = findSavedData([playerData?.MateriumCollected], item.flag);
+      const data = save?.materium.get(item.flag);
       if (data?.["HasSeenInRelicBoard"] === true) {
         return DONE;
       }

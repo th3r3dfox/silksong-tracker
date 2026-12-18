@@ -6,6 +6,7 @@ import {
   uploadOverlay,
 } from "../elements.ts";
 import { copyToClipboard, runInBackground, showToast } from "../utils.ts";
+import { initModalClose } from "./modal.ts";
 import {
   getDroppedFileHandle,
   loadDroppedFile,
@@ -29,16 +30,8 @@ const STEAM_CLOUD_URL =
   "https://store.steampowered.com/account/remotestorageapp/?appid=1030300";
 
 export function initUploadModal(): void {
-  const closeUploadModalFunc = () => {
-    uploadOverlay.classList.add("hidden");
-  };
-
-  closeUploadModal.addEventListener("click", closeUploadModalFunc);
-  uploadOverlay.addEventListener("click", (e) => {
-    if (e.target === uploadOverlay) {
-      closeUploadModalFunc();
-    }
-  });
+  closeUploadModal.addEventListener("click", closeModal);
+  initModalClose(uploadOverlay, closeModal);
 
   dropzone.addEventListener("click", openFilePicker);
   dropzone.addEventListener("keydown", (e) => {
@@ -99,12 +92,6 @@ export function initUploadModal(): void {
   }
   window.addEventListener("focus", refreshCursor);
 
-  document.addEventListener("keydown", (e) => {
-    if (e.key === "Escape") {
-      closeUploadModalFunc();
-    }
-  });
-
   const pills = getHTMLElements(document, ".pill");
   for (const btn of pills) {
     btn.addEventListener("click", () => {
@@ -127,6 +114,10 @@ export function initUploadModal(): void {
       );
     });
   }
+}
+
+function closeModal() {
+  uploadOverlay.classList.add("hidden");
 }
 
 function openFilePicker() {
