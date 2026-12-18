@@ -1,4 +1,4 @@
-import { isObtainedIn } from "../analysis/category.ts";
+import { isObtainedIn, matchesMode } from "../analysis/category.ts";
 import { ALL_ITEMS } from "../analysis/items.ts";
 import {
   getAssetSrc,
@@ -54,6 +54,7 @@ function renderWorldMapPins() {
     if (
       item.mapCategory === undefined
       || !activeFilters.has(item.mapCategory)
+      || !matchesMode(analysis, item)
     ) {
       continue;
     }
