@@ -1114,12 +1114,12 @@ main::-webkit-scrollbar-thumb:hover {
   display: none !important;
 }
 
-#modeBanner.hidden {
+#mode-banner.hidden {
   opacity: 0;
   pointer-events: none;
 }
 
-#modeBanner.steel {
+#mode-banner.steel {
   background: #1a1b1c;
   border: 1px solid #6e7680;
   color: #ccd5db;
@@ -1129,7 +1129,7 @@ main::-webkit-scrollbar-thumb:hover {
   animation: modeBannerBlinkSteel 1.2s infinite alternate;
 }
 
-#modeBanner .mode-icon {
+#mode-banner .mode-icon {
   height: 20px;
   width: 20px;
   vertical-align: middle;
@@ -1638,7 +1638,7 @@ main::-webkit-scrollbar-thumb:hover {
   z-index: 4000;
 }
 
-#modeBanner {
+#mode-banner {
   flex-shrink: 0;
   background: var(--gold-bg);
   border: 2px solid var(--gold-border);
@@ -1683,7 +1683,7 @@ main::-webkit-scrollbar-thumb:hover {
   }
 }
 
-#modeBanner:empty {
+#mode-banner:empty {
   display: none;
 }
 
@@ -1711,14 +1711,14 @@ main::-webkit-scrollbar-thumb:hover {
   touch-action: none;
 }
 
-#worldMapInner {
+#world-map-inner {
   position: relative;
   left: auto;
   top: auto;
   transform: none;
 }
 
-#worldMapStage {
+#world-map-stage {
   position: absolute;
   left: 50%;
   top: 50%;
@@ -1733,7 +1733,7 @@ main::-webkit-scrollbar-thumb:hover {
   cursor: grabbing;
 }
 
-#worldMap {
+#world-map {
   display: block;
   flex-shrink: 0;
 
@@ -1848,7 +1848,7 @@ main::-webkit-scrollbar-thumb:hover {
   object-position: bottom center;
 }
 
-#mapPinsOverlay {
+#map-pins-overlay {
   position: absolute;
   top: 0;
   left: 0;

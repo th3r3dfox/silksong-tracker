@@ -9,7 +9,7 @@ import { getSaveAnalysis } from "../save-store.ts";
 import { showToast } from "../utils.ts";
 import { clearSaveFile } from "./save-file-watcher.ts";
 
-const clearDataBtn = getHTMLElementOfType("clearDataBtn", HTMLButtonElement);
+const clearDataBtn = getHTMLElementOfType("clear-data-btn", HTMLButtonElement);
 
 const ENABLED_TITLE = "Reset all data";
 const DISABLED_TITLE = "Nothing to reset";

@@ -2,11 +2,11 @@ import type { SaveAnalysis } from "../analysis/analyze-save.ts";
 import { getAssetSrc } from "../asset-paths.ts";
 import { createElement, getHTMLElement } from "../elements.ts";
 
-const shardsValue = getHTMLElement("shardsValue");
-const rosariesValue = getHTMLElement("rosariesValue");
-const playtimeValue = getHTMLElement("playtimeValue");
-const modeBanner = getHTMLElement("modeBanner");
-const completionValue = getHTMLElement("completionValue");
+const shardsValue = getHTMLElement("shards-value");
+const rosariesValue = getHTMLElement("rosaries-value");
+const playtimeValue = getHTMLElement("playtime-value");
+const modeBanner = getHTMLElement("mode-banner");
+const completionValue = getHTMLElement("completion-value");
 
 /** Shows the stats and mode of the loaded save in the header, or resets them. */
 export function renderSaveHeader(analysis: SaveAnalysis | undefined): void {

@@ -13,8 +13,8 @@ import {
   pickSaveFile,
 } from "./save-file-watcher.ts";
 
-const fileInput = getHTMLElementOfType("fileInput", HTMLInputElement);
-const closeUploadModal = getHTMLElement("closeUploadModal");
+const fileInput = getHTMLElementOfType("file-input", HTMLInputElement);
+const closeUploadModal = getHTMLElement("close-upload-modal");
 
 /** Keyed by the `data-platform` attribute of the buttons. */
 const SAVE_PATHS: ReadonlyMap<string, string> = new Map([

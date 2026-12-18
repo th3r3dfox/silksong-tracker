@@ -8,7 +8,7 @@ const hideMapFiltersButton = getHTMLElement("toggle-map-filters");
 const mapSidebar = getHTMLElement("map-sidebar");
 const mapFiltersBody = getHTMLElement("map-filters-body");
 const mapWrapper = getHTMLElement("map-wrapper");
-const worldMapStage = getHTMLElement("worldMapStage");
+const worldMapStage = getHTMLElement("world-map-stage");
 
 /** The world map fills this much of the viewport when fitted. */
 const FIT_RATIO = 0.9;

@@ -88,6 +88,6 @@ export function createImage(
 }
 
 export const dropzone = getHTMLElement("dropzone");
-export const uploadOverlay = getHTMLElement("uploadOverlay");
-export const worldMap = getHTMLElementOfType("worldMap", HTMLImageElement);
+export const uploadOverlay = getHTMLElement("upload-overlay");
+export const worldMap = getHTMLElementOfType("world-map", HTMLImageElement);
 export const mainElement = getHTMLElement("main");

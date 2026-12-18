@@ -23,7 +23,7 @@ const hideAllMapFilters = getHTMLElement("hide-all-filters");
 const mapFilters = getHTMLElement("map-filters");
 const mapSearchCount = getHTMLElement("map-search-count");
 const mapSearch = getHTMLElementOfType("map-search", HTMLInputElement);
-const mapPinsOverlay = getHTMLElement("mapPinsOverlay");
+const mapPinsOverlay = getHTMLElement("map-pins-overlay");
 const mapActSelector = getHTMLElementOfType(
   "map-act-select",
   HTMLSelectElement,

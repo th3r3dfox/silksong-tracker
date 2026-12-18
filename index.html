@@ -173,7 +173,7 @@
 
     <div class="main-wrapper">
       <header id="topbar" class="topbar">
-        <div id="modeBanner"></div>
+        <div id="mode-banner"></div>
 
         <div class="topbar-right">
           <!--  Act Filter -->
@@ -213,9 +213,9 @@
           <button id="reload-save" class="btn-primary hidden">
             <i class="fa-solid fa-rotate"></i> Reload
           </button>
-          <input type="file" id="fileInput" hidden />
+          <input type="file" id="file-input" hidden />
 
-          <button id="clearDataBtn" class="btn-reset" title="Reset all data">
+          <button id="clear-data-btn" class="btn-reset" title="Reset all data">
             <i class="fa-solid fa-trash-can"></i> Reset
           </button>
         </div>
@@ -240,19 +240,19 @@
           <div id="main-stats" class="main-stats">
             <div class="completion">
               <span class="label">Completion:</span>
-              <span id="completionValue">0%</span>
+              <span id="completion-value">0%</span>
             </div>
             <div class="playtime">
               <span class="label">Play Time:</span>
-              <span id="playtimeValue">0h 00m</span>
+              <span id="playtime-value">0h 00m</span>
             </div>
             <div class="rosaries">
               <span class="label">Rosaries:</span>
-              <span id="rosariesValue">0</span>
+              <span id="rosaries-value">0</span>
             </div>
             <div class="shards">
               <span class="label">Shell Shards:</span>
-              <span id="shardsValue">0</span>
+              <span id="shards-value">0</span>
             </div>
           </div>
 
@@ -437,16 +437,16 @@
           </div>
 
           <div id="map-wrapper" class="map-wrapper">
-            <div id="worldMapStage">
-              <div id="worldMapInner" class="world-map-inner">
+            <div id="world-map-stage">
+              <div id="world-map-inner" class="world-map-inner">
                 <img
-                  id="worldMap"
+                  id="world-map"
                   src="/assets/ui/labelled_map_act3.webp"
                   alt="Map of Pharloom - Act 3"
                   loading="lazy"
                   draggable="false"
                 />
-                <div id="mapPinsOverlay"></div>
+                <div id="map-pins-overlay"></div>
               </div>
             </div>
           </div>
@@ -502,18 +502,18 @@
         <script type="module" src="./src/main.ts"></script>
 
         <div
-          id="uploadOverlay"
+          id="upload-overlay"
           class="overlay hidden"
           role="dialog"
           aria-modal="true"
-          aria-labelledby="uploadTitle"
+          aria-labelledby="upload-title"
         >
           <div class="modal">
             <div class="modal-header">
-              <h3 id="uploadTitle">Upload your save file</h3>
+              <h3 id="upload-title">Upload your save file</h3>
               <button
                 class="modal-close"
-                id="closeUploadModal"
+                id="close-upload-modal"
                 aria-label="Close"
               >
                 ✕
