@@ -64,7 +64,9 @@ function stopPolling() {
 
 async function loadIfChanged(handle: FileSystemFileHandle) {
   const file = await handle.getFile();
-  if (file.lastModified === lastModified) {
+
+  // Another file may have been opened, or the save cleared, while the file was being read.
+  if (watchedHandle !== handle || file.lastModified === lastModified) {
     return;
   }
 
@@ -144,6 +146,11 @@ async function reloadSaveFile() {
   } catch (error) {
     console.error("[save] Failed to read the save file:", error);
     showToast("The save file could not be read. Please try again.");
+    return;
+  }
+
+  // The same can happen while the file was being read.
+  if (watchedHandle !== handle) {
     return;
   }
 

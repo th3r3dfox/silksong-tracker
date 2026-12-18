@@ -68,6 +68,18 @@ async function openPageWithFile(handle: FakeHandle) {
   return watcher;
 }
 
+/** Makes the next read of the file wait until the returned function is called. */
+function delayNextRead(handle: FakeHandle) {
+  const { promise, resolve } = Promise.withResolvers<{
+    lastModified: number;
+  }>();
+  handle.getFile.mockReturnValueOnce(promise);
+  return async () => {
+    resolve({ lastModified: 2 });
+    await vi.advanceTimersByTimeAsync(0);
+  };
+}
+
 async function waitForPoll() {
   await vi.advanceTimersByTimeAsync(POLL_INTERVAL_MS);
 }
@@ -141,6 +153,32 @@ describe("watching", () => {
     expect(mocks.clearAllData).toHaveBeenCalledOnce();
   });
 
+  test("ignores a read that finishes after the save is cleared", async () => {
+    const handle = new FakeHandle();
+    const watcher = await openPageWithFile(handle);
+    const finishRead = delayNextRead(handle);
+    await waitForPoll();
+
+    watcher.clearSaveFile();
+    await finishRead();
+    expect(mocks.handleSaveFile).not.toHaveBeenCalled();
+  });
+
+  test("ignores a read that finishes after another file is opened", async () => {
+    const handle = new FakeHandle();
+    const watcher = await openPageWithFile(handle);
+    const finishRead = delayNextRead(handle);
+    await waitForPoll();
+
+    await watcher.loadDroppedFile(
+      undefined,
+      Promise.resolve(new FakeHandle() as unknown as FileSystemHandle),
+    );
+    mocks.handleSaveFile.mockClear();
+    await finishRead();
+    expect(mocks.handleSaveFile).not.toHaveBeenCalled();
+  });
+
   test("does not start for a file that is not a valid save", async () => {
     mocks.handleSaveFile.mockResolvedValue(false);
     const handle = new FakeHandle();
@@ -167,6 +205,18 @@ describe("Reload button", () => {
     handle.lastModified = 2;
     await waitForPoll();
     expect(mocks.handleSaveFile).toHaveBeenCalledOnce();
+  });
+
+  test("ignores a read that finishes after the save is cleared", async () => {
+    const handle = new FakeHandle();
+    const watcher = await openPageWithFile(handle);
+    watcher.initSaveFileWatcher();
+    const finishRead = delayNextRead(handle);
+    await clickReload();
+
+    watcher.clearSaveFile();
+    await finishRead();
+    expect(mocks.handleSaveFile).not.toHaveBeenCalled();
   });
 
   test("does not read the file without permission", async () => {
