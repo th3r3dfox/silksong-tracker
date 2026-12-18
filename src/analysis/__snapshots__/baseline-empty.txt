@@ -41,9 +41,9 @@ sceneBool:spool-fragment-15:Spool Fragment #15 unlocked=false done=false accepte
 sceneBool:spool-fragment-16:Spool Fragment #16 unlocked=false done=false accepted=false
 sceneBool:spool-fragment-17:Spool Fragment #17 unlocked=false done=false accepted=false
 flag:spool-fragment-18:Spool Fragment #18 unlocked=false done=false accepted=false
-sceneVisited:silk-heart-1:Silk Heart #1 unlocked=false done=false accepted=false
-sceneVisited:silk-heart-2:Silk Heart #2 unlocked=false done=false accepted=false
-sceneVisited:silk-heart-3:Silk Heart #3 unlocked=false done=false accepted=false
+anyOf:silk-heart-1:Silk Heart #1 unlocked=false done=false accepted=false
+anyOf:silk-heart-2:Silk Heart #2 unlocked=false done=false accepted=false
+anyOf:silk-heart-3:Silk Heart #3 unlocked=false done=false accepted=false
 collectable:everbloom:Everbloom unlocked=false done=false accepted=false
 flag:bind-eva:Bind Eva unlocked=false done=false accepted=false
 tool:crest-hunter:Hunter Crest unlocked=false done=false accepted=false

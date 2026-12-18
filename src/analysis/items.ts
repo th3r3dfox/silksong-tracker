@@ -105,6 +105,11 @@ export function migrateManualKey(key: string): string {
     return key;
   }
 
+  // The Silk Hearts changed from "sceneVisited" to "anyOf".
+  if (type === "sceneVisited" && id.startsWith("silk-heart-")) {
+    return `anyOf:${id}`;
+  }
+
   // The Shardillard kills changed from "sceneBool" to "sceneInt".
   if (type === "sceneBool" && id.startsWith("Shardillard_")) {
     return `sceneInt:${id}`;

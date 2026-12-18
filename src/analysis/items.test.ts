@@ -33,6 +33,15 @@ describe("migrateManualKey", () => {
     );
   });
 
+  test("maps the Silk Hearts to their new type", () => {
+    expect(migrateManualKey("sceneVisited:silk-heart-1:Silk Heart #1")).toBe(
+      "anyOf:silk-heart-1",
+    );
+    expect(migrateManualKey("sceneVisited:silk-heart-3")).toBe(
+      "anyOf:silk-heart-3",
+    );
+  });
+
   test("every renamed key points to an existing item", () => {
     const keys = new Set(collectAllItems().map((item) => getManualKey(item)));
     for (const oldKey of [

@@ -41,17 +41,17 @@ sceneBool:spool-fragment-15:Spool Fragment #15 unlocked=true done=true accepted=
 sceneBool:spool-fragment-16:Spool Fragment #16 unlocked=false done=false accepted=false
 sceneBool:spool-fragment-17:Spool Fragment #17 unlocked=true done=true accepted=false
 flag:spool-fragment-18:Spool Fragment #18 unlocked=false done=false accepted=false
-sceneVisited:silk-heart-1:Silk Heart #1 unlocked=true done=true accepted=false
-sceneVisited:silk-heart-2:Silk Heart #2 unlocked=true done=true accepted=false
-sceneVisited:silk-heart-3:Silk Heart #3 unlocked=true done=true accepted=false
+anyOf:silk-heart-1:Silk Heart #1 unlocked=true done=true accepted=false
+anyOf:silk-heart-2:Silk Heart #2 unlocked=true done=true accepted=false
+anyOf:silk-heart-3:Silk Heart #3 unlocked=true done=true accepted=false
 collectable:everbloom:Everbloom unlocked=true done=true accepted=false
 flag:bind-eva:Bind Eva unlocked=false done=false accepted=false
-tool:crest-hunter:Hunter Crest unlocked=true done=true accepted=false
-tool:crest-reaper:Reaper Crest unlocked=false done=false accepted=false
-tool:crest-wanderer:Wanderer Crest unlocked=true done=true accepted=false
-tool:crest-beast:Beast Crest unlocked=false done=false accepted=false
-tool:crest-witch:Witch Crest unlocked=true done=true accepted=false
-tool:crest-architect:Architect Crest unlocked=false done=false accepted=false
+tool:crest-hunter:Hunter Crest unlocked=false done=false accepted=false
+tool:crest-reaper:Reaper Crest unlocked=true done=true accepted=false
+tool:crest-wanderer:Wanderer Crest unlocked=false done=false accepted=false
+tool:crest-beast:Beast Crest unlocked=true done=true accepted=false
+tool:crest-witch:Witch Crest unlocked=false done=false accepted=false
+tool:crest-architect:Architect Crest unlocked=true done=true accepted=false
 tool:crest-shaman:Shaman Crest unlocked=true done=true accepted=false
 tool:crest-seafarer:Seafarer Crest unlocked=true done=true accepted=false
 tool:silkspear:Silkspear unlocked=true done=true accepted=false
@@ -61,14 +61,14 @@ tool:sharpdart:Sharpdart unlocked=true done=true accepted=false
 tool:rune-rage:Rune Rage unlocked=true done=true accepted=false
 tool:pale-nails:Pale Nails unlocked=true done=true accepted=false
 level:tool-pouch-0:Base Tool Pouch unlocked=true done=true accepted=false
-flag:tool-pouch-1:Tool Pouch Upgrade #1 unlocked=true done=true accepted=false
+flag:tool-pouch-1:Tool Pouch Upgrade #1 unlocked=false done=false accepted=false
 anyOf:tool-pouch-2:Tool Pouch Upgrade #2 unlocked=true done=true accepted=false
-quest:tool-pouch-3:Tool Pouch Upgrade #3 unlocked=true done=true accepted=false
+quest:tool-pouch-3:Tool Pouch Upgrade #3 unlocked=false done=false accepted=false
 sceneBool:tool-pouch-4:Tool Pouch Upgrade #4 unlocked=false done=false accepted=false
 level:crafting-kit-0:Base Crafting Kit unlocked=true done=true accepted=false
-flag:crafting-kit-1:Crafting Kit Upgrade #1 unlocked=false done=false accepted=false
+flag:crafting-kit-1:Crafting Kit Upgrade #1 unlocked=true done=true accepted=false
 quest:crafting-kit-2:Crafting Kit Upgrade #2 unlocked=true done=true accepted=false
-flag:crafting-kit-3:Crafting Kit Upgrade #3 unlocked=true done=true accepted=false
+flag:crafting-kit-3:Crafting Kit Upgrade #3 unlocked=false done=false accepted=false
 flag:crafting-kit-4:Crafting Kit Upgrade #4 unlocked=false done=false accepted=false
 flag:ability-swift-step:Swift Step unlocked=false done=false accepted=false
 flag:ability-cling-grip:Cling Grip unlocked=false done=false accepted=false
@@ -77,160 +77,160 @@ flag:ability-clawline:Clawline unlocked=false done=false accepted=false
 flag:ability-silk-soar:Silk Soar unlocked=false done=false accepted=false
 flag:ability-needle-strike:Needle Strike unlocked=false done=false accepted=false
 tool:red-straight-pin:Straight Pin unlocked=false done=false accepted=false
-tool:red-threefold-pin:Threefold Pin unlocked=false done=false accepted=false
-tool:red-sting-shard:Sting Shard unlocked=true done=true accepted=false
+tool:red-threefold-pin:Threefold Pin unlocked=true done=true accepted=false
+tool:red-sting-shard:Sting Shard unlocked=false done=false accepted=false
 tool:red-tacks:Tacks unlocked=false done=false accepted=false
-tool:red-throwing-ring:Throwing Ring unlocked=false done=false accepted=false
-tool:red-longpin:Longpin unlocked=true done=true accepted=false
-tool:red-curveclaw:Curveclaw unlocked=false done=false accepted=false
+tool:red-throwing-ring:Throwing Ring unlocked=true done=true accepted=false
+tool:red-longpin:Longpin unlocked=false done=false accepted=false
+tool:red-curveclaw:Curveclaw unlocked=true done=true accepted=false
 tool:red-curveclaw-upgrade:Curvesickle unlocked=true done=true accepted=false
 tool:red-pimpillo:Pimpillo unlocked=true done=true accepted=false
-tool:red-silkshot-architect:Silkshot (Architect) unlocked=true done=true accepted=false
+tool:red-silkshot-architect:Silkshot (Architect) unlocked=false done=false accepted=false
 tool:red-silkshot-forge:Silkshot (Forge) unlocked=false done=false accepted=false
 tool:red-silkshot-weaver:Silkshot (Weaver) unlocked=false done=false accepted=false
-tool:red-conchcutter:Conchcutter unlocked=false done=false accepted=false
-tool:red-delvers-drill:Delver's Drill unlocked=true done=true accepted=false
-tool:red-cogwork-wheel:Cogwork Wheel unlocked=false done=false accepted=false
+tool:red-conchcutter:Conchcutter unlocked=true done=true accepted=false
+tool:red-delvers-drill:Delver's Drill unlocked=false done=false accepted=false
+tool:red-cogwork-wheel:Cogwork Wheel unlocked=true done=true accepted=false
 tool:red-voltvessels:Voltvessels unlocked=true done=true accepted=false
 tool:red-cogfly:CogFly unlocked=true done=true accepted=false
 tool:red-rosary-cannon:Rosary Cannon unlocked=true done=true accepted=false
-tool:red-flintslate:Flintslate unlocked=true done=true accepted=false
-tool:red-plasmium-phial:Plasmium Phial unlocked=false done=false accepted=false
+tool:red-flintslate:Flintslate unlocked=false done=false accepted=false
+tool:red-plasmium-phial:Plasmium Phial unlocked=true done=true accepted=false
 tool:red-flea-brew:Flea Brew unlocked=true done=true accepted=false
 tool:red-linecaster:Linecaster unlocked=true done=true accepted=false
-tool:red-saltpillo:Saltpillo unlocked=true done=true accepted=false
-tool:blue-druids-eye:Druid's Eye unlocked=false done=false accepted=false
-tool:blue-druids-eyes:Druid's Eyes unlocked=true done=true accepted=false
-tool:blue-magma-bell:Magma Bell unlocked=false done=false accepted=false
+tool:red-saltpillo:Saltpillo unlocked=false done=false accepted=false
+tool:blue-druids-eye:Druid's Eye unlocked=true done=true accepted=false
+tool:blue-druids-eyes:Druid's Eyes unlocked=false done=false accepted=false
+tool:blue-magma-bell:Magma Bell unlocked=true done=true accepted=false
 tool:blue-warding-bell:Warding Bell unlocked=true done=true accepted=false
-tool:blue-pollip-pouch:Pollip Pouch unlocked=true done=true accepted=false
+tool:blue-pollip-pouch:Pollip Pouch unlocked=false done=false accepted=false
 tool:blue-fractured-mask:Fractured Mask unlocked=false done=false accepted=false
-tool:blue-multibinder:Multibinder unlocked=false done=false accepted=false
-tool:blue-weavelight:Weavelight unlocked=true done=true accepted=false
+tool:blue-multibinder:Multibinder unlocked=true done=true accepted=false
+tool:blue-weavelight:Weavelight unlocked=false done=false accepted=false
 tool:blue-sawtooth-circlet:Sawtooth Circlet unlocked=false done=false accepted=false
 tool:blue-injector-band:Injector Band unlocked=false done=false accepted=false
 tool:blue-spool-extender:Spool Extender unlocked=false done=false accepted=false
-tool:blue-reserve-bind:Reserve Bind unlocked=false done=false accepted=false
-tool:blue-claw-mirror:Claw Mirror unlocked=true done=true accepted=false
+tool:blue-reserve-bind:Reserve Bind unlocked=true done=true accepted=false
+tool:blue-claw-mirror:Claw Mirror unlocked=false done=false accepted=false
 tool:blue-claw-mirrors:Claw Mirrors unlocked=false done=false accepted=false
-tool:blue-memory-crystal:Memory Crystal unlocked=false done=false accepted=false
+tool:blue-memory-crystal:Memory Crystal unlocked=true done=true accepted=false
 tool:blue-snitch-pick:Snitch Pick unlocked=true done=true accepted=false
-tool:blue-volt-filament:Volt Filament unlocked=true done=true accepted=false
+tool:blue-volt-filament:Volt Filament unlocked=false done=false accepted=false
 tool:blue-quick-sling:Quick Sling unlocked=false done=false accepted=false
-tool:blue-wreath-of-purity:Wreath of Purity unlocked=false done=false accepted=false
-tool:blue-longclaw:Longclaw unlocked=true done=true accepted=false
+tool:blue-wreath-of-purity:Wreath of Purity unlocked=true done=true accepted=false
+tool:blue-longclaw:Longclaw unlocked=false done=false accepted=false
 tool:blue-wispfire-lantern:Wispfire Lantern unlocked=false done=false accepted=false
-tool:blue-egg-of-flealia:Egg of Flealia unlocked=false done=false accepted=false
+tool:blue-egg-of-flealia:Egg of Flealia unlocked=true done=true accepted=false
 tool:blue-pin-badge:Pin Badge unlocked=true done=true accepted=false
-tool:blue-salt-satchel:Salt Satchel unlocked=true done=true accepted=false
+tool:blue-salt-satchel:Salt Satchel unlocked=false done=false accepted=false
 tool:blue-deep-pearl:Deep Pearl unlocked=false done=false accepted=false
 tool:yellow-compass:Compass unlocked=false done=false accepted=false
-tool:yellow-shard-pendant:Shard Pendant unlocked=false done=false accepted=false
-tool:yellow-magnetite-brooch:Magnetite Brooch unlocked=true done=true accepted=false
-tool:yellow-weighted-belt:Weighted Belt unlocked=false done=false accepted=false
-tool:yellow-barbed-bracelet:Barbed Bracelet unlocked=true done=true accepted=false
+tool:yellow-shard-pendant:Shard Pendant unlocked=true done=true accepted=false
+tool:yellow-magnetite-brooch:Magnetite Brooch unlocked=false done=false accepted=false
+tool:yellow-weighted-belt:Weighted Belt unlocked=true done=true accepted=false
+tool:yellow-barbed-bracelet:Barbed Bracelet unlocked=false done=false accepted=false
 tool:yellow-dead-bugs-purse:Dead Bug's Purse unlocked=false done=false accepted=false
-tool:yellow-shell-satchel:Shell Satchel unlocked=false done=false accepted=false
+tool:yellow-shell-satchel:Shell Satchel unlocked=true done=true accepted=false
 tool:yellow-magnetite-dice:Magnetite Dice unlocked=true done=true accepted=false
-tool:yellow-scuttlebrace:Scuttlebrace unlocked=true done=true accepted=false
+tool:yellow-scuttlebrace:Scuttlebrace unlocked=false done=false accepted=false
 tool:yellow-ascendants-grip:Ascendant's Grip unlocked=false done=false accepted=false
-tool:yellow-spider-strings:Spider Strings unlocked=false done=false accepted=false
+tool:yellow-spider-strings:Spider Strings unlocked=true done=true accepted=false
 tool:yellow-silkspeed-anklets:Silkspeed Anklets unlocked=true done=true accepted=false
-tool:yellow-thiefs-mark:Thief's Mark unlocked=true done=true accepted=false
+tool:yellow-thiefs-mark:Thief's Mark unlocked=false done=false accepted=false
 tool:yellow-trextant:Trextant unlocked=false done=false accepted=false
-flag:ability-hunters-cloak:Hunter's Cloak unlocked=true done=true accepted=false
-flag:ability-drifters-cloak:Drifter's Cloak unlocked=true done=true accepted=false
+flag:ability-hunters-cloak:Hunter's Cloak unlocked=false done=false accepted=false
+flag:ability-drifters-cloak:Drifter's Cloak unlocked=false done=false accepted=false
 flag:ability-faydown-cloak:Faydown Cloak unlocked=false done=false accepted=false
 key:key-simple-1:Simple Key #1 unlocked=false done=false accepted=false
-key:key-simple-2:Simple Key #2 unlocked=false done=false accepted=false
-key:key-simple-3:Simple Key #3 unlocked=true done=true accepted=false
-sceneBool:key-simple-4:Simple Key #4 unlocked=false done=false accepted=false
+key:key-simple-2:Simple Key #2 unlocked=true done=true accepted=false
+key:key-simple-3:Simple Key #3 unlocked=false done=false accepted=false
+sceneBool:key-simple-4:Simple Key #4 unlocked=true done=true accepted=false
 key:key-simple-5:Simple Key #5 unlocked=true done=true accepted=false
-key:key-gate:Diving Bell Key unlocked=true done=true accepted=false
+key:key-gate:Diving Bell Key unlocked=false done=false accepted=false
 key:key-white:White Key unlocked=true done=true accepted=false
 key:key-surgeon:Surgeon's Key unlocked=false done=false accepted=false
 key:key-apostate:Key of Apostate unlocked=false done=false accepted=false
 key:key-indolent:Key of Indolent unlocked=false done=false accepted=false
 key:key-heretic:Key of Heretic unlocked=false done=false accepted=false
 key:key-architect:Architect's Key unlocked=false done=false accepted=false
-key:key-brig:Brig Key unlocked=false done=false accepted=false
-key:key-bedchamber:Bedchamber Key unlocked=true done=true accepted=false
-sceneBool:key-researcher:Researcher's Key unlocked=false done=false accepted=false
+key:key-brig:Brig Key unlocked=true done=true accepted=false
+key:key-bedchamber:Bedchamber Key unlocked=false done=false accepted=false
+sceneBool:key-researcher:Researcher's Key unlocked=true done=true accepted=false
 sceneBool:memory-locket-1:Memory Locket 1 unlocked=true done=true accepted=false
-sceneBool:memory-locket-2:Memory Locket 2 unlocked=true done=true accepted=false
+sceneBool:memory-locket-2:Memory Locket 2 unlocked=false done=false accepted=false
 flag:memory-locket-3:Memory Locket 3 unlocked=false done=false accepted=false
 sceneBool:memory-locket-4:Memory Locket 4 unlocked=false done=false accepted=false
-quest:memory-locket-5:Memory Locket 5 unlocked=true done=true accepted=false
-flag:memory-locket-6:Memory Locket 6 unlocked=true done=true accepted=false
-sceneBool:memory-locket-7:Memory Locket 7 unlocked=false done=false accepted=false
-sceneBool:memory-locket-8:Memory Locket 8 unlocked=true done=true accepted=false
-sceneBool:memory-locket-9:Memory Locket 9 unlocked=false done=false accepted=false
+quest:memory-locket-5:Memory Locket 5 unlocked=false done=false accepted=false
+flag:memory-locket-6:Memory Locket 6 unlocked=false done=false accepted=false
+sceneBool:memory-locket-7:Memory Locket 7 unlocked=true done=true accepted=false
+sceneBool:memory-locket-8:Memory Locket 8 unlocked=false done=false accepted=false
+sceneBool:memory-locket-9:Memory Locket 9 unlocked=true done=true accepted=false
 sceneBool:memory-locket-10:Memory Locket 10 unlocked=true done=true accepted=false
 sceneBool:memory-locket-11:Memory Locket 11 unlocked=true done=true accepted=false
 sceneBool:memory-locket-12:Memory Locket 12 unlocked=true done=true accepted=false
-sceneBool:memory-locket-13:Memory Locket 13 unlocked=true done=true accepted=false
-sceneBool:memory-locket-14:Memory Locket 14 unlocked=false done=false accepted=false
-sceneBool:memory-locket-15:Memory Locket 15 unlocked=true done=true accepted=false
-sceneBool:memory-locket-16:Memory Locket 16 unlocked=false done=false accepted=false
-sceneBool:memory-locket-17:Memory Locket 17 unlocked=true done=true accepted=false
-sceneBool:memory-locket-18:Memory Locket 18 unlocked=false done=false accepted=false
-sceneBool:memory-locket-19:Memory Locket 19 unlocked=true done=true accepted=false
+sceneBool:memory-locket-13:Memory Locket 13 unlocked=false done=false accepted=false
+sceneBool:memory-locket-14:Memory Locket 14 unlocked=true done=true accepted=false
+sceneBool:memory-locket-15:Memory Locket 15 unlocked=false done=false accepted=false
+sceneBool:memory-locket-16:Memory Locket 16 unlocked=true done=true accepted=false
+sceneBool:memory-locket-17:Memory Locket 17 unlocked=false done=false accepted=false
+sceneBool:memory-locket-18:Memory Locket 18 unlocked=true done=true accepted=false
+sceneBool:memory-locket-19:Memory Locket 19 unlocked=false done=false accepted=false
 sceneBool:memory-locket-20:Memory Locket 20 unlocked=false done=false accepted=false
 flag:memory-locket-21:Memory Locket 21 unlocked=false done=false accepted=false
 sceneBool:memory-locket-22:Memory Locket 22 unlocked=false done=false accepted=false
 quest:memory-locket-23:Memory Locket 23 unlocked=true done=true accepted=false
-sceneBool:pale-oil-vaults:Vaults Pale Oil unlocked=false done=false accepted=false
-quest:pale-oil-citadel:Citadel Pale Oil unlocked=false done=false accepted=false
+sceneBool:pale-oil-vaults:Vaults Pale Oil unlocked=true done=true accepted=false
+quest:pale-oil-citadel:Citadel Pale Oil unlocked=false done=false accepted=true
 quest:pale-oil-flea-games:Flea Games Pale Oil unlocked=false done=false accepted=true
 flag:craftmetal-bonebottom:Craftmetal #1 unlocked=false done=false accepted=false
 sceneBool:craftmetal-bone-07:Craftmetal #2 unlocked=true done=true accepted=false
 sceneBool:craftmetal-dock-03:Craftmetal #3 unlocked=true done=true accepted=false
-sceneBool:craftmetal-coral-32:Craftmetal #4 unlocked=true done=true accepted=false
-flag:craftmetal-merchant-enclave:Craftmetal #5 unlocked=false done=false accepted=false
+sceneBool:craftmetal-coral-32:Craftmetal #4 unlocked=false done=false accepted=false
+flag:craftmetal-merchant-enclave:Craftmetal #5 unlocked=true done=true accepted=false
 sceneBool:craftmetal-wisp-05:Craftmetal #6 unlocked=true done=true accepted=false
-sceneBool:craftmetal-under-19b:Craftmetal #7 unlocked=true done=true accepted=false
-sceneBool:craftmetal-aqueduct-05:Craftmetal #8 unlocked=false done=false accepted=false
-flag:lost-flea-1:Lost Flea #1 unlocked=true done=true accepted=false
-flag:lost-flea-2:Lost Flea #2 unlocked=false done=false accepted=false
+sceneBool:craftmetal-under-19b:Craftmetal #7 unlocked=false done=false accepted=false
+sceneBool:craftmetal-aqueduct-05:Craftmetal #8 unlocked=true done=true accepted=false
+flag:lost-flea-1:Lost Flea #1 unlocked=false done=false accepted=false
+flag:lost-flea-2:Lost Flea #2 unlocked=true done=true accepted=false
 flag:lost-flea-3:Lost Flea #3 unlocked=true done=true accepted=false
-flag:lost-flea-17:Lost Flea #4 unlocked=true done=true accepted=false
+flag:lost-flea-17:Lost Flea #4 unlocked=false done=false accepted=false
 flag:lost-flea-5:Lost Flea #5 unlocked=false done=false accepted=false
 flag:lost-flea-4:Lost Flea #6 unlocked=false done=false accepted=false
 flag:lost-flea-9:Lost Flea #7 unlocked=false done=false accepted=false
 flag:lost-flea-14:Lost Flea #8 unlocked=false done=false accepted=false
 flag:lost-flea-6:Lost Flea #9 unlocked=false done=false accepted=false
-flag:lost-flea-7:Lost Flea #10 unlocked=false done=false accepted=false
-flag:lost-flea-29:Lost Flea #11 (Kratt) unlocked=true done=true accepted=false
+flag:lost-flea-7:Lost Flea #10 unlocked=true done=true accepted=false
+flag:lost-flea-29:Lost Flea #11 (Kratt) unlocked=false done=false accepted=false
 flag:lost-flea-13:Lost Flea #12 unlocked=false done=false accepted=false
 flag:lost-flea-8:Lost Flea #13 unlocked=false done=false accepted=false
 flag:lost-flea-10:Lost Flea #14 unlocked=false done=false accepted=false
 flag:lost-flea-11:Lost Flea #15 unlocked=false done=false accepted=false
-flag:lost-flea-16:Lost Flea #16 unlocked=false done=false accepted=false
+flag:lost-flea-16:Lost Flea #16 unlocked=true done=true accepted=false
 flag:lost-flea-12:Lost Flea #17 unlocked=true done=true accepted=false
-flag:lost-flea-27:Lost Flea #18 unlocked=true done=true accepted=false
+flag:lost-flea-27:Lost Flea #18 unlocked=false done=false accepted=false
 flag:lost-flea-18:Lost Flea #19 unlocked=false done=false accepted=false
-flag:lost-flea-26:Lost Flea #20 unlocked=false done=false accepted=false
-flag:lost-flea-20:Lost Flea #21 unlocked=true done=true accepted=false
+flag:lost-flea-26:Lost Flea #20 unlocked=true done=true accepted=false
+flag:lost-flea-20:Lost Flea #21 unlocked=false done=false accepted=false
 flag:lost-flea-24:Lost Flea #22 unlocked=false done=false accepted=false
 flag:lost-flea-28:Lost Flea #23 (Huge Flea) unlocked=false done=false accepted=false
-flag:lost-flea-15:Lost Flea #24 unlocked=false done=false accepted=false
-flag:lost-flea-23:Lost Flea #25 unlocked=true done=true accepted=false
-flag:lost-flea-22:Lost Flea #26 unlocked=false done=false accepted=false
-flag:lost-flea-21:Lost Flea #27 unlocked=true done=true accepted=false
+flag:lost-flea-15:Lost Flea #24 unlocked=true done=true accepted=false
+flag:lost-flea-23:Lost Flea #25 unlocked=false done=false accepted=false
+flag:lost-flea-22:Lost Flea #26 unlocked=true done=true accepted=false
+flag:lost-flea-21:Lost Flea #27 unlocked=false done=false accepted=false
 flag:lost-flea-30:Lost Flea #28 (Vog) unlocked=false done=false accepted=false
 flag:lost-flea-19:Lost Flea #29 unlocked=false done=false accepted=false
 flag:lost-flea-25:Lost Flea #30 unlocked=false done=false accepted=false
 boss:bell_beast:Bell Beast unlocked=false done=false accepted=false
-boss:bell_eater:Bell Eater unlocked=true done=true accepted=false
-boss:broodmother:Broodmother unlocked=false done=false accepted=false
-boss:cogwork_dancers:Cogwork Dancers unlocked=true done=true accepted=false
-boss:crawfather:Crawfather unlocked=false done=false accepted=false
-boss:khann:Crust King Khann unlocked=true done=true accepted=false
+boss:bell_eater:Bell Eater unlocked=false done=false accepted=false
+boss:broodmother:Broodmother unlocked=true done=true accepted=false
+boss:cogwork_dancers:Cogwork Dancers unlocked=false done=false accepted=false
+boss:crawfather:Crawfather unlocked=true done=true accepted=false
+boss:khann:Crust King Khann unlocked=false done=false accepted=false
 boss:lugoli:Disgraced Chef Lugoli unlocked=false done=false accepted=false
 boss:father_flame:Father of the Flame unlocked=false done=false accepted=false
 boss:first_sinner:First Sinner unlocked=false done=false accepted=false
 boss:forebrothers:Forebrothers Signis & Gron unlocked=false done=false accepted=false
-boss:fourth_chorus:Fourth Chorus unlocked=false done=false accepted=false
+boss:fourth_chorus:Fourth Chorus unlocked=true done=true accepted=false
 journal:garmond_zaza:Garmond and Zaza unlocked=true done=true accepted=false
 journal:grand_mother_silk:Grand Mother Silk unlocked=false done=false accepted=false
 boss:great_conchflies:Great Conchflies unlocked=false done=false accepted=false
@@ -1740,13 +1740,13 @@ quest:berry-picking-2:Berry Picking #2 unlocked=false done=false accepted=false
 quest:rite-of-the-pollip:Rite of the Pollip unlocked=false done=false accepted=false
 quest:silver-bells:Silver Bells unlocked=false done=false accepted=false
 quest:alchemists-assistant:Alchemist's Assistant unlocked=true done=true accepted=false
-quest:great-taste-of-pharloom:Great Taste of Pharloom unlocked=false done=false accepted=false
+quest:great-taste-of-pharloom:Great Taste of Pharloom unlocked=false done=false accepted=true
 quest:advanced-alchemy:Advanced Alchemy unlocked=true done=true accepted=false
 quest:egg-gathering:Egg Gathering unlocked=true done=true accepted=false
 quest:retrieve-squib-jigs:Retrieve Squib Jigs unlocked=true done=true accepted=false
 quest:garb-of-the-pilgrims:Garb of the Pilgrims unlocked=false done=false accepted=false
 quest:flexile-spines:Flexile Spines unlocked=false done=false accepted=false
-quest:volatile-flintbeetles:Volatile Flintbeetles unlocked=true done=true accepted=false
+quest:volatile-flintbeetles:Volatile Flintbeetles unlocked=false done=false accepted=false
 quest:crawbug-clearing-pre:Crawbug Clearing #1 unlocked=true done=true accepted=false
 quest:crawbug-clearing:Crawbug Clearing #2 unlocked=false done=false accepted=false
 quest:roach-guts:Roach Guts unlocked=true done=true accepted=false
@@ -1778,7 +1778,7 @@ quest:delivery-fleatopia-supplies:Fleatopia Supplies unlocked=false done=false a
 quest:liquid-lacquer:Liquid Lacquer unlocked=false done=false accepted=true
 quest:survivor-supplies:Survivor's Camp Supplies unlocked=false done=false accepted=true
 quest:pharloom-bay-supplies:Pharloom Bay Supplies unlocked=true done=true accepted=false
-quest:bugs-of-pharloom:Bugs of Pharloom unlocked=true done=true accepted=false
+quest:bugs-of-pharloom:Bugs of Pharloom unlocked=false done=false accepted=false
 quest:fastest-in-pharloom-1:Fastest in Pharloom #1 unlocked=false done=false accepted=true
 quest:fastest-in-pharloom-2:Fastest in Pharloom #2 unlocked=false done=false accepted=true
 quest:passing-of-the-age:Passing of the Age unlocked=false done=false accepted=true

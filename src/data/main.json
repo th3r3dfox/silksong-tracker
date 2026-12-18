@@ -727,6 +727,16 @@
       "items": [
         {
           "act": 1,
+          "anyOf": [
+            {
+              "scene": "Memory_Silk_Heart_BellBeast",
+              "type": "sceneVisited"
+            },
+            {
+              "flag": "defeatedBellBeast",
+              "type": "flag"
+            }
+          ],
           "description": "Defeating the Bell Beast in The Marrow area.",
           "icon": "icons/Silk_Heart.png",
           "id": "silk-heart-1",
@@ -737,11 +747,20 @@
             "x": 0.295,
             "y": 0.67
           },
-          "scene": "Memory_Silk_Heart_BellBeast",
-          "type": "sceneVisited"
+          "type": "anyOf"
         },
         {
           "act": 2,
+          "anyOf": [
+            {
+              "scene": "Memory_Silk_Heart_WardBoss",
+              "type": "sceneVisited"
+            },
+            {
+              "flag": "wardBossDefeated",
+              "type": "flag"
+            }
+          ],
           "description": "Defeating the Unravelled in The Whiteward.",
           "icon": "icons/Silk_Heart.png",
           "id": "silk-heart-2",
@@ -752,11 +771,20 @@
             "x": 0.432,
             "y": 0.392
           },
-          "scene": "Memory_Silk_Heart_WardBoss",
-          "type": "sceneVisited"
+          "type": "anyOf"
         },
         {
           "act": 2,
+          "anyOf": [
+            {
+              "scene": "Memory_Silk_Heart_LaceTower",
+              "type": "sceneVisited"
+            },
+            {
+              "flag": "defeatedLaceTower",
+              "type": "flag"
+            }
+          ],
           "description": "Defeating Lace in Act Two.",
           "icon": "icons/Silk_Heart.png",
           "id": "silk-heart-3",
@@ -767,8 +795,7 @@
             "x": 0.504,
             "y": 0.129
           },
-          "scene": "Memory_Silk_Heart_LaceTower",
-          "type": "sceneVisited"
+          "type": "anyOf"
         }
       ],
       "label": "Silk Hearts"
@@ -1388,7 +1415,6 @@
             "x": 0.687,
             "y": 0.489
           },
-
           "type": "tool"
         },
         {
@@ -1405,7 +1431,6 @@
             "x": 0.905,
             "y": 0.292
           },
-
           "type": "tool"
         },
         {
@@ -1422,7 +1447,6 @@
             "x": 0.405,
             "y": 0.593
           },
-
           "type": "tool"
         },
         {
@@ -1439,7 +1463,6 @@
             "x": 0.556,
             "y": 0.638
           },
-
           "type": "tool"
         },
         {
@@ -1456,7 +1479,6 @@
             "x": 0.702,
             "y": 0.7
           },
-
           "type": "tool",
           "upgradeOf": "red-curveclaw"
         },
@@ -1474,7 +1496,6 @@
             "x": 0.474,
             "y": 0.532
           },
-
           "type": "tool"
         },
         {
@@ -1492,7 +1513,6 @@
             "x": 0.535,
             "y": 0.402
           },
-
           "type": "tool",
           "unobtainable": true
         },
@@ -1511,7 +1531,6 @@
             "x": 0.55,
             "y": 0.741
           },
-
           "type": "tool",
           "unobtainable": true
         },
@@ -1530,7 +1549,6 @@
             "x": 0.227,
             "y": 0.143
           },
-
           "type": "tool",
           "unobtainable": true
         },
@@ -1548,7 +1566,6 @@
             "x": 0.095,
             "y": 0.351
           },
-
           "type": "tool"
         },
         {
@@ -1565,7 +1582,6 @@
             "x": 0.409,
             "y": 0.495
           },
-
           "type": "tool"
         },
         {
@@ -1582,7 +1598,6 @@
             "x": 0.53,
             "y": 0.392
           },
-
           "type": "tool"
         },
         {
@@ -1599,7 +1614,6 @@
             "x": 0.594,
             "y": 0.189
           },
-
           "type": "tool"
         },
         {
@@ -1616,7 +1630,6 @@
             "x": 0.452,
             "y": 0.194
           },
-
           "type": "tool"
         },
         {
@@ -1633,7 +1646,6 @@
             "x": 0.454,
             "y": 0.235
           },
-
           "type": "tool"
         },
         {
@@ -1650,7 +1662,6 @@
             "x": 0.612,
             "y": 0.742
           },
-
           "type": "tool"
         },
         {
@@ -1667,7 +1678,6 @@
             "x": 0.133,
             "y": 0.63
           },
-
           "type": "tool"
         },
         {
@@ -1706,7 +1716,6 @@
           "label": "Saltpillo",
           "link": "https://hollowknight.wiki/w/Saltpillo",
           "mapCategory": "red-tools",
-
           "type": "tool"
         }
       ],
@@ -1746,7 +1755,6 @@
             "x": 0.294,
             "y": 0.655
           },
-
           "type": "tool",
           "upgradeOf": "blue-druids-eye"
         },
@@ -1764,7 +1772,6 @@
             "x": 0.566,
             "y": 0.744
           },
-
           "type": "tool"
         },
         {
@@ -1781,7 +1788,6 @@
             "x": 0.673,
             "y": 0.741
           },
-
           "type": "tool"
         },
         {
@@ -1798,7 +1804,6 @@
             "x": 0.327,
             "y": 0.58
           },
-
           "type": "tool"
         },
         {
@@ -1815,7 +1820,6 @@
             "x": 0.558,
             "y": 0.638
           },
-
           "type": "tool"
         },
         {
@@ -1832,7 +1836,6 @@
             "x": 0.441,
             "y": 0.602
           },
-
           "type": "tool"
         },
         {
@@ -1849,7 +1852,6 @@
             "x": 0.178,
             "y": 0.778
           },
-
           "type": "tool"
         },
         {
@@ -1866,7 +1868,6 @@
             "x": 0.536,
             "y": 0.404
           },
-
           "type": "tool"
         },
         {
@@ -1883,7 +1884,6 @@
             "x": 0.512,
             "y": 0.368
           },
-
           "type": "tool"
         },
         {
@@ -1900,7 +1900,6 @@
             "x": 0.622,
             "y": 0.252
           },
-
           "type": "tool"
         },
         {
@@ -1917,7 +1916,6 @@
             "x": 0.484,
             "y": 0.226
           },
-
           "type": "tool"
         },
         {
@@ -1934,7 +1932,6 @@
             "x": 0.574,
             "y": 0.33
           },
-
           "type": "tool"
         },
         {
@@ -1963,7 +1960,6 @@
             "x": 0.114,
             "y": 0.306
           },
-
           "type": "tool"
         },
         {
@@ -1980,7 +1976,6 @@
             "x": 0.156,
             "y": 0.442
           },
-
           "type": "tool"
         },
         {
@@ -1997,7 +1992,6 @@
             "x": 0.179,
             "y": 0.333
           },
-
           "type": "tool"
         },
         {
@@ -2014,7 +2008,6 @@
             "x": 0.752,
             "y": 0.356
           },
-
           "type": "tool"
         },
         {
@@ -2031,7 +2024,6 @@
             "x": 0.803,
             "y": 0.251
           },
-
           "type": "tool"
         },
         {
@@ -2048,7 +2040,6 @@
             "x": 0.71,
             "y": 0.269
           },
-
           "type": "tool"
         },
         {
@@ -2065,7 +2056,6 @@
             "x": 0.423,
             "y": 0.493
           },
-
           "type": "tool"
         },
         {
@@ -2082,7 +2072,6 @@
             "x": 0.85,
             "y": 0.266
           },
-
           "type": "tool"
         },
         {
@@ -2121,7 +2110,6 @@
           "label": "Deep Pearl",
           "link": "https://hollowknight.wiki/w/Deep_Pearl",
           "mapCategory": "blue-tools",
-
           "type": "tool"
         }
       ],
@@ -2145,7 +2133,6 @@
             "x": 0.28,
             "y": 0.679
           },
-
           "type": "tool"
         },
         {
@@ -2162,7 +2149,6 @@
             "x": 0.329,
             "y": 0.692
           },
-
           "type": "tool"
         },
         {
@@ -2179,7 +2165,6 @@
             "x": 0.249,
             "y": 0.717
           },
-
           "type": "tool"
         },
         {
@@ -2196,7 +2181,6 @@
             "x": 0.716,
             "y": 0.674
           },
-
           "type": "tool"
         },
         {
@@ -2213,7 +2197,6 @@
             "x": 0.695,
             "y": 0.541
           },
-
           "type": "tool"
         },
         {
@@ -2231,7 +2214,6 @@
             "y": 0.628
           },
           "mode": "normal",
-
           "type": "tool"
         },
         {
@@ -2249,7 +2231,6 @@
             "y": 0.628
           },
           "mode": "steel",
-
           "type": "tool"
         },
         {
@@ -2266,7 +2247,6 @@
             "x": 0.128,
             "y": 0.464
           },
-
           "type": "tool"
         },
         {
@@ -2283,7 +2263,6 @@
             "x": 0.53,
             "y": 0.391
           },
-
           "type": "tool"
         },
         {
@@ -2300,7 +2279,6 @@
             "x": 0.613,
             "y": 0.241
           },
-
           "type": "tool"
         },
         {
@@ -2317,7 +2295,6 @@
             "x": 0.619,
             "y": 0.242
           },
-
           "type": "tool"
         },
         {
@@ -2334,7 +2311,6 @@
             "x": 0.89,
             "y": 0.758
           },
-
           "type": "tool"
         },
         {
