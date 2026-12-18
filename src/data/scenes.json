@@ -5323,7 +5323,7 @@
           "description": "Peak_01 .",
           "icon": "scenes/mountfay/Peak_01.png",
           "id": "scene-mountfay-01",
-          "label": "Moutn Fay #1",
+          "label": "Mount Fay #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.webp",
@@ -5339,7 +5339,7 @@
           "description": "Peak_02 .",
           "icon": "scenes/mountfay/Peak_02.png",
           "id": "scene-mountfay-02",
-          "label": "Moutn Fay #2",
+          "label": "Mount Fay #2",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.webp",
@@ -5354,7 +5354,7 @@
           "description": "Peak_10 .",
           "icon": "scenes/mountfay/Peak_10.png",
           "id": "scene-mountfay-peak10",
-          "label": "Moutn Fay #3",
+          "label": "Mount Fay #3",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.webp",
@@ -5369,7 +5369,7 @@
           "description": "Peak_04d .",
           "icon": "scenes/mountfay/Peak_04d.png",
           "id": "scene-mountfay-04d",
-          "label": "Moutn Fay #4",
+          "label": "Mount Fay #4",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.webp",
@@ -5384,7 +5384,7 @@
           "description": "Peak_04 .",
           "icon": "scenes/mountfay/Peak_04.png",
           "id": "scene-mountfay-04",
-          "label": "Moutn Fay #5",
+          "label": "Mount Fay #5",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.webp",
@@ -5399,7 +5399,7 @@
           "description": "Bellway_Peak .",
           "icon": "scenes/mountfay/Bellway_Peak.png",
           "id": "scene-mountfay-Bellway_Peak",
-          "label": "Moutn Fay #6",
+          "label": "Mount Fay #6",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.webp",
@@ -5415,7 +5415,7 @@
           "description": "Bellway_Peak_02 .",
           "icon": "scenes/mountfay/Bellway_Peak_02.png",
           "id": "scene-mountfay-Bellway_Peak_02",
-          "label": "Moutn Fay #7",
+          "label": "Mount Fay #7",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.webp",
@@ -5431,7 +5431,7 @@
           "description": "Peak_04c .",
           "icon": "scenes/mountfay/Peak_04c.png",
           "id": "scene-mountfay-04c",
-          "label": "Moutn Fay #8",
+          "label": "Mount Fay #8",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.webp",
@@ -5446,7 +5446,7 @@
           "description": "Peak_05 .",
           "icon": "scenes/mountfay/Peak_05.png",
           "id": "scene-mountfay-05",
-          "label": "Moutn Fay #9",
+          "label": "Mount Fay #9",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.webp",
@@ -5461,7 +5461,7 @@
           "description": "Peak_05c .",
           "icon": "scenes/mountfay/Peak_05c.png",
           "id": "scene-mountfay-05c",
-          "label": "Moutn Fay #10",
+          "label": "Mount Fay #10",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.webp",
@@ -5476,7 +5476,7 @@
           "description": "Peak_05e .",
           "icon": "scenes/mountfay/Peak_05e.png",
           "id": "scene-mountfay-05e",
-          "label": "Moutn Fay #11",
+          "label": "Mount Fay #11",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.webp",
@@ -5491,7 +5491,7 @@
           "description": "Peak_06 .",
           "icon": "scenes/mountfay/Peak_06.png",
           "id": "scene-mountfay-06",
-          "label": "Moutn Fay #12",
+          "label": "Mount Fay #12",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.webp",
@@ -5507,7 +5507,7 @@
           "description": "Peak_06b .",
           "icon": "scenes/mountfay/Peak_06.png",
           "id": "scene-mountfay-06b",
-          "label": "Moutn Fay #13",
+          "label": "Mount Fay #13",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.webp",
@@ -5522,7 +5522,7 @@
           "description": "Peak_08 .",
           "icon": "scenes/mountfay/Peak_08.png",
           "id": "scene-mountfay-08",
-          "label": "Moutn Fay #14",
+          "label": "Mount Fay #14",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.webp",
@@ -5537,7 +5537,7 @@
           "description": "Peak_05d .",
           "icon": "scenes/mountfay/Peak_05d.png",
           "id": "scene-mountfay-05d",
-          "label": "Moutn Fay #15",
+          "label": "Mount Fay #15",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.webp",
@@ -5552,7 +5552,7 @@
           "description": "Peak_Mask_Maker .",
           "icon": "scenes/mountfay/Peak_05d.png",
           "id": "scene-mountfay-Peak_Mask_Maker",
-          "label": "Moutn Fay #16",
+          "label": "Mount Fay #16",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.webp",
@@ -5567,7 +5567,7 @@
           "description": "Peak_08b .",
           "icon": "scenes/mountfay/Peak_08b.png",
           "id": "scene-mountfay-08b",
-          "label": "Moutn Fay #17",
+          "label": "Mount Fay #17",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.webp",
@@ -5582,7 +5582,7 @@
           "description": "Peak_12 .",
           "icon": "scenes/mountfay/Peak_12.png",
           "id": "scene-mountfay-12",
-          "label": "Moutn Fay #18",
+          "label": "Mount Fay #18",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.webp",
@@ -5597,7 +5597,7 @@
           "description": "Peak_07 .",
           "icon": "scenes/mountfay/Peak_07.png",
           "id": "scene-mountfay-07",
-          "label": "Moutn Fay #19",
+          "label": "Mount Fay #19",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.webp",
@@ -5612,7 +5612,7 @@
           "description": "Slab_22 .",
           "icon": "scenes/mountfay/Slab_22.png",
           "id": "scene-mountfay-Slab_22",
-          "label": "Moutn Fay #20",
+          "label": "Mount Fay #20",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.webp",
