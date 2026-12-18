@@ -69,7 +69,7 @@ describe("diffAnalyses", () => {
 describe("diffRawFlags", () => {
   test("finds changed player data, list entries and scene values", () => {
     const { after, before, journalName } = createChangedSave();
-    const paths = diffRawFlags(before, after).map((change) => change.path);
+    const paths = diffRawFlags(before, after).map((change) => change.key);
 
     expect(paths).toContain("playerData.geo");
     expect(paths).toContain(`playerData.EnemyJournalKillData.${journalName}`);

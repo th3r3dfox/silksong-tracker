@@ -5,6 +5,7 @@ import leavesJSON from "../data/logic/leaves.json" with { type: "json" };
 import locationsJSON from "../data/logic/locations.json" with { type: "json" };
 import type { Item } from "../types/Item.ts";
 import type { Mode } from "../types/Mode.ts";
+import { MODES } from "../types/Mode.ts";
 import type { SaveAnalysis } from "./analyze-save.ts";
 import type { ItemResult } from "./evaluate-item.ts";
 import { ALL_ITEMS, getItemKey, getItemScene } from "./items.ts";
@@ -100,7 +101,7 @@ const baseLeafSchema = z.union([
   leafKind("crestSlot", { crestSlot: crestSlotSchema }),
   /** The number of unlocked slots of these crests (the unlocked ones). */
   leafKind("crestSlotCount", { crestSlotCount: stringsSchema }),
-  leafKind("mode", { mode: z.enum(["normal", "steel"]) }),
+  leafKind("mode", { mode: z.enum(MODES) }),
   leafKind("value", { value: z.boolean() }),
 ]);
 

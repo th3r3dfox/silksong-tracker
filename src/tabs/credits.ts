@@ -1,5 +1,5 @@
 import { getAssetSrc } from "../asset-paths.ts";
-import { createElement, getHTMLElement } from "../elements.ts";
+import { createElement, createImage, getHTMLElement } from "../elements.ts";
 
 interface Credit {
   readonly name: string;
@@ -82,9 +82,7 @@ function createAvatar(credit: Credit): HTMLElement {
     return createElement("span", "credit-avatar", credit.name.charAt(0));
   }
 
-  const avatar = createElement("img", "credit-avatar");
-  avatar.src = src;
-  avatar.alt = "";
+  const avatar = createImage(src, "credit-avatar");
   avatar.loading = "lazy";
   return avatar;
 }

@@ -1,4 +1,3 @@
-import type { ReadonlyRecord } from "complete-common";
 import {
   assertObject,
   assertString,
@@ -8,6 +7,7 @@ import {
   isFirstLetterCapitalized,
   isObject,
   ReadonlyMap,
+  ReadonlySet,
 } from "complete-common";
 import { getFilePathsInDirectory, lintCommands, readFile } from "complete-node";
 import { globby } from "globby";
@@ -29,6 +29,30 @@ const ALLOWED_UNICODE_MAP = new ReadonlyMap<string, readonly string[]>([
   ["index.html", ["\u{2715}"]],
   ["overview.md", ["\u{2502}", "\u{251C}", "\u{2514}", "\u{2500}"]],
   ["WhatDidIPickUp.cs", ["\u{2019}"]],
+]);
+
+/**
+ * Item properties that only change how an item is shown or counted, not which save state it reads.
+ * Every other property must match between items that share a key.
+ */
+const DISPLAY_PROPERTIES = new ReadonlySet<string>([
+  "act",
+  "area",
+  "completionPercent",
+  "cost",
+  "description",
+  "group",
+  "hornetDescription",
+  "icon",
+  "label",
+  "link",
+  "map",
+  "mapCategory",
+  "mapViewer",
+  "missable",
+  "mode",
+  "obtain",
+  "use",
 ]);
 
 async function getDataJSONFilePaths(): Promise<readonly string[]> {
@@ -185,15 +209,12 @@ function checkSharedItemKeys(
 
   for (const { filePath, items } of dataFiles) {
     for (const item of items) {
-      const record: ReadonlyRecord<string, unknown> = item;
       const key = getItemKey(item);
-      const tracking = JSON.stringify([
-        record["flag"],
-        record["scene"],
-        record["required"],
-        record["maximum"],
-        record["anyOf"],
-      ]);
+      const tracking = JSON.stringify(
+        Object.entries(item)
+          .filter(([property]) => !DISPLAY_PROPERTIES.has(property))
+          .toSorted(([a], [b]) => a.localeCompare(b)),
+      );
       const existing = trackingByKey.get(key);
       if (existing === undefined) {
         trackingByKey.set(key, {

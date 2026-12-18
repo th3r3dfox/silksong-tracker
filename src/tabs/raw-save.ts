@@ -15,29 +15,37 @@ function formatSaveData(saveData: unknown): string {
   return JSON.stringify(saveData, undefined, 2);
 }
 
+/** Returns the formatted save, or shows a message and returns undefined if no save is loaded. */
+function getFormattedSaveOrWarn(): string | undefined {
+  const saveData = getSaveData();
+  if (saveData === undefined) {
+    showToast("No save loaded yet.");
+    return undefined;
+  }
+
+  return formatSaveData(saveData);
+}
+
 export function initRawSaveData(): void {
-  // Copy JSON to clipboard.
   rawSaveDataCopy.addEventListener("click", () => {
-    const saveData = getSaveData();
-    if (saveData === undefined) {
-      showToast("No save loaded yet.");
+    const json = getFormattedSaveOrWarn();
+    if (json === undefined) {
       return;
     }
 
     runInBackground(
-      copyToClipboard(formatSaveData(saveData), "JSON copied to clipboard."),
+      copyToClipboard(json, "JSON copied to clipboard."),
       "Failed to copy to the clipboard",
     );
   });
 
-  // Download JSON file
   rawSaveJsonDataDownload.addEventListener("click", () => {
-    const saveData = getSaveData();
-    if (saveData === undefined) {
-      showToast("No save loaded yet.");
+    const json = getFormattedSaveOrWarn();
+    if (json === undefined) {
       return;
     }
-    const blob = new Blob([formatSaveData(saveData)], {
+
+    const blob = new Blob([json], {
       type: "application/json",
     });
     const url = URL.createObjectURL(blob);

@@ -84,8 +84,8 @@ function printChanges() {
   }
 
   console.log(`\nRaw values changed: ${flagChanges.length}`);
-  for (const { path, before, after } of flagChanges) {
-    console.log(`  ${path}: ${formatValue(before)} -> ${formatValue(after)}`);
+  for (const { key, before, after } of flagChanges) {
+    console.log(`  ${key}: ${formatValue(before)} -> ${formatValue(after)}`);
   }
 }
 

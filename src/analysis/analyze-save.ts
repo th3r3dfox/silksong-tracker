@@ -30,6 +30,13 @@ export interface SaveAnalysis {
 
 const STEEL_SOUL_MODES = [1, 2, 3, "On", "Dead"] as const;
 
+/** Formats a play time such as 3725 seconds as "1h 02m". */
+export function formatPlayTime(seconds: number): string {
+  const hours = Math.floor(seconds / 3600);
+  const minutes = Math.floor((seconds % 3600) / 60);
+  return `${hours}h ${minutes.toString().padStart(2, "0")}m`;
+}
+
 /** The result shown for an item before any save is loaded. */
 export function getResultWithoutSave(item: Item): ItemResult {
   return evaluateItem(item, undefined);

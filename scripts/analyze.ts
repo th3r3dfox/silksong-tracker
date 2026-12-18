@@ -2,7 +2,7 @@
 // game files. Usage: npm run analyze -- <save.dat | save.json> [--missing] [--json]
 
 import { parseArgs } from "node:util";
-import { analyzeSave } from "../src/analysis/analyze-save.ts";
+import { analyzeSave, formatPlayTime } from "../src/analysis/analyze-save.ts";
 import { getCategoryView } from "../src/analysis/category.ts";
 import { CATEGORY_GROUPS } from "../src/analysis/items.ts";
 import { ACTS } from "../src/types/Act.ts";
@@ -42,10 +42,8 @@ const analysis = analyzeSave(save);
 function printAnalysis() {
   const { mode, stats } = analysis;
   if (stats !== undefined) {
-    const hours = Math.floor(stats.playTimeSeconds / 3600);
-    const minutes = Math.floor((stats.playTimeSeconds % 3600) / 60);
     console.log(
-      `Mode: ${mode}, completion: ${stats.completionPercent}%, play time: ${hours}h ${minutes}m, rosaries: ${stats.rosaries}, shell shards: ${stats.shellShards}`,
+      `Mode: ${mode}, completion: ${stats.completionPercent}%, play time: ${formatPlayTime(stats.playTimeSeconds)}, rosaries: ${stats.rosaries}, shell shards: ${stats.shellShards}`,
     );
   }
 

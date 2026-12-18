@@ -2,44 +2,46 @@ import type { ReadonlyRecord } from "complete-common";
 import { isArray, isObject } from "complete-common";
 import type { ItemResult, SaveAnalysis } from "./analyze-save.ts";
 
-interface ItemChange {
-  /** Keyed by `getItemKey`. */
+interface Change<T> {
   readonly key: string;
-  readonly before: ItemResult | undefined;
-  readonly after: ItemResult | undefined;
+  readonly before: T | undefined;
+  readonly after: T | undefined;
 }
 
-interface FlagChange {
-  /** "playerData.<name>", "playerData.<list>.<entry>" or "scene.<list>.<scene>.<id>". */
-  readonly path: string;
-  readonly before: unknown;
-  readonly after: unknown;
-}
-
-/** Returns the items whose status, value or secret areas differ between two analyses. */
-export function diffAnalyses(
-  before: SaveAnalysis,
-  after: SaveAnalysis,
-): readonly ItemChange[] {
-  const keys = new Set([
-    ...Object.keys(before.items),
-    ...Object.keys(after.items),
-  ]);
-
-  const changes: ItemChange[] = [];
+/** Returns the entries whose values differ between two maps. */
+function diffMaps<T>(
+  before: ReadonlyMap<string, T>,
+  after: ReadonlyMap<string, T>,
+): ReadonlyArray<Change<T>> {
+  const keys = new Set([...before.keys(), ...after.keys()]);
+  const changes: Array<Change<T>> = [];
   for (const key of keys) {
-    const beforeResult = before.items[key];
-    const afterResult = after.items[key];
-    if (JSON.stringify(beforeResult) !== JSON.stringify(afterResult)) {
+    const beforeValue = before.get(key);
+    const afterValue = after.get(key);
+    if (JSON.stringify(beforeValue) !== JSON.stringify(afterValue)) {
       changes.push({
         key,
-        before: beforeResult,
-        after: afterResult,
+        before: beforeValue,
+        after: afterValue,
       });
     }
   }
 
   return changes;
+}
+
+/**
+ * Returns the items whose status, value or secret areas differ between two analyses, keyed by
+ * `getItemKey`.
+ */
+export function diffAnalyses(
+  before: SaveAnalysis,
+  after: SaveAnalysis,
+): ReadonlyArray<Change<ItemResult>> {
+  return diffMaps(
+    new Map(Object.entries(before.items)),
+    new Map(Object.entries(after.items)),
+  );
 }
 
 /**
@@ -112,35 +114,15 @@ function getSceneValues(
   return values;
 }
 
-function diffMaps(
-  before: ReadonlyMap<string, unknown>,
-  after: ReadonlyMap<string, unknown>,
-): readonly FlagChange[] {
-  const paths = new Set([...before.keys(), ...after.keys()]);
-  const changes: FlagChange[] = [];
-  for (const path of paths) {
-    const beforeValue = before.get(path);
-    const afterValue = after.get(path);
-    if (JSON.stringify(beforeValue) !== JSON.stringify(afterValue)) {
-      changes.push({
-        path,
-        before: beforeValue,
-        after: afterValue,
-      });
-    }
-  }
-
-  return changes;
-}
-
 /**
  * Returns the raw player data values and scene flags that differ between two saves, which is how an
- * unknown flag is found: save before and after the action, then compare.
+ * unknown flag is found: save before and after the action, then compare. Each key is
+ * "playerData.<name>", "playerData.<list>.<entry>" or "scene.<list>.<scene>.<id>".
  */
 export function diffRawFlags(
   before: ReadonlyRecord<string, unknown>,
   after: ReadonlyRecord<string, unknown>,
-): readonly FlagChange[] {
+): ReadonlyArray<Change<unknown>> {
   return [
     ...diffMaps(getPlayerDataValues(before), getPlayerDataValues(after)),
     ...diffMaps(getSceneValues(before), getSceneValues(after)),
