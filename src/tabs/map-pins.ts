@@ -7,6 +7,7 @@ import {
 } from "../asset-paths.ts";
 import { showItemModal } from "../components/item-modal.ts";
 import { getActiveAnalysis } from "../components/manual-mode.ts";
+import { createMapPin } from "../components/map-pin.ts";
 import {
   getHTMLElement,
   getHTMLElementOfType,
@@ -73,13 +74,7 @@ function renderWorldMapPins() {
 
     matchCount++;
 
-    const pin = document.createElement("img");
-    pin.className = "map-pin";
-    pin.src = pinSrc;
-    pin.alt = "";
-    pin.draggable = false;
-    pin.style.left = `${item.mapViewer.x * 100}%`;
-    pin.style.top = `${item.mapViewer.y * 100}%`;
+    const pin = createMapPin(item.mapViewer, pinSrc, "map-pin");
 
     if (isObtainedIn(analysis, item)) {
       pin.classList.add("obtained");

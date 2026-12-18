@@ -38,7 +38,7 @@ function getItemCompletionPercent(
 /**
  * The items of a category that add to the in-game completion percentage, with how much each adds.
  */
-export function getCompletionItems(
+function getCompletionItems(
   category: CompletionCategory & Pick<Category, "items">,
 ): ReadonlyArray<{ readonly item: Item; readonly percent: number }> {
   const completionItems: Array<{ item: Item; percent: number }> = [];
@@ -53,6 +53,28 @@ export function getCompletionItems(
   }
 
   return completionItems;
+}
+
+/**
+ * How much each item adds to the in-game completion percentage, with its category, for the items
+ * that count.
+ */
+export function getCompletionPercents<
+  C extends CompletionCategory & Pick<Category, "items">,
+>(
+  categories: Iterable<C>,
+): ReadonlyMap<Item, { readonly percent: number; readonly category: C }> {
+  const completionPercents = new Map<Item, { percent: number; category: C }>();
+  for (const category of categories) {
+    for (const { item, percent } of getCompletionItems(category)) {
+      completionPercents.set(item, {
+        percent,
+        category,
+      });
+    }
+  }
+
+  return completionPercents;
 }
 
 /** Items that replace each other (same group or mode-exclusive) only count once. */

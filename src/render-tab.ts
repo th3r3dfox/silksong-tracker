@@ -9,6 +9,7 @@ import { updateTabCredits } from "./tabs/credits.ts";
 import { updateTabMap } from "./tabs/map.ts";
 import { updateTabProgress } from "./tabs/progress.ts";
 import { updateTabRawSaveData } from "./tabs/raw-save.ts";
+import { runInBackground } from "./utils.ts";
 
 const TAB_TO_UPDATE_FUNCTION = {
   allprogress: updateTabProgress,
@@ -54,14 +55,9 @@ export function renderActiveTab(): void {
     return;
   }
 
-  // eslint-disable-next-line @typescript-eslint/no-floating-promises
-  updateTab(activeTab);
+  runInBackground(updateTab(activeTab), `Error updating ${activeTab} tab`);
 }
 
 async function updateTab(tab: Tab) {
-  try {
-    await TAB_TO_UPDATE_FUNCTION[tab]();
-  } catch (error) {
-    console.error(`Error updating ${tab} tab:`, error);
-  }
+  await TAB_TO_UPDATE_FUNCTION[tab]();
 }

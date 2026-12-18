@@ -9,6 +9,7 @@ import { getHTMLElement } from "../elements.ts";
 import type { Item } from "../types/Item.ts";
 import { createElement } from "../utils.ts";
 import { getActiveAnalysis } from "./manual-mode.ts";
+import { createImage, createMapPin } from "./map-pin.ts";
 import { attachPanZoom } from "./pan-zoom.ts";
 
 const infoContent = getHTMLElement("info-content");
@@ -16,14 +17,6 @@ const infoOverlay = getHTMLElement("info-overlay");
 const closeInfoModal = getHTMLElement("closeInfoModal");
 
 const MAP_VIEWER_ZOOM = 2;
-
-function createImage(src: string, className: string, alt = "") {
-  const img = createElement("img", className);
-  img.src = src;
-  img.alt = alt;
-  img.draggable = false;
-  return img;
-}
 
 /** A paragraph such as "<strong>Cost:</strong> 100 rosaries". */
 function createExtra(label: string, text: string) {
@@ -73,10 +66,7 @@ function createMapViewer(
 
   const inner = createElement("div", "custom-map-inner", img);
   if (showPin) {
-    const pin = createImage(pinIconSrc, "custom-map-pin");
-    pin.style.left = `${mapViewer.x * 100}%`;
-    pin.style.top = `${mapViewer.y * 100}%`;
-    inner.append(pin);
+    inner.append(createMapPin(mapViewer, pinIconSrc, "custom-map-pin"));
   }
 
   const viewer = createElement("div", "custom-map-viewer", inner);

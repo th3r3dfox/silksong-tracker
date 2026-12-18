@@ -2,7 +2,7 @@ import loader from "@monaco-editor/loader";
 import type * as monaco from "monaco-editor";
 import { getHTMLElement } from "../elements.ts";
 import { getSaveData } from "../save-store.ts";
-import { copyToClipboard, showToast } from "../utils.ts";
+import { copyToClipboard, runInBackground, showToast } from "../utils.ts";
 
 const rawSaveDataCopy = getHTMLElement("raw-save-data-copy");
 const rawSaveJsonDataDownload = getHTMLElement("raw-save-json-data-download");
@@ -24,8 +24,10 @@ export function initRawSaveData(): void {
       return;
     }
 
-    // eslint-disable-next-line @typescript-eslint/no-floating-promises
-    copyToClipboard(formatSaveData(saveData), "JSON copied to clipboard.");
+    runInBackground(
+      copyToClipboard(formatSaveData(saveData), "JSON copied to clipboard."),
+      "Failed to copy to the clipboard",
+    );
   });
 
   // Download JSON file

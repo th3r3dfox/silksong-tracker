@@ -6,7 +6,7 @@ import {
   uploadOverlay,
 } from "../elements.ts";
 import { handleSaveFile } from "../save-data.ts";
-import { copyToClipboard, showToast } from "../utils.ts";
+import { copyToClipboard, runInBackground, showToast } from "../utils.ts";
 import {
   forgetSaveFile,
   getDroppedFileHandle,
@@ -75,8 +75,10 @@ export function initUploadModal(): void {
     const handlePromise = getDroppedFileHandle(dataTransfer);
     const firstFile = dataTransfer.files[0];
 
-    // eslint-disable-next-line @typescript-eslint/no-floating-promises
-    loadDroppedFile(firstFile, handlePromise);
+    runInBackground(
+      loadDroppedFile(firstFile, handlePromise),
+      "[save] Failed to load the dropped file",
+    );
   });
 
   fileInput.addEventListener("change", () => {
@@ -86,8 +88,10 @@ export function initUploadModal(): void {
     fileInput.value = "";
 
     forgetSaveFile();
-    // eslint-disable-next-line @typescript-eslint/no-floating-promises
-    handleSaveFile(file);
+    runInBackground(
+      handleSaveFile(file),
+      "[save] Failed to load the save file",
+    );
   });
 
   // Chrome can stop drawing the custom cursor after the native file dialog closes, so the cursor
@@ -119,8 +123,10 @@ export function initUploadModal(): void {
         return;
       }
 
-      // eslint-disable-next-line @typescript-eslint/no-floating-promises
-      copyToClipboard(path, "Path copied to clipboard!");
+      runInBackground(
+        copyToClipboard(path, "Path copied to clipboard!"),
+        "Failed to copy to the clipboard",
+      );
     });
   }
 }

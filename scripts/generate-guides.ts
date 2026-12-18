@@ -10,7 +10,7 @@ import { resolveIconSrc } from "../src/asset-paths.ts";
 import {
   formatPercent,
   getCategoryCompletion,
-  getCompletionItems,
+  getCompletionPercents,
 } from "../src/completion.ts";
 import { BASE_PATH } from "../src/constants.ts";
 import { escapeHTML } from "../src/strings.ts";
@@ -62,20 +62,15 @@ function slugify(text: string): string {
     .replaceAll(/^-|-$/gv, "");
 }
 
-/** The completion tag shown on each item that counts towards the in-game percentage. */
-const completionTags = new Map<Item, string>();
+const completionPercents = getCompletionPercents(
+  Object.values(DATA_FILES).flat(),
+);
 
-/** Stores the completion tag of each item and returns the category total, if it counts at all. */
-function registerCompletion(category: Category): number | undefined {
-  if (category.completionPercent === undefined) {
-    return undefined;
-  }
-
-  for (const { item, percent } of getCompletionItems(category)) {
-    completionTags.set(item, `+${formatPercent(percent)} completion`);
-  }
-
-  return getCategoryCompletion(category, category.items, () => false).total;
+/** Returns the completion total of a category, if it counts at all. */
+function getCompletionTotal(category: Category): number | undefined {
+  return category.completionPercent === undefined
+    ? undefined
+    : getCategoryCompletion(category, category.items, () => false).total;
 }
 
 function singleCategoryGuides(
@@ -87,7 +82,7 @@ function singleCategoryGuides(
     .map((category) => {
       const label = LABEL_OVERRIDES.get(category.label) ?? category.label;
       return {
-        completionTotal: registerCompletion(category),
+        completionTotal: getCompletionTotal(category),
         description: category.description,
         groups: [
           {
@@ -245,10 +240,14 @@ function renderFooter(): string {
 
 function renderItem(item: Item): string {
   const area = getItemArea(item);
+  const completion = completionPercents.get(item);
   const tags = [
     {
       className: "tag-gold",
-      text: completionTags.get(item),
+      text:
+        completion === undefined
+          ? undefined
+          : `+${formatPercent(completion.percent)} completion`,
     },
     {
       className: "",

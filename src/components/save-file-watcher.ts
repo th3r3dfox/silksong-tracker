@@ -4,7 +4,7 @@
 
 import { getHTMLElementOfType } from "../elements.ts";
 import { handleSaveFile } from "../save-data.ts";
-import { showToast } from "../utils.ts";
+import { runInBackground, showToast } from "../utils.ts";
 
 /** How often the save file is checked for changes. */
 const POLL_INTERVAL_MS = 2000;
@@ -130,8 +130,10 @@ function setWatchedHandle(handle: FileSystemFileHandle | undefined) {
 function startPolling() {
   stopPolling();
   pollTimer = globalThis.setInterval(() => {
-    // eslint-disable-next-line @typescript-eslint/no-floating-promises
-    checkForChanges();
+    runInBackground(
+      checkForChanges(),
+      "[save] Failed to check the save file for changes",
+    );
   }, POLL_INTERVAL_MS);
 }
 
@@ -193,8 +195,10 @@ async function loadFromHandle(handle: FileSystemFileHandle) {
   setWatchedHandle(handle);
   ({ lastModified } = file);
   startPolling();
-  // eslint-disable-next-line @typescript-eslint/no-floating-promises
-  runStoreRequest("readwrite", (store) => store.put(handle, SAVE_FILE_KEY));
+  runInBackground(
+    runStoreRequest("readwrite", (store) => store.put(handle, SAVE_FILE_KEY)),
+    "[save] Failed to store the save file handle",
+  );
 }
 
 async function reloadSaveFile() {
@@ -215,8 +219,10 @@ async function reloadSaveFile() {
 export function forgetSaveFile(): void {
   stopPolling();
   setWatchedHandle(undefined);
-  // eslint-disable-next-line @typescript-eslint/no-floating-promises
-  runStoreRequest("readwrite", (store) => store.delete(SAVE_FILE_KEY));
+  runInBackground(
+    runStoreRequest("readwrite", (store) => store.delete(SAVE_FILE_KEY)),
+    "[save] Failed to forget the save file handle",
+  );
 }
 
 async function openPickedFile(showOpenFilePicker: ShowOpenFilePicker) {
@@ -260,8 +266,10 @@ export function pickSaveFile(): boolean {
     return false;
   }
 
-  // eslint-disable-next-line @typescript-eslint/no-floating-promises
-  openPickedFile(showOpenFilePicker);
+  runInBackground(
+    openPickedFile(showOpenFilePicker),
+    "[save] Failed to open the picked file",
+  );
   return true;
 }
 
@@ -299,15 +307,16 @@ export async function loadDroppedFile(
 
 export function initSaveFileWatcher(): void {
   reloadSaveButton.addEventListener("click", () => {
-    // eslint-disable-next-line @typescript-eslint/no-floating-promises
-    reloadSaveFile();
+    runInBackground(reloadSaveFile(), "[save] Failed to reload the save file");
   });
 
   // Background tabs only run timers about once a minute, so check as soon as the tab is shown.
   document.addEventListener("visibilitychange", () => {
     if (document.visibilityState === "visible") {
-      // eslint-disable-next-line @typescript-eslint/no-floating-promises
-      checkForChanges();
+      runInBackground(
+        checkForChanges(),
+        "[save] Failed to check the save file for changes",
+      );
     }
   });
 
@@ -315,8 +324,10 @@ export function initSaveFileWatcher(): void {
     return;
   }
 
-  // eslint-disable-next-line @typescript-eslint/no-floating-promises
-  restoreStoredHandle();
+  runInBackground(
+    restoreStoredHandle(),
+    "[save] Failed to restore the save file",
+  );
 }
 
 /** Shows the Reload button for the save file of a previous visit, and loads it if possible. */
