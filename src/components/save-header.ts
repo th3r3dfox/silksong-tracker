@@ -1,6 +1,7 @@
 import type { SaveAnalysis } from "../analysis/analyze-save.ts";
 import { getAssetSrc } from "../asset-paths.ts";
 import { getHTMLElement } from "../elements.ts";
+import { createElement } from "../utils.ts";
 
 const shardsValue = getHTMLElement("shardsValue");
 const rosariesValue = getHTMLElement("rosariesValue");
@@ -30,10 +31,9 @@ export function renderSaveHeader(analysis: SaveAnalysis | undefined): void {
 
   const isSteelSoul = analysis?.mode === "steel";
   if (isSteelSoul) {
-    const icon = document.createElement("img");
+    const icon = createElement("img", "mode-icon");
     icon.src = getAssetSrc("icons/Steel_Soul_Icon.png");
     icon.alt = "Steel Soul";
-    icon.className = "mode-icon";
     modeBanner.replaceChildren(icon, " STEEL SOUL SAVE LOADED");
   } else {
     modeBanner.replaceChildren("NORMAL SAVE LOADED");

@@ -13,20 +13,6 @@ export function getHTMLElement(id: string): HTMLElement {
 }
 
 /**
- * Helper function to get an HTML input element and throw an error if it does not exist or if it is
- * not an input element.
- */
-export function getHTMLInputElement(id: string): HTMLInputElement {
-  const element = getHTMLElement(id);
-  assertIs(
-    element,
-    HTMLInputElement,
-    `The element with an id of "${id}" is not an input element.`,
-  );
-  return element;
-}
-
-/**
  * Helper function to get an HTML element of a specific type and throw an error if it is not one.
  */
 export function getHTMLElementOfType<T extends HTMLElement>(

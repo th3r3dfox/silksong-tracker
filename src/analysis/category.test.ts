@@ -2,7 +2,7 @@ import { describe, expect, test } from "vitest";
 import type { Item } from "../types/Item.ts";
 import type { ItemResult, SaveAnalysis } from "./analyze-save.ts";
 import { getCategoryView, matchesMode } from "./category.ts";
-import { getManualKey } from "./items.ts";
+import { getItemKey } from "./items.ts";
 
 function flagItem(id: string, extra: Partial<Item> = {}): Item {
   return {
@@ -23,7 +23,7 @@ function analysisWith(
 ): SaveAnalysis {
   const items: Record<string, ItemResult> = {};
   for (const [item, status, countsAsObtained] of results) {
-    items[getManualKey(item)] = {
+    items[getItemKey(item)] = {
       value: undefined,
       secrets: [],
       status,

@@ -6,21 +6,17 @@ import {
   resolveMapImageSrc,
 } from "../asset-paths.ts";
 import { showItemModal } from "../components/item-modal.ts";
-import { getActiveAnalysis } from "../components/manual-mode.ts";
 import { createMapPin } from "../components/map-pin.ts";
-import {
-  getHTMLElement,
-  getHTMLElementOfType,
-  getHTMLInputElement,
-  worldMap,
-} from "../elements.ts";
+import { getHTMLElement, getHTMLElementOfType, worldMap } from "../elements.ts";
 import { onProgressChanged } from "../events.ts";
+import { getActiveAnalysis } from "../manual-marks.ts";
+import { createElement } from "../utils.ts";
 
 const showAllMapFilters = getHTMLElement("show-all-filters");
 const hideAllMapFilters = getHTMLElement("hide-all-filters");
 const mapFilters = getHTMLElement("map-filters");
 const mapSearchCount = getHTMLElement("map-search-count");
-const mapSearch = getHTMLInputElement("map-search");
+const mapSearch = getHTMLElementOfType("map-search", HTMLInputElement);
 const mapPinsOverlay = getHTMLElement("mapPinsOverlay");
 const mapActSelector = getHTMLElementOfType(
   "map-act-select",
@@ -143,19 +139,13 @@ function generateFilterCheckboxes(): readonly HTMLInputElement[] {
   }
 
   return [...uniqueCategories].map((category) => {
-    const label = document.createElement("label");
-    label.className = "filter-item";
-
-    const input = document.createElement("input");
+    const input = createElement("input", "");
     input.type = "checkbox";
     input.value = category;
     input.checked = true;
 
-    const span = document.createElement("span");
-    span.textContent = formatLabel(category);
-
-    label.append(input, span);
-    mapFilters.append(label);
+    const text = createElement("span", "", formatLabel(category));
+    mapFilters.append(createElement("label", "filter-item", input, text));
     return input;
   });
 }

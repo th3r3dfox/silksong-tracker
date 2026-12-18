@@ -1,6 +1,7 @@
 import type { PanZoomView } from "../components/pan-zoom.ts";
 import { attachPanZoom } from "../components/pan-zoom.ts";
 import { getHTMLElement, worldMap } from "../elements.ts";
+import { initWorldMapPins } from "./map-pins.ts";
 
 const showMapFiltersButton = getHTMLElement("toggle-map-filters-collapsed");
 const hideMapFiltersButton = getHTMLElement("toggle-map-filters");
@@ -17,7 +18,16 @@ const FIT_RATIO = 0.9;
 /** Created on the first render, so the position is kept when the user switches tabs. */
 let mapView: PanZoomView | undefined;
 
+/**
+ * The map is measured when it is fitted, so it waits until the newly shown tab has been laid out.
+ */
 export function updateTabMap(): void {
+  requestAnimationFrame(() => {
+    requestAnimationFrame(renderMap);
+  });
+}
+
+function renderMap() {
   if (mapView !== undefined) {
     mapView.apply();
     return;
@@ -104,6 +114,7 @@ export function updateTabMap(): void {
 }
 
 export function initMapTab(): void {
+  initWorldMapPins();
   hideMapFiltersButton.addEventListener("click", closeFilters);
   showMapFiltersButton.addEventListener("click", openFilters);
 }

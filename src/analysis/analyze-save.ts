@@ -5,7 +5,7 @@ import type { Item } from "../types/Item.ts";
 import type { Mode } from "../types/Mode.ts";
 import type { ItemResult } from "./evaluate-item.ts";
 import { createSaveContext, evaluateItem } from "./evaluate-item.ts";
-import { ALL_ITEMS, getManualKey } from "./items.ts";
+import { ALL_ITEMS, getItemKey } from "./items.ts";
 
 export type { ItemResult } from "./evaluate-item.ts";
 
@@ -20,7 +20,7 @@ export interface SaveAnalysis {
   /** Undefined when the analysis comes from manual marks without a loaded save. */
   readonly mode: Mode | undefined;
   readonly stats: SaveStats | undefined;
-  /** Keyed by `getManualKey`. */
+  /** Keyed by `getItemKey`. */
   readonly items: ReadonlyRecord<string, ItemResult>;
 }
 
@@ -37,7 +37,7 @@ export function analyzeSave(saveData: SilksongSave): SaveAnalysis {
 
   const items: Record<string, ItemResult> = {};
   for (const item of ALL_ITEMS) {
-    items[getManualKey(item)] ??= evaluateItem(item, save);
+    items[getItemKey(item)] ??= evaluateItem(item, save);
   }
 
   return {
@@ -73,7 +73,7 @@ export function analyzeManualMarks(
 ): SaveAnalysis {
   const items: Record<string, ItemResult> = {};
   for (const item of ALL_ITEMS) {
-    const key = getManualKey(item);
+    const key = getItemKey(item);
     items[key] ??= getManualResult(
       markedKeys.has(key),
       saveAnalysis?.items[key] ?? getResultWithoutSave(item),

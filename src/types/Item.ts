@@ -3,6 +3,7 @@
 
 import { z } from "zod";
 import { ACTS } from "./Act.ts";
+import { MODES } from "./Mode.ts";
 
 const url = z.string().regex(/^https?:\/\/[^\s%]+$/v);
 
@@ -40,7 +41,7 @@ const itemBase = {
 
   mapViewer: mapViewer.optional(),
   missable: z.boolean().optional(),
-  mode: z.literal(["normal", "steel"]).optional(),
+  mode: z.literal(MODES).optional(),
 };
 
 /** Where an item is bought, for upgrades and quills. */

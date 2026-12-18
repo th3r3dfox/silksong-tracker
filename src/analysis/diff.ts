@@ -3,7 +3,7 @@ import { isArray, isObject } from "complete-common";
 import type { ItemResult, SaveAnalysis } from "./analyze-save.ts";
 
 interface ItemChange {
-  /** Keyed by `getManualKey`. */
+  /** Keyed by `getItemKey`. */
   readonly key: string;
   readonly before: ItemResult | undefined;
   readonly after: ItemResult | undefined;

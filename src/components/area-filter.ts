@@ -2,6 +2,7 @@ import { includes } from "complete-common";
 import { AREAS } from "../analysis/areas.ts";
 import { getHTMLElementOfType } from "../elements.ts";
 import { requestRender } from "../events.ts";
+import { createElement } from "../utils.ts";
 
 const areaFilter = getHTMLElementOfType("area-filter", HTMLSelectElement);
 
@@ -9,9 +10,8 @@ const LOCAL_STORAGE_KEY = "areaFilter";
 
 export function initAreaFilter(): void {
   for (const area of AREAS) {
-    const option = document.createElement("option");
+    const option = createElement("option", "", area);
     option.value = area;
-    option.textContent = area;
     areaFilter.append(option);
   }
 

@@ -8,7 +8,7 @@ import {
   setManualMark,
 } from "./analyze-save.ts";
 import { createSaveContext, evaluateItem } from "./evaluate-item.ts";
-import { ALL_ITEMS, getManualKey } from "./items.ts";
+import { ALL_ITEMS, getItemKey } from "./items.ts";
 import { createSyntheticSave } from "./test-fixtures.ts";
 
 const FIXTURES = {
@@ -48,7 +48,7 @@ describe("baseline", () => {
       for (const item of ALL_ITEMS) {
         const { isAccepted, isDone, unlocked } = getResult(item);
         lines.add(
-          `${getManualKey(item)}:${item.label} unlocked=${unlocked} done=${isDone} accepted=${isAccepted}`,
+          `${getItemKey(item)}:${item.label} unlocked=${unlocked} done=${isDone} accepted=${isAccepted}`,
         );
       }
 
@@ -141,7 +141,7 @@ describe("analyzeSave", () => {
 
       for (const item of ALL_ITEMS) {
         const expected = getResult(item);
-        const actual = analysis.items[getManualKey(item)];
+        const actual = analysis.items[getItemKey(item)];
         expect(actual?.value).toStrictEqual(expected.value);
         expect(actual?.countsAsObtained).toBe(expected.unlocked);
         expect(actual?.status === "done").toBe(expected.isDone);

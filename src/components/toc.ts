@@ -1,5 +1,6 @@
 import { tocList } from "../elements.ts";
 import { createHeadingId } from "../strings.ts";
+import { createElement } from "../utils.ts";
 
 // DOM elements are mutable.
 // eslint-disable-next-line complete/type-declaration-immutability
@@ -30,9 +31,8 @@ let manualScrollTimeout: ReturnType<typeof setTimeout> | undefined;
 let collapsedTocCategoryId: string | undefined;
 
 function createTocLink(section: TocSection) {
-  const link = document.createElement("a");
+  const link = createElement("a", "", section.text ?? section.label);
   link.href = `#${section.heading.id}`;
-  link.textContent = section.text ?? section.label;
   return link;
 }
 
@@ -62,21 +62,15 @@ export function buildTOC(
   for (const group of groups) {
     const groupLink = addLink(group);
 
-    const sublist = document.createElement("ul");
-    sublist.className = "toc-sublist hidden";
+    const sublist = createElement(
+      "ul",
+      "toc-sublist hidden",
+      ...group.sections.map((section) =>
+        createElement("li", "toc-item", addLink(section)),
+      ),
+    );
 
-    for (const section of group.sections) {
-      const link = addLink(section);
-
-      const item = document.createElement("li");
-      item.className = "toc-item";
-      item.append(link);
-      sublist.append(item);
-    }
-
-    const category = document.createElement("li");
-    category.className = "toc-category";
-    category.append(groupLink, sublist);
+    const category = createElement("li", "toc-category", groupLink, sublist);
     tocList.append(category);
     categories.push({
       category,

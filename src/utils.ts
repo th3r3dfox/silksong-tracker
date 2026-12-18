@@ -33,21 +33,21 @@ export async function copyToClipboard(
   showToast(successMessage);
 }
 
-/** Creates an element with a class and children (elements or text). */
+/** Creates an element with a class (if not empty) and children (elements or text). */
 export function createElement<K extends keyof HTMLElementTagNameMap>(
   tagName: K,
   className: string,
   ...children: ReadonlyArray<Node | string>
 ): HTMLElementTagNameMap[K] {
   const element = document.createElement(tagName);
-  element.className = className;
+  if (className !== "") {
+    element.className = className;
+  }
   element.append(...children);
   return element;
 }
 
 /** Creates a Font Awesome icon, such as "fa-arrow-up". */
 export function createIcon(name: string): HTMLElement {
-  const icon = document.createElement("i");
-  icon.className = `fa-solid ${name}`;
-  return icon;
+  return createElement("i", `fa-solid ${name}`);
 }

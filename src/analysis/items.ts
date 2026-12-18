@@ -71,12 +71,12 @@ export const ALL_ITEMS: readonly Item[] = CATEGORY_GROUPS.flatMap(
  * entry share an ID, while two items with the same type and ID in different files are the same
  * thing (e.g. a boss listed both in the bosses file and in the journal file).
  */
-export function getManualKey(item: Item): string {
+export function getItemKey(item: Item): string {
   return `${item.type}:${item.id}`;
 }
 
-const MANUAL_KEYS: ReadonlySet<string> = new Set(
-  ALL_ITEMS.map((item) => getManualKey(item)),
+const ITEM_KEYS: ReadonlySet<string> = new Set(
+  ALL_ITEMS.map((item) => getItemKey(item)),
 );
 
 /** Old keys of items whose ID was changed after the keys stopped including the label. */
@@ -109,7 +109,7 @@ export function migrateManualKey(key: string): string {
 
   // The "boss" and "key" types were replaced by "flag" and "anyOf".
   if (type === "boss" || type === "key") {
-    return MANUAL_KEYS.has(`anyOf:${id}`) ? `anyOf:${id}` : `flag:${id}`;
+    return ITEM_KEYS.has(`anyOf:${id}`) ? `anyOf:${id}` : `flag:${id}`;
   }
 
   // The Silk Hearts changed from "sceneVisited" to "anyOf".

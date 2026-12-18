@@ -1,5 +1,6 @@
 import { getAssetSrc } from "../asset-paths.ts";
 import { getHTMLElement } from "../elements.ts";
+import { createElement } from "../utils.ts";
 
 interface Credit {
   readonly name: string;
@@ -97,9 +98,9 @@ function fillList(list: HTMLElement, credits: readonly Credit[]) {
   list.replaceChildren();
 
   for (const credit of credits) {
-    const item = document.createElement("li");
-    item.append(createAvatar(credit), createDetails(credit));
-    list.append(item);
+    list.append(
+      createElement("li", "", createAvatar(credit), createDetails(credit)),
+    );
   }
 
   list.hidden = credits.length === 0;
@@ -114,14 +115,10 @@ function createAvatar(credit: Credit): HTMLElement {
   }
 
   if (src === undefined) {
-    const initial = document.createElement("span");
-    initial.className = "credit-avatar";
-    initial.textContent = credit.name.charAt(0);
-    return initial;
+    return createElement("span", "credit-avatar", credit.name.charAt(0));
   }
 
-  const avatar = document.createElement("img");
-  avatar.className = "credit-avatar";
+  const avatar = createElement("img", "credit-avatar");
   avatar.src = src;
   avatar.alt = "";
   avatar.loading = "lazy";
@@ -129,32 +126,27 @@ function createAvatar(credit: Credit): HTMLElement {
 }
 
 function createDetails(credit: Credit): HTMLElement {
-  const details = document.createElement("span");
-  details.className = "credit-details";
+  const details = createElement("span", "credit-details");
 
   if (credit.github === undefined) {
     details.append(credit.name);
   } else {
-    const link = document.createElement("a");
+    const link = createElement("a", "", credit.name);
     link.href = `https://github.com/${credit.github}`;
     link.target = "_blank";
     link.rel = "noopener";
-    link.textContent = credit.name;
     details.append(link);
   }
 
   if (credit.handle !== undefined) {
-    const handle = document.createElement("span");
-    handle.className = "credit-handle";
-    handle.textContent = `@${credit.handle}`;
-    details.append(" ", handle);
+    details.append(
+      " ",
+      createElement("span", "credit-handle", `@${credit.handle}`),
+    );
   }
 
   if (credit.note !== undefined) {
-    const note = document.createElement("span");
-    note.className = "credit-role";
-    note.textContent = credit.note;
-    details.append(note);
+    details.append(createElement("span", "credit-role", credit.note));
   }
 
   return details;

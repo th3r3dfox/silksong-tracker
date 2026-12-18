@@ -47,14 +47,6 @@ export function renderActiveTab(): void {
     throw new TypeError(`The active tab was not valid: ${activeTab}`);
   }
 
-  // The map is measured when it is fitted, so wait until the newly shown tab has been laid out.
-  if (activeTab === "map") {
-    requestAnimationFrame(() => {
-      requestAnimationFrame(updateTabMap);
-    });
-    return;
-  }
-
   runInBackground(updateTab(activeTab), `Error updating ${activeTab} tab`);
 }
 

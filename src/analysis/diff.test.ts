@@ -1,7 +1,7 @@
 import { describe, expect, test } from "vitest";
 import { analyzeSave } from "./analyze-save.ts";
 import { diffAnalyses, diffRawFlags } from "./diff.ts";
-import { ALL_ITEMS, getManualKey } from "./items.ts";
+import { ALL_ITEMS, getItemKey } from "./items.ts";
 import { createSyntheticSave } from "./test-fixtures.ts";
 
 interface MutableSave {
@@ -57,7 +57,7 @@ describe("diffAnalyses", () => {
 
     const expectedKeys = ALL_ITEMS.filter(
       (item) => item.type === "journal" && item.flag === journalName,
-    ).map((item) => getManualKey(item));
+    ).map((item) => getItemKey(item));
 
     expect(expectedKeys.length).toBeGreaterThan(0);
     for (const key of expectedKeys) {

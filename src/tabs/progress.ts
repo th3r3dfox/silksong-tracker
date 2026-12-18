@@ -5,7 +5,7 @@ import {
 } from "../analysis/category.ts";
 import {
   CATEGORY_GROUPS,
-  getManualKey,
+  getItemKey,
   isToolUpgrade,
 } from "../analysis/items.ts";
 import { getAssetSrc } from "../asset-paths.ts";
@@ -17,11 +17,6 @@ import {
 import { getStoredActFilter } from "../components/acts-dropdown.ts";
 import { getAreaFilter } from "../components/area-filter.ts";
 import { showItemModal } from "../components/item-modal.ts";
-import {
-  getActiveAnalysis,
-  isManualMode,
-  toggleManualItem,
-} from "../components/manual-mode.ts";
 import { showOnlyMissing } from "../components/show-only-missing.ts";
 import { showSpoilers } from "../components/show-spoilers.ts";
 import type { TocGroup } from "../components/toc.ts";
@@ -35,6 +30,11 @@ import {
 } from "../components/virtual-blocks.ts";
 import { getHTMLElement } from "../elements.ts";
 import { notifyProgressChanged } from "../events.ts";
+import {
+  getActiveAnalysis,
+  isManualMode,
+  toggleManualItem,
+} from "../manual-marks.ts";
 import { ACT_ROMAN_NUMERALS } from "../types/Act.ts";
 import type { Category } from "../types/Category.ts";
 import type { Item } from "../types/Item.ts";
@@ -44,7 +44,7 @@ const allProgressGrid = getHTMLElement("allprogress-grid");
 
 const LOCKED_ICON_SRC = getAssetSrc("icons/locked.png");
 
-/** For each manual tracking key, the functions that re-render the sections containing that item. */
+/** For each item key, the functions that re-render the sections containing that item. */
 const sectionRenderers = new Map<string, Array<() => unknown>>();
 
 /** The table of contents link of each category heading. */
@@ -144,7 +144,11 @@ export function updateTabProgress(): void {
         // A manual toggle re-renders every section containing the item, including off-screen ones,
         // which only need their count updated.
         const visible = block.mounted
-          ? renderGenericGrid(subgrid, view.cards, spoilerOn)
+          ? renderGenericGrid(subgrid, view.cards, {
+              manual: isManualMode(),
+              tracking: analysis !== undefined,
+              spoilerOn,
+            })
           : view.cards.length;
         block.cardCount = visible;
         section.style.display = showMissingOnly && visible === 0 ? "none" : "";
@@ -161,11 +165,11 @@ export function updateTabProgress(): void {
       });
 
       for (const item of items) {
-        const renderers = sectionRenderers.get(getManualKey(item)) ?? [];
+        const renderers = sectionRenderers.get(getItemKey(item)) ?? [];
         renderers.push(() => {
           renderSection(block);
         });
-        sectionRenderers.set(getManualKey(item), renderers);
+        sectionRenderers.set(getItemKey(item), renderers);
       }
 
       const { filteredItems, visible } = renderSection(block);
@@ -191,10 +195,10 @@ export function updateTabProgress(): void {
 }
 
 function onManualToggle(item: Item) {
-  toggleManualItem(getManualKey(item));
+  toggleManualItem(getItemKey(item));
 
   // Only re-render the sections that contain this item, since rebuilding the whole tab is slow.
-  const renderers = sectionRenderers.get(getManualKey(item)) ?? [];
+  const renderers = sectionRenderers.get(getItemKey(item)) ?? [];
   for (const renderSection of renderers) {
     renderSection();
   }
@@ -402,7 +406,7 @@ function createItemCard(
   div.classList.add(state);
 
   const iconPath = getAssetSrc(item.icon);
-  const img = document.createElement("img");
+  const img = createElement("img", "");
   img.alt = item.label;
   img.loading = "lazy";
   img.decoding = "async";
@@ -458,13 +462,8 @@ function createItemCard(
 function renderGenericGrid(
   containerElement: HTMLElement,
   cards: readonly CategoryViewCard[],
-  spoilerOn: boolean,
+  options: CardOptions,
 ): number {
-  const options: CardOptions = {
-    manual: isManualMode(),
-    tracking: getActiveAnalysis() !== undefined,
-    spoilerOn,
-  };
   containerElement.replaceChildren(
     ...cards.map((card) => createItemCard(card, options)),
   );

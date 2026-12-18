@@ -4,7 +4,7 @@ import type { ItemResult, SaveAnalysis } from "./analyze-save.ts";
 import { getResultWithoutSave } from "./analyze-save.ts";
 import { getItemArea } from "./areas.ts";
 import { sumByGroup } from "./groups.ts";
-import { getManualKey, isToolUpgrade } from "./items.ts";
+import { getItemKey, isToolUpgrade } from "./items.ts";
 
 interface CategoryViewOptions {
   readonly acts: readonly Act[];
@@ -34,14 +34,14 @@ export function getItemResultIn(
   analysis: SaveAnalysis | undefined,
   item: Item,
 ): ItemResult {
-  return analysis?.items[getManualKey(item)] ?? getResultWithoutSave(item);
+  return analysis?.items[getItemKey(item)] ?? getResultWithoutSave(item);
 }
 
 export function isObtainedIn(
   analysis: SaveAnalysis | undefined,
   item: Item,
 ): boolean {
-  return analysis?.items[getManualKey(item)]?.countsAsObtained ?? false;
+  return analysis?.items[getItemKey(item)]?.countsAsObtained ?? false;
 }
 
 /** Items for one game mode are only shown when a save of that mode is loaded, or no save is. */

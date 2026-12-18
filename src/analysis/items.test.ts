@@ -1,5 +1,5 @@
 import { describe, expect, test } from "vitest";
-import { ALL_ITEMS, getManualKey, migrateManualKey } from "./items.ts";
+import { ALL_ITEMS, getItemKey, migrateManualKey } from "./items.ts";
 
 describe("migrateManualKey", () => {
   test("drops the label from old keys", () => {
@@ -49,7 +49,7 @@ describe("migrateManualKey", () => {
   });
 
   test("every renamed key points to an existing item", () => {
-    const keys = new Set(ALL_ITEMS.map((item) => getManualKey(item)));
+    const keys = new Set(ALL_ITEMS.map((item) => getItemKey(item)));
     for (const oldKey of [
       "flag:map-halls:Choral Chambers Map #1",
       "flag:map-halls:Choral Chambers Map #2",

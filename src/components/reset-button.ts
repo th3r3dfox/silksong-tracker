@@ -1,12 +1,12 @@
 import { getHTMLElementOfType } from "../elements.ts";
-import { onProgressChanged } from "../events.ts";
-import { getSaveAnalysis } from "../save-store.ts";
-import { showToast } from "../utils.ts";
+import { onProgressChanged, refreshProgress } from "../events.ts";
 import {
   clearManualItems,
   hasManualMarks,
   isManualMode,
-} from "./manual-mode.ts";
+} from "../manual-marks.ts";
+import { getSaveAnalysis } from "../save-store.ts";
+import { showToast } from "../utils.ts";
 import { clearSaveFile } from "./save-file-watcher.ts";
 
 const clearDataBtn = getHTMLElementOfType("clearDataBtn", HTMLButtonElement);
@@ -41,6 +41,7 @@ function onClick(event: MouseEvent) {
     );
     if (confirmed) {
       clearManualItems();
+      refreshProgress();
       showToast("Manual progress cleared.");
     }
     return;
