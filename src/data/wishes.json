@@ -486,7 +486,7 @@
         },
         {
           "act": 3,
-          "description": "Return to Meego, atop the Scourer's Fort.",
+          "description": "Speak to Meego, atop the Scourer's Fort.",
           "flag": "Bay Final Treasure 2",
           "icon": "quest/wayfarer.png",
           "id": "sea-of-sorrow-3",

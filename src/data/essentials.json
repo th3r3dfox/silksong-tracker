@@ -268,7 +268,7 @@
         },
         {
           "act": 3,
-          "description": "Found in Scourer's Fort. Opens the cells of the fort.",
+          "description": "Found on Sharpshoal Reef after clearing the scourer gauntlet at the wreck (Bay_Island_Test). Opens the cell holding Boatbug in Scourer's Fort.",
           "flag": "collectedFortCellKey",
           "icon": "icons/Brig_Key.png",
           "id": "key-brig",
@@ -279,7 +279,7 @@
         },
         {
           "act": 3,
-          "description": "Given by the attendant of Saltbreak Manor in the Undersea.",
+          "description": "Given by Saltservant Scratch in Saltbreak Manor after catching 36 species of reelbug.",
           "flag": "BayMansionAttendantGaveKey",
           "icon": "icons/Bedchamber_Key.png",
           "id": "key-bedchamber",
@@ -697,7 +697,7 @@
         },
         {
           "act": 3,
-          "description": "Scourer's Fort, reached by the Seaswimmer (Bay_Fort_Sub).",
+          "description": "Found in Scourer's Fort (Bay_Fort_Sub).",
           "flag": "BayFortMemoryLocket",
           "icon": "icons/Memory_Locket.png",
           "id": "memory-locket-22",
@@ -709,7 +709,7 @@
         },
         {
           "act": 3,
-          "description": "Saltbreak Manor, awarded after completing the Reeler's Rite wish.",
+          "description": "Saltbreak Manor, awarded by Saltservant Scratch after completing the Reeler's Rite wish.",
           "flag": "Bay Linecaster",
           "icon": "icons/Memory_Locket.png",
           "id": "memory-locket-23",

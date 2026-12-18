@@ -882,7 +882,7 @@
         },
         {
           "act": 3,
-          "description": "Entry unlocked by collecting a Pearl from the clams of the Undersea.",
+          "description": "Entry unlocked by collecting a Pearl, found in Clambite Cove.",
           "flag": "Rosary Pearl",
           "icon": "completion/Pearl.png",
           "id": "materium-pearl",
@@ -892,7 +892,7 @@
         },
         {
           "act": 3,
-          "description": "Entry unlocked by collecting Salt in Pharloom Bay.",
+          "description": "Natural crystalline mineral harvested from the ocean of Pharloom Bay, corrosive to the shells of most bugs.",
           "flag": "Salt",
           "icon": "completion/Salt.png",
           "id": "materium-salt",
@@ -1134,7 +1134,7 @@
         },
         {
           "act": 3,
-          "description": "Given by the attendant of Saltbreak Manor after catching every species of reelbug with the Linecaster.",
+          "description": "Given by Saltservant Scratch in Saltbreak Manor after catching all 60 species of reelbug with the Linecaster.",
           "flag": "Reelbug Memento",
           "icon": "completion/Memento_Reelers.png",
           "id": "memento-reeler",
@@ -2139,7 +2139,7 @@
         },
         {
           "act": 2,
-          "description": "Purchased from the flea hunter of the flea caravan. Marks the lost fleas of the Marrowlands on your map.",
+          "description": "Purchased from Vog, the flea hunter of the Flea Caravan. Marks the lost fleas of the Marrowlands on your map.",
           "flag": "hasPinFleaMarrowlands",
           "icon": "icons/fleas.png",
           "id": "pin-flea-marrowlands",
@@ -2149,7 +2149,7 @@
         },
         {
           "act": 2,
-          "description": "Purchased from the flea hunter of the flea caravan. Marks the lost fleas of the Midlands on your map.",
+          "description": "Purchased from Vog, the flea hunter of the Flea Caravan. Marks the lost fleas of the Midlands on your map.",
           "flag": "hasPinFleaMidlands",
           "icon": "icons/fleas.png",
           "id": "pin-flea-midlands",
@@ -2159,7 +2159,7 @@
         },
         {
           "act": 2,
-          "description": "Purchased from the flea hunter of the flea caravan. Marks the lost fleas of the Blastedlands on your map.",
+          "description": "Purchased from Vog, the flea hunter of the Flea Caravan. Marks the lost fleas of the Blastedlands on your map.",
           "flag": "hasPinFleaBlastedlands",
           "icon": "icons/fleas.png",
           "id": "pin-flea-blastedlands",
@@ -2169,7 +2169,7 @@
         },
         {
           "act": 2,
-          "description": "Purchased from the flea hunter of the flea caravan. Marks the lost fleas of the Citadel on your map.",
+          "description": "Purchased from Vog, the flea hunter of the Flea Caravan. Marks the lost fleas of the Citadel on your map.",
           "flag": "hasPinFleaCitadel",
           "icon": "icons/fleas.png",
           "id": "pin-flea-citadel",
@@ -2179,7 +2179,7 @@
         },
         {
           "act": 2,
-          "description": "Purchased from the flea hunter of the flea caravan. Marks the lost fleas of the Peaklands on your map.",
+          "description": "Purchased from Vog, the flea hunter of the Flea Caravan. Marks the lost fleas of the Peaklands on your map.",
           "flag": "hasPinFleaPeaklands",
           "icon": "icons/fleas.png",
           "id": "pin-flea-peaklands",
@@ -2189,7 +2189,7 @@
         },
         {
           "act": 2,
-          "description": "Purchased from the flea hunter of the flea caravan. Marks the lost fleas of the Mucklands on your map.",
+          "description": "Purchased from Vog, the flea hunter of the Flea Caravan. Marks the lost fleas of the Mucklands on your map.",
           "flag": "hasPinFleaMucklands",
           "icon": "icons/fleas.png",
           "id": "pin-flea-mucklands",
@@ -3198,7 +3198,7 @@
         },
         {
           "act": 3,
-          "description": "Battle at the crashed airship in the Undersea.",
+          "description": "Scourer gauntlet at the wreck on Sharpshoal Reef (Bay_Island_Test). Clearing it gives the Brig Key.",
           "flag": "bayCrashedAirshipBattleCompleted",
           "icon": "completion/Generic_Map.png",
           "id": "arena-bay-crashed-airship",

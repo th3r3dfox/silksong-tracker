@@ -699,7 +699,7 @@
         },
         {
           "act": 3,
-          "description": "Plasmalax is the former master alchemist of Gamorga, reformed by Plasmium.",
+          "description": "Plasmalax is the former master alchemist of Gamorga, fought underwater beneath the Gamorga laboratory. Defeating it gives the Seaswimmer.",
           "flag": "Blueblood Whale",
           "icon": "boss/Plasmalax.png",
           "id": "plasmalax",
@@ -711,7 +711,7 @@
         },
         {
           "act": 3,
-          "description": "Plasmidia is a bug cursed to eternal unlife by Plasmium on Gamorga.",
+          "description": "Plasmidia is an optional boss summoned in the Drowned Depths by casting the Linecaster with the Lifeblood Lure. Defeating her gives the Deep Pearl.",
           "flag": "Blueblood Angel",
           "icon": "boss/Plasmidia.png",
           "id": "plasmidia",
@@ -723,7 +723,7 @@
         },
         {
           "act": 3,
-          "description": "Abersham the Insatiable nests atop the Pillars of the Undersea. It is the target of the Abersham the Insatiable wish.",
+          "description": "Abersham the Insatiable is found atop the Pillars of the Undersea. It is the target of the Abersham the Insatiable wish.",
           "flag": "Gull Boss",
           "icon": "boss/Abersham_the_Insatiable.png",
           "id": "abersham_the_insatiable",
@@ -735,7 +735,7 @@
         },
         {
           "act": 3,
-          "description": "Dreadclaw is a fabled captain sunk to the depths of the Drowned Depths.",
+          "description": "Dreadclaw is a fabled captain of an earlier age, long ago sunk to the depths of the Undersea, and is fought in the Drowned Depths.",
           "flag": "Pirate Boss Kelp",
           "icon": "boss/Dreadclaw.png",
           "id": "dreadclaw",
@@ -747,7 +747,7 @@
         },
         {
           "act": 3,
-          "description": "Captain Blueblood leads the scourers who raid Pharloom Bay.",
+          "description": "Captain Blueblood is a charismatic captain seeking plunder and prizes across the Undersea, and is fought again at Hatchery Rock.",
           "flag": "Pirate Boss",
           "icon": "boss/Captain_Blueblood.png",
           "id": "captain_blueblood",
