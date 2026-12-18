@@ -836,9 +836,8 @@
         },
         {
           "act": 3,
-          "area": "Sinner's Road",
           "description": "Sinner's Road.",
-          "flag": "silkFarmAbyssCoresCleared",
+          "flag": "Black_Thread_Core",
           "icon": "mini-bosses/Void_Mass.png",
           "id": "Void_Mass_47",
           "label": "Kill #46",
@@ -849,7 +848,25 @@
             "y": 0.508
           },
           "mode": "normal",
-          "type": "flag"
+          "scene": "Dust_11",
+          "type": "sceneBool"
+        },
+        {
+          "act": 3,
+          "description": "Sinner's Road.",
+          "flag": "Black_Thread_Core (1)",
+          "icon": "mini-bosses/Void_Mass.png",
+          "id": "Void_Mass_48",
+          "label": "Kill #47",
+          "link": "https://hollowknight.wiki/w/Void_Mass",
+          "mapCategory": "void-masses",
+          "mapViewer": {
+            "x": 0.746,
+            "y": 0.508
+          },
+          "mode": "normal",
+          "scene": "Dust_11",
+          "type": "sceneBool"
         }
       ],
       "label": "Void Masses"

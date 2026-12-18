@@ -319,7 +319,8 @@ sceneBool:Void_Mass_43:Kill #42 unlocked=false done=false accepted=false
 sceneBool:Void_Mass_44:Kill #43 unlocked=false done=false accepted=false
 sceneBool:Void_Mass_45:Kill #44 unlocked=false done=false accepted=false
 sceneBool:Void_Mass_46:Kill #45 unlocked=false done=false accepted=false
-flag:Void_Mass_47:Kill #46 unlocked=false done=false accepted=false
+sceneBool:Void_Mass_47:Kill #46 unlocked=false done=false accepted=false
+sceneBool:Void_Mass_48:Kill #47 unlocked=false done=false accepted=false
 sceneInt:Shardillard_1:Kill #1 unlocked=false done=false accepted=false
 sceneInt:Shardillard_2:Kill #2 unlocked=false done=false accepted=false
 sceneInt:Shardillard_3:Kill #3 unlocked=false done=false accepted=false
