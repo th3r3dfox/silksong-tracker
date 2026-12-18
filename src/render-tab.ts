@@ -4,6 +4,7 @@ import {
   assertNotNull,
   includes,
 } from "complete-common";
+import { onRenderRequested } from "./events.ts";
 import { updateTabCredits } from "./tabs/credits.ts";
 import { updateTabMap } from "./tabs/map.ts";
 import { updateTabProgress } from "./tabs/progress.ts";
@@ -20,6 +21,10 @@ export const TABS = Object.keys(TAB_TO_UPDATE_FUNCTION) as ReadonlyArray<
   keyof typeof TAB_TO_UPDATE_FUNCTION
 >;
 export type Tab = (typeof TABS)[number];
+
+export function initRenderTab(): void {
+  onRenderRequested(renderActiveTab);
+}
 
 export function renderActiveTab(): void {
   // Get the currently active sidebar element.

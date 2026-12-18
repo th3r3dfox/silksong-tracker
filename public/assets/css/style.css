@@ -28,6 +28,24 @@ main {
   padding-top: var(--topbar-height);
 }
 
+main.has-toc {
+  margin-right: 310px;
+}
+
+.toast {
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #333;
+  color: white;
+  padding: 10px 18px;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  z-index: 9999;
+  box-shadow: 0 0 6px rgba(0, 0, 0, 0.3);
+}
+
 /* ------------------
    THEME TOKENS
 ------------------- */
@@ -1924,7 +1942,8 @@ main::-webkit-scrollbar-thumb:hover {
   display: flex;
   gap: 10px;
   justify-content: center;
-  margin-bottom: 0.5rem;
+  margin-top: 2rem;
+  margin-bottom: 1rem;
   background: #181715;
   border: 2px solid #8a6a3a;
   border-radius: 12px;

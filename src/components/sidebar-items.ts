@@ -78,7 +78,7 @@ function showTab(tab: Tab) {
   // The table of contents only belongs to the Progress tab.
   const showToc = tab === "allprogress";
   tocContainer.classList.toggle("hidden", !showToc);
-  mainElement.style.marginRight = showToc ? "310px" : "0px";
+  mainElement.classList.toggle("has-toc", showToc);
 }
 
 function getStoredActiveTab(): Tab {

@@ -12,8 +12,10 @@ import { initShowSpoilers } from "./components/show-spoilers.ts";
 import { initSidebarItems } from "./components/sidebar-items.ts";
 import { initUploadModal } from "./components/upload-modal.ts";
 import { initUploadSave } from "./components/upload-save.ts";
-import { renderActiveTab } from "./render-tab.ts";
+import { initRenderTab, renderActiveTab } from "./render-tab.ts";
 import { initWorldMapPins } from "./tabs/map-pins.ts";
+import { initMapTab } from "./tabs/map.ts";
+import { initProgressTab } from "./tabs/progress.ts";
 import { initRawSaveData } from "./tabs/raw-save.ts";
 
 function main() {
@@ -24,6 +26,8 @@ function main() {
 }
 
 function initComponents() {
+  initRenderTab();
+
   // Top-nav
   initActsDropdown();
   initAreaFilter();
@@ -39,6 +43,8 @@ function initComponents() {
   initSidebarItems();
 
   // Tabs
+  initProgressTab();
+  initMapTab();
   initWorldMapPins();
   initRawSaveData();
 

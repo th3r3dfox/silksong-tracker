@@ -1,8 +1,9 @@
 import type { ReadonlyRecord } from "complete-common";
-import { isArray, isObject } from "complete-common";
+import { isObject } from "complete-common";
 import type { ObjectWithSavedData, SilksongSave } from "../save-parser.ts";
 import { normalizeString, normalizeStringWithUnderscores } from "../strings.ts";
 import type { Item } from "../types/Item.ts";
+import { getSaveFileFlags, getSceneInts } from "./save-flags.ts";
 
 type ItemStatus = "missing" | "inProgress" | "done";
 
@@ -21,10 +22,19 @@ export interface ItemResult extends ItemStatusResult {
   }>;
 }
 
-/** A save file, with its scene flags flattened by `getSaveFileFlags`. */
+/** A save file, with its scene values indexed for lookups. */
 export interface SaveContext {
   readonly saveData: SilksongSave;
   readonly flags: ReadonlyRecord<string, unknown>;
+  readonly sceneInts: ReadonlyMap<string, ReadonlyMap<string, number>>;
+}
+
+export function createSaveContext(saveData: SilksongSave): SaveContext {
+  return {
+    saveData,
+    flags: getSaveFileFlags(saveData),
+    sceneInts: getSceneInts(saveData.sceneData),
+  };
 }
 
 type ItemCheck = Extract<Item, { type: "anyOf" }>["anyOf"][number];
@@ -78,30 +88,7 @@ function getSceneInt(
   scene: string,
   flag: string,
 ): number | undefined {
-  const sceneData: unknown = save?.saveData.sceneData;
-  if (!isObject(sceneData)) {
-    return undefined;
-  }
-
-  const { persistentInts } = sceneData;
-  if (!isObject(persistentInts)) {
-    return undefined;
-  }
-
-  const { serializedList } = persistentInts;
-  if (!isArray(serializedList)) {
-    return undefined;
-  }
-
-  const element = serializedList.find(
-    (e: unknown): e is { SceneName: string; Value: number; ID: string } =>
-      isObject(e)
-      && e["SceneName"] === scene
-      && typeof e["Value"] === "number"
-      && e["ID"] === flag,
-  );
-
-  return element?.Value;
+  return save?.sceneInts.get(scene)?.get(flag);
 }
 
 function findSavedData(

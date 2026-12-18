@@ -70,7 +70,6 @@ export function decodeSilksongSave(arrayBuffer: ArrayBuffer): unknown {
   try {
     return decryptSave(arrayBuffer);
   } catch (error) {
-    console.error("[Decode] Failed to decode Silksong save file:", error);
     throw new Error("Failed to decode the Silksong save file.", {
       cause: error,
     });

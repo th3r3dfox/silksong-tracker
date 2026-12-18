@@ -4,7 +4,7 @@ import type { SaveAnalysis } from "./analysis/analyze-save.ts";
 import { analyzeSave } from "./analysis/analyze-save.ts";
 import { renderSaveHeader } from "./components/save-header.ts";
 import { mainElement, uploadOverlay } from "./elements.ts";
-import { refreshProgress } from "./progress-events.ts";
+import { refreshProgress } from "./events.ts";
 import { decodeSilksongSave } from "./save-decoder.ts";
 import { parseSilksongSave } from "./save-parser.ts";
 import { clearLoadedSave, setLoadedSave } from "./save-store.ts";
@@ -22,12 +22,14 @@ async function loadSaveFile(
     ? JSON.parse(await file.text())
     : decodeSilksongSave(await file.arrayBuffer());
 
-  return !isObject(saveData)
-    || (await parseSilksongSave(saveData)) === undefined
+  const save = parseSilksongSave(saveData);
+
+  // The decoded object is kept for the Raw Save tab, since parsing does not keep the key order.
+  return save === undefined || !isObject(saveData)
     ? undefined
     : {
         saveData,
-        analysis: analyzeSave(saveData),
+        analysis: analyzeSave(save),
       };
 }
 

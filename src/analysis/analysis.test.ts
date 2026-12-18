@@ -1,6 +1,5 @@
 import { describe, expect, test } from "vitest";
 import type { SilksongSave } from "../save-parser.ts";
-import { parseSilksongSave } from "../save-parser.ts";
 import type { Item } from "../types/Item.ts";
 import {
   analyzeManualMarks,
@@ -8,9 +7,8 @@ import {
   getObtainedItemKeys,
   setManualMark,
 } from "./analyze-save.ts";
-import { evaluateItem } from "./evaluate-item.ts";
+import { createSaveContext, evaluateItem } from "./evaluate-item.ts";
 import { collectAllItems, getManualKey } from "./items.ts";
-import { getSaveFileFlags } from "./save-flags.ts";
 import { createSyntheticSave } from "./test-fixtures.ts";
 
 const FIXTURES = {
@@ -20,11 +18,8 @@ const FIXTURES = {
   seed3: createSyntheticSave(3, 1),
 } as const;
 
-function getResults(rawSave: Readonly<Record<string, unknown>>) {
-  const save = {
-    flags: getSaveFileFlags(rawSave),
-    saveData: rawSave as unknown as SilksongSave,
-  };
+function getResults(saveData: SilksongSave) {
+  const save = createSaveContext(saveData);
 
   return (item: Item) => {
     const { value, status, countsAsObtained } = evaluateItem(item, save);
@@ -46,11 +41,9 @@ function findItem(predicate: (item: Item) => boolean): Item {
 }
 
 describe("baseline", () => {
-  for (const [name, rawSave] of Object.entries(FIXTURES)) {
+  for (const [name, save] of Object.entries(FIXTURES)) {
     test(name, async () => {
-      expect(await parseSilksongSave(rawSave)).toBeDefined();
-
-      const getResult = getResults(rawSave);
+      const getResult = getResults(save);
       const lines = new Set<string>();
       for (const item of collectAllItems()) {
         const { isAccepted, isDone, unlocked } = getResult(item);
@@ -66,22 +59,36 @@ describe("baseline", () => {
   }
 });
 
+function createSaveWith(
+  playerData: Partial<SilksongSave["playerData"]>,
+): SilksongSave {
+  const save = createSyntheticSave(undefined);
+  return {
+    ...save,
+    playerData: {
+      ...save.playerData,
+      ...playerData,
+    },
+  };
+}
+
 describe("relic collected but not deposited", () => {
   const relic = findItem((item) => item.type === "relic");
-  const rawSave = createSyntheticSave(undefined);
-  (rawSave["playerData"] as { Relics: unknown }).Relics = {
-    savedData: [
-      {
-        Data: {
-          IsCollected: true,
+  const save = createSaveWith({
+    Relics: {
+      savedData: [
+        {
+          Data: {
+            IsCollected: true,
+          },
+          Name: relic.type === "relic" ? relic.flag : "",
         },
-        Name: relic.type === "relic" ? relic.flag : "",
-      },
-    ],
-  };
+      ],
+    },
+  });
 
   test("counts toward the category total but is not done", () => {
-    const result = getResults(rawSave)(relic);
+    const result = getResults(save)(relic);
     expect(result.unlocked).toBe(true);
     expect(result.isDone).toBe(false);
     expect(result.isAccepted).toBe(true);
@@ -96,21 +103,20 @@ describe("journal entry", () => {
   const required = entry.type === "journal" ? entry.required : 0;
 
   function withKills(kills: number) {
-    const rawSave = createSyntheticSave(undefined);
-    (
-      rawSave["playerData"] as { EnemyJournalKillData: unknown }
-    ).EnemyJournalKillData = {
-      list: [
-        {
-          Name: flag,
-          Record: {
-            HasBeenSeen: true,
-            Kills: kills,
+    const save = createSaveWith({
+      EnemyJournalKillData: {
+        list: [
+          {
+            Name: flag,
+            Record: {
+              HasBeenSeen: true,
+              Kills: kills,
+            },
           },
-        },
-      ],
-    };
-    return getResults(rawSave)(entry);
+        ],
+      },
+    });
+    return getResults(save)(entry);
   }
 
   test("is in progress below the required kills", () => {
@@ -128,10 +134,10 @@ describe("journal entry", () => {
 });
 
 describe("analyzeSave", () => {
-  for (const [name, rawSave] of Object.entries(FIXTURES)) {
+  for (const [name, save] of Object.entries(FIXTURES)) {
     test(`matches the per-item results for ${name}`, () => {
-      const analysis = analyzeSave(rawSave);
-      const getResult = getResults(rawSave);
+      const analysis = analyzeSave(save);
+      const getResult = getResults(save);
 
       for (const item of collectAllItems()) {
         const expected = getResult(item);
@@ -218,11 +224,6 @@ describe("evaluateItem", () => {
       sceneData: {},
     } as unknown as SilksongSave;
 
-    expect(
-      evaluateItem(item, {
-        saveData,
-        flags: {},
-      }).status,
-    ).toBe("done");
+    expect(evaluateItem(item, createSaveContext(saveData)).status).toBe("done");
   });
 });

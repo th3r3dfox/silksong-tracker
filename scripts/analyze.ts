@@ -5,6 +5,7 @@ import { parseArgs } from "node:util";
 import { analyzeSave } from "../src/analysis/analyze-save.ts";
 import { getCategoryView } from "../src/analysis/category.ts";
 import { CATEGORY_GROUPS } from "../src/analysis/items.ts";
+import { ACTS } from "../src/types/Act.ts";
 import { loadSave } from "./load-save.ts";
 
 const STATUS_LABELS = {
@@ -12,8 +13,6 @@ const STATUS_LABELS = {
   inProgress: "[~]",
   missing: "[ ]",
 } as const;
-
-const ALL_ACTS = [1, 2, 3] as const;
 
 const { values, positionals } = parseArgs({
   options: {
@@ -37,8 +36,8 @@ if (filePath === undefined || positionals.length > 1) {
   process.exit(1);
 }
 
-const rawSave = await loadSave(filePath);
-const analysis = analyzeSave(rawSave);
+const { save } = loadSave(filePath);
+const analysis = analyzeSave(save);
 
 if (values.json) {
   console.log(JSON.stringify(analysis, undefined, 2));
@@ -62,7 +61,7 @@ for (const { categories, title } of CATEGORY_GROUPS) {
       analysis,
       category.items,
       {
-        acts: ALL_ACTS,
+        acts: ACTS,
         showMissingOnly: false,
       },
     );

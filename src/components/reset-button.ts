@@ -1,5 +1,5 @@
 import { getHTMLElementOfType } from "../elements.ts";
-import { onProgressChanged } from "../progress-events.ts";
+import { onProgressChanged } from "../events.ts";
 import { clearAllData } from "../save-data.ts";
 import { getSaveAnalysis } from "../save-store.ts";
 import { showToast } from "../utils.ts";

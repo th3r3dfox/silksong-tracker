@@ -24,11 +24,8 @@ import {
 } from "../components/manual-mode.ts";
 import { showOnlyMissing } from "../components/show-only-missing.ts";
 import { showSpoilers } from "../components/show-spoilers.ts";
-import {
-  buildDynamicTOC,
-  getHeadingText,
-  initScrollSpy,
-} from "../components/toc.ts";
+import type { TocGroup } from "../components/toc.ts";
+import { buildTOC } from "../components/toc.ts";
 import type { VirtualBlock } from "../components/virtual-blocks.ts";
 import {
   createVirtualBlock,
@@ -36,8 +33,8 @@ import {
   observeVirtualBlock,
   resetVirtualBlocks,
 } from "../components/virtual-blocks.ts";
-import { getHTMLElement, tocList } from "../elements.ts";
-import { notifyProgressChanged } from "../progress-events.ts";
+import { getHTMLElement } from "../elements.ts";
+import { notifyProgressChanged } from "../events.ts";
 import type { Category } from "../types/Category.ts";
 import type { Item } from "../types/Item.ts";
 import { createElement, createIcon } from "../utils.ts";
@@ -52,6 +49,9 @@ const ROMAN_ACTS = {
 
 /** For each manual tracking key, the functions that re-render the sections containing that item. */
 const sectionRenderers = new Map<string, Array<() => unknown>>();
+
+/** The table of contents link of each category heading. */
+let tocLinks: ReadonlyMap<HTMLElement, HTMLAnchorElement> = new Map();
 
 function getCompletionTooltip(category: Category, percent: number): string {
   const needed = category.completionItemsNeeded;
@@ -82,8 +82,14 @@ const completionBadges: ReadonlyMap<
   return badges;
 })();
 
+function updateTocLink(heading: HTMLElement, text: string) {
+  const tocLink = tocLinks.get(heading);
+  if (tocLink !== undefined) {
+    tocLink.textContent = text;
+  }
+}
+
 export function updateTabProgress(): void {
-  initProgressListeners();
   const spoilerOn = showSpoilers.checked;
   const showMissingOnly = showOnlyMissing.checked;
   const viewOptions = {
@@ -93,13 +99,20 @@ export function updateTabProgress(): void {
   };
   allProgressGrid.replaceChildren();
   sectionRenderers.clear();
+  tocLinks = new Map();
   resetVirtualBlocks();
+
+  const tocGroups: TocGroup[] = [];
 
   for (const { categories, title } of CATEGORY_GROUPS) {
     const categoryHeader = createElement("h2", "category-header", title);
-    categoryHeader.style.marginTop = "2rem";
-    categoryHeader.style.marginBottom = "1rem";
     allProgressGrid.append(categoryHeader);
+    const tocSections: Array<TocGroup["sections"][number]> = [];
+    tocGroups.push({
+      sections: tocSections,
+      heading: categoryHeader,
+      label: title,
+    });
 
     for (const category of categories) {
       const { items } = category;
@@ -127,6 +140,8 @@ export function updateTabProgress(): void {
       );
       const subgrid = createElement("div", "grid");
 
+      const getTocText = () => `${category.label}${count.textContent}`;
+
       // This closure depends on the variables of the current loop iteration.
       const renderSection = (block: VirtualBlock) => {
         const analysis = getActiveAnalysis();
@@ -145,14 +160,7 @@ export function updateTabProgress(): void {
               : `${formatPercent(completion.obtained)} / ${formatPercent(completion.total)}`;
         }
 
-        if (heading.id !== "") {
-          const tocLink = tocList.querySelector(
-            `a[href="#${CSS.escape(heading.id)}"]`,
-          );
-          if (tocLink !== null) {
-            tocLink.textContent = getHeadingText(heading);
-          }
-        }
+        updateTocLink(heading, getTocText());
 
         // A manual toggle re-renders every section containing the item, including off-screen ones,
         // which only need their count updated.
@@ -190,13 +198,17 @@ export function updateTabProgress(): void {
       section.append(subgrid);
       allProgressGrid.append(section);
       observeVirtualBlock(block);
+      tocSections.push({
+        heading,
+        label: category.label,
+        text: getTocText(),
+      });
     }
   }
 
   estimateVirtualBlockHeights();
 
-  buildDynamicTOC();
-  initScrollSpy();
+  tocLinks = buildTOC(tocGroups);
 }
 
 function onManualToggle(item: Item) {
@@ -211,14 +223,7 @@ function onManualToggle(item: Item) {
   notifyProgressChanged();
 }
 
-let progressListenerRegistered = false;
-
-function initProgressListeners() {
-  if (progressListenerRegistered) {
-    return;
-  }
-  progressListenerRegistered = true;
-
+export function initProgressTab(): void {
   // One delegated listener per event type, instead of several per card.
   allProgressGrid.addEventListener("click", handleGridClick);
   allProgressGrid.addEventListener("mouseover", handleGridMouseOver);

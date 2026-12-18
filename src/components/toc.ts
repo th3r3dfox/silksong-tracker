@@ -1,8 +1,27 @@
-import { getHTMLElements, tocList } from "../elements.ts";
+import { tocList } from "../elements.ts";
 import { createHeadingId } from "../strings.ts";
 
+// DOM elements are mutable.
+// eslint-disable-next-line complete/type-declaration-immutability
+interface TocSection {
+  readonly heading: HTMLElement;
+  /** The text of the heading without its progress, which the ID is created from. */
+  readonly label: string;
+
+  /** The text of the link, when it is not the label. */
+  readonly text?: string;
+}
+
+// eslint-disable-next-line complete/type-declaration-immutability
+export interface TocGroup extends TocSection {
+  readonly sections: readonly TocSection[];
+}
+
+/** How long the scroll spy waits after a click before following the scroll again. */
+const MANUAL_SCROLL_MS = 800;
+
 let tocObserver: IntersectionObserver | undefined;
-let isManualScroll = false; // prevent observer interference
+let isManualScroll = false;
 let manualScrollTimeout: ReturnType<typeof setTimeout> | undefined;
 
 /**
@@ -10,97 +29,79 @@ let manualScrollTimeout: ReturnType<typeof setTimeout> | undefined;
  */
 let collapsedTocCategoryId: string | undefined;
 
-export function getHeadingText(heading: Element): string {
-  const percent = heading.querySelector(".category-percent");
-  const text = heading.textContent;
-  return (
-    percent === null ? text : text.replace(percent.textContent, "")
-  ).trim();
+function createTocLink(section: TocSection) {
+  const link = document.createElement("a");
+  link.href = `#${section.heading.id}`;
+  link.textContent = section.text ?? section.label;
+  return link;
 }
 
-export function buildDynamicTOC(): void {
+/**
+ * Builds the table of contents of the Progress tab and highlights the section being read.
+ *
+ * @returns The link of each heading, so that its text can be updated with the progress.
+ */
+export function buildTOC(
+  groups: readonly TocGroup[],
+): ReadonlyMap<HTMLElement, HTMLAnchorElement> {
+  const links = new Map<HTMLElement, HTMLAnchorElement>();
+  const categories: Array<{ category: HTMLLIElement; sublist: HTMLElement }> =
+    [];
+  const usedIds = new Set<string>();
+  const addLink = (section: TocSection) => {
+    section.heading.id = createHeadingId(section.label, usedIds);
+    usedIds.add(section.heading.id);
+
+    const link = createTocLink(section);
+    links.set(section.heading, link);
+    return link;
+  };
+
   tocList.replaceChildren();
 
-  const headers = getHTMLElements(
-    document,
-    "#allprogress-grid h2, #allprogress-grid h3",
-  );
+  for (const group of groups) {
+    const groupLink = addLink(group);
 
-  let currentCategory: HTMLLIElement | undefined;
-  let currentSubList: HTMLUListElement | undefined;
+    const sublist = document.createElement("ul");
+    sublist.className = "toc-sublist hidden";
 
-  const usedIds = new Set<string>();
+    for (const section of group.sections) {
+      const link = addLink(section);
 
-  for (const header of headers) {
-    const tag = header.tagName.toLowerCase();
-    const text = getHeadingText(header);
-    if (text === "") {
-      continue;
+      const item = document.createElement("li");
+      item.className = "toc-item";
+      item.append(link);
+      sublist.append(item);
     }
 
-    // The label is the first text node; the progress count and percentage come after it. The ID
-    // does not include them, so that it stays the same when the progress changes.
-    if (header.id === "") {
-      const label = header.firstChild?.textContent?.trim() ?? text;
-      header.id = createHeadingId(label, usedIds);
-    }
-    usedIds.add(header.id);
-
-    if (tag === "h2") {
-      const li = document.createElement("li");
-      li.className = "toc-category";
-      li.dataset["manual"] = "false";
-
-      const a = document.createElement("a");
-      a.href = `#${header.id}`;
-      a.textContent = text;
-
-      li.append(a);
-      currentSubList = document.createElement("ul");
-      currentSubList.className = "toc-sublist hidden";
-      li.append(currentSubList);
-      tocList.append(li);
-      currentCategory = li;
-    } else if (
-      tag === "h3"
-      && currentCategory !== undefined
-      && currentSubList !== undefined
-    ) {
-      const subLi = document.createElement("li");
-      subLi.className = "toc-item";
-      const a = document.createElement("a");
-      a.href = `#${header.id}`;
-      a.textContent = text;
-      subLi.append(a);
-      currentSubList.append(subLi);
-    }
+    const category = document.createElement("li");
+    category.className = "toc-category";
+    category.append(groupLink, sublist);
+    tocList.append(category);
+    categories.push({
+      category,
+      sublist,
+    });
   }
+
+  initScrollSpy(links, categories);
+
+  return links;
 }
 
-export function initScrollSpy(): void {
-  const tocLinks = getHTMLElements(document, ".toc-item a, .toc-category > a");
+function initScrollSpy(
+  links: ReadonlyMap<HTMLElement, HTMLAnchorElement>,
+  categories: ReadonlyArray<{
+    readonly category: HTMLLIElement;
+    readonly sublist: HTMLElement;
+  }>,
+) {
+  tocObserver?.disconnect();
 
-  // Prevent duplicate observers
-  if (tocObserver !== undefined) {
-    tocObserver.disconnect();
+  const linksByTargetId = new Map<string, HTMLAnchorElement>();
+  for (const [heading, link] of links) {
+    linksByTargetId.set(heading.id, link);
   }
-
-  // The TOC is rebuilt together with the grid, so these lookups can be done once instead of on
-  // every section change.
-  const linksByTargetId = new Map<string, Element>();
-  for (const link of tocLinks) {
-    const href = link.getAttribute("href");
-    if (href !== null && href.startsWith("#")) {
-      linksByTargetId.set(href.slice(1), link);
-    }
-  }
-
-  const tocCategories = getHTMLElements(document, ".toc-category").map(
-    (category) => ({
-      category,
-      sublist: category.querySelector(".toc-sublist"),
-    }),
-  );
 
   const updateTocState = (targetId: string) => {
     const match = linksByTargetId.get(targetId);
@@ -116,24 +117,24 @@ export function initScrollSpy(): void {
     }
 
     // Toggling with an explicit state does not touch the DOM when nothing changes.
-    for (const link of tocLinks) {
+    for (const link of links.values()) {
       link.classList.toggle("active", link === match);
     }
 
-    for (const { category, sublist } of tocCategories) {
+    for (const { category, sublist } of categories) {
       const isOpen =
         category === parentCategory && collapsedTocCategoryId === undefined;
       category.classList.toggle("open", isOpen);
-      sublist?.classList.toggle("hidden", !isOpen);
+      sublist.classList.toggle("hidden", !isOpen);
     }
   };
 
-  // Create IntersectionObserver for automatic scroll highlighting.
   tocObserver = new IntersectionObserver(
     (entries: readonly IntersectionObserverEntry[]) => {
+      // A click on a link has already highlighted its section.
       if (isManualScroll) {
         return;
-      } // Skip updates during manual scroll
+      }
 
       for (const entry of entries) {
         if (entry.isIntersecting) {
@@ -143,66 +144,48 @@ export function initScrollSpy(): void {
       }
     },
     {
-      rootMargin: "-10% 0px -40% 0px", // Delays the change slightly
-      threshold: 0.6, // At least 60% visible is required
+      rootMargin: "-10% 0px -40% 0px",
+      threshold: 0.6,
     },
   );
 
-  const handleTocClick = (event: Event) => {
-    event.preventDefault();
+  for (const [heading, link] of links) {
+    link.addEventListener("click", (event) => {
+      event.preventDefault();
+      onTocLinkClick(link, heading, updateTocState);
+    });
 
-    const link = event.currentTarget as HTMLAnchorElement;
-    const href = link.getAttribute("href");
-    if (href === null || !href.startsWith("#")) {
-      return;
-    }
+    tocObserver.observe(heading);
+  }
+}
 
-    const targetId = href.replace("#", "");
-
-    const category = link.parentElement;
-    if (
-      category !== null
-      && category.classList.contains("toc-category")
-      && category.classList.contains("open")
-    ) {
-      collapsedTocCategoryId = targetId;
-      category.classList.remove("open");
-      category.querySelector(".toc-sublist")?.classList.add("hidden");
-      return;
-    }
-
-    collapsedTocCategoryId = undefined;
-    const targetElement = document.querySelector<HTMLElement>(`#${targetId}`); // adding # to get by id
-    if (!targetElement) {
-      return;
-    }
-
-    // Prevent observer from overriding click highlight.
-    isManualScroll = true;
-    updateTocState(targetId);
-
-    targetElement.scrollIntoView({ behavior: "instant" });
-
-    // Reenable observer slightly after scroll completes.
-    clearTimeout(manualScrollTimeout);
-    manualScrollTimeout = setTimeout(() => {
-      isManualScroll = false;
-    }, 800); // adjust if your scroll is slower/faster
-  };
-
-  // Attach click listeners
-  for (const link of tocLinks) {
-    link.addEventListener("click", handleTocClick);
+function onTocLinkClick(
+  link: HTMLAnchorElement,
+  heading: HTMLElement,
+  updateTocState: (targetId: string) => void,
+) {
+  const category = link.parentElement;
+  if (
+    category !== null
+    && category.classList.contains("toc-category")
+    && category.classList.contains("open")
+  ) {
+    collapsedTocCategoryId = heading.id;
+    category.classList.remove("open");
+    category.querySelector(".toc-sublist")?.classList.add("hidden");
+    return;
   }
 
-  // Observe all headers
-  const headers = getHTMLElements(
-    document,
-    "#allprogress-grid h2, #allprogress-grid h3",
-  );
-  for (const section of headers) {
-    tocObserver.observe(section);
-  }
+  collapsedTocCategoryId = undefined;
+  isManualScroll = true;
+  updateTocState(heading.id);
+
+  heading.scrollIntoView({ behavior: "instant" });
+
+  clearTimeout(manualScrollTimeout);
+  manualScrollTimeout = setTimeout(() => {
+    isManualScroll = false;
+  }, MANUAL_SCROLL_MS);
 }
 
 function getTocCategoryId(category: Element | null): string | undefined {

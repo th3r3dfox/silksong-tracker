@@ -1,7 +1,7 @@
 import { includes } from "complete-common";
 import { AREAS } from "../analysis/areas.ts";
 import { getHTMLElementOfType } from "../elements.ts";
-import { renderActiveTab } from "../render-tab.ts";
+import { requestRender } from "../events.ts";
 
 const areaFilter = getHTMLElementOfType("area-filter", HTMLSelectElement);
 
@@ -19,7 +19,7 @@ export function initAreaFilter(): void {
 
   areaFilter.addEventListener("change", () => {
     localStorage.setItem(LOCAL_STORAGE_KEY, areaFilter.value);
-    renderActiveTab();
+    requestRender();
   });
 }
 

@@ -27,9 +27,6 @@ export function updateTabMap(): void {
   const stage = worldMapStage;
   const wrapper = mapWrapper;
 
-  img.draggable = false;
-  img.style.userSelect = "none";
-
   let minScale = 1;
 
   const view = attachPanZoom(wrapper, stage, {
@@ -97,7 +94,9 @@ export function updateTabMap(): void {
       fitToScreen();
     });
   }
+}
 
+export function initMapTab(): void {
   hideMapFiltersButton.addEventListener("click", closeFilters);
   showMapFiltersButton.addEventListener("click", openFilters);
 }

@@ -13,7 +13,7 @@ import {
   getHTMLInputElement,
   worldMap,
 } from "../elements.ts";
-import { onProgressChanged } from "../progress-events.ts";
+import { onProgressChanged } from "../events.ts";
 
 const showAllMapFilters = getHTMLElement("show-all-filters");
 const hideAllMapFilters = getHTMLElement("hide-all-filters");
@@ -25,17 +25,6 @@ const mapActSelector = getHTMLElementOfType(
   "map-act-select",
   HTMLSelectElement,
 );
-
-let mapListenerRegistered = false;
-
-function initWorldMapListeners() {
-  if (mapListenerRegistered) {
-    return;
-  }
-  mapListenerRegistered = true;
-
-  onProgressChanged(renderWorldMapPins);
-}
 
 function renderWorldMapPins() {
   mapPinsOverlay.replaceChildren();
@@ -196,8 +185,9 @@ function generateFilterCheckboxes() {
     mapFilters.append(label);
   }
 }
+
 export function initWorldMapPins(): void {
-  initWorldMapListeners();
+  onProgressChanged(renderWorldMapPins);
   generateFilterCheckboxes();
 
   mapSearch.addEventListener("input", renderWorldMapPins);

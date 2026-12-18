@@ -1,3 +1,5 @@
+import type { SilksongSave } from "../save-parser.ts";
+import { parseSilksongSave } from "../save-parser.ts";
 import type { Item } from "../types/Item.ts";
 import { collectAllItems } from "./items.ts";
 
@@ -239,7 +241,7 @@ function setItemState(save: SaveBuilder, item: Item, random: () => number) {
 export function createSyntheticSave(
   seed: number | undefined,
   permadeathMode = 0,
-): Record<string, unknown> {
+): SilksongSave {
   const savedDataLists = new Map<string, SavedDataEntry[]>();
   const save: SaveBuilder = {
     playerData: {
@@ -304,7 +306,7 @@ export function createSyntheticSave(
     playerData[key] = { savedData };
   }
 
-  return {
+  const rawSave = {
     playerData,
     sceneData: {
       geoRocks: {
@@ -318,4 +320,11 @@ export function createSyntheticSave(
       },
     },
   };
+
+  const parsedSave = parseSilksongSave(rawSave);
+  if (parsedSave === undefined) {
+    throw new Error("The synthetic save is not a valid save.");
+  }
+
+  return parsedSave;
 }

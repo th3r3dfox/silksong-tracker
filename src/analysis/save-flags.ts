@@ -66,3 +66,52 @@ export function getSaveFileFlags(
 
   return flags;
 }
+
+/**
+ * Returns the values of the `persistentInts` scene list, by scene and ID. The first entry wins when
+ * one is listed twice.
+ */
+export function getSceneInts(
+  sceneData: unknown,
+): ReadonlyMap<string, ReadonlyMap<string, number>> {
+  const sceneInts = new Map<string, Map<string, number>>();
+  if (!isObject(sceneData)) {
+    return sceneInts;
+  }
+
+  const { persistentInts } = sceneData;
+  if (!isObject(persistentInts)) {
+    return sceneInts;
+  }
+
+  const { serializedList } = persistentInts;
+  if (!isArray(serializedList)) {
+    return sceneInts;
+  }
+
+  for (const element of serializedList) {
+    if (!isObject(element)) {
+      continue;
+    }
+
+    const { SceneName, ID, Value } = element;
+    if (
+      typeof SceneName !== "string"
+      || typeof ID !== "string"
+      || typeof Value !== "number"
+    ) {
+      continue;
+    }
+
+    let sceneValues = sceneInts.get(SceneName);
+    if (sceneValues === undefined) {
+      sceneValues = new Map();
+      sceneInts.set(SceneName, sceneValues);
+    }
+    if (!sceneValues.has(ID)) {
+      sceneValues.set(ID, Value);
+    }
+  }
+
+  return sceneInts;
+}

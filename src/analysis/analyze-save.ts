@@ -4,9 +4,8 @@ import type { SilksongSave } from "../save-parser.ts";
 import type { Item } from "../types/Item.ts";
 import type { Mode } from "../types/Mode.ts";
 import type { ItemResult } from "./evaluate-item.ts";
-import { evaluateItem } from "./evaluate-item.ts";
+import { createSaveContext, evaluateItem } from "./evaluate-item.ts";
 import { collectAllItems, getManualKey } from "./items.ts";
-import { getSaveFileFlags } from "./save-flags.ts";
 
 export type { ItemResult } from "./evaluate-item.ts";
 
@@ -32,18 +31,8 @@ export function getResultWithoutSave(item: Item): ItemResult {
   return evaluateItem(item, undefined);
 }
 
-/**
- * Analyzes a decoded save file. It must have passed `parseSilksongSave`; the raw object is used
- * because the parsed one drops the flags that the schema does not list.
- */
-export function analyzeSave(
-  rawSave: ReadonlyRecord<string, unknown>,
-): SaveAnalysis {
-  const saveData = rawSave as unknown as SilksongSave;
-  const save = {
-    flags: getSaveFileFlags(rawSave),
-    saveData,
-  };
+export function analyzeSave(saveData: SilksongSave): SaveAnalysis {
+  const save = createSaveContext(saveData);
   const { playerData } = saveData;
 
   const items: Record<string, ItemResult> = {};

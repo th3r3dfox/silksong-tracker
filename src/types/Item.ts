@@ -2,6 +2,7 @@
 // from it (the latter by "scripts/generate-schema.ts").
 
 import { z } from "zod";
+import { ACTS } from "./Act.ts";
 
 const url = z.string().regex(/^https?:\/\/[^\s%]+$/v);
 
@@ -15,7 +16,7 @@ const mapViewer = z
   .readonly();
 
 const itemBase = {
-  act: z.literal([1, 2, 3]),
+  act: z.literal(ACTS),
 
   /**
    * The area of an item whose scene is not in the Rooms list, worked out from the room that

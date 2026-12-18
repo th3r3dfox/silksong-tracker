@@ -35,14 +35,16 @@ if (
   process.exit(1);
 }
 
-const beforeSave = await loadSave(beforePath);
-const afterSave = await loadSave(afterPath);
+const beforeFile = loadSave(beforePath);
+const afterFile = loadSave(afterPath);
 
 const itemChanges = diffAnalyses(
-  analyzeSave(beforeSave),
-  analyzeSave(afterSave),
+  analyzeSave(beforeFile.save),
+  analyzeSave(afterFile.save),
 );
-const flagChanges = values.flags ? diffRawFlags(beforeSave, afterSave) : [];
+const flagChanges = values.flags
+  ? diffRawFlags(beforeFile.rawSave, afterFile.rawSave)
+  : [];
 
 if (values.json) {
   console.log(

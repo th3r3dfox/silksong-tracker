@@ -5,11 +5,11 @@ import {
   parseIntSafe,
 } from "complete-common";
 import { getHTMLElement } from "../elements.ts";
-import { renderActiveTab } from "../render-tab.ts";
+import { requestRender } from "../events.ts";
 import type { Act } from "../types/Act.ts";
+import { ACTS } from "../types/Act.ts";
 
 const LOCAL_STORAGE_KEY = "actsDropdown";
-const DEFAULT_ACT_FILTER = [1, 2, 3] as const;
 
 const actsDropdownButton = getHTMLElement("acts-dropdown-button");
 const actsDropdownMenu = getHTMLElement("acts-dropdown-menu");
@@ -29,7 +29,7 @@ const checkboxInfos: ReadonlyArray<{ act: Act; checkbox: HTMLInputElement }> =
         `Failed to parse an act number from a checkbox: ${value}`,
       );
 
-      if (!includes(DEFAULT_ACT_FILTER, act)) {
+      if (!includes(ACTS, act)) {
         throw new TypeError(`An act checkbox has an invalid value: ${act}`);
       }
 
@@ -90,7 +90,7 @@ function onChange() {
   const selectedActsString = JSON.stringify(selectedActs);
   localStorage.setItem(LOCAL_STORAGE_KEY, selectedActsString);
 
-  renderActiveTab();
+  requestRender();
 }
 
 function parseActFilter(actFilterString: string): readonly Act[] | undefined {
@@ -103,7 +103,7 @@ function parseActFilter(actFilterString: string): readonly Act[] | undefined {
 
   return isArray(actFilter)
     && actFilter.length > 0
-    && actFilter.every((act) => includes(DEFAULT_ACT_FILTER, act))
+    && actFilter.every((act) => includes(ACTS, act))
     ? actFilter
     : undefined;
 }
@@ -112,7 +112,7 @@ function parseActFilter(actFilterString: string): readonly Act[] | undefined {
 export function getStoredActFilter(): readonly Act[] {
   const actFilterString = localStorage.getItem(LOCAL_STORAGE_KEY);
   if (actFilterString === null) {
-    return DEFAULT_ACT_FILTER;
+    return ACTS;
   }
 
   const actFilter = parseActFilter(actFilterString);
@@ -126,7 +126,7 @@ export function getStoredActFilter(): readonly Act[] {
   console.warn(
     `Rewriting the "${LOCAL_STORAGE_KEY}" localStorage value to default.`,
   );
-  localStorage.setItem(LOCAL_STORAGE_KEY, JSON.stringify(DEFAULT_ACT_FILTER));
+  localStorage.setItem(LOCAL_STORAGE_KEY, JSON.stringify(ACTS));
 
-  return DEFAULT_ACT_FILTER;
+  return ACTS;
 }

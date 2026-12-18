@@ -1,1 +1,3 @@
-export type Act = 1 | 2 | 3;
+export const ACTS = [1, 2, 3] as const;
+
+export type Act = (typeof ACTS)[number];

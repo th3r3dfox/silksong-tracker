@@ -1,28 +1,29 @@
-import type { ReadonlyRecord } from "complete-common";
 import { z } from "zod";
 
+// Every object is loose, so that the parsed save keeps the flags that the schema does not list.
+
 const savedDataEntry = z
-  .object({
+  .looseObject({
     Data: z.record(z.string(), z.unknown()).readonly(),
     Name: z.string(),
   })
   .readonly();
 
 const objectWithSavedData = z
-  .object({ savedData: z.array(savedDataEntry).readonly() })
+  .looseObject({ savedData: z.array(savedDataEntry).readonly() })
   .readonly();
 
 export type ObjectWithSavedData = z.infer<typeof objectWithSavedData>;
 
 const journalRecord = z
-  .object({
+  .looseObject({
     HasBeenSeen: z.boolean(),
     Kills: z.int(),
   })
   .readonly();
 
 const journalEntry = z
-  .object({
+  .looseObject({
     Name: z.string(),
     Record: journalRecord,
   })
@@ -32,16 +33,18 @@ const journalEntry = z
 const permadeathMode = z.literal([0, 1, 2, 3, "Off", "On", "Dead"]);
 
 const playerData = z
-  .object({
+  .looseObject({
     BallowGivenKey: z.boolean(),
     Collectables: objectWithSavedData,
     CollectedDustCageKey: z.boolean(),
     collectedWardBossKey: z.boolean(),
     collectedWardKey: z.boolean(),
     completionPercentage: z.int(),
-    EnemyJournalKillData: z.object({
-      list: z.array(journalEntry).readonly(),
-    }),
+    EnemyJournalKillData: z
+      .looseObject({
+        list: z.array(journalEntry).readonly(),
+      })
+      .readonly(),
     geo: z.int(),
     HasSlabKeyA: z.boolean(),
     HasSlabKeyB: z.boolean(),
@@ -63,7 +66,7 @@ const playerData = z
   .readonly();
 
 const silksongSaveSchema = z
-  .object({
+  .looseObject({
     playerData,
     sceneData: z.looseObject({}).readonly(),
   })
@@ -71,10 +74,8 @@ const silksongSaveSchema = z
 
 export type SilksongSave = z.infer<typeof silksongSaveSchema>;
 
-export async function parseSilksongSave(
-  saveFile: ReadonlyRecord<string, unknown>,
-): Promise<SilksongSave | undefined> {
-  const result = await silksongSaveSchema.safeParseAsync(saveFile);
+export function parseSilksongSave(saveFile: unknown): SilksongSave | undefined {
+  const result = silksongSaveSchema.safeParse(saveFile);
   if (!result.success) {
     const issues = JSON.stringify(result.error.issues, undefined, 2);
     console.error(`Failed to parse the save file: ${issues}`);

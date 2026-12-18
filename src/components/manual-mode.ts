@@ -7,7 +7,7 @@ import {
 } from "../analysis/analyze-save.ts";
 import { migrateManualKey } from "../analysis/items.ts";
 import { getHTMLInputElement } from "../elements.ts";
-import { refreshProgress } from "../progress-events.ts";
+import { refreshProgress } from "../events.ts";
 import { getSaveAnalysis } from "../save-store.ts";
 import { showToast } from "../utils.ts";
 import { initStoredCheckbox } from "./stored-checkbox.ts";
