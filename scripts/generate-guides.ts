@@ -2,6 +2,7 @@
 // can index the item data without running the app. Runs after "vite build".
 
 import { ReadonlySet } from "complete-common";
+import { createHash } from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
 import { getItemArea } from "../src/analysis/areas.ts";
@@ -53,6 +54,16 @@ const MODE_TAGS: ReadonlyMap<string, string> = new Map([
 
 const ROOT_DIR = path.resolve(import.meta.dirname, "..");
 const DIST_DIR = path.join(ROOT_DIR, "dist");
+
+/** Changes the URL of the stylesheet with its contents, so that browsers do not use an old copy. */
+const GUIDE_CSS_HASH = createHash("sha256")
+  .update(
+    fs.readFileSync(
+      path.join(ROOT_DIR, "public", "assets", "css", "guide.css"),
+    ),
+  )
+  .digest("hex")
+  .slice(0, 8);
 
 /** Returns the completion total of a category, if it counts at all. */
 function getCompletionTotal(category: Category): number | undefined {
@@ -195,7 +206,7 @@ function renderHead(
     <meta property="og:type" content="article" />
     <meta property="og:url" content="${url}" />
     <meta name="twitter:card" content="summary_large_image" />
-    <link rel="stylesheet" href="${BASE_PATH}/assets/css/guide.css?v=1" />
+    <link rel="stylesheet" href="${BASE_PATH}/assets/css/guide.css?v=${GUIDE_CSS_HASH}" />
     ${scripts}
   </head>`;
 }
