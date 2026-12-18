@@ -19,7 +19,7 @@ export function formatPercent(value: number): string {
  * does not count. When a category needs several items for one upgrade (e.g. 4 mask shards for a
  * mask), the value is split between them.
  */
-export function getItemCompletionPercent(
+function getItemCompletionPercent(
   category: CompletionCategory,
   item: Item,
 ): number | undefined {
@@ -33,6 +33,26 @@ export function getItemCompletionPercent(
 
   const percent = item.completionPercent ?? category.completionPercent;
   return percent / (category.completionItemsNeeded ?? 1);
+}
+
+/**
+ * The items of a category that add to the in-game completion percentage, with how much each adds.
+ */
+export function getCompletionItems(
+  category: CompletionCategory & Pick<Category, "items">,
+): ReadonlyArray<{ readonly item: Item; readonly percent: number }> {
+  const completionItems: Array<{ item: Item; percent: number }> = [];
+  for (const item of category.items) {
+    const percent = getItemCompletionPercent(category, item);
+    if (percent !== undefined && percent > 0) {
+      completionItems.push({
+        item,
+        percent,
+      });
+    }
+  }
+
+  return completionItems;
 }
 
 /** Items that replace each other (same group or mode-exclusive) only count once. */

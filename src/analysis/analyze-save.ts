@@ -5,7 +5,7 @@ import type { Item } from "../types/Item.ts";
 import type { Mode } from "../types/Mode.ts";
 import type { ItemResult } from "./evaluate-item.ts";
 import { createSaveContext, evaluateItem } from "./evaluate-item.ts";
-import { collectAllItems, getManualKey } from "./items.ts";
+import { ALL_ITEMS, getManualKey } from "./items.ts";
 
 export type { ItemResult } from "./evaluate-item.ts";
 
@@ -36,7 +36,7 @@ export function analyzeSave(saveData: SilksongSave): SaveAnalysis {
   const { playerData } = saveData;
 
   const items: Record<string, ItemResult> = {};
-  for (const item of collectAllItems()) {
+  for (const item of ALL_ITEMS) {
     items[getManualKey(item)] ??= evaluateItem(item, save);
   }
 
@@ -72,7 +72,7 @@ export function analyzeManualMarks(
   saveAnalysis: SaveAnalysis | undefined,
 ): SaveAnalysis {
   const items: Record<string, ItemResult> = {};
-  for (const item of collectAllItems()) {
+  for (const item of ALL_ITEMS) {
     const key = getManualKey(item);
     items[key] ??= getManualResult(
       markedKeys.has(key),

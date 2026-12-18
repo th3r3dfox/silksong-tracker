@@ -31,8 +31,6 @@
   "devDependencies": {
     "@eslint/json": "2.1.2",
     "@types/crypto-js": "4.2.2",
-    "ajv-cli": "5.0.0",
-    "ajv-formats": "3.0.1",
     "complete-lint": "5.28.8",
     "complete-node": "18.1.2",
     "globby": "17.0.0",

@@ -1,5 +1,5 @@
 import { isObtainedIn } from "../analysis/category.ts";
-import { collectAllItems } from "../analysis/items.ts";
+import { ALL_ITEMS } from "../analysis/items.ts";
 import {
   getItemMapSrc,
   resolveIconSrc,
@@ -26,6 +26,9 @@ const mapActSelector = getHTMLElementOfType(
   HTMLSelectElement,
 );
 
+/** The checkbox of each map category, whose value is the category. */
+let categoryFilters: readonly HTMLInputElement[] = [];
+
 function renderWorldMapPins() {
   mapPinsOverlay.replaceChildren();
 
@@ -33,25 +36,16 @@ function renderWorldMapPins() {
   const currentResolved = resolveMapImageSrc(currentSrc);
   const searchTerm = mapSearch.value.trim().toLowerCase();
 
-  const items = collectAllItems();
-  const activeFilters = new Set<string>();
-
-  // eslint-disable-next-line unicorn/prefer-spread
-  const nodes = Array.from(
-    mapFilters.querySelectorAll<HTMLInputElement>("input:checked"),
+  const activeFilters = new Set(
+    categoryFilters
+      .filter((input) => input.checked)
+      .map((input) => input.value),
   );
-
-  for (const el of nodes) {
-    const val = el.dataset["category"];
-    if (typeof val === "string") {
-      activeFilters.add(val);
-    }
-  }
 
   const analysis = getActiveAnalysis();
   let matchCount = 0;
 
-  for (const item of items) {
+  for (const item of ALL_ITEMS) {
     if (
       typeof item.mapCategory !== "string"
       || !activeFilters.has(item.mapCategory)
@@ -152,13 +146,12 @@ function fuzzyMatch(text: string, pattern: string): boolean {
   return spanRatio < 0.5;
 }
 
-function generateFilterCheckboxes() {
+function generateFilterCheckboxes(): readonly HTMLInputElement[] {
   mapFilters.replaceChildren();
 
-  const allItems = collectAllItems();
   const uniqueCategories = new Set<string>();
 
-  for (const item of allItems) {
+  for (const item of ALL_ITEMS) {
     if (
       typeof item.mapCategory === "string"
       && item.mapCategory.trim() !== ""
@@ -167,15 +160,13 @@ function generateFilterCheckboxes() {
     }
   }
 
-  const categoriesList = [...uniqueCategories];
-
-  for (const category of categoriesList) {
+  return [...uniqueCategories].map((category) => {
     const label = document.createElement("label");
     label.className = "filter-item";
 
     const input = document.createElement("input");
     input.type = "checkbox";
-    input.dataset["category"] = category;
+    input.value = category;
     input.checked = true;
 
     const span = document.createElement("span");
@@ -183,19 +174,15 @@ function generateFilterCheckboxes() {
 
     label.append(input, span);
     mapFilters.append(label);
-  }
+    return input;
+  });
 }
 
 export function initWorldMapPins(): void {
   onProgressChanged(renderWorldMapPins);
-  generateFilterCheckboxes();
+  categoryFilters = generateFilterCheckboxes();
 
   mapSearch.addEventListener("input", renderWorldMapPins);
-
-  // eslint-disable-next-line unicorn/prefer-spread
-  const categoryFilters = Array.from(
-    mapFilters.querySelectorAll<HTMLInputElement>("input"),
-  );
 
   for (const input of categoryFilters) {
     input.addEventListener("change", renderWorldMapPins);

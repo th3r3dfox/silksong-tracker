@@ -10,10 +10,11 @@ import { resolveIconSrc } from "../src/asset-paths.ts";
 import {
   formatPercent,
   getCategoryCompletion,
-  getItemCompletionPercent,
+  getCompletionItems,
 } from "../src/completion.ts";
 import { BASE_PATH } from "../src/constants.ts";
 import { escapeHTML } from "../src/strings.ts";
+import { ACT_ROMAN_NUMERALS } from "../src/types/Act.ts";
 import type { Category } from "../src/types/Category.ts";
 import type { Item } from "../src/types/Item.ts";
 
@@ -53,12 +54,6 @@ const MODE_TAGS: ReadonlyMap<string, string> = new Map([
 const ROOT_DIR = path.resolve(import.meta.dirname, "..");
 const DIST_DIR = path.join(ROOT_DIR, "dist");
 
-const ACT_NAMES: ReadonlyMap<number, string> = new Map([
-  [1, "Act I"],
-  [2, "Act II"],
-  [3, "Act III"],
-]);
-
 function slugify(text: string): string {
   return text
     .toLowerCase()
@@ -76,11 +71,8 @@ function registerCompletion(category: Category): number | undefined {
     return undefined;
   }
 
-  for (const item of category.items) {
-    const percent = getItemCompletionPercent(category, item);
-    if (percent !== undefined && percent > 0) {
-      completionTags.set(item, `+${formatPercent(percent)} completion`);
-    }
+  for (const { item, percent } of getCompletionItems(category)) {
+    completionTags.set(item, `+${formatPercent(percent)} completion`);
   }
 
   return getCategoryCompletion(category, category.items, () => false).total;
@@ -260,7 +252,7 @@ function renderItem(item: Item): string {
     },
     {
       className: "",
-      text: ACT_NAMES.get(item.act),
+      text: `Act ${ACT_ROMAN_NUMERALS[item.act]}`,
     },
     {
       className: "",

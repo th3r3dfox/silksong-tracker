@@ -1,5 +1,5 @@
 // "src/data/data.schema.json" is generated from the zod schema of the data files, so that editors
-// and the lint script can validate them.
+// can validate them.
 
 import { isArray, isObject } from "complete-common";
 import path from "node:path";

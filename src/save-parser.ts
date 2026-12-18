@@ -1,4 +1,7 @@
+import type { ReadonlyRecord } from "complete-common";
+import { isObject } from "complete-common";
 import { z } from "zod";
+import { decodeSilksongSave } from "./save-decoder.ts";
 
 // Every object is loose, so that the parsed save keeps the flags that the schema does not list.
 
@@ -83,4 +86,29 @@ export function parseSilksongSave(saveFile: unknown): SilksongSave | undefined {
   }
 
   return result.data;
+}
+
+/**
+ * Decodes a ".dat" save, or reads a decrypted ".json" one, and validates it. The decoded object is
+ * returned too, since parsing does not keep the key order.
+ *
+ * @returns Undefined if the file is not a valid save. Throws if it cannot be decoded.
+ */
+export function readSilksongSave(
+  fileContents: ArrayBuffer,
+  isJSON: boolean,
+):
+  { rawSave: ReadonlyRecord<string, unknown>; save: SilksongSave } | undefined {
+  const textDecoder = new TextDecoder();
+  const rawSave: unknown = isJSON
+    ? JSON.parse(textDecoder.decode(fileContents))
+    : decodeSilksongSave(fileContents);
+
+  const save = parseSilksongSave(rawSave);
+  return save === undefined || !isObject(rawSave)
+    ? undefined
+    : {
+        rawSave,
+        save,
+      };
 }

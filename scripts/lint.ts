@@ -1,3 +1,4 @@
+import type { ReadonlyRecord } from "complete-common";
 import {
   assertObject,
   assertString,
@@ -12,6 +13,9 @@ import { getFilePathsInDirectory, lintCommands, readFile } from "complete-node";
 import { globby } from "globby";
 import path from "node:path";
 import { PurgeCSS } from "purgecss";
+import { z } from "zod";
+import { dataFileSchema } from "../src/types/Category.ts";
+import type { Item } from "../src/types/Item.ts";
 import { getGeneratedSchema, SCHEMA_PATH } from "./data-schema.ts";
 
 const REPO_ROOT = path.resolve(import.meta.dirname, "..");
@@ -35,15 +39,6 @@ async function getDataJSONFilePaths(): Promise<readonly string[]> {
       filePath.endsWith(".json") && !filePath.endsWith(".schema.json"),
   );
 }
-
-const CHECK_JSON_SCHEMA_COMMANDS: readonly string[] = await (async () => {
-  const jsonFilePaths = await getDataJSONFilePaths();
-
-  return jsonFilePaths.map(
-    (jsonFilePath) =>
-      `ajv validate -c ajv-formats -d ${jsonFilePath} -s ${SCHEMA_PATH}`,
-  );
-})();
 
 async function checkForIllegalCharacters() {
   const ignoredExtensions = [
@@ -143,75 +138,71 @@ async function checkForUnusedCSS() {
 async function checkJSONFiles() {
   const jsonFilePaths = await getDataJSONFilePaths();
 
-  const fileChecks = jsonFilePaths.map(async (jsonFilePath) => {
-    const fileContents = await readFile(jsonFilePath);
-    const json: unknown = JSON.parse(fileContents);
-    assertObject(json, `A JSON file was not an object: ${jsonFilePath}`);
-    checkRecursive(json, jsonFilePath, []);
-    checkUniqueItemIDs(json, jsonFilePath);
-  });
+  const dataFiles = await Promise.all(
+    jsonFilePaths.map(async (jsonFilePath) => {
+      const json: unknown = JSON.parse(await readFile(jsonFilePath));
+      assertObject(json, `A JSON file was not an object: ${jsonFilePath}`);
+      checkRecursive(json, jsonFilePath, []);
 
-  await Promise.all(fileChecks);
-  await checkSharedItemKeys(jsonFilePaths);
+      const result = dataFileSchema.safeParse(json);
+      if (!result.success) {
+        throw new Error(
+          `File "${jsonFilePath}" does not match the data schema:\n${z.prettifyError(result.error)}`,
+        );
+      }
+
+      const items = result.data.categories.flatMap(
+        (category) => category.items,
+      );
+      checkUniqueItemIDs(items, jsonFilePath);
+
+      return {
+        filePath: jsonFilePath,
+        items,
+      };
+    }),
+  );
+
+  checkSharedItemKeys(dataFiles);
 }
 
 /**
  * Items with the same type and ID share their manual tracking mark, so when they appear in more
  * than one file, they must track the same thing.
  */
-async function checkSharedItemKeys(jsonFilePaths: readonly string[]) {
+function checkSharedItemKeys(
+  dataFiles: ReadonlyArray<{
+    readonly filePath: string;
+    readonly items: readonly Item[];
+  }>,
+) {
   const trackingByKey = new Map<
     string,
     { filePath: string; tracking: string }
   >();
 
-  for (const jsonFilePath of jsonFilePaths) {
-    // eslint-disable-next-line no-await-in-loop
-    const json: unknown = JSON.parse(await readFile(jsonFilePath));
-    if (!isObject(json)) {
-      continue;
-    }
-
-    const { categories } = json;
-    if (!isArray(categories)) {
-      continue;
-    }
-
-    for (const category of categories) {
-      if (!isObject(category)) {
-        continue;
-      }
-
-      const { items } = category;
-      if (!isArray(items)) {
-        continue;
-      }
-
-      for (const item of items) {
-        if (!isObject(item)) {
-          continue;
-        }
-
-        const key = `${String(item["type"])}:${String(item["id"])}`;
-        const tracking = JSON.stringify([
-          item["flag"],
-          item["flags"],
-          item["scene"],
-          item["required"],
-          item["maximum"],
-          item["anyOf"],
-        ]);
-        const existing = trackingByKey.get(key);
-        if (existing === undefined) {
-          trackingByKey.set(key, {
-            filePath: jsonFilePath,
-            tracking,
-          });
-        } else if (existing.tracking !== tracking) {
-          throw new Error(
-            `Item "${key}" in file "${jsonFilePath}" tracks something different than the item with the same type and ID in file "${existing.filePath}".`,
-          );
-        }
+  for (const { filePath, items } of dataFiles) {
+    for (const item of items) {
+      const record: ReadonlyRecord<string, unknown> = item;
+      const key = `${item.type}:${item.id}`;
+      const tracking = JSON.stringify([
+        record["flag"],
+        record["flags"],
+        record["scene"],
+        record["required"],
+        record["maximum"],
+        record["anyOf"],
+      ]);
+      const existing = trackingByKey.get(key);
+      if (existing === undefined) {
+        trackingByKey.set(key, {
+          filePath,
+          tracking,
+        });
+      } else if (existing.tracking !== tracking) {
+        throw new Error(
+          `Item "${key}" in file "${filePath}" tracks something different than the item with the same type and ID in file "${existing.filePath}".`,
+        );
       }
     }
   }
@@ -221,37 +212,13 @@ async function checkSharedItemKeys(jsonFilePaths: readonly string[]) {
  * Item IDs only need to be unique within a file, since the same boss is listed in both the bosses
  * file and the journal file.
  */
-function checkUniqueItemIDs(
-  json: Readonly<Record<string, unknown>>,
-  filePath: string,
-) {
-  const { categories } = json;
-  if (!isArray(categories)) {
-    return;
-  }
-
+function checkUniqueItemIDs(items: readonly Item[], filePath: string) {
   const seenIDs = new Set<string>();
-  for (const category of categories) {
-    if (!isObject(category)) {
-      continue;
+  for (const { id } of items) {
+    if (seenIDs.has(id)) {
+      throw new Error(`Duplicate item ID "${id}" in file "${filePath}".`);
     }
-
-    const { items } = category;
-    if (!isArray(items)) {
-      continue;
-    }
-
-    for (const item of items) {
-      if (!isObject(item) || typeof item["id"] !== "string") {
-        continue;
-      }
-
-      const { id } = item;
-      if (seenIDs.has(id)) {
-        throw new Error(`Duplicate item ID "${id}" in file "${filePath}".`);
-      }
-      seenIDs.add(id);
-    }
+    seenIDs.add(id);
   }
 }
 
@@ -337,14 +304,11 @@ await lintCommands(import.meta.dirname, [
   // Use stylelint to lint the CSS.
   "stylelint ./public/assets/css/style.css",
 
-  // Ensure that the JSON files satisfy their schemas.
-  ...CHECK_JSON_SCHEMA_COMMANDS,
-
   // Ensure that certain characters do not appear in any files.
   // eslint-disable-next-line unicorn/prefer-top-level-await
   ["check for illegal characters", checkForIllegalCharacters()],
 
-  // Ensure that the JSON files adhere to certain quality standards.
+  // Ensure that the JSON files match the data schema and adhere to certain quality standards.
   // eslint-disable-next-line unicorn/prefer-top-level-await
   ["check JSON files", checkJSONFiles()],
 

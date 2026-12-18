@@ -12,7 +12,7 @@ import { getAssetSrc, resolveIconSrc } from "../asset-paths.ts";
 import {
   formatPercent,
   getCategoryCompletion,
-  getItemCompletionPercent,
+  getCompletionItems,
 } from "../completion.ts";
 import { getStoredActFilter } from "../components/acts-dropdown.ts";
 import { getAreaFilter } from "../components/area-filter.ts";
@@ -35,17 +35,12 @@ import {
 } from "../components/virtual-blocks.ts";
 import { getHTMLElement } from "../elements.ts";
 import { notifyProgressChanged } from "../events.ts";
+import { ACT_ROMAN_NUMERALS } from "../types/Act.ts";
 import type { Category } from "../types/Category.ts";
 import type { Item } from "../types/Item.ts";
 import { createElement, createIcon } from "../utils.ts";
 
 const allProgressGrid = getHTMLElement("allprogress-grid");
-
-const ROMAN_ACTS = {
-  1: "I",
-  2: "II",
-  3: "III",
-} as const;
 
 /** For each manual tracking key, the functions that re-render the sections containing that item. */
 const sectionRenderers = new Map<string, Array<() => unknown>>();
@@ -68,14 +63,11 @@ const completionBadges: ReadonlyMap<
   const badges = new Map<Item, { percent: number; tooltip: string }>();
   for (const { categories } of CATEGORY_GROUPS) {
     for (const category of categories) {
-      for (const item of category.items) {
-        const percent = getItemCompletionPercent(category, item);
-        if (percent !== undefined && percent > 0) {
-          badges.set(item, {
-            percent,
-            tooltip: getCompletionTooltip(category, percent),
-          });
-        }
+      for (const { item, percent } of getCompletionItems(category)) {
+        badges.set(item, {
+          percent,
+          tooltip: getCompletionTooltip(category, percent),
+        });
       }
     }
   }
@@ -358,7 +350,7 @@ function renderGenericGrid(
       createElement(
         "span",
         `act-label act-${item.act}`,
-        `ACT ${ROMAN_ACTS[item.act]}`,
+        `ACT ${ACT_ROMAN_NUMERALS[item.act]}`,
       ),
     );
 

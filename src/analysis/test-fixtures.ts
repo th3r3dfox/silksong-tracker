@@ -1,7 +1,7 @@
 import type { SilksongSave } from "../save-parser.ts";
 import { parseSilksongSave } from "../save-parser.ts";
 import type { Item } from "../types/Item.ts";
-import { collectAllItems } from "./items.ts";
+import { ALL_ITEMS } from "./items.ts";
 
 /**
  * Synthetic save files for tests. Each item in the data files gets a random state (missing, in
@@ -290,7 +290,7 @@ export function createSyntheticSave(
 
   if (seed !== undefined) {
     const random = createRandom(seed);
-    for (const item of collectAllItems()) {
+    for (const item of ALL_ITEMS) {
       setItemState(save, item, random);
     }
   }

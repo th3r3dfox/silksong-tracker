@@ -6,7 +6,7 @@ import { parseArgs } from "node:util";
 import type { ItemResult } from "../src/analysis/analyze-save.ts";
 import { analyzeSave } from "../src/analysis/analyze-save.ts";
 import { diffAnalyses, diffRawFlags } from "../src/analysis/diff.ts";
-import { collectAllItems, getManualKey } from "../src/analysis/items.ts";
+import { ALL_ITEMS, getManualKey } from "../src/analysis/items.ts";
 import { loadSave } from "./load-save.ts";
 
 const USAGE = "Usage: npm run diff -- <before> <after> [--flags] [--json]";
@@ -46,9 +46,7 @@ const flagChanges = values.flags
   ? diffRawFlags(beforeFile.rawSave, afterFile.rawSave)
   : [];
 
-const itemsByKey = new Map(
-  collectAllItems().map((item) => [getManualKey(item), item]),
-);
+const itemsByKey = new Map(ALL_ITEMS.map((item) => [getManualKey(item), item]));
 
 function formatResult(result: ItemResult | undefined): string {
   if (result === undefined) {

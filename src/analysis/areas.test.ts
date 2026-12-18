@@ -1,10 +1,10 @@
 import { describe, expect, test } from "vitest";
 import { AREAS, getItemArea } from "./areas.ts";
-import { collectAllItems } from "./items.ts";
+import { ALL_ITEMS } from "./items.ts";
 
 describe("getItemArea", () => {
   test("every area is one of the Rooms list areas", () => {
-    for (const item of collectAllItems()) {
+    for (const item of ALL_ITEMS) {
       const area = getItemArea(item);
       if (area !== undefined) {
         expect(AREAS).toContain(area);
@@ -13,7 +13,7 @@ describe("getItemArea", () => {
   });
 
   test("uses the area of the item's room", () => {
-    const item = collectAllItems().find(
+    const item = ALL_ITEMS.find(
       (element) =>
         element.type !== "sceneVisited"
         && "scene" in element

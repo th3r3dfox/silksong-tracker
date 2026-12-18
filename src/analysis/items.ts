@@ -62,11 +62,9 @@ export function isToolUpgrade(item: Item): boolean {
   return item.type === "tool" && item.upgradeOf !== undefined;
 }
 
-export function collectAllItems(): readonly Item[] {
-  return CATEGORY_GROUPS.flatMap(({ categories }) =>
-    categories.flatMap((category) => category.items),
-  );
-}
+export const ALL_ITEMS: readonly Item[] = CATEGORY_GROUPS.flatMap(
+  ({ categories }) => categories.flatMap((category) => category.items),
+);
 
 /**
  * Item IDs are only unique within a data file. The type is included because a boss and its journal

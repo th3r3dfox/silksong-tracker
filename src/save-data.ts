@@ -1,12 +1,10 @@
 import type { ReadonlyRecord } from "complete-common";
-import { isObject } from "complete-common";
 import type { SaveAnalysis } from "./analysis/analyze-save.ts";
 import { analyzeSave } from "./analysis/analyze-save.ts";
 import { renderSaveHeader } from "./components/save-header.ts";
 import { mainElement, uploadOverlay } from "./elements.ts";
 import { refreshProgress } from "./events.ts";
-import { decodeSilksongSave } from "./save-decoder.ts";
-import { parseSilksongSave } from "./save-parser.ts";
+import { readSilksongSave } from "./save-parser.ts";
 import { clearLoadedSave, setLoadedSave } from "./save-store.ts";
 import { showToast } from "./utils.ts";
 
@@ -18,18 +16,14 @@ async function loadSaveFile(
   | undefined
 > {
   const isJSON = file.name.toLowerCase().endsWith(".json");
-  const saveData: unknown = isJSON
-    ? JSON.parse(await file.text())
-    : decodeSilksongSave(await file.arrayBuffer());
+  const loaded = readSilksongSave(await file.arrayBuffer(), isJSON);
 
-  const save = parseSilksongSave(saveData);
-
-  // The decoded object is kept for the Raw Save tab, since parsing does not keep the key order.
-  return save === undefined || !isObject(saveData)
+  // The decoded object is kept for the Raw Save tab.
+  return loaded === undefined
     ? undefined
     : {
-        saveData,
-        analysis: analyzeSave(save),
+        saveData: loaded.rawSave,
+        analysis: analyzeSave(loaded.save),
       };
 }
 

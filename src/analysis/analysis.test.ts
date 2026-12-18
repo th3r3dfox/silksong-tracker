@@ -8,7 +8,7 @@ import {
   setManualMark,
 } from "./analyze-save.ts";
 import { createSaveContext, evaluateItem } from "./evaluate-item.ts";
-import { collectAllItems, getManualKey } from "./items.ts";
+import { ALL_ITEMS, getManualKey } from "./items.ts";
 import { createSyntheticSave } from "./test-fixtures.ts";
 
 const FIXTURES = {
@@ -33,7 +33,7 @@ function getResults(saveData: SilksongSave) {
 }
 
 function findItem(predicate: (item: Item) => boolean): Item {
-  const item = collectAllItems().find((element) => predicate(element));
+  const item = ALL_ITEMS.find((element) => predicate(element));
   if (item === undefined) {
     throw new Error("No item matched.");
   }
@@ -45,7 +45,7 @@ describe("baseline", () => {
     test(name, async () => {
       const getResult = getResults(save);
       const lines = new Set<string>();
-      for (const item of collectAllItems()) {
+      for (const item of ALL_ITEMS) {
         const { isAccepted, isDone, unlocked } = getResult(item);
         lines.add(
           `${getManualKey(item)}:${item.label} unlocked=${unlocked} done=${isDone} accepted=${isAccepted}`,
@@ -139,7 +139,7 @@ describe("analyzeSave", () => {
       const analysis = analyzeSave(save);
       const getResult = getResults(save);
 
-      for (const item of collectAllItems()) {
+      for (const item of ALL_ITEMS) {
         const expected = getResult(item);
         const actual = analysis.items[getManualKey(item)];
         expect(actual?.value).toStrictEqual(expected.value);
