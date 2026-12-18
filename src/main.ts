@@ -135,6 +135,13 @@ function initUploadModal() {
     handleSaveFile(file);
   });
 
+  // Chrome can stop drawing the custom cursor after the native file dialog closes, so the cursor
+  // style is changed and restored to make the browser apply it again.
+  for (const type of ["change", "cancel"]) {
+    fileInput.addEventListener(type, refreshCursor);
+  }
+  window.addEventListener("focus", refreshCursor);
+
   const pills = getHTMLElements(document, ".pill");
   for (const btn of pills) {
     btn.addEventListener("click", () => {
@@ -177,6 +184,13 @@ function initInfoModal() {
     closeInfoModalFunc();
     uploadOverlay.classList.add("hidden");
   });
+}
+
+function refreshCursor() {
+  document.documentElement.classList.add("cursor-refresh");
+  setTimeout(() => {
+    document.documentElement.classList.remove("cursor-refresh");
+  }, 50);
 }
 
 main();

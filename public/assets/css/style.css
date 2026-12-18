@@ -75,6 +75,11 @@ body {
     auto;
 }
 
+.cursor-refresh,
+.cursor-refresh * {
+  cursor: auto !important;
+}
+
 .home-active main {
   overflow: hidden; /* block scroll only in home */
 }
@@ -330,7 +335,9 @@ a:hover {
 /* --- CATEGORY HEADER LINK --- */
 .toc-category > a {
   display: block;
-  cursor: pointer;
+  cursor:
+    url("../misc/Cursor_32px.png") 8 8,
+    pointer;
   color: var(--ink-2); /* neutral gray by default */
   font-family: "TrajanPro", serif;
   text-transform: uppercase;
@@ -526,7 +533,9 @@ main a:hover,
   border: none;
   font-size: 20px;
   color: #aaa;
-  cursor: pointer;
+  cursor:
+    url("../misc/Cursor_32px.png") 8 8,
+    pointer;
 }
 
 .modal-close:hover {
@@ -597,12 +606,16 @@ main a:hover,
   border-radius: 10px;
   color: #ddd;
   text-decoration: none;
-  cursor: default;
+  cursor:
+    url("../misc/Cursor_32px.png") 8 8,
+    default;
 }
 
 .pill:hover {
   background: #2a2a2a;
-  cursor: pointer;
+  cursor:
+    url("../misc/Cursor_32px.png") 8 8,
+    pointer;
 }
 
 .boss.done {
@@ -687,7 +700,9 @@ main a:hover,
   background-repeat: no-repeat;
   color: white;
   text-align: center;
-  cursor: default;
+  cursor:
+    url("../misc/Cursor_32px.png") 8 8,
+    default;
   z-index: 1;
 }
 
@@ -896,7 +911,9 @@ main a:hover,
   align-items: center;
   gap: 6px;
   margin-left: 1rem;
-  cursor: pointer;
+  cursor:
+    url("../misc/Cursor_32px.png") 8 8,
+    pointer;
   font-size: 0.95rem;
 }
 
@@ -1304,7 +1321,9 @@ main a:hover,
 /* --- Custom checkboxes --- */
 input[type="checkbox"] {
   accent-color: var(--accent);
-  cursor: pointer;
+  cursor:
+    url("../misc/Cursor_32px.png") 8 8,
+    pointer;
   width: 16px;
   height: 16px;
   border-radius: 3px;
@@ -1521,7 +1540,9 @@ input[type="checkbox"]:hover {
   font-size: 0.75rem;
   font-weight: bold;
   text-transform: uppercase;
-  cursor: pointer;
+  cursor:
+    url("../misc/Cursor_32px.png") 8 8,
+    pointer;
   white-space: nowrap;
   transition:
     background 0.15s,
@@ -1551,7 +1572,9 @@ input[type="checkbox"]:hover {
   font-weight: bold;
   text-transform: uppercase;
   letter-spacing: 0.05em;
-  cursor: pointer;
+  cursor:
+    url("../misc/Cursor_32px.png") 8 8,
+    pointer;
   white-space: nowrap;
   transition:
     background 0.15s,
@@ -1648,14 +1671,18 @@ main::-webkit-scrollbar-thumb:hover {
   color: var(--ink-2);
   padding: 6px 12px;
   font-size: 0.9rem;
-  cursor: pointer;
+  cursor:
+    url("../misc/Cursor_32px.png") 8 8,
+    pointer;
   transition: all 0.2s ease;
 }
 
 .filter-group label {
   display: block;
   margin: 8px 0;
-  cursor: pointer;
+  cursor:
+    url("../misc/Cursor_32px.png") 8 8,
+    pointer;
   font-size: 14px;
 }
 
@@ -1676,7 +1703,9 @@ main::-webkit-scrollbar-thumb:hover {
   width: 150px;
   background: var(--accent);
   color: var(--ink-2);
-  cursor: pointer;
+  cursor:
+    url("../misc/Cursor_32px.png") 8 8,
+    pointer;
   padding: 0.3rem;
   font-weight: bold;
   border: 1px solid var(--accent);
@@ -1987,7 +2016,9 @@ main::-webkit-scrollbar-thumb:hover {
   padding: 6px 10px;
   font-family: "Inter", sans-serif;
   font-size: 0.85rem;
-  cursor: pointer;
+  cursor:
+    url("../misc/Cursor_32px.png") 8 8,
+    pointer;
   transition: background 0.2s ease;
 }
 
@@ -2144,7 +2175,9 @@ main::-webkit-scrollbar-thumb:hover {
   display: none;
   border: none;
   background: transparent;
-  cursor: pointer;
+  cursor:
+    url("../misc/Cursor_32px.png") 8 8,
+    pointer;
   transition:
     opacity 0.3s,
     transform 0.3s;
@@ -2427,7 +2460,9 @@ main::-webkit-scrollbar-thumb:hover {
   font-size: 0.9rem;
   text-transform: uppercase;
   letter-spacing: 0.05em;
-  cursor: pointer;
+  cursor:
+    url("../misc/Cursor_32px.png") 8 8,
+    pointer;
   display: flex;
   align-items: center;
   gap: 6px;
@@ -2479,7 +2514,9 @@ main::-webkit-scrollbar-thumb:hover {
   letter-spacing: 0.05em;
   font-size: 0.8rem;
   padding: 6px 12px;
-  cursor: pointer;
+  cursor:
+    url("../misc/Cursor_32px.png") 8 8,
+    pointer;
   text-align: left;
 }
 
@@ -2768,7 +2805,9 @@ main::-webkit-scrollbar-thumb:hover {
   width: 42px;
   height: 42px;
   transform: translate(-50%, -50%);
-  cursor: pointer;
+  cursor:
+    url("../misc/Cursor_32px.png") 8 8,
+    pointer;
   pointer-events: auto;
   z-index: 10;
   object-fit: contain;
@@ -2797,7 +2836,9 @@ main::-webkit-scrollbar-thumb:hover {
   border: 1px solid var(--stroke);
   background-color: var(--bg-3);
   color: var(--ink-2);
-  cursor: pointer;
+  cursor:
+    url("../misc/Cursor_32px.png") 8 8,
+    pointer;
   transition: all 0.2s ease;
 }
 
@@ -2826,7 +2867,9 @@ main::-webkit-scrollbar-thumb:hover {
   gap: 10px;
   padding: 6px 8px;
   border-radius: 4px;
-  cursor: pointer;
+  cursor:
+    url("../misc/Cursor_32px.png") 8 8,
+    pointer;
   transition: background-color 0.2s;
   user-select: none;
 }
@@ -2850,7 +2893,9 @@ main::-webkit-scrollbar-thumb:hover {
   font-family: "TrajanPro", serif;
   font-size: 0.85rem;
   font-weight: 600;
-  cursor: pointer;
+  cursor:
+    url("../misc/Cursor_32px.png") 8 8,
+    pointer;
   transition: all 0.2s ease;
   height: 32px;
   display: flex;
@@ -3051,7 +3096,9 @@ h1.app-name {
   color: var(--ink-2);
   font-family: "Inter", sans-serif;
   font-size: 0.9rem;
-  cursor: pointer;
+  cursor:
+    url("../misc/Cursor_32px.png") 8 8,
+    pointer;
 }
 
 .credit-faq details p {
@@ -3068,7 +3115,9 @@ h1.app-name {
 ------------------- */
 
 .manual-mode-toggle {
-  cursor: pointer;
+  cursor:
+    url("../misc/Cursor_32px.png") 8 8,
+    pointer;
 }
 
 .manual-mode .manual-mode-toggle {
@@ -3076,7 +3125,9 @@ h1.app-name {
 }
 
 .boss.manual-toggle {
-  cursor: pointer;
+  cursor:
+    url("../misc/Cursor_32px.png") 8 8,
+    pointer;
   user-select: none;
 }
 
@@ -3096,7 +3147,9 @@ h1.app-name {
   color: var(--ink-1);
   font-size: 1.05em;
   opacity: 0.6;
-  cursor: pointer;
+  cursor:
+    url("../misc/Cursor_32px.png") 8 8,
+    pointer;
   z-index: 3;
   transition:
     opacity 0.15s ease,
