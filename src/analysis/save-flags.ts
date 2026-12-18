@@ -2,6 +2,28 @@ import type { ReadonlyRecord } from "complete-common";
 import { assertString, isArray, isObject } from "complete-common";
 import { normalizeStringWithUnderscores } from "../strings.ts";
 
+/** Calls `visit` on every object nested anywhere in `node`, including inside arrays. */
+export function walkObjects(
+  node: unknown,
+  visit: (object: ReadonlyRecord<string, unknown>) => void,
+): void {
+  if (isArray(node)) {
+    for (const element of node) {
+      walkObjects(element, visit);
+    }
+    return;
+  }
+
+  if (!isObject(node)) {
+    return;
+  }
+
+  visit(node);
+  for (const value of Object.values(node)) {
+    walkObjects(value, visit);
+  }
+}
+
 /**
  * Recursively search through the save file and create a flat map of all "flag-style" entries. This
  * simplifies checking for flags later, since some flags are represented in the raw save file as a
@@ -25,36 +47,22 @@ export function getSaveFileFlags(
     flagsScene[id] = Boolean(value);
   }
 
-  function walk(node: unknown) {
-    if (isArray(node)) {
-      for (const element of node) {
-        walk(element);
-      }
-      return;
-    }
-
-    if (!isObject(node)) {
-      return;
-    }
-
+  walkObjects(root, (node) => {
     const { SceneName, ID, Value } = node;
-    if (SceneName !== undefined && ID !== undefined && Value !== undefined) {
-      assertString(SceneName, 'The "SceneName" property is not a string.');
-      assertString(ID, 'The "ID" property is not a string.');
-      if (typeof Value !== "number" && typeof Value !== "boolean") {
-        throw new TypeError(
-          `The "Value" property has an unknown type of: ${typeof Value}`,
-        );
-      }
-
-      mark(SceneName, ID, Value);
+    if (SceneName === undefined || ID === undefined || Value === undefined) {
+      return;
     }
 
-    for (const value of Object.values(node)) {
-      walk(value);
+    assertString(SceneName, 'The "SceneName" property is not a string.');
+    assertString(ID, 'The "ID" property is not a string.');
+    if (typeof Value !== "number" && typeof Value !== "boolean") {
+      throw new TypeError(
+        `The "Value" property has an unknown type of: ${typeof Value}`,
+      );
     }
-  }
 
-  walk(root);
+    mark(SceneName, ID, Value);
+  });
+
   return flags;
 }

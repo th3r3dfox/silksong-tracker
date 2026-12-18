@@ -4,7 +4,9 @@
 import { ReadonlySet } from "complete-common";
 import fs from "node:fs";
 import path from "node:path";
+import { getItemArea } from "../src/analysis/areas.ts";
 import { DATA_FILES } from "../src/analysis/items.ts";
+import { resolveIconSrc } from "../src/asset-paths.ts";
 import {
   formatPercent,
   getCategoryCompletion,
@@ -82,23 +84,6 @@ function registerCompletion(category: Category): number | undefined {
   }
 
   return getCategoryCompletion(category, category.items, () => false).total;
-}
-
-function getScene(item: Item): string | undefined {
-  return "scene" in item ? item.scene : undefined;
-}
-
-function getSceneAreas(): ReadonlyMap<string, string> {
-  const areas = new Map<string, string>();
-  for (const category of DATA_FILES.scenes) {
-    for (const item of category.items) {
-      const scene = getScene(item);
-      if (scene !== undefined) {
-        areas.set(scene, category.label);
-      }
-    }
-  }
-  return areas;
 }
 
 function singleCategoryGuides(
@@ -266,10 +251,8 @@ function renderFooter(): string {
     </footer>`;
 }
 
-function renderItem(item: Item, areas: ReadonlyMap<string, string>): string {
-  const scene = getScene(item);
-  const area = scene === undefined ? undefined : areas.get(scene);
-  const group = item.group?.trim() === "" ? undefined : item.group;
+function renderItem(item: Item): string {
+  const area = getItemArea(item);
   const tags = [
     {
       className: "tag-gold",
@@ -286,7 +269,9 @@ function renderItem(item: Item, areas: ReadonlyMap<string, string>): string {
     {
       className: "",
       text:
-        group === undefined ? undefined : `Only one ${group} can be obtained`,
+        item.group === undefined
+          ? undefined
+          : `Only one ${item.group} can be obtained`,
     },
     {
       className: "",
@@ -304,7 +289,7 @@ function renderItem(item: Item, areas: ReadonlyMap<string, string>): string {
     )
     .join("");
 
-  const icon = `<img src="${BASE_PATH}/assets/${escapeHTML(item.icon)}" width="48" height="48" alt="" loading="lazy" />`;
+  const icon = `<img src="${escapeHTML(resolveIconSrc(item.icon))}" width="48" height="48" alt="" loading="lazy" />`;
 
   const wikiLink = item.link.startsWith("https://hollowknight.wiki")
     ? ` <a class="wiki-link" href="${escapeHTML(item.link)}" rel="noopener">Wiki</a>`
@@ -320,11 +305,7 @@ function renderItem(item: Item, areas: ReadonlyMap<string, string>): string {
           </li>`;
 }
 
-function renderGuide(
-  guide: Guide,
-  allGuides: readonly Guide[],
-  areas: ReadonlyMap<string, string>,
-): string {
+function renderGuide(guide: Guide, allGuides: readonly Guide[]): string {
   const url = `${SITE_URL}/guides/${guide.slug}/`;
   const title = pageTitle(guide);
   const description = metaDescription(guide);
@@ -380,7 +361,7 @@ function renderGuide(
           ? ""
           : `<h2>${escapeHTML(group.label)} <span class="count">${group.items.length}</span></h2>\n        `;
       const items = group.items
-        .map((item) => renderItem(item, areas))
+        .map((item) => renderItem(item))
         .join("\n          ");
       return `${heading}<ol class="guide-list">
           ${items}
@@ -535,13 +516,12 @@ function main() {
     );
   }
 
-  const areas = getSceneAreas();
   const guides = getGuides();
 
   for (const guide of guides) {
     writeFile(
       path.join("guides", guide.slug, "index.html"),
-      renderGuide(guide, guides, areas),
+      renderGuide(guide, guides),
     );
   }
   writeFile(path.join("guides", "index.html"), renderIndex(guides));

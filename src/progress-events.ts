@@ -1,3 +1,5 @@
+import { renderActiveTab } from "./render-tab.ts";
+
 const PROGRESS_CHANGED_EVENT = "progress-changed";
 
 /**
@@ -11,4 +13,10 @@ export function notifyProgressChanged(): void {
 
 export function onProgressChanged(listener: () => void): void {
   globalThis.addEventListener(PROGRESS_CHANGED_EVENT, listener);
+}
+
+/** Re-renders the active tab and tells the other listeners that the progress changed. */
+export function refreshProgress(): void {
+  renderActiveTab();
+  notifyProgressChanged();
 }

@@ -3,7 +3,7 @@ import type { Item } from "../types/Item.ts";
 import type { ItemResult, SaveAnalysis } from "./analyze-save.ts";
 import { getResultWithoutSave } from "./analyze-save.ts";
 import { getItemArea } from "./areas.ts";
-import { getManualKey } from "./items.ts";
+import { getManualKey, isToolUpgrade } from "./items.ts";
 
 interface CategoryViewOptions {
   readonly acts: readonly Act[];
@@ -60,11 +60,7 @@ function getObtainedGroups(
 ): ReadonlySet<string> {
   const groups = new Set<string>();
   for (const item of items) {
-    if (
-      item.group !== undefined
-      && item.group !== ""
-      && isObtainedIn(analysis, item)
-    ) {
+    if (item.group !== undefined && isObtainedIn(analysis, item)) {
       groups.add(item.group);
     }
   }
@@ -112,7 +108,7 @@ export function getCategoryView(
   let obtained = 0;
   let total = 0;
   for (const item of items) {
-    if (item.type === "tool" && item.upgradeOf !== undefined) {
+    if (isToolUpgrade(item)) {
       continue;
     }
 

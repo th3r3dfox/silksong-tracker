@@ -27,7 +27,7 @@ const itemBase = {
   completionPercent: z.number().optional(),
 
   description: z.string(),
-  group: z.string().optional(),
+  group: z.string().min(1).optional(),
   icon: z.string(),
   id: z.string(),
   label: z.string(),

@@ -4,8 +4,7 @@ import type { SaveAnalysis } from "./analysis/analyze-save.ts";
 import { analyzeSave } from "./analysis/analyze-save.ts";
 import { renderSaveHeader } from "./components/save-header.ts";
 import { uploadOverlay } from "./elements.ts";
-import { notifyProgressChanged } from "./progress-events.ts";
-import { renderActiveTab } from "./render-tab.ts";
+import { refreshProgress } from "./progress-events.ts";
 import { decodeSilksongSave } from "./save-decoder.ts";
 import { parseSilksongSave } from "./save-parser.ts";
 import { clearLoadedSave, setLoadedSave } from "./save-store.ts";
@@ -61,8 +60,7 @@ export async function handleSaveFile(file: File | undefined): Promise<void> {
   setLoadedSave(loaded.saveData, loaded.analysis);
   renderSaveHeader(loaded.analysis);
 
-  renderActiveTab();
-  notifyProgressChanged();
+  refreshProgress();
 
   if (scrollContainer !== null) {
     requestAnimationFrame(() => {
@@ -82,8 +80,7 @@ export function clearAllData(): void {
 
   renderSaveHeader(undefined);
 
-  renderActiveTab();
-  notifyProgressChanged();
+  refreshProgress();
 
   showToast("Data cleared.");
 }

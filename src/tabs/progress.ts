@@ -3,8 +3,12 @@ import {
   isObtainedIn,
   matchesMode,
 } from "../analysis/category.ts";
-import { CATEGORY_GROUPS, getManualKey } from "../analysis/items.ts";
-import { resolveIconSrc } from "../asset-paths.ts";
+import {
+  CATEGORY_GROUPS,
+  getManualKey,
+  isToolUpgrade,
+} from "../analysis/items.ts";
+import { getAssetSrc, resolveIconSrc } from "../asset-paths.ts";
 import {
   formatPercent,
   getCategoryCompletion,
@@ -32,7 +36,6 @@ import {
   observeVirtualBlock,
   resetVirtualBlocks,
 } from "../components/virtual-blocks.ts";
-import { BASE_PATH } from "../constants.ts";
 import { allProgressGrid, tocList } from "../elements.ts";
 import { notifyProgressChanged } from "../progress-events.ts";
 import type { Category } from "../types/Category.ts";
@@ -332,7 +335,7 @@ function renderGenericGrid(
     div.className = "boss";
 
     // Upgrade marker (only for tools that are upgrades of other ones).
-    if (item.type === "tool" && item.upgradeOf !== undefined) {
+    if (isToolUpgrade(item)) {
       const upgradeIcon = document.createElement("span");
       upgradeIcon.className = "upgrade-icon";
       upgradeIcon.title = "Upgrade of another tool";
@@ -380,7 +383,7 @@ function renderGenericGrid(
 
     // Icon handling
     const iconPath = resolveIconSrc(item.icon);
-    const lockedPath = `${BASE_PATH}/assets/icons/locked.png`;
+    const lockedPath = getAssetSrc("icons/locked.png");
     let revealOnHover = false;
 
     if (isDone) {

@@ -1,4 +1,4 @@
-import { BASE_PATH } from "../constants.ts";
+import { getAssetSrc } from "../asset-paths.ts";
 import { getHTMLElement } from "../elements.ts";
 
 interface Credit {
@@ -108,7 +108,7 @@ function fillList(list: HTMLElement, credits: readonly Credit[]) {
 function createAvatar(credit: Credit): HTMLElement {
   let src: string | undefined;
   if (credit.avatar !== undefined) {
-    src = `${BASE_PATH}/assets/${credit.avatar}`;
+    src = getAssetSrc(credit.avatar);
   } else if (credit.github !== undefined) {
     src = `https://github.com/${credit.github}.png?size=64`;
   }

@@ -57,6 +57,11 @@ export const CATEGORY_GROUPS = [
   },
 ] as const;
 
+/** Upgrades of other tools do not count towards the category total. */
+export function isToolUpgrade(item: Item): boolean {
+  return item.type === "tool" && item.upgradeOf !== undefined;
+}
+
 export function collectAllItems(): readonly Item[] {
   return CATEGORY_GROUPS.flatMap(({ categories }) =>
     categories.flatMap((category) => category.items),

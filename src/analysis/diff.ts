@@ -1,6 +1,7 @@
 import type { ReadonlyRecord } from "complete-common";
 import { isArray, isObject } from "complete-common";
 import type { ItemResult, SaveAnalysis } from "./analyze-save.ts";
+import { walkObjects } from "./save-flags.ts";
 
 interface ItemChange {
   /** Keyed by `getManualKey`. */
@@ -87,29 +88,13 @@ function getSceneValues(
 ): ReadonlyMap<string, unknown> {
   const values = new Map<string, unknown>();
 
-  function walk(node: unknown) {
-    if (isArray(node)) {
-      for (const element of node) {
-        walk(element);
-      }
-      return;
-    }
-
-    if (!isObject(node)) {
-      return;
-    }
-
+  walkObjects(rawSave["sceneData"], (node) => {
     const { SceneName, ID, Value } = node;
     if (typeof SceneName === "string" && typeof ID === "string") {
       values.set(`scene.${SceneName}.${ID}`, Value);
     }
+  });
 
-    for (const value of Object.values(node)) {
-      walk(value);
-    }
-  }
-
-  walk(rawSave["sceneData"]);
   return values;
 }
 

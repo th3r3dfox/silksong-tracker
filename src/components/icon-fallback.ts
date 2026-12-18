@@ -1,6 +1,6 @@
-import { BASE_PATH } from "../constants.ts";
+import { getAssetSrc } from "../asset-paths.ts";
 
-const PLACEHOLDER_ICON_PATH = `${BASE_PATH}/assets/icons/placeholder.png`;
+const PLACEHOLDER_ICON_PATH = getAssetSrc("icons/placeholder.png");
 
 function handleIconLoadError(event: Event) {
   const img = event.target;

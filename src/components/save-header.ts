@@ -1,5 +1,5 @@
 import type { SaveAnalysis } from "../analysis/analyze-save.ts";
-import { BASE_PATH } from "../constants.ts";
+import { getAssetSrc } from "../asset-paths.ts";
 import {
   completionValue,
   modeBanner,
@@ -31,7 +31,7 @@ export function renderSaveHeader(analysis: SaveAnalysis | undefined): void {
   const isSteelSoul = analysis?.mode === "steel";
   if (isSteelSoul) {
     const icon = document.createElement("img");
-    icon.src = `${BASE_PATH}/assets/icons/Steel_Soul_Icon.png`;
+    icon.src = getAssetSrc("icons/Steel_Soul_Icon.png");
     icon.alt = "Steel Soul";
     icon.className = "mode-icon";
     modeBanner.replaceChildren(icon, " STEEL SOUL SAVE LOADED");

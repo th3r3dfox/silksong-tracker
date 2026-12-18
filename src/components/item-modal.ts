@@ -1,10 +1,10 @@
 import { getItemResultIn } from "../analysis/category.ts";
 import {
+  getAssetSrc,
   getItemMapSrc,
   resolveIconSrc,
   resolveMapImageSrc,
 } from "../asset-paths.ts";
-import { BASE_PATH } from "../constants.ts";
 import { closeInfoModal, infoContent, infoOverlay } from "../elements.ts";
 import type { Item } from "../types/Item.ts";
 import { getActiveAnalysis } from "./manual-mode.ts";
@@ -160,7 +160,7 @@ export function showItemModal(item: Item): void {
   ) {
     children.push(
       createImage(
-        `${BASE_PATH}/assets/ui/divider_journal.png`,
+        getAssetSrc("ui/divider_journal.png"),
         "journal-divider",
         "divider",
       ),

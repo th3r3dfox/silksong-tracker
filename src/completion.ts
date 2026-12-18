@@ -1,17 +1,14 @@
 // Shared by the tracker and by the script that generates the guide pages, so it must not use the
 // DOM or the save data.
 
-interface CompletionCategory {
-  readonly completionPercent?: number;
-  readonly completionItemsNeeded?: number;
-}
+import { isToolUpgrade } from "./analysis/items.ts";
+import type { Category } from "./types/Category.ts";
+import type { Item } from "./types/Item.ts";
 
-interface CompletionItem {
-  readonly type: string;
-  readonly completionPercent?: number;
-  readonly group?: string;
-  readonly mode?: string;
-}
+type CompletionCategory = Pick<
+  Category,
+  "completionItemsNeeded" | "completionPercent"
+>;
 
 export function formatPercent(value: number): string {
   return `${Number(value.toFixed(2))}%`;
@@ -24,13 +21,13 @@ export function formatPercent(value: number): string {
  */
 export function getItemCompletionPercent(
   category: CompletionCategory,
-  item: CompletionItem,
+  item: Item,
 ): number | undefined {
   if (category.completionPercent === undefined) {
     return undefined;
   }
 
-  if (item.type === "tool" && "upgradeOf" in item) {
+  if (isToolUpgrade(item)) {
     return 0;
   }
 
@@ -39,8 +36,8 @@ export function getItemCompletionPercent(
 }
 
 /** Items that replace each other (same group or mode-exclusive) only count once. */
-function getCompletionGroup(item: CompletionItem): string | undefined {
-  if (item.group !== undefined && item.group.trim() !== "") {
+function getCompletionGroup(item: Item): string | undefined {
+  if (item.group !== undefined) {
     return item.group;
   }
 
@@ -51,10 +48,10 @@ function getCompletionGroup(item: CompletionItem): string | undefined {
  * Returns the obtained and total completion percentage of a category. When a category needs several
  * items for one upgrade, only complete upgrades count as obtained, like in the game.
  */
-export function getCategoryCompletion<T extends CompletionItem>(
+export function getCategoryCompletion(
   category: CompletionCategory,
-  items: readonly T[],
-  isUnlocked: (item: T) => boolean,
+  items: readonly Item[],
+  isUnlocked: (item: Item) => boolean,
 ): { obtained: number; total: number } {
   const countedGroups = new Set<string>();
   const obtainedGroups = new Set<string>();
@@ -84,7 +81,7 @@ export function getCategoryCompletion<T extends CompletionItem>(
     }
   }
 
-  const { completionPercent, completionItemsNeeded } = category;
+  const { completionItemsNeeded, completionPercent } = category;
   if (completionPercent !== undefined && completionItemsNeeded !== undefined) {
     obtained =
       Math.floor(obtainedItems / completionItemsNeeded) * completionPercent;

@@ -7,8 +7,7 @@ import {
 } from "../analysis/analyze-save.ts";
 import { migrateManualKey } from "../analysis/items.ts";
 import { getHTMLInputElement } from "../elements.ts";
-import { notifyProgressChanged } from "../progress-events.ts";
-import { renderActiveTab } from "../render-tab.ts";
+import { refreshProgress } from "../progress-events.ts";
 import { getSaveAnalysis } from "../save-store.ts";
 import { showToast } from "../utils.ts";
 import { initStoredCheckbox } from "./stored-checkbox.ts";
@@ -84,7 +83,7 @@ export function clearManualItems(): void {
   markedItems.clear();
   saveMarkedItems();
   manualAnalysis = undefined;
-  onProgressChanged();
+  refreshProgress();
 }
 
 function onChange() {
@@ -107,12 +106,7 @@ function onChange() {
     }
   }
 
-  onProgressChanged();
-}
-
-function onProgressChanged() {
-  renderActiveTab();
-  notifyProgressChanged();
+  refreshProgress();
 }
 
 function loadMarkedItems(): readonly string[] {
