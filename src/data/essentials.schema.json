@@ -25,13 +25,19 @@
                   },
                   "if": {
                     "properties": {
-                      "type": { "const": "key" }
+                      "type": {
+                        "const": "key"
+                      }
                     }
                   },
                   "then": {
                     "anyOf": [
-                      { "required": ["flag"] },
-                      { "required": ["flags"] }
+                      {
+                        "required": ["flag"]
+                      },
+                      {
+                        "required": ["flags"]
+                      }
                     ]
                   }
                 }
@@ -40,10 +46,6 @@
                 "act": {
                   "enum": [1, 2, 3],
                   "type": "integer"
-                },
-                "category": {
-                  "description": "Category grouping for items",
-                  "type": "string"
                 },
                 "description": {
                   "type": "string"
@@ -83,8 +85,10 @@
                   "type": "string"
                 },
                 "mapViewer": {
+                  "additionalProperties": false,
                   "properties": {
                     "src": {
+                      "description": "Defaults to the world map",
                       "type": "string"
                     },
                     "x": {
@@ -92,12 +96,9 @@
                     },
                     "y": {
                       "type": "number"
-                    },
-                    "zoom": {
-                      "type": "number"
                     }
                   },
-                  "required": ["src", "x", "y"],
+                  "required": ["x", "y"],
                   "type": "object"
                 },
                 "missable": {
@@ -110,9 +111,6 @@
                 "scene": {
                   "description": "Scene identifier for location-based items",
                   "type": "string"
-                },
-                "showOnMap": {
-                  "type": "boolean"
                 },
                 "type": {
                   "enum": [

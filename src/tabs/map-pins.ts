@@ -1,6 +1,10 @@
 import { isObtainedIn } from "../analysis/category.ts";
 import { collectAllItems } from "../analysis/items.ts";
-import { resolveIconSrc, resolveMapImageSrc } from "../asset-paths.ts";
+import {
+  getItemMapSrc,
+  resolveIconSrc,
+  resolveMapImageSrc,
+} from "../asset-paths.ts";
 import { showItemModal } from "../components/item-modal.ts";
 import { getActiveAnalysis } from "../components/manual-mode.ts";
 import {
@@ -53,8 +57,7 @@ function renderWorldMapPins() {
 
   for (const item of items) {
     if (
-      item.showOnMap !== true
-      || typeof item.mapCategory !== "string"
+      typeof item.mapCategory !== "string"
       || !activeFilters.has(item.mapCategory)
     ) {
       continue;
@@ -68,7 +71,7 @@ function renderWorldMapPins() {
       continue;
     }
 
-    const itemMapResolved = resolveMapImageSrc(item.mapViewer.src);
+    const itemMapResolved = getItemMapSrc(item.mapViewer);
     if (itemMapResolved !== currentResolved) {
       continue;
     }

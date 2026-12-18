@@ -50,6 +50,7 @@
                   "additionalProperties": false,
                   "properties": {
                     "src": {
+                      "description": "Defaults to the world map",
                       "type": "string"
                     },
                     "x": {
@@ -61,13 +62,9 @@
                       "maximum": 1,
                       "minimum": 0,
                       "type": "number"
-                    },
-                    "zoom": {
-                      "minimum": 0.1,
-                      "type": "number"
                     }
                   },
-                  "required": ["src", "x", "y"],
+                  "required": ["x", "y"],
                   "type": "object"
                 },
                 "mode": {

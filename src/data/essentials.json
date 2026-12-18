@@ -24,12 +24,9 @@
           "link": "https://hollowknight.wiki/w/Drifter's_Cloak",
           "mapCategory": "cloaks",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.752,
-            "y": 0.743,
-            "zoom": 2.0
+            "y": 0.743
           },
-          "showOnMap": true,
           "type": "flag"
         },
         {
@@ -42,12 +39,9 @@
           "link": "https://hollowknight.wiki/w/Faydown_Cloak",
           "mapCategory": "cloaks",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.233,
-            "y": 0.127,
-            "zoom": 2.0
+            "y": 0.127
           },
-          "showOnMap": true,
           "type": "flag"
         }
       ],
@@ -66,12 +60,9 @@
           "link": "https://hollowknight.wiki/w/Simple_Key_(Silksong)",
           "mapCategory": "keys",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.243,
-            "y": 0.711,
-            "zoom": 2.0
+            "y": 0.711
           },
-          "showOnMap": true,
           "type": "key"
         },
         {
@@ -84,12 +75,9 @@
           "link": "https://hollowknight.wiki/w/Simple_Key_(Silksong)",
           "mapCategory": "keys",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.714,
-            "y": 0.442,
-            "zoom": 2.0
+            "y": 0.442
           },
-          "showOnMap": true,
           "type": "key"
         },
         {
@@ -102,12 +90,9 @@
           "link": "https://hollowknight.wiki/w/Simple_Key_(Silksong)",
           "mapCategory": "keys",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.627,
-            "y": 0.244,
-            "zoom": 2.0
+            "y": 0.244
           },
-          "showOnMap": true,
           "type": "key"
         },
         {
@@ -120,13 +105,10 @@
           "link": "https://hollowknight.wiki/w/Simple_Key_(Silksong)",
           "mapCategory": "keys",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.294,
-            "y": 0.389,
-            "zoom": 2.0
+            "y": 0.389
           },
           "scene": "Bellshrine_Coral",
-          "showOnMap": true,
           "type": "sceneBool"
         },
         {
@@ -150,12 +132,9 @@
           "link": "https://hollowknight.wiki/w/Diving_Bell_Key#Trivia",
           "mapCategory": "keys",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.592,
-            "y": 0.797,
-            "zoom": 2.0
+            "y": 0.797
           },
-          "showOnMap": true,
           "type": "key"
         },
         {
@@ -168,12 +147,9 @@
           "link": "https://hollowknight.wiki/w/White_Key",
           "mapCategory": "keys",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.628,
-            "y": 0.256,
-            "zoom": 2.0
+            "y": 0.256
           },
-          "showOnMap": true,
           "type": "key"
         },
         {
@@ -186,12 +162,9 @@
           "link": "https://hollowknight.wiki/w/Surgeon's_Key",
           "mapCategory": "keys",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.524,
-            "y": 0.358,
-            "zoom": 2.0
+            "y": 0.358
           },
-          "showOnMap": true,
           "type": "key"
         },
         {
@@ -204,12 +177,9 @@
           "link": "https://hollowknight.wiki/w/Key_of_Apostate",
           "mapCategory": "keys",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.688,
-            "y": 0.262,
-            "zoom": 2.0
+            "y": 0.262
           },
-          "showOnMap": true,
           "type": "key"
         },
         {
@@ -222,12 +192,9 @@
           "link": "https://hollowknight.wiki/w/Key_of_Indolent",
           "mapCategory": "keys",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.259,
-            "y": 0.274,
-            "zoom": 2.0
+            "y": 0.274
           },
-          "showOnMap": true,
           "type": "key"
         },
         {
@@ -240,12 +207,9 @@
           "link": "https://hollowknight.wiki/w/Key_of_Heretic",
           "mapCategory": "keys",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.257,
-            "y": 0.244,
-            "zoom": 2.0
+            "y": 0.244
           },
-          "showOnMap": true,
           "type": "key"
         },
         {
@@ -258,12 +222,9 @@
           "link": "https://hollowknight.wiki/w/Architect's_Key",
           "mapCategory": "keys",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.522,
-            "y": 0.396,
-            "zoom": 2.0
+            "y": 0.396
           },
-          "showOnMap": true,
           "type": "key"
         },
         {
@@ -316,13 +277,10 @@
           "link": "https://hollowknight.wiki/w/Memory_Locket",
           "mapCategory": "memory-lockets",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.355,
-            "y": 0.643,
-            "zoom": 2.0
+            "y": 0.643
           },
           "scene": "Bone_18",
-          "showOnMap": true,
           "type": "sceneBool"
         },
         {
@@ -335,13 +293,10 @@
           "link": "https://hollowknight.wiki/w/Memory_Locket",
           "mapCategory": "memory-lockets",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.643,
-            "y": 0.673,
-            "zoom": 2.0
+            "y": 0.673
           },
           "scene": "Ant_20",
-          "showOnMap": true,
           "type": "sceneBool"
         },
         {
@@ -354,12 +309,9 @@
           "link": "https://hollowknight.wiki/w/Memory_Locket",
           "mapCategory": "memory-lockets",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.705,
-            "y": 0.668,
-            "zoom": 2.0
+            "y": 0.668
           },
-          "showOnMap": true,
           "type": "flag"
         },
         {
@@ -372,13 +324,10 @@
           "link": "https://hollowknight.wiki/w/Memory_Locket",
           "mapCategory": "memory-lockets",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.551,
-            "y": 0.595,
-            "zoom": 2.0
+            "y": 0.595
           },
           "scene": "Greymoor_16",
-          "showOnMap": true,
           "type": "sceneBool"
         },
         {
@@ -391,13 +340,10 @@
           "link": "https://hollowknight.wiki/w/Memory_Locket",
           "mapCategory": "memory-lockets",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.257,
-            "y": 0.736,
-            "zoom": 2.0
+            "y": 0.736
           },
           "missable": true,
-          "showOnMap": true,
           "type": "quest"
         },
         {
@@ -410,12 +356,9 @@
           "link": "https://hollowknight.wiki/w/Memory_Locket",
           "mapCategory": "memory-lockets",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.441,
-            "y": 0.602,
-            "zoom": 2.0
+            "y": 0.602
           },
-          "showOnMap": true,
           "type": "flag"
         },
         {
@@ -428,13 +371,10 @@
           "link": "https://hollowknight.wiki/w/Memory_Locket",
           "mapCategory": "memory-lockets",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.192,
-            "y": 0.522,
-            "zoom": 2.0
+            "y": 0.522
           },
           "scene": "Coral_02",
-          "showOnMap": true,
           "type": "sceneBool"
         },
         {
@@ -447,13 +387,10 @@
           "link": "https://hollowknight.wiki/w/Memory_Locket",
           "mapCategory": "memory-lockets",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.12,
-            "y": 0.695,
-            "zoom": 2.0
+            "y": 0.695
           },
           "scene": "Crawl_09",
-          "showOnMap": true,
           "type": "sceneBool"
         },
         {
@@ -466,13 +403,10 @@
           "link": "https://hollowknight.wiki/w/Memory_Locket",
           "mapCategory": "memory-lockets",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.645,
-            "y": 0.406,
-            "zoom": 2.0
+            "y": 0.406
           },
           "scene": "Shadow_20",
-          "showOnMap": true,
           "type": "sceneBool"
         },
         {
@@ -485,13 +419,10 @@
           "link": "https://hollowknight.wiki/w/Memory_Locket",
           "mapCategory": "memory-lockets",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.58,
-            "y": 0.342,
-            "zoom": 2.0
+            "y": 0.342
           },
           "scene": "Bellway_City",
-          "showOnMap": true,
           "type": "sceneBool"
         },
         {
@@ -504,13 +435,10 @@
           "link": "https://hollowknight.wiki/w/Memory_Locket",
           "mapCategory": "memory-lockets",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.432,
-            "y": 0.413,
-            "zoom": 2.0
+            "y": 0.413
           },
           "scene": "Under_08",
-          "showOnMap": true,
           "type": "sceneBool"
         },
         {
@@ -523,13 +451,10 @@
           "link": "https://hollowknight.wiki/w/Memory_Locket",
           "mapCategory": "memory-lockets",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.525,
-            "y": 0.822,
-            "zoom": 2.0
+            "y": 0.822
           },
           "scene": "Dock_13",
-          "showOnMap": true,
           "type": "sceneBool"
         },
         {
@@ -542,13 +467,10 @@
           "link": "https://hollowknight.wiki/w/Memory_Locket",
           "mapCategory": "memory-lockets",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.662,
-            "y": 0.289,
-            "zoom": 2.0
+            "y": 0.289
           },
           "scene": "Library_08",
-          "showOnMap": true,
           "type": "sceneBool"
         },
         {
@@ -561,13 +483,10 @@
           "link": "https://hollowknight.wiki/w/Memory_Locket",
           "mapCategory": "memory-lockets",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.108,
-            "y": 0.421,
-            "zoom": 2.0
+            "y": 0.421
           },
           "scene": "Coral_23",
-          "showOnMap": true,
           "type": "sceneBool"
         },
         {
@@ -580,13 +499,10 @@
           "link": "https://hollowknight.wiki/w/Memory_Locket",
           "mapCategory": "memory-lockets",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.584,
-            "y": 0.568,
-            "zoom": 2.0
+            "y": 0.568
           },
           "scene": "Halfway_01",
-          "showOnMap": true,
           "type": "sceneBool"
         },
         {
@@ -599,13 +515,10 @@
           "link": "https://hollowknight.wiki/w/Memory_Locket",
           "mapCategory": "memory-lockets",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.552,
-            "y": 0.214,
-            "zoom": 2.0
+            "y": 0.214
           },
           "scene": "Arborium_05",
-          "showOnMap": true,
           "type": "sceneBool"
         },
         {
@@ -618,13 +531,10 @@
           "link": "https://hollowknight.wiki/w/Memory_Locket",
           "mapCategory": "memory-lockets",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.293,
-            "y": 0.307,
-            "zoom": 2.0
+            "y": 0.307
           },
           "scene": "Slab_Cell_Quiet",
-          "showOnMap": true,
           "type": "sceneBool"
         },
         {
@@ -637,13 +547,10 @@
           "link": "https://hollowknight.wiki/w/Memory_Locket",
           "mapCategory": "memory-lockets",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.809,
-            "y": 0.345,
-            "zoom": 2.0
+            "y": 0.345
           },
           "scene": "Shadow_27",
-          "showOnMap": true,
           "type": "sceneBool"
         },
         {
@@ -656,13 +563,10 @@
           "link": "https://hollowknight.wiki/w/Memory_Locket",
           "mapCategory": "memory-lockets",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.435,
-            "y": 0.585,
-            "zoom": 2.0
+            "y": 0.585
           },
           "scene": "Belltown",
-          "showOnMap": true,
           "type": "sceneBool"
         },
         {
@@ -675,13 +579,10 @@
           "link": "https://hollowknight.wiki/w/Memory_Locket",
           "mapCategory": "memory-lockets",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.827,
-            "y": 0.635,
-            "zoom": 2.0
+            "y": 0.635
           },
           "scene": "Bone_East_25",
-          "showOnMap": true,
           "type": "sceneBool"
         },
         {
@@ -726,7 +627,6 @@
       "items": [
         {
           "act": 2,
-          "category": "Pale Oils",
           "description": "Located in northeast Choral Chambers, accessed through the adjoining room in Whispering Vaults.",
           "flag": "Collectable Item Pickup",
           "icon": "icons/Pale_Oil.png",
@@ -735,18 +635,14 @@
           "link": "https://hollowknight.wiki/w/Pale_Oil",
           "mapCategory": "pale-oils",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.561,
-            "y": 0.289,
-            "zoom": 2.0
+            "y": 0.289
           },
           "scene": "Library_03",
-          "showOnMap": true,
           "type": "sceneBool"
         },
         {
           "act": 2,
-          "category": "Pale Oils",
           "description": "Reward for completing the Great Taste of Pharloom wish.",
           "flag": "Great Gourmand",
           "icon": "icons/Pale_Oil.png",
@@ -755,17 +651,13 @@
           "link": "https://hollowknight.wiki/w/Pale_Oil",
           "mapCategory": "pale-oils",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.482,
-            "y": 0.291,
-            "zoom": 2.0
+            "y": 0.291
           },
-          "showOnMap": true,
           "type": "quest"
         },
         {
           "act": 3,
-          "category": "Pale Oils",
           "description": "Reward for completing the Ecstasy of the End wish.",
           "flag": "Flea Games Pre",
           "icon": "icons/Pale_Oil.png",
@@ -774,12 +666,9 @@
           "link": "https://hollowknight.wiki/w/Pale_Oil",
           "mapCategory": "pale-oils",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.858,
-            "y": 0.259,
-            "zoom": 2.0
+            "y": 0.259
           },
-          "showOnMap": true,
           "type": "quest"
         }
       ],
@@ -790,7 +679,6 @@
       "items": [
         {
           "act": 1,
-          "category": "Craftmetal",
           "description": "Bought from Pebb in Bone Bottom for 60 Rosaries.",
           "flag": "PurchasedBonebottomToolMetal",
           "icon": "icons/Craft_Metal.png",
@@ -799,17 +687,13 @@
           "link": "https://hollowknight.wiki/w/Craftmetal",
           "mapCategory": "craftmetals",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.235,
-            "y": 0.715,
-            "zoom": 2.0
+            "y": 0.715
           },
-          "showOnMap": true,
           "type": "flag"
         },
         {
           "act": 1,
-          "category": "Craftmetal",
           "description": "Found by exploding a tunnel of rock in the northeast area of the Marrow, in the large room west of the entrance to Hunter's March.",
           "flag": "Collectable Item Pickup - Tool Metal",
           "icon": "icons/Craft_Metal.png",
@@ -818,18 +702,14 @@
           "link": "https://hollowknight.wiki/w/Craftmetal",
           "mapCategory": "craftmetals",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.398,
-            "y": 0.683,
-            "zoom": 2.0
+            "y": 0.683
           },
           "scene": "Bone_07",
-          "showOnMap": true,
           "type": "sceneBool"
         },
         {
           "act": 1,
-          "category": "Craftmetal",
           "description": "Found in a chest behind the locked door in Deep Docks. It is located at the southwest corner of the bottom-most room that connects to Far Fields. (It is closer to the Far Fields Bellway Station than the Deep Docks Bellway Station.)",
           "flag": "Collectable Item Pickup",
           "icon": "icons/Craft_Metal.png",
@@ -838,18 +718,14 @@
           "link": "https://hollowknight.wiki/w/Craftmetal",
           "mapCategory": "craftmetals",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.631,
-            "y": 0.752,
-            "zoom": 2.0
+            "y": 0.752
           },
           "scene": "Dock_03",
-          "showOnMap": true,
           "type": "sceneBool"
         },
         {
           "act": 1,
-          "category": "Craftmetal",
           "description": "Found in the Blasted Steps in a hidden area in the room before the Last Judge by falling down a hole at the east side of the room.",
           "flag": "Collectable Item Pickup - Tool Metal",
           "icon": "icons/Craft_Metal.png",
@@ -858,18 +734,14 @@
           "link": "https://hollowknight.wiki/w/Craftmetal",
           "mapCategory": "craftmetals",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.251,
-            "y": 0.46,
-            "zoom": 2.0
+            "y": 0.46
           },
           "scene": "Coral_32",
-          "showOnMap": true,
           "type": "sceneBool"
         },
         {
           "act": 2,
-          "category": "Craftmetal",
           "description": "Bought from Jubilana in Songclave for 180 Rosaries after completing the The Lost Merchant wish.",
           "flag": "MerchantEnclaveToolMetal",
           "icon": "icons/Craft_Metal.png",
@@ -878,17 +750,13 @@
           "link": "https://hollowknight.wiki/w/Craftmetal",
           "mapCategory": "craftmetals",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.605,
-            "y": 0.265,
-            "zoom": 2.0
+            "y": 0.265
           },
-          "showOnMap": true,
           "type": "flag"
         },
         {
           "act": 2,
-          "category": "Craftmetal",
           "description": "Found behind a breakable ceiling in Wisp Thicket.",
           "flag": "Collectable Item Pickup - Tool Metal",
           "icon": "icons/Craft_Metal.png",
@@ -897,18 +765,14 @@
           "link": "https://hollowknight.wiki/w/Craftmetal",
           "mapCategory": "craftmetals",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.491,
-            "y": 0.473,
-            "zoom": 2.0
+            "y": 0.473
           },
           "scene": "Wisp_05",
-          "showOnMap": true,
           "type": "sceneBool"
         },
         {
           "act": 2,
-          "category": "Craftmetal",
           "description": "Found at the end of a tunnel in the eastern Underworks, directly south of where Clawline can be found.",
           "flag": "Collectable Item Pickup - Tool Metal",
           "icon": "icons/Craft_Metal.png",
@@ -917,18 +781,14 @@
           "link": "https://hollowknight.wiki/w/Craftmetal",
           "mapCategory": "craftmetals",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.51,
-            "y": 0.448,
-            "zoom": 2.0
+            "y": 0.448
           },
           "scene": "Under_19b",
-          "showOnMap": true,
           "type": "sceneBool"
         },
         {
           "act": 2,
-          "category": "Craftmetal",
           "description": "Found at the far eastern end of the Pale Lake in Putrified Ducts.",
           "flag": "Collectable Item Pickup - Tool Metal",
           "icon": "icons/Craft_Metal.png",
@@ -937,13 +797,10 @@
           "link": "https://hollowknight.wiki/w/Craftmetal",
           "mapCategory": "craftmetals",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.92,
-            "y": 0.269,
-            "zoom": 2.0
+            "y": 0.269
           },
           "scene": "Aqueduct_05",
-          "showOnMap": true,
           "type": "sceneBool"
         }
       ],
@@ -954,7 +811,6 @@
       "items": [
         {
           "act": 1,
-          "category": "Fleas",
           "description": "The Marrow. Can be reached after a few platforming from the beginning of the room.",
           "flag": "SavedFlea_Bone_06",
           "icon": "icons/fleas.png",
@@ -963,17 +819,13 @@
           "link": "https://hollowknight.wiki/w/Flea",
           "mapCategory": "fleas",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.336,
-            "y": 0.639,
-            "zoom": 2.0
+            "y": 0.639
           },
-          "showOnMap": true,
           "type": "flag"
         },
         {
           "act": 1,
-          "category": "Fleas",
           "description": "Deep Docks. Behind a breakable wall in the leftside of the Deep Docks bellway station.",
           "flag": "SavedFlea_Dock_16",
           "icon": "icons/fleas.png",
@@ -982,17 +834,13 @@
           "link": "https://hollowknight.wiki/w/Flea",
           "mapCategory": "fleas",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.481,
-            "y": 0.731,
-            "zoom": 2.0
+            "y": 0.731
           },
-          "showOnMap": true,
           "type": "flag"
         },
         {
           "act": 1,
-          "category": "Fleas",
           "description": "Deep Docks. Run left from Swift Step and hit the lever in the upper right corner of the room.",
           "flag": "SavedFlea_Bone_East_05",
           "icon": "icons/fleas.png",
@@ -1001,17 +849,13 @@
           "link": "https://hollowknight.wiki/w/Flea",
           "mapCategory": "fleas",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.52,
-            "y": 0.688,
-            "zoom": 2.0
+            "y": 0.688
           },
-          "showOnMap": true,
           "type": "flag"
         },
         {
           "act": 2,
-          "category": "Fleas",
           "description": "Deep Docks.",
           "flag": "SavedFlea_Dock_03d",
           "icon": "icons/fleas.png",
@@ -1020,17 +864,13 @@
           "link": "https://hollowknight.wiki/w/Flea",
           "mapCategory": "fleas",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.656,
-            "y": 0.758,
-            "zoom": 2.0
+            "y": 0.758
           },
-          "showOnMap": true,
           "type": "flag"
         },
         {
           "act": 1,
-          "category": "Fleas",
           "description": "Hunter's March. Can be reached after a series of pogo.",
           "flag": "SavedFlea_Ant_03",
           "icon": "icons/fleas.png",
@@ -1039,17 +879,13 @@
           "link": "https://hollowknight.wiki/w/Flea",
           "mapCategory": "fleas",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.478,
-            "y": 0.66,
-            "zoom": 2.0
+            "y": 0.66
           },
-          "showOnMap": true,
           "type": "flag"
         },
         {
           "act": 1,
-          "category": "Fleas",
           "description": "Far Fields. The flea is inside a cage. There is a cage trap just in front of the flea.",
           "flag": "SavedFlea_Bone_East_17b",
           "icon": "icons/fleas.png",
@@ -1058,17 +894,13 @@
           "link": "https://hollowknight.wiki/w/Flea",
           "mapCategory": "fleas",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.667,
-            "y": 0.706,
-            "zoom": 2.0
+            "y": 0.706
           },
-          "showOnMap": true,
           "type": "flag"
         },
         {
           "act": 1,
-          "category": "Fleas",
           "description": "Far Fields. Can't be accessed through Pilgrim's Rest because of a locked gate, instead the player must access a secret area in Far Fields's Bellway station to reach inside. The locked gate can be opened with a lever, opening the area.",
           "flag": "SavedFlea_Bone_East_10_Church",
           "icon": "icons/fleas.png",
@@ -1077,17 +909,13 @@
           "link": "https://hollowknight.wiki/w/Flea",
           "mapCategory": "fleas",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.745,
-            "y": 0.679,
-            "zoom": 2.0
+            "y": 0.679
           },
-          "showOnMap": true,
           "type": "flag"
         },
         {
           "act": 1,
-          "category": "Fleas",
           "description": "Wormways. The Flea is being carried by an Aknid, defeat it to rescue the flea.",
           "flag": "SavedFlea_Crawl_06",
           "icon": "icons/fleas.png",
@@ -1096,17 +924,13 @@
           "link": "https://hollowknight.wiki/w/Flea",
           "mapCategory": "fleas",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.18,
-            "y": 0.657,
-            "zoom": 2.0
+            "y": 0.657
           },
-          "showOnMap": true,
           "type": "flag"
         },
         {
           "act": 1,
-          "category": "Fleas",
           "description": "Greymoor. Pogo off of the balloons and hug the rightside wall.",
           "flag": "SavedFlea_Greymoor_15b",
           "icon": "icons/fleas.png",
@@ -1115,17 +939,13 @@
           "link": "https://hollowknight.wiki/w/Flea",
           "mapCategory": "fleas",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.783,
-            "y": 0.556,
-            "zoom": 2.0
+            "y": 0.556
           },
-          "showOnMap": true,
           "type": "flag"
         },
         {
           "act": 1,
-          "category": "Fleas",
           "description": "Greymoor. Reach the top of the right tower in Greymoor.",
           "flag": "SavedFlea_Greymoor_06",
           "icon": "icons/fleas.png",
@@ -1134,17 +954,13 @@
           "link": "https://hollowknight.wiki/w/Flea",
           "mapCategory": "fleas",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.52,
-            "y": 0.54,
-            "zoom": 2.0
+            "y": 0.54
           },
-          "showOnMap": true,
           "type": "flag"
         },
         {
           "act": 1,
-          "category": "Fleas",
           "description": "Greymoor. This flea is Kratt, who is an NPC rather than a normal lost flea.",
           "flag": "CaravanLechReturnedToCaravan",
           "icon": "icons/Kratt.png",
@@ -1153,17 +969,13 @@
           "link": "https://hollowknight.wiki/w/Flea",
           "mapCategory": "fleas",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.632,
-            "y": 0.54,
-            "zoom": 2.0
+            "y": 0.54
           },
-          "showOnMap": true,
           "type": "flag"
         },
         {
           "act": 1,
-          "category": "Fleas",
           "description": "Bellhart. Defeat Sister Splinter (Or obtain Cling Grip through a skip otherwise), and head right. Located in the upper most tunnel of the Bellveins in bellhart.",
           "flag": "SavedFlea_Belltown_04",
           "icon": "icons/fleas.png",
@@ -1172,17 +984,13 @@
           "link": "https://hollowknight.wiki/w/Flea",
           "mapCategory": "fleas",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.419,
-            "y": 0.531,
-            "zoom": 2.0
+            "y": 0.531
           },
-          "showOnMap": true,
           "type": "flag"
         },
         {
           "act": 1,
-          "category": "Fleas",
           "description": "Shellwood. Located below some platforms with stationary enemies.",
           "flag": "SavedFlea_Shellwood_03",
           "icon": "icons/fleas.png",
@@ -1191,17 +999,13 @@
           "link": "https://hollowknight.wiki/w/Flea",
           "mapCategory": "fleas",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.309,
-            "y": 0.582,
-            "zoom": 2.0
+            "y": 0.582
           },
-          "showOnMap": true,
           "type": "flag"
         },
         {
           "act": 1,
-          "category": "Fleas",
           "description": "Blasted Steps. Located at the top of the room to the left of Blasted Steps's bellway station.",
           "flag": "SavedFlea_Coral_35",
           "icon": "icons/fleas.png",
@@ -1210,17 +1014,13 @@
           "link": "https://hollowknight.wiki/w/Flea",
           "mapCategory": "fleas",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.176,
-            "y": 0.413,
-            "zoom": 2.0
+            "y": 0.413
           },
-          "showOnMap": true,
           "type": "flag"
         },
         {
           "act": 1,
-          "category": "Fleas",
           "description": "Sinner's Road. A Muckroach is wandering around nearby and will attack when Hornet rescuing the flea.",
           "flag": "SavedFlea_Dust_12",
           "icon": "icons/fleas.png",
@@ -1229,17 +1029,13 @@
           "link": "https://hollowknight.wiki/w/Flea",
           "mapCategory": "fleas",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.729,
-            "y": 0.49,
-            "zoom": 2.0
+            "y": 0.49
           },
-          "showOnMap": true,
           "type": "flag"
         },
         {
           "act": 1,
-          "category": "Fleas",
           "description": "Bilewater. Located behind a breakable wall.",
           "flag": "SavedFlea_Shadow_28",
           "icon": "icons/fleas.png",
@@ -1248,17 +1044,13 @@
           "link": "https://hollowknight.wiki/w/Flea",
           "mapCategory": "fleas",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.775,
-            "y": 0.443,
-            "zoom": 2.0
+            "y": 0.443
           },
-          "showOnMap": true,
           "type": "flag"
         },
         {
           "act": 1,
-          "category": "Fleas",
           "description": "Bilewater. Located left of the upper entrance to the Exhaust Organ.",
           "flag": "SavedFlea_Dust_09",
           "icon": "icons/fleas.png",
@@ -1267,17 +1059,13 @@
           "link": "https://hollowknight.wiki/w/Flea",
           "mapCategory": "fleas",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.61,
-            "y": 0.436,
-            "zoom": 2.0
+            "y": 0.436
           },
-          "showOnMap": true,
           "type": "flag"
         },
         {
           "act": 2,
-          "category": "Fleas",
           "description": "Bilewater. Located above of the secret bench room in Bilewater.",
           "flag": "SavedFlea_Shadow_10",
           "icon": "icons/fleas.png",
@@ -1286,17 +1074,13 @@
           "link": "https://hollowknight.wiki/w/Flea",
           "mapCategory": "fleas",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.8,
-            "y": 0.31,
-            "zoom": 2.0
+            "y": 0.31
           },
-          "showOnMap": true,
           "type": "flag"
         },
         {
           "act": 2,
-          "category": "Fleas",
           "description": "Underworks. Can't be initially reached from Underworks. Can be reached after passing a passage from Wisp Thicket and a challenging area with saw cubes.",
           "flag": "SavedFlea_Under_23",
           "icon": "icons/fleas.png",
@@ -1305,17 +1089,13 @@
           "link": "https://hollowknight.wiki/w/Flea",
           "mapCategory": "fleas",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.419,
-            "y": 0.461,
-            "zoom": 2.0
+            "y": 0.461
           },
-          "showOnMap": true,
           "type": "flag"
         },
         {
           "act": 2,
-          "category": "Fleas",
           "description": "Underworks.",
           "flag": "SavedFlea_Under_21",
           "icon": "icons/fleas.png",
@@ -1324,17 +1104,13 @@
           "link": "https://hollowknight.wiki/w/Flea",
           "mapCategory": "fleas",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.471,
-            "y": 0.456,
-            "zoom": 2.0
+            "y": 0.456
           },
-          "showOnMap": true,
           "type": "flag"
         },
         {
           "act": 2,
-          "category": "Fleas",
           "description": "Choral Chambers.",
           "flag": "SavedFlea_Song_14",
           "icon": "icons/fleas.png",
@@ -1343,17 +1119,13 @@
           "link": "https://hollowknight.wiki/w/Flea",
           "mapCategory": "fleas",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.424,
-            "y": 0.285,
-            "zoom": 2.0
+            "y": 0.285
           },
-          "showOnMap": true,
           "type": "flag"
         },
         {
           "act": 2,
-          "category": "Fleas",
           "description": "Choral Chambers. Behind a breakable wall.",
           "flag": "SavedFlea_Song_11",
           "icon": "icons/fleas.png",
@@ -1362,17 +1134,13 @@
           "link": "https://hollowknight.wiki/w/Flea",
           "mapCategory": "fleas",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.444,
-            "y": 0.26,
-            "zoom": 2.0
+            "y": 0.26
           },
-          "showOnMap": true,
           "type": "flag"
         },
         {
           "act": 2,
-          "category": "Fleas",
           "description": "Memorium. Huge Flea fight. Must be defeated after being freed.",
           "flag": "tamedGiantFlea",
           "icon": "icons/Huge_Flea.png",
@@ -1381,17 +1149,13 @@
           "link": "https://hollowknight.wiki/w/Flea",
           "mapCategory": "fleas",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.559,
-            "y": 0.17,
-            "zoom": 2.0
+            "y": 0.17
           },
-          "showOnMap": true,
           "type": "flag"
         },
         {
           "act": 1,
-          "category": "Fleas",
           "description": "The Slab.",
           "flag": "SavedFlea_Slab_Cell",
           "icon": "icons/fleas.png",
@@ -1400,17 +1164,13 @@
           "link": "https://hollowknight.wiki/w/Flea",
           "mapCategory": "fleas",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.26,
-            "y": 0.283,
-            "zoom": 2.0
+            "y": 0.283
           },
-          "showOnMap": true,
           "type": "flag"
         },
         {
           "act": 2,
-          "category": "Fleas",
           "description": "The Slab.",
           "flag": "SavedFlea_Slab_06",
           "icon": "icons/fleas.png",
@@ -1419,17 +1179,13 @@
           "link": "https://hollowknight.wiki/w/Flea",
           "mapCategory": "fleas",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.274,
-            "y": 0.324,
-            "zoom": 2.0
+            "y": 0.324
           },
-          "showOnMap": true,
           "type": "flag"
         },
         {
           "act": 2,
-          "category": "Fleas",
           "description": "Mount Fay. The flea is frozen within an ice cube.",
           "flag": "SavedFlea_Peak_05c",
           "icon": "icons/fleas.png",
@@ -1438,17 +1194,13 @@
           "link": "https://hollowknight.wiki/w/Flea",
           "mapCategory": "fleas",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.146,
-            "y": 0.238,
-            "zoom": 2.0
+            "y": 0.238
           },
-          "showOnMap": true,
           "type": "flag"
         },
         {
           "act": 2,
-          "category": "Fleas",
           "description": "Sands of Karak.",
           "flag": "SavedFlea_Coral_24",
           "icon": "icons/fleas.png",
@@ -1457,17 +1209,13 @@
           "link": "https://hollowknight.wiki/w/Flea",
           "mapCategory": "fleas",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.193,
-            "y": 0.395,
-            "zoom": 2.0
+            "y": 0.395
           },
-          "showOnMap": true,
           "type": "flag"
         },
         {
           "act": 2,
-          "category": "Fleas",
           "description": "Putrified Ducts. Can be reached after a series of platforming and getting pulled up by several Barnak.",
           "flag": "MetTroupeHunterWild",
           "icon": "icons/Vog.png",
@@ -1476,17 +1224,13 @@
           "link": "https://hollowknight.wiki/w/Flea",
           "mapCategory": "fleas",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.758,
-            "y": 0.213,
-            "zoom": 2.0
+            "y": 0.213
           },
-          "showOnMap": true,
           "type": "flag"
         },
         {
           "act": 2,
-          "category": "Fleas",
           "description": "Choral Chambers.",
           "flag": "SavedFlea_Library_09",
           "icon": "icons/fleas.png",
@@ -1495,17 +1239,13 @@
           "link": "https://hollowknight.wiki/w/Flea",
           "mapCategory": "fleas",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.67,
-            "y": 0.241,
-            "zoom": 2.0
+            "y": 0.241
           },
-          "showOnMap": true,
           "type": "flag"
         },
         {
           "act": 2,
-          "category": "Fleas",
           "description": "Whispering Vaults.",
           "flag": "SavedFlea_Library_01",
           "icon": "icons/fleas.png",
@@ -1514,12 +1254,9 @@
           "link": "https://hollowknight.wiki/w/Flea",
           "mapCategory": "fleas",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.607,
-            "y": 0.28,
-            "zoom": 2.0
+            "y": 0.28
           },
-          "showOnMap": true,
           "type": "flag"
         }
       ],

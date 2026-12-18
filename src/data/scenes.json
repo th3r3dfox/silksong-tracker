@@ -14,8 +14,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.215,
-            "y": 0.75,
-            "zoom": 2.0
+            "y": 0.75
           },
           "scene": "Tut_01",
           "secrets": ["Remasker New", "Remasker New (1)"],
@@ -31,8 +30,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.184,
-            "y": 0.765,
-            "zoom": 2.0
+            "y": 0.765
           },
           "scene": "Tut_02",
           "secrets": ["Remasker New"],
@@ -48,8 +46,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.234,
-            "y": 0.75,
-            "zoom": 2.0
+            "y": 0.75
           },
           "scene": "Tut_01b",
           "type": "sceneVisited"
@@ -64,8 +61,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.185,
-            "y": 0.73,
-            "zoom": 2.0
+            "y": 0.73
           },
           "scene": "Tut_03",
           "type": "sceneVisited"
@@ -80,8 +76,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.17,
-            "y": 0.73,
-            "zoom": 2.0
+            "y": 0.73
           },
           "scene": "Tut_04",
           "type": "sceneVisited"
@@ -96,8 +91,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.17,
-            "y": 0.73,
-            "zoom": 2.0
+            "y": 0.73
           },
           "scene": "Tut_05",
           "type": "sceneVisited"
@@ -112,8 +106,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.17,
-            "y": 0.73,
-            "zoom": 2.0
+            "y": 0.73
           },
           "scene": "Memory_Red",
           "type": "sceneVisited"
@@ -134,8 +127,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.216,
-            "y": 0.711,
-            "zoom": 2.0
+            "y": 0.711
           },
           "scene": "Bonetown",
           "secrets": ["Remasker New (1)"],
@@ -151,8 +143,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.245,
-            "y": 0.722,
-            "zoom": 2.0
+            "y": 0.722
           },
           "scene": "Bellway_01",
           "type": "sceneVisited"
@@ -167,8 +158,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.141,
-            "y": 0.718,
-            "zoom": 2.0
+            "y": 0.718
           },
           "scene": "Bonegrave",
           "secrets": ["Remasker New Sharp Ultra"],
@@ -184,8 +174,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.118,
-            "y": 0.728,
-            "zoom": 2.0
+            "y": 0.728
           },
           "scene": "Chapel_Wanderer",
           "secrets": ["Remasker New", "Remasker New Sharp"],
@@ -201,8 +190,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.269,
-            "y": 0.697,
-            "zoom": 2.0
+            "y": 0.697
           },
           "scene": "Bone_01b",
           "type": "sceneVisited"
@@ -217,8 +205,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.254,
-            "y": 0.69,
-            "zoom": 2.0
+            "y": 0.69
           },
           "scene": "Bone_11b",
           "type": "sceneVisited"
@@ -233,8 +220,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.243,
-            "y": 0.681,
-            "zoom": 2.0
+            "y": 0.681
           },
           "scene": "Bone_11",
           "type": "sceneVisited"
@@ -249,8 +235,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.245,
-            "y": 0.669,
-            "zoom": 2.0
+            "y": 0.669
           },
           "scene": "Mosstown_01",
           "secrets": ["Remasker New (1)"],
@@ -266,8 +251,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.25,
-            "y": 0.654,
-            "zoom": 2.0
+            "y": 0.654
           },
           "scene": "Mosstown_02",
           "secrets": ["Remasker New Sharp"],
@@ -283,8 +267,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.272,
-            "y": 0.664,
-            "zoom": 2.0
+            "y": 0.664
           },
           "scene": "Bone_05b",
           "type": "sceneVisited"
@@ -299,8 +282,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.284,
-            "y": 0.658,
-            "zoom": 2.0
+            "y": 0.658
           },
           "scene": "Mosstown_02c",
           "type": "sceneVisited"
@@ -315,8 +297,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.215,
-            "y": 0.673,
-            "zoom": 2.0
+            "y": 0.673
           },
           "scene": "Aspid_01",
           "type": "sceneVisited"
@@ -331,8 +312,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.081,
-            "y": 0.736,
-            "zoom": 2.0
+            "y": 0.736
           },
           "mode": "steel",
           "scene": "Bone_Steel_Servant",
@@ -354,8 +334,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.285,
-            "y": 0.708,
-            "zoom": 2.0
+            "y": 0.708
           },
           "scene": "Bone_01",
           "type": "sceneVisited"
@@ -370,8 +349,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.319,
-            "y": 0.71,
-            "zoom": 2.0
+            "y": 0.71
           },
           "scene": "Bone_01c",
           "type": "sceneVisited"
@@ -386,8 +364,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.351,
-            "y": 0.717,
-            "zoom": 2.0
+            "y": 0.717
           },
           "scene": "Bone_02",
           "type": "sceneVisited"
@@ -402,8 +379,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.397,
-            "y": 0.709,
-            "zoom": 2.0
+            "y": 0.709
           },
           "scene": "Bone_16",
           "type": "sceneVisited"
@@ -418,8 +394,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.439,
-            "y": 0.716,
-            "zoom": 2.0
+            "y": 0.716
           },
           "scene": "Bone_09",
           "type": "sceneVisited"
@@ -434,8 +409,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.296,
-            "y": 0.68,
-            "zoom": 2.0
+            "y": 0.68
           },
           "scene": "Bone_04",
           "type": "sceneVisited"
@@ -450,8 +424,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.296,
-            "y": 0.67,
-            "zoom": 2.0
+            "y": 0.67
           },
           "scene": "Bone_05",
           "type": "sceneVisited"
@@ -466,8 +439,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.304,
-            "y": 0.67,
-            "zoom": 2.0
+            "y": 0.67
           },
           "scene": "Memory_Silk_Heart_BellBeast",
           "type": "sceneVisited"
@@ -482,8 +454,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.328,
-            "y": 0.669,
-            "zoom": 2.0
+            "y": 0.669
           },
           "scene": "Bellshrine",
           "type": "sceneVisited"
@@ -498,8 +469,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.34,
-            "y": 0.667,
-            "zoom": 2.0
+            "y": 0.667
           },
           "scene": "Bone_03",
           "type": "sceneVisited"
@@ -514,8 +484,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.328,
-            "y": 0.692,
-            "zoom": 2.0
+            "y": 0.692
           },
           "scene": "Bone_17",
           "type": "sceneVisited"
@@ -530,8 +499,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.362,
-            "y": 0.699,
-            "zoom": 2.0
+            "y": 0.699
           },
           "scene": "Bone_10",
           "type": "sceneVisited"
@@ -546,8 +514,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.359,
-            "y": 0.7,
-            "zoom": 2.0
+            "y": 0.7
           },
           "scene": "Room_Caravan_Spa",
           "type": "sceneVisited"
@@ -562,8 +529,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.392,
-            "y": 0.694,
-            "zoom": 2.0
+            "y": 0.694
           },
           "scene": "Bone_15",
           "secrets": ["Remasker New", "Remasker New (1)"],
@@ -579,8 +545,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.372,
-            "y": 0.672,
-            "zoom": 2.0
+            "y": 0.672
           },
           "scene": "Bone_14",
           "type": "sceneVisited"
@@ -595,8 +560,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.402,
-            "y": 0.669,
-            "zoom": 2.0
+            "y": 0.669
           },
           "scene": "Bone_07",
           "secrets": ["Remasker New (2)"],
@@ -612,8 +576,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.39,
-            "y": 0.649,
-            "zoom": 2.0
+            "y": 0.649
           },
           "scene": "Bone_19",
           "type": "sceneVisited"
@@ -628,8 +591,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.42,
-            "y": 0.687,
-            "zoom": 2.0
+            "y": 0.687
           },
           "scene": "Bone_08",
           "secrets": ["Remasker New Sharp Ultra"],
@@ -645,8 +607,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.425,
-            "y": 0.695,
-            "zoom": 2.0
+            "y": 0.695
           },
           "scene": "Bone_12",
           "type": "sceneVisited"
@@ -661,8 +622,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.326,
-            "y": 0.645,
-            "zoom": 2.0
+            "y": 0.645
           },
           "scene": "Bone_06",
           "type": "sceneVisited"
@@ -677,8 +637,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.347,
-            "y": 0.649,
-            "zoom": 2.0
+            "y": 0.649
           },
           "scene": "Bone_18",
           "type": "sceneVisited"
@@ -693,8 +652,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.342,
-            "y": 0.763,
-            "zoom": 2.0
+            "y": 0.763
           },
           "scene": "Weave_05b",
           "type": "sceneVisited"
@@ -715,8 +673,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.488,
-            "y": 0.72,
-            "zoom": 2.0
+            "y": 0.72
           },
           "scene": "Dock_08",
           "type": "sceneVisited"
@@ -731,8 +688,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.504,
-            "y": 0.707,
-            "zoom": 2.0
+            "y": 0.707
           },
           "scene": "Dock_01",
           "type": "sceneVisited"
@@ -747,8 +703,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.528,
-            "y": 0.695,
-            "zoom": 2.0
+            "y": 0.695
           },
           "scene": "Bone_East_05",
           "type": "sceneVisited"
@@ -763,8 +718,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.573,
-            "y": 0.686,
-            "zoom": 2.0
+            "y": 0.686
           },
           "scene": "Bone_East_04b",
           "secrets": ["Remasker New"],
@@ -780,8 +734,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.586,
-            "y": 0.69,
-            "zoom": 2.0
+            "y": 0.69
           },
           "scene": "Bone_East_04",
           "type": "sceneVisited"
@@ -796,8 +749,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.603,
-            "y": 0.683,
-            "zoom": 2.0
+            "y": 0.683
           },
           "scene": "Bone_East_04c",
           "type": "sceneVisited"
@@ -812,8 +764,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.515,
-            "y": 0.72,
-            "zoom": 2.0
+            "y": 0.72
           },
           "scene": "Bone_East_01",
           "type": "sceneVisited"
@@ -828,8 +779,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.499,
-            "y": 0.736,
-            "zoom": 2.0
+            "y": 0.736
           },
           "scene": "Bellway_02",
           "type": "sceneVisited"
@@ -844,8 +794,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.476,
-            "y": 0.734,
-            "zoom": 2.0
+            "y": 0.734
           },
           "scene": "Dock_16",
           "type": "sceneVisited"
@@ -860,8 +809,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.527,
-            "y": 0.72,
-            "zoom": 2.0
+            "y": 0.72
           },
           "scene": "Dock_05",
           "type": "sceneVisited"
@@ -876,8 +824,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.551,
-            "y": 0.711,
-            "zoom": 2.0
+            "y": 0.711
           },
           "scene": "Bone_East_03",
           "type": "sceneVisited"
@@ -892,8 +839,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.548,
-            "y": 0.727,
-            "zoom": 2.0
+            "y": 0.727
           },
           "scene": "Bone_East_12",
           "type": "sceneVisited"
@@ -908,8 +854,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.576,
-            "y": 0.727,
-            "zoom": 2.0
+            "y": 0.727
           },
           "scene": "Bellshrine_05",
           "type": "sceneVisited"
@@ -924,8 +869,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.533,
-            "y": 0.748,
-            "zoom": 2.0
+            "y": 0.748
           },
           "scene": "Room_Forge",
           "secrets": ["Inverse Remasker", "Remasker New"],
@@ -941,8 +885,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.516,
-            "y": 0.769,
-            "zoom": 2.0
+            "y": 0.769
           },
           "scene": "Dock_04",
           "type": "sceneVisited"
@@ -957,8 +900,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.539,
-            "y": 0.766,
-            "zoom": 2.0
+            "y": 0.766
           },
           "scene": "Bone_East_13",
           "type": "sceneVisited"
@@ -973,8 +915,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.5,
-            "y": 0.786,
-            "zoom": 2.0
+            "y": 0.786
           },
           "scene": "Dock_06_Church",
           "type": "sceneVisited"
@@ -989,8 +930,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.525,
-            "y": 0.787,
-            "zoom": 2.0
+            "y": 0.787
           },
           "scene": "Dock_10",
           "type": "sceneVisited"
@@ -1005,8 +945,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.535,
-            "y": 0.794,
-            "zoom": 2.0
+            "y": 0.794
           },
           "scene": "Dock_15",
           "type": "sceneVisited"
@@ -1021,8 +960,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.526,
-            "y": 0.802,
-            "zoom": 2.0
+            "y": 0.802
           },
           "scene": "Dock_13",
           "type": "sceneVisited"
@@ -1037,8 +975,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.544,
-            "y": 0.794,
-            "zoom": 2.0
+            "y": 0.794
           },
           "scene": "Dock_14",
           "type": "sceneVisited"
@@ -1053,8 +990,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.559,
-            "y": 0.812,
-            "zoom": 2.0
+            "y": 0.812
           },
           "scene": "Dock_11",
           "secrets": ["Remasker New (1)"],
@@ -1070,8 +1006,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.591,
-            "y": 0.803,
-            "zoom": 2.0
+            "y": 0.803
           },
           "scene": "Dock_12",
           "type": "sceneVisited"
@@ -1086,8 +1021,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.592,
-            "y": 0.808,
-            "zoom": 2.0
+            "y": 0.808
           },
           "scene": "Room_Diving_Bell",
           "type": "sceneVisited"
@@ -1102,8 +1036,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.58,
-            "y": 0.764,
-            "zoom": 2.0
+            "y": 0.764
           },
           "scene": "Dock_02",
           "type": "sceneVisited"
@@ -1118,8 +1051,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.55,
-            "y": 0.784,
-            "zoom": 2.0
+            "y": 0.784
           },
           "scene": "Dock_09",
           "type": "sceneVisited"
@@ -1134,8 +1066,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.617,
-            "y": 0.761,
-            "zoom": 2.0
+            "y": 0.761
           },
           "scene": "Dock_02b",
           "secrets": ["Remasker New", "Remasker New (1)"],
@@ -1151,8 +1082,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.648,
-            "y": 0.747,
-            "zoom": 2.0
+            "y": 0.747
           },
           "scene": "Dock_03",
           "type": "sceneVisited"
@@ -1167,8 +1097,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.642,
-            "y": 0.758,
-            "zoom": 2.0
+            "y": 0.758
           },
           "scene": "Dock_03d",
           "type": "sceneVisited"
@@ -1183,8 +1112,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.646,
-            "y": 0.775,
-            "zoom": 2.0
+            "y": 0.775
           },
           "scene": "Dock_03c",
           "secrets": ["Remasker New"],
@@ -1206,8 +1134,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.603,
-            "y": 0.725,
-            "zoom": 2.0
+            "y": 0.725
           },
           "scene": "Bone_East_02",
           "type": "sceneVisited"
@@ -1222,8 +1149,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.651,
-            "y": 0.726,
-            "zoom": 2.0
+            "y": 0.726
           },
           "scene": "Bone_East_02b",
           "type": "sceneVisited"
@@ -1238,8 +1164,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.634,
-            "y": 0.714,
-            "zoom": 2.0
+            "y": 0.714
           },
           "scene": "Bone_East_16",
           "type": "sceneVisited"
@@ -1254,8 +1179,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.655,
-            "y": 0.704,
-            "zoom": 2.0
+            "y": 0.704
           },
           "scene": "Bone_East_17b",
           "type": "sceneVisited"
@@ -1270,8 +1194,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.655,
-            "y": 0.686,
-            "zoom": 2.0
+            "y": 0.686
           },
           "scene": "Bone_East_17",
           "type": "sceneVisited"
@@ -1286,8 +1209,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.62,
-            "y": 0.696,
-            "zoom": 2.0
+            "y": 0.696
           },
           "scene": "Bone_East_15",
           "type": "sceneVisited"
@@ -1302,8 +1224,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.683,
-            "y": 0.71,
-            "zoom": 2.0
+            "y": 0.71
           },
           "scene": "Bone_East_07",
           "secrets": ["Remasker_Left"],
@@ -1319,8 +1240,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.671,
-            "y": 0.744,
-            "zoom": 2.0
+            "y": 0.744
           },
           "scene": "Dock_03b",
           "type": "sceneVisited"
@@ -1335,8 +1255,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.695,
-            "y": 0.733,
-            "zoom": 2.0
+            "y": 0.733
           },
           "scene": "Bone_East_21",
           "type": "sceneVisited"
@@ -1351,8 +1270,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.712,
-            "y": 0.75,
-            "zoom": 2.0
+            "y": 0.75
           },
           "scene": "Bone_East_08",
           "type": "sceneVisited"
@@ -1367,8 +1285,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.749,
-            "y": 0.741,
-            "zoom": 2.0
+            "y": 0.741
           },
           "scene": "Bone_East_09",
           "type": "sceneVisited"
@@ -1383,8 +1300,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.749,
-            "y": 0.744,
-            "zoom": 2.0
+            "y": 0.744
           },
           "scene": "Bone_East_Umbrella",
           "type": "sceneVisited"
@@ -1399,8 +1315,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.783,
-            "y": 0.754,
-            "zoom": 2.0
+            "y": 0.754
           },
           "scene": "Bone_East_14",
           "type": "sceneVisited"
@@ -1415,8 +1330,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.832,
-            "y": 0.754,
-            "zoom": 2.0
+            "y": 0.754
           },
           "scene": "Bone_East_14b",
           "type": "sceneVisited"
@@ -1431,8 +1345,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.821,
-            "y": 0.75,
-            "zoom": 2.0
+            "y": 0.75
           },
           "scene": "Bone_East_LavaChallenge",
           "secrets": ["Remasker New Sharp"],
@@ -1448,8 +1361,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.873,
-            "y": 0.757,
-            "zoom": 2.0
+            "y": 0.757
           },
           "scene": "Bone_East_Weavehome",
           "type": "sceneVisited"
@@ -1464,8 +1376,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.721,
-            "y": 0.73,
-            "zoom": 2.0
+            "y": 0.73
           },
           "scene": "Bone_East_20",
           "type": "sceneVisited"
@@ -1480,8 +1391,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.751,
-            "y": 0.714,
-            "zoom": 2.0
+            "y": 0.714
           },
           "scene": "Bone_East_09b",
           "type": "sceneVisited"
@@ -1496,8 +1406,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.708,
-            "y": 0.719,
-            "zoom": 2.0
+            "y": 0.719
           },
           "scene": "Bellway_03",
           "type": "sceneVisited"
@@ -1512,8 +1421,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.701,
-            "y": 0.7,
-            "zoom": 2.0
+            "y": 0.7
           },
           "scene": "Bone_East_22",
           "type": "sceneVisited"
@@ -1528,8 +1436,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.736,
-            "y": 0.678,
-            "zoom": 2.0
+            "y": 0.678
           },
           "scene": "Bone_East_10_Church",
           "type": "sceneVisited"
@@ -1544,8 +1451,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.71,
-            "y": 0.675,
-            "zoom": 2.0
+            "y": 0.675
           },
           "scene": "Bone_East_10",
           "type": "sceneVisited"
@@ -1560,8 +1466,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.71,
-            "y": 0.68,
-            "zoom": 2.0
+            "y": 0.68
           },
           "scene": "Bone_East_10_Room",
           "type": "sceneVisited"
@@ -1576,8 +1481,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.736,
-            "y": 0.67,
-            "zoom": 2.0
+            "y": 0.67
           },
           "scene": "Bone_East_18c",
           "type": "sceneVisited"
@@ -1592,8 +1496,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.762,
-            "y": 0.668,
-            "zoom": 2.0
+            "y": 0.668
           },
           "scene": "Bone_East_18",
           "type": "sceneVisited"
@@ -1608,8 +1511,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.802,
-            "y": 0.668,
-            "zoom": 2.0
+            "y": 0.668
           },
           "scene": "Bone_East_18b",
           "type": "sceneVisited"
@@ -1624,8 +1526,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.878,
-            "y": 0.664,
-            "zoom": 2.0
+            "y": 0.664
           },
           "scene": "Sprintmaster_Cave",
           "type": "sceneVisited"
@@ -1640,8 +1541,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.799,
-            "y": 0.648,
-            "zoom": 2.0
+            "y": 0.648
           },
           "scene": "Bone_East_26",
           "type": "sceneVisited"
@@ -1656,8 +1556,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.777,
-            "y": 0.627,
-            "zoom": 2.0
+            "y": 0.627
           },
           "scene": "Bone_East_27",
           "type": "sceneVisited"
@@ -1672,8 +1571,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.801,
-            "y": 0.635,
-            "zoom": 2.0
+            "y": 0.635
           },
           "scene": "Memory_Ant_Queen",
           "type": "sceneVisited"
@@ -1688,8 +1586,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.801,
-            "y": 0.635,
-            "zoom": 2.0
+            "y": 0.635
           },
           "scene": "Ant_Queen",
           "type": "sceneVisited"
@@ -1704,8 +1601,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.813,
-            "y": 0.633,
-            "zoom": 2.0
+            "y": 0.633
           },
           "scene": "Bone_East_25",
           "type": "sceneVisited"
@@ -1720,8 +1616,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.727,
-            "y": 0.636,
-            "zoom": 2.0
+            "y": 0.636
           },
           "scene": "Bone_East_24",
           "type": "sceneVisited"
@@ -1736,8 +1631,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.684,
-            "y": 0.649,
-            "zoom": 2.0
+            "y": 0.649
           },
           "scene": "Bone_East_11",
           "type": "sceneVisited"
@@ -1758,8 +1652,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.445,
-            "y": 0.683,
-            "zoom": 2.0
+            "y": 0.683
           },
           "scene": "Ant_02",
           "type": "sceneVisited"
@@ -1774,8 +1667,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.473,
-            "y": 0.676,
-            "zoom": 2.0
+            "y": 0.676
           },
           "scene": "Ant_03",
           "type": "sceneVisited"
@@ -1790,8 +1682,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.5,
-            "y": 0.664,
-            "zoom": 2.0
+            "y": 0.664
           },
           "scene": "Ant_04_left",
           "type": "sceneVisited"
@@ -1806,8 +1697,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.538,
-            "y": 0.664,
-            "zoom": 2.0
+            "y": 0.664
           },
           "scene": "Ant_04_mid",
           "type": "sceneVisited"
@@ -1822,8 +1712,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.567,
-            "y": 0.666,
-            "zoom": 2.0
+            "y": 0.666
           },
           "scene": "Ant_04",
           "type": "sceneVisited"
@@ -1838,8 +1727,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.598,
-            "y": 0.656,
-            "zoom": 2.0
+            "y": 0.656
           },
           "scene": "Ant_14",
           "type": "sceneVisited"
@@ -1854,8 +1742,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.579,
-            "y": 0.674,
-            "zoom": 2.0
+            "y": 0.674
           },
           "scene": "Ant_05b",
           "secrets": ["Remasker New (1)"],
@@ -1871,8 +1758,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.623,
-            "y": 0.672,
-            "zoom": 2.0
+            "y": 0.672
           },
           "scene": "Ant_20",
           "type": "sceneVisited"
@@ -1887,8 +1773,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.653,
-            "y": 0.663,
-            "zoom": 2.0
+            "y": 0.663
           },
           "scene": "Ant_19",
           "type": "sceneVisited"
@@ -1903,8 +1788,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.586,
-            "y": 0.648,
-            "zoom": 2.0
+            "y": 0.648
           },
           "scene": "Ant_17",
           "type": "sceneVisited"
@@ -1919,8 +1803,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.57,
-            "y": 0.638,
-            "zoom": 2.0
+            "y": 0.638
           },
           "scene": "Ant_Merchant",
           "type": "sceneVisited"
@@ -1935,8 +1818,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.586,
-            "y": 0.628,
-            "zoom": 2.0
+            "y": 0.628
           },
           "scene": "Ant_21",
           "type": "sceneVisited"
@@ -1951,8 +1833,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.614,
-            "y": 0.649,
-            "zoom": 2.0
+            "y": 0.649
           },
           "scene": "Ant_05c",
           "type": "sceneVisited"
@@ -1967,8 +1848,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.65,
-            "y": 0.64,
-            "zoom": 2.0
+            "y": 0.64
           },
           "scene": "Ant_09",
           "type": "sceneVisited"
@@ -1989,8 +1869,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.263,
-            "y": 0.75,
-            "zoom": 2.0
+            "y": 0.75
           },
           "scene": "Weave_04",
           "type": "sceneVisited"
@@ -2005,8 +1884,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.282,
-            "y": 0.764,
-            "zoom": 2.0
+            "y": 0.764
           },
           "scene": "Weave_02",
           "type": "sceneVisited"
@@ -2021,8 +1899,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.297,
-            "y": 0.75,
-            "zoom": 2.0
+            "y": 0.75
           },
           "scene": "Weave_12",
           "type": "sceneVisited"
@@ -2037,8 +1914,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.298,
-            "y": 0.755,
-            "zoom": 2.0
+            "y": 0.755
           },
           "scene": "Weave_13",
           "type": "sceneVisited"
@@ -2053,8 +1929,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.312,
-            "y": 0.757,
-            "zoom": 2.0
+            "y": 0.757
           },
           "scene": "Weave_08",
           "type": "sceneVisited"
@@ -2069,8 +1944,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.298,
-            "y": 0.785,
-            "zoom": 2.0
+            "y": 0.785
           },
           "scene": "Weave_10",
           "type": "sceneVisited"
@@ -2085,8 +1959,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.266,
-            "y": 0.778,
-            "zoom": 2.0
+            "y": 0.778
           },
           "scene": "Weave_07",
           "type": "sceneVisited"
@@ -2101,8 +1974,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.218,
-            "y": 0.78,
-            "zoom": 2.0
+            "y": 0.78
           },
           "scene": "Weave_03",
           "type": "sceneVisited"
@@ -2117,8 +1989,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.258,
-            "y": 0.769,
-            "zoom": 2.0
+            "y": 0.769
           },
           "scene": "Weave_11",
           "type": "sceneVisited"
@@ -2133,8 +2004,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.269,
-            "y": 0.759,
-            "zoom": 2.0
+            "y": 0.759
           },
           "scene": "Weave_14",
           "type": "sceneVisited"
@@ -2155,8 +2025,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.178,
-            "y": 0.673,
-            "zoom": 2.0
+            "y": 0.673
           },
           "scene": "Crawl_04",
           "type": "sceneVisited"
@@ -2171,8 +2040,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.153,
-            "y": 0.661,
-            "zoom": 2.0
+            "y": 0.661
           },
           "scene": "Crawl_02",
           "type": "sceneVisited"
@@ -2187,8 +2055,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.173,
-            "y": 0.664,
-            "zoom": 2.0
+            "y": 0.664
           },
           "scene": "Crawl_06",
           "type": "sceneVisited"
@@ -2203,8 +2070,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.173,
-            "y": 0.643,
-            "zoom": 2.0
+            "y": 0.643
           },
           "scene": "Crawl_01",
           "type": "sceneVisited"
@@ -2219,8 +2085,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.137,
-            "y": 0.654,
-            "zoom": 2.0
+            "y": 0.654
           },
           "scene": "Crawl_03",
           "type": "sceneVisited"
@@ -2235,8 +2100,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.133,
-            "y": 0.631,
-            "zoom": 2.0
+            "y": 0.631
           },
           "scene": "Crawl_08",
           "type": "sceneVisited"
@@ -2251,8 +2115,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.066,
-            "y": 0.66,
-            "zoom": 2.0
+            "y": 0.66
           },
           "scene": "Crawl_05",
           "type": "sceneVisited"
@@ -2267,8 +2130,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.13,
-            "y": 0.671,
-            "zoom": 2.0
+            "y": 0.671
           },
           "scene": "Crawl_03b",
           "type": "sceneVisited"
@@ -2283,8 +2145,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.132,
-            "y": 0.683,
-            "zoom": 2.0
+            "y": 0.683
           },
           "scene": "Crawl_07",
           "type": "sceneVisited"
@@ -2299,8 +2160,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.107,
-            "y": 0.687,
-            "zoom": 2.0
+            "y": 0.687
           },
           "scene": "Crawl_09",
           "type": "sceneVisited"
@@ -2315,8 +2175,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.083,
-            "y": 0.687,
-            "zoom": 2.0
+            "y": 0.687
           },
           "scene": "Crawl_10",
           "type": "sceneVisited"
@@ -2337,8 +2196,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.304,
-            "y": 0.632,
-            "zoom": 2.0
+            "y": 0.632
           },
           "scene": "Mosstown_03",
           "type": "sceneVisited"
@@ -2353,8 +2211,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.341,
-            "y": 0.618,
-            "zoom": 2.0
+            "y": 0.618
           },
           "scene": "Shellwood_25",
           "type": "sceneVisited"
@@ -2369,8 +2226,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.373,
-            "y": 0.619,
-            "zoom": 2.0
+            "y": 0.619
           },
           "scene": "Shellwood_25b",
           "type": "sceneVisited"
@@ -2385,8 +2241,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.306,
-            "y": 0.582,
-            "zoom": 2.0
+            "y": 0.582
           },
           "scene": "Shellwood_03",
           "type": "sceneVisited"
@@ -2401,8 +2256,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.272,
-            "y": 0.6,
-            "zoom": 2.0
+            "y": 0.6
           },
           "scene": "Shellwood_04b",
           "type": "sceneVisited"
@@ -2417,8 +2271,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.279,
-            "y": 0.587,
-            "zoom": 2.0
+            "y": 0.587
           },
           "scene": "Shellgrave",
           "type": "sceneVisited"
@@ -2433,8 +2286,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.229,
-            "y": 0.599,
-            "zoom": 2.0
+            "y": 0.599
           },
           "scene": "Shellwood_08c",
           "type": "sceneVisited"
@@ -2449,8 +2301,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.238,
-            "y": 0.581,
-            "zoom": 2.0
+            "y": 0.581
           },
           "scene": "Shellwood_04c",
           "type": "sceneVisited"
@@ -2465,8 +2316,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.242,
-            "y": 0.556,
-            "zoom": 2.0
+            "y": 0.556
           },
           "scene": "Shellwood_08",
           "type": "sceneVisited"
@@ -2481,8 +2331,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.261,
-            "y": 0.555,
-            "zoom": 2.0
+            "y": 0.555
           },
           "scene": "Bellshrine_03",
           "type": "sceneVisited"
@@ -2497,8 +2346,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.282,
-            "y": 0.557,
-            "zoom": 2.0
+            "y": 0.557
           },
           "scene": "Shellwood_19",
           "type": "sceneVisited"
@@ -2513,8 +2361,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.331,
-            "y": 0.566,
-            "zoom": 2.0
+            "y": 0.566
           },
           "scene": "Shellwood_14",
           "type": "sceneVisited"
@@ -2529,8 +2376,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.325,
-            "y": 0.6,
-            "zoom": 2.0
+            "y": 0.6
           },
           "scene": "Shellwood_16",
           "type": "sceneVisited"
@@ -2545,8 +2391,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.349,
-            "y": 0.591,
-            "zoom": 2.0
+            "y": 0.591
           },
           "scene": "Shellwood_02",
           "type": "sceneVisited"
@@ -2561,8 +2406,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.328,
-            "y": 0.584,
-            "zoom": 2.0
+            "y": 0.584
           },
           "scene": "Shellwood_Witch",
           "type": "sceneVisited"
@@ -2577,8 +2421,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.328,
-            "y": 0.584,
-            "zoom": 2.0
+            "y": 0.584
           },
           "scene": "Room_Witch",
           "type": "sceneVisited"
@@ -2593,8 +2436,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.381,
-            "y": 0.597,
-            "zoom": 2.0
+            "y": 0.597
           },
           "scene": "Shellwood_01",
           "type": "sceneVisited"
@@ -2609,8 +2451,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.367,
-            "y": 0.564,
-            "zoom": 2.0
+            "y": 0.564
           },
           "scene": "Shellwood_01b",
           "secrets": ["Remasker New"],
@@ -2626,8 +2467,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.397,
-            "y": 0.563,
-            "zoom": 2.0
+            "y": 0.563
           },
           "scene": "Shellwood_15",
           "type": "sceneVisited"
@@ -2642,8 +2482,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.39,
-            "y": 0.542,
-            "zoom": 2.0
+            "y": 0.542
           },
           "scene": "Shellwood_13",
           "type": "sceneVisited"
@@ -2658,8 +2497,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.347,
-            "y": 0.551,
-            "zoom": 2.0
+            "y": 0.551
           },
           "scene": "Shellwood_20",
           "type": "sceneVisited"
@@ -2674,8 +2512,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.323,
-            "y": 0.553,
-            "zoom": 2.0
+            "y": 0.553
           },
           "scene": "Shellwood_10",
           "type": "sceneVisited"
@@ -2690,8 +2527,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.298,
-            "y": 0.536,
-            "zoom": 2.0
+            "y": 0.536
           },
           "scene": "Shellwood_11",
           "type": "sceneVisited"
@@ -2706,8 +2542,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.351,
-            "y": 0.536,
-            "zoom": 2.0
+            "y": 0.536
           },
           "scene": "Shellwood_18",
           "type": "sceneVisited"
@@ -2722,8 +2557,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.352,
-            "y": 0.523,
-            "zoom": 2.0
+            "y": 0.523
           },
           "scene": "Shellwood_26",
           "type": "sceneVisited"
@@ -2738,8 +2572,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.257,
-            "y": 0.48,
-            "zoom": 2.0
+            "y": 0.48
           },
           "scene": "Shellwood_11b",
           "type": "sceneVisited"
@@ -2754,8 +2587,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.257,
-            "y": 0.48,
-            "zoom": 2.0
+            "y": 0.48
           },
           "scene": "Shellwood_11b_Memory",
           "type": "sceneVisited"
@@ -2770,8 +2602,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.287,
-            "y": 0.48,
-            "zoom": 2.0
+            "y": 0.48
           },
           "scene": "Shellwood_22",
           "type": "sceneVisited"
@@ -2786,8 +2617,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.328,
-            "y": 0.488,
-            "zoom": 2.0
+            "y": 0.488
           },
           "scene": "Under_27",
           "secrets": ["Remasker"],
@@ -2809,8 +2639,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.41,
-            "y": 0.605,
-            "zoom": 2.0
+            "y": 0.605
           },
           "scene": "Belltown_07",
           "secrets": ["Remasker New Sharp Ultra"],
@@ -2826,8 +2655,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.406,
-            "y": 0.593,
-            "zoom": 2.0
+            "y": 0.593
           },
           "scene": "Belltown_Room_shellwood",
           "type": "sceneVisited"
@@ -2842,8 +2670,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.436,
-            "y": 0.6,
-            "zoom": 2.0
+            "y": 0.6
           },
           "scene": "Belltown",
           "secrets": ["Remasker New Sharp Ultra"],
@@ -2859,8 +2686,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.436,
-            "y": 0.6,
-            "zoom": 2.0
+            "y": 0.6
           },
           "scene": "Belltown_Room_pinsmith",
           "type": "sceneVisited"
@@ -2875,8 +2701,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.436,
-            "y": 0.6,
-            "zoom": 2.0
+            "y": 0.6
           },
           "scene": "Belltown_Room_Relic",
           "type": "sceneVisited"
@@ -2891,8 +2716,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.436,
-            "y": 0.6,
-            "zoom": 2.0
+            "y": 0.6
           },
           "scene": "Belltown_Room_Spare",
           "type": "sceneVisited"
@@ -2907,8 +2731,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.436,
-            "y": 0.6,
-            "zoom": 2.0
+            "y": 0.6
           },
           "scene": "Belltown_basement",
           "type": "sceneVisited"
@@ -2923,8 +2746,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.434,
-            "y": 0.645,
-            "zoom": 2.0
+            "y": 0.645
           },
           "scene": "Belltown_basement_03",
           "type": "sceneVisited"
@@ -2939,8 +2761,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.46,
-            "y": 0.604,
-            "zoom": 2.0
+            "y": 0.604
           },
           "scene": "Belltown_06",
           "type": "sceneVisited"
@@ -2955,8 +2776,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.432,
-            "y": 0.574,
-            "zoom": 2.0
+            "y": 0.574
           },
           "scene": "Belltown_Shrine",
           "type": "sceneVisited"
@@ -2971,8 +2791,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.432,
-            "y": 0.574,
-            "zoom": 2.0
+            "y": 0.574
           },
           "scene": "Memory_Needolin",
           "type": "sceneVisited"
@@ -2987,8 +2806,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.43,
-            "y": 0.558,
-            "zoom": 2.0
+            "y": 0.558
           },
           "scene": "Belltown_04",
           "secrets": ["Remasker New"],
@@ -3004,8 +2822,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.426,
-            "y": 0.498,
-            "zoom": 2.0
+            "y": 0.498
           },
           "scene": "Belltown_08",
           "type": "sceneVisited"
@@ -3026,8 +2843,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.494,
-            "y": 0.602,
-            "zoom": 2.0
+            "y": 0.602
           },
           "scene": "Greymoor_08",
           "type": "sceneVisited"
@@ -3042,8 +2858,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.502,
-            "y": 0.572,
-            "zoom": 2.0
+            "y": 0.572
           },
           "scene": "Greymoor_07",
           "type": "sceneVisited"
@@ -3058,8 +2873,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.482,
-            "y": 0.576,
-            "zoom": 2.0
+            "y": 0.576
           },
           "scene": "Greymoor_20b",
           "type": "sceneVisited"
@@ -3074,8 +2888,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.482,
-            "y": 0.576,
-            "zoom": 2.0
+            "y": 0.576
           },
           "scene": "Greymoor_20c",
           "type": "sceneVisited"
@@ -3090,8 +2903,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.473,
-            "y": 0.551,
-            "zoom": 2.0
+            "y": 0.551
           },
           "scene": "Wisp_03",
           "type": "sceneVisited"
@@ -3106,8 +2918,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.473,
-            "y": 0.551,
-            "zoom": 2.0
+            "y": 0.551
           },
           "scene": "Belltown_Room_doctor",
           "type": "sceneVisited"
@@ -3122,8 +2933,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.471,
-            "y": 0.531,
-            "zoom": 2.0
+            "y": 0.531
           },
           "scene": "Wisp_06",
           "type": "sceneVisited"
@@ -3138,8 +2948,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.52,
-            "y": 0.551,
-            "zoom": 2.0
+            "y": 0.551
           },
           "scene": "Greymoor_06",
           "type": "sceneVisited"
@@ -3154,8 +2963,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.544,
-            "y": 0.535,
-            "zoom": 2.0
+            "y": 0.535
           },
           "scene": "Greymoor_11",
           "type": "sceneVisited"
@@ -3170,8 +2978,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.539,
-            "y": 0.552,
-            "zoom": 2.0
+            "y": 0.552
           },
           "scene": "Greymoor_10",
           "type": "sceneVisited"
@@ -3186,8 +2993,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.541,
-            "y": 0.568,
-            "zoom": 2.0
+            "y": 0.568
           },
           "scene": "Greymoor_05",
           "type": "sceneVisited"
@@ -3202,8 +3008,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.572,
-            "y": 0.59,
-            "zoom": 2.0
+            "y": 0.59
           },
           "scene": "Bellway_04",
           "type": "sceneVisited"
@@ -3218,8 +3023,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.541,
-            "y": 0.602,
-            "zoom": 2.0
+            "y": 0.602
           },
           "scene": "Greymoor_16",
           "type": "sceneVisited"
@@ -3234,8 +3038,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.565,
-            "y": 0.548,
-            "zoom": 2.0
+            "y": 0.548
           },
           "scene": "Greymoor_04",
           "type": "sceneVisited"
@@ -3250,8 +3053,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.587,
-            "y": 0.552,
-            "zoom": 2.0
+            "y": 0.552
           },
           "scene": "Greymoor_03",
           "type": "sceneVisited"
@@ -3266,8 +3068,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.588,
-            "y": 0.57,
-            "zoom": 2.0
+            "y": 0.57
           },
           "scene": "Halfway_01",
           "type": "sceneVisited"
@@ -3282,8 +3083,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.588,
-            "y": 0.57,
-            "zoom": 2.0
+            "y": 0.57
           },
           "scene": "Ant_08",
           "type": "sceneVisited"
@@ -3298,8 +3098,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.616,
-            "y": 0.54,
-            "zoom": 2.0
+            "y": 0.54
           },
           "scene": "Greymoor_24",
           "type": "sceneVisited"
@@ -3314,8 +3113,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.638,
-            "y": 0.554,
-            "zoom": 2.0
+            "y": 0.554
           },
           "scene": "Greymoor_12",
           "type": "sceneVisited"
@@ -3330,8 +3128,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.636,
-            "y": 0.566,
-            "zoom": 2.0
+            "y": 0.566
           },
           "scene": "Greymoor_13",
           "type": "sceneVisited"
@@ -3346,8 +3143,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.638,
-            "y": 0.581,
-            "zoom": 2.0
+            "y": 0.581
           },
           "scene": "Greymoor_21",
           "type": "sceneVisited"
@@ -3362,8 +3158,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.683,
-            "y": 0.563,
-            "zoom": 2.0
+            "y": 0.563
           },
           "scene": "Greymoor_01",
           "type": "sceneVisited"
@@ -3378,8 +3173,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.703,
-            "y": 0.563,
-            "zoom": 2.0
+            "y": 0.563
           },
           "scene": "Bellshrine_02",
           "type": "sceneVisited"
@@ -3394,8 +3188,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.717,
-            "y": 0.553,
-            "zoom": 2.0
+            "y": 0.553
           },
           "scene": "Greymoor_02",
           "type": "sceneVisited"
@@ -3410,8 +3203,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.741,
-            "y": 0.53,
-            "zoom": 2.0
+            "y": 0.53
           },
           "scene": "Greymoor_17",
           "type": "sceneVisited"
@@ -3426,8 +3218,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.741,
-            "y": 0.568,
-            "zoom": 2.0
+            "y": 0.568
           },
           "scene": "Greymoor_15",
           "type": "sceneVisited"
@@ -3442,8 +3233,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.773,
-            "y": 0.561,
-            "zoom": 2.0
+            "y": 0.561
           },
           "scene": "Greymoor_15b",
           "secrets": [
@@ -3462,8 +3252,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.774,
-            "y": 0.575,
-            "zoom": 2.0
+            "y": 0.575
           },
           "scene": "Room_CrowCourt",
           "type": "sceneVisited"
@@ -3478,8 +3267,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.774,
-            "y": 0.575,
-            "zoom": 2.0
+            "y": 0.575
           },
           "scene": "Room_CrowCourt_02",
           "secrets": ["Remasker New Sharp Ultra"],
@@ -3495,8 +3283,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.773,
-            "y": 0.513,
-            "zoom": 2.0
+            "y": 0.513
           },
           "scene": "Greymoor_22",
           "secrets": ["Remasker New Sharp", "Remasker New Sharp Ultra"],
@@ -3518,8 +3305,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.166,
-            "y": 0.557,
-            "zoom": 2.0
+            "y": 0.557
           },
           "scene": "Coral_19",
           "type": "sceneVisited"
@@ -3534,8 +3320,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.128,
-            "y": 0.528,
-            "zoom": 2.0
+            "y": 0.528
           },
           "scene": "Coral_19b",
           "type": "sceneVisited"
@@ -3550,8 +3335,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.17,
-            "y": 0.529,
-            "zoom": 2.0
+            "y": 0.529
           },
           "scene": "Coral_02",
           "type": "sceneVisited"
@@ -3566,8 +3350,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.215,
-            "y": 0.501,
-            "zoom": 2.0
+            "y": 0.501
           },
           "scene": "Coral_03",
           "type": "sceneVisited"
@@ -3582,8 +3365,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.236,
-            "y": 0.506,
-            "zoom": 2.0
+            "y": 0.506
           },
           "scene": "Coral_12",
           "type": "sceneVisited"
@@ -3598,8 +3380,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.259,
-            "y": 0.508,
-            "zoom": 2.0
+            "y": 0.508
           },
           "scene": "Coral_37",
           "type": "sceneVisited"
@@ -3614,8 +3395,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.179,
-            "y": 0.495,
-            "zoom": 2.0
+            "y": 0.495
           },
           "scene": "Coral_11",
           "type": "sceneVisited"
@@ -3630,8 +3410,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.147,
-            "y": 0.495,
-            "zoom": 2.0
+            "y": 0.495
           },
           "scene": "Coral_11b",
           "type": "sceneVisited"
@@ -3646,8 +3425,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.116,
-            "y": 0.493,
-            "zoom": 2.0
+            "y": 0.493
           },
           "scene": "Coral_34",
           "type": "sceneVisited"
@@ -3662,8 +3440,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.103,
-            "y": 0.49,
-            "zoom": 2.0
+            "y": 0.49
           },
           "scene": "Room_Pinstress",
           "type": "sceneVisited"
@@ -3678,8 +3455,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.238,
-            "y": 0.453,
-            "zoom": 2.0
+            "y": 0.453
           },
           "scene": "Coral_32",
           "secrets": ["Remasker New Sharp Ultra"],
@@ -3695,8 +3471,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.279,
-            "y": 0.429,
-            "zoom": 2.0
+            "y": 0.429
           },
           "scene": "Coral_Judge_Arena",
           "type": "sceneVisited"
@@ -3711,8 +3486,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.194,
-            "y": 0.459,
-            "zoom": 2.0
+            "y": 0.459
           },
           "scene": "Bellway_08",
           "type": "sceneVisited"
@@ -3727,8 +3501,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.179,
-            "y": 0.453,
-            "zoom": 2.0
+            "y": 0.453
           },
           "scene": "Coral_35",
           "type": "sceneVisited"
@@ -3743,8 +3516,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.156,
-            "y": 0.465,
-            "zoom": 2.0
+            "y": 0.465
           },
           "scene": "Coral_43",
           "type": "sceneVisited"
@@ -3759,8 +3531,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.132,
-            "y": 0.466,
-            "zoom": 2.0
+            "y": 0.466
           },
           "scene": "Coral_33",
           "type": "sceneVisited"
@@ -3775,8 +3546,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.19,
-            "y": 0.44,
-            "zoom": 2.0
+            "y": 0.44
           },
           "scene": "Coral_36",
           "type": "sceneVisited"
@@ -3791,8 +3561,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.171,
-            "y": 0.443,
-            "zoom": 2.0
+            "y": 0.443
           },
           "scene": "Coral_42",
           "type": "sceneVisited"
@@ -3813,8 +3582,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.524,
-            "y": 0.508,
-            "zoom": 2.0
+            "y": 0.508
           },
           "scene": "Wisp_04",
           "type": "sceneVisited"
@@ -3829,8 +3597,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.539,
-            "y": 0.486,
-            "zoom": 2.0
+            "y": 0.486
           },
           "scene": "Wisp_08",
           "type": "sceneVisited"
@@ -3845,8 +3612,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.572,
-            "y": 0.493,
-            "zoom": 2.0
+            "y": 0.493
           },
           "scene": "Wisp_07",
           "secrets": ["Remasker New", "Remasker New (1)"],
@@ -3862,8 +3628,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.48,
-            "y": 0.505,
-            "zoom": 2.0
+            "y": 0.505
           },
           "scene": "Wisp_02",
           "type": "sceneVisited"
@@ -3878,8 +3643,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.485,
-            "y": 0.474,
-            "zoom": 2.0
+            "y": 0.474
           },
           "scene": "Wisp_05",
           "type": "sceneVisited"
@@ -3894,8 +3658,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.454,
-            "y": 0.476,
-            "zoom": 2.0
+            "y": 0.476
           },
           "scene": "Wisp_09",
           "type": "sceneVisited"
@@ -3916,8 +3679,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.621,
-            "y": 0.528,
-            "zoom": 2.0
+            "y": 0.528
           },
           "scene": "Dust_01",
           "type": "sceneVisited"
@@ -3932,8 +3694,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.652,
-            "y": 0.508,
-            "zoom": 2.0
+            "y": 0.508
           },
           "scene": "Dust_02",
           "type": "sceneVisited"
@@ -3948,8 +3709,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.684,
-            "y": 0.526,
-            "zoom": 2.0
+            "y": 0.526
           },
           "scene": "Dust_03",
           "secrets": ["Remasker New (1)"],
@@ -3965,8 +3725,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.695,
-            "y": 0.539,
-            "zoom": 2.0
+            "y": 0.539
           },
           "scene": "Dust_Barb",
           "type": "sceneVisited"
@@ -3981,8 +3740,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.696,
-            "y": 0.507,
-            "zoom": 2.0
+            "y": 0.507
           },
           "scene": "Dust_Chef",
           "type": "sceneVisited"
@@ -3997,8 +3755,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.672,
-            "y": 0.5,
-            "zoom": 2.0
+            "y": 0.5
           },
           "scene": "Dust_04",
           "type": "sceneVisited"
@@ -4013,8 +3770,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.682,
-            "y": 0.49,
-            "zoom": 2.0
+            "y": 0.49
           },
           "scene": "Dust_Shack",
           "type": "sceneVisited"
@@ -4029,8 +3785,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.619,
-            "y": 0.51,
-            "zoom": 2.0
+            "y": 0.51
           },
           "scene": "Dust_10",
           "type": "sceneVisited"
@@ -4045,8 +3800,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.652,
-            "y": 0.476,
-            "zoom": 2.0
+            "y": 0.476
           },
           "scene": "Dust_05",
           "type": "sceneVisited"
@@ -4061,8 +3815,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.588,
-            "y": 0.465,
-            "zoom": 2.0
+            "y": 0.465
           },
           "scene": "Dust_Maze_08_completed",
           "type": "sceneVisited"
@@ -4077,8 +3830,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.714,
-            "y": 0.49,
-            "zoom": 2.0
+            "y": 0.49
           },
           "scene": "Dust_06",
           "type": "sceneVisited"
@@ -4093,8 +3845,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.726,
-            "y": 0.49,
-            "zoom": 2.0
+            "y": 0.49
           },
           "scene": "Dust_12",
           "type": "sceneVisited"
@@ -4109,8 +3860,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.734,
-            "y": 0.509,
-            "zoom": 2.0
+            "y": 0.509
           },
           "scene": "Dust_11",
           "secrets": ["Remasker New Sharp Ultra"],
@@ -4132,8 +3882,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.819,
-            "y": 0.569,
-            "zoom": 2.0
+            "y": 0.569
           },
           "scene": "Clover_01",
           "type": "sceneVisited"
@@ -4148,8 +3897,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.831,
-            "y": 0.568,
-            "zoom": 2.0
+            "y": 0.568
           },
           "scene": "Clover_01b",
           "type": "sceneVisited"
@@ -4164,8 +3912,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.872,
-            "y": 0.563,
-            "zoom": 2.0
+            "y": 0.563
           },
           "scene": "Clover_20",
           "type": "sceneVisited"
@@ -4180,8 +3927,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.869,
-            "y": 0.578,
-            "zoom": 2.0
+            "y": 0.578
           },
           "scene": "Clover_02c",
           "type": "sceneVisited"
@@ -4196,8 +3942,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.845,
-            "y": 0.552,
-            "zoom": 2.0
+            "y": 0.552
           },
           "scene": "Clover_05c",
           "type": "sceneVisited"
@@ -4212,8 +3957,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.819,
-            "y": 0.544,
-            "zoom": 2.0
+            "y": 0.544
           },
           "scene": "Clover_21",
           "type": "sceneVisited"
@@ -4228,8 +3972,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.822,
-            "y": 0.522,
-            "zoom": 2.0
+            "y": 0.522
           },
           "scene": "Clover_16",
           "type": "sceneVisited"
@@ -4244,8 +3987,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.84,
-            "y": 0.5,
-            "zoom": 2.0
+            "y": 0.5
           },
           "scene": "Clover_06",
           "type": "sceneVisited"
@@ -4260,8 +4002,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.864,
-            "y": 0.51,
-            "zoom": 2.0
+            "y": 0.51
           },
           "scene": "Clover_19",
           "type": "sceneVisited"
@@ -4276,8 +4017,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.885,
-            "y": 0.529,
-            "zoom": 2.0
+            "y": 0.529
           },
           "scene": "Clover_04b",
           "type": "sceneVisited"
@@ -4292,8 +4032,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.871,
-            "y": 0.524,
-            "zoom": 2.0
+            "y": 0.524
           },
           "scene": "Clover_11",
           "type": "sceneVisited"
@@ -4308,8 +4047,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.885,
-            "y": 0.51,
-            "zoom": 2.0
+            "y": 0.51
           },
           "scene": "Clover_10",
           "type": "sceneVisited"
@@ -4324,8 +4062,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.915,
-            "y": 0.528,
-            "zoom": 2.0
+            "y": 0.528
           },
           "scene": "Clover_03",
           "type": "sceneVisited"
@@ -4340,8 +4077,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.952,
-            "y": 0.537,
-            "zoom": 2.0
+            "y": 0.537
           },
           "scene": "Clover_18",
           "type": "sceneVisited"
@@ -4362,8 +4098,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.086,
-            "y": 0.455,
-            "zoom": 2.0
+            "y": 0.455
           },
           "scene": "Coral_25",
           "type": "sceneVisited"
@@ -4378,8 +4113,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.118,
-            "y": 0.427,
-            "zoom": 2.0
+            "y": 0.427
           },
           "scene": "Coral_23",
           "type": "sceneVisited"
@@ -4394,8 +4128,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.086,
-            "y": 0.408,
-            "zoom": 2.0
+            "y": 0.408
           },
           "scene": "Coral_39",
           "type": "sceneVisited"
@@ -4410,8 +4143,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.18,
-            "y": 0.384,
-            "zoom": 2.0
+            "y": 0.384
           },
           "scene": "Coral_35b",
           "type": "sceneVisited"
@@ -4426,8 +4158,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.178,
-            "y": 0.344,
-            "zoom": 2.0
+            "y": 0.344
           },
           "scene": "Coral_29",
           "type": "sceneVisited"
@@ -4442,8 +4173,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.164,
-            "y": 0.4,
-            "zoom": 2.0
+            "y": 0.4
           },
           "scene": "Coral_40",
           "type": "sceneVisited"
@@ -4458,8 +4188,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.157,
-            "y": 0.381,
-            "zoom": 2.0
+            "y": 0.381
           },
           "scene": "Coral_41",
           "secrets": ["Remasker New"],
@@ -4475,8 +4204,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.153,
-            "y": 0.361,
-            "zoom": 2.0
+            "y": 0.361
           },
           "scene": "Coral_27",
           "type": "sceneVisited"
@@ -4491,8 +4219,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.094,
-            "y": 0.352,
-            "zoom": 2.0
+            "y": 0.352
           },
           "scene": "Coral_28",
           "type": "sceneVisited"
@@ -4507,8 +4234,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.094,
-            "y": 0.352,
-            "zoom": 2.0
+            "y": 0.352
           },
           "scene": "Coral_Tower_01",
           "type": "sceneVisited"
@@ -4523,8 +4249,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.094,
-            "y": 0.352,
-            "zoom": 2.0
+            "y": 0.352
           },
           "scene": "Memory_Coral_Tower",
           "type": "sceneVisited"
@@ -4539,8 +4264,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.201,
-            "y": 0.4,
-            "zoom": 2.0
+            "y": 0.4
           },
           "scene": "Coral_24",
           "type": "sceneVisited"
@@ -4555,8 +4279,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.222,
-            "y": 0.376,
-            "zoom": 2.0
+            "y": 0.376
           },
           "scene": "Coral_44",
           "type": "sceneVisited"
@@ -4571,8 +4294,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.242,
-            "y": 0.397,
-            "zoom": 2.0
+            "y": 0.397
           },
           "scene": "Coral_26",
           "type": "sceneVisited"
@@ -4587,8 +4309,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.274,
-            "y": 0.389,
-            "zoom": 2.0
+            "y": 0.389
           },
           "scene": "Coral_38",
           "secrets": ["Remasker New Sharp Ultra"],
@@ -4604,8 +4325,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.291,
-            "y": 0.389,
-            "zoom": 2.0
+            "y": 0.389
           },
           "scene": "Bellshrine_Coral",
           "type": "sceneVisited"
@@ -4626,8 +4346,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.303,
-            "y": 0.427,
-            "zoom": 2.0
+            "y": 0.427
           },
           "scene": "Coral_10",
           "type": "sceneVisited"
@@ -4642,8 +4361,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.335,
-            "y": 0.413,
-            "zoom": 2.0
+            "y": 0.413
           },
           "scene": "Song_19_entrance",
           "type": "sceneVisited"
@@ -4658,8 +4376,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.351,
-            "y": 0.402,
-            "zoom": 2.0
+            "y": 0.402
           },
           "scene": "Song_01c",
           "type": "sceneVisited"
@@ -4674,8 +4391,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.351,
-            "y": 0.451,
-            "zoom": 2.0
+            "y": 0.451
           },
           "scene": "Under_01",
           "type": "sceneVisited"
@@ -4696,8 +4412,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.369,
-            "y": 0.38,
-            "zoom": 2.0
+            "y": 0.38
           },
           "scene": "Song_01",
           "type": "sceneVisited"
@@ -4712,8 +4427,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.403,
-            "y": 0.38,
-            "zoom": 2.0
+            "y": 0.38
           },
           "scene": "Under_07b",
           "type": "sceneVisited"
@@ -4728,8 +4442,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.373,
-            "y": 0.344,
-            "zoom": 2.0
+            "y": 0.344
           },
           "scene": "Song_01b",
           "secrets": ["Remasker New (1)"],
@@ -4745,8 +4458,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.364,
-            "y": 0.329,
-            "zoom": 2.0
+            "y": 0.329
           },
           "scene": "Song_03",
           "type": "sceneVisited"
@@ -4761,8 +4473,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.379,
-            "y": 0.319,
-            "zoom": 2.0
+            "y": 0.319
           },
           "scene": "Song_04",
           "secrets": ["Remasker New", "Remasker New (1)"],
@@ -4778,8 +4489,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.35,
-            "y": 0.298,
-            "zoom": 2.0
+            "y": 0.298
           },
           "scene": "Slab_01",
           "type": "sceneVisited"
@@ -4794,8 +4504,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.4,
-            "y": 0.282,
-            "zoom": 2.0
+            "y": 0.282
           },
           "scene": "Song_12",
           "type": "sceneVisited"
@@ -4810,8 +4519,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.416,
-            "y": 0.3,
-            "zoom": 2.0
+            "y": 0.3
           },
           "scene": "Song_13",
           "type": "sceneVisited"
@@ -4826,8 +4534,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.435,
-            "y": 0.302,
-            "zoom": 2.0
+            "y": 0.302
           },
           "scene": "Song_11",
           "type": "sceneVisited"
@@ -4842,8 +4549,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.407,
-            "y": 0.312,
-            "zoom": 2.0
+            "y": 0.312
           },
           "scene": "Song_10",
           "secrets": [
@@ -4863,8 +4569,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.457,
-            "y": 0.327,
-            "zoom": 2.0
+            "y": 0.327
           },
           "scene": "Song_05",
           "type": "sceneVisited"
@@ -4879,8 +4584,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.419,
-            "y": 0.342,
-            "zoom": 2.0
+            "y": 0.342
           },
           "scene": "Song_02",
           "type": "sceneVisited"
@@ -4895,8 +4599,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.438,
-            "y": 0.326,
-            "zoom": 2.0
+            "y": 0.326
           },
           "scene": "Song_07",
           "type": "sceneVisited"
@@ -4911,8 +4614,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.388,
-            "y": 0.29,
-            "zoom": 2.0
+            "y": 0.29
           },
           "scene": "Song_28",
           "type": "sceneVisited"
@@ -4927,8 +4629,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.417,
-            "y": 0.285,
-            "zoom": 2.0
+            "y": 0.285
           },
           "scene": "Song_14",
           "type": "sceneVisited"
@@ -4943,8 +4644,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.389,
-            "y": 0.276,
-            "zoom": 2.0
+            "y": 0.276
           },
           "scene": "Song_26",
           "type": "sceneVisited"
@@ -4959,8 +4659,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.388,
-            "y": 0.265,
-            "zoom": 2.0
+            "y": 0.265
           },
           "scene": "Song_08",
           "type": "sceneVisited"
@@ -4975,8 +4674,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.417,
-            "y": 0.27,
-            "zoom": 2.0
+            "y": 0.27
           },
           "scene": "Song_15",
           "type": "sceneVisited"
@@ -4991,8 +4689,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.412,
-            "y": 0.251,
-            "zoom": 2.0
+            "y": 0.251
           },
           "scene": "Song_17",
           "type": "sceneVisited"
@@ -5007,8 +4704,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.389,
-            "y": 0.235,
-            "zoom": 2.0
+            "y": 0.235
           },
           "scene": "Hang_01",
           "type": "sceneVisited"
@@ -5023,8 +4719,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.47,
-            "y": 0.249,
-            "zoom": 2.0
+            "y": 0.249
           },
           "scene": "Hang_07",
           "type": "sceneVisited"
@@ -5039,8 +4734,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.455,
-            "y": 0.27,
-            "zoom": 2.0
+            "y": 0.27
           },
           "scene": "Song_09",
           "secrets": [
@@ -5063,8 +4757,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.485,
-            "y": 0.295,
-            "zoom": 2.0
+            "y": 0.295
           },
           "scene": "Song_09b",
           "type": "sceneVisited"
@@ -5079,8 +4772,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.483,
-            "y": 0.312,
-            "zoom": 2.0
+            "y": 0.312
           },
           "scene": "Song_18",
           "type": "sceneVisited"
@@ -5095,8 +4787,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.505,
-            "y": 0.321,
-            "zoom": 2.0
+            "y": 0.321
           },
           "scene": "Song_27",
           "type": "sceneVisited"
@@ -5111,8 +4802,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.55,
-            "y": 0.325,
-            "zoom": 2.0
+            "y": 0.325
           },
           "scene": "Song_20",
           "type": "sceneVisited"
@@ -5127,8 +4817,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.535,
-            "y": 0.343,
-            "zoom": 2.0
+            "y": 0.343
           },
           "scene": "Song_24",
           "type": "sceneVisited"
@@ -5143,8 +4832,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.571,
-            "y": 0.346,
-            "zoom": 2.0
+            "y": 0.346
           },
           "scene": "Bellway_City",
           "type": "sceneVisited"
@@ -5159,8 +4847,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.55,
-            "y": 0.261,
-            "zoom": 2.0
+            "y": 0.261
           },
           "scene": "Song_20b",
           "type": "sceneVisited"
@@ -5175,8 +4862,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.534,
-            "y": 0.259,
-            "zoom": 2.0
+            "y": 0.259
           },
           "scene": "Song_29",
           "type": "sceneVisited"
@@ -5191,8 +4877,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.612,
-            "y": 0.25,
-            "zoom": 2.0
+            "y": 0.25
           },
           "scene": "Song_Enclave",
           "type": "sceneVisited"
@@ -5207,8 +4892,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.613,
-            "y": 0.256,
-            "zoom": 2.0
+            "y": 0.256
           },
           "scene": "Bellshrine_Enclave",
           "type": "sceneVisited"
@@ -5223,8 +4907,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.658,
-            "y": 0.257,
-            "zoom": 2.0
+            "y": 0.257
           },
           "scene": "Library_09",
           "secrets": ["Remasker New Sharp (1)", "Remasker New Sharp (3)"],
@@ -5240,8 +4923,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.658,
-            "y": 0.257,
-            "zoom": 2.0
+            "y": 0.257
           },
           "scene": "Song_Enclave_Tube",
           "secrets": ["Remasker New (1)"],
@@ -5263,8 +4945,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.301,
-            "y": 0.3,
-            "zoom": 2.0
+            "y": 0.3
           },
           "scene": "Slab_02",
           "type": "sceneVisited"
@@ -5279,8 +4960,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.281,
-            "y": 0.281,
-            "zoom": 2.0
+            "y": 0.281
           },
           "scene": "Slab_03",
           "secrets": ["Remasker New", "Remasker New Sharp Ultra"],
@@ -5296,8 +4976,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.291,
-            "y": 0.347,
-            "zoom": 2.0
+            "y": 0.347
           },
           "scene": "Slab_12",
           "type": "sceneVisited"
@@ -5312,8 +4991,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.263,
-            "y": 0.341,
-            "zoom": 2.0
+            "y": 0.341
           },
           "scene": "Slab_07",
           "type": "sceneVisited"
@@ -5328,8 +5006,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.291,
-            "y": 0.328,
-            "zoom": 2.0
+            "y": 0.328
           },
           "scene": "Slab_19b",
           "type": "sceneVisited"
@@ -5344,8 +5021,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.307,
-            "y": 0.324,
-            "zoom": 2.0
+            "y": 0.324
           },
           "scene": "Slab_10c",
           "type": "sceneVisited"
@@ -5360,8 +5036,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.305,
-            "y": 0.337,
-            "zoom": 2.0
+            "y": 0.337
           },
           "scene": "Slab_10b",
           "type": "sceneVisited"
@@ -5376,8 +5051,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.305,
-            "y": 0.337,
-            "zoom": 2.0
+            "y": 0.337
           },
           "scene": "Memory_First_Sinner",
           "type": "sceneVisited"
@@ -5392,8 +5066,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.265,
-            "y": 0.327,
-            "zoom": 2.0
+            "y": 0.327
           },
           "scene": "Slab_06",
           "type": "sceneVisited"
@@ -5408,8 +5081,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.267,
-            "y": 0.314,
-            "zoom": 2.0
+            "y": 0.314
           },
           "scene": "Slab_05",
           "type": "sceneVisited"
@@ -5424,8 +5096,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.292,
-            "y": 0.314,
-            "zoom": 2.0
+            "y": 0.314
           },
           "scene": "Slab_08",
           "type": "sceneVisited"
@@ -5440,8 +5111,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.291,
-            "y": 0.307,
-            "zoom": 2.0
+            "y": 0.307
           },
           "scene": "Slab_Cell_Quiet",
           "type": "sceneVisited"
@@ -5456,8 +5126,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.26,
-            "y": 0.298,
-            "zoom": 2.0
+            "y": 0.298
           },
           "scene": "Slab_04",
           "type": "sceneVisited"
@@ -5472,8 +5141,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.26,
-            "y": 0.286,
-            "zoom": 2.0
+            "y": 0.286
           },
           "scene": "Slab_Cell",
           "type": "sceneVisited"
@@ -5488,8 +5156,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.261,
-            "y": 0.283,
-            "zoom": 2.0
+            "y": 0.283
           },
           "scene": "Slab_13",
           "type": "sceneVisited"
@@ -5504,8 +5171,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.3,
-            "y": 0.284,
-            "zoom": 2.0
+            "y": 0.284
           },
           "scene": "Slab_23",
           "secrets": ["Remasker New"],
@@ -5521,8 +5187,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.298,
-            "y": 0.289,
-            "zoom": 2.0
+            "y": 0.289
           },
           "scene": "Slab_Cell_Creature",
           "type": "sceneVisited"
@@ -5537,8 +5202,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.297,
-            "y": 0.274,
-            "zoom": 2.0
+            "y": 0.274
           },
           "scene": "Slab_20",
           "type": "sceneVisited"
@@ -5553,8 +5217,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.261,
-            "y": 0.274,
-            "zoom": 2.0
+            "y": 0.274
           },
           "scene": "Slab_14",
           "type": "sceneVisited"
@@ -5569,8 +5232,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.266,
-            "y": 0.262,
-            "zoom": 2.0
+            "y": 0.262
           },
           "scene": "Slab_15",
           "type": "sceneVisited"
@@ -5585,8 +5247,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.257,
-            "y": 0.229,
-            "zoom": 2.0
+            "y": 0.229
           },
           "scene": "Slab_16",
           "type": "sceneVisited"
@@ -5601,8 +5262,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.256,
-            "y": 0.247,
-            "zoom": 2.0
+            "y": 0.247
           },
           "scene": "Slab_16b",
           "type": "sceneVisited"
@@ -5617,8 +5277,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.299,
-            "y": 0.239,
-            "zoom": 2.0
+            "y": 0.239
           },
           "scene": "Slab_17",
           "type": "sceneVisited"
@@ -5633,8 +5292,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.298,
-            "y": 0.261,
-            "zoom": 2.0
+            "y": 0.261
           },
           "scene": "Slab_18",
           "type": "sceneVisited"
@@ -5649,8 +5307,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.32,
-            "y": 0.248,
-            "zoom": 2.0
+            "y": 0.248
           },
           "scene": "Slab_21",
           "type": "sceneVisited"
@@ -5671,8 +5328,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.232,
-            "y": 0.31,
-            "zoom": 2.0
+            "y": 0.31
           },
           "scene": "Peak_01",
           "secrets": ["Remasker New (1)"],
@@ -5688,8 +5344,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.196,
-            "y": 0.324,
-            "zoom": 2.0
+            "y": 0.324
           },
           "scene": "Peak_02",
           "type": "sceneVisited"
@@ -5704,8 +5359,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.172,
-            "y": 0.327,
-            "zoom": 2.0
+            "y": 0.327
           },
           "scene": "Peak_10",
           "type": "sceneVisited"
@@ -5720,8 +5374,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.169,
-            "y": 0.288,
-            "zoom": 2.0
+            "y": 0.288
           },
           "scene": "Peak_04d",
           "type": "sceneVisited"
@@ -5736,8 +5389,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.12,
-            "y": 0.289,
-            "zoom": 2.0
+            "y": 0.289
           },
           "scene": "Peak_04",
           "type": "sceneVisited"
@@ -5752,8 +5404,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.082,
-            "y": 0.291,
-            "zoom": 2.0
+            "y": 0.291
           },
           "scene": "Bellway_Peak",
           "secrets": ["Remasker New(Clone)"],
@@ -5769,8 +5420,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.102,
-            "y": 0.305,
-            "zoom": 2.0
+            "y": 0.305
           },
           "scene": "Bellway_Peak_02",
           "secrets": ["Remasker New", "Remasker New(Clone)"],
@@ -5786,8 +5436,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.067,
-            "y": 0.293,
-            "zoom": 2.0
+            "y": 0.293
           },
           "scene": "Peak_04c",
           "type": "sceneVisited"
@@ -5802,8 +5451,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.107,
-            "y": 0.237,
-            "zoom": 2.0
+            "y": 0.237
           },
           "scene": "Peak_05",
           "type": "sceneVisited"
@@ -5818,8 +5466,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.139,
-            "y": 0.265,
-            "zoom": 2.0
+            "y": 0.265
           },
           "scene": "Peak_05c",
           "type": "sceneVisited"
@@ -5834,8 +5481,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.168,
-            "y": 0.251,
-            "zoom": 2.0
+            "y": 0.251
           },
           "scene": "Peak_05e",
           "type": "sceneVisited"
@@ -5850,8 +5496,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.194,
-            "y": 0.232,
-            "zoom": 2.0
+            "y": 0.232
           },
           "scene": "Peak_06",
           "secrets": ["Remasker New Sharp Ultra"],
@@ -5867,8 +5512,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.194,
-            "y": 0.232,
-            "zoom": 2.0
+            "y": 0.232
           },
           "scene": "Peak_06b",
           "type": "sceneVisited"
@@ -5883,8 +5527,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.139,
-            "y": 0.203,
-            "zoom": 2.0
+            "y": 0.203
           },
           "scene": "Peak_08",
           "type": "sceneVisited"
@@ -5899,8 +5542,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.117,
-            "y": 0.175,
-            "zoom": 2.0
+            "y": 0.175
           },
           "scene": "Peak_05d",
           "type": "sceneVisited"
@@ -5915,8 +5557,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.1,
-            "y": 0.156,
-            "zoom": 2.0
+            "y": 0.156
           },
           "scene": "Peak_Mask_Maker",
           "type": "sceneVisited"
@@ -5931,8 +5572,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.241,
-            "y": 0.153,
-            "zoom": 2.0
+            "y": 0.153
           },
           "scene": "Peak_08b",
           "type": "sceneVisited"
@@ -5947,8 +5587,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.227,
-            "y": 0.144,
-            "zoom": 2.0
+            "y": 0.144
           },
           "scene": "Peak_12",
           "type": "sceneVisited"
@@ -5963,8 +5602,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.234,
-            "y": 0.198,
-            "zoom": 2.0
+            "y": 0.198
           },
           "scene": "Peak_07",
           "type": "sceneVisited"
@@ -5979,8 +5617,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.288,
-            "y": 0.219,
-            "zoom": 2.0
+            "y": 0.219
           },
           "scene": "Slab_22",
           "type": "sceneVisited"
@@ -6001,8 +5638,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.369,
-            "y": 0.474,
-            "zoom": 2.0
+            "y": 0.474
           },
           "scene": "Under_01b",
           "type": "sceneVisited"
@@ -6017,8 +5653,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.381,
-            "y": 0.457,
-            "zoom": 2.0
+            "y": 0.457
           },
           "scene": "Under_02",
           "type": "sceneVisited"
@@ -6033,8 +5668,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.397,
-            "y": 0.496,
-            "zoom": 2.0
+            "y": 0.496
           },
           "scene": "Under_14",
           "type": "sceneVisited"
@@ -6049,8 +5683,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.368,
-            "y": 0.45,
-            "zoom": 2.0
+            "y": 0.45
           },
           "scene": "Under_16",
           "type": "sceneVisited"
@@ -6065,8 +5698,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.4,
-            "y": 0.403,
-            "zoom": 2.0
+            "y": 0.403
           },
           "scene": "Under_07c",
           "secrets": ["Remasker New", "Remasker New (1)"],
@@ -6082,8 +5714,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.4,
-            "y": 0.419,
-            "zoom": 2.0
+            "y": 0.419
           },
           "scene": "Under_07",
           "type": "sceneVisited"
@@ -6098,8 +5729,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.436,
-            "y": 0.423,
-            "zoom": 2.0
+            "y": 0.423
           },
           "scene": "Under_06",
           "type": "sceneVisited"
@@ -6114,8 +5744,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.441,
-            "y": 0.411,
-            "zoom": 2.0
+            "y": 0.411
           },
           "scene": "Under_08",
           "secrets": [
@@ -6135,8 +5764,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.397,
-            "y": 0.437,
-            "zoom": 2.0
+            "y": 0.437
           },
           "scene": "Under_03b",
           "type": "sceneVisited"
@@ -6151,8 +5779,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.417,
-            "y": 0.443,
-            "zoom": 2.0
+            "y": 0.443
           },
           "scene": "Under_03c",
           "type": "sceneVisited"
@@ -6167,8 +5794,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.404,
-            "y": 0.451,
-            "zoom": 2.0
+            "y": 0.451
           },
           "scene": "Under_03",
           "secrets": ["Remasker New (1)"],
@@ -6184,8 +5810,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.44,
-            "y": 0.448,
-            "zoom": 2.0
+            "y": 0.448
           },
           "scene": "Under_04",
           "type": "sceneVisited"
@@ -6200,8 +5825,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.436,
-            "y": 0.439,
-            "zoom": 2.0
+            "y": 0.439
           },
           "scene": "Under_03d",
           "type": "sceneVisited"
@@ -6216,8 +5840,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.462,
-            "y": 0.446,
-            "zoom": 2.0
+            "y": 0.446
           },
           "scene": "Under_05",
           "type": "sceneVisited"
@@ -6232,8 +5855,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.438,
-            "y": 0.465,
-            "zoom": 2.0
+            "y": 0.465
           },
           "scene": "Under_23",
           "type": "sceneVisited"
@@ -6248,8 +5870,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.479,
-            "y": 0.42,
-            "zoom": 2.0
+            "y": 0.42
           },
           "scene": "Under_11",
           "type": "sceneVisited"
@@ -6264,8 +5885,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.474,
-            "y": 0.433,
-            "zoom": 2.0
+            "y": 0.433
           },
           "scene": "Under_12",
           "type": "sceneVisited"
@@ -6280,8 +5900,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.48,
-            "y": 0.447,
-            "zoom": 2.0
+            "y": 0.447
           },
           "scene": "Under_10",
           "type": "sceneVisited"
@@ -6296,8 +5915,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.499,
-            "y": 0.428,
-            "zoom": 2.0
+            "y": 0.428
           },
           "scene": "Under_13",
           "type": "sceneVisited"
@@ -6312,8 +5930,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.486,
-            "y": 0.432,
-            "zoom": 2.0
+            "y": 0.432
           },
           "scene": "Under_22",
           "type": "sceneVisited"
@@ -6328,8 +5945,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.484,
-            "y": 0.457,
-            "zoom": 2.0
+            "y": 0.457
           },
           "scene": "Under_21",
           "type": "sceneVisited"
@@ -6344,8 +5960,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.529,
-            "y": 0.413,
-            "zoom": 2.0
+            "y": 0.413
           },
           "scene": "Under_17",
           "secrets": ["Remasker New (10)", "Remasker New (6)"],
@@ -6361,8 +5976,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.515,
-            "y": 0.407,
-            "zoom": 2.0
+            "y": 0.407
           },
           "scene": "Under_20",
           "type": "sceneVisited"
@@ -6377,8 +5991,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.527,
-            "y": 0.432,
-            "zoom": 2.0
+            "y": 0.432
           },
           "scene": "Under_18",
           "type": "sceneVisited"
@@ -6393,8 +6006,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.553,
-            "y": 0.431,
-            "zoom": 2.0
+            "y": 0.431
           },
           "scene": "Under_19c",
           "type": "sceneVisited"
@@ -6409,8 +6021,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.517,
-            "y": 0.448,
-            "zoom": 2.0
+            "y": 0.448
           },
           "scene": "Under_19b",
           "type": "sceneVisited"
@@ -6425,8 +6036,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.531,
-            "y": 0.458,
-            "zoom": 2.0
+            "y": 0.458
           },
           "scene": "Under_19",
           "type": "sceneVisited"
@@ -6441,8 +6051,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.571,
-            "y": 0.411,
-            "zoom": 2.0
+            "y": 0.411
           },
           "scene": "Library_11b",
           "type": "sceneVisited"
@@ -6457,8 +6066,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.596,
-            "y": 0.376,
-            "zoom": 2.0
+            "y": 0.376
           },
           "scene": "Library_11",
           "type": "sceneVisited"
@@ -6473,8 +6081,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.622,
-            "y": 0.394,
-            "zoom": 2.0
+            "y": 0.394
           },
           "scene": "Library_12",
           "secrets": ["Remasker", "Remasker (1)", "Remasker New Sharp (1)"],
@@ -6490,8 +6097,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.654,
-            "y": 0.374,
-            "zoom": 2.0
+            "y": 0.374
           },
           "scene": "Library_12b",
           "type": "sceneVisited"
@@ -6512,8 +6118,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.474,
-            "y": 0.342,
-            "zoom": 2.0
+            "y": 0.342
           },
           "scene": "Ward_01",
           "type": "sceneVisited"
@@ -6528,8 +6133,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.433,
-            "y": 0.359,
-            "zoom": 2.0
+            "y": 0.359
           },
           "scene": "Ward_02b",
           "type": "sceneVisited"
@@ -6544,8 +6148,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.444,
-            "y": 0.384,
-            "zoom": 2.0
+            "y": 0.384
           },
           "scene": "Ward_02",
           "type": "sceneVisited"
@@ -6560,8 +6163,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.434,
-            "y": 0.394,
-            "zoom": 2.0
+            "y": 0.394
           },
           "scene": "Memory_Silk_Heart_WardBoss",
           "type": "sceneVisited"
@@ -6576,8 +6178,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.51,
-            "y": 0.351,
-            "zoom": 2.0
+            "y": 0.351
           },
           "scene": "Ward_05",
           "type": "sceneVisited"
@@ -6592,8 +6193,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.492,
-            "y": 0.36,
-            "zoom": 2.0
+            "y": 0.36
           },
           "scene": "Ward_04",
           "type": "sceneVisited"
@@ -6608,8 +6208,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.53,
-            "y": 0.37,
-            "zoom": 2.0
+            "y": 0.37
           },
           "scene": "Ward_03",
           "type": "sceneVisited"
@@ -6624,8 +6223,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.519,
-            "y": 0.366,
-            "zoom": 2.0
+            "y": 0.366
           },
           "scene": "Ward_09",
           "type": "sceneVisited"
@@ -6640,8 +6238,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.529,
-            "y": 0.358,
-            "zoom": 2.0
+            "y": 0.358
           },
           "scene": "Ward_07",
           "type": "sceneVisited"
@@ -6656,8 +6253,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.551,
-            "y": 0.386,
-            "zoom": 2.0
+            "y": 0.386
           },
           "scene": "Ward_06",
           "secrets": ["Remasker New Sharp Ultra"],
@@ -6679,8 +6275,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.618,
-            "y": 0.424,
-            "zoom": 2.0
+            "y": 0.424
           },
           "scene": "Organ_01",
           "type": "sceneVisited"
@@ -6695,8 +6290,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.622,
-            "y": 0.447,
-            "zoom": 2.0
+            "y": 0.447
           },
           "scene": "Dust_09",
           "type": "sceneVisited"
@@ -6711,8 +6305,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.671,
-            "y": 0.448,
-            "zoom": 2.0
+            "y": 0.448
           },
           "scene": "Shadow_04",
           "type": "sceneVisited"
@@ -6727,8 +6320,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.691,
-            "y": 0.447,
-            "zoom": 2.0
+            "y": 0.447
           },
           "scene": "Bellway_Shadow",
           "type": "sceneVisited"
@@ -6743,8 +6335,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.701,
-            "y": 0.43,
-            "zoom": 2.0
+            "y": 0.43
           },
           "scene": "Shadow_04b",
           "type": "sceneVisited"
@@ -6759,8 +6350,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.696,
-            "y": 0.399,
-            "zoom": 2.0
+            "y": 0.399
           },
           "scene": "Shadow_20",
           "secrets": ["Remasker New"],
@@ -6776,8 +6366,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.686,
-            "y": 0.384,
-            "zoom": 2.0
+            "y": 0.384
           },
           "scene": "Shadow_22",
           "type": "sceneVisited"
@@ -6792,8 +6381,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.728,
-            "y": 0.428,
-            "zoom": 2.0
+            "y": 0.428
           },
           "scene": "Shadow_02",
           "type": "sceneVisited"
@@ -6808,8 +6396,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.745,
-            "y": 0.409,
-            "zoom": 2.0
+            "y": 0.409
           },
           "scene": "Shadow_23",
           "type": "sceneVisited"
@@ -6824,8 +6411,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.754,
-            "y": 0.43,
-            "zoom": 2.0
+            "y": 0.43
           },
           "scene": "Shadow_03",
           "type": "sceneVisited"
@@ -6840,8 +6426,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.75,
-            "y": 0.419,
-            "zoom": 2.0
+            "y": 0.419
           },
           "scene": "Shadow_21",
           "type": "sceneVisited"
@@ -6856,8 +6441,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.794,
-            "y": 0.453,
-            "zoom": 2.0
+            "y": 0.453
           },
           "scene": "Shadow_09",
           "type": "sceneVisited"
@@ -6872,8 +6456,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.775,
-            "y": 0.443,
-            "zoom": 2.0
+            "y": 0.443
           },
           "scene": "Shadow_28",
           "type": "sceneVisited"
@@ -6888,8 +6471,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.754,
-            "y": 0.469,
-            "zoom": 2.0
+            "y": 0.469
           },
           "scene": "Shadow_05",
           "type": "sceneVisited"
@@ -6904,8 +6486,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.849,
-            "y": 0.468,
-            "zoom": 2.0
+            "y": 0.468
           },
           "scene": "Shadow_Weavehome",
           "type": "sceneVisited"
@@ -6920,8 +6501,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.743,
-            "y": 0.362,
-            "zoom": 2.0
+            "y": 0.362
           },
           "scene": "Shadow_26",
           "type": "sceneVisited"
@@ -6936,8 +6516,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.754,
-            "y": 0.384,
-            "zoom": 2.0
+            "y": 0.384
           },
           "scene": "Shadow_11",
           "type": "sceneVisited"
@@ -6952,8 +6531,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.82,
-            "y": 0.363,
-            "zoom": 2.0
+            "y": 0.363
           },
           "scene": "Shadow_13",
           "type": "sceneVisited"
@@ -6968,8 +6546,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.711,
-            "y": 0.347,
-            "zoom": 2.0
+            "y": 0.347
           },
           "scene": "Shadow_14",
           "type": "sceneVisited"
@@ -6984,8 +6561,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.727,
-            "y": 0.344,
-            "zoom": 2.0
+            "y": 0.344
           },
           "scene": "Shadow_01",
           "secrets": ["Inverse Remasker"],
@@ -7001,8 +6577,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.77,
-            "y": 0.342,
-            "zoom": 2.0
+            "y": 0.342
           },
           "scene": "Shadow_27",
           "type": "sceneVisited"
@@ -7017,8 +6592,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.827,
-            "y": 0.341,
-            "zoom": 2.0
+            "y": 0.341
           },
           "scene": "Shadow_08",
           "secrets": [
@@ -7037,8 +6611,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.713,
-            "y": 0.308,
-            "zoom": 2.0
+            "y": 0.308
           },
           "scene": "Shadow_15",
           "type": "sceneVisited"
@@ -7053,8 +6626,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.752,
-            "y": 0.328,
-            "zoom": 2.0
+            "y": 0.328
           },
           "scene": "Shadow_16",
           "type": "sceneVisited"
@@ -7069,8 +6641,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.82,
-            "y": 0.319,
-            "zoom": 2.0
+            "y": 0.319
           },
           "scene": "Shadow_10",
           "secrets": ["Remasker New"],
@@ -7086,8 +6657,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.764,
-            "y": 0.296,
-            "zoom": 2.0
+            "y": 0.296
           },
           "scene": "Shadow_18",
           "type": "sceneVisited"
@@ -7102,8 +6672,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.752,
-            "y": 0.295,
-            "zoom": 2.0
+            "y": 0.295
           },
           "scene": "Shadow_Bilehaven_Room",
           "type": "sceneVisited"
@@ -7118,8 +6687,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.796,
-            "y": 0.294,
-            "zoom": 2.0
+            "y": 0.294
           },
           "scene": "Shadow_12",
           "type": "sceneVisited"
@@ -7134,8 +6702,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.848,
-            "y": 0.314,
-            "zoom": 2.0
+            "y": 0.314
           },
           "scene": "Shadow_19",
           "type": "sceneVisited"
@@ -7150,8 +6717,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.868,
-            "y": 0.318,
-            "zoom": 2.0
+            "y": 0.318
           },
           "scene": "Shadow_25",
           "type": "sceneVisited"
@@ -7166,8 +6732,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.876,
-            "y": 0.288,
-            "zoom": 2.0
+            "y": 0.288
           },
           "scene": "Shadow_24",
           "type": "sceneVisited"
@@ -7188,8 +6753,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.412,
-            "y": 0.214,
-            "zoom": 2.0
+            "y": 0.214
           },
           "scene": "Hang_02",
           "type": "sceneVisited"
@@ -7204,8 +6768,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.432,
-            "y": 0.199,
-            "zoom": 2.0
+            "y": 0.199
           },
           "scene": "Hang_03",
           "type": "sceneVisited"
@@ -7220,8 +6783,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.423,
-            "y": 0.218,
-            "zoom": 2.0
+            "y": 0.218
           },
           "scene": "Hang_15",
           "type": "sceneVisited"
@@ -7236,8 +6798,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.431,
-            "y": 0.167,
-            "zoom": 2.0
+            "y": 0.167
           },
           "scene": "Hang_03_top",
           "type": "sceneVisited"
@@ -7252,8 +6813,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.448,
-            "y": 0.185,
-            "zoom": 2.0
+            "y": 0.185
           },
           "scene": "Hang_13",
           "type": "sceneVisited"
@@ -7268,8 +6828,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.45,
-            "y": 0.217,
-            "zoom": 2.0
+            "y": 0.217
           },
           "scene": "Hang_10",
           "type": "sceneVisited"
@@ -7284,8 +6843,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.469,
-            "y": 0.195,
-            "zoom": 2.0
+            "y": 0.195
           },
           "scene": "Hang_08",
           "secrets": ["Remasker New"],
@@ -7301,8 +6859,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.457,
-            "y": 0.195,
-            "zoom": 2.0
+            "y": 0.195
           },
           "scene": "Hang_09",
           "secrets": ["Remasker New (2)"],
@@ -7318,8 +6875,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.461,
-            "y": 0.227,
-            "zoom": 2.0
+            "y": 0.227
           },
           "scene": "Hang_14",
           "type": "sceneVisited"
@@ -7334,8 +6890,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.455,
-            "y": 0.228,
-            "zoom": 2.0
+            "y": 0.228
           },
           "scene": "Hang_16",
           "type": "sceneVisited"
@@ -7350,8 +6905,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.482,
-            "y": 0.228,
-            "zoom": 2.0
+            "y": 0.228
           },
           "scene": "Hang_17b",
           "type": "sceneVisited"
@@ -7366,8 +6920,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.463,
-            "y": 0.238,
-            "zoom": 2.0
+            "y": 0.238
           },
           "scene": "Hang_06",
           "type": "sceneVisited"
@@ -7382,8 +6935,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.453,
-            "y": 0.236,
-            "zoom": 2.0
+            "y": 0.236
           },
           "scene": "Hang_06_bank",
           "secrets": [
@@ -7403,8 +6955,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.483,
-            "y": 0.238,
-            "zoom": 2.0
+            "y": 0.238
           },
           "scene": "Hang_06b",
           "type": "sceneVisited"
@@ -7419,8 +6970,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.436,
-            "y": 0.238,
-            "zoom": 2.0
+            "y": 0.238
           },
           "scene": "Hang_04",
           "type": "sceneVisited"
@@ -7435,8 +6985,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.415,
-            "y": 0.237,
-            "zoom": 2.0
+            "y": 0.237
           },
           "scene": "Hang_12",
           "type": "sceneVisited"
@@ -7457,8 +7006,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.505,
-            "y": 0.25,
-            "zoom": 2.0
+            "y": 0.25
           },
           "scene": "Cog_Dancers",
           "type": "sceneVisited"
@@ -7473,8 +7021,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.512,
-            "y": 0.26,
-            "zoom": 2.0
+            "y": 0.26
           },
           "scene": "Cog_Pass",
           "type": "sceneVisited"
@@ -7489,8 +7036,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.505,
-            "y": 0.282,
-            "zoom": 2.0
+            "y": 0.282
           },
           "scene": "Cog_04",
           "type": "sceneVisited"
@@ -7505,8 +7051,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.529,
-            "y": 0.313,
-            "zoom": 2.0
+            "y": 0.313
           },
           "scene": "Cog_07",
           "type": "sceneVisited"
@@ -7521,8 +7066,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.527,
-            "y": 0.274,
-            "zoom": 2.0
+            "y": 0.274
           },
           "scene": "Cog_06",
           "type": "sceneVisited"
@@ -7537,8 +7081,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.48,
-            "y": 0.277,
-            "zoom": 2.0
+            "y": 0.277
           },
           "scene": "Cog_05",
           "type": "sceneVisited"
@@ -7553,8 +7096,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.483,
-            "y": 0.265,
-            "zoom": 2.0
+            "y": 0.265
           },
           "scene": "Cog_10",
           "type": "sceneVisited"
@@ -7569,8 +7111,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.498,
-            "y": 0.26,
-            "zoom": 2.0
+            "y": 0.26
           },
           "scene": "Cog_Bench",
           "type": "sceneVisited"
@@ -7585,8 +7126,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.505,
-            "y": 0.199,
-            "zoom": 2.0
+            "y": 0.199
           },
           "scene": "Cog_08",
           "type": "sceneVisited"
@@ -7601,8 +7141,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.505,
-            "y": 0.16,
-            "zoom": 2.0
+            "y": 0.16
           },
           "scene": "Cog_09",
           "type": "sceneVisited"
@@ -7617,8 +7156,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.505,
-            "y": 0.16,
-            "zoom": 2.0
+            "y": 0.16
           },
           "scene": "Cog_09_Destroyed",
           "type": "sceneVisited"
@@ -7633,8 +7171,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.522,
-            "y": 0.171,
-            "zoom": 2.0
+            "y": 0.171
           },
           "scene": "Cog_10_Destroyed",
           "type": "sceneVisited"
@@ -7655,8 +7192,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.544,
-            "y": 0.21,
-            "zoom": 2.0
+            "y": 0.21
           },
           "scene": "Arborium_01",
           "type": "sceneVisited"
@@ -7671,8 +7207,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.533,
-            "y": 0.215,
-            "zoom": 2.0
+            "y": 0.215
           },
           "scene": "Arborium_09",
           "secrets": ["Remasker New (3)"],
@@ -7688,8 +7223,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.535,
-            "y": 0.191,
-            "zoom": 2.0
+            "y": 0.191
           },
           "scene": "Arborium_Tube",
           "type": "sceneVisited"
@@ -7704,8 +7238,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.566,
-            "y": 0.235,
-            "zoom": 2.0
+            "y": 0.235
           },
           "scene": "Arborium_04",
           "secrets": ["Remasker New (2)"],
@@ -7721,8 +7254,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.567,
-            "y": 0.223,
-            "zoom": 2.0
+            "y": 0.223
           },
           "scene": "Arborium_02",
           "type": "sceneVisited"
@@ -7737,8 +7269,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.567,
-            "y": 0.212,
-            "zoom": 2.0
+            "y": 0.212
           },
           "scene": "Arborium_05",
           "type": "sceneVisited"
@@ -7753,8 +7284,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.567,
-            "y": 0.201,
-            "zoom": 2.0
+            "y": 0.201
           },
           "scene": "Arborium_06",
           "type": "sceneVisited"
@@ -7769,8 +7299,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.567,
-            "y": 0.189,
-            "zoom": 2.0
+            "y": 0.189
           },
           "scene": "Arborium_07",
           "type": "sceneVisited"
@@ -7785,8 +7314,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.563,
-            "y": 0.179,
-            "zoom": 2.0
+            "y": 0.179
           },
           "scene": "Arborium_08",
           "type": "sceneVisited"
@@ -7801,8 +7329,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.592,
-            "y": 0.216,
-            "zoom": 2.0
+            "y": 0.216
           },
           "scene": "Arborium_03",
           "type": "sceneVisited"
@@ -7817,8 +7344,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.603,
-            "y": 0.224,
-            "zoom": 2.0
+            "y": 0.224
           },
           "scene": "Arborium_10",
           "type": "sceneVisited"
@@ -7833,8 +7359,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.632,
-            "y": 0.233,
-            "zoom": 2.0
+            "y": 0.233
           },
           "scene": "Arborium_11",
           "secrets": ["Grouped Remasker_Large"],
@@ -7856,8 +7381,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.572,
-            "y": 0.33,
-            "zoom": 2.0
+            "y": 0.33
           },
           "scene": "Library_13",
           "secrets": ["Grouped Remasker", "Inverse Remasker"],
@@ -7873,8 +7397,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.599,
-            "y": 0.32,
-            "zoom": 2.0
+            "y": 0.32
           },
           "scene": "Library_13b",
           "type": "sceneVisited"
@@ -7889,8 +7412,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.622,
-            "y": 0.316,
-            "zoom": 2.0
+            "y": 0.316
           },
           "scene": "Library_04",
           "secrets": ["Remasker New Sharp"],
@@ -7906,8 +7428,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.605,
-            "y": 0.333,
-            "zoom": 2.0
+            "y": 0.333
           },
           "scene": "Library_16",
           "type": "sceneVisited"
@@ -7922,8 +7443,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.602,
-            "y": 0.288,
-            "zoom": 2.0
+            "y": 0.288
           },
           "scene": "Library_01",
           "type": "sceneVisited"
@@ -7938,8 +7458,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.58,
-            "y": 0.266,
-            "zoom": 2.0
+            "y": 0.266
           },
           "scene": "Library_02",
           "type": "sceneVisited"
@@ -7954,8 +7473,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.578,
-            "y": 0.295,
-            "zoom": 2.0
+            "y": 0.295
           },
           "scene": "Library_03",
           "secrets": ["Grouped Remasker_Large"],
@@ -7971,8 +7489,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.579,
-            "y": 0.312,
-            "zoom": 2.0
+            "y": 0.312
           },
           "scene": "Library_15",
           "type": "sceneVisited"
@@ -7987,8 +7504,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.64,
-            "y": 0.283,
-            "zoom": 2.0
+            "y": 0.283
           },
           "scene": "Library_14",
           "type": "sceneVisited"
@@ -8003,8 +7519,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.651,
-            "y": 0.292,
-            "zoom": 2.0
+            "y": 0.292
           },
           "scene": "Library_08",
           "type": "sceneVisited"
@@ -8019,8 +7534,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.638,
-            "y": 0.318,
-            "zoom": 2.0
+            "y": 0.318
           },
           "scene": "Library_05",
           "type": "sceneVisited"
@@ -8035,8 +7549,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.649,
-            "y": 0.348,
-            "zoom": 2.0
+            "y": 0.348
           },
           "scene": "Library_10",
           "secrets": ["Remasker New", "Remasker New (1)"],
@@ -8052,8 +7565,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.655,
-            "y": 0.32,
-            "zoom": 2.0
+            "y": 0.32
           },
           "scene": "Library_06",
           "type": "sceneVisited"
@@ -8068,8 +7580,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.676,
-            "y": 0.299,
-            "zoom": 2.0
+            "y": 0.299
           },
           "scene": "Library_07",
           "type": "sceneVisited"
@@ -8090,8 +7601,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.706,
-            "y": 0.231,
-            "zoom": 2.0
+            "y": 0.231
           },
           "scene": "Aqueduct_01",
           "type": "sceneVisited"
@@ -8106,8 +7616,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.742,
-            "y": 0.238,
-            "zoom": 2.0
+            "y": 0.238
           },
           "scene": "Aqueduct_02",
           "type": "sceneVisited"
@@ -8122,8 +7631,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.732,
-            "y": 0.246,
-            "zoom": 2.0
+            "y": 0.246
           },
           "scene": "Aqueduct_07",
           "type": "sceneVisited"
@@ -8138,8 +7646,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.708,
-            "y": 0.269,
-            "zoom": 2.0
+            "y": 0.269
           },
           "scene": "Aqueduct_04",
           "type": "sceneVisited"
@@ -8154,8 +7661,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.708,
-            "y": 0.269,
-            "zoom": 2.0
+            "y": 0.269
           },
           "scene": "Room_Huntress",
           "type": "sceneVisited"
@@ -8170,8 +7676,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.754,
-            "y": 0.213,
-            "zoom": 2.0
+            "y": 0.213
           },
           "scene": "Bellway_Aqueduct",
           "type": "sceneVisited"
@@ -8186,8 +7691,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.795,
-            "y": 0.251,
-            "zoom": 2.0
+            "y": 0.251
           },
           "scene": "Aqueduct_06",
           "type": "sceneVisited"
@@ -8202,8 +7706,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.756,
-            "y": 0.25,
-            "zoom": 2.0
+            "y": 0.25
           },
           "scene": "Aqueduct_08",
           "secrets": ["Remasker New"],
@@ -8219,8 +7722,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.783,
-            "y": 0.264,
-            "zoom": 2.0
+            "y": 0.264
           },
           "scene": "Aqueduct_03",
           "type": "sceneVisited"
@@ -8235,8 +7737,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.861,
-            "y": 0.266,
-            "zoom": 2.0
+            "y": 0.266
           },
           "scene": "Aqueduct_05",
           "type": "sceneVisited"
@@ -8257,8 +7758,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.504,
-            "y": 0.132,
-            "zoom": 2.0
+            "y": 0.132
           },
           "scene": "Memory_Silk_Heart_LaceTower",
           "type": "sceneVisited"
@@ -8273,8 +7773,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.504,
-            "y": 0.132,
-            "zoom": 2.0
+            "y": 0.132
           },
           "scene": "Song_Tower_Destroyed",
           "type": "sceneVisited"
@@ -8289,8 +7788,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.504,
-            "y": 0.132,
-            "zoom": 2.0
+            "y": 0.132
           },
           "scene": "Song_Tower_01",
           "type": "sceneVisited"
@@ -8305,8 +7803,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.533,
-            "y": 0.125,
-            "zoom": 2.0
+            "y": 0.125
           },
           "scene": "Tube_Hub",
           "secrets": ["Remasker Pre Hub Right"],
@@ -8322,8 +7819,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.504,
-            "y": 0.104,
-            "zoom": 2.0
+            "y": 0.104
           },
           "scene": "Cradle_01",
           "type": "sceneVisited"
@@ -8338,8 +7834,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.504,
-            "y": 0.104,
-            "zoom": 2.0
+            "y": 0.104
           },
           "scene": "Cradle_01_Destroyed",
           "type": "sceneVisited"
@@ -8354,8 +7849,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.482,
-            "y": 0.1,
-            "zoom": 2.0
+            "y": 0.1
           },
           "scene": "Cradle_02",
           "type": "sceneVisited"
@@ -8370,8 +7864,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.482,
-            "y": 0.1,
-            "zoom": 2.0
+            "y": 0.1
           },
           "scene": "Cradle_02b",
           "type": "sceneVisited"
@@ -8386,8 +7879,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.503,
-            "y": 0.074,
-            "zoom": 2.0
+            "y": 0.074
           },
           "scene": "Cradle_03",
           "secrets": ["Remasker New Sharp Ultra"],
@@ -8403,8 +7895,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.503,
-            "y": 0.074,
-            "zoom": 2.0
+            "y": 0.074
           },
           "scene": "Cradle_03_Destroyed",
           "type": "sceneVisited"
@@ -8419,8 +7910,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.501,
-            "y": 0.051,
-            "zoom": 2.0
+            "y": 0.051
           },
           "scene": "Cradle_Destroyed_Challenge_01",
           "type": "sceneVisited"
@@ -8435,8 +7925,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.501,
-            "y": 0.051,
-            "zoom": 2.0
+            "y": 0.051
           },
           "scene": "Cradle_Destroyed_Challenge_02",
           "type": "sceneVisited"
@@ -8451,8 +7940,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.501,
-            "y": 0.051,
-            "zoom": 2.0
+            "y": 0.051
           },
           "scene": "Cradle_Destroyed_Challenge_Bench",
           "type": "sceneVisited"
@@ -8467,8 +7955,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.501,
-            "y": 0.051,
-            "zoom": 2.0
+            "y": 0.051
           },
           "scene": "Abandoned_town",
           "type": "sceneVisited"
@@ -8489,8 +7976,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.592,
-            "y": 0.882,
-            "zoom": 2.0
+            "y": 0.882
           },
           "scene": "Room_Diving_Bell_Abyss",
           "type": "sceneVisited"
@@ -8505,8 +7991,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.592,
-            "y": 0.882,
-            "zoom": 2.0
+            "y": 0.882
           },
           "scene": "Room_Diving_Bell_Abyss_Fixed",
           "type": "sceneVisited"
@@ -8521,8 +8006,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.583,
-            "y": 0.89,
-            "zoom": 2.0
+            "y": 0.89
           },
           "scene": "Abyss_03",
           "type": "sceneVisited"
@@ -8537,8 +8021,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.547,
-            "y": 0.896,
-            "zoom": 2.0
+            "y": 0.896
           },
           "scene": "Abyss_02",
           "type": "sceneVisited"
@@ -8553,8 +8036,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.493,
-            "y": 0.897,
-            "zoom": 2.0
+            "y": 0.897
           },
           "scene": "Abyss_02b",
           "type": "sceneVisited"
@@ -8569,8 +8051,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.494,
-            "y": 0.875,
-            "zoom": 2.0
+            "y": 0.875
           },
           "scene": "Abyss_11",
           "type": "sceneVisited"
@@ -8585,8 +8066,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.526,
-            "y": 0.862,
-            "zoom": 2.0
+            "y": 0.862
           },
           "scene": "Abyss_13",
           "type": "sceneVisited"
@@ -8601,8 +8081,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.481,
-            "y": 0.828,
-            "zoom": 2.0
+            "y": 0.828
           },
           "scene": "Abyss_09",
           "type": "sceneVisited"
@@ -8617,8 +8096,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.439,
-            "y": 0.913,
-            "zoom": 2.0
+            "y": 0.913
           },
           "scene": "Abyss_01",
           "type": "sceneVisited"
@@ -8633,8 +8111,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.457,
-            "y": 0.926,
-            "zoom": 2.0
+            "y": 0.926
           },
           "scene": "Abyss_04",
           "type": "sceneVisited"
@@ -8649,8 +8126,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.418,
-            "y": 0.941,
-            "zoom": 2.0
+            "y": 0.941
           },
           "scene": "Abyss_06",
           "type": "sceneVisited"
@@ -8665,8 +8141,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.466,
-            "y": 0.946,
-            "zoom": 2.0
+            "y": 0.946
           },
           "scene": "Abyss_07",
           "type": "sceneVisited"
@@ -8681,8 +8156,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.49,
-            "y": 0.946,
-            "zoom": 2.0
+            "y": 0.946
           },
           "scene": "Abyss_12",
           "type": "sceneVisited"
@@ -8697,8 +8171,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.527,
-            "y": 0.932,
-            "zoom": 2.0
+            "y": 0.932
           },
           "scene": "Abyss_05",
           "type": "sceneVisited"
@@ -8713,8 +8186,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.502,
-            "y": 0.948,
-            "zoom": 2.0
+            "y": 0.948
           },
           "scene": "Last_Dive",
           "type": "sceneVisited"
@@ -8729,8 +8201,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.502,
-            "y": 0.948,
-            "zoom": 2.0
+            "y": 0.948
           },
           "scene": "Last_Dive_Return",
           "type": "sceneVisited"
@@ -8745,8 +8216,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.502,
-            "y": 0.948,
-            "zoom": 2.0
+            "y": 0.948
           },
           "scene": "Abyss_Cocoon",
           "type": "sceneVisited"
@@ -8761,8 +8231,7 @@
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.png",
             "x": 0.562,
-            "y": 0.929,
-            "zoom": 2.0
+            "y": 0.929
           },
           "scene": "Abyss_08",
           "type": "sceneVisited"

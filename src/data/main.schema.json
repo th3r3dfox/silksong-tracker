@@ -105,8 +105,10 @@
                   "type": "string"
                 },
                 "mapViewer": {
+                  "additionalProperties": false,
                   "properties": {
                     "src": {
+                      "description": "Defaults to the world map",
                       "type": "string"
                     },
                     "x": {
@@ -114,12 +116,9 @@
                     },
                     "y": {
                       "type": "number"
-                    },
-                    "zoom": {
-                      "type": "number"
                     }
                   },
-                  "required": ["src", "x", "y"],
+                  "required": ["x", "y"],
                   "type": "object"
                 },
                 "missable": {
@@ -140,9 +139,6 @@
                 "scene": {
                   "description": "Scene identifier for location-based items",
                   "type": "string"
-                },
-                "showOnMap": {
-                  "type": "boolean"
                 },
                 "type": {
                   "enum": [

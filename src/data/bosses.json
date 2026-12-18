@@ -14,12 +14,9 @@
           "link": "https://hollowknight.wiki/w/Bell_Beast",
           "mapCategory": "boss",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.288,
-            "y": 0.67,
-            "zoom": 2.0
+            "y": 0.67
           },
-          "showOnMap": true,
           "type": "boss"
         },
         {
@@ -32,12 +29,9 @@
           "link": "https://hollowknight.wiki/w/Bell_Eater",
           "mapCategory": "boss",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.573,
-            "y": 0.37,
-            "zoom": 2.0
+            "y": 0.37
           },
-          "showOnMap": true,
           "type": "boss"
         },
         {
@@ -50,12 +44,9 @@
           "link": "https://hollowknight.wiki/w/Broodmother",
           "mapCategory": "boss",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.258,
-            "y": 0.242,
-            "zoom": 2.0
+            "y": 0.242
           },
-          "showOnMap": true,
           "type": "boss"
         },
         {
@@ -68,12 +59,9 @@
           "link": "https://hollowknight.wiki/w/Cogwork_Dancers",
           "mapCategory": "boss",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.505,
-            "y": 0.251,
-            "zoom": 2.0
+            "y": 0.251
           },
-          "showOnMap": true,
           "type": "boss"
         },
         {
@@ -86,12 +74,9 @@
           "link": "https://hollowknight.wiki/w/Crawfather",
           "mapCategory": "boss",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.774,
-            "y": 0.595,
-            "zoom": 2.0
+            "y": 0.595
           },
-          "showOnMap": true,
           "type": "boss"
         },
         {
@@ -104,12 +89,9 @@
           "link": "https://hollowknight.wiki/w/Crust_King_Khann",
           "mapCategory": "boss",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.095,
-            "y": 0.331,
-            "zoom": 2.0
+            "y": 0.331
           },
-          "showOnMap": true,
           "type": "boss"
         },
         {
@@ -122,12 +104,9 @@
           "link": "https://hollowknight.wiki/w/Disgraced_Chef_Lugoli",
           "mapCategory": "boss",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.705,
-            "y": 0.498,
-            "zoom": 2.0
+            "y": 0.498
           },
-          "showOnMap": true,
           "type": "boss"
         },
         {
@@ -140,12 +119,9 @@
           "link": "https://hollowknight.wiki/w/Father_of_the_Flame",
           "mapCategory": "boss",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.423,
-            "y": 0.496,
-            "zoom": 2.0
+            "y": 0.496
           },
-          "showOnMap": true,
           "type": "boss"
         },
         {
@@ -158,12 +134,9 @@
           "link": "https://hollowknight.wiki/w/First_Sinner",
           "mapCategory": "boss",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.305,
-            "y": 0.337,
-            "zoom": 2.0
+            "y": 0.337
           },
-          "showOnMap": true,
           "type": "boss"
         },
         {
@@ -176,12 +149,9 @@
           "link": "https://hollowknight.wiki/w/Forebrothers_Signis_&_Gron",
           "mapCategory": "boss",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.551,
-            "y": 0.785,
-            "zoom": 2.0
+            "y": 0.785
           },
-          "showOnMap": true,
           "type": "boss"
         },
         {
@@ -194,12 +164,9 @@
           "link": "https://hollowknight.wiki/w/Fourth_Chorus",
           "mapCategory": "boss",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.715,
-            "y": 0.752,
-            "zoom": 2.0
+            "y": 0.752
           },
-          "showOnMap": true,
           "type": "boss"
         },
         {
@@ -212,14 +179,11 @@
           "link": "https://hollowknight.wiki/w/Garmond_and_Zaza",
           "mapCategory": "boss",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.659,
-            "y": 0.272,
-            "zoom": 2.0
+            "y": 0.272
           },
           "missable": true,
           "required": 1,
-          "showOnMap": true,
           "type": "journal"
         },
         {
@@ -232,13 +196,10 @@
           "link": "https://hollowknight.wiki/w/Grand_Mother_Silk",
           "mapCategory": "boss",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.503,
-            "y": 0.061,
-            "zoom": 2.0
+            "y": 0.061
           },
           "required": 1,
-          "showOnMap": true,
           "type": "journal"
         },
         {
@@ -251,12 +212,9 @@
           "link": "https://hollowknight.wiki/w/Great_Conchflies",
           "mapCategory": "boss",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.168,
-            "y": 0.496,
-            "zoom": 2.0
+            "y": 0.496
           },
-          "showOnMap": true,
           "type": "boss"
         },
         {
@@ -269,12 +227,9 @@
           "link": "https://hollowknight.wiki/w/Groal_the_Great",
           "mapCategory": "boss",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.757,
-            "y": 0.295,
-            "zoom": 2.0
+            "y": 0.295
           },
-          "showOnMap": true,
           "type": "boss"
         },
         {
@@ -287,12 +242,9 @@
           "link": "https://hollowknight.wiki/w/Gurr_the_Outcast",
           "mapCategory": "boss",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.833,
-            "y": 0.7,
-            "zoom": 2.0
+            "y": 0.7
           },
-          "showOnMap": true,
           "type": "boss"
         },
         {
@@ -305,12 +257,9 @@
           "link": "https://hollowknight.wiki/w/Lace",
           "mapCategory": "boss",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.549,
-            "y": 0.729,
-            "zoom": 2.0
+            "y": 0.729
           },
-          "showOnMap": true,
           "type": "boss"
         },
         {
@@ -323,12 +272,9 @@
           "link": "https://hollowknight.wiki/w/Last_Judge",
           "mapCategory": "boss",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.279,
-            "y": 0.43,
-            "zoom": 2.0
+            "y": 0.43
           },
-          "showOnMap": true,
           "type": "boss"
         },
         {
@@ -341,12 +287,9 @@
           "link": "https://hollowknight.wiki/w/Moorwing",
           "mapCategory": "boss",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.492,
-            "y": 0.603,
-            "zoom": 2.0
+            "y": 0.603
           },
-          "showOnMap": true,
           "type": "boss"
         },
         {
@@ -359,12 +302,9 @@
           "link": "https://hollowknight.wiki/w/Moss_Mother",
           "mapCategory": "boss",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.181,
-            "y": 0.731,
-            "zoom": 2.0
+            "y": 0.731
           },
-          "showOnMap": true,
           "type": "boss"
         },
         {
@@ -377,12 +317,9 @@
           "link": "https://hollowknight.wiki/w/Nyleth",
           "mapCategory": "boss",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.257,
-            "y": 0.481,
-            "zoom": 2.0
+            "y": 0.481
           },
-          "showOnMap": true,
           "type": "boss"
         },
         {
@@ -395,13 +332,10 @@
           "link": "https://hollowknight.wiki/w/Palestag",
           "mapCategory": "boss",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.858,
-            "y": 0.51,
-            "zoom": 2.0
+            "y": 0.51
           },
           "missable": true,
-          "showOnMap": true,
           "type": "boss"
         },
         {
@@ -414,12 +348,9 @@
           "link": "https://hollowknight.wiki/w/Phantom",
           "mapCategory": "boss",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.637,
-            "y": 0.445,
-            "zoom": 2.0
+            "y": 0.445
           },
-          "showOnMap": true,
           "type": "boss"
         },
         {
@@ -432,12 +363,9 @@
           "link": "https://hollowknight.wiki/w/Pinstress",
           "mapCategory": "boss",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.228,
-            "y": 0.19,
-            "zoom": 2.0
+            "y": 0.19
           },
-          "showOnMap": true,
           "type": "boss"
         },
         {
@@ -450,13 +378,10 @@
           "link": "https://hollowknight.wiki/w/Plasmified_Zango",
           "mapCategory": "boss",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.086,
-            "y": 0.687,
-            "zoom": 2.0
+            "y": 0.687
           },
           "required": 1,
-          "showOnMap": true,
           "type": "journal"
         },
         {
@@ -469,12 +394,9 @@
           "link": "https://hollowknight.wiki/w/Savage_Beastfly",
           "mapCategory": "boss",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.654,
-            "y": 0.663,
-            "zoom": 2.0
+            "y": 0.663
           },
-          "showOnMap": true,
           "type": "boss"
         },
         {
@@ -487,12 +409,9 @@
           "link": "https://hollowknight.wiki/w/Second_Sentinel",
           "mapCategory": "boss",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.484,
-            "y": 0.228,
-            "zoom": 2.0
+            "y": 0.228
           },
-          "showOnMap": true,
           "type": "boss"
         },
         {
@@ -505,14 +424,11 @@
           "link": "https://hollowknight.wiki/w/Shakra",
           "mapCategory": "boss",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.48,
-            "y": 0.604,
-            "zoom": 2.0
+            "y": 0.604
           },
           "missable": true,
           "required": 1,
-          "showOnMap": true,
           "type": "journal"
         },
         {
@@ -525,12 +441,9 @@
           "link": "https://hollowknight.wiki/w/Shrine_Guardian_Seth",
           "mapCategory": "boss",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.277,
-            "y": 0.481,
-            "zoom": 2.0
+            "y": 0.481
           },
-          "showOnMap": true,
           "type": "boss"
         },
         {
@@ -543,12 +456,9 @@
           "link": "https://hollowknight.wiki/w/Sister_Splinter",
           "mapCategory": "boss",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.343,
-            "y": 0.537,
-            "zoom": 2.0
+            "y": 0.537
           },
-          "showOnMap": true,
           "type": "boss"
         },
         {
@@ -561,12 +471,9 @@
           "link": "https://hollowknight.wiki/w/Skarrsinger_Karmelita",
           "mapCategory": "boss",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.801,
-            "y": 0.635,
-            "zoom": 2.0
+            "y": 0.635
           },
-          "showOnMap": true,
           "type": "boss"
         },
         {
@@ -579,12 +486,9 @@
           "link": "https://hollowknight.wiki/w/Skull_Tyrant",
           "mapCategory": "boss",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.403,
-            "y": 0.696,
-            "zoom": 2.0
+            "y": 0.696
           },
-          "showOnMap": true,
           "type": "boss"
         },
         {
@@ -597,14 +501,11 @@
           "link": "https://hollowknight.wiki/w/Summoned_Saviour",
           "mapCategory": "boss",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.07,
-            "y": 0.737,
-            "zoom": 2.0
+            "y": 0.737
           },
           "mode": "steel",
           "required": 1,
-          "showOnMap": true,
           "type": "journal"
         },
         {
@@ -617,12 +518,9 @@
           "link": "https://hollowknight.wiki/w/The_Unravelled",
           "mapCategory": "boss",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.436,
-            "y": 0.393,
-            "zoom": 2.0
+            "y": 0.393
           },
-          "showOnMap": true,
           "type": "boss"
         },
         {
@@ -635,12 +533,9 @@
           "link": "https://hollowknight.wiki/w/Trobbio",
           "mapCategory": "boss",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.581,
-            "y": 0.332,
-            "zoom": 2.0
+            "y": 0.332
           },
-          "showOnMap": true,
           "type": "boss"
         },
         {
@@ -653,12 +548,9 @@
           "link": "https://hollowknight.wiki/w/Voltvyrm",
           "mapCategory": "boss",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.179,
-            "y": 0.342,
-            "zoom": 2.0
+            "y": 0.342
           },
-          "showOnMap": true,
           "type": "boss"
         },
         {
@@ -671,12 +563,9 @@
           "link": "https://hollowknight.wiki/w/Watcher_at_the_Edge",
           "mapCategory": "boss",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.084,
-            "y": 0.41,
-            "zoom": 2.0
+            "y": 0.41
           },
-          "showOnMap": true,
           "type": "boss"
         },
         {
@@ -689,12 +578,9 @@
           "link": "https://hollowknight.wiki/w/Widow",
           "mapCategory": "boss",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.433,
-            "y": 0.577,
-            "zoom": 2.0
+            "y": 0.577
           },
-          "showOnMap": true,
           "type": "boss"
         },
         {
@@ -773,12 +659,9 @@
           "link": "https://hollowknight.wiki/w/Clover_Dancers",
           "mapCategory": "variants-boss",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.884,
-            "y": 0.51,
-            "zoom": 2.0
+            "y": 0.51
           },
-          "showOnMap": true,
           "type": "boss"
         },
         {
@@ -791,12 +674,9 @@
           "link": "https://hollowknight.wiki/w/Lost_Garmond",
           "mapCategory": "variants-boss",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.131,
-            "y": 0.466,
-            "zoom": 2.0
+            "y": 0.466
           },
-          "showOnMap": true,
           "type": "boss"
         },
         {
@@ -809,13 +689,10 @@
           "link": "https://hollowknight.wiki/w/Lost_Lace",
           "mapCategory": "variants-boss",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.507,
-            "y": 0.948,
-            "zoom": 2.0
+            "y": 0.948
           },
           "required": 1,
-          "showOnMap": true,
           "type": "journal"
         },
         {
@@ -828,12 +705,9 @@
           "link": "https://hollowknight.wiki/w/Raging_Conchfly",
           "mapCategory": "variants-boss",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.121,
-            "y": 0.354,
-            "zoom": 2.0
+            "y": 0.354
           },
-          "showOnMap": true,
           "type": "boss"
         },
         {
@@ -846,12 +720,9 @@
           "link": "https://hollowknight.wiki/w/Tormented_Trobbio",
           "mapCategory": "variants-boss",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.581,
-            "y": 0.331,
-            "zoom": 2.0
+            "y": 0.331
           },
-          "showOnMap": true,
           "type": "boss"
         }
       ],

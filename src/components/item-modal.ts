@@ -1,10 +1,16 @@
 import { getItemResultIn } from "../analysis/category.ts";
-import { resolveIconSrc, resolveMapImageSrc } from "../asset-paths.ts";
+import {
+  getItemMapSrc,
+  resolveIconSrc,
+  resolveMapImageSrc,
+} from "../asset-paths.ts";
 import { BASE_PATH } from "../constants.ts";
 import { infoContent, infoOverlay } from "../elements.ts";
 import type { Item } from "../types/Item.ts";
 import { getActiveAnalysis } from "./manual-mode.ts";
 import { attachPanZoom } from "./pan-zoom.ts";
+
+const MAP_VIEWER_ZOOM = 2;
 
 function createElement<K extends keyof HTMLElementTagNameMap>(
   tagName: K,
@@ -70,10 +76,7 @@ function createMapViewer(
   pinIconSrc: string,
   showPin: boolean,
 ): HTMLElement {
-  const img = createImage(
-    resolveMapImageSrc(mapViewer.src),
-    "custom-map-image",
-  );
+  const img = createImage(getItemMapSrc(mapViewer), "custom-map-image");
   img.loading = "lazy";
 
   const inner = createElement("div", "custom-map-inner", img);
@@ -90,7 +93,7 @@ function createMapViewer(
     maxScale: 6,
     getMinScale: () => 0.2,
   });
-  view.scale = mapViewer.zoom ?? 1;
+  view.scale = MAP_VIEWER_ZOOM;
   view.apply();
 
   const centerOnXY = () => {
@@ -183,7 +186,11 @@ export function showItemModal(item: Item): void {
   const mapSrc = resolveMapImageSrc(item.map ?? "");
   if (item.mapViewer !== undefined) {
     children.push(
-      createMapViewer(item.mapViewer, pinIconSrc, item.showOnMap === true),
+      createMapViewer(
+        item.mapViewer,
+        pinIconSrc,
+        item.mapCategory !== undefined,
+      ),
     );
   } else if (mapSrc !== "") {
     children.push(createMapEmbed(mapSrc));

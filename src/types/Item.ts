@@ -10,13 +10,13 @@ interface ItemBase {
 
   readonly map?: string;
 
-  readonly showOnMap?: boolean;
+  /** The map filter of the item. Items with a category and a map position get a pin. */
   readonly mapCategory?: string;
   readonly mapViewer?: {
-    readonly src: string;
+    /** Defaults to the world map. */
+    readonly src?: string;
     readonly x: number;
     readonly y: number;
-    readonly zoom?: number;
   };
 
   readonly missable?: boolean;
@@ -24,7 +24,6 @@ interface ItemBase {
   readonly group?: string;
   readonly mode?: Mode;
   readonly description?: string;
-  readonly category?: string;
 
   /** Overrides the completion percentage of the category (e.g. 0 for starting items). */
   readonly completionPercent?: number;

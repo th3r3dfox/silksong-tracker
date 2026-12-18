@@ -29,14 +29,11 @@
           "link": "https://hollowknight.wiki/w/Needle",
           "mapCategory": "needle-upgrades",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.436,
-            "y": 0.6,
-            "zoom": 2.0
+            "y": 0.6
           },
           "obtain": "The Needle can be upgraded by Pinmaster Plinney",
           "required": 1,
-          "showOnMap": true,
           "type": "level"
         },
         {
@@ -50,14 +47,11 @@
           "link": "https://hollowknight.wiki/w/Needle",
           "mapCategory": "needle-upgrades",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.436,
-            "y": 0.6,
-            "zoom": 2.0
+            "y": 0.6
           },
           "obtain": "The Needle can be upgraded by Pinmaster Plinney",
           "required": 2,
-          "showOnMap": true,
           "type": "level"
         },
         {
@@ -71,14 +65,11 @@
           "link": "https://hollowknight.wiki/w/Needle",
           "mapCategory": "needle-upgrades",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.436,
-            "y": 0.6,
-            "zoom": 2.0
+            "y": 0.6
           },
           "obtain": "The Needle can be upgraded by Pinmaster Plinney",
           "required": 3,
-          "showOnMap": true,
           "type": "level"
         },
         {
@@ -92,14 +83,11 @@
           "link": "https://hollowknight.wiki/w/Needle",
           "mapCategory": "needle-upgrades",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.436,
-            "y": 0.6,
-            "zoom": 2.0
+            "y": 0.6
           },
           "obtain": "The Needle can be upgraded by Pinmaster Plinney",
           "required": 4,
-          "showOnMap": true,
           "type": "level"
         }
       ],
@@ -120,12 +108,9 @@
           "link": "https://hollowknight.wiki/w/Mask_Shard_(Silksong)",
           "mapCategory": "mask-shards",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.242,
-            "y": 0.72,
-            "zoom": 2.0
+            "y": 0.72
           },
-          "showOnMap": true,
           "type": "flag"
         },
         {
@@ -138,13 +123,10 @@
           "link": "https://hollowknight.wiki/w/Mask_Shard_(Silksong)",
           "mapCategory": "mask-shards",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.156,
-            "y": 0.68,
-            "zoom": 2.0
+            "y": 0.68
           },
           "scene": "Crawl_02",
-          "showOnMap": true,
           "type": "sceneBool"
         },
         {
@@ -157,13 +139,10 @@
           "link": "https://hollowknight.wiki/w/Mask_Shard_(Silksong)",
           "mapCategory": "mask-shards",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.475,
-            "y": 0.715,
-            "zoom": 2.0
+            "y": 0.715
           },
           "scene": "Dock_08",
-          "showOnMap": true,
           "type": "sceneBool"
         },
         {
@@ -176,13 +155,10 @@
           "link": "https://hollowknight.wiki/w/Mask_Shard_(Silksong)",
           "mapCategory": "mask-shards",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.723,
-            "y": 0.732,
-            "zoom": 2.0
+            "y": 0.732
           },
           "scene": "Bone_East_20",
-          "showOnMap": true,
           "type": "sceneBool"
         },
         {
@@ -195,13 +171,10 @@
           "link": "https://hollowknight.wiki/w/Mask_Shard_(Silksong)",
           "mapCategory": "mask-shards",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.347,
-            "y": 0.564,
-            "zoom": 2.0
+            "y": 0.564
           },
           "scene": "Shellwood_14",
-          "showOnMap": true,
           "type": "sceneBool"
         },
         {
@@ -214,13 +187,10 @@
           "link": "https://hollowknight.wiki/w/Mask_Shard_(Silksong)",
           "mapCategory": "mask-shards",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.338,
-            "y": 0.758,
-            "zoom": 2.0
+            "y": 0.758
           },
           "scene": "Weave_05b",
-          "showOnMap": true,
           "type": "sceneBool"
         },
         {
@@ -233,12 +203,9 @@
           "link": "https://hollowknight.wiki/w/Mask_Shard_(Silksong)",
           "mapCategory": "mask-shards",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.614,
-            "y": 0.254,
-            "zoom": 2.0
+            "y": 0.254
           },
-          "showOnMap": true,
           "type": "flag"
         },
         {
@@ -251,13 +218,10 @@
           "link": "https://hollowknight.wiki/w/Mask_Shard_(Silksong)",
           "mapCategory": "mask-shards",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.465,
-            "y": 0.269,
-            "zoom": 2.0
+            "y": 0.269
           },
           "scene": "Song_09",
-          "showOnMap": true,
           "type": "sceneBool"
         },
         {
@@ -270,13 +234,10 @@
           "link": "https://hollowknight.wiki/w/Mask_Shard_(Silksong)",
           "mapCategory": "mask-shards",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.636,
-            "y": 0.306,
-            "zoom": 2.0
+            "y": 0.306
           },
           "scene": "Library_05",
-          "showOnMap": true,
           "type": "sceneBool"
         },
         {
@@ -289,12 +250,9 @@
           "link": "https://hollowknight.wiki/w/Mask_Shard_(Silksong)",
           "mapCategory": "mask-shards",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.425,
-            "y": 0.588,
-            "zoom": 2.0
+            "y": 0.588
           },
-          "showOnMap": true,
           "type": "quest"
         },
         {
@@ -307,13 +265,10 @@
           "link": "https://hollowknight.wiki/w/Mask_Shard_(Silksong)",
           "mapCategory": "mask-shards",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.823,
-            "y": 0.748,
-            "zoom": 2.0
+            "y": 0.748
           },
           "scene": "Bone_East_LavaChallenge",
-          "showOnMap": true,
           "type": "sceneBool"
         },
         {
@@ -326,13 +281,10 @@
           "link": "https://hollowknight.wiki/w/Mask_Shard_(Silksong)",
           "mapCategory": "mask-shards",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.069,
-            "y": 0.288,
-            "zoom": 2.0
+            "y": 0.288
           },
           "scene": "Peak_04c",
-          "showOnMap": true,
           "type": "sceneBool"
         },
         {
@@ -345,13 +297,10 @@
           "link": "https://hollowknight.wiki/w/Mask_Shard_(Silksong)",
           "mapCategory": "mask-shards",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.295,
-            "y": 0.228,
-            "zoom": 2.0
+            "y": 0.228
           },
           "scene": "Slab_17",
-          "showOnMap": true,
           "type": "sceneBool"
         },
         {
@@ -364,13 +313,10 @@
           "link": "https://hollowknight.wiki/w/Mask_Shard_(Silksong)",
           "mapCategory": "mask-shards",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.84,
-            "y": 0.359,
-            "zoom": 2.0
+            "y": 0.359
           },
           "scene": "Shadow_13",
-          "showOnMap": true,
           "type": "sceneBool"
         },
         {
@@ -383,13 +329,10 @@
           "link": "https://hollowknight.wiki/w/Mask_Shard_(Silksong)",
           "mapCategory": "mask-shards",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.595,
-            "y": 0.492,
-            "zoom": 2.0
+            "y": 0.492
           },
           "scene": "Wisp_07",
-          "showOnMap": true,
           "type": "sceneBool"
         },
         {
@@ -402,13 +345,10 @@
           "link": "https://hollowknight.wiki/w/Mask_Shard_(Silksong)",
           "mapCategory": "mask-shards",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.129,
-            "y": 0.515,
-            "zoom": 2.0
+            "y": 0.515
           },
           "scene": "Coral_19b",
-          "showOnMap": true,
           "type": "sceneBool"
         },
         {
@@ -421,13 +361,10 @@
           "link": "https://hollowknight.wiki/w/Mask_Shard_(Silksong)",
           "mapCategory": "mask-shards",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.194,
-            "y": 0.23,
-            "zoom": 2.0
+            "y": 0.23
           },
           "scene": "Peak_06",
-          "showOnMap": true,
           "type": "sceneBool"
         },
         {
@@ -440,12 +377,9 @@
           "link": "https://hollowknight.wiki/w/Mask_Shard_(Silksong)",
           "mapCategory": "mask-shards",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.878,
-            "y": 0.662,
-            "zoom": 2.0
+            "y": 0.662
           },
-          "showOnMap": true,
           "type": "quest"
         },
         {
@@ -458,12 +392,9 @@
           "link": "https://hollowknight.wiki/w/Mask_Shard_(Silksong)",
           "mapCategory": "mask-shards",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.413,
-            "y": 0.576,
-            "zoom": 2.0
+            "y": 0.576
           },
-          "showOnMap": true,
           "type": "quest"
         },
         {
@@ -476,12 +407,9 @@
           "link": "https://hollowknight.wiki/w/Mask_Shard_(Silksong)",
           "mapCategory": "mask-shards",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.416,
-            "y": 0.592,
-            "zoom": 2.0
+            "y": 0.592
           },
-          "showOnMap": true,
           "type": "quest"
         }
       ],
@@ -502,13 +430,10 @@
           "link": "https://hollowknight.wiki/w/Spool_Fragment",
           "mapCategory": "spool-fragments",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.259,
-            "y": 0.69,
-            "zoom": 2.0
+            "y": 0.69
           },
           "scene": "Bone_11b",
-          "showOnMap": true,
           "type": "sceneBool"
         },
         {
@@ -521,13 +446,10 @@
           "link": "https://hollowknight.wiki/w/Spool_Fragment",
           "mapCategory": "spool-fragments",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.532,
-            "y": 0.764,
-            "zoom": 2.0
+            "y": 0.764
           },
           "scene": "Bone_East_13",
-          "showOnMap": true,
           "type": "sceneBool"
         },
         {
@@ -540,13 +462,10 @@
           "link": "https://hollowknight.wiki/w/Spool_Fragment",
           "mapCategory": "spool-fragments",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.708,
-            "y": 0.524,
-            "zoom": 2.0
+            "y": 0.524
           },
           "scene": "Greymoor_02",
-          "showOnMap": true,
           "type": "sceneBool"
         },
         {
@@ -559,12 +478,9 @@
           "link": "https://hollowknight.wiki/w/Spool_Fragment",
           "mapCategory": "spool-fragments",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.428,
-            "y": 0.6,
-            "zoom": 2.0
+            "y": 0.6
           },
-          "showOnMap": true,
           "type": "flag"
         },
         {
@@ -577,13 +493,10 @@
           "link": "https://hollowknight.wiki/w/Spool_Fragment",
           "mapCategory": "spool-fragments",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.245,
-            "y": 0.767,
-            "zoom": 2.0
+            "y": 0.767
           },
           "scene": "Weave_11",
-          "showOnMap": true,
           "type": "sceneBool"
         },
         {
@@ -596,13 +509,10 @@
           "link": "https://hollowknight.wiki/w/Spool_Fragment",
           "mapCategory": "spool-fragments",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.244,
-            "y": 0.281,
-            "zoom": 2.0
+            "y": 0.281
           },
           "scene": "Peak_01",
-          "showOnMap": true,
           "type": "sceneBool"
         },
         {
@@ -615,13 +525,10 @@
           "link": "https://hollowknight.wiki/w/Spool_Fragment",
           "mapCategory": "spool-fragments",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.33,
-            "y": 0.392,
-            "zoom": 2.0
+            "y": 0.392
           },
           "scene": "Song_19_entrance",
-          "showOnMap": true,
           "type": "sceneBool"
         },
         {
@@ -634,13 +541,10 @@
           "link": "https://hollowknight.wiki/w/Spool_Fragment",
           "mapCategory": "spool-fragments",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.475,
-            "y": 0.448,
-            "zoom": 2.0
+            "y": 0.448
           },
           "scene": "Under_10",
-          "showOnMap": true,
           "type": "sceneBool"
         },
         {
@@ -653,12 +557,9 @@
           "link": "https://hollowknight.wiki/w/Spool_Fragment",
           "mapCategory": "spool-fragments",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.276,
-            "y": 0.428,
-            "zoom": 2.0
+            "y": 0.428
           },
-          "showOnMap": true,
           "type": "flag"
         },
         {
@@ -671,13 +572,10 @@
           "link": "https://hollowknight.wiki/w/Spool_Fragment",
           "mapCategory": "spool-fragments",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.475,
-            "y": 0.381,
-            "zoom": 2.0
+            "y": 0.381
           },
           "scene": "Ward_01",
-          "showOnMap": true,
           "type": "sceneBool"
         },
         {
@@ -690,13 +588,10 @@
           "link": "https://hollowknight.wiki/w/Spool_Fragment",
           "mapCategory": "spool-fragments",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.539,
-            "y": 0.314,
-            "zoom": 2.0
+            "y": 0.314
           },
           "scene": "Cog_07",
-          "showOnMap": true,
           "type": "sceneBool"
         },
         {
@@ -709,13 +604,10 @@
           "link": "https://hollowknight.wiki/w/Spool_Fragment",
           "mapCategory": "spool-fragments",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.566,
-            "y": 0.453,
-            "zoom": 2.0
+            "y": 0.453
           },
           "scene": "Library_11b",
-          "showOnMap": true,
           "type": "sceneBool"
         },
         {
@@ -728,12 +620,9 @@
           "link": "https://hollowknight.wiki/w/Spool_Fragment",
           "mapCategory": "spool-fragments",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.519,
-            "y": 0.367,
-            "zoom": 2.0
+            "y": 0.367
           },
-          "showOnMap": true,
           "type": "quest"
         },
         {
@@ -746,12 +635,9 @@
           "link": "https://hollowknight.wiki/w/Spool_Fragment",
           "mapCategory": "spool-fragments",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.609,
-            "y": 0.244,
-            "zoom": 2.0
+            "y": 0.244
           },
-          "showOnMap": true,
           "type": "flag"
         },
         {
@@ -764,13 +650,10 @@
           "link": "https://hollowknight.wiki/w/Spool_Fragment",
           "mapCategory": "spool-fragments",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.669,
-            "y": 0.762,
-            "zoom": 2.0
+            "y": 0.762
           },
           "scene": "Dock_03c",
-          "showOnMap": true,
           "type": "sceneBool"
         },
         {
@@ -783,13 +666,10 @@
           "link": "https://hollowknight.wiki/w/Spool_Fragment",
           "mapCategory": "spool-fragments",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.432,
-            "y": 0.144,
-            "zoom": 2.0
+            "y": 0.144
           },
           "scene": "Hang_03_top",
-          "showOnMap": true,
           "type": "sceneBool"
         },
         {
@@ -802,13 +682,10 @@
           "link": "https://hollowknight.wiki/w/Spool_Fragment",
           "mapCategory": "spool-fragments",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.53,
-            "y": 0.227,
-            "zoom": 2.0
+            "y": 0.227
           },
           "scene": "Arborium_09",
-          "showOnMap": true,
           "type": "sceneBool"
         },
         {
@@ -821,12 +698,9 @@
           "link": "https://hollowknight.wiki/w/Spool_Fragment",
           "mapCategory": "spool-fragments",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.165,
-            "y": 0.438,
-            "zoom": 2.0
+            "y": 0.438
           },
-          "showOnMap": true,
           "type": "flag"
         }
       ],
@@ -845,13 +719,10 @@
           "link": "https://hollowknight.wiki/w/Silk_Heart",
           "mapCategory": "silk-hearts",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.295,
-            "y": 0.67,
-            "zoom": 2.0
+            "y": 0.67
           },
           "scene": "Memory_Silk_Heart_BellBeast",
-          "showOnMap": true,
           "type": "sceneVisited"
         },
         {
@@ -863,13 +734,10 @@
           "link": "https://hollowknight.wiki/w/Silk_Heart",
           "mapCategory": "silk-hearts",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.432,
-            "y": 0.392,
-            "zoom": 2.0
+            "y": 0.392
           },
           "scene": "Memory_Silk_Heart_WardBoss",
-          "showOnMap": true,
           "type": "sceneVisited"
         },
         {
@@ -881,13 +749,10 @@
           "link": "https://hollowknight.wiki/w/Silk_Heart",
           "mapCategory": "silk-hearts",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.504,
-            "y": 0.129,
-            "zoom": 2.0
+            "y": 0.129
           },
           "scene": "Memory_Silk_Heart_LaceTower",
-          "showOnMap": true,
           "type": "sceneVisited"
         }
       ],
@@ -907,12 +772,9 @@
           "link": "https://hollowknight.wiki/w/Everbloom",
           "mapCategory": "miscellaneous",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.162,
-            "y": 0.735,
-            "zoom": 2.0
+            "y": 0.735
           },
-          "showOnMap": true,
           "type": "collectable"
         },
         {
@@ -925,12 +787,9 @@
           "link": "https://hollowknight.wiki/w/Eva",
           "mapCategory": "miscellaneous",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.302,
-            "y": 0.784,
-            "zoom": 2.0
+            "y": 0.784
           },
-          "showOnMap": true,
           "type": "flag"
         }
       ],
@@ -950,7 +809,6 @@
           "label": "Hunter Crest",
           "link": "https://hollowknight.wiki/w/Hunter_Crest",
           "mapCategory": "crests",
-          "showOnMap": true,
           "type": "tool"
         },
         {
@@ -963,12 +821,9 @@
           "link": "https://hollowknight.wiki/w/Reaper_Crest",
           "mapCategory": "crests",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.482,
-            "y": 0.575,
-            "zoom": 2.0
+            "y": 0.575
           },
-          "showOnMap": true,
           "type": "tool"
         },
         {
@@ -981,12 +836,9 @@
           "link": "https://hollowknight.wiki/w/Wanderer_Crest",
           "mapCategory": "crests",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.119,
-            "y": 0.727,
-            "zoom": 2.0
+            "y": 0.727
           },
-          "showOnMap": true,
           "type": "tool"
         },
         {
@@ -999,12 +851,9 @@
           "link": "https://hollowknight.wiki/w/Beast_Crest",
           "mapCategory": "crests",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.654,
-            "y": 0.661,
-            "zoom": 2.0
+            "y": 0.661
           },
-          "showOnMap": true,
           "type": "tool"
         },
         {
@@ -1017,12 +866,9 @@
           "link": "https://hollowknight.wiki/w/Witch_Crest",
           "mapCategory": "crests",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.47,
-            "y": 0.553,
-            "zoom": 2.0
+            "y": 0.553
           },
-          "showOnMap": true,
           "type": "tool"
         },
         {
@@ -1035,12 +881,9 @@
           "link": "https://hollowknight.wiki/w/Architect_Crest",
           "mapCategory": "crests",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.515,
-            "y": 0.406,
-            "zoom": 2.0
+            "y": 0.406
           },
-          "showOnMap": true,
           "type": "tool"
         },
         {
@@ -1053,12 +896,9 @@
           "link": "https://hollowknight.wiki/w/Shaman_Crest",
           "mapCategory": "crests",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.17,
-            "y": 0.742,
-            "zoom": 2.0
+            "y": 0.742
           },
-          "showOnMap": true,
           "type": "tool"
         },
         {
@@ -1089,12 +929,9 @@
           "link": "https://hollowknight.wiki/w/Silkspear",
           "mapCategory": "silk-skills",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.252,
-            "y": 0.652,
-            "zoom": 2.0
+            "y": 0.652
           },
-          "showOnMap": true,
           "type": "tool"
         },
         {
@@ -1107,12 +944,9 @@
           "link": "https://hollowknight.wiki/w/Thread_Sphere",
           "mapCategory": "silk-skills",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.768,
-            "y": 0.514,
-            "zoom": 2.0
+            "y": 0.514
           },
-          "showOnMap": true,
           "type": "tool"
         },
         {
@@ -1125,12 +959,9 @@
           "link": "https://hollowknight.wiki/w/Cross_Stitch",
           "mapCategory": "silk-skills",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.637,
-            "y": 0.444,
-            "zoom": 2.0
+            "y": 0.444
           },
-          "showOnMap": true,
           "type": "tool"
         },
         {
@@ -1143,12 +974,9 @@
           "link": "https://hollowknight.wiki/w/Sharpdart",
           "mapCategory": "silk-skills",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.035,
-            "y": 0.662,
-            "zoom": 2.0
+            "y": 0.662
           },
-          "showOnMap": true,
           "type": "tool"
         },
         {
@@ -1161,12 +989,9 @@
           "link": "https://hollowknight.wiki/w/Rune_Rage",
           "mapCategory": "silk-skills",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.305,
-            "y": 0.339,
-            "zoom": 2.0
+            "y": 0.339
           },
-          "showOnMap": true,
           "type": "tool"
         },
         {
@@ -1179,12 +1004,9 @@
           "link": "https://hollowknight.wiki/w/Pale_Nails",
           "mapCategory": "silk-skills",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.506,
-            "y": 0.053,
-            "zoom": 2.0
+            "y": 0.053
           },
-          "showOnMap": true,
           "type": "tool"
         }
       ],
@@ -1217,12 +1039,9 @@
           "link": "https://hollowknight.wiki/w/Tool_Pouch",
           "mapCategory": "tool-pouch",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.709,
-            "y": 0.678,
-            "zoom": 2.0
+            "y": 0.678
           },
-          "showOnMap": true,
           "type": "flag"
         },
         {
@@ -1246,12 +1065,9 @@
           "link": "https://hollowknight.wiki/w/Tool_Pouch",
           "mapCategory": "tool-pouch",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.426,
-            "y": 0.695,
-            "zoom": 2.0
+            "y": 0.695
           },
-          "showOnMap": true,
           "type": "anyOf"
         },
         {
@@ -1264,12 +1080,9 @@
           "link": "https://hollowknight.wiki/w/Tool_Pouch",
           "mapCategory": "tool-pouch",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.588,
-            "y": 0.558,
-            "zoom": 2.0
+            "y": 0.558
           },
-          "showOnMap": true,
           "type": "quest"
         },
         {
@@ -1282,13 +1095,10 @@
           "link": "https://hollowknight.wiki/w/Tool_Pouch",
           "mapCategory": "tool-pouch",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.86,
-            "y": 0.269,
-            "zoom": 2.0
+            "y": 0.269
           },
           "scene": "Aqueduct_05",
-          "showOnMap": true,
           "type": "sceneBool"
         }
       ],
@@ -1321,12 +1131,9 @@
           "link": "https://hollowknight.wiki/w/Crafting_Kit",
           "mapCategory": "crafting-kit",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.556,
-            "y": 0.743,
-            "zoom": 2.0
+            "y": 0.743
           },
-          "showOnMap": true,
           "type": "flag"
         },
         {
@@ -1339,12 +1146,9 @@
           "link": "https://hollowknight.wiki/w/Crafting_Kit",
           "mapCategory": "crafting-kit",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.419,
-            "y": 0.578,
-            "zoom": 2.0
+            "y": 0.578
           },
-          "showOnMap": true,
           "type": "quest"
         },
         {
@@ -1357,12 +1161,9 @@
           "link": "https://hollowknight.wiki/w/Crafting_Kit",
           "mapCategory": "crafting-kit",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.53,
-            "y": 0.405,
-            "zoom": 2.0
+            "y": 0.405
           },
-          "showOnMap": true,
           "type": "flag"
         },
         {
@@ -1375,12 +1176,9 @@
           "link": "https://hollowknight.wiki/w/Crafting_Kit",
           "mapCategory": "crafting-kit",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.16,
-            "y": 0.437,
-            "zoom": 2.0
+            "y": 0.437
           },
-          "showOnMap": true,
           "type": "flag"
         }
       ],
@@ -1400,12 +1198,9 @@
           "link": "https://hollowknight.wiki/w/Swift_Step",
           "mapCategory": "ability",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.541,
-            "y": 0.696,
-            "zoom": 2.0
+            "y": 0.696
           },
-          "showOnMap": true,
           "type": "flag"
         },
         {
@@ -1418,12 +1213,9 @@
           "link": "https://hollowknight.wiki/w/Cling_Grip",
           "mapCategory": "ability",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.323,
-            "y": 0.531,
-            "zoom": 2.0
+            "y": 0.531
           },
-          "showOnMap": true,
           "type": "flag"
         },
         {
@@ -1436,12 +1228,9 @@
           "link": "https://hollowknight.wiki/w/Needolin",
           "mapCategory": "ability",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.439,
-            "y": 0.573,
-            "zoom": 2.0
+            "y": 0.573
           },
-          "showOnMap": true,
           "type": "flag"
         },
         {
@@ -1454,12 +1243,9 @@
           "link": "https://hollowknight.wiki/w/Clawline",
           "mapCategory": "ability",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.515,
-            "y": 0.433,
-            "zoom": 2.0
+            "y": 0.433
           },
-          "showOnMap": true,
           "type": "flag"
         },
         {
@@ -1472,12 +1258,9 @@
           "link": "https://hollowknight.wiki/w/Silk_Soar",
           "mapCategory": "ability",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.57,
-            "y": 0.945,
-            "zoom": 2.0
+            "y": 0.945
           },
-          "showOnMap": true,
           "type": "flag"
         },
         {
@@ -1490,12 +1273,9 @@
           "link": "https://hollowknight.wiki/w/Needle_Strike",
           "mapCategory": "ability",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.107,
-            "y": 0.486,
-            "zoom": 2.0
+            "y": 0.486
           },
-          "showOnMap": true,
           "type": "flag"
         }
       ],
@@ -1515,12 +1295,9 @@
           "link": "https://hollowknight.wiki/w/Straight_Pin",
           "mapCategory": "red-tools",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.431,
-            "y": 0.691,
-            "zoom": 2.0
+            "y": 0.691
           },
-          "showOnMap": true,
           "type": "tool"
         },
         {
@@ -1533,12 +1310,9 @@
           "link": "https://hollowknight.wiki/w/Threefold_Pin",
           "mapCategory": "red-tools",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.779,
-            "y": 0.536,
-            "zoom": 2.0
+            "y": 0.536
           },
-          "showOnMap": true,
           "type": "tool"
         },
         {
@@ -1551,12 +1325,9 @@
           "link": "https://hollowknight.wiki/w/Sting_Shard",
           "mapCategory": "red-tools",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.561,
-            "y": 0.743,
-            "zoom": 2.0
+            "y": 0.743
           },
-          "showOnMap": true,
           "type": "tool"
         },
         {
@@ -1569,12 +1340,9 @@
           "link": "https://hollowknight.wiki/w/Tacks",
           "mapCategory": "red-tools",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.687,
-            "y": 0.489,
-            "zoom": 2.0
+            "y": 0.489
           },
-          "showOnMap": true,
 
           "type": "tool"
         },
@@ -1588,12 +1356,9 @@
           "link": "https://hollowknight.wiki/w/Throwing_Ring",
           "mapCategory": "red-tools",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.905,
-            "y": 0.292,
-            "zoom": 2.0
+            "y": 0.292
           },
-          "showOnMap": true,
 
           "type": "tool"
         },
@@ -1607,12 +1372,9 @@
           "link": "https://hollowknight.wiki/w/Longpin",
           "mapCategory": "red-tools",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.405,
-            "y": 0.593,
-            "zoom": 2.0
+            "y": 0.593
           },
-          "showOnMap": true,
 
           "type": "tool"
         },
@@ -1626,12 +1388,9 @@
           "link": "https://hollowknight.wiki/w/Curveclaw",
           "mapCategory": "red-tools",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.556,
-            "y": 0.638,
-            "zoom": 2.0
+            "y": 0.638
           },
-          "showOnMap": true,
 
           "type": "tool"
         },
@@ -1645,12 +1404,9 @@
           "link": "https://hollowknight.wiki/w/Curvesickle",
           "mapCategory": "red-tools",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.702,
-            "y": 0.7,
-            "zoom": 2.0
+            "y": 0.7
           },
-          "showOnMap": true,
 
           "type": "tool",
           "upgradeOf": "red-curveclaw"
@@ -1665,12 +1421,9 @@
           "link": "https://hollowknight.wiki/w/Pimpillo",
           "mapCategory": "red-tools",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.474,
-            "y": 0.532,
-            "zoom": 2.0
+            "y": 0.532
           },
-          "showOnMap": true,
 
           "type": "tool"
         },
@@ -1685,12 +1438,9 @@
           "link": "https://hollowknight.wiki/w/Silkshot",
           "mapCategory": "red-tools",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.535,
-            "y": 0.402,
-            "zoom": 2.0
+            "y": 0.402
           },
-          "showOnMap": true,
 
           "type": "tool",
           "unobtainable": true
@@ -1706,12 +1456,9 @@
           "link": "https://hollowknight.wiki/w/Silkshot",
           "mapCategory": "red-tools",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.55,
-            "y": 0.741,
-            "zoom": 2.0
+            "y": 0.741
           },
-          "showOnMap": true,
 
           "type": "tool",
           "unobtainable": true
@@ -1727,12 +1474,9 @@
           "link": "https://hollowknight.wiki/w/Silkshot",
           "mapCategory": "red-tools",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.227,
-            "y": 0.143,
-            "zoom": 2.0
+            "y": 0.143
           },
-          "showOnMap": true,
 
           "type": "tool",
           "unobtainable": true
@@ -1747,12 +1491,9 @@
           "link": "https://hollowknight.wiki/w/Conchcutter",
           "mapCategory": "red-tools",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.095,
-            "y": 0.351,
-            "zoom": 2.0
+            "y": 0.351
           },
-          "showOnMap": true,
 
           "type": "tool"
         },
@@ -1766,12 +1507,9 @@
           "link": "https://hollowknight.wiki/w/Delver's_Drill",
           "mapCategory": "red-tools",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.409,
-            "y": 0.495,
-            "zoom": 2.0
+            "y": 0.495
           },
-          "showOnMap": true,
 
           "type": "tool"
         },
@@ -1785,12 +1523,9 @@
           "link": "https://hollowknight.wiki/w/Cogwork_Wheel",
           "mapCategory": "red-tools",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.53,
-            "y": 0.392,
-            "zoom": 2.0
+            "y": 0.392
           },
-          "showOnMap": true,
 
           "type": "tool"
         },
@@ -1804,12 +1539,9 @@
           "link": "https://hollowknight.wiki/w/Voltvessels",
           "mapCategory": "red-tools",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.594,
-            "y": 0.189,
-            "zoom": 2.0
+            "y": 0.189
           },
-          "showOnMap": true,
 
           "type": "tool"
         },
@@ -1823,12 +1555,9 @@
           "link": "https://hollowknight.wiki/w/Cogfly",
           "mapCategory": "red-tools",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.452,
-            "y": 0.194,
-            "zoom": 2.0
+            "y": 0.194
           },
-          "showOnMap": true,
 
           "type": "tool"
         },
@@ -1842,12 +1571,9 @@
           "link": "https://hollowknight.wiki/w/Rosary_Cannon",
           "mapCategory": "red-tools",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.454,
-            "y": 0.235,
-            "zoom": 2.0
+            "y": 0.235
           },
-          "showOnMap": true,
 
           "type": "tool"
         },
@@ -1861,12 +1587,9 @@
           "link": "https://hollowknight.wiki/w/Flintslate",
           "mapCategory": "red-tools",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.612,
-            "y": 0.742,
-            "zoom": 2.0
+            "y": 0.742
           },
-          "showOnMap": true,
 
           "type": "tool"
         },
@@ -1880,12 +1603,9 @@
           "link": "https://hollowknight.wiki/w/Plasmium_Phial",
           "mapCategory": "red-tools",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.133,
-            "y": 0.63,
-            "zoom": 2.0
+            "y": 0.63
           },
-          "showOnMap": true,
 
           "type": "tool"
         },
@@ -1899,12 +1619,9 @@
           "link": "https://hollowknight.wiki/w/Flea_Brew",
           "mapCategory": "red-tools",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.486,
-            "y": 0.6,
-            "zoom": 2.0
+            "y": 0.6
           },
-          "showOnMap": true,
           "type": "tool"
         },
         {
@@ -1947,12 +1664,9 @@
           "link": "https://hollowknight.wiki/w/Druid's_Eye",
           "mapCategory": "blue-tools",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.288,
-            "y": 0.651,
-            "zoom": 2.0
+            "y": 0.651
           },
-          "showOnMap": true,
           "type": "tool"
         },
         {
@@ -1965,12 +1679,9 @@
           "link": "https://hollowknight.wiki/w/Druid's_Eyes",
           "mapCategory": "blue-tools",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.294,
-            "y": 0.655,
-            "zoom": 2.0
+            "y": 0.655
           },
-          "showOnMap": true,
 
           "type": "tool",
           "upgradeOf": "blue-druids-eye"
@@ -1985,12 +1696,9 @@
           "link": "https://hollowknight.wiki/w/Magma_Bell",
           "mapCategory": "blue-tools",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.566,
-            "y": 0.744,
-            "zoom": 2.0
+            "y": 0.744
           },
-          "showOnMap": true,
 
           "type": "tool"
         },
@@ -2004,12 +1712,9 @@
           "link": "https://hollowknight.wiki/w/Warding_Bell",
           "mapCategory": "blue-tools",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.673,
-            "y": 0.741,
-            "zoom": 2.0
+            "y": 0.741
           },
-          "showOnMap": true,
 
           "type": "tool"
         },
@@ -2023,12 +1728,9 @@
           "link": "https://hollowknight.wiki/w/Pollip_Pouch",
           "mapCategory": "blue-tools",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.327,
-            "y": 0.58,
-            "zoom": 2.0
+            "y": 0.58
           },
-          "showOnMap": true,
 
           "type": "tool"
         },
@@ -2042,12 +1744,9 @@
           "link": "https://hollowknight.wiki/w/Fractured_Mask",
           "mapCategory": "blue-tools",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.558,
-            "y": 0.638,
-            "zoom": 2.0
+            "y": 0.638
           },
-          "showOnMap": true,
 
           "type": "tool"
         },
@@ -2061,12 +1760,9 @@
           "link": "https://hollowknight.wiki/w/Multibinder",
           "mapCategory": "blue-tools",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.441,
-            "y": 0.602,
-            "zoom": 2.0
+            "y": 0.602
           },
-          "showOnMap": true,
 
           "type": "tool"
         },
@@ -2080,12 +1776,9 @@
           "link": "https://hollowknight.wiki/w/Weavelight",
           "mapCategory": "blue-tools",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.178,
-            "y": 0.778,
-            "zoom": 2.0
+            "y": 0.778
           },
-          "showOnMap": true,
 
           "type": "tool"
         },
@@ -2099,12 +1792,9 @@
           "link": "https://hollowknight.wiki/w/Sawtooth_Circlet",
           "mapCategory": "blue-tools",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.536,
-            "y": 0.404,
-            "zoom": 2.0
+            "y": 0.404
           },
-          "showOnMap": true,
 
           "type": "tool"
         },
@@ -2118,12 +1808,9 @@
           "link": "https://hollowknight.wiki/w/Injector_Band",
           "mapCategory": "blue-tools",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.512,
-            "y": 0.368,
-            "zoom": 2.0
+            "y": 0.368
           },
-          "showOnMap": true,
 
           "type": "tool"
         },
@@ -2137,12 +1824,9 @@
           "link": "https://hollowknight.wiki/w/Spool_Extender",
           "mapCategory": "blue-tools",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.622,
-            "y": 0.252,
-            "zoom": 2.0
+            "y": 0.252
           },
-          "showOnMap": true,
 
           "type": "tool"
         },
@@ -2156,12 +1840,9 @@
           "link": "https://hollowknight.wiki/w/Reserve_Bind",
           "mapCategory": "blue-tools",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.484,
-            "y": 0.226,
-            "zoom": 2.0
+            "y": 0.226
           },
-          "showOnMap": true,
 
           "type": "tool"
         },
@@ -2175,12 +1856,9 @@
           "link": "https://hollowknight.wiki/w/Claw_Mirror",
           "mapCategory": "blue-tools",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.574,
-            "y": 0.33,
-            "zoom": 2.0
+            "y": 0.33
           },
-          "showOnMap": true,
 
           "type": "tool"
         },
@@ -2206,12 +1884,9 @@
           "link": "https://hollowknight.wiki/w/Memory_Crystal",
           "mapCategory": "blue-tools",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.114,
-            "y": 0.306,
-            "zoom": 2.0
+            "y": 0.306
           },
-          "showOnMap": true,
 
           "type": "tool"
         },
@@ -2225,12 +1900,9 @@
           "link": "https://hollowknight.wiki/w/Snitch_Pick",
           "mapCategory": "blue-tools",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.156,
-            "y": 0.442,
-            "zoom": 2.0
+            "y": 0.442
           },
-          "showOnMap": true,
 
           "type": "tool"
         },
@@ -2244,12 +1916,9 @@
           "link": "https://hollowknight.wiki/w/Volt_Filament",
           "mapCategory": "blue-tools",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.179,
-            "y": 0.333,
-            "zoom": 2.0
+            "y": 0.333
           },
-          "showOnMap": true,
 
           "type": "tool"
         },
@@ -2263,12 +1932,9 @@
           "link": "https://hollowknight.wiki/w/Quick_Sling",
           "mapCategory": "blue-tools",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.752,
-            "y": 0.356,
-            "zoom": 2.0
+            "y": 0.356
           },
-          "showOnMap": true,
 
           "type": "tool"
         },
@@ -2282,12 +1948,9 @@
           "link": "https://hollowknight.wiki/w/Wreath_of_Purity",
           "mapCategory": "blue-tools",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.803,
-            "y": 0.251,
-            "zoom": 2.0
+            "y": 0.251
           },
-          "showOnMap": true,
 
           "type": "tool"
         },
@@ -2301,12 +1964,9 @@
           "link": "https://hollowknight.wiki/w/Longclaw",
           "mapCategory": "blue-tools",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.71,
-            "y": 0.269,
-            "zoom": 2.0
+            "y": 0.269
           },
-          "showOnMap": true,
 
           "type": "tool"
         },
@@ -2320,12 +1980,9 @@
           "link": "https://hollowknight.wiki/w/Wispfire_Lantern",
           "mapCategory": "blue-tools",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.423,
-            "y": 0.493,
-            "zoom": 2.0
+            "y": 0.493
           },
-          "showOnMap": true,
 
           "type": "tool"
         },
@@ -2339,12 +1996,9 @@
           "link": "https://hollowknight.wiki/w/Egg_of_Flealia",
           "mapCategory": "blue-tools",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.85,
-            "y": 0.266,
-            "zoom": 2.0
+            "y": 0.266
           },
-          "showOnMap": true,
 
           "type": "tool"
         },
@@ -2358,12 +2012,9 @@
           "link": "https://hollowknight.wiki/w/Pin_Badge",
           "mapCategory": "blue-tools",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.227,
-            "y": 0.184,
-            "zoom": 2.0
+            "y": 0.184
           },
-          "showOnMap": true,
           "type": "tool"
         },
         {
@@ -2406,12 +2057,9 @@
           "link": "https://hollowknight.wiki/w/Compass",
           "mapCategory": "yellow-tools",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.28,
-            "y": 0.679,
-            "zoom": 2.0
+            "y": 0.679
           },
-          "showOnMap": true,
 
           "type": "tool"
         },
@@ -2425,12 +2073,9 @@
           "link": "https://hollowknight.wiki/w/Shard_Pendant",
           "mapCategory": "yellow-tools",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.329,
-            "y": 0.692,
-            "zoom": 2.0
+            "y": 0.692
           },
-          "showOnMap": true,
 
           "type": "tool"
         },
@@ -2444,12 +2089,9 @@
           "link": "https://hollowknight.wiki/w/Magnetite_Brooch",
           "mapCategory": "yellow-tools",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.249,
-            "y": 0.717,
-            "zoom": 2.0
+            "y": 0.717
           },
-          "showOnMap": true,
 
           "type": "tool"
         },
@@ -2463,12 +2105,9 @@
           "link": "https://hollowknight.wiki/w/Weighted_Belt",
           "mapCategory": "yellow-tools",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.716,
-            "y": 0.674,
-            "zoom": 2.0
+            "y": 0.674
           },
-          "showOnMap": true,
 
           "type": "tool"
         },
@@ -2482,12 +2121,9 @@
           "link": "https://hollowknight.wiki/w/Barbed_Bracelet",
           "mapCategory": "yellow-tools",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.695,
-            "y": 0.541,
-            "zoom": 2.0
+            "y": 0.541
           },
-          "showOnMap": true,
 
           "type": "tool"
         },
@@ -2501,13 +2137,10 @@
           "link": "https://hollowknight.wiki/w/Dead_Bug's_Purse",
           "mapCategory": "yellow-tools",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.176,
-            "y": 0.628,
-            "zoom": 2.0
+            "y": 0.628
           },
           "mode": "normal",
-          "showOnMap": true,
 
           "type": "tool"
         },
@@ -2521,13 +2154,10 @@
           "link": "https://hollowknight.wiki/w/Shell_Satchel",
           "mapCategory": "yellow-tools",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.176,
-            "y": 0.628,
-            "zoom": 2.0
+            "y": 0.628
           },
           "mode": "steel",
-          "showOnMap": true,
 
           "type": "tool"
         },
@@ -2541,12 +2171,9 @@
           "link": "https://hollowknight.wiki/w/Magnetite_Dice",
           "mapCategory": "yellow-tools",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.128,
-            "y": 0.464,
-            "zoom": 2.0
+            "y": 0.464
           },
-          "showOnMap": true,
 
           "type": "tool"
         },
@@ -2560,12 +2187,9 @@
           "link": "https://hollowknight.wiki/w/Scuttlebrace",
           "mapCategory": "yellow-tools",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.53,
-            "y": 0.391,
-            "zoom": 2.0
+            "y": 0.391
           },
-          "showOnMap": true,
 
           "type": "tool"
         },
@@ -2579,12 +2203,9 @@
           "link": "https://hollowknight.wiki/w/Ascendant's_Grip",
           "mapCategory": "yellow-tools",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.613,
-            "y": 0.241,
-            "zoom": 2.0
+            "y": 0.241
           },
-          "showOnMap": true,
 
           "type": "tool"
         },
@@ -2598,12 +2219,9 @@
           "link": "https://hollowknight.wiki/w/Spider_Strings",
           "mapCategory": "yellow-tools",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.619,
-            "y": 0.242,
-            "zoom": 2.0
+            "y": 0.242
           },
-          "showOnMap": true,
 
           "type": "tool"
         },
@@ -2617,12 +2235,9 @@
           "link": "https://hollowknight.wiki/w/Silkspeed_Anklets",
           "mapCategory": "yellow-tools",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.89,
-            "y": 0.758,
-            "zoom": 2.0
+            "y": 0.758
           },
-          "showOnMap": true,
 
           "type": "tool"
         },
@@ -2636,12 +2251,9 @@
           "link": "https://hollowknight.wiki/w/Thief's_Mark",
           "mapCategory": "yellow-tools",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.171,
-            "y": 0.435,
-            "zoom": 2.0
+            "y": 0.435
           },
-          "showOnMap": true,
           "type": "tool"
         },
         {

@@ -14,13 +14,10 @@
           "link": "https://hollowknight.wiki/w/Rhinogrund",
           "mapCategory": "rhinogrund",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.73,
-            "y": 0.678,
-            "zoom": 2.0
+            "y": 0.678
           },
           "missable": true,
-          "showOnMap": true,
           "type": "boss"
         },
         {
@@ -33,13 +30,10 @@
           "link": "https://hollowknight.wiki/w/Rhinogrund",
           "mapCategory": "rhinogrund",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.572,
-            "y": 0.223,
-            "zoom": 2.0
+            "y": 0.223
           },
           "scene": "Arborium_02",
-          "showOnMap": true,
           "type": "sceneBool"
         },
         {
@@ -52,13 +46,10 @@
           "link": "https://hollowknight.wiki/w/Rhinogrund",
           "mapCategory": "rhinogrund",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.645,
-            "y": 0.724,
-            "zoom": 2.0
+            "y": 0.724
           },
           "scene": "Bone_East_02b",
-          "showOnMap": true,
           "type": "sceneBool"
         }
       ],
@@ -77,14 +68,11 @@
           "link": "https://hollowknight.wiki/w/Covetous_Pilgrim",
           "mapCategory": "covetous-Pilgrim",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.273,
-            "y": 0.587,
-            "zoom": 2.0
+            "y": 0.587
           },
           "missable": true,
           "scene": "Shellgrave",
-          "showOnMap": true,
           "type": "sceneBool"
         },
         {
@@ -97,13 +85,10 @@
           "link": "https://hollowknight.wiki/w/Covetous_Pilgrim",
           "mapCategory": "covetous-Pilgrim",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.751,
-            "y": 0.409,
-            "zoom": 2.0
+            "y": 0.409
           },
           "scene": "Shadow_23",
-          "showOnMap": true,
           "type": "sceneBool"
         },
         {
@@ -116,13 +101,10 @@
           "link": "https://hollowknight.wiki/w/Covetous_Pilgrim",
           "mapCategory": "covetous-Pilgrim",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.126,
-            "y": 0.726,
-            "zoom": 2.0
+            "y": 0.726
           },
           "scene": "Bonegrave",
-          "showOnMap": true,
           "type": "sceneBool"
         }
       ],
@@ -141,13 +123,10 @@
           "link": "https://hollowknight.wiki/w/Void_Mass",
           "mapCategory": "void-masses",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.334,
-            "y": 0.71,
-            "zoom": 2.0
+            "y": 0.71
           },
           "scene": "Bone_02",
-          "showOnMap": true,
           "type": "sceneBool"
         },
         {
@@ -160,13 +139,10 @@
           "link": "https://hollowknight.wiki/w/Void_Mass",
           "mapCategory": "void-masses",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.28,
-            "y": 0.683,
-            "zoom": 2.0
+            "y": 0.683
           },
           "scene": "Bone_04",
-          "showOnMap": true,
           "type": "sceneBool"
         },
         {
@@ -179,13 +155,10 @@
           "link": "https://hollowknight.wiki/w/Void_Mass",
           "mapCategory": "void-masses",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.268,
-            "y": 0.65,
-            "zoom": 2.0
+            "y": 0.65
           },
           "scene": "Mosstown_02",
-          "showOnMap": true,
           "type": "sceneBool"
         },
         {
@@ -198,13 +171,10 @@
           "link": "https://hollowknight.wiki/w/Void_Mass",
           "mapCategory": "void-masses",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.406,
-            "y": 0.661,
-            "zoom": 2.0
+            "y": 0.661
           },
           "scene": "Bone_07",
-          "showOnMap": true,
           "type": "sceneBool"
         },
         {
@@ -217,13 +187,10 @@
           "link": "https://hollowknight.wiki/w/Void_Mass",
           "mapCategory": "void-masses",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.456,
-            "y": 0.712,
-            "zoom": 2.0
+            "y": 0.712
           },
           "scene": "Bone_09",
-          "showOnMap": true,
           "type": "sceneBool"
         },
         {
@@ -236,13 +203,10 @@
           "link": "https://hollowknight.wiki/w/Void_Mass",
           "mapCategory": "void-masses",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.558,
-            "y": 0.696,
-            "zoom": 2.0
+            "y": 0.696
           },
           "scene": "Bone_East_05",
-          "showOnMap": true,
           "type": "sceneBool"
         },
         {
@@ -255,13 +219,10 @@
           "link": "https://hollowknight.wiki/w/Void_Mass",
           "mapCategory": "void-masses",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.58,
-            "y": 0.707,
-            "zoom": 2.0
+            "y": 0.707
           },
           "scene": "Bone_East_03",
-          "showOnMap": true,
           "type": "sceneBool"
         },
         {
@@ -274,13 +235,10 @@
           "link": "https://hollowknight.wiki/w/Void_Mass",
           "mapCategory": "void-masses",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.576,
-            "y": 0.673,
-            "zoom": 2.0
+            "y": 0.673
           },
           "scene": "Ant_05b",
-          "showOnMap": true,
           "type": "sceneBool"
         },
         {
@@ -293,13 +251,10 @@
           "link": "https://hollowknight.wiki/w/Void_Mass",
           "mapCategory": "void-masses",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.495,
-            "y": 0.663,
-            "zoom": 2.0
+            "y": 0.663
           },
           "scene": "Ant_04_left",
-          "showOnMap": true,
           "type": "sceneBool"
         },
         {
@@ -312,13 +267,10 @@
           "link": "https://hollowknight.wiki/w/Void_Mass",
           "mapCategory": "void-masses",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.714,
-            "y": 0.524,
-            "zoom": 2.0
+            "y": 0.524
           },
           "scene": "Greymoor_02",
-          "showOnMap": true,
           "type": "sceneBool"
         },
         {
@@ -331,13 +283,10 @@
           "link": "https://hollowknight.wiki/w/Void_Mass",
           "mapCategory": "void-masses",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.507,
-            "y": 0.59,
-            "zoom": 2.0
+            "y": 0.59
           },
           "scene": "Greymoor_07",
-          "showOnMap": true,
           "type": "sceneBool"
         },
         {
@@ -350,13 +299,10 @@
           "link": "https://hollowknight.wiki/w/Void_Mass",
           "mapCategory": "void-masses",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.537,
-            "y": 0.597,
-            "zoom": 2.0
+            "y": 0.597
           },
           "scene": "Greymoor_16",
-          "showOnMap": true,
           "type": "sceneBool"
         },
         {
@@ -369,13 +315,10 @@
           "link": "https://hollowknight.wiki/w/Void_Mass",
           "mapCategory": "void-masses",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.349,
-            "y": 0.578,
-            "zoom": 2.0
+            "y": 0.578
           },
           "scene": "Shellwood_02",
-          "showOnMap": true,
           "type": "sceneBool"
         },
         {
@@ -388,13 +331,10 @@
           "link": "https://hollowknight.wiki/w/Void_Mass",
           "mapCategory": "void-masses",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.251,
-            "y": 0.598,
-            "zoom": 2.0
+            "y": 0.598
           },
           "scene": "Shellwood_04b",
-          "showOnMap": true,
           "type": "sceneBool"
         },
         {
@@ -407,13 +347,10 @@
           "link": "https://hollowknight.wiki/w/Void_Mass",
           "mapCategory": "void-masses",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.37,
-            "y": 0.579,
-            "zoom": 2.0
+            "y": 0.579
           },
           "scene": "Shellwood_01b",
-          "showOnMap": true,
           "type": "sceneBool"
         },
         {
@@ -426,13 +363,10 @@
           "link": "https://hollowknight.wiki/w/Void_Mass",
           "mapCategory": "void-masses",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.353,
-            "y": 0.506,
-            "zoom": 2.0
+            "y": 0.506
           },
           "scene": "Shellwood_26",
-          "showOnMap": true,
           "type": "sceneBool"
         },
         {
@@ -445,13 +379,10 @@
           "link": "https://hollowknight.wiki/w/Void_Mass",
           "mapCategory": "void-masses",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.391,
-            "y": 0.561,
-            "zoom": 2.0
+            "y": 0.561
           },
           "scene": "Shellwood_15",
-          "showOnMap": true,
           "type": "sceneBool"
         },
         {
@@ -464,13 +395,10 @@
           "link": "https://hollowknight.wiki/w/Void_Mass",
           "mapCategory": "void-masses",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.534,
-            "y": 0.526,
-            "zoom": 2.0
+            "y": 0.526
           },
           "scene": "Greymoor_11",
-          "showOnMap": true,
           "type": "sceneBool"
         },
         {
@@ -483,13 +411,10 @@
           "link": "https://hollowknight.wiki/w/Void_Mass",
           "mapCategory": "void-masses",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.628,
-            "y": 0.551,
-            "zoom": 2.0
+            "y": 0.551
           },
           "scene": "Greymoor_12",
-          "showOnMap": true,
           "type": "sceneBool"
         },
         {
@@ -502,13 +427,10 @@
           "link": "https://hollowknight.wiki/w/Void_Mass",
           "mapCategory": "void-masses",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.684,
-            "y": 0.523,
-            "zoom": 2.0
+            "y": 0.523
           },
           "scene": "Dust_03",
-          "showOnMap": true,
           "type": "sceneBool"
         },
         {
@@ -521,13 +443,10 @@
           "link": "https://hollowknight.wiki/w/Void_Mass",
           "mapCategory": "void-masses",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.652,
-            "y": 0.685,
-            "zoom": 2.0
+            "y": 0.685
           },
           "scene": "Bone_East_17",
-          "showOnMap": true,
           "type": "sceneBool"
         },
         {
@@ -540,13 +459,10 @@
           "link": "https://hollowknight.wiki/w/Void_Mass",
           "mapCategory": "void-masses",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.227,
-            "y": 0.505,
-            "zoom": 2.0
+            "y": 0.505
           },
           "scene": "Coral_12",
-          "showOnMap": true,
           "type": "sceneBool"
         },
         {
@@ -559,13 +475,10 @@
           "link": "https://hollowknight.wiki/w/Void_Mass",
           "mapCategory": "void-masses",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.253,
-            "y": 0.438,
-            "zoom": 2.0
+            "y": 0.438
           },
           "scene": "Coral_32",
-          "showOnMap": true,
           "type": "sceneBool"
         },
         {
@@ -578,13 +491,10 @@
           "link": "https://hollowknight.wiki/w/Void_Mass",
           "mapCategory": "void-masses",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.379,
-            "y": 0.463,
-            "zoom": 2.0
+            "y": 0.463
           },
           "scene": "Under_02",
-          "showOnMap": true,
           "type": "sceneBool"
         },
         {
@@ -597,13 +507,10 @@
           "link": "https://hollowknight.wiki/w/Void_Mass",
           "mapCategory": "void-masses",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.463,
-            "y": 0.441,
-            "zoom": 2.0
+            "y": 0.441
           },
           "scene": "Under_05",
-          "showOnMap": true,
           "type": "sceneBool"
         },
         {
@@ -616,13 +523,10 @@
           "link": "https://hollowknight.wiki/w/Void_Mass",
           "mapCategory": "void-masses",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.353,
-            "y": 0.373,
-            "zoom": 2.0
+            "y": 0.373
           },
           "scene": "Song_01",
-          "showOnMap": true,
           "type": "sceneBool"
         },
         {
@@ -635,13 +539,10 @@
           "link": "https://hollowknight.wiki/w/Void_Mass",
           "mapCategory": "void-masses",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.46,
-            "y": 0.334,
-            "zoom": 2.0
+            "y": 0.334
           },
           "scene": "Song_05",
-          "showOnMap": true,
           "type": "sceneBool"
         },
         {
@@ -654,13 +555,10 @@
           "link": "https://hollowknight.wiki/w/Void_Mass",
           "mapCategory": "void-masses",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.415,
-            "y": 0.271,
-            "zoom": 2.0
+            "y": 0.271
           },
           "scene": "Song_15",
-          "showOnMap": true,
           "type": "sceneBool"
         },
         {
@@ -673,13 +571,10 @@
           "link": "https://hollowknight.wiki/w/Void_Mass",
           "mapCategory": "void-masses",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.368,
-            "y": 0.319,
-            "zoom": 2.0
+            "y": 0.319
           },
           "scene": "Song_04",
-          "showOnMap": true,
           "type": "sceneBool"
         },
         {
@@ -692,13 +587,10 @@
           "link": "https://hollowknight.wiki/w/Void_Mass",
           "mapCategory": "void-masses",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.411,
-            "y": 0.251,
-            "zoom": 2.0
+            "y": 0.251
           },
           "scene": "Song_17",
-          "showOnMap": true,
           "type": "sceneBool"
         },
         {
@@ -711,13 +603,10 @@
           "link": "https://hollowknight.wiki/w/Void_Mass",
           "mapCategory": "void-masses",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.474,
-            "y": 0.323,
-            "zoom": 2.0
+            "y": 0.323
           },
           "scene": "Song_27",
-          "showOnMap": true,
           "type": "sceneBool"
         },
         {
@@ -730,13 +619,10 @@
           "link": "https://hollowknight.wiki/w/Void_Mass",
           "mapCategory": "void-masses",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.616,
-            "y": 0.293,
-            "zoom": 2.0
+            "y": 0.293
           },
           "scene": "Library_04",
-          "showOnMap": true,
           "type": "sceneBool"
         },
         {
@@ -749,13 +635,10 @@
           "link": "https://hollowknight.wiki/w/Void_Mass",
           "mapCategory": "void-masses",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.629,
-            "y": 0.314,
-            "zoom": 2.0
+            "y": 0.314
           },
           "scene": "Library_04",
-          "showOnMap": true,
           "type": "sceneBool"
         },
         {
@@ -768,13 +651,10 @@
           "link": "https://hollowknight.wiki/w/Void_Mass",
           "mapCategory": "void-masses",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.512,
-            "y": 0.301,
-            "zoom": 2.0
+            "y": 0.301
           },
           "scene": "Cog_04",
-          "showOnMap": true,
           "type": "sceneBool"
         },
         {
@@ -787,13 +667,10 @@
           "link": "https://hollowknight.wiki/w/Void_Mass",
           "mapCategory": "void-masses",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.52,
-            "y": 0.428,
-            "zoom": 2.0
+            "y": 0.428
           },
           "scene": "Under_18",
-          "showOnMap": true,
           "type": "sceneBool"
         },
         {
@@ -806,13 +683,10 @@
           "link": "https://hollowknight.wiki/w/Void_Mass",
           "mapCategory": "void-masses",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.748,
-            "y": 0.467,
-            "zoom": 2.0
+            "y": 0.467
           },
           "scene": "Shadow_05",
-          "showOnMap": true,
           "type": "sceneBool"
         },
         {
@@ -825,13 +699,10 @@
           "link": "https://hollowknight.wiki/w/Void_Mass",
           "mapCategory": "void-masses",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.558,
-            "y": 0.695,
-            "zoom": 2.0
+            "y": 0.695
           },
           "scene": "Bone_East_05",
-          "showOnMap": true,
           "type": "sceneBool"
         },
         {
@@ -844,13 +715,10 @@
           "link": "https://hollowknight.wiki/w/Void_Mass",
           "mapCategory": "void-masses",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.649,
-            "y": 0.318,
-            "zoom": 2.0
+            "y": 0.318
           },
           "scene": "Library_06",
-          "showOnMap": true,
           "type": "sceneBool"
         },
         {
@@ -863,13 +731,10 @@
           "link": "https://hollowknight.wiki/w/Void_Mass",
           "mapCategory": "void-masses",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.43,
-            "y": 0.212,
-            "zoom": 2.0
+            "y": 0.212
           },
           "scene": "Hang_03",
-          "showOnMap": true,
           "type": "sceneBool"
         },
         {
@@ -882,13 +747,10 @@
           "link": "https://hollowknight.wiki/w/Void_Mass",
           "mapCategory": "void-masses",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.452,
-            "y": 0.173,
-            "zoom": 2.0
+            "y": 0.173
           },
           "scene": "Hang_13",
-          "showOnMap": true,
           "type": "sceneBool"
         },
         {
@@ -901,13 +763,10 @@
           "link": "https://hollowknight.wiki/w/Void_Mass",
           "mapCategory": "void-masses",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.218,
-            "y": 0.779,
-            "zoom": 2.0
+            "y": 0.779
           },
           "scene": "Weave_03",
-          "showOnMap": true,
           "type": "sceneBool"
         },
         {
@@ -920,13 +779,10 @@
           "link": "https://hollowknight.wiki/w/Void_Mass",
           "mapCategory": "void-masses",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.515,
-            "y": 0.768,
-            "zoom": 2.0
+            "y": 0.768
           },
           "scene": "Dock_04",
-          "showOnMap": true,
           "type": "sceneBool"
         },
         {
@@ -939,13 +795,10 @@
           "link": "https://hollowknight.wiki/w/Void_Mass",
           "mapCategory": "void-masses",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.305,
-            "y": 0.481,
-            "zoom": 2.0
+            "y": 0.481
           },
           "scene": "Under_27",
-          "showOnMap": true,
           "type": "sceneBool"
         },
         {
@@ -958,13 +811,10 @@
           "link": "https://hollowknight.wiki/w/Void_Mass",
           "mapCategory": "void-masses",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.165,
-            "y": 0.494,
-            "zoom": 2.0
+            "y": 0.494
           },
           "scene": "Coral_11",
-          "showOnMap": true,
           "type": "sceneBool"
         },
         {
@@ -977,13 +827,10 @@
           "link": "https://hollowknight.wiki/w/Void_Mass",
           "mapCategory": "void-masses",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.802,
-            "y": 0.647,
-            "zoom": 2.0
+            "y": 0.647
           },
           "scene": "Bone_East_26",
-          "showOnMap": true,
           "type": "sceneBool"
         },
         {
@@ -996,13 +843,10 @@
           "link": "https://hollowknight.wiki/w/Void_Mass",
           "mapCategory": "void-masses",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.669,
-            "y": 0.725,
-            "zoom": 2.0
+            "y": 0.725
           },
           "scene": "Bone_East_02b",
-          "showOnMap": true,
           "type": "sceneBool"
         },
         {
@@ -1015,13 +859,10 @@
           "link": "https://hollowknight.wiki/w/Void_Mass",
           "mapCategory": "void-masses",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.746,
-            "y": 0.508,
-            "zoom": 2.0
+            "y": 0.508
           },
           "mode": "normal",
-          "showOnMap": true,
           "type": "flag"
         }
       ],
@@ -1040,15 +881,12 @@
           "link": "https://hollowknight.wiki/w/Shardillard#Location",
           "mapCategory": "shardillard",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.569,
-            "y": 0.709,
-            "zoom": 2.0
+            "y": 0.709
           },
           "maximum": -1,
           "required": -1,
           "scene": "Bone_East_03",
-          "showOnMap": true,
           "type": "sceneInt"
         },
         {
@@ -1061,15 +899,12 @@
           "link": "https://hollowknight.wiki/w/Shardillard#Location",
           "mapCategory": "shardillard",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.734,
-            "y": 0.533,
-            "zoom": 2.0
+            "y": 0.533
           },
           "maximum": -1,
           "required": -1,
           "scene": "Greymoor_17",
-          "showOnMap": true,
           "type": "sceneInt"
         },
         {
@@ -1082,15 +917,12 @@
           "link": "https://hollowknight.wiki/w/Shardillard#Location",
           "mapCategory": "shardillard",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.261,
-            "y": 0.403,
-            "zoom": 2.0
+            "y": 0.403
           },
           "maximum": -1,
           "required": -1,
           "scene": "Coral_38",
-          "showOnMap": true,
           "type": "sceneInt"
         },
         {
@@ -1103,15 +935,12 @@
           "link": "https://hollowknight.wiki/w/Shardillard#Location",
           "mapCategory": "shardillard",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.319,
-            "y": 0.64,
-            "zoom": 2.0
+            "y": 0.64
           },
           "maximum": -1,
           "required": -1,
           "scene": "Bone_06",
-          "showOnMap": true,
           "type": "sceneInt"
         },
         {
@@ -1124,15 +953,12 @@
           "link": "https://hollowknight.wiki/w/Shardillard#Location",
           "mapCategory": "shardillard",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.378,
-            "y": 0.669,
-            "zoom": 2.0
+            "y": 0.669
           },
           "maximum": -1,
           "required": -1,
           "scene": "Bone_14",
-          "showOnMap": true,
           "type": "sceneInt"
         },
         {
@@ -1145,15 +971,12 @@
           "link": "https://hollowknight.wiki/w/Shardillard#Location",
           "mapCategory": "shardillard",
           "mapViewer": {
-            "src": "assets/ui/labelled_map_act3.png",
             "x": 0.796,
-            "y": 0.736,
-            "zoom": 2.0
+            "y": 0.736
           },
           "maximum": -1,
           "required": -1,
           "scene": "Bone_East_14",
-          "showOnMap": true,
           "type": "sceneInt"
         }
       ],

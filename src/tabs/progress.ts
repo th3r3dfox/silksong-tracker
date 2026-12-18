@@ -326,16 +326,6 @@ function renderGenericGrid(
   let renderedCount = 0;
 
   for (const { item, result, excludedByGroup } of cards) {
-    let flag: string | undefined;
-    if (item.type === "sceneVisited" || item.type === "anyOf") {
-      flag = undefined;
-    } else if (item.type === "key" && "flags" in item && item.flags) {
-      flag = item.flags.join("|");
-    } else {
-      const { flag: itemFlag } = item;
-      flag = itemFlag;
-    }
-
     const div = document.createElement("div");
     div.className = "boss";
 
@@ -353,11 +343,6 @@ function renderGenericGrid(
     actLabel.className = `act-label act-${item.act}`;
     actLabel.textContent = `ACT ${ROMAN_ACTS[item.act]}`;
     div.append(actLabel);
-
-    div.dataset["flag"] = flag;
-    if (typeof item.group === "string" && item.group.trim() !== "") {
-      div.dataset["group"] = item.group;
-    }
 
     const img = document.createElement("img");
     img.alt = item.label;
