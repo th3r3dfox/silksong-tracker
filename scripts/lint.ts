@@ -406,7 +406,7 @@ await lintCommands(import.meta.dirname, [
     "check for unused guide CSS",
     // eslint-disable-next-line unicorn/prefer-top-level-await
     checkForUnusedCSS("public/assets/css/guide.css", [
-      "scripts/generate-guides.ts",
+      "scripts/render-guides.ts",
     ]),
   ],
 
