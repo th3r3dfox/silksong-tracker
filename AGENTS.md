@@ -4,6 +4,8 @@ This page is for [AI agents](https://agents.md/).
 
 - Read [the main README.md](README.md) file.
 - Read [the technical documentation](docs/overview.md) for the project.
+- The decompiled game code is in `/tmp/claude-1000/-home-james-repositories-silksong-tracker/6e6b01fe-8026-46fa-a3b3-3b39d7e2bd9b/scratchpad/decomp`. It is a temporary directory, so if it is missing, regenerate it with: `ilspycmd -p -o <output-dir> "/mnt/c/Program Files (x86)/Steam/steamapps/common/Hollow Knight Silksong/Hollow Knight Silksong_Data/Managed/Assembly-CSharp.dll"`
+- When adding or removing things from the tracker, or fixing bugs, analyze the decompiled game code (and the game's data assets, if needed) to confirm that the request or bug report is actually accurate before making the change.
 - Run `npm run lint` after every change to ensure that you adhere to the project's standards.
 - Run `npm run format` to automatically format all files with Prettier and ESLint.
 - Only include a code comment if it is explaining complicated code or is otherwise not obvious from the actual code itself.
