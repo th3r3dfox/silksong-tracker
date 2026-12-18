@@ -71,27 +71,40 @@ const crestSlotSchema = z.object({
   slotIndex: z.int(),
 });
 
+/** Adds the kind of a leaf, which the JSON leaves out, so that a leaf can be read with a switch. */
+function leafKind<const K extends string, S extends z.ZodRawShape>(
+  kind: K,
+  shape: S,
+) {
+  return z.object(shape).transform((leaf) => ({
+    ...leaf,
+    kind,
+  }));
+}
+
 const baseLeafSchema = z.union([
   /** The number of these tracker items that count as obtained. */
-  z.object({ items: stringsSchema }),
-  z.object({ playerDataBool: z.string() }),
-  z.object({
+  leafKind("items", { items: stringsSchema }),
+  leafKind("playerDataBool", { playerDataBool: z.string() }),
+  leafKind("playerDataInt", {
     offset: z.int().optional(),
     playerDataInt: z.string(),
   }),
   /** 1 unless the player data field has one of these values. */
-  z.object({ playerDataNotIn: fieldValuesSchema }),
+  leafKind("playerDataNotIn", { playerDataNotIn: fieldValuesSchema }),
   /** The amount of a collectable held. */
-  z.object({ collectable: z.string() }),
-  z.object({ tool: z.string() }),
-  z.object({ sceneBool: sceneFlagSchema }),
+  leafKind("collectable", { collectable: z.string() }),
+  leafKind("tool", { tool: z.string() }),
+  leafKind("sceneBool", { sceneBool: sceneFlagSchema }),
   /** Whether a slot of an unlocked crest is unlocked. */
-  z.object({ crestSlot: crestSlotSchema }),
+  leafKind("crestSlot", { crestSlot: crestSlotSchema }),
   /** The number of unlocked slots of these crests (the unlocked ones). */
-  z.object({ crestSlotCount: stringsSchema }),
-  z.object({ mode: z.enum(["normal", "steel"]) }),
-  z.object({ value: z.boolean() }),
+  leafKind("crestSlotCount", { crestSlotCount: stringsSchema }),
+  leafKind("mode", { mode: z.enum(["normal", "steel"]) }),
+  leafKind("value", { value: z.boolean() }),
 ]);
+
+type BaseLeaf = z.infer<typeof baseLeafSchema>;
 
 /** "scale" is the count that a met member stands for, instead of its own count. */
 const anyOfMemberSchema = z.intersection(
@@ -101,7 +114,7 @@ const anyOfMemberSchema = z.intersection(
 
 const leafSchema = z.union([
   baseLeafSchema,
-  z.object({ anyOf: z.array(anyOfMemberSchema).readonly() }),
+  leafKind("anyOf", { anyOf: z.array(anyOfMemberSchema).readonly() }),
 ]);
 
 const leafEntrySchema = z.intersection(
@@ -163,70 +176,88 @@ function getCrestSlots(
   return slots.success ? slots.data : [];
 }
 
-function getBaseLeafCount(
-  leaf: z.infer<typeof baseLeafSchema>,
-  input: ReachabilityInput,
+function getBaseLeafCount(leaf: BaseLeaf, input: ReachabilityInput): number {
+  switch (leaf.kind) {
+    case "items": {
+      return leaf.items.filter((id) => isDone(input.items, id)).length;
+    }
+
+    case "mode": {
+      return (input.mode ?? "normal") === leaf.mode ? 1 : 0;
+    }
+
+    case "value": {
+      return leaf.value ? 1 : 0;
+    }
+
+    default: {
+      // Without a save (manual mode only), what only a save can tell is assumed to be had, so that
+      // nothing is shown as out of reach because of it.
+      return input.save === undefined
+        ? Infinity
+        : getSaveLeafCount(leaf, input.save);
+    }
+  }
+}
+
+function getSaveLeafCount(
+  leaf: Exclude<BaseLeaf, { kind: "items" | "mode" | "value" }>,
+  save: SaveContext,
 ): number {
-  if ("items" in leaf) {
-    return leaf.items.filter((id) => isDone(input.items, id)).length;
-  }
-  if ("mode" in leaf) {
-    return (input.mode ?? "normal") === leaf.mode ? 1 : 0;
-  }
-  if ("value" in leaf) {
-    return leaf.value ? 1 : 0;
-  }
-  // Without a save (manual mode only), what only a save can tell is assumed to be had, so that
-  // nothing is shown as out of reach because of it.
-  const { save } = input;
-  if (save === undefined) {
-    return Infinity;
-  }
-  if ("playerDataBool" in leaf) {
-    return getPlayerValue(save, leaf.playerDataBool) === true ? 1 : 0;
-  }
-  if ("playerDataInt" in leaf) {
-    const value = getPlayerValue(save, leaf.playerDataInt);
-    return typeof value === "number"
-      ? Math.max(0, value + (leaf.offset ?? 0))
-      : 0;
-  }
-  if ("playerDataNotIn" in leaf) {
-    const value = getPlayerValue(save, leaf.playerDataNotIn.field);
-    return value === undefined
-      || leaf.playerDataNotIn.values.some((excluded) => excluded === value)
-      ? 0
-      : 1;
-  }
-  if ("collectable" in leaf) {
-    return Math.max(0, getCollectableAmount(save, leaf.collectable) ?? 0);
-  }
-  if ("tool" in leaf) {
-    return isToolUnlocked(save, leaf.tool) ? 1 : 0;
-  }
-  if ("sceneBool" in leaf) {
-    return isSceneBoolSet(save, leaf.sceneBool.scene, leaf.sceneBool.id)
-      ? 1
-      : 0;
-  }
-  if ("crestSlot" in leaf) {
-    const slot = getCrestSlots(save, leaf.crestSlot.crest)[
-      leaf.crestSlot.slotIndex
-    ];
-    return slot?.IsUnlocked === true ? 1 : 0;
-  }
-  return "crestSlotCount" in leaf
-    ? leaf.crestSlotCount.reduce(
+  switch (leaf.kind) {
+    case "playerDataBool": {
+      return getPlayerValue(save, leaf.playerDataBool) === true ? 1 : 0;
+    }
+
+    case "playerDataInt": {
+      const value = getPlayerValue(save, leaf.playerDataInt);
+      return typeof value === "number"
+        ? Math.max(0, value + (leaf.offset ?? 0))
+        : 0;
+    }
+
+    case "playerDataNotIn": {
+      const value = getPlayerValue(save, leaf.playerDataNotIn.field);
+      return value === undefined
+        || leaf.playerDataNotIn.values.some((excluded) => excluded === value)
+        ? 0
+        : 1;
+    }
+
+    case "collectable": {
+      return Math.max(0, getCollectableAmount(save, leaf.collectable) ?? 0);
+    }
+
+    case "tool": {
+      return isToolUnlocked(save, leaf.tool) ? 1 : 0;
+    }
+
+    case "sceneBool": {
+      return isSceneBoolSet(save, leaf.sceneBool.scene, leaf.sceneBool.id)
+        ? 1
+        : 0;
+    }
+
+    case "crestSlot": {
+      const slot = getCrestSlots(save, leaf.crestSlot.crest)[
+        leaf.crestSlot.slotIndex
+      ];
+      return slot?.IsUnlocked === true ? 1 : 0;
+    }
+
+    case "crestSlotCount": {
+      return leaf.crestSlotCount.reduce(
         (sum, crest) =>
           sum
           + getCrestSlots(save, crest).filter((slot) => slot.IsUnlocked).length,
         0,
-      )
-    : 0;
+      );
+    }
+  }
 }
 
 function getLeafCount(leaf: Leaf, input: ReachabilityInput): number {
-  if ("anyOf" in leaf) {
+  if (leaf.kind === "anyOf") {
     return Math.max(
       0,
       ...leaf.anyOf.map((member) => {
