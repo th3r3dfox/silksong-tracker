@@ -453,8 +453,8 @@ flag:map-crawl:Wormways Map unlocked=false done=false accepted=false
 flag:map-judgesteps:Blasted Steps Map unlocked=true done=true accepted=false
 flag:map-dustpens:Sinners Road Map unlocked=false done=false accepted=false
 flag:map-hang:High Halls Map unlocked=false done=false accepted=false
-flag:map-halls:Choral Chambers Map #1 unlocked=true done=true accepted=false
-flag:map-halls:Choral Chambers Map #2 unlocked=true done=true accepted=false
+flag:map-halls-1:Choral Chambers Map #1 unlocked=true done=true accepted=false
+flag:map-halls-2:Choral Chambers Map #2 unlocked=true done=true accepted=false
 flag:map-songgate:Grand Gate Map unlocked=false done=false accepted=false
 flag:map-ward:Whiteward Map unlocked=false done=false accepted=false
 flag:map-pharloom-bay-map:Pharloom Bay Map unlocked=false done=false accepted=false
