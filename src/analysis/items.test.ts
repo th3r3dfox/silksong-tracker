@@ -1,0 +1,40 @@
+import { describe, expect, test } from "vitest";
+import { collectAllItems, getManualKey, migrateManualKey } from "./items.ts";
+
+describe("migrateManualKey", () => {
+  test("drops the label from old keys", () => {
+    expect(migrateManualKey("quest:a_vassal_lost:A Vassal Lost")).toBe(
+      "quest:a_vassal_lost",
+    );
+  });
+
+  test("keeps a label that contains a colon out of the key", () => {
+    expect(migrateManualKey("flag:some-id:Label: With Colon")).toBe(
+      "flag:some-id",
+    );
+  });
+
+  test("leaves new keys unchanged", () => {
+    expect(migrateManualKey("journal:lace")).toBe("journal:lace");
+  });
+
+  test("maps the keys of renamed items to their new IDs", () => {
+    expect(migrateManualKey("flag:map-halls:Choral Chambers Map #2")).toBe(
+      "flag:map-halls-2",
+    );
+  });
+
+  test("every renamed key points to an existing item", () => {
+    const keys = new Set(collectAllItems().map((item) => getManualKey(item)));
+    for (const oldKey of [
+      "flag:map-halls:Choral Chambers Map #1",
+      "flag:map-halls:Choral Chambers Map #2",
+      "flag:lost-flea-27:Lost Flea #25",
+      "tool:blue-druids-eye:Druid's Eyes",
+      "sceneVisited:scene-dock-boneeast04b:Bellway #8",
+      "quest:delivery-songclade-supplies:Fleatopia Supplies",
+    ]) {
+      expect(keys.has(migrateManualKey(oldKey))).toBe(true);
+    }
+  });
+});

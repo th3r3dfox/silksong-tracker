@@ -63,7 +63,38 @@ export function collectAllItems(): readonly Item[] {
   );
 }
 
-/** Item IDs are not unique across the data files, so the type and label are included. */
+/**
+ * Item IDs are only unique within a data file. The type is included because a boss and its journal
+ * entry share an ID, while two items with the same type and ID in different files are the same
+ * thing (e.g. a boss listed both in the bosses file and in the journal file).
+ */
 export function getManualKey(item: Item): string {
-  return `${item.type}:${item.id}:${item.label}`;
+  return `${item.type}:${item.id}`;
+}
+
+/** Old keys of items whose ID was changed after the keys stopped including the label. */
+const RENAMED_ITEM_KEYS: ReadonlyMap<string, string> = new Map([
+  ["flag:lost-flea-27:Lost Flea #25", "flag:lost-flea-23"],
+  ["flag:map-halls:Choral Chambers Map #1", "flag:map-halls-1"],
+  ["flag:map-halls:Choral Chambers Map #2", "flag:map-halls-2"],
+  [
+    "quest:delivery-songclade-supplies:Fleatopia Supplies",
+    "quest:delivery-fleatopia-supplies",
+  ],
+  [
+    "sceneVisited:scene-dock-boneeast04b:Bellway #8",
+    "sceneVisited:scene-dock-bellway02",
+  ],
+  ["tool:blue-druids-eye:Druid's Eyes", "tool:blue-druids-eyes"],
+]);
+
+/** Converts a stored key from the old "type:id:label" format, which broke when a label changed. */
+export function migrateManualKey(key: string): string {
+  const renamedKey = RENAMED_ITEM_KEYS.get(key);
+  if (renamedKey !== undefined) {
+    return renamedKey;
+  }
+
+  const [type, id] = key.split(":", 2);
+  return type === undefined || id === undefined ? key : `${type}:${id}`;
 }

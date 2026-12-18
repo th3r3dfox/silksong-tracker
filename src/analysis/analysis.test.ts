@@ -60,7 +60,7 @@ describe("baseline", () => {
       for (const item of collectAllItems()) {
         const { isAccepted, isDone, unlocked } = getResult(item);
         lines.add(
-          `${getManualKey(item)} unlocked=${unlocked} done=${isDone} accepted=${isAccepted}`,
+          `${getManualKey(item)}:${item.label} unlocked=${unlocked} done=${isDone} accepted=${isAccepted}`,
         );
       }
 

@@ -94,6 +94,69 @@ async function checkJSONFiles() {
   });
 
   await Promise.all(fileChecks);
+  await checkSharedItemKeys(jsonFilePaths);
+}
+
+/**
+ * Items with the same type and ID share their manual tracking mark, so when they appear in more
+ * than one file, they must track the same thing.
+ */
+async function checkSharedItemKeys(jsonFilePaths: readonly string[]) {
+  const trackingByKey = new Map<
+    string,
+    { filePath: string; tracking: string }
+  >();
+
+  for (const jsonFilePath of jsonFilePaths) {
+    // eslint-disable-next-line no-await-in-loop
+    const json: unknown = JSON.parse(await readFile(jsonFilePath));
+    if (!isObject(json)) {
+      continue;
+    }
+
+    const { categories } = json;
+    if (!isArray(categories)) {
+      continue;
+    }
+
+    for (const category of categories) {
+      if (!isObject(category)) {
+        continue;
+      }
+
+      const { items } = category;
+      if (!isArray(items)) {
+        continue;
+      }
+
+      for (const item of items) {
+        if (!isObject(item)) {
+          continue;
+        }
+
+        const key = `${String(item["type"])}:${String(item["id"])}`;
+        const tracking = JSON.stringify([
+          item["flag"],
+          item["flags"],
+          item["scene"],
+          item["required"],
+          item["maximum"],
+          item["anyOf"],
+        ]);
+        const existing = trackingByKey.get(key);
+        if (existing === undefined) {
+          trackingByKey.set(key, {
+            filePath: jsonFilePath,
+            tracking,
+          });
+        } else if (existing.tracking !== tracking) {
+          throw new Error(
+            `Item "${key}" in file "${jsonFilePath}" tracks something different than the item with the same type and ID in file "${existing.filePath}".`,
+          );
+        }
+      }
+    }
+  }
 }
 
 /**

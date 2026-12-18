@@ -5,6 +5,7 @@ import {
   getObtainedItemKeys,
   setManualMark,
 } from "../analysis/analyze-save.ts";
+import { migrateManualKey } from "../analysis/items.ts";
 import { getHTMLInputElement } from "../elements.ts";
 import { notifyProgressChanged } from "../progress-events.ts";
 import { renderActiveTab } from "../render-tab.ts";
@@ -128,7 +129,9 @@ function loadMarkedItems(): readonly string[] {
   }
 
   return isArray(parsed)
-    ? parsed.filter((value) => typeof value === "string")
+    ? parsed
+        .filter((value) => typeof value === "string")
+        .map((key) => migrateManualKey(key))
     : [];
 }
 
