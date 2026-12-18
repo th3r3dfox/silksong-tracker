@@ -429,173 +429,241 @@ function escapeNonASCII(json: string): string {
   );
 }
 
-const sourcePath = process.argv[2];
-if (sourcePath === undefined) {
-  throw new Error(
-    "Usage: npm run compile-logic -- <path to APWorld/silksong/map_logic.json>",
-  );
+/** The locations and rooms that the tracker uses, and the nodes that they depend on. */
+interface UsedLogic {
+  readonly locations: ReadonlyMap<string, readonly Alternative[]>;
+  /** The nodes of each room, by scene. */
+  readonly rooms: ReadonlyMap<string, readonly string[]>;
+  readonly usedNodes: ReadonlySet<string>;
 }
 
-const [sourceText, locationsText] = await Promise.all([
-  readFile(sourcePath),
-  readFile(LOCATIONS_PATH),
-]);
-const source = sourceSchema.parse(JSON.parse(sourceText));
-const compiler = new LogicCompiler(source);
-const locationMap = z
-  .record(z.string(), stringsSchema)
-  .parse(JSON.parse(locationsText));
-
-// Collect the locations and rooms that the tracker uses, then the nodes that they depend on.
-const pendingLocations: string[] = [];
-for (const [itemID, locationNames] of Object.entries(locationMap)) {
-  for (const locationName of locationNames) {
-    if (!compiler.hasLocation(locationName)) {
-      throw new Error(
-        `Tracker item "${itemID}" is mapped to an unknown location: ${locationName}`,
-      );
+function getTrackerLocations(
+  compiler: LogicCompiler,
+  locationMap: Readonly<Record<string, readonly string[]>>,
+): readonly string[] {
+  const locationNames: string[] = [];
+  for (const [itemID, names] of Object.entries(locationMap)) {
+    for (const name of names) {
+      if (!compiler.hasLocation(name)) {
+        throw new Error(
+          `Tracker item "${itemID}" is mapped to an unknown location: ${name}`,
+        );
+      }
+      locationNames.push(name);
     }
-    pendingLocations.push(locationName);
   }
+  return locationNames;
 }
 
-const nodesByScene = getNodesByScene(source);
-const rooms = new Map<string, readonly string[]>();
-const pendingNodes: string[] = [];
-for (const scene of [...getTrackerScenes()].toSorted()) {
-  const nodes = (nodesByScene.get(scene.toLowerCase()) ?? []).filter(
-    (node) => compiler.isNode(node) || compiler.getConstant(node) === true,
-  );
-  if (nodes.length === 0) {
-    continue;
-  }
-
-  rooms.set(scene, nodes);
-  pendingNodes.push(...nodes);
-}
-
-const locations = new Map<string, readonly Alternative[]>();
-const usedNodes = new Set<string>();
-
-function visit(alternatives: readonly Alternative[]) {
-  for (const alternative of alternatives) {
-    pendingNodes.push(...alternative.allOf, ...alternative.anyOf);
-    pendingLocations.push(...alternative.requiredLocations);
-  }
-}
-
-while (pendingLocations.length > 0 || pendingNodes.length > 0) {
-  const locationName = pendingLocations.pop();
-  if (locationName !== undefined) {
-    if (!locations.has(locationName)) {
-      const alternatives = compiler.getLocation(locationName);
-      locations.set(locationName, alternatives);
-      visit(alternatives);
+function getTrackerRooms(
+  compiler: LogicCompiler,
+  source: z.infer<typeof sourceSchema>,
+): ReadonlyMap<string, readonly string[]> {
+  const nodesByScene = getNodesByScene(source);
+  const rooms = new Map<string, readonly string[]>();
+  for (const scene of [...getTrackerScenes()].toSorted()) {
+    const nodes = (nodesByScene.get(scene.toLowerCase()) ?? []).filter(
+      (node) => compiler.isNode(node) || compiler.getConstant(node) === true,
+    );
+    if (nodes.length > 0) {
+      rooms.set(scene, nodes);
     }
-    continue;
+  }
+  return rooms;
+}
+
+function collectUsedLogic(
+  compiler: LogicCompiler,
+  source: z.infer<typeof sourceSchema>,
+  locationMap: Readonly<Record<string, readonly string[]>>,
+): UsedLogic {
+  const rooms = getTrackerRooms(compiler, source);
+  const pendingLocations = [...getTrackerLocations(compiler, locationMap)];
+  const pendingNodes = rooms.values().toArray().flat();
+
+  const locations = new Map<string, readonly Alternative[]>();
+  const usedNodes = new Set<string>();
+
+  const visit = (alternatives: readonly Alternative[]) => {
+    for (const alternative of alternatives) {
+      pendingNodes.push(...alternative.allOf, ...alternative.anyOf);
+      pendingLocations.push(...alternative.requiredLocations);
+    }
+  };
+
+  while (pendingLocations.length > 0 || pendingNodes.length > 0) {
+    const locationName = pendingLocations.pop();
+    if (locationName !== undefined) {
+      if (!locations.has(locationName)) {
+        const alternatives = compiler.getLocation(locationName);
+        locations.set(locationName, alternatives);
+        visit(alternatives);
+      }
+      continue;
+    }
+
+    const node = pendingNodes.pop();
+    if (node === undefined || usedNodes.has(node)) {
+      continue;
+    }
+
+    usedNodes.add(node);
+    visit(compiler.getNode(node) ?? []);
   }
 
-  const node = pendingNodes.pop();
-  if (node === undefined || usedNodes.has(node)) {
-    continue;
+  return {
+    locations,
+    rooms,
+    usedNodes,
+  };
+}
+
+/**
+ * Locations and rooms that the logic cannot reach even with every item are gaps in the logic, not
+ * in the save, so the tracker says nothing about them.
+ */
+function removeUnreachableWithEverything(
+  compiler: LogicCompiler,
+  used: UsedLogic,
+): UsedLogic {
+  const isReachableWithEverything = getReachableWithEverything(compiler);
+  const isRoomReachable = (nodes: readonly string[]) =>
+    nodes.some((node) => isReachableWithEverything(node));
+
+  const unreachable = [
+    ...used.locations
+      .keys()
+      .filter((name) => !isReachableWithEverything(`Location: ${name}`)),
+    ...used.rooms
+      .entries()
+      .filter(([, nodes]) => !isRoomReachable(nodes))
+      .map(([scene]) => scene),
+  ];
+  console.log(
+    `Left out because the logic cannot reach them with every item: ${unreachable.join(", ")}`,
+  );
+
+  return {
+    ...used,
+    locations: new Map(
+      used.locations
+        .entries()
+        .filter(([name]) => isReachableWithEverything(`Location: ${name}`)),
+    ),
+    rooms: new Map(
+      used.rooms.entries().filter(([, nodes]) => isRoomReachable(nodes)),
+    ),
+  };
+}
+
+/** The names that the save decides, sorted. */
+function getLeaves(
+  compiler: LogicCompiler,
+  { locations, usedNodes }: UsedLogic,
+): readonly string[] {
+  const leafNames = new Set<string>([...CREST_LEAVES, "Silkspear"]);
+  for (const name of usedNodes) {
+    if (!compiler.isNode(name) && compiler.getConstant(name) === undefined) {
+      leafNames.add(name);
+    }
   }
-
-  usedNodes.add(node);
-  visit(compiler.getNode(node) ?? []);
-}
-
-// Locations and rooms that the logic cannot reach even with every item are gaps in the logic, not
-// in the save, so the tracker says nothing about them.
-const isReachableWithEverything = getReachableWithEverything(compiler);
-const unreachableLocations = locations
-  .keys()
-  .filter((name) => !isReachableWithEverything(`Location: ${name}`))
-  .toArray();
-const unreachableRooms = rooms
-  .entries()
-  .filter(([, nodes]) =>
-    nodes.every((node) => !isReachableWithEverything(node)),
-  )
-  .map(([scene]) => scene)
-  .toArray();
-for (const name of unreachableLocations) {
-  locations.delete(name);
-}
-for (const scene of unreachableRooms) {
-  rooms.delete(scene);
-}
-console.log(
-  `Left out because the logic cannot reach them with every item: ${[...unreachableLocations, ...unreachableRooms].join(", ")}`,
-);
-
-// Leaves come first in the symbol table, because their names are needed at runtime.
-const leafNames = new Set<string>([...CREST_LEAVES, "Silkspear"]);
-for (const name of usedNodes) {
-  if (!compiler.isNode(name) && compiler.getConstant(name) === undefined) {
-    leafNames.add(name);
-  }
-}
-for (const alternatives of [
-  ...compiler.getNodes().values(),
-  ...locations.values(),
-]) {
-  for (const { itemCounts } of alternatives) {
-    for (const { items } of itemCounts) {
-      for (const item of items) {
-        leafNames.add(item);
+  for (const alternatives of [
+    ...compiler.getNodes().values(),
+    ...locations.values(),
+  ]) {
+    for (const { itemCounts } of alternatives) {
+      for (const { items } of itemCounts) {
+        for (const item of items) {
+          leafNames.add(item);
+        }
       }
     }
   }
+  return [...leafNames].toSorted();
 }
 
-const leaves = [...leafNames].toSorted();
-const nodes = [...usedNodes].filter((name) => compiler.isNode(name)).toSorted();
-const symbolIndexes = new Map<string, number>();
-for (const [index, name] of [...leaves, ...nodes].entries()) {
-  symbolIndexes.set(name, index);
-}
-for (const name of usedNodes) {
-  if (compiler.getConstant(name) === true) {
-    symbolIndexes.set(name, -1);
+function compileLogic(compiler: LogicCompiler, used: UsedLogic) {
+  const leaves = getLeaves(compiler, used);
+  const nodes = [...used.usedNodes]
+    .filter((name) => compiler.isNode(name))
+    .toSorted();
+
+  // Leaves come first in the symbol table, because their names are needed at runtime.
+  const symbolIndexes = new Map<string, number>();
+  for (const [index, name] of [...leaves, ...nodes].entries()) {
+    symbolIndexes.set(name, index);
   }
-}
-const leafIndexes: ReadonlyMap<string, number> = new Map(
-  leaves.map((name, index) => [name, index]),
-);
+  for (const name of used.usedNodes) {
+    if (compiler.getConstant(name) === true) {
+      symbolIndexes.set(name, -1);
+    }
+  }
+  const leafIndexes: ReadonlyMap<string, number> = new Map(
+    leaves.map((name, index) => [name, index]),
+  );
 
-function compile(
-  alternatives: readonly Alternative[],
-): readonly CompiledAlternative[] {
-  return alternatives.map((alternative) =>
-    compileAlternative(alternative, symbolIndexes, leafIndexes),
+  const compile = (
+    alternatives: readonly Alternative[],
+  ): readonly CompiledAlternative[] =>
+    alternatives.map((alternative) =>
+      compileAlternative(alternative, symbolIndexes, leafIndexes),
+    );
+  const compileRoom = (roomNodes: readonly string[]): readonly number[] => [
+    ...new Set(roomNodes.map((node) => getIndex(symbolIndexes, node))),
+  ];
+
+  return {
+    crestLeaves: CREST_LEAVES.map((name) => getIndex(leafIndexes, name)),
+    crestRequiredLeaves: CREST_REQUIRED_LEAVES.filter((name) =>
+      leafIndexes.has(name),
+    ).map((name) => getIndex(leafIndexes, name)),
+    leaves,
+    locations: Object.fromEntries(
+      [...used.locations]
+        .toSorted(([a], [b]) => a.localeCompare(b))
+        .map(([name, alternatives]) => [name, compile(alternatives)]),
+    ),
+    rooms: Object.fromEntries(
+      [...used.rooms].map(([scene, roomNodes]) => [
+        scene,
+        compileRoom(roomNodes),
+      ]),
+    ),
+    rules: nodes.map((name) => compile(compiler.getNode(name) ?? [])),
+    silkspearLeaf: getIndex(leafIndexes, "Silkspear"),
+    source:
+      "Silksong Archipelago Randomizer (MIT license): https://github.com/Batatvideogames/silksong-archipelago-randomizer",
+  };
+}
+
+async function main() {
+  const sourcePath = process.argv[2];
+  if (sourcePath === undefined) {
+    throw new Error(
+      "Usage: npm run compile-logic -- <path to APWorld/silksong/map_logic.json>",
+    );
+  }
+
+  const [sourceText, locationsText] = await Promise.all([
+    readFile(sourcePath),
+    readFile(LOCATIONS_PATH),
+  ]);
+  const source = sourceSchema.parse(JSON.parse(sourceText));
+  const compiler = new LogicCompiler(source);
+  const locationMap = z
+    .record(z.string(), stringsSchema)
+    .parse(JSON.parse(locationsText));
+
+  const used = removeUnreachableWithEverything(
+    compiler,
+    collectUsedLogic(compiler, source, locationMap),
+  );
+  const output = compileLogic(compiler, used);
+
+  await writeFile(OUTPUT_PATH, `${escapeNonASCII(JSON.stringify(output))}\n`);
+  console.log(
+    `Wrote ${OUTPUT_PATH}: ${output.leaves.length} leaves, ${output.rules.length} nodes, ${used.locations.size} locations, ${used.rooms.size} rooms.`,
   );
 }
 
-function compileRoom(roomNodes: readonly string[]): readonly number[] {
-  return [...new Set(roomNodes.map((node) => getIndex(symbolIndexes, node)))];
-}
-
-const output = {
-  crestLeaves: CREST_LEAVES.map((name) => getIndex(leafIndexes, name)),
-  crestRequiredLeaves: CREST_REQUIRED_LEAVES.filter((name) =>
-    leafIndexes.has(name),
-  ).map((name) => getIndex(leafIndexes, name)),
-  leaves,
-  locations: Object.fromEntries(
-    [...locations]
-      .toSorted(([a], [b]) => a.localeCompare(b))
-      .map(([name, alternatives]) => [name, compile(alternatives)]),
-  ),
-  rooms: Object.fromEntries(
-    [...rooms].map(([scene, roomNodes]) => [scene, compileRoom(roomNodes)]),
-  ),
-  rules: nodes.map((name) => compile(compiler.getNode(name) ?? [])),
-  silkspearLeaf: getIndex(leafIndexes, "Silkspear"),
-  source:
-    "Silksong Archipelago Randomizer (MIT license): https://github.com/Batatvideogames/silksong-archipelago-randomizer",
-};
-
-await writeFile(OUTPUT_PATH, `${escapeNonASCII(JSON.stringify(output))}\n`);
-console.log(
-  `Wrote ${OUTPUT_PATH}: ${leaves.length} leaves, ${nodes.length} nodes, ${locations.size} locations, ${rooms.size} rooms.`,
-);
+await main();
