@@ -1797,7 +1797,7 @@
       "items": [
         {
           "act": 1,
-          "cost": "50",
+          "cost": "50 Rosaries",
           "description": "Writing implement for recording one's travels. Can be used to update any acquired maps.",
           "flag": "QuillState",
           "group": "quills",
@@ -1805,7 +1805,7 @@
           "id": "QuillState_1",
           "label": "Quill (White)",
           "link": "https://hollowknight.wiki/w/Map_and_Quill_(Silksong)#Maps",
-          "obtain": "Purchase from Shakra.",
+          "obtain": "Sold by Shakra.",
           "required": 1,
           "type": "quill",
           "unobtainable": true
@@ -1820,7 +1820,7 @@
           "id": "QuillState_2",
           "label": "Quill (Red)",
           "link": "https://hollowknight.wiki/w/Map_and_Quill_(Silksong)#Maps",
-          "obtain": "Take from Trobbio's desk in Act 2 if a Quill is not already owned.",
+          "obtain": "Take from Trobbio's desk, in the room above the Stage, in Act 2 if no Quill is owned.",
           "required": 2,
           "type": "quill",
           "unobtainable": true
@@ -1835,7 +1835,7 @@
           "id": "QuillState_3",
           "label": "Quill (Purple)",
           "link": "https://hollowknight.wiki/w/Map_and_Quill_(Silksong)#Maps",
-          "obtain": "Take from Trobbio's desk in Act 3 if a Quill is not already owned.",
+          "obtain": "Take from Trobbio's desk, in the room above the Stage, in Act 3 if no Quill is owned. The desk is empty in Act 3 until the Tormented Trobbio wish is accepted.",
           "required": 3,
           "type": "quill",
           "unobtainable": true

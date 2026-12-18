@@ -170,11 +170,13 @@ export function showItemModal(item: Item): void {
     );
   }
 
-  if (item.type === "level" && item.obtain !== undefined) {
-    children.push(createExtra("Obtained", item.obtain));
-  }
-  if (item.type === "level" && item.cost !== undefined) {
-    children.push(createExtra("Cost", item.cost));
+  if (item.type === "level" || item.type === "quill") {
+    if (item.obtain !== undefined) {
+      children.push(createExtra("Obtained", item.obtain));
+    }
+    if (item.cost !== undefined) {
+      children.push(createExtra("Cost", item.cost));
+    }
   }
 
   children.push(...createSecretAreas(item));
