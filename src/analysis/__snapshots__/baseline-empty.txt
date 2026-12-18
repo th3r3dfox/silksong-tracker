@@ -1106,6 +1106,8 @@ sceneInt:rosary-cache-library-04-rosary-bucket-library:Rosary Bucket: Whispering
 sceneInt:rosary-cache-library-06-rosary-bucket-library:Rosary Bucket: Whispering Vaults #2 unlocked=false done=false accepted=false
 sceneInt:rosary-cache-library-07-rosary-cache-bell-ground:Rosary Cache: Whispering Vaults #1 unlocked=false done=false accepted=false
 sceneInt:rosary-cache-bay-05-rosary-cache-hang:Rosary Cache: Pharloom Bay #1 unlocked=false done=false accepted=false
+sceneInt:rosary-cache-ant-05b-rosary-shrine-small:Rosary Shrine: Hunter's March #1 unlocked=false done=false accepted=false
+sceneBool:rosary-cache-tut-04-churchkeeper-rosary:Rosary Decoration: Moss Grotto #1 unlocked=false done=false accepted=false
 geoRock:rock-aspid-01-geo-rock-2:Rosary Rock: Bone Bottom #1 unlocked=false done=false accepted=false
 geoRock:rock-bone-01c-geo-rock-1-1:Rosary Rock: The Marrow #1 unlocked=false done=false accepted=false
 geoRock:rock-bone-01c-geo-rock-3:Rosary Rock: The Marrow #2 unlocked=false done=false accepted=false
@@ -1425,6 +1427,17 @@ sceneInt:shell-fossil-bay-island-clam-shell-shard-fossil-clam-small-variant:Shel
 sceneInt:shell-fossil-bay-ship-02-bay-shard-barrel-variant:Shell Shard Fossil: Undersea #7 unlocked=false done=false accepted=false
 sceneInt:shell-fossil-bay-ship-05-bay-shard-barrel-variant-2:Shell Shard Fossil: Undersea #8 unlocked=false done=false accepted=false
 sceneInt:shell-fossil-bay-ship-08-bay-shard-barrel-variant:Shell Shard Fossil: Undersea #9 unlocked=false done=false accepted=false
+sceneBool:shell-shard-dock-02b-shell-shard-02-persistent:Loose Shell Shard: Deep Docks #1 unlocked=false done=false accepted=false
+sceneBool:shell-shard-dock-02b-shell-shard-03-persistent:Loose Shell Shard: Deep Docks #2 unlocked=false done=false accepted=false
+sceneBool:shell-shard-library-12b-shell-shard-02-persistent:Loose Shell Shard: Underworks #1 unlocked=false done=false accepted=false
+sceneBool:shell-shard-library-12b-shell-shard-03-persistent:Loose Shell Shard: Underworks #2 unlocked=false done=false accepted=false
+sceneBool:shell-shard-library-13-shell-shard-02-persistent:Loose Shell Shard: Whispering Vaults #1 unlocked=false done=false accepted=false
+sceneBool:shell-shard-library-13-shell-shard-03-persistent:Loose Shell Shard: Whispering Vaults #2 unlocked=false done=false accepted=false
+sceneBool:shell-shard-room-forge-shell-shard-01-persistent:Loose Shell Shard: Deep Docks #3 unlocked=false done=false accepted=false
+sceneBool:shell-shard-room-forge-shell-shard-02-persistent:Loose Shell Shard: Deep Docks #4 unlocked=false done=false accepted=false
+sceneBool:shell-shard-under-17-shell-shard-01-persistent:Loose Shell Shard: Underworks #3 unlocked=false done=false accepted=false
+sceneBool:shell-shard-under-17-shell-shard-01-persistent-1:Loose Shell Shard: Underworks #4 unlocked=false done=false accepted=false
+sceneBool:shell-shard-under-17-shell-shard-03-persistent:Loose Shell Shard: Underworks #5 unlocked=false done=false accepted=false
 sceneBool:lever-bonetown-bone-lever:Lever: Bone Bottom #1 unlocked=false done=false accepted=false
 sceneBool:lever-mosstown-01-trapdoor-lever:Lever: Bone Bottom #2 unlocked=false done=false accepted=false
 sceneBool:lever-bone-01-bone-lever:Lever: The Marrow #1 unlocked=false done=false accepted=false

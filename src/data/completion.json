@@ -13600,6 +13600,38 @@
           "required": 2,
           "scene": "Bay_05",
           "type": "sceneInt"
+        },
+        {
+          "act": 1,
+          "description": "Rosary Shrine in Hunter's March Deep Docks Passage (Ant_05b): a container full of rosaries. Hit it until it is empty.",
+          "flag": "rosary_shrine_small",
+          "icon": "completion/Rosary_Cache.png",
+          "id": "rosary-cache-ant-05b-rosary-shrine-small",
+          "label": "Rosary Shrine: Hunter's March #1",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "rosary-caches",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.5794,
+            "y": 0.6616,
+            "zoom": 2.0
+          },
+          "required": 2,
+          "scene": "Ant_05b",
+          "showOnMap": true,
+          "type": "sceneInt"
+        },
+        {
+          "act": 1,
+          "description": "Hanging rosary decoration in Ruined Chapel Interior (Tut_04). Hit it to break it and drop 8 rosaries.",
+          "flag": "churchkeeper_rosary",
+          "icon": "completion/Rosary_Cache.png",
+          "id": "rosary-cache-tut-04-churchkeeper-rosary",
+          "label": "Rosary Decoration: Moss Grotto #1",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "rosary-caches",
+          "scene": "Tut_04",
+          "type": "sceneBool"
         }
       ],
       "label": "Rosary Caches"
@@ -19665,6 +19697,215 @@
           "maximum": 0,
           "scene": "Bay_Ship_08",
           "type": "sceneInt"
+        },
+        {
+          "act": 1,
+          "description": "Loose shell shard lying in Deep Docks Chains Center (Dock_02b). Walk over it to pick it up.",
+          "flag": "Shell Shard 02 Persistent",
+          "icon": "completion/Shards_large.png",
+          "id": "shell-shard-dock-02b-shell-shard-02-persistent",
+          "label": "Loose Shell Shard: Deep Docks #1",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "shell-shard-fossils",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.6093,
+            "y": 0.7728,
+            "zoom": 2.0
+          },
+          "scene": "Dock_02b",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Loose shell shard lying in Deep Docks Chains Center (Dock_02b). Walk over it to pick it up.",
+          "flag": "Shell Shard 03 Persistent",
+          "icon": "completion/Shards_large.png",
+          "id": "shell-shard-dock-02b-shell-shard-03-persistent",
+          "label": "Loose Shell Shard: Deep Docks #2",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "shell-shard-fossils",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.61,
+            "y": 0.7729,
+            "zoom": 2.0
+          },
+          "scene": "Dock_02b",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 2,
+          "description": "Loose shell shard lying in Underworks Below Vaultkeeper (Library_12b). Walk over it to pick it up.",
+          "flag": "Shell Shard 02 Persistent",
+          "icon": "completion/Shards_large.png",
+          "id": "shell-shard-library-12b-shell-shard-02-persistent",
+          "label": "Loose Shell Shard: Underworks #1",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "shell-shard-fossils",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.655,
+            "y": 0.3839,
+            "zoom": 2.0
+          },
+          "scene": "Library_12b",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 2,
+          "description": "Loose shell shard lying in Underworks Below Vaultkeeper (Library_12b). Walk over it to pick it up.",
+          "flag": "Shell Shard 03 Persistent",
+          "icon": "completion/Shards_large.png",
+          "id": "shell-shard-library-12b-shell-shard-03-persistent",
+          "label": "Loose Shell Shard: Underworks #2",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "shell-shard-fossils",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.6526,
+            "y": 0.384,
+            "zoom": 2.0
+          },
+          "scene": "Library_12b",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 2,
+          "description": "Loose shell shard lying in The Stage (Library_13). Walk over it to pick it up.",
+          "flag": "Shell Shard 02 Persistent",
+          "icon": "completion/Shards_large.png",
+          "id": "shell-shard-library-13-shell-shard-02-persistent",
+          "label": "Loose Shell Shard: Whispering Vaults #1",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "shell-shard-fossils",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.5648,
+            "y": 0.3253,
+            "zoom": 2.0
+          },
+          "scene": "Library_13",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 2,
+          "description": "Loose shell shard lying in The Stage (Library_13). Walk over it to pick it up.",
+          "flag": "Shell Shard 03 Persistent",
+          "icon": "completion/Shards_large.png",
+          "id": "shell-shard-library-13-shell-shard-03-persistent",
+          "label": "Loose Shell Shard: Whispering Vaults #2",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "shell-shard-fossils",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.5644,
+            "y": 0.3253,
+            "zoom": 2.0
+          },
+          "scene": "Library_13",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Loose shell shard lying in Deep Docks Forge (Room_Forge). Walk over it to pick it up.",
+          "flag": "Shell Shard 01 Persistent",
+          "icon": "completion/Shards_large.png",
+          "id": "shell-shard-room-forge-shell-shard-01-persistent",
+          "label": "Loose Shell Shard: Deep Docks #3",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "shell-shard-fossils",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.5242,
+            "y": 0.7506,
+            "zoom": 2.0
+          },
+          "scene": "Room_Forge",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "Loose shell shard lying in Deep Docks Forge (Room_Forge). Walk over it to pick it up.",
+          "flag": "Shell Shard 02 Persistent",
+          "icon": "completion/Shards_large.png",
+          "id": "shell-shard-room-forge-shell-shard-02-persistent",
+          "label": "Loose Shell Shard: Deep Docks #4",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "shell-shard-fossils",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.5246,
+            "y": 0.7506,
+            "zoom": 2.0
+          },
+          "scene": "Room_Forge",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 2,
+          "description": "Loose shell shard lying in Underworks Twelfth Architect (Under_17). Walk over it to pick it up.",
+          "flag": "Shell Shard 01 Persistent",
+          "icon": "completion/Shards_large.png",
+          "id": "shell-shard-under-17-shell-shard-01-persistent",
+          "label": "Loose Shell Shard: Underworks #3",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "shell-shard-fossils",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.5216,
+            "y": 0.4225,
+            "zoom": 2.0
+          },
+          "scene": "Under_17",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 2,
+          "description": "Loose shell shard lying in Underworks Twelfth Architect (Under_17). Walk over it to pick it up.",
+          "flag": "Shell Shard 01 Persistent (1)",
+          "icon": "completion/Shards_large.png",
+          "id": "shell-shard-under-17-shell-shard-01-persistent-1",
+          "label": "Loose Shell Shard: Underworks #4",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "shell-shard-fossils",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.5229,
+            "y": 0.4225,
+            "zoom": 2.0
+          },
+          "scene": "Under_17",
+          "showOnMap": true,
+          "type": "sceneBool"
+        },
+        {
+          "act": 2,
+          "description": "Loose shell shard lying in Underworks Twelfth Architect (Under_17). Walk over it to pick it up.",
+          "flag": "Shell Shard 03 Persistent",
+          "icon": "completion/Shards_large.png",
+          "id": "shell-shard-under-17-shell-shard-03-persistent",
+          "label": "Loose Shell Shard: Underworks #5",
+          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapCategory": "shell-shard-fossils",
+          "mapViewer": {
+            "src": "assets/ui/labelled_map_act3.png",
+            "x": 0.5212,
+            "y": 0.4226,
+            "zoom": 2.0
+          },
+          "scene": "Under_17",
+          "showOnMap": true,
+          "type": "sceneBool"
         }
       ],
       "label": "Shell Shard Fossils"
