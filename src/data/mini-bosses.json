@@ -692,27 +692,11 @@
         },
         {
           "act": 3,
-          "description": "Deep Docks.",
-          "flag": "Black_Thread_Core",
-          "icon": "mini-bosses/Void_Mass.png",
-          "id": "Void_Mass_37",
-          "label": "Kill #37",
-          "link": "https://hollowknight.wiki/w/Void_Mass",
-          "mapCategory": "void-masses",
-          "mapViewer": {
-            "x": 0.558,
-            "y": 0.695
-          },
-          "scene": "Bone_East_05",
-          "type": "sceneBool"
-        },
-        {
-          "act": 3,
           "description": "Whispering Vaults.",
           "flag": "Black_Thread_Core_Citadel",
           "icon": "mini-bosses/Void_Mass.png",
           "id": "Void_Mass_38",
-          "label": "Kill #38",
+          "label": "Kill #37",
           "link": "https://hollowknight.wiki/w/Void_Mass",
           "mapCategory": "void-masses",
           "mapViewer": {
@@ -728,7 +712,7 @@
           "flag": "Black_Thread_Core_Citadel",
           "icon": "mini-bosses/Void_Mass.png",
           "id": "Void_Mass_39",
-          "label": "Kill #39",
+          "label": "Kill #38",
           "link": "https://hollowknight.wiki/w/Void_Mass",
           "mapCategory": "void-masses",
           "mapViewer": {
@@ -744,7 +728,7 @@
           "flag": "Black_Thread_Core",
           "icon": "mini-bosses/Void_Mass.png",
           "id": "Void_Mass_40",
-          "label": "Kill #40",
+          "label": "Kill #39",
           "link": "https://hollowknight.wiki/w/Void_Mass",
           "mapCategory": "void-masses",
           "mapViewer": {
@@ -760,7 +744,7 @@
           "flag": "Black_Thread_Core",
           "icon": "mini-bosses/Void_Mass.png",
           "id": "Void_Mass_41",
-          "label": "Kill #41",
+          "label": "Kill #40",
           "link": "https://hollowknight.wiki/w/Void_Mass",
           "mapCategory": "void-masses",
           "mapViewer": {
@@ -776,7 +760,7 @@
           "flag": "Black_Thread_Core",
           "icon": "mini-bosses/Void_Mass.png",
           "id": "Void_Mass_42",
-          "label": "Kill #42",
+          "label": "Kill #41",
           "link": "https://hollowknight.wiki/w/Void_Mass",
           "mapCategory": "void-masses",
           "mapViewer": {
@@ -792,7 +776,7 @@
           "flag": "Black_Thread_Core",
           "icon": "mini-bosses/Void_Mass.png",
           "id": "Void_Mass_43",
-          "label": "Kill #43",
+          "label": "Kill #42",
           "link": "https://hollowknight.wiki/w/Void_Mass",
           "mapCategory": "void-masses",
           "mapViewer": {
@@ -808,7 +792,7 @@
           "flag": "Black_Thread_Core",
           "icon": "mini-bosses/Void_Mass.png",
           "id": "Void_Mass_44",
-          "label": "Kill #44",
+          "label": "Kill #43",
           "link": "https://hollowknight.wiki/w/Void_Mass",
           "mapCategory": "void-masses",
           "mapViewer": {
@@ -824,7 +808,7 @@
           "flag": "Black_Thread_Core_Citadel",
           "icon": "mini-bosses/Void_Mass.png",
           "id": "Void_Mass_45",
-          "label": "Kill #45",
+          "label": "Kill #44",
           "link": "https://hollowknight.wiki/w/Void_Mass",
           "mapCategory": "void-masses",
           "mapViewer": {
@@ -840,7 +824,7 @@
           "flag": "Black_Thread_Core",
           "icon": "mini-bosses/Void_Mass.png",
           "id": "Void_Mass_46",
-          "label": "Kill #46",
+          "label": "Kill #45",
           "link": "https://hollowknight.wiki/w/Void_Mass",
           "mapCategory": "void-masses",
           "mapViewer": {
@@ -857,7 +841,7 @@
           "flag": "silkFarmAbyssCoresCleared",
           "icon": "mini-bosses/Void_Mass.png",
           "id": "Void_Mass_47",
-          "label": "Kill #47",
+          "label": "Kill #46",
           "link": "https://hollowknight.wiki/w/Void_Mass",
           "mapCategory": "void-masses",
           "mapViewer": {

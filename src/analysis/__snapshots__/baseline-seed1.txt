@@ -279,7 +279,7 @@ sceneBool:Void_Mass_2:Kill #2 unlocked=false done=false accepted=false
 sceneBool:Void_Mass_3:Kill #3 unlocked=false done=false accepted=false
 sceneBool:Void_Mass_4:Kill #4 unlocked=true done=true accepted=false
 sceneBool:Void_Mass_5:Kill #5 unlocked=false done=false accepted=false
-sceneBool:Void_Mass_6:Kill #6 unlocked=false done=false accepted=false
+sceneBool:Void_Mass_6:Kill #6 unlocked=true done=true accepted=false
 sceneBool:Void_Mass_7:Kill #7 unlocked=false done=false accepted=false
 sceneBool:Void_Mass_8:Kill #8 unlocked=false done=false accepted=false
 sceneBool:Void_Mass_9:Kill #9 unlocked=false done=false accepted=false
@@ -310,111 +310,110 @@ sceneBool:Void_Mass_33:Kill #33 unlocked=false done=false accepted=false
 sceneBool:Void_Mass_34:Kill #34 unlocked=true done=true accepted=false
 sceneBool:Void_Mass_35:Kill #35 unlocked=false done=false accepted=false
 sceneBool:Void_Mass_36:Kill #36 unlocked=false done=false accepted=false
-sceneBool:Void_Mass_37:Kill #37 unlocked=false done=false accepted=false
-sceneBool:Void_Mass_38:Kill #38 unlocked=true done=true accepted=false
-sceneBool:Void_Mass_39:Kill #39 unlocked=false done=false accepted=false
-sceneBool:Void_Mass_40:Kill #40 unlocked=true done=true accepted=false
-sceneBool:Void_Mass_41:Kill #41 unlocked=true done=true accepted=false
-sceneBool:Void_Mass_42:Kill #42 unlocked=true done=true accepted=false
-sceneBool:Void_Mass_43:Kill #43 unlocked=false done=false accepted=false
-sceneBool:Void_Mass_44:Kill #44 unlocked=true done=true accepted=false
-sceneBool:Void_Mass_45:Kill #45 unlocked=true done=true accepted=false
-sceneBool:Void_Mass_46:Kill #46 unlocked=true done=true accepted=false
-flag:Void_Mass_47:Kill #47 unlocked=true done=true accepted=false
-sceneInt:Shardillard_1:Kill #1 unlocked=false done=false accepted=false
+sceneBool:Void_Mass_38:Kill #37 unlocked=false done=false accepted=false
+sceneBool:Void_Mass_39:Kill #38 unlocked=true done=true accepted=false
+sceneBool:Void_Mass_40:Kill #39 unlocked=false done=false accepted=false
+sceneBool:Void_Mass_41:Kill #40 unlocked=true done=true accepted=false
+sceneBool:Void_Mass_42:Kill #41 unlocked=true done=true accepted=false
+sceneBool:Void_Mass_43:Kill #42 unlocked=true done=true accepted=false
+sceneBool:Void_Mass_44:Kill #43 unlocked=false done=false accepted=false
+sceneBool:Void_Mass_45:Kill #44 unlocked=true done=true accepted=false
+sceneBool:Void_Mass_46:Kill #45 unlocked=true done=true accepted=false
+flag:Void_Mass_47:Kill #46 unlocked=true done=true accepted=false
+sceneInt:Shardillard_1:Kill #1 unlocked=true done=true accepted=false
 sceneInt:Shardillard_2:Kill #2 unlocked=false done=false accepted=false
 sceneInt:Shardillard_3:Kill #3 unlocked=false done=false accepted=false
-sceneInt:Shardillard_4:Kill #4 unlocked=true done=true accepted=false
-sceneInt:Shardillard_5:Kill #5 unlocked=false done=false accepted=false
+sceneInt:Shardillard_4:Kill #4 unlocked=false done=false accepted=false
+sceneInt:Shardillard_5:Kill #5 unlocked=true done=true accepted=false
 sceneInt:Shardillard_6:Kill #6 unlocked=false done=false accepted=false
 relic:choral-commandment-1:Choral Commandment 1 unlocked=false done=false accepted=false
 relic:choral-commandment-2:Choral Commandment 2 unlocked=false done=false accepted=false
 relic:choral-commandment-3:Choral Commandment 3 unlocked=false done=false accepted=false
-relic:choral-commandment-4:Choral Commandment 4 unlocked=true done=false accepted=true
+relic:choral-commandment-4:Choral Commandment 4 unlocked=false done=false accepted=false
 relic:weaver-effigy-1:Weaver Effigy 1 unlocked=true done=false accepted=true
-relic:weaver-effigy-2:Weaver Effigy 2 unlocked=false done=false accepted=false
+relic:weaver-effigy-2:Weaver Effigy 2 unlocked=true done=false accepted=true
 relic:weaver-effigy-3:Weaver Effigy 3 unlocked=false done=false accepted=false
 relic:bone-scroll-1:Bone Scroll 1 unlocked=false done=false accepted=false
-relic:bone-scroll-2:Bone Scroll 2 unlocked=true done=true accepted=false
-relic:bone-scroll-3:Bone Scroll 3 unlocked=false done=false accepted=false
-relic:bone-scroll-4:Bone Scroll 4 unlocked=true done=false accepted=true
-relic:rune-harp-1:Rune Harp 1 unlocked=true done=true accepted=false
+relic:bone-scroll-2:Bone Scroll 2 unlocked=false done=false accepted=false
+relic:bone-scroll-3:Bone Scroll 3 unlocked=true done=true accepted=false
+relic:bone-scroll-4:Bone Scroll 4 unlocked=false done=false accepted=false
+relic:rune-harp-1:Rune Harp 1 unlocked=true done=false accepted=true
 relic:rune-harp-2:Rune Harp 2 unlocked=true done=true accepted=false
 relic:rune-harp-3:Rune Harp 3 unlocked=true done=true accepted=false
-relic:arcane-egg:Arcane Egg unlocked=false done=false accepted=false
+relic:arcane-egg:Arcane Egg unlocked=true done=true accepted=false
 relic:choral-commandment-5:Choral Commandment 5 unlocked=false done=false accepted=false
 relic:bone-scroll-5:Bone Scroll 5 unlocked=false done=false accepted=false
 relic:psalm-cylinder-grindle:Psalm Cylinder - Grindle unlocked=false done=false accepted=false
-relic:psalm-cylinder-vaultkeeper:Psalm Cylinder - Vaultkeeper Cardinius Lair unlocked=true done=true accepted=false
-relic:psalm-cylinder-vaults:Psalm Cylinder - Whispering Vaults unlocked=false done=false accepted=false
+relic:psalm-cylinder-vaultkeeper:Psalm Cylinder - Vaultkeeper Cardinius Lair unlocked=false done=false accepted=false
+relic:psalm-cylinder-vaults:Psalm Cylinder - Whispering Vaults unlocked=true done=true accepted=false
 relic:psalm-cylinder-high-halls:Psalm Cylinder - High Halls unlocked=false done=false accepted=false
 relic:psalm-cylinder-underworks:Psalm Cylinder - Underworks unlocked=false done=false accepted=false
 relic:psalm-cylinder-drowned-depths:Psalm Cylinder - Drowned Depths unlocked=false done=false accepted=false
 relic:sacred-cylinder:Sacred Cylinder unlocked=false done=false accepted=false
-materium:materium-silk:Silk unlocked=true done=true accepted=false
-materium:materium-shell-shard:Shell Shards unlocked=true done=false accepted=true
-materium:materium-rosaries:Rosaries unlocked=false done=false accepted=false
-materium:materium-shell-rosaries:Shell Rosaries unlocked=true done=false accepted=true
-materium:materium-pearl-rosaries:Pearl Rosaries unlocked=true done=true accepted=false
-materium:materium-mossberry:Mossberry unlocked=false done=false accepted=false
-materium:materium-mossberry-stew:Mossberry Stew unlocked=true done=false accepted=true
-materium:materium-pilgrim-shawl:Pilgrim Shawl unlocked=false done=false accepted=false
+materium:materium-silk:Silk unlocked=false done=false accepted=false
+materium:materium-shell-shard:Shell Shards unlocked=true done=true accepted=false
+materium:materium-rosaries:Rosaries unlocked=true done=false accepted=true
+materium:materium-shell-rosaries:Shell Rosaries unlocked=false done=false accepted=false
+materium:materium-pearl-rosaries:Pearl Rosaries unlocked=true done=false accepted=true
+materium:materium-mossberry:Mossberry unlocked=true done=true accepted=false
+materium:materium-mossberry-stew:Mossberry Stew unlocked=false done=false accepted=false
+materium:materium-pilgrim-shawl:Pilgrim Shawl unlocked=true done=false accepted=true
 materium:materium-smeltstone:Flintstone unlocked=false done=false accepted=false
-materium:materium-rock-roller-item:Flintgem unlocked=true done=false accepted=true
-materium:materium-tool-metal:Craftmetal unlocked=false done=false accepted=false
-materium:materium-common-spine:Spine Core unlocked=true done=true accepted=false
-materium:materium-skull-king-fragment:Crown Fragment unlocked=false done=false accepted=false
+materium:materium-rock-roller-item:Flintgem unlocked=false done=false accepted=false
+materium:materium-tool-metal:Craftmetal unlocked=true done=false accepted=true
+materium:materium-common-spine:Spine Core unlocked=false done=false accepted=false
+materium:materium-skull-king-fragment:Crown Fragment unlocked=true done=true accepted=false
 materium:materium-beastfly-remains:Horn Fragment unlocked=false done=false accepted=false
 materium:materium-silver-bellclapper:Silver Bell unlocked=false done=false accepted=false
 materium:materium-pale-oil:Pale Oil unlocked=false done=false accepted=false
-materium:materium-lifeblood:Plasmium unlocked=true done=true accepted=false
-materium:materium-plasmium-blood:Plasmified Blood unlocked=true done=false accepted=true
-materium:materium-crow-feathers:Ragpelt unlocked=false done=false accepted=false
+materium:materium-lifeblood:Plasmium unlocked=false done=false accepted=false
+materium:materium-plasmium-blood:Plasmified Blood unlocked=true done=true accepted=false
+materium:materium-crow-feathers:Ragpelt unlocked=true done=false accepted=true
 materium:materium-shell-flower:Pollip Heart unlocked=false done=false accepted=false
-materium:materium-roach-corpse-item:Roach Guts unlocked=true done=false accepted=true
-materium:materium-courier-supplies-generic:Courier's Swag unlocked=false done=false accepted=false
+materium:materium-roach-corpse-item:Roach Guts unlocked=false done=false accepted=false
+materium:materium-courier-supplies-generic:Courier's Swag unlocked=true done=false accepted=true
 materium:materium-courier-supplies-slave:Queen's Egg unlocked=false done=false accepted=false
-materium:materium-courier-supplies-mask-maker:Liquid Lacquer unlocked=true done=true accepted=false
-materium:materium-courier-supplies-gourmand:Courier's Rasher unlocked=false done=false accepted=false
+materium:materium-courier-supplies-mask-maker:Liquid Lacquer unlocked=false done=false accepted=false
+materium:materium-courier-supplies-gourmand:Courier's Rasher unlocked=true done=true accepted=false
 materium:materium-vintage-nectar:Vintage Nectar unlocked=false done=false accepted=false
-materium:materium-pickled-roach-egg:Pickled Muckmaggot unlocked=true done=false accepted=true
-materium:materium-crustnut:Crustnut unlocked=false done=false accepted=false
+materium:materium-pickled-roach-egg:Pickled Muckmaggot unlocked=false done=false accepted=false
+materium:materium-crustnut:Crustnut unlocked=true done=false accepted=true
 materium:materium-extractor-machine-pins:Steel Spines unlocked=false done=false accepted=false
-materium:materium-song-pilgrim-cloak:Choir Cloak unlocked=true done=false accepted=true
+materium:materium-song-pilgrim-cloak:Choir Cloak unlocked=false done=false accepted=false
 materium:materium-magnetite:Magnetite unlocked=true done=false accepted=true
 materium:materium-broodmother-remains:Broodmother's Eye unlocked=true done=false accepted=true
-materium:materium-enemy-morsel-seared:Seared Organ unlocked=true done=true accepted=false
+materium:materium-enemy-morsel-seared:Seared Organ unlocked=true done=false accepted=true
 materium:materium-enemy-morsel-shredded:Shredded Organ unlocked=true done=true accepted=false
-materium:materium-enemy-morsel-speared:Skewered Organ unlocked=false done=false accepted=false
+materium:materium-enemy-morsel-speared:Skewered Organ unlocked=true done=true accepted=false
 materium:materium-voltstone:Voltridian unlocked=false done=false accepted=false
 materium:materium-snare-soul-bell-hermit:Hermit's Soul unlocked=false done=false accepted=false
-materium:materium-snare-soul-churchkeeper:Maiden's Soul unlocked=true done=false accepted=true
-materium:materium-snare-soul-swamp-bug:Seeker's Soul unlocked=false done=false accepted=false
+materium:materium-snare-soul-churchkeeper:Maiden's Soul unlocked=false done=false accepted=false
+materium:materium-snare-soul-swamp-bug:Seeker's Soul unlocked=true done=false accepted=true
 materium:materium-coral-heart:Encrusted Heart unlocked=false done=false accepted=false
 materium:materium-flower-heart:Pollen Heart unlocked=false done=false accepted=false
 materium:materium-hunter-heart:Hunter's Heart unlocked=false done=false accepted=false
 materium:materium-clover-heart:Conjoined Heart unlocked=false done=false accepted=false
 materium:materium-pearl:Pearl unlocked=false done=false accepted=false
 materium:materium-salt:Salt unlocked=false done=false accepted=false
-materium:materium-groll-egg:Groll Egg unlocked=true done=true accepted=false
-materium:materium-groll-plume:Groll Plume unlocked=true done=false accepted=true
-relic:memento-hunter:Hunter's Memento unlocked=true done=true accepted=false
-relic:memento-grey:Grey Memento unlocked=false done=false accepted=false
-relic:memento-guardian:Guardian's Memento unlocked=true done=true accepted=false
-relic:memento-sprintmaster:Sprintmaster Memento unlocked=false done=false accepted=false
+materium:materium-groll-egg:Groll Egg unlocked=false done=false accepted=false
+materium:materium-groll-plume:Groll Plume unlocked=true done=true accepted=false
+relic:memento-hunter:Hunter's Memento unlocked=true done=false accepted=true
+relic:memento-grey:Grey Memento unlocked=true done=true accepted=false
+relic:memento-guardian:Guardian's Memento unlocked=false done=false accepted=false
+relic:memento-sprintmaster:Sprintmaster Memento unlocked=true done=true accepted=false
 relic:memento-craw:Craw Memento unlocked=false done=false accepted=false
-relic:memento-heros:Hero's Memento unlocked=true done=true accepted=false
-relic:memento-surface:Surface Memento unlocked=true done=false accepted=true
+relic:memento-heros:Hero's Memento unlocked=false done=false accepted=false
+relic:memento-surface:Surface Memento unlocked=true done=true accepted=false
 relic:flower-heart:Pollen Heart unlocked=true done=false accepted=true
 relic:coral-heart:Encrusted Heart unlocked=true done=false accepted=true
-relic:hunter-heart:Hunter's Heart unlocked=true done=true accepted=false
-relic:clover-heart:Conjoined Heart unlocked=false done=false accepted=false
+relic:hunter-heart:Hunter's Heart unlocked=true done=false accepted=true
+relic:clover-heart:Conjoined Heart unlocked=true done=true accepted=false
 relic:memento-reeler:Reeler's Memento unlocked=false done=false accepted=false
-sceneBool:mossberry-1:Mossberry #1 unlocked=false done=false accepted=false
-sceneBool:mossberry-2:Mossberry #2 unlocked=true done=true accepted=false
-flag:mossberry-3:Mossberry #3 unlocked=false done=false accepted=false
-flag:mossberry-4:Mossberry #4 unlocked=true done=true accepted=false
-flag:mossberry-5:Mossberry #5 unlocked=false done=false accepted=false
+sceneBool:mossberry-1:Mossberry #1 unlocked=true done=true accepted=false
+sceneBool:mossberry-2:Mossberry #2 unlocked=false done=false accepted=false
+flag:mossberry-3:Mossberry #3 unlocked=true done=true accepted=false
+flag:mossberry-4:Mossberry #4 unlocked=false done=false accepted=false
+flag:mossberry-5:Mossberry #5 unlocked=true done=true accepted=false
 sceneBool:mossberry-6:Mossberry #6 unlocked=false done=false accepted=false
 sceneBool:mossberry-7:Mossberry #7 unlocked=false done=false accepted=false
 sceneBool:Silkeater-1:Silkeater #1 unlocked=false done=false accepted=false
