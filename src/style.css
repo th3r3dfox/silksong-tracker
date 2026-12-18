@@ -2,14 +2,14 @@
 
 @font-face {
   font-family: "TrajanPro";
-  src: url("../fonts/TrajanPro-Regular.woff2") format("woff2");
+  src: url("/assets/fonts/TrajanPro-Regular.woff2") format("woff2");
   font-weight: normal;
   font-style: normal;
 }
 
 @font-face {
   font-family: "TrajanPro";
-  src: url("../fonts/TrajanPro-Bold.woff2") format("woff2");
+  src: url("/assets/fonts/TrajanPro-Bold.woff2") format("woff2");
   font-weight: bold;
   font-style: normal;
 }
@@ -51,7 +51,7 @@ main.has-toc {
 ------------------- */
 
 :root {
-  --cursor-image: url("../misc/Cursor_32px.png") 8 8;
+  --cursor-image: url("/assets/misc/Cursor_32px.png") 8 8;
   --bg-1: #0f0f10;
   --bg-2: #171819;
   --bg-3: #1f2022;

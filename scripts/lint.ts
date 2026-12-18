@@ -122,10 +122,10 @@ async function checkDataSchemaIsUpToDate() {
 }
 
 async function checkForUnusedCSS(
-  cssFileName: string,
+  cssFilePath: string,
   contentGlobs: readonly string[],
 ) {
-  const cssPath = path.join(REPO_ROOT, "public", "assets", "css", cssFileName);
+  const cssPath = path.join(REPO_ROOT, cssFilePath);
   const purgeCSS = new PurgeCSS();
   const results = await purgeCSS.purge({
     content: contentGlobs.map((glob) => path.join(REPO_ROOT, glob)),
@@ -325,7 +325,7 @@ await lintCommands(import.meta.dirname, [
   "knip --treat-config-hints-as-errors",
 
   // Use stylelint to lint the CSS.
-  "stylelint ./public/assets/css/*.css",
+  "stylelint ./src/style.css ./public/assets/css/*.css",
 
   // Ensure that certain characters do not appear in any files.
   // eslint-disable-next-line unicorn/prefer-top-level-await
@@ -339,12 +339,14 @@ await lintCommands(import.meta.dirname, [
   [
     "check for unused CSS",
     // eslint-disable-next-line unicorn/prefer-top-level-await
-    checkForUnusedCSS("style.css", ["index.html", "src/**/*.ts"]),
+    checkForUnusedCSS("src/style.css", ["index.html", "src/**/*.ts"]),
   ],
   [
     "check for unused guide CSS",
     // eslint-disable-next-line unicorn/prefer-top-level-await
-    checkForUnusedCSS("guide.css", ["scripts/generate-guides.ts"]),
+    checkForUnusedCSS("public/assets/css/guide.css", [
+      "scripts/generate-guides.ts",
+    ]),
   ],
 
   // Ensure that the generated data schema matches the zod schema.
