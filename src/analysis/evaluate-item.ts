@@ -162,12 +162,13 @@ function evaluateStatus(
 
   switch (item.type) {
     case "flag":
-    case "boss": {
-      return doneIf(getPlayerValue(save, item.flag) === true);
+    case "flagInt":
+    case "sceneBool": {
+      return doneIf(isCheckDone(item, save));
     }
 
-    case "flagInt": {
-      return doneIf(toNumber(getPlayerValue(save, item.flag)) >= 1);
+    case "boss": {
+      return doneIf(getPlayerValue(save, item.flag) === true);
     }
 
     case "key": {
@@ -176,10 +177,9 @@ function evaluateStatus(
     }
 
     case "level": {
-      const level = toNumber(getPlayerValue(save, item.flag));
       return {
-        ...doneIf(level >= item.required),
-        value: level,
+        ...doneIf(isCheckDone(item, save)),
+        value: toNumber(getPlayerValue(save, item.flag)),
       };
     }
 
@@ -277,10 +277,6 @@ function evaluateStatus(
         : MISSING;
     }
 
-    case "sceneBool": {
-      return doneIf(getSceneFlag(save, item.scene, item.flag) === true);
-    }
-
     case "geoRock": {
       // The number of hits left, so false means broken.
       return doneIf(getSceneFlag(save, item.scene, item.flag) === false);
@@ -296,7 +292,7 @@ function evaluateStatus(
     }
 
     case "sceneVisited": {
-      if (!hasVisited(save, item.scene)) {
+      if (!isCheckDone(item, save)) {
         return MISSING;
       }
       const allSecretsFound = getSecretAreas(item, save).every(
