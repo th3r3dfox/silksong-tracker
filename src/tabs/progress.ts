@@ -36,11 +36,13 @@ import {
   observeVirtualBlock,
   resetVirtualBlocks,
 } from "../components/virtual-blocks.ts";
-import { allProgressGrid, tocList } from "../elements.ts";
+import { getHTMLElement, tocList } from "../elements.ts";
 import { notifyProgressChanged } from "../progress-events.ts";
 import type { Category } from "../types/Category.ts";
 import type { Item } from "../types/Item.ts";
-import { createIcon } from "../utils.ts";
+import { createElement, createIcon } from "../utils.ts";
+
+const allProgressGrid = getHTMLElement("allprogress-grid");
 
 const ROMAN_ACTS = {
   1: "I",
@@ -51,9 +53,6 @@ const ROMAN_ACTS = {
 /** For each manual tracking key, the functions that re-render the sections containing that item. */
 const sectionRenderers = new Map<string, Array<() => unknown>>();
 
-/** The completion percentage and tooltip of each item that counts towards completion. */
-const completionBadges = new Map<Item, { percent: number; tooltip: string }>();
-
 function getCompletionTooltip(category: Category, percent: number): string {
   const needed = category.completionItemsNeeded;
   return needed === undefined
@@ -61,72 +60,77 @@ function getCompletionTooltip(category: Category, percent: number): string {
     : `Every ${needed} add ${formatPercent(percent * needed)} to the in-game completion percentage`;
 }
 
-export function updateTabProgress(): void {
-  initProgressListeners();
-  const spoilerOn = showSpoilers.checked;
-  const showMissingOnly = showOnlyMissing.checked;
-  allProgressGrid.replaceChildren();
-  sectionRenderers.clear();
-  resetVirtualBlocks();
-
-  for (const { categories, title } of CATEGORY_GROUPS) {
-    const categoryHeader = document.createElement("h2");
-    categoryHeader.className = "category-header";
-    categoryHeader.textContent = title;
-    categoryHeader.style.marginTop = "2rem";
-    categoryHeader.style.marginBottom = "1rem";
-    allProgressGrid.append(categoryHeader);
-
+/** The completion percentage and tooltip of each item that counts towards completion. */
+const completionBadges: ReadonlyMap<
+  Item,
+  { readonly percent: number; readonly tooltip: string }
+> = (() => {
+  const badges = new Map<Item, { percent: number; tooltip: string }>();
+  for (const { categories } of CATEGORY_GROUPS) {
     for (const category of categories) {
-      const section = document.createElement("div");
-      section.className = "main-section-block";
-
-      const heading = document.createElement("h3");
-      heading.className = "category-title";
-      heading.textContent = category.label;
-
-      const { items } = category;
-
-      const count = document.createElement("span");
-      count.className = "category-count";
-      heading.append(count);
-
-      for (const item of items) {
+      for (const item of category.items) {
         const percent = getItemCompletionPercent(category, item);
         if (percent !== undefined && percent > 0) {
-          completionBadges.set(item, {
+          badges.set(item, {
             percent,
             tooltip: getCompletionTooltip(category, percent),
           });
         }
       }
+    }
+  }
+  return badges;
+})();
+
+export function updateTabProgress(): void {
+  initProgressListeners();
+  const spoilerOn = showSpoilers.checked;
+  const showMissingOnly = showOnlyMissing.checked;
+  const viewOptions = {
+    acts: getStoredActFilter(),
+    area: getAreaFilter(),
+    showMissingOnly,
+  };
+  allProgressGrid.replaceChildren();
+  sectionRenderers.clear();
+  resetVirtualBlocks();
+
+  for (const { categories, title } of CATEGORY_GROUPS) {
+    const categoryHeader = createElement("h2", "category-header", title);
+    categoryHeader.style.marginTop = "2rem";
+    categoryHeader.style.marginBottom = "1rem";
+    allProgressGrid.append(categoryHeader);
+
+    for (const category of categories) {
+      const { items } = category;
+
+      const count = createElement("span", "category-count");
+      const heading = createElement(
+        "h3",
+        "category-title",
+        category.label,
+        count,
+      );
 
       let percentSpan: HTMLSpanElement | undefined;
       if (category.completionPercent !== undefined) {
-        percentSpan = document.createElement("span");
-        percentSpan.className = "category-percent";
+        percentSpan = createElement("span", "category-percent");
         percentSpan.title = "Counts towards the in-game completion percentage";
         heading.append(percentSpan);
       }
 
-      section.append(heading);
-
-      const desc = document.createElement("p");
-      desc.className = "category-description";
-      desc.textContent = category.description;
-      section.append(desc);
-
-      const subgrid = document.createElement("div");
-      subgrid.className = "grid";
+      const section = createElement(
+        "div",
+        "main-section-block",
+        heading,
+        createElement("p", "category-description", category.description),
+      );
+      const subgrid = createElement("div", "grid");
 
       // This closure depends on the variables of the current loop iteration.
       const renderSection = (block: VirtualBlock) => {
         const analysis = getActiveAnalysis();
-        const view = getCategoryView(analysis, items, {
-          acts: getStoredActFilter(),
-          area: getAreaFilter(),
-          showMissingOnly,
-        });
+        const view = getCategoryView(analysis, items, viewOptions);
         count.textContent = ` ${view.obtained}/${view.total}`;
 
         if (percentSpan !== undefined) {
@@ -241,7 +245,7 @@ function getCardFromEvent(
     return undefined;
   }
 
-  const card = event.target.closest(".boss");
+  const card = event.target.closest(".item-card");
   if (card === null) {
     return undefined;
   }
@@ -331,23 +335,27 @@ function renderGenericGrid(
   let renderedCount = 0;
 
   for (const { item, result, excludedByGroup } of cards) {
-    const div = document.createElement("div");
-    div.className = "boss";
+    const div = createElement("div", "item-card");
 
     // Upgrade marker (only for tools that are upgrades of other ones).
     if (isToolUpgrade(item)) {
-      const upgradeIcon = document.createElement("span");
-      upgradeIcon.className = "upgrade-icon";
+      const upgradeIcon = createElement(
+        "span",
+        "upgrade-icon",
+        createIcon("fa-arrow-up"),
+      );
       upgradeIcon.title = "Upgrade of another tool";
-      upgradeIcon.append(createIcon("fa-arrow-up"));
       div.append(upgradeIcon);
     }
 
     // Act label (ACT I / II / III).
-    const actLabel = document.createElement("span");
-    actLabel.className = `act-label act-${item.act}`;
-    actLabel.textContent = `ACT ${ROMAN_ACTS[item.act]}`;
-    div.append(actLabel);
+    div.append(
+      createElement(
+        "span",
+        `act-label act-${item.act}`,
+        `ACT ${ROMAN_ACTS[item.act]}`,
+      ),
+    );
 
     const img = document.createElement("img");
     img.alt = item.label;
@@ -360,11 +368,13 @@ function renderGenericGrid(
 
     // Unobtainable icon
     if (item.unobtainable === true) {
-      const unob = document.createElement("span");
-      unob.className = "missable-icon unobtainable-icon";
+      const unob = createElement(
+        "span",
+        "missable-icon unobtainable-icon",
+        createIcon("fa-code-branch"),
+      );
       unob.title =
         "Mutually exclusive item - only one of these can be obtained";
-      unob.append(createIcon("fa-code-branch"));
       div.append(unob);
     }
 
@@ -374,10 +384,8 @@ function renderGenericGrid(
 
     // Missable icon
     if (item.missable === true) {
-      const warn = document.createElement("span");
-      warn.className = "missable-icon";
+      const warn = createElement("span", "missable-icon", "!");
       warn.title = "Missable item - can be permanently lost";
-      warn.textContent = "!";
       div.append(warn);
     }
 
@@ -404,40 +412,42 @@ function renderGenericGrid(
       revealOnHover = true;
     }
 
-    // Title
-    const title = document.createElement("div");
-    title.className = "title";
-    title.textContent = item.label;
-    div.append(img, title);
+    div.append(img, createElement("div", "title", item.label));
 
     const completionBadge = completionBadges.get(item);
     if (completionBadge !== undefined) {
-      const percentBadge = document.createElement("span");
-      percentBadge.className = "completion-percent";
+      const percentBadge = createElement(
+        "span",
+        "completion-percent",
+        `+${formatPercent(completionBadge.percent)}`,
+      );
       percentBadge.title = completionBadge.tooltip;
-      percentBadge.textContent = `+${formatPercent(completionBadge.percent)}`;
       div.append(percentBadge);
     }
 
     // Journal counter
     if (!manual && item.type === "journal") {
-      const counter = document.createElement("span");
-      counter.className = "journal-counter";
-      counter.textContent =
-        value >= item.required ? String(value) : `${value}/${item.required}`;
-      div.append(counter);
+      div.append(
+        createElement(
+          "span",
+          "journal-counter",
+          value >= item.required ? String(value) : `${value}/${item.required}`,
+        ),
+      );
     }
 
     if (manual) {
       div.classList.add("manual-toggle");
       div.title = isDone ? "Click to unmark" : "Click to mark as collected";
 
-      const infoButton = document.createElement("button");
+      const infoButton = createElement(
+        "button",
+        "manual-info-btn",
+        createIcon("fa-circle-info"),
+      );
       infoButton.type = "button";
-      infoButton.className = "manual-info-btn";
       infoButton.title = "Show details";
       infoButton.setAttribute("aria-label", `Show details for ${item.label}`);
-      infoButton.append(createIcon("fa-circle-info"));
       div.append(infoButton);
     }
 

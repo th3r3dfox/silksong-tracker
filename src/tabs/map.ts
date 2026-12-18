@@ -1,14 +1,13 @@
 import type { PanZoomView } from "../components/pan-zoom.ts";
 import { attachPanZoom } from "../components/pan-zoom.ts";
-import {
-  hideMapFiltersButton,
-  mapFiltersBody,
-  mapSidebar,
-  mapWrapper,
-  showMapFiltersButton,
-  worldMap,
-  worldMapStage,
-} from "../elements.ts";
+import { getHTMLElement, worldMap } from "../elements.ts";
+
+const showMapFiltersButton = getHTMLElement("toggle-map-filters-collapsed");
+const hideMapFiltersButton = getHTMLElement("toggle-map-filters");
+const mapSidebar = getHTMLElement("map-sidebar");
+const mapFiltersBody = getHTMLElement("map-filters-body");
+const mapWrapper = getHTMLElement("map-wrapper");
+const worldMapStage = getHTMLElement("worldMapStage");
 
 const MAX_SCALE = 6;
 

@@ -5,23 +5,17 @@ import {
   resolveIconSrc,
   resolveMapImageSrc,
 } from "../asset-paths.ts";
-import { closeInfoModal, infoContent, infoOverlay } from "../elements.ts";
+import { getHTMLElement } from "../elements.ts";
 import type { Item } from "../types/Item.ts";
+import { createElement } from "../utils.ts";
 import { getActiveAnalysis } from "./manual-mode.ts";
 import { attachPanZoom } from "./pan-zoom.ts";
 
-const MAP_VIEWER_ZOOM = 2;
+const infoContent = getHTMLElement("info-content");
+const infoOverlay = getHTMLElement("info-overlay");
+const closeInfoModal = getHTMLElement("closeInfoModal");
 
-function createElement<K extends keyof HTMLElementTagNameMap>(
-  tagName: K,
-  className: string,
-  ...children: ReadonlyArray<Node | string>
-): HTMLElementTagNameMap[K] {
-  const element = document.createElement(tagName);
-  element.className = className;
-  element.append(...children);
-  return element;
-}
+const MAP_VIEWER_ZOOM = 2;
 
 function createImage(src: string, className: string, alt = "") {
   const img = createElement("img", className);

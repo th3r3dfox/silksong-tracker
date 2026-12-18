@@ -1,7 +1,9 @@
 import { includes } from "complete-common";
 import { AREAS } from "../analysis/areas.ts";
-import { areaFilter } from "../elements.ts";
+import { getHTMLElementOfType } from "../elements.ts";
 import { renderActiveTab } from "../render-tab.ts";
+
+const areaFilter = getHTMLElementOfType("area-filter", HTMLSelectElement);
 
 const LOCAL_STORAGE_KEY = "areaFilter";
 

@@ -9,7 +9,7 @@ function handleIconLoadError(event: Event) {
   }
 
   const isItemIcon =
-    img.closest(".boss") !== null
+    img.closest(".item-card") !== null
     || img.classList.contains("info-image")
     || img.classList.contains("map-pin");
   if (!isItemIcon || img.getAttribute("src") === PLACEHOLDER_ICON_PATH) {

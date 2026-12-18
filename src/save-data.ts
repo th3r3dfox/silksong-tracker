@@ -3,7 +3,7 @@ import { isObject } from "complete-common";
 import type { SaveAnalysis } from "./analysis/analyze-save.ts";
 import { analyzeSave } from "./analysis/analyze-save.ts";
 import { renderSaveHeader } from "./components/save-header.ts";
-import { uploadOverlay } from "./elements.ts";
+import { mainElement, uploadOverlay } from "./elements.ts";
 import { refreshProgress } from "./progress-events.ts";
 import { decodeSilksongSave } from "./save-decoder.ts";
 import { parseSilksongSave } from "./save-parser.ts";
@@ -38,8 +38,7 @@ export async function handleSaveFile(file: File | undefined): Promise<void> {
     return;
   }
 
-  const scrollContainer = document.querySelector("main");
-  const currentScroll = scrollContainer?.scrollTop ?? 0;
+  const currentScroll = mainElement.scrollTop;
 
   let loaded: Awaited<ReturnType<typeof loadSaveFile>>;
   try {
@@ -62,11 +61,9 @@ export async function handleSaveFile(file: File | undefined): Promise<void> {
 
   refreshProgress();
 
-  if (scrollContainer !== null) {
-    requestAnimationFrame(() => {
-      scrollContainer.scrollTop = currentScroll;
-    });
-  }
+  requestAnimationFrame(() => {
+    mainElement.scrollTop = currentScroll;
+  });
 
   showToast("Save file loaded successfully!");
   uploadOverlay.classList.add("hidden");

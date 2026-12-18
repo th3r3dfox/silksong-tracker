@@ -1,4 +1,4 @@
-import { getHTMLElement } from "../elements.ts";
+import { mainElement } from "../elements.ts";
 
 /**
  * Keeps only the card grids near the viewport in the DOM. Blocks start unmounted with an estimated
@@ -127,7 +127,7 @@ export function resetVirtualBlocks(): void {
     {
       // The page scrolls inside <main>, not the window, so it must be the root for the margin to
       // extend past the scroll container's clip.
-      root: getHTMLElement("main"),
+      root: mainElement,
       rootMargin: `${VIRTUALIZE_MARGIN_PX}px 0px`,
     },
   );

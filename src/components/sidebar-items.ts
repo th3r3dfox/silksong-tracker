@@ -4,7 +4,7 @@ import {
   assertNotNull,
   includes,
 } from "complete-common";
-import { getHTMLElement, getHTMLElements } from "../elements.ts";
+import { getHTMLElement, getHTMLElements, mainElement } from "../elements.ts";
 import type { Tab } from "../render-tab.ts";
 import { renderActiveTab, TABS } from "../render-tab.ts";
 
@@ -25,7 +25,6 @@ const sidebarItems = (() => {
 })();
 
 const tocContainer = getHTMLElement("toc");
-const mainElement = getHTMLElement("main");
 
 export function initSidebarItems(): void {
   for (const anchor of sidebarItems) {

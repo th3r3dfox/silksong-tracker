@@ -1,11 +1,10 @@
-import { getHTMLElement } from "../elements.ts";
+import { getHTMLElement, mainElement } from "../elements.ts";
 
 const backToTop = getHTMLElement("back-to-top");
-const main = getHTMLElement("main");
 
 export function initBackToTop(): void {
   backToTop.addEventListener("click", () => {
-    main.scrollTo({
+    mainElement.scrollTo({
       top: 0,
       behavior: "instant",
     });
@@ -13,8 +12,8 @@ export function initBackToTop(): void {
 
   // Once the user has scrolled away from the top of the page, show this element. (And hide it when
   // the user has scrolled back to the top.)
-  main.addEventListener("scroll", () => {
-    const scrollPosition = main.scrollTop;
+  mainElement.addEventListener("scroll", () => {
+    const scrollPosition = mainElement.scrollTop;
     backToTop.classList.toggle("show", scrollPosition > 300);
   });
 }

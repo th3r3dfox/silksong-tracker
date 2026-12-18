@@ -368,7 +368,7 @@ main a:hover,
   margin-top: 12px;
 }
 
-.boss {
+.item-card {
   background: var(--bg-3);
   border: 1px solid var(--stroke-soft);
   border-radius: 12px;
@@ -385,8 +385,8 @@ main a:hover,
   overflow: visible;
 }
 
-.boss .title,
-.boss div {
+.item-card .title,
+.item-card div {
   text-align: center;
   white-space: normal; /* allows long names to wrap */
   overflow-wrap: break-word;
@@ -394,12 +394,12 @@ main a:hover,
   max-width: 100%; /* prevents touching edges */
 }
 
-.boss:hover {
+.item-card:hover {
   border-color: #3b3d40;
   transform: translateY(-1px);
 }
 
-.boss img {
+.item-card img {
   width: 64px;
   height: 64px;
   margin: 8px auto 10px;
@@ -409,7 +409,7 @@ main a:hover,
 }
 
 /* SPOILER / LOCKED STATE */
-.boss.locked::after {
+.item-card.locked::after {
   content: "";
   position: absolute;
   inset: 0;
@@ -418,7 +418,7 @@ main a:hover,
   pointer-events: none; /* don't block clicks on reveal buttons */
 }
 
-.boss .title {
+.item-card .title {
   color: var(--ink-1);
   font-weight: 700;
   font-size: 1rem;
@@ -559,22 +559,22 @@ main a:hover,
   cursor: var(--cursor-image), pointer;
 }
 
-.boss.done {
+.item-card.done {
   border: 2px solid #2ecc71; /* bright green */
   box-shadow: 0 0 6px rgba(46, 204, 113, 0.4);
 }
 
-.boss.unlocked {
+.item-card.unlocked {
   filter: grayscale(1) contrast(0.85);
   opacity: 0.7;
 }
 
-.boss.unlocked:hover {
+.item-card.unlocked:hover {
   filter: grayscale(0.6) contrast(1);
   opacity: 0.9;
 }
 
-.boss.locked:hover::after {
+.item-card.locked:hover::after {
   background: rgba(0, 0, 0, 0.2);
 }
 
@@ -601,7 +601,7 @@ main a:hover,
   text-align: center;
 }
 
-.boss.hovering::after {
+.item-card.hovering::after {
   background: rgba(0, 0, 0, 0.2);
 }
 
@@ -1096,7 +1096,7 @@ main::-webkit-scrollbar-thumb:hover {
   background: #777;
 }
 
-.boss.accepted {
+.item-card.accepted {
   border: 2px solid #f1c40f;
   box-shadow: 0 0 6px rgba(241, 196, 15, 0.5);
 }
@@ -1198,7 +1198,7 @@ main::-webkit-scrollbar-thumb:hover {
     opacity 0.3s ease;
 }
 
-.boss.locked .act-label {
+.item-card.locked .act-label {
   color: #666 !important;
   background: rgba(0, 0, 0, 0.4) !important;
   border-color: rgba(255, 255, 255, 0.1) !important;
@@ -1206,15 +1206,15 @@ main::-webkit-scrollbar-thumb:hover {
   opacity: 0.6;
 }
 
-.boss.unlocked .act-label {
+.item-card.unlocked .act-label {
   color: #ccc;
   background: rgba(255, 255, 255, 0.05);
   border-color: rgba(255, 255, 255, 0.2);
   opacity: 0.9;
 }
 
-/* --- Dynamic coloring for boss state --- */
-.boss.done .act-label {
+/* --- Dynamic coloring for item card state --- */
+.item-card.done .act-label {
   color: #ffffff;
   box-shadow: 0 0 8px rgba(255, 255, 255, 0.4);
   background: rgba(255, 255, 255, 0.1);
@@ -1222,9 +1222,9 @@ main::-webkit-scrollbar-thumb:hover {
   opacity: 1;
 }
 
-.boss.done .act-label:hover,
-.boss.unlocked .act-label:hover,
-.boss.locked .act-label:hover {
+.item-card.done .act-label:hover,
+.item-card.unlocked .act-label:hover,
+.item-card.locked .act-label:hover {
   transform: translate(-50%, 0) !important;
   filter: none !important;
   opacity: 1 !important;
@@ -1250,32 +1250,32 @@ main::-webkit-scrollbar-thumb:hover {
   box-shadow: 0 0 8px rgba(255, 255, 255, 0.4);
 }
 
-.boss.done .act-label.act-1 {
+.item-card.done .act-label.act-1 {
   color: #ffffff;
   box-shadow: 0 0 8px rgba(255, 255, 255, 0.5);
 }
 
-.boss.done .act-label.act-2 {
+.item-card.done .act-label.act-2 {
   color: #a4e3ff;
   box-shadow: 0 0 8px rgba(164, 227, 255, 0.6);
 }
 
-.boss.done .act-label.act-3 {
+.item-card.done .act-label.act-3 {
   color: #9fff9f;
   box-shadow: 0 0 8px rgba(159, 255, 159, 0.6);
 }
 
-.boss.unobtainable {
+.item-card.unobtainable {
   box-shadow: 0 0 8px #d22;
   border-color: #d22;
 }
 
-.boss.unobtainable.done {
+.item-card.unobtainable.done {
   box-shadow: 0 0 8px #d22;
 }
 
 /* Soft realistic glow Hollow Knight style */
-.spoiler-on .boss:hover .act-label.act-1 {
+.spoiler-on .item-card:hover .act-label.act-1 {
   color: #ffffff;
   opacity: 1;
   text-shadow:
@@ -1283,7 +1283,7 @@ main::-webkit-scrollbar-thumb:hover {
     0 0 12px rgba(255, 255, 255, 0.4);
 }
 
-.spoiler-on .boss:hover .act-label.act-2 {
+.spoiler-on .item-card:hover .act-label.act-2 {
   color: #ffffff;
   opacity: 1;
   text-shadow:
@@ -1291,7 +1291,7 @@ main::-webkit-scrollbar-thumb:hover {
     0 0 12px rgba(255, 255, 255, 0.5);
 }
 
-.spoiler-on .boss:hover .act-label.act-3 {
+.spoiler-on .item-card:hover .act-label.act-3 {
   color: #ffffff;
   opacity: 1;
   text-shadow:
@@ -2397,7 +2397,7 @@ h1.app-name {
   color: #2ecc71;
 }
 
-.boss.manual-toggle {
+.item-card.manual-toggle {
   cursor: var(--cursor-image), pointer;
   user-select: none;
 }

@@ -29,7 +29,7 @@ export function getHTMLInputElement(id: string): HTMLInputElement {
 /**
  * Helper function to get an HTML element of a specific type and throw an error if it is not one.
  */
-function getHTMLElementOfType<T extends HTMLElement>(
+export function getHTMLElementOfType<T extends HTMLElement>(
   id: string,
   type: new () => T,
 ): T {
@@ -53,45 +53,8 @@ export function getHTMLElements(
   return Array.from(nodeListOfElement);
 }
 
-export const allProgressGrid = getHTMLElement("allprogress-grid");
-export const closeInfoModal = getHTMLElement("closeInfoModal");
-export const closeUploadModal = getHTMLElement("closeUploadModal");
-export const completionValue = getHTMLElement("completionValue");
 export const dropzone = getHTMLElement("dropzone");
-export const fileInput = getHTMLInputElement("fileInput");
-export const infoOverlay = getHTMLElement("info-overlay");
-export const infoContent = getHTMLElement("info-content");
-export const modeBanner = getHTMLElement("modeBanner");
-export const playtimeValue = getHTMLElement("playtimeValue");
-export const rosariesValue = getHTMLElement("rosariesValue");
-export const shardsValue = getHTMLElement("shardsValue");
 export const tocList = getHTMLElement("toc-list");
 export const uploadOverlay = getHTMLElement("uploadOverlay");
-export const mapActSelector = getHTMLElementOfType(
-  "map-act-select",
-  HTMLSelectElement,
-);
-export const areaFilter = getHTMLElementOfType(
-  "area-filter",
-  HTMLSelectElement,
-);
 export const worldMap = getHTMLElementOfType("worldMap", HTMLImageElement);
-export const worldMapStage = getHTMLElement("worldMapStage");
-export const mapWrapper = getHTMLElement("map-wrapper");
-export const mapPinsOverlay = getHTMLElement("mapPinsOverlay");
-export const mapSearch = getHTMLInputElement("map-search");
-export const mapSearchCount = getHTMLElement("map-search-count");
-export const mapFilters = getHTMLElement("map-filters");
-export const mapFiltersBody = getHTMLElement("map-filters-body");
-export const mapSidebar = getHTMLElement("map-sidebar");
-export const hideAllMapFilters = getHTMLElement("hide-all-filters");
-export const showAllMapFilters = getHTMLElement("show-all-filters");
-export const hideMapFiltersButton = getHTMLElement("toggle-map-filters");
-export const showMapFiltersButton = getHTMLElement(
-  "toggle-map-filters-collapsed",
-);
-export const logoLink = getHTMLElement("logo-link");
-export const clearDataBtn = getHTMLElementOfType(
-  "clearDataBtn",
-  HTMLButtonElement,
-);
+export const mainElement = getHTMLElement("main");

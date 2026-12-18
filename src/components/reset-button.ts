@@ -1,4 +1,4 @@
-import { clearDataBtn } from "../elements.ts";
+import { getHTMLElementOfType } from "../elements.ts";
 import { onProgressChanged } from "../progress-events.ts";
 import { clearAllData } from "../save-data.ts";
 import { getSaveAnalysis } from "../save-store.ts";
@@ -8,6 +8,8 @@ import {
   hasManualMarks,
   isManualMode,
 } from "./manual-mode.ts";
+
+const clearDataBtn = getHTMLElementOfType("clearDataBtn", HTMLButtonElement);
 
 const ENABLED_TITLE = "Reset all data";
 const DISABLED_TITLE = "Nothing to reset";

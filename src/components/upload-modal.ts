@@ -1,12 +1,15 @@
 import {
-  closeUploadModal,
   dropzone,
-  fileInput,
+  getHTMLElement,
   getHTMLElements,
+  getHTMLInputElement,
   uploadOverlay,
 } from "../elements.ts";
 import { handleSaveFile } from "../save-data.ts";
 import { copyToClipboard, showToast } from "../utils.ts";
+
+const fileInput = getHTMLInputElement("fileInput");
+const closeUploadModal = getHTMLElement("closeUploadModal");
 
 const WINDOWS_SAVE_PATH = String.raw`%USERPROFILE%\AppData\LocalLow\Team Cherry\Hollow Knight Silksong`;
 
