@@ -385,15 +385,17 @@ class Solver {
         return false;
       }
     }
-    return alternative.c?.some(
+    const countsMet = (alternative.c ?? []).every(
       ([symbols, minimum]) =>
         symbols.reduce((sum, symbol) => sum + this.getCount(symbol), 0)
-        < minimum,
-    ) === true
-      ? false
-      : (alternative.r?.every((name) =>
-          this.isLocationReachable(name, locationStack),
-        ) ?? true);
+        >= minimum,
+    );
+    return (
+      countsMet
+      && (alternative.r ?? []).every((name) =>
+        this.isLocationReachable(name, locationStack),
+      )
+    );
   }
 
   isLocationReachable(
