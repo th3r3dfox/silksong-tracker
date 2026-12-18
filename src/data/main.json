@@ -105,7 +105,7 @@
         {
           "act": 1,
           "area": "Bone Bottom",
-          "description": "Can be bought from Pebb for 300 Rosaries. If the mask shard is not bought from Pebb before Act 3 begins, the shard will be moved to Grindle's shop in Blasted Steps for 320 Rosaries.",
+          "description": "Sold by Pebb for 300 Rosaries. If the mask shard is not bought from Pebb before Act 3 begins, the shard will be moved to Grindle's shop in Blasted Steps for 320 Rosaries.",
           "flag": "PurchasedBonebottomHeartPiece",
           "icon": "icons/MaskShard.png",
           "id": "mask-shard-1",
@@ -201,7 +201,7 @@
         {
           "act": 2,
           "area": "Choral Chambers",
-          "description": "Sold by Jubilana in Songclave for 750 Rosaries. Complete The Wandering Merchant wish.",
+          "description": "Sold by Jubilana in Songclave for 750 Rosaries after completing The Wandering Merchant wish.",
           "flag": "MerchantEnclaveShellFragment",
           "icon": "icons/MaskShard.png",
           "id": "mask-shard-7",
@@ -377,7 +377,7 @@
         {
           "act": 3,
           "area": "Far Fields",
-          "description": "In east Far Fields. Reward from the Sprintmaster Fastest in Pharloom wish.",
+          "description": "Reward for completing the Sprintmaster's Fastest in Pharloom wish, in east Far Fields.",
           "flag": "Sprintmaster Race",
           "icon": "icons/MaskShard.png",
           "id": "mask-shard-18",
@@ -393,7 +393,7 @@
         {
           "act": 3,
           "area": "Bellhart",
-          "description": "In Bellhart Wishwall. Reward from Dark Hearts wish.",
+          "description": "Reward for completing the Dark Hearts wish, handed in at the Bellhart Wishwall.",
           "flag": "Destroy Thread Cores",
           "icon": "icons/MaskShard.png",
           "id": "mask-shard-19",
@@ -409,7 +409,7 @@
         {
           "act": 3,
           "area": "Bellhart",
-          "description": "In Bellhart Wishwall. Reward from The Hidden Hunter wish.",
+          "description": "Reward for completing The Hidden Hunter wish, handed in at the Bellhart Wishwall.",
           "flag": "Ant Trapper",
           "icon": "icons/MaskShard.png",
           "id": "mask-shard-20",
@@ -625,7 +625,7 @@
         {
           "act": 2,
           "area": "Whiteward",
-          "description": "Given by Sherma after completing the the Balm For The Wounded wish.",
+          "description": "Given by Sherma after completing the Balm for the Wounded wish.",
           "flag": "Save Sherma",
           "icon": "icons/Spool_Fragment.png",
           "id": "spool-fragment-13",
@@ -641,7 +641,7 @@
         {
           "act": 2,
           "area": "Choral Chambers",
-          "description": "Sold by Jubilana for 500 Rosaries after The Lost Merchant wish.",
+          "description": "Sold by Jubilana for 500 Rosaries after completing The Lost Merchant wish.",
           "flag": "MerchantEnclaveSpoolPiece",
           "icon": "icons/Spool_Fragment.png",
           "id": "spool-fragment-14",
@@ -1061,7 +1061,7 @@
         {
           "act": 1,
           "area": "Far Fields",
-          "description": "Bought from Mort in Far Fields for 220 Rosaries (Act 1/2) or from Grindle in Blasted Steps (Act 3).",
+          "description": "Sold by Mort in Far Fields for 220 Rosaries in Acts 1 and 2, or by Grindle in Blasted Steps in Act 3.",
           "flag": "PurchasedPilgrimsRestToolPouch",
           "icon": "icons/Tool_Pouch.png",
           "id": "tool-pouch-1",
@@ -1088,7 +1088,7 @@
               "type": "sceneBool"
             }
           ],
-          "description": "Reward from Loddie in The Marrow for beating his first challenge (Act 1/2) / Found in Loddie's former location (Act 3).",
+          "description": "Given by Loddie in The Marrow for beating his first challenge (Act 1/2) / Found in Loddie's former location (Act 3).",
           "icon": "icons/Tool_Pouch.png",
           "id": "tool-pouch-2",
           "label": "Tool Pouch Upgrade #2",
@@ -1103,7 +1103,7 @@
         {
           "act": 1,
           "area": "Greymoor",
-          "description": "Reward for completing Nuu's Wish: Bugs of Pharloom.",
+          "description": "Reward for completing Nuu's Bugs of Pharloom wish.",
           "flag": "Journal",
           "icon": "icons/Tool_Pouch.png",
           "id": "tool-pouch-3",
@@ -1118,7 +1118,7 @@
         },
         {
           "act": 2,
-          "description": "Reward from Mooshka after helping the Flea Caravan move to Putrified Ducts.",
+          "description": "Given by Mooshka after helping the Flea Caravan move to Putrified Ducts.",
           "flag": "Caravan Troupe Leader Fleatopia NPC",
           "icon": "icons/Tool_Pouch.png",
           "id": "tool-pouch-4",
@@ -1155,7 +1155,7 @@
         {
           "act": 1,
           "area": "Deep Docks",
-          "description": "Bought from Forge Daughter in Deep Docks for 180 Rosaries.",
+          "description": "Sold by Forge Daughter in Deep Docks for 180 Rosaries.",
           "flag": "PurchasedForgeToolKit",
           "icon": "icons/Crafting_Kit.png",
           "id": "crafting-kit-1",
@@ -1187,7 +1187,7 @@
         {
           "act": 2,
           "area": "Underworks",
-          "description": "Bought from Twelfth Architect in Underworks for 450 Rosaries.",
+          "description": "Sold by the Twelfth Architect in Underworks for 450 Rosaries.",
           "flag": "PurchasedArchitectToolKit",
           "icon": "icons/Crafting_Kit.png",
           "id": "crafting-kit-3",
@@ -1203,7 +1203,7 @@
         {
           "act": 2,
           "area": "Blasted Steps",
-          "description": "Bought from Grindle in Blasted Steps for 700 Rosaries.",
+          "description": "Sold by Grindle in Blasted Steps for 700 Rosaries.",
           "flag": "purchasedGrindleToolKit",
           "icon": "icons/Crafting_Kit.png",
           "id": "crafting-kit-4",
@@ -1361,7 +1361,7 @@
         {
           "act": 1,
           "area": "Deep Docks",
-          "description": "Purchased from Forge Daughter in Deep Docks for 140 Rosaries and 1 Craftmetal.",
+          "description": "Sold by Forge Daughter in Deep Docks for 140 Rosaries and 1 Craftmetal.",
           "flag": "sting shard",
           "icon": "icons/Sting_Shard.png",
           "id": "red-sting-shard",
@@ -1428,7 +1428,7 @@
         {
           "act": 1,
           "area": "Hunter's March",
-          "description": "Purchased from Mottled Skarr in Hunter's March for 140 Rosaries. Alternatively, if Mottled Skarr is dead, it can be found locked behind a gauntlet north of his original location.",
+          "description": "Sold by Mottled Skarr in Hunter's March for 140 Rosaries. Alternatively, if Mottled Skarr is dead, it can be found locked behind a gauntlet north of his original location.",
           "flag": "Curve Claws",
           "icon": "icons/Curveclaw.png",
           "id": "red-curveclaw",
@@ -1571,7 +1571,7 @@
         {
           "act": 2,
           "area": "Whiteward",
-          "description": "Purchased at Twelfth Architect for 360 Rosaries and 1 Craftmetal.",
+          "description": "Sold by the Twelfth Architect for 360 Rosaries and 1 Craftmetal.",
           "flag": "Cogwork Saw",
           "icon": "icons/Cogwork_Wheel.png",
           "id": "red-cogwork-wheel",
@@ -1673,7 +1673,7 @@
         {
           "act": 1,
           "area": "Greymoor",
-          "description": "Obtained from the Flea Caravan after completing the The Lost Fleas wish.",
+          "description": "Obtained from the Flea Caravan after completing The Lost Fleas wish.",
           "flag": "Flea Brew",
           "icon": "icons/Flea_Brew.png",
           "id": "red-flea-brew",
@@ -1753,7 +1753,7 @@
         {
           "act": 1,
           "area": "Deep Docks",
-          "description": "Purchased from Forge Daughter for 110 Rosaries and 1 Craftmetal.",
+          "description": "Sold by Forge Daughter for 110 Rosaries and 1 Craftmetal.",
           "flag": "Lava Charm",
           "icon": "icons/Magma_Bell.png",
           "id": "blue-magma-bell",
@@ -1804,7 +1804,7 @@
         {
           "act": 1,
           "area": "Hunter's March",
-          "description": "Purchased from Mottled Skarr for 260 Rosaries. Can also be found next to his body if he died before it was purchased.",
+          "description": "Sold by Mottled Skarr for 260 Rosaries. Can also be found next to his body if he died before it was purchased.",
           "flag": "Fractured Mask",
           "icon": "icons/Fractured_Mask.png",
           "id": "blue-fractured-mask",
@@ -1821,7 +1821,7 @@
         {
           "act": 1,
           "area": "Bellhart",
-          "description": "Purchased from Frey in Bellhart for 880 Rosaries after completing the My Missing Courier wish.",
+          "description": "Sold by Frey in Bellhart for 880 Rosaries after completing the My Missing Courier wish.",
           "flag": "Multibind",
           "icon": "icons/Multibinder.png",
           "id": "blue-multibinder",
@@ -1855,7 +1855,7 @@
         {
           "act": 2,
           "area": "Underworks",
-          "description": "Purchased from Twelfth Architect for 230 Rosaries and 1 Craftmetal.",
+          "description": "Sold by the Twelfth Architect for 230 Rosaries and 1 Craftmetal.",
           "flag": "Brolly Spike",
           "icon": "icons/Sawtooth_Circlet.png",
           "id": "blue-sawtooth-circlet",
@@ -1889,7 +1889,7 @@
         {
           "act": 2,
           "area": "Choral Chambers",
-          "description": "Bought from Jubilana for 720 Rosaries.",
+          "description": "Sold by Jubilana for 720 Rosaries.",
           "flag": "Spool Extender",
           "icon": "icons/Spool_Extender.png",
           "id": "blue-spool-extender",
@@ -1969,7 +1969,7 @@
         {
           "act": 2,
           "area": "Blasted Steps",
-          "description": "Bought from Grindle for 740 Rosaries.",
+          "description": "Sold by Grindle for 740 Rosaries.",
           "flag": "Thief Claw",
           "icon": "icons/Snitch_Pick.png",
           "id": "blue-snitch-pick",
@@ -2071,7 +2071,7 @@
         {
           "act": 2,
           "area": "Putrified Duct",
-          "description": "Reward from Fleamaster Mooshka after finding all 30 Fleas.",
+          "description": "Given by Fleamaster Mooshka after finding all 30 Fleas.",
           "flag": "Flea Charm",
           "icon": "icons/Egg_of_Flealia.png",
           "id": "blue-egg-of-flealia",
@@ -2134,7 +2134,7 @@
         {
           "act": 1,
           "area": "The Marrow",
-          "description": "Purchased from Shakra for 70 Rosaries.",
+          "description": "Sold by Shakra for 70 Rosaries.",
           "flag": "Compass",
           "icon": "icons/Compass.png",
           "id": "yellow-compass",
@@ -2168,7 +2168,7 @@
         {
           "act": 1,
           "area": "Bone Bottom",
-          "description": "Purchased from Pebb for 120 Rosaries, or from Grindle for 220 Rosaries during Act 3.",
+          "description": "Sold by Pebb for 120 Rosaries, or by Grindle for 220 Rosaries in Act 3.",
           "flag": "Rosary Magnet",
           "icon": "icons/Magnetite_Brooch.png",
           "id": "yellow-magnetite-brooch",
@@ -2185,7 +2185,7 @@
         {
           "act": 1,
           "area": "Far Fields",
-          "description": "Purchased from Mort for 160 Rosaries. In Act 3 it can be found next to his body if it has not been purchased yet.",
+          "description": "Sold by Mort for 160 Rosaries. In Act 3 it can be found next to his body if it has not been purchased yet.",
           "flag": "Weighted Anklet",
           "icon": "icons/Weighted_Belt.png",
           "id": "yellow-weighted-belt",
@@ -2255,7 +2255,7 @@
         {
           "act": 1,
           "area": "Blasted Steps",
-          "description": "Act 1: Given by Lumble the Lucky after beating his game 10 times. Act 2: Found beside Lumble the Lucky's corpse in Blasted Steps. Act 3: Purchased from Grindle for 300 Rosaries.",
+          "description": "Act 1: Given by Lumble the Lucky after beating his game 10 times. Act 2: Found beside Lumble the Lucky's corpse in Blasted Steps. Act 3: Sold by Grindle for 300 Rosaries.",
           "flag": "Magnetite Dice",
           "icon": "icons/Magnetite_Dice.png",
           "id": "yellow-magnetite-dice",
@@ -2272,7 +2272,7 @@
         {
           "act": 2,
           "area": "Whiteward",
-          "description": "Purchased from Twelfth Architect for 140 Rosaries and 1 Craftmetal.",
+          "description": "Sold by the Twelfth Architect for 140 Rosaries and 1 Craftmetal.",
           "flag": "Scuttlebrace",
           "icon": "icons/Scuttlebrace.png",
           "id": "yellow-scuttlebrace",
@@ -2289,7 +2289,7 @@
         {
           "act": 2,
           "area": "Choral Chambers",
-          "description": "Purchased from Jubilana for 350 Rosaries.",
+          "description": "Sold by Jubilana for 350 Rosaries.",
           "flag": "Wallcling",
           "icon": "icons/Ascendants_Grip.png",
           "id": "yellow-ascendants-grip",
@@ -2306,7 +2306,7 @@
         {
           "act": 2,
           "area": "Choral Chambers",
-          "description": "Purchased from Jubilana for 320 Rosaries after completing the The Lost Merchant wish.",
+          "description": "Sold by Jubilana for 320 Rosaries after completing The Lost Merchant wish.",
           "flag": "Musician Charm",
           "icon": "icons/Spider_Strings.png",
           "id": "yellow-spider-strings",
@@ -2340,7 +2340,7 @@
         {
           "act": 2,
           "area": "Blasted Steps",
-          "description": "Purchased from Grindle for 350 Rosaries.",
+          "description": "Sold by Grindle for 350 Rosaries.",
           "flag": "Thief Charm",
           "icon": "icons/Thiefs_Mark.png",
           "id": "yellow-thiefs-mark",

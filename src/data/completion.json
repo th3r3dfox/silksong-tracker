@@ -58,7 +58,7 @@
         {
           "act": 2,
           "area": "Choral Chambers",
-          "description": "Can be purchased from Jubilana (Songclave) for 210 Rosaries. Requires 'The Lost Merchant Wish' completed.",
+          "description": "Sold by Jubilana in Songclave for 210 Rosaries after completing The Lost Merchant wish.",
           "flag": "Seal Chit City Merchant",
           "icon": "completion/Choral_Commandment.png",
           "id": "choral-commandment-4",
@@ -289,7 +289,7 @@
         {
           "act": 2,
           "area": "Blasted Steps",
-          "description": "Sold by Grindle for 240 Rosaries (Blasted Steps).",
+          "description": "Sold by Grindle in Blasted Steps for 240 Rosaries.",
           "flag": "Psalm Cylinder Grindle",
           "icon": "completion/Psalm_Cylinder.png",
           "id": "psalm-cylinder-grindle",
@@ -525,7 +525,7 @@
         },
         {
           "act": 1,
-          "description": "Dropped by Skull Tyrant during the The Terrible Tyrant wish.",
+          "description": "Dropped by Skull Tyrant during The Terrible Tyrant wish.",
           "flag": "Skull King Fragment",
           "icon": "completion/Crown_Fragment.png",
           "id": "materium-skull-king-fragment",
@@ -797,7 +797,7 @@
         },
         {
           "act": 3,
-          "description": "Awarded after defeating Crust King Khann in Coral Tower.",
+          "description": "Reward for defeating Crust King Khann in Coral Tower.",
           "flag": "Coral Heart",
           "icon": "completion/Heart_Coral.png",
           "id": "materium-coral-heart",
@@ -807,7 +807,7 @@
         },
         {
           "act": 3,
-          "description": "Awarded after defeating Nyleth in Shellwood.",
+          "description": "Reward for defeating Nyleth in Shellwood.",
           "flag": "Flower Heart",
           "icon": "completion/Heart_Flower.png",
           "id": "materium-flower-heart",
@@ -817,7 +817,7 @@
         },
         {
           "act": 3,
-          "description": "Awarded after defeating Skarrsinger Karmelita in Far Fields.",
+          "description": "Reward for defeating Skarrsinger Karmelita in Far Fields.",
           "flag": "Hunter Heart",
           "icon": "completion/Heart_Hunter.png",
           "id": "materium-hunter-heart",
@@ -827,7 +827,7 @@
         },
         {
           "act": 3,
-          "description": "Awarded after defeating the Clover Dancers in Lost Verdania.",
+          "description": "Reward for defeating the Clover Dancers in Lost Verdania.",
           "flag": "Clover Heart",
           "icon": "completion/Heart_Clover.png",
           "id": "materium-clover-heart",
@@ -932,7 +932,7 @@
         {
           "act": 3,
           "area": "Far Fields",
-          "description": "Gifted by the Sprintmaster after proving unmatched agility.",
+          "description": "Given by the Sprintmaster after proving unmatched agility.",
           "flag": "Sprintmaster Memento",
           "icon": "completion/Memento_Sprintmaster.png",
           "id": "memento-sprintmaster",
@@ -948,7 +948,7 @@
         {
           "act": 3,
           "area": "Greymoor",
-          "description": "Awarded after defeating Crawfather in the Court of Craws.",
+          "description": "Reward for defeating Crawfather in the Court of Craws.",
           "flag": "Crowman Memento",
           "icon": "completion/Memento_Craw.png",
           "id": "memento-craw",
@@ -964,7 +964,7 @@
         {
           "act": 3,
           "area": "Blasted Steps",
-          "description": "Awarded by Garmond - a symbol of perseverance through peril.",
+          "description": "Given by Garmond: a symbol of perseverance through peril.",
           "flag": "Memento Garmond",
           "icon": "completion/Memento_Heros.png",
           "id": "memento-heros",
@@ -996,7 +996,7 @@
         {
           "act": 3,
           "area": "Shellwood",
-          "description": "Awarded after defeating Nyleth in Shellwood. (This is missable since you can only get one heart-related memento.)",
+          "description": "Reward for defeating Nyleth in Shellwood. (This is missable since you can only get one heart-related memento.)",
           "flag": "Flower Heart",
           "group": "BossHeart",
           "icon": "completion/Heart_Flower.png",
@@ -1014,7 +1014,7 @@
         {
           "act": 3,
           "area": "Sand Of Karak",
-          "description": "Awarded after defeating Crust King Khann in Coral Tower. (This is missable since you can only get one heart-related memento per save file.)",
+          "description": "Reward for defeating Crust King Khann in Coral Tower. (This is missable since you can only get one heart-related memento per save file.)",
           "flag": "Coral Heart",
           "group": "BossHeart",
           "icon": "completion/Heart_Coral.png",
@@ -1032,7 +1032,7 @@
         {
           "act": 3,
           "area": "Far Fields",
-          "description": "Awarded after defeating Skarrsinger Karmelita in Far Fields. (This is missable since you can only get one heart-related memento per save file.)",
+          "description": "Reward for defeating Skarrsinger Karmelita in Far Fields. (This is missable since you can only get one heart-related memento per save file.)",
           "flag": "Hunter Heart",
           "group": "BossHeart",
           "icon": "completion/Heart_Hunter.png",
@@ -1050,7 +1050,7 @@
         {
           "act": 3,
           "area": "Verdania",
-          "description": "Awarded after defeating the Clover Dancers in Lost Verdania. (This is missable since you can only get one heart-related memento per save file.)",
+          "description": "Reward for defeating the Clover Dancers in Lost Verdania. (This is missable since you can only get one heart-related memento per save file.)",
           "flag": "Clover Heart",
           "group": "BossHeart",
           "icon": "completion/Heart_Clover.png",
@@ -1376,7 +1376,7 @@
         {
           "act": 1,
           "area": "Bone Bottom",
-          "description": "Gifted to Hornet by Flick the Fixer after completing every Wish from the Bone Bottom Wishwall.",
+          "description": "Given by Flick the Fixer after completing every wish on the Bone Bottom Wishwall.",
           "flag": "Fixer Idol",
           "icon": "completion/Hornet_Statuette.png",
           "id": "hornet-statuette",
@@ -1399,7 +1399,7 @@
       "items": [
         {
           "act": 1,
-          "description": "Purchase from Shakra. These overgrown caves offer little challenge to a skilled warrior. A place for reflection, perhaps.",
+          "description": "Sold by Shakra. These overgrown caves offer little challenge to a skilled warrior. A place for reflection, perhaps.",
           "flag": "HasMossGrottoMap",
           "icon": "completion/Mosslands_Map.png",
           "id": "map-mossgrotto",
@@ -1409,7 +1409,7 @@
         },
         {
           "act": 1,
-          "description": "Purchased from Shakra. These docks, I thought them small when I first passed. Now I feel the structure's true bulk hides below the molten lake.",
+          "description": "Sold by Shakra. These docks, I thought them small when I first passed. Now I feel the structure's true bulk hides below the molten lake.",
           "flag": "HasDocksMap",
           "icon": "completion/Deep_Docks_Map.png",
           "id": "map-docks",
@@ -1419,7 +1419,7 @@
         },
         {
           "act": 1,
-          "description": "Purchased from Shakra. TWide, dim hollows, choked by rag and dust. The bugs who once tended these lands have clearly lost their way.",
+          "description": "Sold by Shakra. Wide, dim hollows, choked by rag and dust. The bugs who once tended these lands have clearly lost their way.",
           "flag": "HasGreymoorMap",
           "icon": "completion/Greymoor_Map.png",
           "id": "map-greymoor",
@@ -1429,7 +1429,7 @@
         },
         {
           "act": 1,
-          "description": "Purchased from Shakra. A town built within the thick vein of bells that runs through Pharloom's core. One wonders who would craft so many, and for what purpose?",
+          "description": "Sold by Shakra. A town built within the thick vein of bells that runs through Pharloom's core. One wonders who would craft so many, and for what purpose?",
           "flag": "HasBellhartMap",
           "icon": "completion/Bellhart_Map.png",
           "id": "map-bellhart",
@@ -1439,7 +1439,7 @@
         },
         {
           "act": 1,
-          "description": "Purchased from Shakra. Tangled roads choked beneath bramble and root. The flora is often as deadly as the creatures who call this place home.",
+          "description": "Sold by Shakra. Tangled roads choked beneath bramble and root. The flora is often as deadly as the creatures who call this place home.",
           "flag": "HasShellwoodMap",
           "icon": "completion/Shellwood_Map.png",
           "id": "map-shellwood",
@@ -1449,7 +1449,7 @@
         },
         {
           "act": 1,
-          "description": "Purchased from Shakra. Burrowed paths of the red-shells. Their stores and shrines are frequent throughout. These tunnels must grant them swift passage about the fields below.",
+          "description": "Sold by Shakra. Burrowed paths of the red-shells. Their stores and shrines are frequent throughout. These tunnels must grant them swift passage about the fields below.",
           "flag": "HasHuntersNestMap",
           "icon": "completion/Hunter's_March_Map.png",
           "id": "map-huntersnest",
@@ -1475,7 +1475,7 @@
         },
         {
           "act": 2,
-          "description": "Purchased from Shakra. Crusted heights above those howling steps. Signs suggest great warriors once ruled this winding place, though the sand has eroded much of their mark.",
+          "description": "Sold by Shakra. Crusted heights above those howling steps. Signs suggest great warriors once ruled this winding place, though the sand has eroded much of their mark.",
           "flag": "HasCoralMap",
           "icon": "completion/Sands_of_Karak_Map.png",
           "id": "map-coral",
@@ -1501,7 +1501,7 @@
         },
         {
           "act": 1,
-          "description": "Purchased from Shakra. The jagged crest looming over all of Pharloom. Its whipping winds and bitter cold would pierce the strongest shell.",
+          "description": "Sold by Shakra. The jagged crest looming over all of Pharloom. Its whipping winds and bitter cold would pierce the strongest shell.",
           "flag": "HasPeakMap",
           "icon": "completion/Mount_Fay_Map.png",
           "id": "map-peak",
@@ -1511,7 +1511,7 @@
         },
         {
           "act": 2,
-          "description": "Purchased from Shakra. Swamps born in the Citadel's shadow. There is evidence the waters here once ran clear.",
+          "description": "Sold by Shakra. Swamps born in the Citadel's shadow. There is evidence the waters here once ran clear.",
           "flag": "HasSwampMap",
           "icon": "completion/Bilewater_Map.png",
           "id": "map-swamp",
@@ -1649,7 +1649,7 @@
         },
         {
           "act": 1,
-          "description": "Purchase from Shakra. Fierce red-shells nest across these wide caverns. Battle with them is most intense. Impressive are the warriors of Pharloom.",
+          "description": "Sold by Shakra. Fierce red-shells nest across these wide caverns. Battle with them is most intense. Impressive are the warriors of Pharloom.",
           "flag": "HasWildsMap",
           "icon": "completion/Far_Fields_Map.png",
           "id": "map-wilds",
@@ -1659,7 +1659,7 @@
         },
         {
           "act": 1,
-          "description": "Purchase from Shakra. Crumbling roads built upon the shells of ancient bugs. All of Pharloom rests upon these fragile foundations.",
+          "description": "Sold by Shakra. Crumbling roads built upon the shells of ancient bugs. All of Pharloom rests upon these fragile foundations.",
           "flag": "HasBoneforestMap",
           "icon": "completion/Generic_Map.png",
           "id": "map-boneforest",
@@ -1669,7 +1669,7 @@
         },
         {
           "act": 1,
-          "description": "Purchase from Shakra. Worm-ridden caverns, shaking and unstable. There remain faint signs that pilgrims once travelled these tight paths.",
+          "description": "Sold by Shakra. Worm-ridden caverns, shaking and unstable. There remain faint signs that pilgrims once travelled these tight paths.",
           "flag": "HasCrawlMap",
           "icon": "completion/Wormways_Map.png",
           "id": "map-crawl",
@@ -1679,7 +1679,7 @@
         },
         {
           "act": 1,
-          "description": "Purchase from Shakra. Huge caves ascending to Pharloom's Citadel. The roads are slowly being devoured by sand and howling wind.",
+          "description": "Sold by Shakra. Huge caves ascending to Pharloom's Citadel. The roads are slowly being devoured by sand and howling wind.",
           "flag": "HasJudgeStepsMap",
           "icon": "completion/Blasted_Steps_Map.png",
           "id": "map-judgesteps",
@@ -1689,7 +1689,7 @@
         },
         {
           "act": 1,
-          "description": "Purchase from Shakra. Old roads and passages overrun by roaches and their keepers. The ways are covered thick with filth.",
+          "description": "Sold by Shakra. Old roads and passages overrun by roaches and their keepers. The ways are covered thick with filth.",
           "flag": "HasDustpensMap",
           "icon": "completion/Sinner's_Road_Map.png",
           "id": "map-dustpens",
@@ -1779,7 +1779,7 @@
         },
         {
           "act": 3,
-          "description": "Purchased from the shopkeeper of Pharloom Bay for 80 Rosaries. Shows the town and the caves beside.",
+          "description": "Sold by the shopkeeper of Pharloom Bay for 80 Rosaries. Shows the town and the caves beside.",
           "flag": "HasBayTownMap",
           "icon": "completion/Generic_Map.png",
           "id": "map-pharloom-bay-map",
@@ -1789,7 +1789,7 @@
         },
         {
           "act": 3,
-          "description": "Purchased from the shopkeeper of Pharloom Bay for 120 Rosaries. Shows the islands of the Undersea.",
+          "description": "Sold by the shopkeeper of Pharloom Bay for 120 Rosaries. Shows the islands of the Undersea.",
           "flag": "HasBaySeaMap",
           "icon": "completion/Generic_Map.png",
           "id": "map-island-maps",
@@ -1896,7 +1896,7 @@
       "items": [
         {
           "act": 1,
-          "description": "Purchased from Shakra. These pins will mark benches and other rest spots on your map.",
+          "description": "Sold by Shakra. These pins will mark benches and other rest spots on your map.",
           "flag": "hasPinBench",
           "icon": "completion/Bench_Pins.png",
           "id": "pin-bench",
@@ -1906,7 +1906,7 @@
         },
         {
           "act": 1,
-          "description": "Purchased from Shakra. These pins will mark vendors on your map.",
+          "description": "Sold by Shakra. These pins will mark vendors on your map.",
           "flag": "hasPinShop",
           "icon": "completion/Vendor_Pins_(Silksong).png",
           "id": "pin-shop",
@@ -1916,7 +1916,7 @@
         },
         {
           "act": 1,
-          "description": "Purchased from Shakra. These pins will mark stations on your map.",
+          "description": "Sold by Shakra. These pins will mark stations on your map.",
           "flag": "hasPinStag",
           "icon": "completion/Bellway_Pins.png",
           "id": "pin-stag",
@@ -1926,7 +1926,7 @@
         },
         {
           "act": 1,
-          "description": "Purchased from Shakra. Marks the mysterious transport tubes of Pharloom.",
+          "description": "Sold by Shakra. Marks the mysterious transport tubes of Pharloom.",
           "flag": "hasPinTube",
           "icon": "completion/Ventrica_Pins.png",
           "id": "pin-tube",
@@ -1936,7 +1936,7 @@
         },
         {
           "act": 1,
-          "description": "Purchase from Shakra. These markers I have modelled after the sheen of my own shell. Perhaps you will think of me when you use them.",
+          "description": "Sold by Shakra. These markers I have modelled after the sheen of my own shell. Perhaps you will think of me when you use them.",
           "flag": "hasMarker_a",
           "icon": "completion/Shell_Marker_(Silksong).png",
           "id": "marker-shell",
@@ -1946,7 +1946,7 @@
         },
         {
           "act": 1,
-          "description": "Purchase from Shakra. With these I often mark the locations of worthy foes.",
+          "description": "Sold by Shakra. With these I often mark the locations of worthy foes.",
           "flag": "hasMarker_b",
           "icon": "completion/Ring_Marker.png",
           "id": "marker-ring",
@@ -1956,7 +1956,7 @@
         },
         {
           "act": 1,
-          "description": "Purchase from Shakra. The shell of the red-hunters makes for a vivid marker indeed.",
+          "description": "Sold by Shakra. The shell of the red-hunters makes for a vivid marker indeed.",
           "flag": "hasMarker_c",
           "icon": "completion/Hunt_Marker.png",
           "id": "marker-hunt",
@@ -1966,7 +1966,7 @@
         },
         {
           "act": 2,
-          "description": "Purchase from Shakra. This dark-shell material is cold to the touch, and more resilient than it looks.",
+          "description": "Sold by Shakra. This dark-shell material is cold to the touch, and more resilient than it looks.",
           "flag": "hasMarker_d",
           "icon": "completion/Dark_Marker.png",
           "id": "marker-dark",
@@ -1976,7 +1976,7 @@
         },
         {
           "act": 2,
-          "description": "Purchase from Shakra. These I have fashioned from the husks of old bells. A hard task to make, so the cost reflects the extra effort.",
+          "description": "Sold by Shakra. These I have fashioned from the husks of old bells. A hard task to make, so the cost reflects the extra effort.",
           "flag": "hasMarker_e",
           "icon": "completion/Bronze_Marker.png",
           "id": "marker-bronze",
@@ -1986,7 +1986,7 @@
         },
         {
           "act": 2,
-          "description": "Purchased from Vog, the flea hunter of the Flea Caravan. Marks the lost fleas of the Marrowlands on your map.",
+          "description": "Sold by Vog, the flea hunter of the Flea Caravan. Marks the lost fleas of the Marrowlands on your map.",
           "flag": "hasPinFleaMarrowlands",
           "icon": "icons/fleas.png",
           "id": "pin-flea-marrowlands",
@@ -1996,7 +1996,7 @@
         },
         {
           "act": 2,
-          "description": "Purchased from Vog, the flea hunter of the Flea Caravan. Marks the lost fleas of the Midlands on your map.",
+          "description": "Sold by Vog, the flea hunter of the Flea Caravan. Marks the lost fleas of the Midlands on your map.",
           "flag": "hasPinFleaMidlands",
           "icon": "icons/fleas.png",
           "id": "pin-flea-midlands",
@@ -2006,7 +2006,7 @@
         },
         {
           "act": 2,
-          "description": "Purchased from Vog, the flea hunter of the Flea Caravan. Marks the lost fleas of the Blastedlands on your map.",
+          "description": "Sold by Vog, the flea hunter of the Flea Caravan. Marks the lost fleas of the Blastedlands on your map.",
           "flag": "hasPinFleaBlastedlands",
           "icon": "icons/fleas.png",
           "id": "pin-flea-blastedlands",
@@ -2016,7 +2016,7 @@
         },
         {
           "act": 2,
-          "description": "Purchased from Vog, the flea hunter of the Flea Caravan. Marks the lost fleas of the Citadel on your map.",
+          "description": "Sold by Vog, the flea hunter of the Flea Caravan. Marks the lost fleas of the Citadel on your map.",
           "flag": "hasPinFleaCitadel",
           "icon": "icons/fleas.png",
           "id": "pin-flea-citadel",
@@ -2026,7 +2026,7 @@
         },
         {
           "act": 2,
-          "description": "Purchased from Vog, the flea hunter of the Flea Caravan. Marks the lost fleas of the Peaklands on your map.",
+          "description": "Sold by Vog, the flea hunter of the Flea Caravan. Marks the lost fleas of the Peaklands on your map.",
           "flag": "hasPinFleaPeaklands",
           "icon": "icons/fleas.png",
           "id": "pin-flea-peaklands",
@@ -2036,7 +2036,7 @@
         },
         {
           "act": 2,
-          "description": "Purchased from Vog, the flea hunter of the Flea Caravan. Marks the lost fleas of the Mucklands on your map.",
+          "description": "Sold by Vog, the flea hunter of the Flea Caravan. Marks the lost fleas of the Mucklands on your map.",
           "flag": "hasPinFleaMucklands",
           "icon": "icons/fleas.png",
           "id": "pin-flea-mucklands",
@@ -3925,7 +3925,7 @@
         {
           "act": 1,
           "area": "Sinner's Road",
-          "description": "Sinner's Road bench room. The bench is clogged: clear it and pay 40 rosaries to fix it.",
+          "description": "Sinner's Road bench room. The bench is clogged: clear it and pay 40 Rosaries to fix it.",
           "flag": "FixedDustBellBench",
           "icon": "completion/Bench.png",
           "id": "bench-dust-10-1",
@@ -11899,7 +11899,7 @@
         },
         {
           "act": 1,
-          "description": "Hanging rosary decoration in Ruined Chapel Interior (Tut_04). Hit it to break it and drop 8 rosaries.",
+          "description": "Hanging rosary decoration in Ruined Chapel Interior (Tut_04). Hit it to break it and drop 8 Rosaries.",
           "flag": "churchkeeper_rosary",
           "icon": "completion/Rosary_Cache.png",
           "id": "rosary-cache-tut-04-churchkeeper-rosary",
@@ -12629,7 +12629,7 @@
         },
         {
           "act": 1,
-          "description": "Large loose rosary, worth 5 rosaries, lying in Bone Bottom Town (Bonetown). Walk over it to pick it up.",
+          "description": "Large loose rosary, worth 5 Rosaries, lying in Bone Bottom Town (Bonetown). Walk over it to pick it up.",
           "flag": "Geo Med Persistent",
           "icon": "completion/Rosaries_large.png",
           "id": "loose-rosary-bonetown-geo-med-persistent",
@@ -12837,7 +12837,7 @@
         },
         {
           "act": 1,
-          "description": "Large loose rosary, worth 5 rosaries, lying in The Marrow Bell Bench (Bone_01c). Walk over it to pick it up.",
+          "description": "Large loose rosary, worth 5 Rosaries, lying in The Marrow Bell Bench (Bone_01c). Walk over it to pick it up.",
           "flag": "Geo Med Persistent",
           "icon": "completion/Rosaries_large.png",
           "id": "loose-rosary-bone-01c-geo-med-persistent",
@@ -13157,7 +13157,7 @@
         },
         {
           "act": 1,
-          "description": "Large loose rosary, worth 5 rosaries, lying in Deep Docks Bench Shaft (Dock_01). Walk over it to pick it up.",
+          "description": "Large loose rosary, worth 5 Rosaries, lying in Deep Docks Bench Shaft (Dock_01). Walk over it to pick it up.",
           "flag": "Geo Med Persistent",
           "icon": "completion/Rosaries_large.png",
           "id": "loose-rosary-dock-01-geo-med-persistent",
@@ -13509,7 +13509,7 @@
         },
         {
           "act": 1,
-          "description": "Large loose rosary, worth 5 rosaries, lying in Greymoor Rat Tunnel (Greymoor_16). Walk over it to pick it up.",
+          "description": "Large loose rosary, worth 5 Rosaries, lying in Greymoor Rat Tunnel (Greymoor_16). Walk over it to pick it up.",
           "flag": "Geo Med Persistent (1)",
           "icon": "completion/Rosaries_large.png",
           "id": "loose-rosary-greymoor-16-geo-med-persistent-1",
@@ -13557,7 +13557,7 @@
         },
         {
           "act": 1,
-          "description": "Large loose rosary, worth 5 rosaries, lying in Greymoor Rat Tunnel (Greymoor_16). Walk over it to pick it up.",
+          "description": "Large loose rosary, worth 5 Rosaries, lying in Greymoor Rat Tunnel (Greymoor_16). Walk over it to pick it up.",
           "flag": "Geo Med Persistent",
           "icon": "completion/Rosaries_large.png",
           "id": "loose-rosary-greymoor-16-geo-med-persistent",
@@ -13701,7 +13701,7 @@
         },
         {
           "act": 2,
-          "description": "Large loose rosary, worth 5 rosaries, lying in Choral Chambers Ventrica Room (Song_01b). Walk over it to pick it up.",
+          "description": "Large loose rosary, worth 5 Rosaries, lying in Choral Chambers Ventrica Room (Song_01b). Walk over it to pick it up.",
           "flag": "Geo Med Persistent",
           "icon": "completion/Rosaries_large.png",
           "id": "loose-rosary-song-01b-geo-med-persistent",
@@ -13733,7 +13733,7 @@
         },
         {
           "act": 2,
-          "description": "Large loose rosary, worth 5 rosaries, lying in Choral Chambers Merchant Room (Song_07). Walk over it to pick it up.",
+          "description": "Large loose rosary, worth 5 Rosaries, lying in Choral Chambers Merchant Room (Song_07). Walk over it to pick it up.",
           "flag": "Geo Med Persistent",
           "icon": "completion/Rosaries_large.png",
           "id": "loose-rosary-song-07-geo-med-persistent",

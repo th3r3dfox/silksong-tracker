@@ -249,7 +249,7 @@
         {
           "act": 3,
           "area": "Far Fields",
-          "description": "Gurr the Outcast can be found in Far Fields after promising the The Hidden Hunter wish.",
+          "description": "Gurr the Outcast can be found in Far Fields after promising The Hidden Hunter wish.",
           "flag": "defeatedAntTrapper",
           "icon": "boss/Gurr_the_Outcast.png",
           "id": "gurr_outcast",
@@ -443,7 +443,7 @@
         {
           "act": 2,
           "area": "Greymoor",
-          "description": "Once the Wish Trail's End is completed, Shakra can be met just outside the Greymoor entrance to Bellhart by ringing her post, where she will challenge Hornet to a friendly duel.",
+          "description": "Once the Trail's End wish is completed, Shakra can be met just outside the Greymoor entrance to Bellhart by ringing her post, where she will challenge Hornet to a friendly duel.",
           "flag": "Shakra",
           "icon": "boss/Shakra.png",
           "id": "shakra",

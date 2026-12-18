@@ -55,7 +55,7 @@
         {
           "act": 1,
           "area": "Bone Bottom",
-          "description": "Bought from Pebb in Bonebottom.",
+          "description": "Sold by Pebb in Bone Bottom.",
           "flag": "PurchasedBonebottomFaithToken",
           "icon": "icons/Simple_Key.png",
           "id": "key-simple-1",
@@ -87,7 +87,7 @@
         {
           "act": 2,
           "area": "Choral Chambers",
-          "description": "Purchased from Jubilana in Merchant Enclave.",
+          "description": "Sold by Jubilana in Songclave.",
           "flag": "MerchantEnclaveSimpleKey",
           "icon": "icons/Simple_Key.png",
           "id": "key-simple-3",
@@ -226,7 +226,7 @@
         {
           "act": 2,
           "area": "Underworks",
-          "description": "Purchased from the Twelfth Architect.",
+          "description": "Sold by the Twelfth Architect.",
           "flag": "PurchasedArchitectKey",
           "icon": "icons/Architect's_Key.png",
           "id": "key-architect",
@@ -314,7 +314,7 @@
         {
           "act": 1,
           "area": "Far Fields",
-          "description": "Purchased from Mort in Far Fields for 150 Rosaries, or from Grindle in Blasted Steps for 250 Rosaries if not purchased before Act 3 begins.",
+          "description": "Sold by Mort in Far Fields for 150 Rosaries, or by Grindle in Blasted Steps for 250 Rosaries if not purchased before Act 3 begins.",
           "flag": "PurchasedPilgrimsRestMemoryLocket",
           "icon": "icons/Memory_Locket.png",
           "id": "memory-locket-3",
@@ -346,7 +346,7 @@
         {
           "act": 1,
           "area": "Weavenest Atla",
-          "description": "Bone Bottom, awarded after completing the Volatile Flintbeetles wish.",
+          "description": "Reward for completing the Volatile Flintbeetles wish in Bone Bottom.",
           "flag": "Rock Rollers",
           "icon": "icons/Memory_Locket.png",
           "id": "memory-locket-5",
@@ -363,7 +363,7 @@
         {
           "act": 1,
           "area": "Bellhart",
-          "description": "Purchased from Frey in Bellhart for 330 Rosaries.",
+          "description": "Sold by Frey in Bellhart for 330 Rosaries.",
           "flag": "PurchasedBelltownMemoryLocket",
           "icon": "icons/Memory_Locket.png",
           "id": "memory-locket-6",
@@ -625,7 +625,7 @@
         },
         {
           "act": 3,
-          "description": "Saltbreak Manor, awarded by Saltservant Scratch after completing the Reeler's Rite wish.",
+          "description": "Given by Saltservant Scratch in Saltbreak Manor after completing the Reeler's Rite wish.",
           "flag": "Bay Linecaster",
           "icon": "icons/Memory_Locket.png",
           "id": "memory-locket-23",
@@ -697,7 +697,7 @@
         {
           "act": 1,
           "area": "Bone Bottom",
-          "description": "Bought from Pebb in Bone Bottom for 60 Rosaries.",
+          "description": "Sold by Pebb in Bone Bottom for 60 Rosaries.",
           "flag": "PurchasedBonebottomToolMetal",
           "icon": "icons/Craft_Metal.png",
           "id": "craftmetal-bonebottom",
@@ -761,7 +761,7 @@
         {
           "act": 2,
           "area": "Choral Chambers",
-          "description": "Bought from Jubilana in Songclave for 180 Rosaries after completing the The Lost Merchant wish.",
+          "description": "Sold by Jubilana in Songclave for 180 Rosaries after completing The Lost Merchant wish.",
           "flag": "MerchantEnclaveToolMetal",
           "icon": "icons/Craft_Metal.png",
           "id": "craftmetal-merchant-enclave",
