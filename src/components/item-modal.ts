@@ -67,17 +67,12 @@ function createMapViewer(
   const viewer = createElement("div", "custom-map-viewer", inner);
 
   const view = attachPanZoom(viewer, inner, {
-    maxScale: 6,
     getMinScale: () => 0.2,
   });
   view.scale = MAP_VIEWER_ZOOM;
   view.apply();
 
-  const centerOnXY = () => {
-    if (img.naturalWidth === 0 || viewer.clientWidth === 0) {
-      return;
-    }
-
+  const centerOnPin = () => {
     view.x =
       (img.naturalWidth * view.scale) / 2
       - img.naturalWidth * mapViewer.x * view.scale;
@@ -87,14 +82,10 @@ function createMapViewer(
     view.apply();
   };
 
-  // The viewer is only measurable once it is in the document.
-  const onReady = () => {
-    setTimeout(centerOnXY, 10);
-  };
   if (img.complete && img.naturalWidth > 0) {
-    onReady();
+    centerOnPin();
   } else {
-    img.addEventListener("load", onReady, { once: true });
+    img.addEventListener("load", centerOnPin, { once: true });
   }
 
   return createElement("div", "info-map-wrapper", viewer);

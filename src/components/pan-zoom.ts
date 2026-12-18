@@ -10,7 +10,6 @@ export interface PanZoomView {
 }
 
 interface PanZoomOptions {
-  readonly maxScale: number;
   readonly getMinScale: () => number;
   /** Adjusts the position after every move, for example to keep the content in view. */
   readonly constrain?: (view: PanZoomView) => void;
@@ -19,6 +18,7 @@ interface PanZoomOptions {
 }
 
 const WHEEL_ZOOM_FACTOR = 1.1;
+const MAX_SCALE = 6;
 
 /** Lets the user zoom `content` with the wheel and pan it by dragging inside `viewport`. */
 export function attachPanZoom(
@@ -58,7 +58,7 @@ export function attachPanZoom(
         event.deltaY < 0 ? WHEEL_ZOOM_FACTOR : 1 / WHEEL_ZOOM_FACTOR;
       const newScale = Math.max(
         options.getMinScale(),
-        Math.min(view.scale * factor, options.maxScale),
+        Math.min(view.scale * factor, MAX_SCALE),
       );
 
       if (newScale !== view.scale) {

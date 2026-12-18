@@ -165,11 +165,12 @@ export function updateTabProgress(): void {
       });
 
       for (const item of items) {
-        const renderers = sectionRenderers.get(getItemKey(item)) ?? [];
+        const itemKey = getItemKey(item);
+        const renderers = sectionRenderers.get(itemKey) ?? [];
         renderers.push(() => {
           renderSection(block);
         });
-        sectionRenderers.set(getItemKey(item), renderers);
+        sectionRenderers.set(itemKey, renderers);
       }
 
       const { filteredItems, visible } = renderSection(block);

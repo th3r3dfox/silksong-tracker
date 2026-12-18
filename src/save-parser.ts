@@ -37,11 +37,7 @@ const permadeathMode = z.literal([0, 1, 2, 3, "Off", "On", "Dead"]);
 
 const playerData = z
   .looseObject({
-    BallowGivenKey: z.boolean(),
     Collectables: objectWithSavedData,
-    CollectedDustCageKey: z.boolean(),
-    collectedWardBossKey: z.boolean(),
-    collectedWardKey: z.boolean(),
     completionPercentage: z.int(),
     EnemyJournalKillData: z
       .looseObject({
@@ -49,16 +45,10 @@ const playerData = z
       })
       .readonly(),
     geo: z.int(),
-    HasSlabKeyA: z.boolean(),
-    HasSlabKeyB: z.boolean(),
-    HasSlabKeyC: z.boolean(),
     MateriumCollected: objectWithSavedData,
     MementosDeposited: objectWithSavedData,
-    MerchantEnclaveSimpleKey: z.boolean(),
     permadeathMode: permadeathMode.optional(),
     playTime: z.number(),
-    PurchasedArchitectKey: z.boolean(),
-    PurchasedBonebottomFaithToken: z.boolean(),
     QuestCompletionData: objectWithSavedData,
     Relics: objectWithSavedData,
     scenesVisited: z.array(z.string()).readonly(),

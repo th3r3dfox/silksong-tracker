@@ -10,8 +10,6 @@ const mapFiltersBody = getHTMLElement("map-filters-body");
 const mapWrapper = getHTMLElement("map-wrapper");
 const worldMapStage = getHTMLElement("worldMapStage");
 
-const MAX_SCALE = 6;
-
 /** The world map fills this much of the viewport when fitted. */
 const FIT_RATIO = 0.9;
 
@@ -49,7 +47,6 @@ function renderMap() {
         };
 
   const view = attachPanZoom(wrapper, stage, {
-    maxScale: MAX_SCALE,
     getMinScale: () => minScale,
     constrain: (current) => {
       const size = getWrapperSize();

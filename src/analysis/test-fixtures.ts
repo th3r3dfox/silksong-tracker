@@ -234,20 +234,10 @@ export function createSyntheticSave(
   const savedDataLists = new Map<string, SavedDataEntry[]>();
   const save: SaveBuilder = {
     playerData: {
-      BallowGivenKey: false,
-      CollectedDustCageKey: false,
-      collectedWardBossKey: false,
-      collectedWardKey: false,
       completionPercentage: 42,
       geo: 1234,
-      HasSlabKeyA: false,
-      HasSlabKeyB: false,
-      HasSlabKeyC: false,
-      MerchantEnclaveSimpleKey: false,
       permadeathMode,
       playTime: 12_345.6,
-      PurchasedArchitectKey: false,
-      PurchasedBonebottomFaithToken: false,
       ShellShards: 321,
     },
     savedData: (key) => {

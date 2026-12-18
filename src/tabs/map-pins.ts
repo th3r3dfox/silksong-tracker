@@ -10,6 +10,7 @@ import { createMapPin } from "../components/map-pin.ts";
 import { getHTMLElement, getHTMLElementOfType, worldMap } from "../elements.ts";
 import { onProgressChanged } from "../events.ts";
 import { getActiveAnalysis } from "../manual-marks.ts";
+import type { Item } from "../types/Item.ts";
 import { createElement } from "../utils.ts";
 
 const showAllMapFilters = getHTMLElement("show-all-filters");
@@ -25,6 +26,8 @@ const mapActSelector = getHTMLElementOfType(
 
 /** The checkbox of each map category, whose value is the category. */
 let categoryFilters: readonly HTMLInputElement[] = [];
+
+const pinItems = new WeakMap<Element, Item>();
 
 function renderWorldMapPins() {
   mapPinsOverlay.replaceChildren();
@@ -69,12 +72,7 @@ function renderWorldMapPins() {
       pin.classList.add("obtained");
     }
 
-    pin.addEventListener("click", (e) => {
-      e.preventDefault();
-      e.stopPropagation();
-      showItemModal(item);
-    });
-
+    pinItems.set(pin, item);
     mapPinsOverlay.append(pin);
   }
 
@@ -150,7 +148,20 @@ function generateFilterCheckboxes(): readonly HTMLInputElement[] {
   });
 }
 
+function onPinClick(event: MouseEvent) {
+  const item =
+    event.target instanceof Element ? pinItems.get(event.target) : undefined;
+  if (item === undefined) {
+    return;
+  }
+
+  event.preventDefault();
+  event.stopPropagation();
+  showItemModal(item);
+}
+
 export function initWorldMapPins(): void {
+  mapPinsOverlay.addEventListener("click", onPinClick);
   onProgressChanged(renderWorldMapPins);
   categoryFilters = generateFilterCheckboxes();
 

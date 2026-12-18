@@ -14,6 +14,7 @@ import { globby } from "globby";
 import path from "node:path";
 import { PurgeCSS } from "purgecss";
 import { z } from "zod";
+import { getItemKey } from "../src/analysis/items.ts";
 import { dataFileSchema } from "../src/types/Category.ts";
 import type { Item } from "../src/types/Item.ts";
 import { getGeneratedSchema, SCHEMA_PATH } from "./data-schema.ts";
@@ -96,13 +97,14 @@ async function checkDataSchemaIsUpToDate() {
   }
 }
 
-async function checkForUnusedCSS() {
-  const cssPath = path.join(REPO_ROOT, "public", "assets", "css", "style.css");
+async function checkForUnusedCSS(
+  cssFileName: string,
+  contentGlobs: readonly string[],
+) {
+  const cssPath = path.join(REPO_ROOT, "public", "assets", "css", cssFileName);
   const purgeCSS = new PurgeCSS();
   const results = await purgeCSS.purge({
-    content: ["index.html", "src/**/*.ts", "scripts/**/*.ts"].map((glob) =>
-      path.join(REPO_ROOT, glob),
-    ),
+    content: contentGlobs.map((glob) => path.join(REPO_ROOT, glob)),
     css: [cssPath],
     keyframes: true,
     rejected: true,
@@ -184,7 +186,7 @@ function checkSharedItemKeys(
   for (const { filePath, items } of dataFiles) {
     for (const item of items) {
       const record: ReadonlyRecord<string, unknown> = item;
-      const key = `${item.type}:${item.id}`;
+      const key = getItemKey(item);
       const tracking = JSON.stringify([
         record["flag"],
         record["scene"],
@@ -302,7 +304,7 @@ await lintCommands(import.meta.dirname, [
   "knip --treat-config-hints-as-errors",
 
   // Use stylelint to lint the CSS.
-  "stylelint ./public/assets/css/style.css",
+  "stylelint ./public/assets/css/*.css",
 
   // Ensure that certain characters do not appear in any files.
   // eslint-disable-next-line unicorn/prefer-top-level-await
@@ -313,8 +315,16 @@ await lintCommands(import.meta.dirname, [
   ["check JSON files", checkJSONFiles()],
 
   // Ensure that the CSS does not contain selectors that nothing uses.
-  // eslint-disable-next-line unicorn/prefer-top-level-await
-  ["check for unused CSS", checkForUnusedCSS()],
+  [
+    "check for unused CSS",
+    // eslint-disable-next-line unicorn/prefer-top-level-await
+    checkForUnusedCSS("style.css", ["index.html", "src/**/*.ts"]),
+  ],
+  [
+    "check for unused guide CSS",
+    // eslint-disable-next-line unicorn/prefer-top-level-await
+    checkForUnusedCSS("guide.css", ["scripts/generate-guides.ts"]),
+  ],
 
   // Ensure that the generated data schema matches the zod schema.
   // eslint-disable-next-line unicorn/prefer-top-level-await
