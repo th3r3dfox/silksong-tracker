@@ -29,24 +29,32 @@ export function updateTabMap(): void {
 
   let minScale = 1;
 
+  /** Undefined while the map or the tab is not laid out. */
+  const getWrapperSize = () =>
+    wrapper.clientWidth === 0 || img.naturalWidth === 0
+      ? undefined
+      : {
+          height: wrapper.clientHeight,
+          width: wrapper.clientWidth,
+        };
+
   const view = attachPanZoom(wrapper, stage, {
     maxScale: MAX_SCALE,
     getMinScale: () => minScale,
     constrain: (current) => {
-      const wrapperW = wrapper.clientWidth;
-      if (wrapperW === 0 || img.naturalWidth === 0) {
+      const size = getWrapperSize();
+      if (size === undefined) {
         return;
       }
-      const wrapperH = wrapper.clientHeight;
 
       // Keep the map from being dragged out of view.
       const limitX = Math.max(
         0,
-        (img.naturalWidth * current.scale) / 2 - wrapperW / 2,
+        (img.naturalWidth * current.scale) / 2 - size.width / 2,
       );
       const limitY = Math.max(
         0,
-        (img.naturalHeight * current.scale) / 2 - wrapperH / 2,
+        (img.naturalHeight * current.scale) / 2 - size.height / 2,
       );
       current.x = Math.max(-limitX, Math.min(limitX, current.x));
       current.y = Math.max(-limitY, Math.min(limitY, current.y));
@@ -56,14 +64,13 @@ export function updateTabMap(): void {
   mapView = view;
 
   const fitToScreen = () => {
-    const wrapperW = wrapper.clientWidth;
-    if (wrapperW === 0 || img.naturalWidth === 0) {
+    const size = getWrapperSize();
+    if (size === undefined) {
       return;
     }
-    const wrapperH = wrapper.clientHeight;
 
     minScale =
-      Math.min(wrapperW / img.naturalWidth, wrapperH / img.naturalHeight)
+      Math.min(size.width / img.naturalWidth, size.height / img.naturalHeight)
       * FIT_RATIO;
     view.scale = minScale;
     view.x = 0;

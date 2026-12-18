@@ -95,28 +95,25 @@ function formatLabel(slug: string): string {
     .join(" ");
 }
 
+/** `pattern` must already be in lower case. */
 function fuzzyMatch(text: string, pattern: string): boolean {
-  if (pattern === "") {
-    return true;
-  }
   const t = text.toLowerCase();
-  const p = pattern.toLowerCase();
 
   // Always prefer substring match first.
-  if (t.includes(p)) {
+  if (t.includes(pattern)) {
     return true;
   }
 
   // Only allow fuzzy for patterns of 3+ chars to avoid noise.
-  if (p.length < 3) {
+  if (pattern.length < 3) {
     return false;
   }
 
   let pi = 0;
   let firstMatch = -1;
   let lastMatch = -1;
-  for (let ti = 0; ti < t.length && pi < p.length; ti++) {
-    if (t[ti] !== p[pi]) {
+  for (let ti = 0; ti < t.length && pi < pattern.length; ti++) {
+    if (t[ti] !== pattern[pi]) {
       continue;
     }
 
@@ -126,7 +123,7 @@ function fuzzyMatch(text: string, pattern: string): boolean {
     lastMatch = ti;
     pi++;
   }
-  if (pi < p.length) {
+  if (pi < pattern.length) {
     return false;
   }
 
