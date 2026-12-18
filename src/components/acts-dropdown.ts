@@ -64,7 +64,7 @@ export function initActsDropdown(): void {
   }
 
   // Restore the previous state of the checkboxes from `localStorage`.
-  const actFilter = getStoredActFilter();
+  const actFilter = getStoredActs();
   for (const checkboxInfo of checkboxInfos) {
     const { act, checkbox } = checkboxInfo;
     checkbox.checked = actFilter.includes(act);
@@ -72,27 +72,27 @@ export function initActsDropdown(): void {
 }
 
 function onChange() {
-  const selectedActs = checkboxInfos
-    .filter((checkboxInfo) => checkboxInfo.checkbox.checked)
-    .map((checkboxInfo) => checkboxInfo.act);
-
   // Keep Act 1 selected instead of showing empty page.
-  if (selectedActs.length === 0) {
+  if (getActFilter().length === 0) {
     const act1CheckboxInfo = checkboxInfos.find((info) => info.act === 1);
     assertDefined(act1CheckboxInfo, "Failed to find the Act 1 checkbox.");
     act1CheckboxInfo.checkbox.checked = true;
-    selectedActs.push(1);
   }
 
-  // Save selection
-  const selectedActsString = JSON.stringify(selectedActs);
-  localStorage.setItem(LOCAL_STORAGE_KEY, selectedActsString);
+  localStorage.setItem(LOCAL_STORAGE_KEY, JSON.stringify(getActFilter()));
 
   requestRender();
 }
 
+/** The acts whose checkbox is checked. */
+export function getActFilter(): readonly Act[] {
+  return checkboxInfos
+    .filter((checkboxInfo) => checkboxInfo.checkbox.checked)
+    .map((checkboxInfo) => checkboxInfo.act);
+}
+
 /** If there is not a valid stored value, this function will return the default value. */
-export function getStoredActFilter(): readonly Act[] {
+function getStoredActs(): readonly Act[] {
   const actFilter = readStoredArray(LOCAL_STORAGE_KEY);
   return actFilter !== undefined
     && actFilter.length > 0

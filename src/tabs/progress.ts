@@ -4,7 +4,7 @@ import {
 } from "../analysis/category.ts";
 import { formatPercent } from "../analysis/completion.ts";
 import { CATEGORY_GROUPS, getItemKey } from "../analysis/items.ts";
-import { getStoredActFilter } from "../components/acts-dropdown.ts";
+import { getActFilter } from "../components/acts-dropdown.ts";
 import { getAreaFilter } from "../components/area-filter.ts";
 import { createItemCard, initItemCardEvents } from "../components/item-card.ts";
 import { showOnlyMissing } from "../components/show-only-missing.ts";
@@ -154,7 +154,7 @@ function createCategorySection(
 
 export function updateTabProgress(): void {
   const viewOptions: ViewOptions = {
-    acts: getStoredActFilter(),
+    acts: getActFilter(),
     area: getAreaFilter(),
     showMissingOnly: showOnlyMissing.checked,
     spoilerOn: showSpoilers.checked,

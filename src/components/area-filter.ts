@@ -14,7 +14,7 @@ export function initAreaFilter(): void {
     areaFilter.append(option);
   }
 
-  areaFilter.value = getAreaFilter() ?? "";
+  areaFilter.value = getStoredArea() ?? "";
 
   areaFilter.addEventListener("change", () => {
     localStorage.setItem(LOCAL_STORAGE_KEY, areaFilter.value);
@@ -24,6 +24,10 @@ export function initAreaFilter(): void {
 
 /** Returns undefined when every area is shown. */
 export function getAreaFilter(): string | undefined {
+  return areaFilter.value === "" ? undefined : areaFilter.value;
+}
+
+function getStoredArea(): string | undefined {
   const area = localStorage.getItem(LOCAL_STORAGE_KEY);
   return area !== null && includes(AREAS, area) ? area : undefined;
 }
