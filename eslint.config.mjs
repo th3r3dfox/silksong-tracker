@@ -8,6 +8,7 @@ import { defineConfig } from "eslint/config";
 
 export default defineConfig(
   ...completeConfigBase,
+
   {
     rules: {
       // By default, the upstream "n/file-extension-in-import" rule is enabled to lint for ".js"
@@ -29,8 +30,9 @@ export default defineConfig(
       "unicorn/no-top-level-assignment-in-function": "off",
     },
   },
+
+  // Save analysis must stay free of the DOM so that it can run in tests and scripts.
   {
-    // Save analysis must stay free of the DOM so that it can run in tests and scripts.
     files: ["src/analysis/**/*.ts"],
     rules: {
       "no-restricted-globals": [
@@ -44,6 +46,7 @@ export default defineConfig(
           name: "window",
         },
       ],
+
       "no-restricted-imports": [
         "warn",
         {
@@ -61,6 +64,7 @@ export default defineConfig(
       ],
     },
   },
+
   {
     files: ["**/*.test.ts"],
     rules: {
