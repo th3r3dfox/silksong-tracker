@@ -1,8 +1,10 @@
 import type { Act } from "../types/Act.ts";
+import type { Category } from "../types/Category.ts";
 import type { Item } from "../types/Item.ts";
 import type { ItemResult, SaveAnalysis } from "./analyze-save.ts";
 import { getResultWithoutSave } from "./analyze-save.ts";
 import { getItemArea } from "./areas.ts";
+import { getCategoryCompletion } from "./completion.ts";
 import { sumByGroup } from "./groups.ts";
 import { getItemKey, isToolUpgrade } from "./items.ts";
 import { getOutOfReachItemKeysIn } from "./reachability.ts";
@@ -56,6 +58,23 @@ export function matchesMode(
   return (
     item.mode === undefined || saveMode === undefined || item.mode === saveMode
   );
+}
+
+/**
+ * The obtained and total in-game completion percentage of a category, over the items of the mode of
+ * the save. Undefined if the category does not count towards it.
+ */
+export function getCategoryCompletionIn(
+  analysis: SaveAnalysis | undefined,
+  category: Category,
+): { obtained: number; total: number } | undefined {
+  return category.completionPercent === undefined
+    ? undefined
+    : getCategoryCompletion(
+        category,
+        category.items.filter((item) => matchesMode(analysis, item)),
+        (item) => isObtainedIn(analysis, item),
+      );
 }
 
 function getObtainedGroups(

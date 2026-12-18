@@ -1,12 +1,8 @@
 import {
+  getCategoryCompletionIn,
   getCategoryView,
-  isObtainedIn,
-  matchesMode,
 } from "../analysis/category.ts";
-import {
-  formatPercent,
-  getCategoryCompletion,
-} from "../analysis/completion.ts";
+import { formatPercent } from "../analysis/completion.ts";
 import { CATEGORY_GROUPS, getItemKey } from "../analysis/items.ts";
 import { getStoredActFilter } from "../components/acts-dropdown.ts";
 import { getAreaFilter } from "../components/area-filter.ts";
@@ -92,12 +88,8 @@ function createCategorySection(
     const view = getCategoryView(analysis, items, viewOptions);
     count.textContent = ` ${view.obtained}/${view.total}`;
 
-    if (percentSpan !== undefined) {
-      const completion = getCategoryCompletion(
-        category,
-        items.filter((item) => matchesMode(analysis, item)),
-        (item) => isObtainedIn(analysis, item),
-      );
+    const completion = getCategoryCompletionIn(analysis, category);
+    if (percentSpan !== undefined && completion !== undefined) {
       percentSpan.textContent =
         analysis === undefined
           ? formatPercent(completion.total)
