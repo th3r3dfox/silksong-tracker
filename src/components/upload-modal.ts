@@ -2,6 +2,7 @@ import {
   dropzone,
   getHTMLElement,
   getHTMLElementOfType,
+  getHTMLElementsOfType,
   uploadOverlay,
 } from "../elements.ts";
 import { getDroppedFileHandle } from "../file-system-access.ts";
@@ -92,7 +93,11 @@ export function initUploadModal(): void {
   }
   window.addEventListener("focus", refreshCursor);
 
-  const pills = document.querySelectorAll<HTMLElement>(".pill[data-platform]");
+  const pills = getHTMLElementsOfType(
+    document,
+    ".pill[data-platform]",
+    HTMLAnchorElement,
+  );
   for (const btn of pills) {
     btn.addEventListener("click", () => {
       const platform = btn.dataset["platform"] ?? "";
