@@ -1,13 +1,9 @@
-import {
-  assertDefined,
-  includes,
-  isArray,
-  parseIntSafe,
-} from "complete-common";
-import { getHTMLElement } from "../elements.ts";
+import { assertDefined, includes, parseIntSafe } from "complete-common";
+import { getHTMLElement, getHTMLElementsOfType } from "../elements.ts";
 import { requestRender } from "../events.ts";
 import type { Act } from "../types/Act.ts";
 import { ACTS } from "../types/Act.ts";
+import { readStoredArray } from "../utils.ts";
 
 const LOCAL_STORAGE_KEY = "actsDropdown";
 
@@ -16,11 +12,13 @@ const actsDropdownMenu = getHTMLElement("acts-dropdown-menu");
 
 const checkboxInfos: ReadonlyArray<{ act: Act; checkbox: HTMLInputElement }> =
   (() => {
-    const checkboxesList = actsDropdownMenu.querySelectorAll<HTMLInputElement>(
+    const checkboxes = getHTMLElementsOfType(
+      actsDropdownMenu,
       "input[type='checkbox']",
+      HTMLInputElement,
     );
 
-    return Array.from(checkboxesList, (checkbox) => {
+    return checkboxes.map((checkbox) => {
       const { value } = checkbox;
 
       const act = parseIntSafe(value);
@@ -93,40 +91,12 @@ function onChange() {
   requestRender();
 }
 
-function parseActFilter(actFilterString: string): readonly Act[] | undefined {
-  let actFilter: unknown;
-  try {
-    actFilter = JSON.parse(actFilterString);
-  } catch {
-    return undefined;
-  }
-
-  return isArray(actFilter)
+/** If there is not a valid stored value, this function will return the default value. */
+export function getStoredActFilter(): readonly Act[] {
+  const actFilter = readStoredArray(LOCAL_STORAGE_KEY);
+  return actFilter !== undefined
     && actFilter.length > 0
     && actFilter.every((act) => includes(ACTS, act))
     ? actFilter
-    : undefined;
-}
-
-/** If there is not a valid stored value, this function will return the default value. */
-export function getStoredActFilter(): readonly Act[] {
-  const actFilterString = localStorage.getItem(LOCAL_STORAGE_KEY);
-  if (actFilterString === null) {
-    return ACTS;
-  }
-
-  const actFilter = parseActFilter(actFilterString);
-  if (actFilter !== undefined) {
-    return actFilter;
-  }
-
-  console.warn(
-    `The "${LOCAL_STORAGE_KEY}" localStorage value must be a non-empty array of valid acts instead of: ${actFilterString}`,
-  );
-  console.warn(
-    `Rewriting the "${LOCAL_STORAGE_KEY}" localStorage value to default.`,
-  );
-  localStorage.setItem(LOCAL_STORAGE_KEY, JSON.stringify(ACTS));
-
-  return ACTS;
+    : ACTS;
 }

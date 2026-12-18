@@ -1,4 +1,3 @@
-import { isArray } from "complete-common";
 import type { SaveAnalysis } from "./analysis/analyze-save.ts";
 import {
   analyzeManualMarks,
@@ -7,6 +6,7 @@ import {
 } from "./analysis/analyze-save.ts";
 import { migrateManualKey } from "./analysis/items.ts";
 import { getSaveAnalysis } from "./save-store.ts";
+import { readStoredArray } from "./utils.ts";
 
 const ITEMS_LOCAL_STORAGE_KEY = "manualCollected";
 
@@ -101,23 +101,10 @@ export function copySaveProgressToMarks(): boolean {
 }
 
 function loadMarkedItems(): readonly string[] {
-  const stored = localStorage.getItem(ITEMS_LOCAL_STORAGE_KEY);
-  if (stored === null) {
-    return [];
-  }
-
-  let parsed: unknown;
-  try {
-    parsed = JSON.parse(stored);
-  } catch {
-    return [];
-  }
-
-  return isArray(parsed)
-    ? parsed
-        .filter((value) => typeof value === "string")
-        .map((key) => migrateManualKey(key))
-    : [];
+  const stored = readStoredArray(ITEMS_LOCAL_STORAGE_KEY) ?? [];
+  return stored
+    .filter((value) => typeof value === "string")
+    .map((key) => migrateManualKey(key));
 }
 
 function saveMarkedItems() {

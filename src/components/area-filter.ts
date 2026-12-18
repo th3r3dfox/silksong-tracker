@@ -1,8 +1,7 @@
 import { includes } from "complete-common";
 import { AREAS } from "../analysis/areas.ts";
-import { getHTMLElementOfType } from "../elements.ts";
+import { createElement, getHTMLElementOfType } from "../elements.ts";
 import { requestRender } from "../events.ts";
-import { createElement } from "../utils.ts";
 
 const areaFilter = getHTMLElementOfType("area-filter", HTMLSelectElement);
 

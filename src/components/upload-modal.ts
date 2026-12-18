@@ -4,10 +4,10 @@ import {
   getHTMLElementOfType,
   uploadOverlay,
 } from "../elements.ts";
+import { getDroppedFileHandle } from "../file-system-access.ts";
 import { copyToClipboard, runInBackground, showToast } from "../utils.ts";
 import { initModalClose } from "./modal.ts";
 import {
-  getDroppedFileHandle,
   loadDroppedFile,
   loadUnwatchedFile,
   pickSaveFile,

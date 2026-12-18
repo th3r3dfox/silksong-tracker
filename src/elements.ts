@@ -39,6 +39,54 @@ export function getHTMLElements(
   return Array.from(nodeListOfElement);
 }
 
+/** Helper function to get elements of a specific type and throw an error if one is not. */
+export function getHTMLElementsOfType<T extends HTMLElement>(
+  parentElement: Document | Element,
+  selector: string,
+  type: new () => T,
+): readonly T[] {
+  return getHTMLElements(parentElement, selector).map((element) => {
+    assertIs(
+      element,
+      type,
+      `An element matching "${selector}" is not a ${type.name}.`,
+    );
+    return element;
+  });
+}
+
+/** Creates an element with a class (if not empty) and children (elements or text). */
+export function createElement<K extends keyof HTMLElementTagNameMap>(
+  tagName: K,
+  className: string,
+  ...children: ReadonlyArray<Node | string>
+): HTMLElementTagNameMap[K] {
+  const element = document.createElement(tagName);
+  if (className !== "") {
+    element.className = className;
+  }
+  element.append(...children);
+  return element;
+}
+
+/** Creates a Font Awesome icon, such as "fa-arrow-up". */
+export function createIcon(name: string): HTMLElement {
+  return createElement("i", `fa-solid ${name}`);
+}
+
+/** Creates an image that cannot be dragged, such as a map or the icon of a pin. */
+export function createImage(
+  src: string,
+  className: string,
+  alt = "",
+): HTMLImageElement {
+  const img = createElement("img", className);
+  img.src = src;
+  img.alt = alt;
+  img.draggable = false;
+  return img;
+}
+
 export const dropzone = getHTMLElement("dropzone");
 export const uploadOverlay = getHTMLElement("uploadOverlay");
 export const worldMap = getHTMLElementOfType("worldMap", HTMLImageElement);

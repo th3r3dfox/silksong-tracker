@@ -1,7 +1,6 @@
 import type { SaveAnalysis } from "../analysis/analyze-save.ts";
 import { getAssetSrc } from "../asset-paths.ts";
-import { getHTMLElement } from "../elements.ts";
-import { createElement } from "../utils.ts";
+import { createElement, getHTMLElement } from "../elements.ts";
 
 const shardsValue = getHTMLElement("shardsValue");
 const rosariesValue = getHTMLElement("rosariesValue");

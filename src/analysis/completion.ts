@@ -4,7 +4,7 @@
 import type { Category } from "../types/Category.ts";
 import type { Item } from "../types/Item.ts";
 import { sumByGroup } from "./groups.ts";
-import { isToolUpgrade } from "./items.ts";
+import { CATEGORY_GROUPS, isToolUpgrade } from "./items.ts";
 
 type CompletionCategory = Pick<
   Category,
@@ -60,23 +60,27 @@ function getCompletionItems(
  * How much each item adds to the in-game completion percentage, with its category, for the items
  * that count.
  */
-export function getCompletionPercents<
-  C extends CompletionCategory & Pick<Category, "items">,
->(
-  categories: Iterable<C>,
-): ReadonlyMap<Item, { readonly percent: number; readonly category: C }> {
-  const completionPercents = new Map<Item, { percent: number; category: C }>();
-  for (const category of categories) {
-    for (const { item, percent } of getCompletionItems(category)) {
-      completionPercents.set(item, {
-        percent,
-        category,
-      });
+export const COMPLETION_PERCENTS: ReadonlyMap<
+  Item,
+  { readonly percent: number; readonly category: Category }
+> = (() => {
+  const completionPercents = new Map<
+    Item,
+    { percent: number; category: Category }
+  >();
+  for (const { categories } of CATEGORY_GROUPS) {
+    for (const category of categories) {
+      for (const { item, percent } of getCompletionItems(category)) {
+        completionPercents.set(item, {
+          percent,
+          category,
+        });
+      }
     }
   }
 
   return completionPercents;
-}
+})();
 
 /** Items that replace each other (same group or mode-exclusive) only count once. */
 function getCompletionGroup(item: Item): string | undefined {

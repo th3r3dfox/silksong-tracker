@@ -1,6 +1,5 @@
 import { getAssetSrc } from "../asset-paths.ts";
-import { getHTMLElement } from "../elements.ts";
-import { createElement } from "../utils.ts";
+import { createElement, getHTMLElement } from "../elements.ts";
 
 interface Credit {
   readonly name: string;

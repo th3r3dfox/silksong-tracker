@@ -1,6 +1,5 @@
-import { getHTMLElement } from "../elements.ts";
+import { createElement, getHTMLElement } from "../elements.ts";
 import { createHeadingId } from "../strings.ts";
-import { createElement } from "../utils.ts";
 
 // DOM elements are mutable.
 // eslint-disable-next-line complete/type-declaration-immutability

@@ -1,21 +1,14 @@
 import type { getCategoryView } from "../analysis/category.ts";
-import {
-  formatPercent,
-  getCompletionPercents,
-} from "../analysis/completion.ts";
-import { CATEGORY_GROUPS, isToolUpgrade } from "../analysis/items.ts";
+import { COMPLETION_PERCENTS, formatPercent } from "../analysis/completion.ts";
+import { isToolUpgrade } from "../analysis/items.ts";
 import { getAssetSrc } from "../asset-paths.ts";
+import { createElement, createIcon } from "../elements.ts";
 import { ACT_ROMAN_NUMERALS } from "../types/Act.ts";
 import type { Category } from "../types/Category.ts";
 import type { Item } from "../types/Item.ts";
-import { createElement, createIcon } from "../utils.ts";
 import { showItemModal } from "./item-modal.ts";
 
 const LOCKED_ICON_SRC = getAssetSrc("icons/locked.png");
-
-const completionPercents = getCompletionPercents(
-  CATEGORY_GROUPS.flatMap(({ categories }) => categories),
-);
 
 type CategoryViewCard = ReturnType<typeof getCategoryView>["cards"][number];
 
@@ -146,7 +139,7 @@ export function createItemCard(
 
   div.append(img, createElement("div", "title", item.label));
 
-  const completion = completionPercents.get(item);
+  const completion = COMPLETION_PERCENTS.get(item);
   if (completion !== undefined) {
     div.append(
       createBadge(

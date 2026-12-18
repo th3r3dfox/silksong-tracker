@@ -7,11 +7,16 @@ import {
 } from "../asset-paths.ts";
 import { showItemModal } from "../components/item-modal.ts";
 import { createMapPin } from "../components/map-pin.ts";
-import { getHTMLElement, getHTMLElementOfType, worldMap } from "../elements.ts";
+import {
+  createElement,
+  getHTMLElement,
+  getHTMLElementOfType,
+  worldMap,
+} from "../elements.ts";
 import { onProgressChanged } from "../events.ts";
 import { getActiveAnalysis } from "../manual-marks.ts";
+import { formatSlug, fuzzyMatch } from "../strings.ts";
 import type { Item } from "../types/Item.ts";
-import { createElement } from "../utils.ts";
 
 const showAllMapFilters = getHTMLElement("show-all-filters");
 const hideAllMapFilters = getHTMLElement("hide-all-filters");
@@ -82,49 +87,6 @@ function renderWorldMapPins() {
       : `${matchCount} result${matchCount === 1 ? "" : "s"}`;
 }
 
-function formatLabel(slug: string): string {
-  return slug
-    .split("-")
-    .map((word) => word.charAt(0).toUpperCase() + word.slice(1))
-    .join(" ");
-}
-
-/** `pattern` must already be in lower case. */
-function fuzzyMatch(text: string, pattern: string): boolean {
-  const t = text.toLowerCase();
-
-  // Always prefer substring match first.
-  if (t.includes(pattern)) {
-    return true;
-  }
-
-  // Only allow fuzzy for patterns of 3+ chars to avoid noise.
-  if (pattern.length < 3) {
-    return false;
-  }
-
-  let pi = 0;
-  let firstMatch = -1;
-  let lastMatch = -1;
-  for (let ti = 0; ti < t.length && pi < pattern.length; ti++) {
-    if (t[ti] !== pattern[pi]) {
-      continue;
-    }
-
-    if (firstMatch === -1) {
-      firstMatch = ti;
-    }
-    lastMatch = ti;
-    pi++;
-  }
-  if (pi < pattern.length) {
-    return false;
-  }
-
-  const spanRatio = (lastMatch - firstMatch + 1) / t.length;
-  return spanRatio < 0.5;
-}
-
 function generateFilterCheckboxes(): readonly HTMLInputElement[] {
   mapFilters.replaceChildren();
 
@@ -142,7 +104,7 @@ function generateFilterCheckboxes(): readonly HTMLInputElement[] {
     input.value = category;
     input.checked = true;
 
-    const text = createElement("span", "", formatLabel(category));
+    const text = createElement("span", "", formatSlug(category));
     mapFilters.append(createElement("label", "filter-item", input, text));
     return input;
   });

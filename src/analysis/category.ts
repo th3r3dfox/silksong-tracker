@@ -69,19 +69,6 @@ function getObtainedGroups(
   return groups;
 }
 
-/** Only one item of a group can be obtained, so the others are left out once one is. */
-function isExcludedByGroup(
-  analysis: SaveAnalysis | undefined,
-  item: Item,
-  obtainedGroups: ReadonlySet<string>,
-): boolean {
-  return (
-    item.group !== undefined
-    && obtainedGroups.has(item.group)
-    && !isObtainedIn(analysis, item)
-  );
-}
-
 /**
  * Applies the filters to a category and counts its progress. `analysis` is undefined when there is
  * no progress to show (no save and not in manual mode).
@@ -93,45 +80,56 @@ export function getCategoryView(
 ): CategoryView {
   // Groups are taken from the whole category, so that an item hidden by the act filter still
   // excludes the other items of its group.
-  const categoryObtainedGroups = getObtainedGroups(analysis, categoryItems);
+  const obtainedGroups = getObtainedGroups(analysis, categoryItems);
 
-  const items = categoryItems.filter(
-    (item) =>
-      options.acts.includes(item.act)
-      && (options.area === undefined || getItemArea(item) === options.area)
-      && matchesMode(analysis, item)
-      && (!options.showMissingOnly
-        || (!isObtainedIn(analysis, item)
-          && !isExcludedByGroup(analysis, item, categoryObtainedGroups))),
-  );
+  const shown = categoryItems
+    .filter(
+      (item) =>
+        options.acts.includes(item.act)
+        && (options.area === undefined || getItemArea(item) === options.area)
+        && matchesMode(analysis, item),
+    )
+    .map((item) => {
+      const obtained = isObtainedIn(analysis, item);
+      return {
+        // Only one item of a group can be obtained, so the others are left out once one is.
+        excludedByGroup:
+          item.group !== undefined
+          && obtainedGroups.has(item.group)
+          && !obtained,
+        item,
+        obtained,
+      };
+    })
+    .filter(
+      ({ excludedByGroup, obtained }) =>
+        !options.showMissingOnly || (!obtained && !excludedByGroup),
+    );
+
+  const items = shown.map(({ item }) => item);
 
   const { obtained, total } = sumByGroup(
-    items.filter(
-      (item) =>
-        !isToolUpgrade(item)
-        && !isExcludedByGroup(analysis, item, categoryObtainedGroups),
-    ),
+    shown
+      .filter(
+        ({ excludedByGroup, item }) => !isToolUpgrade(item) && !excludedByGroup,
+      )
+      .map(({ item }) => item),
     (item) => item.group,
     (item) => isObtainedIn(analysis, item),
     () => 1,
   );
 
   const cards: CategoryCard[] = [];
-  for (const item of items) {
+  for (const { excludedByGroup, item } of shown) {
     const result = getItemResultIn(analysis, item);
-    const isDone = result.status === "done";
-    if (isDone && options.showMissingOnly) {
+    if (options.showMissingOnly && result.status === "done") {
       continue;
     }
 
     cards.push({
       item,
       result,
-      excludedByGroup: isExcludedByGroup(
-        analysis,
-        item,
-        categoryObtainedGroups,
-      ),
+      excludedByGroup,
     });
   }
 

@@ -1,3 +1,6 @@
+import { isArray } from "complete-common";
+import { createElement } from "./elements.ts";
+
 export function showToast(message: string): void {
   const toast = createElement("div", "toast", message);
   document.body.append(toast);
@@ -33,34 +36,21 @@ export async function copyToClipboard(
   showToast(successMessage);
 }
 
-/** Creates an element with a class (if not empty) and children (elements or text). */
-export function createElement<K extends keyof HTMLElementTagNameMap>(
-  tagName: K,
-  className: string,
-  ...children: ReadonlyArray<Node | string>
-): HTMLElementTagNameMap[K] {
-  const element = document.createElement(tagName);
-  if (className !== "") {
-    element.className = className;
+/** Returns undefined if the value is missing, is not valid JSON or is not an array. */
+export function readStoredArray(
+  localStorageKey: string,
+): readonly unknown[] | undefined {
+  const stored = localStorage.getItem(localStorageKey);
+  if (stored === null) {
+    return undefined;
   }
-  element.append(...children);
-  return element;
-}
 
-/** Creates a Font Awesome icon, such as "fa-arrow-up". */
-export function createIcon(name: string): HTMLElement {
-  return createElement("i", `fa-solid ${name}`);
-}
+  let parsed: unknown;
+  try {
+    parsed = JSON.parse(stored);
+  } catch {
+    return undefined;
+  }
 
-/** Creates an image that cannot be dragged, such as a map or the icon of a pin. */
-export function createImage(
-  src: string,
-  className: string,
-  alt = "",
-): HTMLImageElement {
-  const img = createElement("img", className);
-  img.src = src;
-  img.alt = alt;
-  img.draggable = false;
-  return img;
+  return isArray(parsed) ? parsed : undefined;
 }

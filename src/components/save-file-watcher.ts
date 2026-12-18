@@ -8,6 +8,12 @@ import {
   getStoredSaveFileHandle,
   storeSaveFileHandle,
 } from "../file-handle-store.ts";
+import type { ShowOpenFilePicker } from "../file-system-access.ts";
+import {
+  getShowOpenFilePicker,
+  hasReadPermission,
+  pickSaveFileHandle,
+} from "../file-system-access.ts";
 import { clearAllData, handleSaveFile } from "../save-data.ts";
 import { runInBackground, showToast } from "../utils.ts";
 
@@ -16,62 +22,10 @@ const POLL_INTERVAL_MS = 2000;
 
 const reloadSaveButton = getHTMLElementOfType("reload-save", HTMLButtonElement);
 
-interface OpenFilePickerOptions {
-  readonly id: string;
-  readonly types: ReadonlyArray<{
-    readonly description: string;
-    readonly accept: Readonly<Record<string, readonly string[]>>;
-  }>;
-}
-
-type ShowOpenFilePicker = (
-  options: OpenFilePickerOptions,
-) => Promise<readonly FileSystemFileHandle[]>;
-
-/** Methods of the File System Access API that are not in the TypeScript DOM types. */
-interface FileHandlePermissions {
-  readonly queryPermission: (descriptor: {
-    mode: "read";
-  }) => Promise<PermissionState>;
-  readonly requestPermission: (descriptor: {
-    mode: "read";
-  }) => Promise<PermissionState>;
-}
-
 let watchedHandle: FileSystemFileHandle | undefined;
 let lastModified: number | undefined;
 let pollTimer: number | undefined;
 let checking = false;
-
-function getShowOpenFilePicker(): ShowOpenFilePicker | undefined {
-  const showOpenFilePicker: unknown = Reflect.get(
-    globalThis,
-    "showOpenFilePicker",
-  );
-  return typeof showOpenFilePicker === "function"
-    ? (showOpenFilePicker.bind(globalThis) as ShowOpenFilePicker)
-    : undefined;
-}
-
-async function hasReadPermission(
-  handle: FileSystemFileHandle,
-  askUser: boolean,
-): Promise<boolean> {
-  if (!("queryPermission" in handle) || !("requestPermission" in handle)) {
-    return true;
-  }
-
-  const permissions = handle as unknown as FileHandlePermissions;
-  const descriptor = { mode: "read" } as const;
-  if ((await permissions.queryPermission(descriptor)) === "granted") {
-    return true;
-  }
-  if (!askUser) {
-    return false;
-  }
-
-  return (await permissions.requestPermission(descriptor)) === "granted";
-}
 
 function setWatchedHandle(handle: FileSystemFileHandle | undefined) {
   watchedHandle = handle;
@@ -81,6 +35,12 @@ function setWatchedHandle(handle: FileSystemFileHandle | undefined) {
     handle === undefined
       ? ""
       : `Reload ${handle.name}. It also updates by itself when the game saves, while this page is open.`;
+}
+
+/** Starts checking a file that was just read for changes. */
+function watchFile(file: File) {
+  ({ lastModified } = file);
+  startPolling();
 }
 
 function startPolling() {
@@ -149,8 +109,7 @@ async function loadFromHandle(handle: FileSystemFileHandle) {
   }
 
   setWatchedHandle(handle);
-  ({ lastModified } = file);
-  startPolling();
+  watchFile(file);
   runInBackground(
     storeSaveFileHandle(handle),
     "[save] Failed to store the save file handle",
@@ -182,29 +141,7 @@ function forgetSaveFile() {
 }
 
 async function openPickedFile(showOpenFilePicker: ShowOpenFilePicker) {
-  let handles: readonly FileSystemFileHandle[];
-  try {
-    handles = await showOpenFilePicker({
-      id: "silksong-save",
-      types: [
-        {
-          description: "Silksong save files",
-          accept: {
-            "application/json": [".json"],
-            "application/octet-stream": [".dat"],
-          },
-        },
-      ],
-    });
-  } catch (error) {
-    // Closing the picker rejects with an "AbortError".
-    if (!(error instanceof DOMException && error.name === "AbortError")) {
-      console.error("[save] File picker error:", error);
-    }
-    return;
-  }
-
-  const [handle] = handles;
+  const handle = await pickSaveFileHandle(showOpenFilePicker);
   if (handle !== undefined) {
     await loadFromHandle(handle);
   }
@@ -227,23 +164,6 @@ export function pickSaveFile(): boolean {
     "[save] Failed to open the picked file",
   );
   return true;
-}
-
-/**
- * Must be called synchronously in the "drop" event, since the data is not available afterwards.
- *
- * @returns Undefined if the browser does not support file handles.
- */
-export function getDroppedFileHandle(
-  dataTransfer: DataTransfer,
-): Promise<FileSystemHandle | null> | undefined {
-  type DataTransferItemWithHandle = DataTransferItem & {
-    readonly getAsFileSystemHandle: () => Promise<FileSystemHandle | null>;
-  };
-  const item = dataTransfer.items[0];
-  return item !== undefined && "getAsFileSystemHandle" in item
-    ? (item as DataTransferItemWithHandle).getAsFileSystemHandle()
-    : undefined;
 }
 
 /** Loads and watches a dropped file, or loads it once if the browser cannot keep a handle to it. */
@@ -335,6 +255,5 @@ async function loadStoredSave(handle: FileSystemFileHandle) {
     return;
   }
 
-  ({ lastModified } = file);
-  startPolling();
+  watchFile(file);
 }

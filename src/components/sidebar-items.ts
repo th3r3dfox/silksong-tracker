@@ -4,25 +4,22 @@ import {
   assertNotNull,
   includes,
 } from "complete-common";
-import { getHTMLElement, getHTMLElements, mainElement } from "../elements.ts";
+import {
+  getHTMLElement,
+  getHTMLElements,
+  getHTMLElementsOfType,
+  mainElement,
+} from "../elements.ts";
 import type { Tab } from "../render-tab.ts";
 import { renderActiveTab, setActiveTab, TABS } from "../render-tab.ts";
 
 const LOCAL_STORAGE_KEY = "activeTab";
 
-const sidebarItems = (() => {
-  const htmlElements = getHTMLElements(document, ".sidebar-item");
-
-  for (const htmlElement of htmlElements) {
-    assertIs(
-      htmlElement,
-      HTMLAnchorElement,
-      "One of the sidebar items was not an anchor element.",
-    );
-  }
-
-  return htmlElements as readonly HTMLAnchorElement[];
-})();
+const sidebarItems = getHTMLElementsOfType(
+  document,
+  ".sidebar-item",
+  HTMLAnchorElement,
+);
 
 const tocContainer = getHTMLElement("toc");
 

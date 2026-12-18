@@ -1,6 +1,6 @@
 import { describe, expect, test } from "vitest";
 import { CATEGORY_GROUPS } from "./analysis/items.ts";
-import { createHeadingId } from "./strings.ts";
+import { createHeadingId, formatSlug, fuzzyMatch } from "./strings.ts";
 
 describe("createHeadingId", () => {
   test("uses the label", () => {
@@ -35,5 +35,29 @@ describe("createHeadingId", () => {
 
     expect(usedIds.size).toBe(labels.length);
     expect(usedIds).toContain("section-bosses-2");
+  });
+});
+
+describe("formatSlug", () => {
+  test("capitalizes each word", () => {
+    expect(formatSlug("silk-hearts")).toBe("Silk Hearts");
+  });
+});
+
+describe("fuzzyMatch", () => {
+  test("matches a substring in any case", () => {
+    expect(fuzzyMatch("Silk Spear", "spea")).toBe(true);
+  });
+
+  test("does not match short patterns that are not a substring", () => {
+    expect(fuzzyMatch("Silk Spear", "ks")).toBe(false);
+  });
+
+  test("matches characters in order within a short span", () => {
+    expect(fuzzyMatch("Mossberry Stew Recipe", "msb")).toBe(true);
+  });
+
+  test("does not match characters spread over most of the text", () => {
+    expect(fuzzyMatch("Silk Spear", "ssp")).toBe(false);
   });
 });

@@ -6,9 +6,9 @@ import fs from "node:fs";
 import path from "node:path";
 import { getItemArea } from "../src/analysis/areas.ts";
 import {
+  COMPLETION_PERCENTS,
   formatPercent,
   getCategoryCompletion,
-  getCompletionPercents,
 } from "../src/analysis/completion.ts";
 import { DATA_FILES } from "../src/analysis/items.ts";
 import { getAssetSrc } from "../src/asset-paths.ts";
@@ -61,10 +61,6 @@ function slugify(text: string): string {
     .replaceAll(/[^\da-z]+/gv, "-")
     .replaceAll(/^-|-$/gv, "");
 }
-
-const completionPercents = getCompletionPercents(
-  Object.values(DATA_FILES).flat(),
-);
 
 /** Returns the completion total of a category, if it counts at all. */
 function getCompletionTotal(category: Category): number | undefined {
@@ -240,7 +236,7 @@ function renderFooter(): string {
 
 function renderItem(item: Item): string {
   const area = getItemArea(item);
-  const completion = completionPercents.get(item);
+  const completion = COMPLETION_PERCENTS.get(item);
   const tags = [
     {
       className: "tag-gold",
