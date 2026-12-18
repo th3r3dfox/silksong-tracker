@@ -55,7 +55,7 @@ function formatResult(result: ItemResult | undefined): string {
 
   const { value, secrets, status } = result;
   const parts: string[] = [status];
-  if (typeof value === "number" || typeof value === "string") {
+  if (value !== undefined) {
     parts.push(`value ${value}`);
   }
   if (secrets.length > 0) {
