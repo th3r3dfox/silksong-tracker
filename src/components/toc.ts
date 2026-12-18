@@ -17,6 +17,14 @@ export interface TocGroup extends TocSection {
   readonly sections: readonly TocSection[];
 }
 
+// eslint-disable-next-line complete/type-declaration-immutability
+interface TocCategory {
+  readonly category: HTMLLIElement;
+  /** The ID of the group heading. */
+  readonly id: string;
+  readonly sublist: HTMLElement;
+}
+
 const tocList = getHTMLElement("toc-list");
 
 /** How long the scroll spy waits after a click before following the scroll again. */
@@ -46,8 +54,7 @@ export function buildTOC(
   groups: readonly TocGroup[],
 ): ReadonlyMap<HTMLElement, HTMLAnchorElement> {
   const links = new Map<HTMLElement, HTMLAnchorElement>();
-  const categories: Array<{ category: HTMLLIElement; sublist: HTMLElement }> =
-    [];
+  const categories: TocCategory[] = [];
   const usedIds = new Set<string>();
   const addLink = (section: TocSection) => {
     section.heading.id = createHeadingId(section.label, usedIds);
@@ -75,6 +82,7 @@ export function buildTOC(
     tocList.append(category);
     categories.push({
       category,
+      id: group.heading.id,
       sublist,
     });
   }
@@ -86,10 +94,7 @@ export function buildTOC(
 
 function initScrollSpy(
   links: ReadonlyMap<HTMLElement, HTMLAnchorElement>,
-  categories: ReadonlyArray<{
-    readonly category: HTMLLIElement;
-    readonly sublist: HTMLElement;
-  }>,
+  categories: readonly TocCategory[],
 ) {
   tocObserver?.disconnect();
 
@@ -104,10 +109,12 @@ function initScrollSpy(
       return;
     }
 
-    const parentCategory = match.closest(".toc-category");
+    const parentCategory = categories.find(({ category }) =>
+      category.contains(match),
+    );
 
     // A collapsed category stays collapsed until the user leaves it.
-    if (getTocCategoryId(parentCategory) !== collapsedTocCategoryId) {
+    if (parentCategory?.id !== collapsedTocCategoryId) {
       collapsedTocCategoryId = undefined;
     }
 
@@ -118,7 +125,8 @@ function initScrollSpy(
 
     for (const { category, sublist } of categories) {
       const isOpen =
-        category === parentCategory && collapsedTocCategoryId === undefined;
+        category === parentCategory?.category
+        && collapsedTocCategoryId === undefined;
       category.classList.toggle("open", isOpen);
       sublist.classList.toggle("hidden", !isOpen);
     }
@@ -181,9 +189,4 @@ function onTocLinkClick(
   manualScrollTimeout = setTimeout(() => {
     isManualScroll = false;
   }, MANUAL_SCROLL_MS);
-}
-
-function getTocCategoryId(category: Element | null): string | undefined {
-  const href = category?.querySelector(":scope > a")?.getAttribute("href");
-  return href?.startsWith("#") === true ? href.slice(1) : undefined;
 }
