@@ -3,6 +3,7 @@ import type { Item } from "../types/Item.ts";
 import type { ItemResult, SaveAnalysis } from "./analyze-save.ts";
 import { getResultWithoutSave } from "./analyze-save.ts";
 import { getItemArea } from "./areas.ts";
+import { sumByGroup } from "./groups.ts";
 import { getManualKey, isToolUpgrade } from "./items.ts";
 
 interface CategoryViewOptions {
@@ -15,7 +16,7 @@ interface CategoryViewOptions {
 interface CategoryCard {
   readonly item: Item;
   readonly result: ItemResult;
-  /** A mutually exclusive item whose group already has another item obtained. */
+  /** An item whose group already has another item obtained. */
   readonly excludedByGroup: boolean;
 }
 
@@ -68,14 +69,16 @@ function getObtainedGroups(
   return groups;
 }
 
+/** Only one item of a group can be obtained, so the others are left out once one is. */
 function isExcludedByGroup(
+  analysis: SaveAnalysis | undefined,
   item: Item,
   obtainedGroups: ReadonlySet<string>,
 ): boolean {
   return (
-    item.unobtainable === true
-    && item.group !== undefined
+    item.group !== undefined
     && obtainedGroups.has(item.group)
+    && !isObtainedIn(analysis, item)
   );
 }
 
@@ -88,8 +91,6 @@ export function getCategoryView(
   categoryItems: readonly Item[],
   options: CategoryViewOptions,
 ): CategoryView {
-  const tracking = analysis !== undefined;
-
   // Groups are taken from the whole category, so that an item hidden by the act filter still
   // excludes the other items of its group.
   const categoryObtainedGroups = getObtainedGroups(analysis, categoryItems);
@@ -100,32 +101,20 @@ export function getCategoryView(
       && (options.area === undefined || getItemArea(item) === options.area)
       && matchesMode(analysis, item)
       && (!options.showMissingOnly
-        || !tracking
         || (!isObtainedIn(analysis, item)
-          && !isExcludedByGroup(item, categoryObtainedGroups))),
+          && !isExcludedByGroup(analysis, item, categoryObtainedGroups))),
   );
 
-  let obtained = 0;
-  let total = 0;
-  for (const item of items) {
-    if (isToolUpgrade(item)) {
-      continue;
-    }
-
-    const isObtained = isObtainedIn(analysis, item);
-    if (
-      tracking
-      && !isObtained
-      && isExcludedByGroup(item, categoryObtainedGroups)
-    ) {
-      continue;
-    }
-
-    total++;
-    if (tracking && isObtained) {
-      obtained++;
-    }
-  }
+  const { obtained, total } = sumByGroup(
+    items.filter(
+      (item) =>
+        !isToolUpgrade(item)
+        && !isExcludedByGroup(analysis, item, categoryObtainedGroups),
+    ),
+    (item) => item.group,
+    (item) => isObtainedIn(analysis, item),
+    () => 1,
+  );
 
   const cards: CategoryCard[] = [];
   for (const item of items) {
@@ -138,8 +127,11 @@ export function getCategoryView(
     cards.push({
       item,
       result,
-      excludedByGroup:
-        tracking && !isDone && isExcludedByGroup(item, categoryObtainedGroups),
+      excludedByGroup: isExcludedByGroup(
+        analysis,
+        item,
+        categoryObtainedGroups,
+      ),
     });
   }
 

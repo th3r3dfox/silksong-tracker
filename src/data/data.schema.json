@@ -91,9 +91,6 @@
                     "type": {
                       "const": "flag",
                       "type": "string"
-                    },
-                    "unobtainable": {
-                      "type": "boolean"
                     }
                   },
                   "required": [
@@ -176,9 +173,6 @@
                     "type": {
                       "const": "flagInt",
                       "type": "string"
-                    },
-                    "unobtainable": {
-                      "type": "boolean"
                     }
                   },
                   "required": [
@@ -272,9 +266,6 @@
                     "type": {
                       "const": "level",
                       "type": "string"
-                    },
-                    "unobtainable": {
-                      "type": "boolean"
                     }
                   },
                   "required": [
@@ -361,9 +352,6 @@
                     "type": {
                       "const": "sceneBool",
                       "type": "string"
-                    },
-                    "unobtainable": {
-                      "type": "boolean"
                     }
                   },
                   "required": [
@@ -454,9 +442,6 @@
                     "type": {
                       "const": "sceneVisited",
                       "type": "string"
-                    },
-                    "unobtainable": {
-                      "type": "boolean"
                     }
                   },
                   "required": [
@@ -623,9 +608,6 @@
                     "type": {
                       "const": "anyOf",
                       "type": "string"
-                    },
-                    "unobtainable": {
-                      "type": "boolean"
                     }
                   },
                   "required": [
@@ -711,9 +693,6 @@
                     "type": {
                       "const": "geoRock",
                       "type": "string"
-                    },
-                    "unobtainable": {
-                      "type": "boolean"
                     }
                   },
                   "required": [
@@ -810,9 +789,6 @@
                     "type": {
                       "const": "sceneInt",
                       "type": "string"
-                    },
-                    "unobtainable": {
-                      "type": "boolean"
                     }
                   },
                   "required": [
@@ -896,9 +872,6 @@
                     "type": {
                       "const": "tool",
                       "type": "string"
-                    },
-                    "unobtainable": {
-                      "type": "boolean"
                     },
                     "upgradeOf": {
                       "type": "string"
@@ -984,9 +957,6 @@
                     "type": {
                       "const": "collectable",
                       "type": "string"
-                    },
-                    "unobtainable": {
-                      "type": "boolean"
                     },
                     "use": {
                       "type": "string"
@@ -1083,9 +1053,6 @@
                     "type": {
                       "const": "quill",
                       "type": "string"
-                    },
-                    "unobtainable": {
-                      "type": "boolean"
                     }
                   },
                   "required": [
@@ -1169,9 +1136,6 @@
                     "type": {
                       "const": "quest",
                       "type": "string"
-                    },
-                    "unobtainable": {
-                      "type": "boolean"
                     }
                   },
                   "required": [
@@ -1266,9 +1230,6 @@
                     "type": {
                       "const": "journal",
                       "type": "string"
-                    },
-                    "unobtainable": {
-                      "type": "boolean"
                     }
                   },
                   "required": [
@@ -1355,9 +1316,6 @@
                     "type": {
                       "const": "relic",
                       "type": "string"
-                    },
-                    "unobtainable": {
-                      "type": "boolean"
                     }
                   },
                   "required": [
@@ -1440,9 +1398,6 @@
                     "type": {
                       "const": "materium",
                       "type": "string"
-                    },
-                    "unobtainable": {
-                      "type": "boolean"
                     }
                   },
                   "required": [
@@ -1531,9 +1486,6 @@
                     "type": {
                       "const": "device",
                       "type": "string"
-                    },
-                    "unobtainable": {
-                      "type": "boolean"
                     }
                   },
                   "required": [

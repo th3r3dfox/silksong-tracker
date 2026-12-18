@@ -1513,8 +1513,7 @@
             "x": 0.535,
             "y": 0.402
           },
-          "type": "tool",
-          "unobtainable": true
+          "type": "tool"
         },
         {
           "act": 1,
@@ -1531,8 +1530,7 @@
             "x": 0.55,
             "y": 0.741
           },
-          "type": "tool",
-          "unobtainable": true
+          "type": "tool"
         },
         {
           "act": 2,
@@ -1549,8 +1547,7 @@
             "x": 0.227,
             "y": 0.143
           },
-          "type": "tool",
-          "unobtainable": true
+          "type": "tool"
         },
         {
           "act": 2,

@@ -28,6 +28,7 @@ const itemBase = {
   completionPercent: z.number().optional(),
 
   description: z.string(),
+  /** Only one item of a group can be obtained. */
   group: z.string().min(1).optional(),
   icon: z.string().min(1),
   id: z.string(),
@@ -40,9 +41,6 @@ const itemBase = {
   mapViewer: mapViewer.optional(),
   missable: z.boolean().optional(),
   mode: z.literal(["normal", "steel"]).optional(),
-
-  /** Only one item of its group can be obtained. */
-  unobtainable: z.boolean().optional(),
 };
 
 /** Where an item is bought, for upgrades and quills. */

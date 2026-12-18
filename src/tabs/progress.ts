@@ -321,7 +321,7 @@ function getCardState(
   if (result.status === "inProgress") {
     return "accepted";
   }
-  if (tracking && item.unobtainable === true) {
+  if (tracking && item.group !== undefined) {
     return "unobtainable";
   }
   return spoilerOn ? "unlocked" : "locked";
@@ -374,7 +374,7 @@ function createItemCard(
     ),
   );
 
-  if (item.unobtainable === true) {
+  if (item.group !== undefined) {
     div.append(
       createBadge(
         "missable-icon unobtainable-icon",

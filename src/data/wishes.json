@@ -698,8 +698,7 @@
           "id": "broodfeast",
           "label": "Broodfeast",
           "link": "https://hollowknight.wiki/w/Broodfeast",
-          "type": "quest",
-          "unobtainable": true
+          "type": "quest"
         },
         {
           "act": 3,
@@ -710,8 +709,7 @@
           "id": "runtfeast",
           "label": "Runtfeast",
           "link": "https://hollowknight.wiki/w/Runtfeast",
-          "type": "quest",
-          "unobtainable": true
+          "type": "quest"
         },
         {
           "act": 3,

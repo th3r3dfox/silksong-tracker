@@ -1,6 +1,7 @@
 // Shared by the tracker and by the script that generates the guide pages, so it must not use the
 // DOM or the save data.
 
+import { sumByGroup } from "./analysis/groups.ts";
 import { isToolUpgrade } from "./analysis/items.ts";
 import type { Category } from "./types/Category.ts";
 import type { Item } from "./types/Item.ts";
@@ -95,42 +96,19 @@ export function getCategoryCompletion(
   items: readonly Item[],
   isUnlocked: (item: Item) => boolean,
 ): { obtained: number; total: number } {
-  const countedGroups = new Set<string>();
-  const obtainedGroups = new Set<string>();
-  let obtained = 0;
-  let obtainedItems = 0;
-  let total = 0;
-
-  for (const item of items) {
-    const percent = getItemCompletionPercent(category, item) ?? 0;
-    const group = getCompletionGroup(item);
-
-    if (group === undefined || !countedGroups.has(group)) {
-      total += percent;
-    }
-    if (
-      isUnlocked(item)
-      && (group === undefined || !obtainedGroups.has(group))
-    ) {
-      obtained += percent;
-      obtainedItems++;
-      if (group !== undefined) {
-        obtainedGroups.add(group);
-      }
-    }
-    if (group !== undefined) {
-      countedGroups.add(group);
-    }
-  }
+  const { obtained, obtainedItems, total } = sumByGroup(
+    items,
+    getCompletionGroup,
+    isUnlocked,
+    (item) => getItemCompletionPercent(category, item) ?? 0,
+  );
 
   const { completionItemsNeeded, completionPercent } = category;
-  if (completionPercent !== undefined && completionItemsNeeded !== undefined) {
-    obtained =
-      Math.floor(obtainedItems / completionItemsNeeded) * completionPercent;
-  }
-
   return {
-    obtained,
+    obtained:
+      completionPercent === undefined || completionItemsNeeded === undefined
+        ? obtained
+        : Math.floor(obtainedItems / completionItemsNeeded) * completionPercent,
     total,
   };
 }

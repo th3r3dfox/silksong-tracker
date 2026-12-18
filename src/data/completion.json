@@ -1008,8 +1008,7 @@
             "x": 0.257,
             "y": 0.479
           },
-          "type": "relic",
-          "unobtainable": true
+          "type": "relic"
         },
         {
           "act": 3,
@@ -1026,8 +1025,7 @@
             "x": 0.095,
             "y": 0.34
           },
-          "type": "relic",
-          "unobtainable": true
+          "type": "relic"
         },
         {
           "act": 3,
@@ -1044,8 +1042,7 @@
             "x": 0.797,
             "y": 0.627
           },
-          "type": "relic",
-          "unobtainable": true
+          "type": "relic"
         },
         {
           "act": 3,
@@ -1062,8 +1059,7 @@
             "x": 0.886,
             "y": 0.51
           },
-          "type": "relic",
-          "unobtainable": true
+          "type": "relic"
         },
         {
           "act": 3,
@@ -1855,8 +1851,7 @@
           "link": "https://hollowknight.wiki/w/Map_and_Quill_(Silksong)#Maps",
           "obtain": "Sold by Shakra.",
           "required": 1,
-          "type": "quill",
-          "unobtainable": true
+          "type": "quill"
         },
         {
           "act": 2,
@@ -1870,8 +1865,7 @@
           "link": "https://hollowknight.wiki/w/Map_and_Quill_(Silksong)#Maps",
           "obtain": "Take from Trobbio's desk, in the room above the Stage, in Act 2 if no Quill is owned.",
           "required": 2,
-          "type": "quill",
-          "unobtainable": true
+          "type": "quill"
         },
         {
           "act": 3,
@@ -1885,8 +1879,7 @@
           "link": "https://hollowknight.wiki/w/Map_and_Quill_(Silksong)#Maps",
           "obtain": "Take from Trobbio's desk, in the room above the Stage, in Act 3 if no Quill is owned. The desk is empty in Act 3 until the Tormented Trobbio wish is accepted.",
           "required": 3,
-          "type": "quill",
-          "unobtainable": true
+          "type": "quill"
         }
       ],
       "label": "Quills"

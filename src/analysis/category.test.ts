@@ -112,18 +112,32 @@ describe("getCategoryView", () => {
   });
 
   describe("mutually exclusive groups", () => {
-    const first = flagItem("first", {
-      group: "g",
-      unobtainable: true,
-    });
-    const second = flagItem("second", {
-      group: "g",
-      unobtainable: true,
-    });
+    const first = flagItem("first", { group: "g" });
+    const second = flagItem("second", { group: "g" });
     const analysis = analysisWith([
       [first, "done"],
       [second, "missing"],
     ]);
+
+    test("count as one item in the total when none is obtained", () => {
+      const view = getCategoryView(undefined, [first, second, a], ALL_ACTS);
+      expect(view).toMatchObject({
+        obtained: 0,
+        total: 2,
+      });
+    });
+
+    test("do not exclude an obtained item that is not done", () => {
+      const view = getCategoryView(
+        analysisWith([[first, "inProgress", true]]),
+        [first, second],
+        ALL_ACTS,
+      );
+      expect(view.cards.map((card) => card.excludedByGroup)).toStrictEqual([
+        false,
+        true,
+      ]);
+    });
 
     test("leave the other items of an obtained group out of the total", () => {
       const view = getCategoryView(analysis, [first, second], ALL_ACTS);
