@@ -7,7 +7,7 @@ import type { Item } from "../types/Item.ts";
 import type { Mode } from "../types/Mode.ts";
 import type { SaveAnalysis } from "./analyze-save.ts";
 import type { ItemResult } from "./evaluate-item.ts";
-import { ALL_ITEMS, getItemKey } from "./items.ts";
+import { ALL_ITEMS, getItemKey, getItemScene } from "./items.ts";
 import type { SaveContext } from "./save-context.ts";
 import { getPlayerValue, isSceneBoolSet, toNumber } from "./save-context.ts";
 
@@ -379,7 +379,7 @@ export function getOutOfReachItemKeys(
       continue;
     }
 
-    const scene = "scene" in item ? item.scene : undefined;
+    const scene = getItemScene(item);
     if (scene !== undefined && solver.isRoomReachable(scene) === false) {
       outOfReach.add(key);
     }

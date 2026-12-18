@@ -1,5 +1,5 @@
 import type { Item } from "../types/Item.ts";
-import { DATA_FILES } from "./items.ts";
+import { DATA_FILES, getItemScene } from "./items.ts";
 
 /** The area of each room, from the categories of the Rooms list. */
 const SCENE_AREAS: ReadonlyMap<string, string> = (() => {
@@ -18,19 +18,6 @@ const SCENE_AREAS: ReadonlyMap<string, string> = (() => {
 export const AREAS: readonly string[] = DATA_FILES.scenes.map(
   (category) => category.label,
 );
-
-function getItemScene(item: Item): string | undefined {
-  if (item.type === "anyOf") {
-    for (const check of item.anyOf) {
-      if ("scene" in check) {
-        return check.scene;
-      }
-    }
-    return undefined;
-  }
-
-  return "scene" in item ? item.scene : undefined;
-}
 
 /** Returns undefined for items with no known location, such as journal entries and wishes. */
 export function getItemArea(item: Item): string | undefined {

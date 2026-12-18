@@ -62,6 +62,20 @@ export function isToolUpgrade(item: Item): boolean {
   return item.type === "tool" && item.upgradeOf !== undefined;
 }
 
+/** The room of an item, or of the first check of an `anyOf` item that has one. */
+export function getItemScene(item: Item): string | undefined {
+  if (item.type === "anyOf") {
+    for (const check of item.anyOf) {
+      if ("scene" in check) {
+        return check.scene;
+      }
+    }
+    return undefined;
+  }
+
+  return "scene" in item ? item.scene : undefined;
+}
+
 export const ALL_ITEMS: readonly Item[] = CATEGORY_GROUPS.flatMap(
   ({ categories }) => categories.flatMap((category) => category.items),
 );
