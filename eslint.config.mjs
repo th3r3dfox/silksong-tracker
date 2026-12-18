@@ -18,9 +18,6 @@ export default defineConfig(
       // "import-x/extensions" instead.
       "import-x/extensions": ["warn", "ignorePackages", { fix: true }],
 
-      // We temporarily allow circular references.
-      "import-x/no-cycle": "off",
-
       // See the comment for "import-x/extensions".
       "n/file-extension-in-import": "off",
 
