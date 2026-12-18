@@ -1,9 +1,9 @@
 import type { ReadonlyRecord } from "complete-common";
-import { isObject } from "complete-common";
 import type { ObjectWithSavedData, SilksongSave } from "../save-parser.ts";
-import { normalizeString, normalizeStringWithUnderscores } from "../strings.ts";
+import { normalizeString } from "../strings.ts";
 import type { Item } from "../types/Item.ts";
-import { getSaveFileFlags, getSceneInts } from "./save-flags.ts";
+import type { SceneValues } from "./scene-values.ts";
+import { indexSceneList } from "./scene-values.ts";
 
 type ItemStatus = "missing" | "inProgress" | "done";
 
@@ -25,15 +25,19 @@ export interface ItemResult extends ItemStatusResult {
 /** A save file, with its scene values indexed for lookups. */
 export interface SaveContext {
   readonly saveData: SilksongSave;
-  readonly flags: ReadonlyRecord<string, unknown>;
-  readonly sceneInts: ReadonlyMap<string, ReadonlyMap<string, number>>;
+  readonly sceneBools: SceneValues<boolean>;
+  readonly sceneInts: SceneValues<number>;
+  /** The number of hits left of each rosary rock. */
+  readonly geoRocks: SceneValues<number>;
 }
 
 export function createSaveContext(saveData: SilksongSave): SaveContext {
+  const { sceneData } = saveData;
   return {
     saveData,
-    flags: getSaveFileFlags(saveData),
-    sceneInts: getSceneInts(saveData.sceneData),
+    sceneBools: indexSceneList(sceneData.persistentBools),
+    sceneInts: indexSceneList(sceneData.persistentInts),
+    geoRocks: indexSceneList(sceneData.geoRocks),
   };
 }
 
@@ -72,23 +76,20 @@ function getPlayerValue(save: SaveContext | undefined, flag: string): unknown {
   return playerData?.[flag];
 }
 
-function getSceneFlag(
-  save: SaveContext | undefined,
+function getSceneValue<T>(
+  values: SceneValues<T> | undefined,
   scene: string,
-  flag: string,
-): unknown {
-  const sceneFlags = save?.flags[normalizeStringWithUnderscores(scene)];
-  return isObject(sceneFlags)
-    ? sceneFlags[normalizeStringWithUnderscores(flag)]
-    : undefined;
+  id: string,
+): T | undefined {
+  return values?.get(scene)?.get(id);
 }
 
-function getSceneInt(
+function isSceneBoolSet(
   save: SaveContext | undefined,
   scene: string,
-  flag: string,
-): number | undefined {
-  return save?.sceneInts.get(scene)?.get(flag);
+  id: string,
+): boolean {
+  return getSceneValue(save?.sceneBools, scene, id) === true;
 }
 
 function findSavedData(
@@ -124,7 +125,7 @@ function getSecretAreas(
   }
 
   return item.secrets.map((id) => ({
-    found: getSceneFlag(save, item.scene, id) === true,
+    found: isSceneBoolSet(save, item.scene, id),
     id,
   }));
 }
@@ -140,7 +141,7 @@ function isCheckDone(check: ItemCheck, save: SaveContext | undefined): boolean {
     }
 
     case "sceneBool": {
-      return getSceneFlag(save, check.scene, check.flag) === true;
+      return isSceneBoolSet(save, check.scene, check.flag);
     }
 
     case "sceneVisited": {
@@ -272,18 +273,16 @@ function evaluateStatus(
       if (getPlayerValue(save, item.relatedFlag) === true) {
         return DONE;
       }
-      return getSceneFlag(save, item.scene, item.flag) === true
-        ? COLLECTED
-        : MISSING;
+      return isSceneBoolSet(save, item.scene, item.flag) ? COLLECTED : MISSING;
     }
 
     case "geoRock": {
-      // The number of hits left, so false means broken.
-      return doneIf(getSceneFlag(save, item.scene, item.flag) === false);
+      const hitsLeft = getSceneValue(save?.geoRocks, item.scene, item.flag);
+      return doneIf(hitsLeft === 0);
     }
 
     case "sceneInt": {
-      const value = getSceneInt(save, item.scene, item.flag);
+      const value = getSceneValue(save?.sceneInts, item.scene, item.flag);
       return doneIf(
         value !== undefined
           && (item.required === undefined || value >= item.required)

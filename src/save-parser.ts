@@ -68,10 +68,34 @@ const playerData = z
   })
   .readonly();
 
+function sceneList<T extends z.ZodType>(value: T) {
+  const entry = z
+    .looseObject({
+      ID: z.string(),
+      SceneName: z.string(),
+      Value: value,
+    })
+    .readonly();
+
+  return z
+    .looseObject({ serializedList: z.array(entry).readonly() })
+    .readonly();
+}
+
+const sceneData = z
+  .looseObject({
+    /** The number of hits left of each rosary rock. */
+    geoRocks: sceneList(z.int()),
+
+    persistentBools: sceneList(z.boolean()),
+    persistentInts: sceneList(z.int()),
+  })
+  .readonly();
+
 const silksongSaveSchema = z
   .looseObject({
     playerData,
-    sceneData: z.looseObject({}).readonly(),
+    sceneData,
   })
   .readonly();
 

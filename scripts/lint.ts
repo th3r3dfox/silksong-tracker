@@ -236,7 +236,8 @@ function checkRecursive(
       );
     }
 
-    if (value.includes("  ")) {
+    // Some IDs in the game have a double space.
+    if (value.includes("  ") && propertyPath.at(-1) !== "flag") {
       throw new Error(
         `Property "${pathString}" has a double space in file "${filePath}": ${value}`,
       );

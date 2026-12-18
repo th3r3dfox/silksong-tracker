@@ -216,13 +216,10 @@ describe("evaluateItem", () => {
       link: "",
       type: "anyOf",
     } as const satisfies Item;
-    const saveData = {
-      playerData: {
-        a: 0,
-        b: 2,
-      },
-      sceneData: {},
-    } as unknown as SilksongSave;
+    const saveData = createSaveWith({
+      a: 0,
+      b: 2,
+    });
 
     expect(evaluateItem(item, createSaveContext(saveData)).status).toBe("done");
   });

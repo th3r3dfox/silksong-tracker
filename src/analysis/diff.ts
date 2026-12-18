@@ -1,7 +1,6 @@
 import type { ReadonlyRecord } from "complete-common";
 import { isArray, isObject } from "complete-common";
 import type { ItemResult, SaveAnalysis } from "./analyze-save.ts";
-import { walkObjects } from "./save-flags.ts";
 
 interface ItemChange {
   /** Keyed by `getManualKey`. */
@@ -11,7 +10,7 @@ interface ItemChange {
 }
 
 interface FlagChange {
-  /** "playerData.<name>", "playerData.<list>.<entry>" or "scene.<scene>.<id>". */
+  /** "playerData.<name>", "playerData.<list>.<entry>" or "scene.<list>.<scene>.<id>". */
   readonly path: string;
   readonly before: unknown;
   readonly after: unknown;
@@ -82,18 +81,33 @@ function getPlayerDataValues(
   return values;
 }
 
-/** Every `{ SceneName, ID, Value }` entry in the scene data, with its raw value. */
+/** Every entry of the scene lists (e.g. `persistentBools`), with its raw value. */
 function getSceneValues(
   rawSave: ReadonlyRecord<string, unknown>,
 ): ReadonlyMap<string, unknown> {
   const values = new Map<string, unknown>();
+  const { sceneData } = rawSave;
+  if (!isObject(sceneData)) {
+    return values;
+  }
 
-  walkObjects(rawSave["sceneData"], (node) => {
-    const { SceneName, ID, Value } = node;
-    if (typeof SceneName === "string" && typeof ID === "string") {
-      values.set(`scene.${SceneName}.${ID}`, Value);
+  for (const [listName, list] of Object.entries(sceneData)) {
+    const serializedList = isObject(list) ? list["serializedList"] : undefined;
+    if (!isArray(serializedList)) {
+      continue;
     }
-  });
+
+    for (const entry of serializedList) {
+      if (!isObject(entry)) {
+        continue;
+      }
+
+      const { SceneName, ID, Value } = entry;
+      if (typeof SceneName === "string" && typeof ID === "string") {
+        values.set(`scene.${listName}.${SceneName}.${ID}`, Value);
+      }
+    }
+  }
 
   return values;
 }

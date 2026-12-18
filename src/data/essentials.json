@@ -103,7 +103,7 @@
         {
           "act": 2,
           "description": "Found near the Coral Bench.",
-          "flag": "Collectable_Item_Pickup",
+          "flag": "Collectable Item Pickup",
           "icon": "icons/Simple_Key.png",
           "id": "key-simple-4",
           "label": "Simple Key #4",

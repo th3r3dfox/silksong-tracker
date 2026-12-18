@@ -8978,7 +8978,7 @@
         {
           "act": 2,
           "description": "Breakable wall, often hidden. Hit it to open the passage. Room: Choral Chambers Spa (Song_10).",
-          "flag": "Breakable Wall second",
+          "flag": "Breakable Wall  second",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-song-10-breakable-wall-second",
           "label": "Breakable Wall: Choral Chambers #5",
