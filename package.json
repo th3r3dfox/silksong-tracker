@@ -26,7 +26,6 @@
     "@monaco-editor/loader": "1.7.0",
     "complete-common": "2.32.0",
     "crypto-js": "4.2.0",
-    "monaco-editor": "0.58.0",
     "zod": "4.6.7"
   },
   "devDependencies": {
@@ -35,6 +34,7 @@
     "complete-lint": "5.28.8",
     "complete-node": "18.1.2",
     "globby": "17.0.0",
+    "monaco-editor": "0.55.1",
     "purgecss": "9.1.0",
     "stylelint": "18.2.0",
     "tsx": "4.23.16",

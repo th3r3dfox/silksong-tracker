@@ -121,6 +121,33 @@ async function checkDataSchemaIsUpToDate() {
   }
 }
 
+/** The types come from "monaco-editor", but the editor that runs is downloaded by the loader. */
+async function checkMonacoVersion() {
+  const nodeModules = path.join(REPO_ROOT, "node_modules");
+  const [packageText, loaderConfig] = await Promise.all([
+    readFile(path.join(nodeModules, "monaco-editor", "package.json")),
+    readFile(
+      path.join(
+        nodeModules,
+        "@monaco-editor",
+        "loader",
+        "lib",
+        "es",
+        "config",
+        "index.js",
+      ),
+    ),
+  ]);
+  const { version } = z
+    .object({ version: z.string() })
+    .parse(JSON.parse(packageText));
+  if (!loaderConfig.includes(`/monaco-editor@${version}/`)) {
+    throw new Error(
+      `The installed version of "monaco-editor" (${version}) is not the one that "@monaco-editor/loader" downloads.`,
+    );
+  }
+}
+
 async function checkForUnusedCSS(
   cssFilePath: string,
   contentGlobs: readonly string[],
@@ -352,4 +379,8 @@ await lintCommands(import.meta.dirname, [
   // Ensure that the generated data schema matches the zod schema.
   // eslint-disable-next-line unicorn/prefer-top-level-await
   ["check that the data schema is up to date", checkDataSchemaIsUpToDate()],
+
+  // Ensure that the Monaco types match the version of the editor that is used at runtime.
+  // eslint-disable-next-line unicorn/prefer-top-level-await
+  ["check the Monaco version", checkMonacoVersion()],
 ]);
