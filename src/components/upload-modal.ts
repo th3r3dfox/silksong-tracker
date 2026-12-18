@@ -7,6 +7,12 @@ import {
 } from "../elements.ts";
 import { handleSaveFile } from "../save-data.ts";
 import { copyToClipboard, showToast } from "../utils.ts";
+import {
+  forgetSaveFile,
+  getDroppedFileHandle,
+  loadDroppedFile,
+  pickSaveFile,
+} from "./save-file-watcher.ts";
 
 const fileInput = getHTMLInputElement("fileInput");
 const closeUploadModal = getHTMLElement("closeUploadModal");
@@ -35,16 +41,14 @@ export function initUploadModal(): void {
     }
   });
 
-  dropzone.addEventListener("click", () => {
-    fileInput.click();
-  });
+  dropzone.addEventListener("click", openFilePicker);
   dropzone.addEventListener("keydown", (e) => {
     if (!(e.key === "Enter" || e.key === " ")) {
       return;
     }
 
     e.preventDefault();
-    fileInput.click();
+    openFilePicker();
   });
 
   for (const type of ["dragenter", "dragover"]) {
@@ -68,11 +72,11 @@ export function initUploadModal(): void {
       return;
     }
 
-    const { files } = dataTransfer;
-    const firstFile = files[0];
+    const handlePromise = getDroppedFileHandle(dataTransfer);
+    const firstFile = dataTransfer.files[0];
 
     // eslint-disable-next-line @typescript-eslint/no-floating-promises
-    handleSaveFile(firstFile);
+    loadDroppedFile(firstFile, handlePromise);
   });
 
   fileInput.addEventListener("change", () => {
@@ -81,6 +85,7 @@ export function initUploadModal(): void {
     // Otherwise, choosing the same file again (e.g. after playing more) would not fire "change".
     fileInput.value = "";
 
+    forgetSaveFile();
     // eslint-disable-next-line @typescript-eslint/no-floating-promises
     handleSaveFile(file);
   });
@@ -117,6 +122,12 @@ export function initUploadModal(): void {
       // eslint-disable-next-line @typescript-eslint/no-floating-promises
       copyToClipboard(path, "Path copied to clipboard!");
     });
+  }
+}
+
+function openFilePicker() {
+  if (!pickSaveFile()) {
+    fileInput.click();
   }
 }
 

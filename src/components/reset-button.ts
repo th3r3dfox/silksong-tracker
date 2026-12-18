@@ -8,6 +8,7 @@ import {
   hasManualMarks,
   isManualMode,
 } from "./manual-mode.ts";
+import { forgetSaveFile } from "./save-file-watcher.ts";
 
 const clearDataBtn = getHTMLElementOfType("clearDataBtn", HTMLButtonElement);
 
@@ -46,5 +47,6 @@ function onClick(event: MouseEvent) {
     return;
   }
 
+  forgetSaveFile();
   clearAllData();
 }

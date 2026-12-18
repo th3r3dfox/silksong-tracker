@@ -9,6 +9,7 @@ All data is processed **locally in your browser** - your save file is never uplo
 ## Features
 
 - Upload and decode Silksong `.dat` save files
+- Reload the save with one click, and update automatically when the game saves (Chrome, Edge and Opera)
 - View progress for bosses, items, and upgrades
 - Toggle **spoiler** and **missing only** filters
 - All decoding and rendering happens client-side

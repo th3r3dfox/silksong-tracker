@@ -31,11 +31,30 @@ async function loadSaveFile(
       };
 }
 
-export async function handleSaveFile(file: File | undefined): Promise<void> {
-  if (file === undefined) {
-    showToast("No file selected.");
+/**
+ * Loads a save file and shows its progress. An automatic update of a watched save file keeps the
+ * current progress without any error message if the file cannot be read, since the game may still
+ * be writing it.
+ *
+ * @returns Whether the save was loaded.
+ */
+export async function handleSaveFile(
+  file: File | undefined,
+  source: "upload" | "update" = "upload",
+): Promise<boolean> {
+  const isUpdate = source === "update";
+  const showError = (message: string) => {
+    if (isUpdate) {
+      return;
+    }
+
+    showToast(message);
     uploadOverlay.classList.remove("hidden");
-    return;
+  };
+
+  if (file === undefined) {
+    showError("No file selected.");
+    return false;
   }
 
   const currentScroll = mainElement.scrollTop;
@@ -45,15 +64,13 @@ export async function handleSaveFile(file: File | undefined): Promise<void> {
     loaded = await loadSaveFile(file);
   } catch (error) {
     console.error("[save] Decode error:", error);
-    showToast("Error processing save file.");
-    uploadOverlay.classList.remove("hidden");
-    return;
+    showError("Error processing save file.");
+    return false;
   }
 
   if (loaded === undefined) {
-    showToast("Invalid or corrupted save file");
-    uploadOverlay.classList.remove("hidden");
-    return;
+    showError("Invalid or corrupted save file");
+    return false;
   }
 
   setLoadedSave(loaded.saveData, loaded.analysis);
@@ -65,8 +82,14 @@ export async function handleSaveFile(file: File | undefined): Promise<void> {
     mainElement.scrollTop = currentScroll;
   });
 
-  showToast("Save file loaded successfully!");
-  uploadOverlay.classList.add("hidden");
+  if (isUpdate) {
+    showToast("Save file updated.");
+  } else {
+    showToast("Save file loaded successfully!");
+    uploadOverlay.classList.add("hidden");
+  }
+
+  return true;
 }
 
 export function clearAllData(): void {
