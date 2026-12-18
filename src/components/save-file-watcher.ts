@@ -116,6 +116,10 @@ async function loadFromHandle(handle: FileSystemFileHandle) {
   );
 }
 
+/**
+ * Reads the watched file again. If that fails, the file is still watched, since the game may be in
+ * the middle of writing it.
+ */
 async function reloadSaveFile() {
   const handle = watchedHandle;
   if (handle === undefined) {
@@ -127,7 +131,25 @@ async function reloadSaveFile() {
     return;
   }
 
-  await loadFromHandle(handle);
+  // Another file may have been opened while the browser was asking for permission.
+  if (watchedHandle !== handle) {
+    return;
+  }
+
+  startPolling();
+
+  let file: File;
+  try {
+    file = await handle.getFile();
+  } catch (error) {
+    console.error("[save] Failed to read the save file:", error);
+    showToast("The save file could not be read. Please try again.");
+    return;
+  }
+
+  if (await handleSaveFile(file, "reload")) {
+    watchFile(file);
+  }
 }
 
 /** Stops watching the save file and forgets it, such as when another file is loaded. */

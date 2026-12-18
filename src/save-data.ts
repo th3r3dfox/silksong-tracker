@@ -28,23 +28,23 @@ async function loadSaveFile(
 }
 
 /**
- * Loads a save file and shows its progress. Only an upload shows an error message if the file
- * cannot be read: an automatic update keeps the current progress, since the game may still be
- * writing the file, and the save of a previous visit that is restored on page load may be gone.
+ * Loads a save file and shows its progress. Only an upload or a reload shows an error message if
+ * the file cannot be read: an automatic update keeps the current progress, since the game may still
+ * be writing the file, and the save of a previous visit that is restored on page load may be gone.
  *
  * @returns Whether the save was loaded.
  */
 export async function handleSaveFile(
   file: File | undefined,
-  source: "upload" | "restore" | "update" = "upload",
+  source: "upload" | "reload" | "restore" | "update" = "upload",
 ): Promise<boolean> {
   const showError = (message: string) => {
-    if (source !== "upload") {
-      return;
+    if (source === "upload" || source === "reload") {
+      showToast(message);
     }
-
-    showToast(message);
-    uploadOverlay.classList.remove("hidden");
+    if (source === "upload") {
+      uploadOverlay.classList.remove("hidden");
+    }
   };
 
   if (file === undefined) {
@@ -81,6 +81,11 @@ export async function handleSaveFile(
     case "upload": {
       showToast("Save file loaded successfully!");
       uploadOverlay.classList.add("hidden");
+      break;
+    }
+
+    case "reload": {
+      showToast("Save file reloaded.");
       break;
     }
 
