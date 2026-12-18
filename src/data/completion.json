@@ -3662,7 +3662,7 @@
         },
         {
           "act": 2,
-          "description": "Bench in Broken Elevator (Under_01b). Pay the rosary toll to unlock it.",
+          "description": "Bench in Broken Elevator (Under_01b). Pay the rosary toll each time you rest here.",
           "icon": "completion/Bench.png",
           "id": "bench-under-01b-1",
           "label": "Bench: Underworks #1",
@@ -3677,7 +3677,7 @@
         },
         {
           "act": 2,
-          "description": "Bench in Broken Elevator (Under_01b). Pay the rosary toll to unlock it.",
+          "description": "Bench in Broken Elevator (Under_01b). Pay the rosary toll each time you rest here.",
           "icon": "completion/Bench.png",
           "id": "bench-under-01b-2",
           "label": "Bench: Underworks #2",
@@ -3692,7 +3692,7 @@
         },
         {
           "act": 2,
-          "description": "Bench in Confession Toll (Under_08). Pay the rosary toll to unlock it.",
+          "description": "Bench in Confession Toll (Under_08). Pay the rosary toll each time you rest here.",
           "icon": "completion/Bench.png",
           "id": "bench-under-08-1",
           "label": "Bench: Underworks #3",
@@ -3707,7 +3707,7 @@
         },
         {
           "act": 2,
-          "description": "Bench in Confession Toll (Under_08). Pay the rosary toll to unlock it.",
+          "description": "Bench in Confession Toll (Under_08). Pay the rosary toll each time you rest here.",
           "icon": "completion/Bench.png",
           "id": "bench-under-08-2",
           "label": "Bench: Underworks #4",
@@ -3722,7 +3722,7 @@
         },
         {
           "act": 2,
-          "description": "Bench in Confession Toll (Under_08). Pay the rosary toll to unlock it.",
+          "description": "Bench in Confession Toll (Under_08). Pay the rosary toll each time you rest here.",
           "icon": "completion/Bench.png",
           "id": "bench-under-08-3",
           "label": "Bench: Underworks #5",
