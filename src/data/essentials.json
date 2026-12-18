@@ -1,5 +1,5 @@
 {
-  "$schema": "./essentials.schema.json",
+  "$schema": "./data.schema.json",
   "categories": [
     {
       "description": "The Cloak is an equipment item in Hollow Knight: Silksong.",

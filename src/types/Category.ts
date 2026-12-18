@@ -1,19 +1,29 @@
-import type { Item } from "./Item.ts";
+import { z } from "zod";
+import { itemSchema } from "./Item.ts";
 
 /**
- * A category is a container that groups related items together. Categories appear at the top level
- * of JSON data files and organize items into logical sections. (e.g. "Bosses", "Main Wishes", etc.)
+ * A category groups related items together, such as "Bosses" or "Main Wishes". Categories appear at
+ * the top level of the data files.
  */
-export interface Category {
-  readonly label: string;
-  readonly description: string;
-  readonly items: readonly Item[];
+const categorySchema = z
+  .strictObject({
+    /**
+     * How many items are needed for one upgrade that adds "completionPercent" (e.g. 4 mask shards).
+     */
+    completionItemsNeeded: z.int().min(1).optional(),
 
-  /** How much each item adds to the in-game completion percentage. */
-  readonly completionPercent?: number;
+    /** How much each item adds to the in-game completion percentage. */
+    completionPercent: z.number().optional(),
 
-  /**
-   * How many items are needed for one upgrade that adds "completionPercent" (e.g. 4 mask shards).
-   */
-  readonly completionItemsNeeded?: number;
-}
+    description: z.string(),
+    items: z.array(itemSchema).readonly(),
+    label: z.string(),
+  })
+  .readonly();
+
+export type Category = z.infer<typeof categorySchema>;
+
+export const dataFileSchema = z.strictObject({
+  $schema: z.string(),
+  categories: z.array(categorySchema),
+});

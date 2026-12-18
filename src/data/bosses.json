@@ -1,5 +1,5 @@
 {
-  "$schema": "./bosses.schema.json",
+  "$schema": "./data.schema.json",
   "categories": [
     {
       "description": "Major adversaries encountered throughout Pharloom. Defeating them marks your progress in Hollow Knight: Silksong.",

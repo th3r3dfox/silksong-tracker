@@ -1,5 +1,5 @@
 {
-  "$schema": "./wishes.schema.json",
+  "$schema": "./data.schema.json",
   "categories": [
     {
       "description": "Complete all main storyline quests in Pharloom.",

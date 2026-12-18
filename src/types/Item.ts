@@ -1,206 +1,234 @@
-import type { Act } from "./Act.ts";
-import type { Mode } from "./Mode.ts";
+// The schema of the data files. The item types and "src/data/data.schema.json" are both generated
+// from it (the latter by "scripts/generate-schema.ts").
 
-interface ItemBase {
-  readonly act: Act;
-  readonly icon: string;
-  readonly id: string;
-  readonly label: string;
-  readonly link: string;
+import { z } from "zod";
 
-  readonly map?: string;
+const url = z.string().regex(/^https?:\/\/[^\s%]+$/v);
 
-  /** The map filter of the item. Items with a category and a map position get a pin. */
-  readonly mapCategory?: string;
-  readonly mapViewer?: {
+const mapViewer = z
+  .strictObject({
     /** Defaults to the world map. */
-    readonly src?: string;
-    readonly x: number;
-    readonly y: number;
-  };
+    src: z.string().optional(),
+    x: z.number(),
+    y: z.number(),
+  })
+  .readonly();
 
-  readonly missable?: boolean;
-  readonly unobtainable?: boolean;
-  readonly group?: string;
-  readonly mode?: Mode;
-  readonly description?: string;
+const itemBase = {
+  act: z.literal([1, 2, 3]),
 
   /** Overrides the completion percentage of the category (e.g. 0 for starting items). */
-  readonly completionPercent?: number;
-}
+  completionPercent: z.number().optional(),
 
-/** Item tracked by a simple flag. */
-interface ItemFlag extends ItemBase {
-  readonly type: "flag";
-  readonly flag: string;
-}
+  description: z.string(),
+  group: z.string().optional(),
+  icon: z.string(),
+  id: z.string(),
+  label: z.string(),
+  link: url,
 
-/** Item tracked by an integer. */
-interface ItemFlagInt extends ItemBase {
-  readonly type: "flagInt";
-  readonly flag: string;
-}
+  /** The map filter of the item. Items with a category and a map position get a pin. */
+  mapCategory: z.string().optional(),
 
-/** Item with a required level (e.g., needle upgrades). */
-interface ItemLevel extends ItemBase {
-  readonly type: "level";
-  readonly flag: string;
-  readonly required: number;
+  mapViewer: mapViewer.optional(),
+  missable: z.boolean().optional(),
+  mode: z.literal(["normal", "steel"]).optional(),
 
-  readonly obtain?: string;
-  readonly cost?: string;
-}
+  /** Only one item of its group can be obtained. */
+  unobtainable: z.boolean().optional(),
+};
 
-interface ItemSceneBool extends ItemBase {
-  readonly type: "sceneBool";
-  readonly flag: string;
-  readonly scene: string;
-  readonly required: number;
-}
+/** Where an item is bought, for upgrades and quills. */
+const purchase = {
+  cost: z.string().optional(),
+  obtain: z.string().optional(),
+};
 
-/** Breakable rosary rock, stored in the "geoRocks" scene list (0 hits left means broken). */
-interface ItemGeoRock extends ItemBase {
-  readonly type: "geoRock";
-  readonly flag: string;
-  readonly scene: string;
-}
+const flagCheck = z.strictObject({
+  flag: z.string(),
+  type: z.literal("flag"),
+});
 
-/**
- * Scene integer that must reach a minimum value (e.g. hanging rosary strings, -1 means untouched).
- */
-interface ItemSceneInt extends ItemBase {
-  readonly type: "sceneInt";
-  readonly flag: string;
-  readonly scene: string;
-  /** Minimum value that counts as done. */
-  readonly required?: number;
-  /** Maximum value that counts as done (e.g. shell shard fossils count down to 0). */
-  readonly maximum?: number;
-}
+/** A flag that counts as set when it is at least 1. */
+const flagIntCheck = z.strictObject({
+  flag: z.string(),
+  type: z.literal("flagInt"),
+});
 
-interface ItemSceneVisited extends ItemBase {
-  readonly type: "sceneVisited";
-  readonly scene: string;
+const sceneBoolCheck = z.strictObject({
+  flag: z.string(),
+  scene: z.string(),
+  type: z.literal("sceneBool"),
+});
+
+const sceneVisitedCheck = z.strictObject({
+  scene: z.string(),
+  type: z.literal("sceneVisited"),
+});
+
+/** A number that must reach a level (e.g. needle upgrades). */
+const levelCheck = z.strictObject({
+  flag: z.string(),
+  required: z.int(),
+  type: z.literal("level"),
+});
+
+const itemCheck = z
+  .discriminatedUnion("type", [
+    flagCheck,
+    flagIntCheck,
+    sceneBoolCheck,
+    sceneVisitedCheck,
+    levelCheck,
+  ])
+  .readonly();
+
+const secrets = z.array(z.string()).readonly();
+
+const sceneVisitedItem = sceneVisitedCheck.extend({
+  ...itemBase,
 
   /** IDs of the secret areas ("Remasker" objects) inside this room. */
-  readonly secrets?: readonly string[];
-}
+  secrets: secrets.optional(),
+});
 
-/** Tools and equipment. */
-interface ItemTool extends ItemBase {
-  readonly type: "tool";
-  readonly flag: string;
+const anyOfItem = z.strictObject({
+  ...itemBase,
+  anyOf: z.array(itemCheck).readonly(),
+  type: z.literal("anyOf"),
+});
 
-  readonly exclusiveGroup?: string;
-  readonly upgradeOf?: string;
-}
+/** Breakable rosary rock, stored in the "geoRocks" scene list (0 hits left means broken). */
+const geoRockItem = z.strictObject({
+  ...itemBase,
+  flag: z.string(),
+  scene: z.string(),
+  type: z.literal("geoRock"),
+});
+
+/** Scene integer within a range (e.g. hanging rosary strings, where -1 means untouched). */
+const sceneIntItem = z.strictObject({
+  ...itemBase,
+  flag: z.string(),
+
+  /** Maximum value that counts as done (e.g. shell shard fossils count down to 0). */
+  maximum: z.int().optional(),
+
+  /** Minimum value that counts as done. */
+  required: z.int().optional(),
+
+  scene: z.string(),
+  type: z.literal("sceneInt"),
+});
+
+const toolItem = z.strictObject({
+  ...itemBase,
+  flag: z.string(),
+  type: z.literal("tool"),
+
+  /** The ID of the tool that this one replaces. */
+  upgradeOf: z.string().optional(),
+});
 
 /** We deliberately use the Australian spelling to align with Team Cherry. */
-interface ItemCollectable extends ItemBase {
-  readonly type: "collectable";
-  readonly flag: string;
-  readonly use?: string;
-}
+const collectableItem = z.strictObject({
+  ...itemBase,
+  flag: z.string(),
+  type: z.literal("collectable"),
+  use: z.string().optional(),
+});
 
-interface ItemQuill extends ItemBase {
-  readonly type: "quill";
-  readonly flag: string;
+const quillItem = z.strictObject({
+  ...itemBase,
+  ...purchase,
+  flag: z.string(),
+
   /** The value of the quill flag when this quill is owned. */
-  readonly required: number;
-}
+  required: z.int(),
 
-interface ItemQuest extends ItemBase {
-  readonly type: "quest";
-  readonly flag: string;
-}
+  type: z.literal("quill"),
+});
 
-interface ItemKey extends ItemBase {
-  readonly type: "key";
-  readonly flag?: string;
-  readonly flags?: readonly string[];
-}
+const questItem = z.strictObject({
+  ...itemBase,
+  flag: z.string(),
+  type: z.literal("quest"),
+});
 
-interface ItemJournal extends ItemBase {
-  readonly type: "journal";
-  readonly flag: string;
-  readonly required: number;
-  readonly hornetDescription?: string;
-}
+const keyFlags = z.array(z.string()).readonly();
 
-interface ItemRelic extends ItemBase {
-  readonly type: "relic";
-  readonly flag: string;
-  readonly scene?: string;
-}
+/** Obtained when any of the flags is set. */
+const keyItem = z.strictObject({
+  ...itemBase,
+  flag: z.string().optional(),
+  flags: keyFlags.optional(),
+  type: z.literal("key"),
+});
 
-interface ItemMaterium extends ItemBase {
-  readonly type: "materium";
-  readonly flag: string;
-}
+const journalItem = z.strictObject({
+  ...itemBase,
+  flag: z.string(),
+  hornetDescription: z.string().optional(),
 
-interface ItemDevice extends ItemBase {
-  readonly type: "device";
-  readonly scene: string;
-  readonly flag: string;
-  readonly relatedFlag: string;
-}
+  /** A link to the location on an external map. */
+  map: url.optional(),
 
-interface ItemBoss extends ItemBase {
-  readonly type: "boss";
-  readonly flag: string;
-}
+  required: z.int().min(1),
+  type: z.literal("journal"),
+});
 
-interface FlagCheck {
-  readonly type: "flag";
-  readonly flag: string;
-}
+const relicItem = z.strictObject({
+  ...itemBase,
+  flag: z.string(),
+  scene: z.string().optional(),
+  type: z.literal("relic"),
+});
 
-interface FlagIntCheck {
-  readonly type: "flagInt";
-  readonly flag: string;
-}
+const materiumItem = z.strictObject({
+  ...itemBase,
+  flag: z.string(),
+  type: z.literal("materium"),
+});
 
-interface SceneBoolCheck {
-  readonly type: "sceneBool";
-  readonly scene: string;
-  readonly flag: string;
-}
+/** Collected from a scene, then deposited (which sets the related flag). */
+const deviceItem = z.strictObject({
+  ...itemBase,
+  flag: z.string(),
+  relatedFlag: z.string(),
+  scene: z.string(),
+  type: z.literal("device"),
+});
 
-interface SceneVisitedCheck {
-  readonly type: "sceneVisited";
-  readonly scene: string;
-}
+const bossItem = z.strictObject({
+  ...itemBase,
+  flag: z.string(),
+  type: z.literal("boss"),
+});
 
-interface LevelCheck {
-  readonly type: "level";
-  readonly flag: string;
-  readonly required: number;
-}
+export const itemSchema = z
+  .discriminatedUnion("type", [
+    flagCheck.extend(itemBase),
+    flagIntCheck.extend(itemBase),
+    levelCheck.extend({
+      ...itemBase,
+      ...purchase,
+    }),
+    sceneBoolCheck.extend(itemBase),
+    sceneVisitedItem,
+    anyOfItem,
+    geoRockItem,
+    sceneIntItem,
+    toolItem,
+    collectableItem,
+    quillItem,
+    questItem,
+    keyItem,
+    journalItem,
+    relicItem,
+    materiumItem,
+    deviceItem,
+    bossItem,
+  ])
+  .readonly();
 
-type ItemCheck =
-  FlagCheck | FlagIntCheck | SceneBoolCheck | SceneVisitedCheck | LevelCheck;
-
-interface ItemAnyOf extends ItemBase {
-  readonly type: "anyOf";
-  readonly anyOf: readonly ItemCheck[];
-}
-
-export type Item =
-  | ItemFlag
-  | ItemFlagInt
-  | ItemLevel
-  | ItemSceneBool
-  | ItemSceneVisited
-  | ItemGeoRock
-  | ItemSceneInt
-  | ItemTool
-  | ItemCollectable
-  | ItemQuill
-  | ItemQuest
-  | ItemKey
-  | ItemJournal
-  | ItemRelic
-  | ItemMaterium
-  | ItemDevice
-  | ItemBoss
-  | ItemAnyOf;
+export type Item = z.infer<typeof itemSchema>;

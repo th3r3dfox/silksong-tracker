@@ -20,11 +20,12 @@ silksong-tracker/
 │   ├── analysis/           # Turns a save into the status of every item (no DOM)
 │   ├── components/         # Header, sidebar, modals and other UI pieces
 │   ├── tabs/               # Progress, Map, Raw Save and Credits tabs
-│   ├── types/              # Types of the data files
+│   ├── types/              # Zod schema and types of the data files
 │   └── data/
 │       ├── main.json       # Database of items, upgrades, and skills
 │       ├── bosses.json     # Boss data
-│       └── ...             # Each data file has a matching ".schema.json"
+│       ├── data.schema.json # Generated from "src/types" by "npm run generate-schema"
+│       └── ...
 │
 ├── scripts/                # Lint, guide generation and save analysis scripts
 ├── public/                 # Files copied to the website build output

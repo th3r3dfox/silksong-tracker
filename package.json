@@ -15,6 +15,7 @@
     "build": "vite build && tsx ./scripts/generate-guides.ts",
     "diff": "tsx ./scripts/diff.ts",
     "format": "eslint --fix . && prettier --write .",
+    "generate-schema": "tsx ./scripts/generate-schema.ts",
     "lint": "tsx ./scripts/lint.ts",
     "preview": "vite preview",
     "start": "vite dev",

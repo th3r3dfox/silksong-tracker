@@ -226,7 +226,7 @@ function setItemState(save: SaveBuilder, item: Item, random: () => number) {
           {
             ...item,
             ...check,
-          } as Item,
+          },
           random,
         );
       }

@@ -192,22 +192,23 @@ describe("analyzeManualMarks", () => {
 describe("evaluateItem", () => {
   test("an anyOf item is done when one of its flagInt checks is set", () => {
     const item = {
-      type: "anyOf",
+      act: 1,
       anyOf: [
         {
-          type: "flagInt",
           flag: "a",
+          type: "flagInt",
         },
         {
-          type: "flagInt",
           flag: "b",
+          type: "flagInt",
         },
       ],
-      act: 1,
+      description: "",
       icon: "",
       id: "any",
       label: "any",
       link: "",
+      type: "anyOf",
     } as const satisfies Item;
     const saveData = {
       playerData: {

@@ -1,0 +1,1640 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "additionalProperties": false,
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "categories": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "completionItemsNeeded": {
+            "maximum": 9007199254740991,
+            "minimum": 1,
+            "type": "integer"
+          },
+          "completionPercent": {
+            "type": "number"
+          },
+          "description": {
+            "type": "string"
+          },
+          "items": {
+            "items": {
+              "oneOf": [
+                {
+                  "additionalProperties": false,
+                  "properties": {
+                    "act": {
+                      "enum": [1, 2, 3],
+                      "type": "number"
+                    },
+                    "completionPercent": {
+                      "type": "number"
+                    },
+                    "description": {
+                      "type": "string"
+                    },
+                    "flag": {
+                      "type": "string"
+                    },
+                    "group": {
+                      "type": "string"
+                    },
+                    "icon": {
+                      "type": "string"
+                    },
+                    "id": {
+                      "type": "string"
+                    },
+                    "label": {
+                      "type": "string"
+                    },
+                    "link": {
+                      "pattern": "^https?:\\/\\/[^\\s%]+$",
+                      "type": "string"
+                    },
+                    "mapCategory": {
+                      "type": "string"
+                    },
+                    "mapViewer": {
+                      "additionalProperties": false,
+                      "properties": {
+                        "src": {
+                          "type": "string"
+                        },
+                        "x": {
+                          "type": "number"
+                        },
+                        "y": {
+                          "type": "number"
+                        }
+                      },
+                      "readOnly": true,
+                      "required": ["x", "y"],
+                      "type": "object"
+                    },
+                    "missable": {
+                      "type": "boolean"
+                    },
+                    "mode": {
+                      "enum": ["normal", "steel"],
+                      "type": "string"
+                    },
+                    "type": {
+                      "const": "flag",
+                      "type": "string"
+                    },
+                    "unobtainable": {
+                      "type": "boolean"
+                    }
+                  },
+                  "required": [
+                    "flag",
+                    "type",
+                    "act",
+                    "description",
+                    "icon",
+                    "id",
+                    "label",
+                    "link"
+                  ],
+                  "type": "object"
+                },
+                {
+                  "additionalProperties": false,
+                  "properties": {
+                    "act": {
+                      "enum": [1, 2, 3],
+                      "type": "number"
+                    },
+                    "completionPercent": {
+                      "type": "number"
+                    },
+                    "description": {
+                      "type": "string"
+                    },
+                    "flag": {
+                      "type": "string"
+                    },
+                    "group": {
+                      "type": "string"
+                    },
+                    "icon": {
+                      "type": "string"
+                    },
+                    "id": {
+                      "type": "string"
+                    },
+                    "label": {
+                      "type": "string"
+                    },
+                    "link": {
+                      "pattern": "^https?:\\/\\/[^\\s%]+$",
+                      "type": "string"
+                    },
+                    "mapCategory": {
+                      "type": "string"
+                    },
+                    "mapViewer": {
+                      "additionalProperties": false,
+                      "properties": {
+                        "src": {
+                          "type": "string"
+                        },
+                        "x": {
+                          "type": "number"
+                        },
+                        "y": {
+                          "type": "number"
+                        }
+                      },
+                      "readOnly": true,
+                      "required": ["x", "y"],
+                      "type": "object"
+                    },
+                    "missable": {
+                      "type": "boolean"
+                    },
+                    "mode": {
+                      "enum": ["normal", "steel"],
+                      "type": "string"
+                    },
+                    "type": {
+                      "const": "flagInt",
+                      "type": "string"
+                    },
+                    "unobtainable": {
+                      "type": "boolean"
+                    }
+                  },
+                  "required": [
+                    "flag",
+                    "type",
+                    "act",
+                    "description",
+                    "icon",
+                    "id",
+                    "label",
+                    "link"
+                  ],
+                  "type": "object"
+                },
+                {
+                  "additionalProperties": false,
+                  "properties": {
+                    "act": {
+                      "enum": [1, 2, 3],
+                      "type": "number"
+                    },
+                    "completionPercent": {
+                      "type": "number"
+                    },
+                    "cost": {
+                      "type": "string"
+                    },
+                    "description": {
+                      "type": "string"
+                    },
+                    "flag": {
+                      "type": "string"
+                    },
+                    "group": {
+                      "type": "string"
+                    },
+                    "icon": {
+                      "type": "string"
+                    },
+                    "id": {
+                      "type": "string"
+                    },
+                    "label": {
+                      "type": "string"
+                    },
+                    "link": {
+                      "pattern": "^https?:\\/\\/[^\\s%]+$",
+                      "type": "string"
+                    },
+                    "mapCategory": {
+                      "type": "string"
+                    },
+                    "mapViewer": {
+                      "additionalProperties": false,
+                      "properties": {
+                        "src": {
+                          "type": "string"
+                        },
+                        "x": {
+                          "type": "number"
+                        },
+                        "y": {
+                          "type": "number"
+                        }
+                      },
+                      "readOnly": true,
+                      "required": ["x", "y"],
+                      "type": "object"
+                    },
+                    "missable": {
+                      "type": "boolean"
+                    },
+                    "mode": {
+                      "enum": ["normal", "steel"],
+                      "type": "string"
+                    },
+                    "obtain": {
+                      "type": "string"
+                    },
+                    "required": {
+                      "maximum": 9007199254740991,
+                      "minimum": -9007199254740991,
+                      "type": "integer"
+                    },
+                    "type": {
+                      "const": "level",
+                      "type": "string"
+                    },
+                    "unobtainable": {
+                      "type": "boolean"
+                    }
+                  },
+                  "required": [
+                    "flag",
+                    "required",
+                    "type",
+                    "act",
+                    "description",
+                    "icon",
+                    "id",
+                    "label",
+                    "link"
+                  ],
+                  "type": "object"
+                },
+                {
+                  "additionalProperties": false,
+                  "properties": {
+                    "act": {
+                      "enum": [1, 2, 3],
+                      "type": "number"
+                    },
+                    "completionPercent": {
+                      "type": "number"
+                    },
+                    "description": {
+                      "type": "string"
+                    },
+                    "flag": {
+                      "type": "string"
+                    },
+                    "group": {
+                      "type": "string"
+                    },
+                    "icon": {
+                      "type": "string"
+                    },
+                    "id": {
+                      "type": "string"
+                    },
+                    "label": {
+                      "type": "string"
+                    },
+                    "link": {
+                      "pattern": "^https?:\\/\\/[^\\s%]+$",
+                      "type": "string"
+                    },
+                    "mapCategory": {
+                      "type": "string"
+                    },
+                    "mapViewer": {
+                      "additionalProperties": false,
+                      "properties": {
+                        "src": {
+                          "type": "string"
+                        },
+                        "x": {
+                          "type": "number"
+                        },
+                        "y": {
+                          "type": "number"
+                        }
+                      },
+                      "readOnly": true,
+                      "required": ["x", "y"],
+                      "type": "object"
+                    },
+                    "missable": {
+                      "type": "boolean"
+                    },
+                    "mode": {
+                      "enum": ["normal", "steel"],
+                      "type": "string"
+                    },
+                    "scene": {
+                      "type": "string"
+                    },
+                    "type": {
+                      "const": "sceneBool",
+                      "type": "string"
+                    },
+                    "unobtainable": {
+                      "type": "boolean"
+                    }
+                  },
+                  "required": [
+                    "flag",
+                    "scene",
+                    "type",
+                    "act",
+                    "description",
+                    "icon",
+                    "id",
+                    "label",
+                    "link"
+                  ],
+                  "type": "object"
+                },
+                {
+                  "additionalProperties": false,
+                  "properties": {
+                    "act": {
+                      "enum": [1, 2, 3],
+                      "type": "number"
+                    },
+                    "completionPercent": {
+                      "type": "number"
+                    },
+                    "description": {
+                      "type": "string"
+                    },
+                    "group": {
+                      "type": "string"
+                    },
+                    "icon": {
+                      "type": "string"
+                    },
+                    "id": {
+                      "type": "string"
+                    },
+                    "label": {
+                      "type": "string"
+                    },
+                    "link": {
+                      "pattern": "^https?:\\/\\/[^\\s%]+$",
+                      "type": "string"
+                    },
+                    "mapCategory": {
+                      "type": "string"
+                    },
+                    "mapViewer": {
+                      "additionalProperties": false,
+                      "properties": {
+                        "src": {
+                          "type": "string"
+                        },
+                        "x": {
+                          "type": "number"
+                        },
+                        "y": {
+                          "type": "number"
+                        }
+                      },
+                      "readOnly": true,
+                      "required": ["x", "y"],
+                      "type": "object"
+                    },
+                    "missable": {
+                      "type": "boolean"
+                    },
+                    "mode": {
+                      "enum": ["normal", "steel"],
+                      "type": "string"
+                    },
+                    "scene": {
+                      "type": "string"
+                    },
+                    "secrets": {
+                      "items": {
+                        "type": "string"
+                      },
+                      "readOnly": true,
+                      "type": "array"
+                    },
+                    "type": {
+                      "const": "sceneVisited",
+                      "type": "string"
+                    },
+                    "unobtainable": {
+                      "type": "boolean"
+                    }
+                  },
+                  "required": [
+                    "scene",
+                    "type",
+                    "act",
+                    "description",
+                    "icon",
+                    "id",
+                    "label",
+                    "link"
+                  ],
+                  "type": "object"
+                },
+                {
+                  "additionalProperties": false,
+                  "properties": {
+                    "act": {
+                      "enum": [1, 2, 3],
+                      "type": "number"
+                    },
+                    "anyOf": {
+                      "items": {
+                        "oneOf": [
+                          {
+                            "additionalProperties": false,
+                            "properties": {
+                              "flag": {
+                                "type": "string"
+                              },
+                              "type": {
+                                "const": "flag",
+                                "type": "string"
+                              }
+                            },
+                            "required": ["flag", "type"],
+                            "type": "object"
+                          },
+                          {
+                            "additionalProperties": false,
+                            "properties": {
+                              "flag": {
+                                "type": "string"
+                              },
+                              "type": {
+                                "const": "flagInt",
+                                "type": "string"
+                              }
+                            },
+                            "required": ["flag", "type"],
+                            "type": "object"
+                          },
+                          {
+                            "additionalProperties": false,
+                            "properties": {
+                              "flag": {
+                                "type": "string"
+                              },
+                              "scene": {
+                                "type": "string"
+                              },
+                              "type": {
+                                "const": "sceneBool",
+                                "type": "string"
+                              }
+                            },
+                            "required": ["flag", "scene", "type"],
+                            "type": "object"
+                          },
+                          {
+                            "additionalProperties": false,
+                            "properties": {
+                              "scene": {
+                                "type": "string"
+                              },
+                              "type": {
+                                "const": "sceneVisited",
+                                "type": "string"
+                              }
+                            },
+                            "required": ["scene", "type"],
+                            "type": "object"
+                          },
+                          {
+                            "additionalProperties": false,
+                            "properties": {
+                              "flag": {
+                                "type": "string"
+                              },
+                              "required": {
+                                "maximum": 9007199254740991,
+                                "minimum": -9007199254740991,
+                                "type": "integer"
+                              },
+                              "type": {
+                                "const": "level",
+                                "type": "string"
+                              }
+                            },
+                            "required": ["flag", "required", "type"],
+                            "type": "object"
+                          }
+                        ],
+                        "readOnly": true
+                      },
+                      "readOnly": true,
+                      "type": "array"
+                    },
+                    "completionPercent": {
+                      "type": "number"
+                    },
+                    "description": {
+                      "type": "string"
+                    },
+                    "group": {
+                      "type": "string"
+                    },
+                    "icon": {
+                      "type": "string"
+                    },
+                    "id": {
+                      "type": "string"
+                    },
+                    "label": {
+                      "type": "string"
+                    },
+                    "link": {
+                      "pattern": "^https?:\\/\\/[^\\s%]+$",
+                      "type": "string"
+                    },
+                    "mapCategory": {
+                      "type": "string"
+                    },
+                    "mapViewer": {
+                      "additionalProperties": false,
+                      "properties": {
+                        "src": {
+                          "type": "string"
+                        },
+                        "x": {
+                          "type": "number"
+                        },
+                        "y": {
+                          "type": "number"
+                        }
+                      },
+                      "readOnly": true,
+                      "required": ["x", "y"],
+                      "type": "object"
+                    },
+                    "missable": {
+                      "type": "boolean"
+                    },
+                    "mode": {
+                      "enum": ["normal", "steel"],
+                      "type": "string"
+                    },
+                    "type": {
+                      "const": "anyOf",
+                      "type": "string"
+                    },
+                    "unobtainable": {
+                      "type": "boolean"
+                    }
+                  },
+                  "required": [
+                    "act",
+                    "description",
+                    "icon",
+                    "id",
+                    "label",
+                    "link",
+                    "anyOf",
+                    "type"
+                  ],
+                  "type": "object"
+                },
+                {
+                  "additionalProperties": false,
+                  "properties": {
+                    "act": {
+                      "enum": [1, 2, 3],
+                      "type": "number"
+                    },
+                    "completionPercent": {
+                      "type": "number"
+                    },
+                    "description": {
+                      "type": "string"
+                    },
+                    "flag": {
+                      "type": "string"
+                    },
+                    "group": {
+                      "type": "string"
+                    },
+                    "icon": {
+                      "type": "string"
+                    },
+                    "id": {
+                      "type": "string"
+                    },
+                    "label": {
+                      "type": "string"
+                    },
+                    "link": {
+                      "pattern": "^https?:\\/\\/[^\\s%]+$",
+                      "type": "string"
+                    },
+                    "mapCategory": {
+                      "type": "string"
+                    },
+                    "mapViewer": {
+                      "additionalProperties": false,
+                      "properties": {
+                        "src": {
+                          "type": "string"
+                        },
+                        "x": {
+                          "type": "number"
+                        },
+                        "y": {
+                          "type": "number"
+                        }
+                      },
+                      "readOnly": true,
+                      "required": ["x", "y"],
+                      "type": "object"
+                    },
+                    "missable": {
+                      "type": "boolean"
+                    },
+                    "mode": {
+                      "enum": ["normal", "steel"],
+                      "type": "string"
+                    },
+                    "scene": {
+                      "type": "string"
+                    },
+                    "type": {
+                      "const": "geoRock",
+                      "type": "string"
+                    },
+                    "unobtainable": {
+                      "type": "boolean"
+                    }
+                  },
+                  "required": [
+                    "act",
+                    "description",
+                    "icon",
+                    "id",
+                    "label",
+                    "link",
+                    "flag",
+                    "scene",
+                    "type"
+                  ],
+                  "type": "object"
+                },
+                {
+                  "additionalProperties": false,
+                  "properties": {
+                    "act": {
+                      "enum": [1, 2, 3],
+                      "type": "number"
+                    },
+                    "completionPercent": {
+                      "type": "number"
+                    },
+                    "description": {
+                      "type": "string"
+                    },
+                    "flag": {
+                      "type": "string"
+                    },
+                    "group": {
+                      "type": "string"
+                    },
+                    "icon": {
+                      "type": "string"
+                    },
+                    "id": {
+                      "type": "string"
+                    },
+                    "label": {
+                      "type": "string"
+                    },
+                    "link": {
+                      "pattern": "^https?:\\/\\/[^\\s%]+$",
+                      "type": "string"
+                    },
+                    "mapCategory": {
+                      "type": "string"
+                    },
+                    "mapViewer": {
+                      "additionalProperties": false,
+                      "properties": {
+                        "src": {
+                          "type": "string"
+                        },
+                        "x": {
+                          "type": "number"
+                        },
+                        "y": {
+                          "type": "number"
+                        }
+                      },
+                      "readOnly": true,
+                      "required": ["x", "y"],
+                      "type": "object"
+                    },
+                    "maximum": {
+                      "maximum": 9007199254740991,
+                      "minimum": -9007199254740991,
+                      "type": "integer"
+                    },
+                    "missable": {
+                      "type": "boolean"
+                    },
+                    "mode": {
+                      "enum": ["normal", "steel"],
+                      "type": "string"
+                    },
+                    "required": {
+                      "maximum": 9007199254740991,
+                      "minimum": -9007199254740991,
+                      "type": "integer"
+                    },
+                    "scene": {
+                      "type": "string"
+                    },
+                    "type": {
+                      "const": "sceneInt",
+                      "type": "string"
+                    },
+                    "unobtainable": {
+                      "type": "boolean"
+                    }
+                  },
+                  "required": [
+                    "act",
+                    "description",
+                    "icon",
+                    "id",
+                    "label",
+                    "link",
+                    "flag",
+                    "scene",
+                    "type"
+                  ],
+                  "type": "object"
+                },
+                {
+                  "additionalProperties": false,
+                  "properties": {
+                    "act": {
+                      "enum": [1, 2, 3],
+                      "type": "number"
+                    },
+                    "completionPercent": {
+                      "type": "number"
+                    },
+                    "description": {
+                      "type": "string"
+                    },
+                    "flag": {
+                      "type": "string"
+                    },
+                    "group": {
+                      "type": "string"
+                    },
+                    "icon": {
+                      "type": "string"
+                    },
+                    "id": {
+                      "type": "string"
+                    },
+                    "label": {
+                      "type": "string"
+                    },
+                    "link": {
+                      "pattern": "^https?:\\/\\/[^\\s%]+$",
+                      "type": "string"
+                    },
+                    "mapCategory": {
+                      "type": "string"
+                    },
+                    "mapViewer": {
+                      "additionalProperties": false,
+                      "properties": {
+                        "src": {
+                          "type": "string"
+                        },
+                        "x": {
+                          "type": "number"
+                        },
+                        "y": {
+                          "type": "number"
+                        }
+                      },
+                      "readOnly": true,
+                      "required": ["x", "y"],
+                      "type": "object"
+                    },
+                    "missable": {
+                      "type": "boolean"
+                    },
+                    "mode": {
+                      "enum": ["normal", "steel"],
+                      "type": "string"
+                    },
+                    "type": {
+                      "const": "tool",
+                      "type": "string"
+                    },
+                    "unobtainable": {
+                      "type": "boolean"
+                    },
+                    "upgradeOf": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "act",
+                    "description",
+                    "icon",
+                    "id",
+                    "label",
+                    "link",
+                    "flag",
+                    "type"
+                  ],
+                  "type": "object"
+                },
+                {
+                  "additionalProperties": false,
+                  "properties": {
+                    "act": {
+                      "enum": [1, 2, 3],
+                      "type": "number"
+                    },
+                    "completionPercent": {
+                      "type": "number"
+                    },
+                    "description": {
+                      "type": "string"
+                    },
+                    "flag": {
+                      "type": "string"
+                    },
+                    "group": {
+                      "type": "string"
+                    },
+                    "icon": {
+                      "type": "string"
+                    },
+                    "id": {
+                      "type": "string"
+                    },
+                    "label": {
+                      "type": "string"
+                    },
+                    "link": {
+                      "pattern": "^https?:\\/\\/[^\\s%]+$",
+                      "type": "string"
+                    },
+                    "mapCategory": {
+                      "type": "string"
+                    },
+                    "mapViewer": {
+                      "additionalProperties": false,
+                      "properties": {
+                        "src": {
+                          "type": "string"
+                        },
+                        "x": {
+                          "type": "number"
+                        },
+                        "y": {
+                          "type": "number"
+                        }
+                      },
+                      "readOnly": true,
+                      "required": ["x", "y"],
+                      "type": "object"
+                    },
+                    "missable": {
+                      "type": "boolean"
+                    },
+                    "mode": {
+                      "enum": ["normal", "steel"],
+                      "type": "string"
+                    },
+                    "type": {
+                      "const": "collectable",
+                      "type": "string"
+                    },
+                    "unobtainable": {
+                      "type": "boolean"
+                    },
+                    "use": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "act",
+                    "description",
+                    "icon",
+                    "id",
+                    "label",
+                    "link",
+                    "flag",
+                    "type"
+                  ],
+                  "type": "object"
+                },
+                {
+                  "additionalProperties": false,
+                  "properties": {
+                    "act": {
+                      "enum": [1, 2, 3],
+                      "type": "number"
+                    },
+                    "completionPercent": {
+                      "type": "number"
+                    },
+                    "cost": {
+                      "type": "string"
+                    },
+                    "description": {
+                      "type": "string"
+                    },
+                    "flag": {
+                      "type": "string"
+                    },
+                    "group": {
+                      "type": "string"
+                    },
+                    "icon": {
+                      "type": "string"
+                    },
+                    "id": {
+                      "type": "string"
+                    },
+                    "label": {
+                      "type": "string"
+                    },
+                    "link": {
+                      "pattern": "^https?:\\/\\/[^\\s%]+$",
+                      "type": "string"
+                    },
+                    "mapCategory": {
+                      "type": "string"
+                    },
+                    "mapViewer": {
+                      "additionalProperties": false,
+                      "properties": {
+                        "src": {
+                          "type": "string"
+                        },
+                        "x": {
+                          "type": "number"
+                        },
+                        "y": {
+                          "type": "number"
+                        }
+                      },
+                      "readOnly": true,
+                      "required": ["x", "y"],
+                      "type": "object"
+                    },
+                    "missable": {
+                      "type": "boolean"
+                    },
+                    "mode": {
+                      "enum": ["normal", "steel"],
+                      "type": "string"
+                    },
+                    "obtain": {
+                      "type": "string"
+                    },
+                    "required": {
+                      "maximum": 9007199254740991,
+                      "minimum": -9007199254740991,
+                      "type": "integer"
+                    },
+                    "type": {
+                      "const": "quill",
+                      "type": "string"
+                    },
+                    "unobtainable": {
+                      "type": "boolean"
+                    }
+                  },
+                  "required": [
+                    "act",
+                    "description",
+                    "icon",
+                    "id",
+                    "label",
+                    "link",
+                    "flag",
+                    "required",
+                    "type"
+                  ],
+                  "type": "object"
+                },
+                {
+                  "additionalProperties": false,
+                  "properties": {
+                    "act": {
+                      "enum": [1, 2, 3],
+                      "type": "number"
+                    },
+                    "completionPercent": {
+                      "type": "number"
+                    },
+                    "description": {
+                      "type": "string"
+                    },
+                    "flag": {
+                      "type": "string"
+                    },
+                    "group": {
+                      "type": "string"
+                    },
+                    "icon": {
+                      "type": "string"
+                    },
+                    "id": {
+                      "type": "string"
+                    },
+                    "label": {
+                      "type": "string"
+                    },
+                    "link": {
+                      "pattern": "^https?:\\/\\/[^\\s%]+$",
+                      "type": "string"
+                    },
+                    "mapCategory": {
+                      "type": "string"
+                    },
+                    "mapViewer": {
+                      "additionalProperties": false,
+                      "properties": {
+                        "src": {
+                          "type": "string"
+                        },
+                        "x": {
+                          "type": "number"
+                        },
+                        "y": {
+                          "type": "number"
+                        }
+                      },
+                      "readOnly": true,
+                      "required": ["x", "y"],
+                      "type": "object"
+                    },
+                    "missable": {
+                      "type": "boolean"
+                    },
+                    "mode": {
+                      "enum": ["normal", "steel"],
+                      "type": "string"
+                    },
+                    "type": {
+                      "const": "quest",
+                      "type": "string"
+                    },
+                    "unobtainable": {
+                      "type": "boolean"
+                    }
+                  },
+                  "required": [
+                    "act",
+                    "description",
+                    "icon",
+                    "id",
+                    "label",
+                    "link",
+                    "flag",
+                    "type"
+                  ],
+                  "type": "object"
+                },
+                {
+                  "additionalProperties": false,
+                  "properties": {
+                    "act": {
+                      "enum": [1, 2, 3],
+                      "type": "number"
+                    },
+                    "completionPercent": {
+                      "type": "number"
+                    },
+                    "description": {
+                      "type": "string"
+                    },
+                    "flag": {
+                      "type": "string"
+                    },
+                    "flags": {
+                      "items": {
+                        "type": "string"
+                      },
+                      "readOnly": true,
+                      "type": "array"
+                    },
+                    "group": {
+                      "type": "string"
+                    },
+                    "icon": {
+                      "type": "string"
+                    },
+                    "id": {
+                      "type": "string"
+                    },
+                    "label": {
+                      "type": "string"
+                    },
+                    "link": {
+                      "pattern": "^https?:\\/\\/[^\\s%]+$",
+                      "type": "string"
+                    },
+                    "mapCategory": {
+                      "type": "string"
+                    },
+                    "mapViewer": {
+                      "additionalProperties": false,
+                      "properties": {
+                        "src": {
+                          "type": "string"
+                        },
+                        "x": {
+                          "type": "number"
+                        },
+                        "y": {
+                          "type": "number"
+                        }
+                      },
+                      "readOnly": true,
+                      "required": ["x", "y"],
+                      "type": "object"
+                    },
+                    "missable": {
+                      "type": "boolean"
+                    },
+                    "mode": {
+                      "enum": ["normal", "steel"],
+                      "type": "string"
+                    },
+                    "type": {
+                      "const": "key",
+                      "type": "string"
+                    },
+                    "unobtainable": {
+                      "type": "boolean"
+                    }
+                  },
+                  "required": [
+                    "act",
+                    "description",
+                    "icon",
+                    "id",
+                    "label",
+                    "link",
+                    "type"
+                  ],
+                  "type": "object"
+                },
+                {
+                  "additionalProperties": false,
+                  "properties": {
+                    "act": {
+                      "enum": [1, 2, 3],
+                      "type": "number"
+                    },
+                    "completionPercent": {
+                      "type": "number"
+                    },
+                    "description": {
+                      "type": "string"
+                    },
+                    "flag": {
+                      "type": "string"
+                    },
+                    "group": {
+                      "type": "string"
+                    },
+                    "hornetDescription": {
+                      "type": "string"
+                    },
+                    "icon": {
+                      "type": "string"
+                    },
+                    "id": {
+                      "type": "string"
+                    },
+                    "label": {
+                      "type": "string"
+                    },
+                    "link": {
+                      "pattern": "^https?:\\/\\/[^\\s%]+$",
+                      "type": "string"
+                    },
+                    "map": {
+                      "pattern": "^https?:\\/\\/[^\\s%]+$",
+                      "type": "string"
+                    },
+                    "mapCategory": {
+                      "type": "string"
+                    },
+                    "mapViewer": {
+                      "additionalProperties": false,
+                      "properties": {
+                        "src": {
+                          "type": "string"
+                        },
+                        "x": {
+                          "type": "number"
+                        },
+                        "y": {
+                          "type": "number"
+                        }
+                      },
+                      "readOnly": true,
+                      "required": ["x", "y"],
+                      "type": "object"
+                    },
+                    "missable": {
+                      "type": "boolean"
+                    },
+                    "mode": {
+                      "enum": ["normal", "steel"],
+                      "type": "string"
+                    },
+                    "required": {
+                      "maximum": 9007199254740991,
+                      "minimum": 1,
+                      "type": "integer"
+                    },
+                    "type": {
+                      "const": "journal",
+                      "type": "string"
+                    },
+                    "unobtainable": {
+                      "type": "boolean"
+                    }
+                  },
+                  "required": [
+                    "act",
+                    "description",
+                    "icon",
+                    "id",
+                    "label",
+                    "link",
+                    "flag",
+                    "required",
+                    "type"
+                  ],
+                  "type": "object"
+                },
+                {
+                  "additionalProperties": false,
+                  "properties": {
+                    "act": {
+                      "enum": [1, 2, 3],
+                      "type": "number"
+                    },
+                    "completionPercent": {
+                      "type": "number"
+                    },
+                    "description": {
+                      "type": "string"
+                    },
+                    "flag": {
+                      "type": "string"
+                    },
+                    "group": {
+                      "type": "string"
+                    },
+                    "icon": {
+                      "type": "string"
+                    },
+                    "id": {
+                      "type": "string"
+                    },
+                    "label": {
+                      "type": "string"
+                    },
+                    "link": {
+                      "pattern": "^https?:\\/\\/[^\\s%]+$",
+                      "type": "string"
+                    },
+                    "mapCategory": {
+                      "type": "string"
+                    },
+                    "mapViewer": {
+                      "additionalProperties": false,
+                      "properties": {
+                        "src": {
+                          "type": "string"
+                        },
+                        "x": {
+                          "type": "number"
+                        },
+                        "y": {
+                          "type": "number"
+                        }
+                      },
+                      "readOnly": true,
+                      "required": ["x", "y"],
+                      "type": "object"
+                    },
+                    "missable": {
+                      "type": "boolean"
+                    },
+                    "mode": {
+                      "enum": ["normal", "steel"],
+                      "type": "string"
+                    },
+                    "scene": {
+                      "type": "string"
+                    },
+                    "type": {
+                      "const": "relic",
+                      "type": "string"
+                    },
+                    "unobtainable": {
+                      "type": "boolean"
+                    }
+                  },
+                  "required": [
+                    "act",
+                    "description",
+                    "icon",
+                    "id",
+                    "label",
+                    "link",
+                    "flag",
+                    "type"
+                  ],
+                  "type": "object"
+                },
+                {
+                  "additionalProperties": false,
+                  "properties": {
+                    "act": {
+                      "enum": [1, 2, 3],
+                      "type": "number"
+                    },
+                    "completionPercent": {
+                      "type": "number"
+                    },
+                    "description": {
+                      "type": "string"
+                    },
+                    "flag": {
+                      "type": "string"
+                    },
+                    "group": {
+                      "type": "string"
+                    },
+                    "icon": {
+                      "type": "string"
+                    },
+                    "id": {
+                      "type": "string"
+                    },
+                    "label": {
+                      "type": "string"
+                    },
+                    "link": {
+                      "pattern": "^https?:\\/\\/[^\\s%]+$",
+                      "type": "string"
+                    },
+                    "mapCategory": {
+                      "type": "string"
+                    },
+                    "mapViewer": {
+                      "additionalProperties": false,
+                      "properties": {
+                        "src": {
+                          "type": "string"
+                        },
+                        "x": {
+                          "type": "number"
+                        },
+                        "y": {
+                          "type": "number"
+                        }
+                      },
+                      "readOnly": true,
+                      "required": ["x", "y"],
+                      "type": "object"
+                    },
+                    "missable": {
+                      "type": "boolean"
+                    },
+                    "mode": {
+                      "enum": ["normal", "steel"],
+                      "type": "string"
+                    },
+                    "type": {
+                      "const": "materium",
+                      "type": "string"
+                    },
+                    "unobtainable": {
+                      "type": "boolean"
+                    }
+                  },
+                  "required": [
+                    "act",
+                    "description",
+                    "icon",
+                    "id",
+                    "label",
+                    "link",
+                    "flag",
+                    "type"
+                  ],
+                  "type": "object"
+                },
+                {
+                  "additionalProperties": false,
+                  "properties": {
+                    "act": {
+                      "enum": [1, 2, 3],
+                      "type": "number"
+                    },
+                    "completionPercent": {
+                      "type": "number"
+                    },
+                    "description": {
+                      "type": "string"
+                    },
+                    "flag": {
+                      "type": "string"
+                    },
+                    "group": {
+                      "type": "string"
+                    },
+                    "icon": {
+                      "type": "string"
+                    },
+                    "id": {
+                      "type": "string"
+                    },
+                    "label": {
+                      "type": "string"
+                    },
+                    "link": {
+                      "pattern": "^https?:\\/\\/[^\\s%]+$",
+                      "type": "string"
+                    },
+                    "mapCategory": {
+                      "type": "string"
+                    },
+                    "mapViewer": {
+                      "additionalProperties": false,
+                      "properties": {
+                        "src": {
+                          "type": "string"
+                        },
+                        "x": {
+                          "type": "number"
+                        },
+                        "y": {
+                          "type": "number"
+                        }
+                      },
+                      "readOnly": true,
+                      "required": ["x", "y"],
+                      "type": "object"
+                    },
+                    "missable": {
+                      "type": "boolean"
+                    },
+                    "mode": {
+                      "enum": ["normal", "steel"],
+                      "type": "string"
+                    },
+                    "relatedFlag": {
+                      "type": "string"
+                    },
+                    "scene": {
+                      "type": "string"
+                    },
+                    "type": {
+                      "const": "device",
+                      "type": "string"
+                    },
+                    "unobtainable": {
+                      "type": "boolean"
+                    }
+                  },
+                  "required": [
+                    "act",
+                    "description",
+                    "icon",
+                    "id",
+                    "label",
+                    "link",
+                    "flag",
+                    "relatedFlag",
+                    "scene",
+                    "type"
+                  ],
+                  "type": "object"
+                },
+                {
+                  "additionalProperties": false,
+                  "properties": {
+                    "act": {
+                      "enum": [1, 2, 3],
+                      "type": "number"
+                    },
+                    "completionPercent": {
+                      "type": "number"
+                    },
+                    "description": {
+                      "type": "string"
+                    },
+                    "flag": {
+                      "type": "string"
+                    },
+                    "group": {
+                      "type": "string"
+                    },
+                    "icon": {
+                      "type": "string"
+                    },
+                    "id": {
+                      "type": "string"
+                    },
+                    "label": {
+                      "type": "string"
+                    },
+                    "link": {
+                      "pattern": "^https?:\\/\\/[^\\s%]+$",
+                      "type": "string"
+                    },
+                    "mapCategory": {
+                      "type": "string"
+                    },
+                    "mapViewer": {
+                      "additionalProperties": false,
+                      "properties": {
+                        "src": {
+                          "type": "string"
+                        },
+                        "x": {
+                          "type": "number"
+                        },
+                        "y": {
+                          "type": "number"
+                        }
+                      },
+                      "readOnly": true,
+                      "required": ["x", "y"],
+                      "type": "object"
+                    },
+                    "missable": {
+                      "type": "boolean"
+                    },
+                    "mode": {
+                      "enum": ["normal", "steel"],
+                      "type": "string"
+                    },
+                    "type": {
+                      "const": "boss",
+                      "type": "string"
+                    },
+                    "unobtainable": {
+                      "type": "boolean"
+                    }
+                  },
+                  "required": [
+                    "act",
+                    "description",
+                    "icon",
+                    "id",
+                    "label",
+                    "link",
+                    "flag",
+                    "type"
+                  ],
+                  "type": "object"
+                }
+              ],
+              "readOnly": true
+            },
+            "readOnly": true,
+            "type": "array"
+          },
+          "label": {
+            "type": "string"
+          }
+        },
+        "readOnly": true,
+        "required": ["description", "items", "label"],
+        "type": "object"
+      },
+      "type": "array"
+    }
+  },
+  "required": ["$schema", "categories"],
+  "type": "object"
+}

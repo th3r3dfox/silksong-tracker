@@ -152,7 +152,7 @@ export function showItemModal(item: Item): void {
     createCloseButton(),
     createImage(pinIconSrc, "info-image", item.label),
     createElement("h2", "info-title", item.label),
-    createElement("p", "info-description", item.description ?? ""),
+    createElement("p", "info-description", item.description),
   ];
 
   if (
@@ -183,7 +183,9 @@ export function showItemModal(item: Item): void {
     children.push(createExtra("Use", item.use));
   }
 
-  const mapSrc = resolveMapImageSrc(item.map ?? "");
+  const mapSrc = resolveMapImageSrc(
+    item.type === "journal" ? (item.map ?? "") : "",
+  );
   if (item.mapViewer !== undefined) {
     children.push(
       createMapViewer(

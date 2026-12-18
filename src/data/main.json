@@ -1,5 +1,5 @@
 {
-  "$schema": "./main.schema.json",
+  "$schema": "./data.schema.json",
   "categories": [
     {
       "completionPercent": 1,

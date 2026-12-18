@@ -1,5 +1,5 @@
 {
-  "$schema": "./mini-bosses.schema.json",
+  "$schema": "./data.schema.json",
   "categories": [
     {
       "description": "Long-Horned beast of Pharloom's lowlands. Relies on its horn to both impale and to wrench the ground beneath it, flinging dangerous debris.",

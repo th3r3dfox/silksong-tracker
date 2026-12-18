@@ -11,6 +11,7 @@ import {
 import { getFilePathsInDirectory, lintCommands, readFile } from "complete-node";
 import { globby } from "globby";
 import path from "node:path";
+import { getGeneratedSchema, SCHEMA_PATH } from "./data-schema.ts";
 
 const REPO_ROOT = path.resolve(import.meta.dirname, "..");
 
@@ -37,11 +38,10 @@ async function getDataJSONFilePaths(): Promise<readonly string[]> {
 const CHECK_JSON_SCHEMA_COMMANDS: readonly string[] = await (async () => {
   const jsonFilePaths = await getDataJSONFilePaths();
 
-  return jsonFilePaths.map((jsonFilePath) => {
-    const { dir, name } = path.parse(jsonFilePath);
-    const schemaFilePath = path.join(dir, `${name}.schema.json`);
-    return `ajv validate -c ajv-formats -d ${jsonFilePath} -s ${schemaFilePath}`;
-  });
+  return jsonFilePaths.map(
+    (jsonFilePath) =>
+      `ajv validate -c ajv-formats -d ${jsonFilePath} -s ${SCHEMA_PATH}`,
+  );
 })();
 
 async function checkForIllegalCharacters() {
@@ -79,6 +79,16 @@ async function checkForIllegalCharacters() {
         );
       }
     }
+  }
+}
+
+async function checkDataSchemaIsUpToDate() {
+  const current: unknown = JSON.parse(await readFile(SCHEMA_PATH));
+  const generated: unknown = JSON.parse(getGeneratedSchema());
+  if (JSON.stringify(current) !== JSON.stringify(generated)) {
+    throw new Error(
+      'The data schema is out of date. Run "npm run generate-schema".',
+    );
   }
 }
 
@@ -289,4 +299,8 @@ await lintCommands(import.meta.dirname, [
   // Ensure that the JSON files adhere to certain quality standards.
   // eslint-disable-next-line unicorn/prefer-top-level-await
   ["check JSON files", checkJSONFiles()],
+
+  // Ensure that the generated data schema matches the zod schema.
+  // eslint-disable-next-line unicorn/prefer-top-level-await
+  ["check that the data schema is up to date", checkDataSchemaIsUpToDate()],
 ]);

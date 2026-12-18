@@ -315,7 +315,7 @@ function renderItem(item: Item, areas: ReadonlyMap<string, string>): string {
             <div>
               <h3>${escapeHTML(item.label)}</h3>
               <div class="tags">${tags}</div>
-              <p>${escapeHTML(item.description ?? "")}${wikiLink}</p>
+              <p>${escapeHTML(item.description)}${wikiLink}</p>
             </div>
           </li>`;
 }
