@@ -29,6 +29,7 @@ silksong-tracker/
 │
 ├── scripts/                # Lint, guide generation and save analysis scripts
 ├── public/                 # Files copied to the website build output
+├── probeMod/               # BepInEx mod for the game that helps find flags
 └── docs/                   # Documentation
 ```
 
@@ -120,6 +121,13 @@ For a `flag` item, the item is obtained if the flag is `true`.
 | Everbloom     | Collectable Item Pickup       | `"Collectable Item Pickup": true`        | Obtained |
 | Mask Shard #1 | PurchasedBonebottomHeartPiece | `"PurchasedBonebottomHeartPiece": false` | Missing  |
 | Swift Step    | hasDash                       | `"hasDash": true`                        | Obtained |
+
+### Finding Flags
+
+There are two ways to find the flag of something in the game:
+
+- Save before and after the action, then compare the two saves with `npm run diff -- <before> <after> --flags`.
+- Install the `WhatDidIPickUp` mod from `probeMod/` ([BepInEx](https://github.com/BepInEx/BepInEx) is required). It logs save values as the game changes them, and has keys to print every journal entry in the format of `journal.json` and to create a restore point.
 
 ### Why Flags Have Readable Names
 
