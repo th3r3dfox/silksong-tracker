@@ -1,7 +1,7 @@
 # https://git-scm.com/docs/git-config/#Documentation/git-config.txt-coreautocrlf
 # Default value: input
 # Explicitly setting it to false prevents Git from changing line endings at any point, which can
-# prevent issues when Windows users collaborate with MacOS/Linus users.
+# prevent issues when Windows users collaborate with macOS/Linux users.
 core.autocrlf=false
 
 # https://git-scm.com/docs/git-config/#Documentation/git-config.txt-coreignoreCase

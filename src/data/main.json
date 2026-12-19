@@ -785,7 +785,7 @@
               "type": "flag"
             }
           ],
-          "description": "Defeating Lace in Act Two.",
+          "description": "Defeating Lace in Act 2.",
           "icon": "icons/Silk_Heart.png",
           "id": "silk-heart-3",
           "label": "Silk Heart #3",
@@ -1501,7 +1501,7 @@
         {
           "act": 2,
           "area": "Whiteward",
-          "description": "Obtained by repairing the Ruined Tool found in Weavenest Murglin. Repairing at Twelfth Architect for 140 Rosaries and 1 Craftmetal provides this variant. The Twelfth Architect leaves for good once you have the Cogwork Wheel, Sawtooth Circlet, Scuttlebrace, Crafting Kit Upgrade #3, Architect Crest, Architect's Key and Architect's Melody, so repair the Ruined Tool with him before then.",
+          "description": "Obtained by repairing the Ruined Tool found in Weavenest Murglin. Repairing at the Twelfth Architect for 140 Rosaries and 1 Craftmetal provides this variant. The Twelfth Architect leaves for good once you have the Cogwork Wheel, Sawtooth Circlet, Scuttlebrace, Crafting Kit Upgrade #3, Architect Crest, Architect's Key and Architect's Melody, so repair the Ruined Tool with him before then.",
           "flag": "WebShot Architect",
           "group": "Silkshot",
           "icon": "icons/Silkshot_Architect.png",

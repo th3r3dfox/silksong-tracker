@@ -1292,7 +1292,7 @@
         },
         {
           "act": 1,
-          "description": "..",
+          "description": "Bone_East_Umbrella.",
           "icon": "scenes/farfields/Bone_East_09.png",
           "id": "scene-farfields-umbrella",
           "label": "Far Fields #12",
@@ -2631,7 +2631,7 @@
       "items": [
         {
           "act": 1,
-          "description": "BellTown_07.",
+          "description": "Belltown_07.",
           "icon": "scenes/Bellhart/Belltown_07.png",
           "id": "scene-bellhart-07",
           "label": "Bellhart #1",
@@ -2647,7 +2647,7 @@
         },
         {
           "act": 1,
-          "description": "BellTown_Room_shellwood.",
+          "description": "Belltown_Room_shellwood.",
           "icon": "scenes/Bellhart/Belltown_Room_shellwood.png",
           "id": "scene-bellTown-room-shellwood",
           "label": "Bellhart #2",
@@ -2662,7 +2662,7 @@
         },
         {
           "act": 1,
-          "description": "BellTown.",
+          "description": "Belltown.",
           "icon": "scenes/Bellhart/Belltown.png",
           "id": "scene-bellhart",
           "label": "Bellhart #3",
@@ -2678,7 +2678,7 @@
         },
         {
           "act": 1,
-          "description": "BellTown_Room_pinsmith.",
+          "description": "Belltown_Room_pinsmith.",
           "icon": "scenes/Bellhart/Belltown.png",
           "id": "scene-bellTown-room-pinsmith",
           "label": "Bellhart #4",
@@ -2693,7 +2693,7 @@
         },
         {
           "act": 1,
-          "description": "BellTown_Room_Relic.",
+          "description": "Belltown_Room_Relic.",
           "icon": "scenes/Bellhart/Belltown.png",
           "id": "scene-bellTown-room-relic",
           "label": "Bellhart #5",
@@ -2708,7 +2708,7 @@
         },
         {
           "act": 1,
-          "description": "BellTown_Room_Spare.",
+          "description": "Belltown_Room_Spare.",
           "icon": "scenes/Bellhart/Belltown.png",
           "id": "scene-bellTown-room-spare",
           "label": "Bellhart #6",
@@ -2723,7 +2723,7 @@
         },
         {
           "act": 1,
-          "description": "BellTown_basement.",
+          "description": "Belltown_basement.",
           "icon": "scenes/Bellhart/Belltown_basement.png",
           "id": "scene-bellTown-basement",
           "label": "Bellhart #7",
@@ -2738,7 +2738,7 @@
         },
         {
           "act": 1,
-          "description": "BellTown_basement_03.",
+          "description": "Belltown_basement_03.",
           "icon": "scenes/Bellhart/Belltown_basement_03.png",
           "id": "scene-bellTown-basement-03",
           "label": "Bellhart #8",
@@ -2753,7 +2753,7 @@
         },
         {
           "act": 1,
-          "description": "BellTown_06.",
+          "description": "Belltown_06.",
           "icon": "scenes/Bellhart/Belltown_06.png",
           "id": "scene-bellTown-BellTown-06",
           "label": "Bellhart #9",
@@ -2768,7 +2768,7 @@
         },
         {
           "act": 1,
-          "description": "BellTown_Shrine.",
+          "description": "Belltown_Shrine.",
           "icon": "scenes/Bellhart/Belltown_Shrine.png",
           "id": "scene-bellTown-BellTown-shrine",
           "label": "Bellhart #10",
@@ -3075,7 +3075,7 @@
         },
         {
           "act": 1,
-          "description": "ant_08.",
+          "description": "Ant_08.",
           "icon": "scenes/Greymoor/Greymoor_03.png",
           "id": "scene-greymoor-ant-08",
           "label": "Greymoor #17",
@@ -4338,7 +4338,7 @@
       "items": [
         {
           "act": 1,
-          "description": "coral_10.",
+          "description": "Coral_10.",
           "icon": "scenes/grandgate/Coral_10.png",
           "id": "scene-grandgate-10-coral",
           "label": "Grand Gate #1",
