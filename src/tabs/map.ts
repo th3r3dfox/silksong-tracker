@@ -102,9 +102,8 @@ function renderMap() {
   if (worldMap.complete) {
     fitToScreen();
   } else {
-    worldMap.addEventListener("load", () => {
-      fitToScreen();
-    });
+    // Only the first map is fitted, so that switching maps keeps the user's position.
+    worldMap.addEventListener("load", fitToScreen, { once: true });
   }
 }
 
