@@ -1,7 +1,7 @@
 import { getItemResultIn } from "../analysis/category.ts";
 import { createElement, createImage, getHTMLElement } from "../app/elements.ts";
 import { getActiveAnalysis } from "../app/manual-marks.ts";
-import { getAssetSrc, getItemMapSrc } from "../asset-paths.ts";
+import { getAssetSrc, getItemMap, getWorldMapSrc } from "../asset-paths.ts";
 import type { Item } from "../types/Item.ts";
 import { createMapPin } from "./map-pin.ts";
 import { initModalClose } from "./modal.ts";
@@ -55,7 +55,10 @@ function createMapViewer(
   pinIconSrc: string,
   showPin: boolean,
 ): HTMLElement {
-  const img = createImage(getItemMapSrc(mapViewer), "custom-map-image");
+  const img = createImage(
+    getWorldMapSrc(getItemMap(mapViewer)),
+    "custom-map-image",
+  );
   img.loading = "lazy";
 
   const inner = createElement("div", "custom-map-inner", img);

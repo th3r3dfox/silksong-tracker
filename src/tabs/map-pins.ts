@@ -1,3 +1,4 @@
+import { includes } from "complete-common";
 import type { SaveAnalysis } from "../analysis/analyze-save.ts";
 import { isObtainedIn, matchesMode } from "../analysis/category.ts";
 import { ALL_ITEMS } from "../analysis/items.ts";
@@ -8,7 +9,13 @@ import {
 } from "../app/elements.ts";
 import { getActiveAnalysis } from "../app/manual-marks.ts";
 import { worldMap } from "../app/page-elements.ts";
-import { getAssetSrc, getItemMapSrc, WORLD_MAPS } from "../asset-paths.ts";
+import {
+  getAssetSrc,
+  getItemMap,
+  getWorldMapSrc,
+  WORLD_MAP_NAMES,
+  WORLD_MAPS,
+} from "../asset-paths.ts";
 import { showItemModal } from "../components/item-modal.ts";
 import { createMapPin } from "../components/map-pin.ts";
 import { formatSlug, fuzzyMatch } from "../strings.ts";
@@ -30,20 +37,20 @@ let categoryFilters: readonly HTMLInputElement[] = [];
 
 const pinItems = new WeakMap<Element, Item>();
 
-/** The URL of the selected map image. */
-let currentMapSrc = "";
+/** The name of the selected map. */
+let currentMap = "";
 
-/** The progress and the map image that the current pins were rendered for. */
+/** The progress and the map that the current pins were rendered for. */
 let renderedFor:
-  | { readonly analysis: SaveAnalysis | undefined; readonly mapSrc: string }
+  | { readonly analysis: SaveAnalysis | undefined; readonly map: string }
   | undefined;
 
-/** Renders the pins again if the progress or the map image changed since the last time. */
+/** Renders the pins again if the progress or the map changed since the last time. */
 export function updateWorldMapPins(): void {
   if (
     renderedFor === undefined
     || renderedFor.analysis !== getActiveAnalysis()
-    || renderedFor.mapSrc !== currentMapSrc
+    || renderedFor.map !== currentMap
   ) {
     renderWorldMapPins();
   }
@@ -63,7 +70,7 @@ function renderWorldMapPins() {
   const analysis = getActiveAnalysis();
   renderedFor = {
     analysis,
-    mapSrc: currentMapSrc,
+    map: currentMap,
   };
   let matchCount = 0;
 
@@ -82,7 +89,7 @@ function renderWorldMapPins() {
 
     if (
       item.mapViewer === undefined
-      || getItemMapSrc(item.mapViewer) !== currentMapSrc
+      || getItemMap(item.mapViewer) !== currentMap
     ) {
       continue;
     }
@@ -166,9 +173,9 @@ export function initWorldMapPins(): void {
   // The pins depend on which map image is shown.
   worldMap.addEventListener("load", updateWorldMapPins);
 
-  for (const { label, path } of Object.values(WORLD_MAPS)) {
-    const option = createElement("option", "", label);
-    option.value = getAssetSrc(path);
+  for (const name of WORLD_MAP_NAMES) {
+    const option = createElement("option", "", WORLD_MAPS[name].label);
+    option.value = name;
     mapActSelector.append(option);
   }
   mapActSelector.addEventListener("change", showSelectedMap);
@@ -176,8 +183,12 @@ export function initWorldMapPins(): void {
 }
 
 function showSelectedMap() {
-  currentMapSrc = mapActSelector.value;
-  worldMap.src = currentMapSrc;
-  const selectedLabel = mapActSelector.selectedOptions[0]?.text ?? "";
-  worldMap.alt = `Map of Pharloom - ${selectedLabel}`;
+  const { value } = mapActSelector;
+  if (!includes(WORLD_MAP_NAMES, value)) {
+    throw new Error(`The selected map was not valid: ${value}`);
+  }
+
+  currentMap = value;
+  worldMap.src = getWorldMapSrc(value);
+  worldMap.alt = `Map of Pharloom - ${WORLD_MAPS[value].label}`;
 }
