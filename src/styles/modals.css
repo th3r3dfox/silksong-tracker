@@ -150,6 +150,7 @@
   font-size: 1.4rem;
   margin: 0 0 12px;
   text-transform: uppercase;
+  overflow-wrap: break-word;
 }
 
 #info-content .info-description {

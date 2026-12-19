@@ -1991,599 +1991,599 @@ journal:laola:Laola unlocked=false done=false accepted=false
 journal:greensquib:Greensquib unlocked=false done=false accepted=true
 journal:captain-blueblood:Captain Blueblood unlocked=true done=true accepted=false
 journal:scourer-hookswain:Scourer Hookswain unlocked=false done=false accepted=true
-sceneVisited:scene-tut-01:Moss Grotto #1 unlocked=false done=false accepted=false
-sceneVisited:scene-tut-02:Moss Grotto #2 unlocked=false done=false accepted=false
-sceneVisited:scene-tut-01b:Moss Grotto #3 unlocked=true done=true accepted=false
-sceneVisited:scene-tut-03:Moss Grotto #4 unlocked=false done=false accepted=false
-sceneVisited:scene-tut-04:Moss Grotto #5 unlocked=true done=true accepted=false
-sceneVisited:scene-tut-05:Moss Grotto #6 unlocked=false done=false accepted=false
-sceneVisited:scene-memory-red:Memory Red #7 unlocked=true done=true accepted=false
-sceneVisited:scene-bonetown:Bone Bottom #1 unlocked=true done=true accepted=false
-sceneVisited:scene-bonetown-station:Bellway #2 unlocked=false done=false accepted=false
-sceneVisited:scene-bonegrave:Bone Bottom #3 unlocked=true done=true accepted=false
-sceneVisited:scene-chapel-wanderer:Chapel of the Wanderer #4 unlocked=false done=false accepted=true
-sceneVisited:scene-bone-01b:Bone Bottom #5 unlocked=false done=false accepted=false
-sceneVisited:scene-bone-11b:Bone Bottom #6 unlocked=true done=true accepted=false
-sceneVisited:scene-bone-11:Bone Bottom #7 unlocked=false done=false accepted=false
-sceneVisited:scene-mosstown-01:Bone Bottom #8 unlocked=false done=false accepted=true
-sceneVisited:scene-mosstown-02:Bone Bottom #9 unlocked=false done=false accepted=true
-sceneVisited:scene-bone-05b:Bone Bottom #10 unlocked=true done=true accepted=false
-sceneVisited:scene-mosstown-02c:Bone Bottom #11 unlocked=true done=true accepted=false
-sceneVisited:scene-aspid-01:Bone Bottom #12 unlocked=true done=true accepted=false
-sceneVisited:scene-bone-steel-servant:Bone Bottom #13 unlocked=true done=true accepted=false
-sceneVisited:scene-bone-01:The Marrow #1 unlocked=true done=true accepted=false
-sceneVisited:scene-bone-01c:The Marrow #2 unlocked=false done=false accepted=false
-sceneVisited:scene-bone-02:The Marrow #3 unlocked=false done=false accepted=false
-sceneVisited:scene-bone-16:The Marrow #4 unlocked=true done=true accepted=false
-sceneVisited:scene-bone-09:The Marrow #5 unlocked=true done=true accepted=false
-sceneVisited:scene-bone-04:The Marrow #6 unlocked=false done=false accepted=false
-sceneVisited:scene-bone-05:The Marrow #7 unlocked=false done=false accepted=false
-sceneVisited:scene-memory-bellbeast:The Marrow #8 unlocked=true done=true accepted=false
-sceneVisited:scene-bone-bellshrine:The Marrow #9 unlocked=true done=true accepted=false
-sceneVisited:scene-bone-03:The Marrow #10 unlocked=true done=true accepted=false
-sceneVisited:scene-bone-17:The Marrow #11 unlocked=true done=true accepted=false
-sceneVisited:scene-bone-10:The Marrow #12 unlocked=false done=false accepted=false
-sceneVisited:scene-bone-caravan:The Marrow #13 unlocked=false done=false accepted=false
-sceneVisited:scene-bone-15:The Marrow #14 unlocked=false done=false accepted=false
-sceneVisited:scene-bone-14:The Marrow #15 unlocked=true done=true accepted=false
-sceneVisited:scene-bone-07:The Marrow #16 unlocked=false done=false accepted=false
-sceneVisited:scene-bone-19:The Marrow #17 unlocked=true done=true accepted=false
-sceneVisited:scene-bone-08:The Marrow #18 unlocked=false done=false accepted=false
-sceneVisited:scene-bone-12:The Marrow #19 unlocked=true done=true accepted=false
-sceneVisited:scene-bone-06:The Marrow #20 unlocked=false done=false accepted=false
-sceneVisited:scene-bone-18:The Marrow #21 unlocked=true done=true accepted=false
-sceneVisited:scene-bone-atla:The Marrow #22 unlocked=true done=true accepted=false
-sceneVisited:scene-dock-08:Deep Docks #1 unlocked=true done=true accepted=false
-sceneVisited:scene-dock-01:Deep Docks #2 unlocked=false done=false accepted=false
-sceneVisited:scene-dock-boneeast05:Deep Docks #3 unlocked=true done=true accepted=false
-sceneVisited:scene-dock-boneeast04b:Deep Docks #4 unlocked=false done=false accepted=false
-sceneVisited:scene-dock-boneeast04:Deep Docks #5 unlocked=true done=true accepted=false
-sceneVisited:scene-dock-boneeast04c:Deep Docks #6 unlocked=true done=true accepted=false
-sceneVisited:scene-dock-boneeast01:Deep Docks #7 unlocked=false done=false accepted=false
-sceneVisited:scene-dock-bellway02:Bellway #8 unlocked=true done=true accepted=false
-sceneVisited:scene-dock-16:Deep Docks #9 unlocked=false done=false accepted=false
-sceneVisited:scene-dock-05:Deep Docks #10 unlocked=true done=true accepted=false
-sceneVisited:scene-dock-boneeast03:Deep Docks #11 unlocked=false done=false accepted=false
-sceneVisited:scene-dock-boneeast12:Deep Docks #12 unlocked=false done=false accepted=false
-sceneVisited:scene-dock-bellshrine05:Deep Docks #13 unlocked=false done=false accepted=false
-sceneVisited:scene-dock-forge:Deep Docks #14 unlocked=true done=true accepted=false
-sceneVisited:scene-dock-04:Deep Docks #15 unlocked=true done=true accepted=false
-sceneVisited:scene-dock-Boneeast13:Deep Docks #16 unlocked=true done=true accepted=false
-sceneVisited:scene-dock-dock06church:Deep Docks #17 unlocked=true done=true accepted=false
-sceneVisited:scene-dock-dock10:Deep Docks #18 unlocked=true done=true accepted=false
-sceneVisited:scene-dock-dock15:Deep Docks #19 unlocked=true done=true accepted=false
-sceneVisited:scene-dock-dock13:Deep Docks #20 unlocked=true done=true accepted=false
-sceneVisited:scene-dock-dock14:Deep Docks #21 unlocked=false done=false accepted=false
-sceneVisited:scene-dock-dock11:Deep Docks #22 unlocked=true done=true accepted=false
-sceneVisited:scene-dock-dock12:Deep Docks #23 unlocked=true done=true accepted=false
-sceneVisited:scene-dock-divingbell:Deep Docks #24 unlocked=false done=false accepted=false
-sceneVisited:scene-dock-dock02:Deep Docks #25 unlocked=false done=false accepted=false
-sceneVisited:scene-dock-dock09:Deep Docks #26 unlocked=false done=false accepted=false
-sceneVisited:scene-dock-dock02b:Deep Docks #27 unlocked=false done=false accepted=true
-sceneVisited:scene-dock-dock03:Deep Docks #28 unlocked=true done=true accepted=false
-sceneVisited:scene-dock-dock03d:Deep Docks #29 unlocked=true done=true accepted=false
-sceneVisited:scene-dock-dock03c:Deep Docks #30 unlocked=true done=true accepted=false
-sceneVisited:scene-farfields-02:Far Fields #1 unlocked=true done=true accepted=false
-sceneVisited:scene-farfields-02b:Far Fields #2 unlocked=false done=false accepted=false
-sceneVisited:scene-farfields-16:Far Fields #3 unlocked=true done=true accepted=false
-sceneVisited:scene-farfields-17b:Far Fields #4 unlocked=false done=false accepted=false
-sceneVisited:scene-farfields-17:Far Fields #5 unlocked=true done=true accepted=false
-sceneVisited:scene-farfields-15:Far Fields #6 unlocked=false done=false accepted=false
-sceneVisited:scene-farfields-07:Far Fields #7 unlocked=true done=true accepted=false
-sceneVisited:scene-farfields-dock03b:Far Fields #8 unlocked=true done=true accepted=false
-sceneVisited:scene-farfields-21:Far Fields #9 unlocked=true done=true accepted=false
-sceneVisited:scene-farfields-08:Far Fields #10 unlocked=true done=true accepted=false
-sceneVisited:scene-farfields-09:Far Fields #11 unlocked=false done=false accepted=false
-sceneVisited:scene-farfields-umbrella:Far Fields #12 unlocked=false done=false accepted=false
-sceneVisited:scene-farfields-14:Far Fields #13 unlocked=true done=true accepted=false
-sceneVisited:scene-farfields-14b:Far Fields #14 unlocked=true done=true accepted=false
-sceneVisited:scene-farfields-lavachallenge:Far Fields #15 unlocked=true done=true accepted=false
-sceneVisited:scene-farfields-weave:Far Fields #16 unlocked=true done=true accepted=false
-sceneVisited:scene-farfields-20:Far Fields #17 unlocked=true done=true accepted=false
-sceneVisited:scene-farfields-09b:Far Fields #18 unlocked=true done=true accepted=false
-sceneVisited:scene-farfields-bellway:Bellway #19 unlocked=false done=false accepted=false
-sceneVisited:scene-farfields-22:Far Fields #20 unlocked=true done=true accepted=false
-sceneVisited:scene-farfields-church10:Far Fields #21 unlocked=true done=true accepted=false
-sceneVisited:scene-farfields-10:Far Fields #22 unlocked=false done=false accepted=false
-sceneVisited:scene-farfields-10room:Far Fields #23 unlocked=true done=true accepted=false
-sceneVisited:scene-farfields-18c:Far Fields #24 unlocked=true done=true accepted=false
-sceneVisited:scene-farfields-18:Far Fields #25 unlocked=false done=false accepted=false
-sceneVisited:scene-farfields-18b:Far Fields #26 unlocked=true done=true accepted=false
-sceneVisited:scene-farfields-sprintmaster:Sprintmaster Cave #27 unlocked=false done=false accepted=false
-sceneVisited:scene-farfields-26:Far Fields #28 unlocked=false done=false accepted=false
-sceneVisited:scene-farfields-27:Far Fields #29 unlocked=false done=false accepted=false
-sceneVisited:scene-farfields-memoryantqueen:Far Fields #30 unlocked=true done=true accepted=false
-sceneVisited:scene-farfields-antqueen:Far Fields #31 unlocked=false done=false accepted=false
-sceneVisited:scene-farfields-25:Far Fields #32 unlocked=true done=true accepted=false
-sceneVisited:scene-farfields-24:Far Fields #33 unlocked=true done=true accepted=false
-sceneVisited:scene-farfields-11:Far Fields #34 unlocked=false done=false accepted=false
-sceneVisited:scene-huntersmarch-02:Hunter's March #1 unlocked=true done=true accepted=false
-sceneVisited:scene-huntersmarch-03:Hunter's March #2 unlocked=false done=false accepted=false
-sceneVisited:scene-huntersmarch-04left:Hunter's March #3 unlocked=true done=true accepted=false
-sceneVisited:scene-huntersmarch-04mid:Hunter's March #4 unlocked=false done=false accepted=false
-sceneVisited:scene-huntersmarch-04:Hunter's March #5 unlocked=false done=false accepted=false
-sceneVisited:scene-huntersmarch-14:Hunter's March #6 unlocked=true done=true accepted=false
-sceneVisited:scene-huntersmarch-05b:Hunter's March #7 unlocked=true done=true accepted=false
-sceneVisited:scene-huntersmarch-20:Hunter's March #8 unlocked=false done=false accepted=false
-sceneVisited:scene-huntersmarch-19:Hunter's March #9 unlocked=true done=true accepted=false
-sceneVisited:scene-huntersmarch-17:Hunter's March #10 unlocked=true done=true accepted=false
-sceneVisited:scene-huntersmarch-merchant:Hunter's March #11 unlocked=true done=true accepted=false
-sceneVisited:scene-huntersmarch-21:Hunter's March #12 unlocked=false done=false accepted=false
-sceneVisited:scene-huntersmarch-05c:Hunter's March #13 unlocked=true done=true accepted=false
-sceneVisited:scene-huntersmarch-09:Hunter's March #14 unlocked=true done=true accepted=false
-sceneVisited:scene-Weave-04:Weavenest Atla #1 unlocked=false done=false accepted=false
-sceneVisited:scene-Weave-02:Weavenest Atla #2 unlocked=true done=true accepted=false
-sceneVisited:scene-Weave-12:Weavenest Atla #3 unlocked=false done=false accepted=false
-sceneVisited:scene-Weave-13:Weavenest Atla #4 unlocked=true done=true accepted=false
-sceneVisited:scene-Weave-08:Weavenest Atla #5 unlocked=false done=false accepted=false
-sceneVisited:scene-Weave-10:Weavenest Atla #6 unlocked=false done=false accepted=false
-sceneVisited:scene-Weave-07:Weavenest Atla #7 unlocked=true done=true accepted=false
-sceneVisited:scene-Weave-03:Weavenest Atla #8 unlocked=false done=false accepted=false
-sceneVisited:scene-Weave-11:Weavenest Atla #9 unlocked=false done=false accepted=false
-sceneVisited:scene-Weave-14:Weavenest Atla #10 unlocked=false done=false accepted=false
-sceneVisited:scene-wormways-04:Wormways #1 unlocked=true done=true accepted=false
-sceneVisited:scene-wormways-02:Wormways #2 unlocked=true done=true accepted=false
-sceneVisited:scene-wormways-06:Wormways #3 unlocked=true done=true accepted=false
-sceneVisited:scene-wormways-01:Wormways #4 unlocked=true done=true accepted=false
-sceneVisited:scene-wormways-03:Wormways #5 unlocked=true done=true accepted=false
-sceneVisited:scene-wormways-08:Wormways #6 unlocked=false done=false accepted=false
-sceneVisited:scene-wormways-05:Wormways #7 unlocked=true done=true accepted=false
-sceneVisited:scene-wormways-03b:Wormways #8 unlocked=false done=false accepted=false
-sceneVisited:scene-wormways-07:Wormways #9 unlocked=true done=true accepted=false
-sceneVisited:scene-wormways-09:Wormways #10 unlocked=false done=false accepted=false
-sceneVisited:scene-wormways-10:Wormways #11 unlocked=false done=false accepted=false
-sceneVisited:scene-shellwood-03moss:Shellwood #1 unlocked=true done=true accepted=false
-sceneVisited:scene-shellwood-25:Shellwood #2 unlocked=true done=true accepted=false
-sceneVisited:scene-shellwood-25b:Shellwood #3 unlocked=false done=false accepted=false
-sceneVisited:scene-shellwood-03:Shellwood #4 unlocked=true done=true accepted=false
-sceneVisited:scene-shellwood-04b:Shellwood #5 unlocked=false done=false accepted=false
-sceneVisited:scene-shellwood-grave:Shellwood #6 unlocked=true done=true accepted=false
-sceneVisited:scene-shellwood-08c:Shellwood #7 unlocked=true done=true accepted=false
-sceneVisited:scene-shellwood-04c:Shellwood #8 unlocked=false done=false accepted=false
-sceneVisited:scene-shellwood-08:Shellwood #9 unlocked=true done=true accepted=false
-sceneVisited:scene-shellwood-03bell:Shellwood #10 unlocked=false done=false accepted=false
-sceneVisited:scene-shellwood-19:Shellwood #11 unlocked=true done=true accepted=false
-sceneVisited:scene-shellwood-14:Shellwood #12 unlocked=true done=true accepted=false
-sceneVisited:scene-shellwood-16:Shellwood #13 unlocked=false done=false accepted=false
-sceneVisited:scene-shellwood-02:Shellwood #14 unlocked=true done=true accepted=false
-sceneVisited:scene-shellwood-witch:Shellwood #15 unlocked=true done=true accepted=false
-sceneVisited:scene-shellwood-Room-Witch:Shellwood #16 unlocked=false done=false accepted=false
-sceneVisited:scene-shellwood-01:Shellwood #17 unlocked=false done=false accepted=false
-sceneVisited:scene-shellwood-01b:Shellwood #18 unlocked=false done=false accepted=false
-sceneVisited:scene-shellwood-15:Shellwood #19 unlocked=true done=true accepted=false
-sceneVisited:scene-shellwood-13:Shellwood #20 unlocked=false done=false accepted=false
-sceneVisited:scene-shellwood-20:Shellwood #21 unlocked=false done=false accepted=false
-sceneVisited:scene-shellwood-10:Shellwood #22 unlocked=true done=true accepted=false
-sceneVisited:scene-shellwood-11:Shellwood #23 unlocked=true done=true accepted=false
-sceneVisited:scene-shellwood-18:Shellwood #24 unlocked=true done=true accepted=false
-sceneVisited:scene-shellwood-26:Shellwood #25 unlocked=false done=false accepted=false
-sceneVisited:scene-shellwood-11b:Shellwood #26 unlocked=false done=false accepted=false
-sceneVisited:scene-shellwood-memory-11b:Shellwood #27 unlocked=false done=false accepted=false
-sceneVisited:scene-shellwood-22:Shellwood #28 unlocked=true done=true accepted=false
-sceneVisited:scene-shellwood-Under-27:Shellwood #29 unlocked=true done=true accepted=false
-sceneVisited:scene-bellhart-07:Bellhart #1 unlocked=false done=false accepted=false
-sceneVisited:scene-bellTown-room-shellwood:Bellhart #2 unlocked=true done=true accepted=false
-sceneVisited:scene-bellhart:Bellhart #3 unlocked=true done=true accepted=false
-sceneVisited:scene-bellTown-room-pinsmith:Bellhart #4 unlocked=true done=true accepted=false
-sceneVisited:scene-bellTown-room-relic:Bellhart #5 unlocked=true done=true accepted=false
-sceneVisited:scene-bellTown-room-spare:Bellhart #6 unlocked=true done=true accepted=false
-sceneVisited:scene-bellTown-basement:Bellhart #7 unlocked=true done=true accepted=false
-sceneVisited:scene-bellTown-basement-03:Bellhart #8 unlocked=true done=true accepted=false
-sceneVisited:scene-bellTown-BellTown-06:Bellhart #9 unlocked=true done=true accepted=false
-sceneVisited:scene-bellTown-BellTown-shrine:Bellhart #10 unlocked=true done=true accepted=false
-sceneVisited:scene-bellTown-BellTown-memoryneedolin:Bellhart #11 unlocked=true done=true accepted=false
-sceneVisited:scene-bellTown-BellTown-04:Bellhart #12 unlocked=true done=true accepted=false
-sceneVisited:scene-bellTown-BellTown-08:Bellhart #13 unlocked=true done=true accepted=false
-sceneVisited:scene-greymoor-08:Greymoor #1 unlocked=true done=true accepted=false
-sceneVisited:scene-greymoor-07:Greymoor #2 unlocked=true done=true accepted=false
-sceneVisited:scene-greymoor-20b:Greymoor #3 unlocked=false done=false accepted=false
-sceneVisited:scene-greymoor-20c:Greymoor #4 unlocked=true done=true accepted=false
-sceneVisited:scene-greymoor-wisp-03:Greymoor #5 unlocked=false done=false accepted=false
-sceneVisited:scene-greymoor-room-doctor:Greymoor #6 unlocked=false done=false accepted=false
-sceneVisited:scene-greymoor-wisp-06:Greymoor #7 unlocked=true done=true accepted=false
-sceneVisited:scene-greymoor-greymoor-06:Greymoor #8 unlocked=false done=false accepted=false
-sceneVisited:scene-greymoor-greymoor-11:Greymoor #9 unlocked=false done=false accepted=false
-sceneVisited:scene-greymoor-greymoor-10:Greymoor #10 unlocked=false done=false accepted=false
-sceneVisited:scene-greymoor-greymoor-05:Greymoor #11 unlocked=true done=true accepted=false
-sceneVisited:scene-greymoor-bellway-04:Greymoor #12 unlocked=true done=true accepted=false
-sceneVisited:scene-greymoor-16:Greymoor #13 unlocked=true done=true accepted=false
-sceneVisited:scene-greymoor-04:Greymoor #14 unlocked=true done=true accepted=false
-sceneVisited:scene-greymoor-03:Greymoor #15 unlocked=false done=false accepted=false
-sceneVisited:scene-greymoor-halfway-01:Greymoor #16 unlocked=false done=false accepted=false
-sceneVisited:scene-greymoor-ant-08:Greymoor #17 unlocked=true done=true accepted=false
-sceneVisited:scene-greymoor-24:Greymoor #18 unlocked=true done=true accepted=false
-sceneVisited:scene-greymoor-12:Greymoor #19 unlocked=true done=true accepted=false
-sceneVisited:scene-greymoor-13:Greymoor #20 unlocked=true done=true accepted=false
-sceneVisited:scene-greymoor-21:Greymoor #21 unlocked=false done=false accepted=false
-sceneVisited:scene-greymoor-01:Greymoor #22 unlocked=false done=false accepted=false
-sceneVisited:scene-greymoor-bell02:Greymoor #23 unlocked=false done=false accepted=false
-sceneVisited:scene-greymoor-02:Greymoor #24 unlocked=true done=true accepted=false
-sceneVisited:scene-greymoor-17:Greymoor #25 unlocked=true done=true accepted=false
-sceneVisited:scene-greymoor-15:Greymoor #26 unlocked=false done=false accepted=false
-sceneVisited:scene-greymoor-15b:Greymoor #27 unlocked=false done=false accepted=true
-sceneVisited:scene-greymoor-crowcourt:Greymoor #28 unlocked=false done=false accepted=false
-sceneVisited:scene-greymoor-crowcourt-02:Greymoor #29 unlocked=true done=true accepted=false
-sceneVisited:scene-greymoor-22:Greymoor #30 unlocked=false done=false accepted=true
-sceneVisited:scene-blastedstep-19:Blasted Steps #1 unlocked=true done=true accepted=false
-sceneVisited:scene-blastedstep-19b:Blasted Steps #2 unlocked=true done=true accepted=false
-sceneVisited:scene-blastedstep-02:Blasted Steps #3 unlocked=false done=false accepted=false
-sceneVisited:scene-blastedstep-03:Blasted Steps #4 unlocked=true done=true accepted=false
-sceneVisited:scene-blastedstep-12:Blasted Steps #5 unlocked=false done=false accepted=false
-sceneVisited:scene-blastedstep-37:Blasted Steps #6 unlocked=true done=true accepted=false
-sceneVisited:scene-blastedstep-11:Blasted Steps #7 unlocked=true done=true accepted=false
-sceneVisited:scene-blastedstep-11b:Blasted Steps #8 unlocked=true done=true accepted=false
-sceneVisited:scene-blastedstep-34:Blasted Steps #9 unlocked=false done=false accepted=false
-sceneVisited:scene-blastedstep-pinstress:Blasted Steps #10 unlocked=true done=true accepted=false
-sceneVisited:scene-blastedstep-32:Blasted Steps #11 unlocked=false done=false accepted=true
-sceneVisited:scene-blastedstep-judge-arena:Blasted Steps #12 unlocked=true done=true accepted=false
-sceneVisited:scene-blastedstep-bellway-08:Blasted Steps #13 unlocked=true done=true accepted=false
-sceneVisited:scene-blastedstep-coral-35:Blasted Steps #14 unlocked=false done=false accepted=false
-sceneVisited:scene-blastedstep-coral-43:Blasted Steps #15 unlocked=false done=false accepted=false
-sceneVisited:scene-blastedstep-coral-33:Blasted Steps #16 unlocked=true done=true accepted=false
-sceneVisited:scene-blastedstep-coral-36:Blasted Steps #17 unlocked=true done=true accepted=false
-sceneVisited:scene-blastedstep-coral-42:Blasted Steps #18 unlocked=false done=false accepted=false
-sceneVisited:scene-wispthicket-04:Wisp Thicket #1 unlocked=true done=true accepted=false
-sceneVisited:scene-wispthicket-08:Wisp Thicket #2 unlocked=true done=true accepted=false
-sceneVisited:scene-wispthicket-07:Wisp Thicket #3 unlocked=false done=false accepted=false
-sceneVisited:scene-wispthicket-02:Wisp Thicket #4 unlocked=true done=true accepted=false
-sceneVisited:scene-wispthicket-05:Wisp Thicket #5 unlocked=false done=false accepted=false
-sceneVisited:scene-wispthicket-09:Wisp Thicket #6 unlocked=true done=true accepted=false
-sceneVisited:scene-sinnersroad-01:Sinner's Road #1 unlocked=true done=true accepted=false
-sceneVisited:scene-sinnersroad-02:Sinner's Road #2 unlocked=true done=true accepted=false
-sceneVisited:scene-sinnersroad-03:Sinner's Road #3 unlocked=true done=true accepted=false
-sceneVisited:scene-sinnersroad-barb:Sinner's Road #4 unlocked=true done=true accepted=false
-sceneVisited:scene-sinnersroad-chef:Sinner's Road #5 unlocked=true done=true accepted=false
-sceneVisited:scene-sinnersroad-04:Sinner's Road #6 unlocked=false done=false accepted=false
-sceneVisited:scene-sinnersroad-Shack:Sinner's Road #7 unlocked=true done=true accepted=false
-sceneVisited:scene-sinnersroad-10:Sinner's Road #8 unlocked=false done=false accepted=false
-sceneVisited:scene-sinnersroad-05:Sinner's Road #9 unlocked=true done=true accepted=false
-sceneVisited:scene-sinnersroad-Dust_Maze_08_completed:Sinner's Road #10 unlocked=true done=true accepted=false
-sceneVisited:scene-sinnersroad-06:Sinner's Road #11 unlocked=true done=true accepted=false
-sceneVisited:scene-sinnersroad-12:Sinner's Road #12 unlocked=false done=false accepted=false
-sceneVisited:scene-sinnersroad-11:Sinner's Road #13 unlocked=true done=true accepted=false
-sceneVisited:scene-verdania-01:Verdania #1 unlocked=false done=false accepted=false
-sceneVisited:scene-verdania-01b:Verdania #2 unlocked=false done=false accepted=false
-sceneVisited:scene-verdania-20:Verdania #3 unlocked=true done=true accepted=false
-sceneVisited:scene-verdania-02c:Verdania #4 unlocked=false done=false accepted=false
-sceneVisited:scene-verdania-05c:Verdania #5 unlocked=true done=true accepted=false
-sceneVisited:scene-verdania-21:Verdania #6 unlocked=false done=false accepted=false
-sceneVisited:scene-verdania-16:Verdania #7 unlocked=true done=true accepted=false
-sceneVisited:scene-verdania-06:Verdania #8 unlocked=false done=false accepted=false
-sceneVisited:scene-verdania-19:Verdania #9 unlocked=false done=false accepted=false
-sceneVisited:scene-verdania-04b:Verdania #10 unlocked=true done=true accepted=false
-sceneVisited:scene-verdania-11:Verdania #11 unlocked=true done=true accepted=false
-sceneVisited:scene-verdania-10:Verdania #12 unlocked=true done=true accepted=false
-sceneVisited:scene-verdania-03:Verdania #13 unlocked=false done=false accepted=false
-sceneVisited:scene-verdania-18:Verdania #14 unlocked=false done=false accepted=false
-sceneVisited:scene-sandkarak-coral-25:Sands of Karak #1 unlocked=false done=false accepted=false
-sceneVisited:scene-sandkarak-coral-23:Sands of Karak #2 unlocked=true done=true accepted=false
-sceneVisited:scene-sandkarak-coral-39:Sands of Karak #3 unlocked=true done=true accepted=false
-sceneVisited:scene-sandkarak-coral-35b:Sands of Karak #4 unlocked=true done=true accepted=false
-sceneVisited:scene-sandkarak-coral-29:Sands of Karak #5 unlocked=false done=false accepted=false
-sceneVisited:scene-sandkarak-coral-40:Sands of Karak #6 unlocked=true done=true accepted=false
-sceneVisited:scene-sandkarak-coral-41:Sands of Karak #7 unlocked=false done=false accepted=false
-sceneVisited:scene-sandkarak-coral-27:Sands of Karak #8 unlocked=true done=true accepted=false
-sceneVisited:scene-sandkarak-coral-28:Sands of Karak #9 unlocked=true done=true accepted=false
-sceneVisited:scene-sandkarak-coral-tower:Sands of Karak #10 unlocked=false done=false accepted=false
-sceneVisited:scene-sandkarak-coral-tower-memory:Sands of Karak #11 unlocked=false done=false accepted=false
-sceneVisited:scene-sandkarak-coral-24:Sands of Karak #12 unlocked=false done=false accepted=false
-sceneVisited:scene-sandkarak-coral-44:Sands of Karak #13 unlocked=true done=true accepted=false
-sceneVisited:scene-sandkarak-coral-26:Sands of Karak #14 unlocked=false done=false accepted=false
-sceneVisited:scene-sandkarak-coral-38:Sands of Karak #15 unlocked=false done=false accepted=false
-sceneVisited:scene-sandkarak-coral-bellshrine:Sands of Karak #16 unlocked=true done=true accepted=false
-sceneVisited:scene-grandgate-10-coral:Grand Gate #1 unlocked=true done=true accepted=false
-sceneVisited:scene-grandgate-19-entrance:Grand Gate #2 unlocked=true done=true accepted=false
-sceneVisited:scene-grandgate-Song_01c:Grand Gate #3 unlocked=false done=false accepted=false
-sceneVisited:scene-grandgate-under-01:Grand Gate #4 unlocked=true done=true accepted=false
-sceneVisited:scene-choralchamb-01:Choral Chambers #1 unlocked=true done=true accepted=false
-sceneVisited:scene-choralchamb-under07:Choral Chambers #2 unlocked=true done=true accepted=false
-sceneVisited:scene-choralchamb-song01b:Choral Chambers #3 unlocked=false done=false accepted=false
-sceneVisited:scene-choralchamb-song03:Choral Chambers #4 unlocked=false done=false accepted=false
-sceneVisited:scene-choralchamb-song04:Choral Chambers #5 unlocked=false done=false accepted=true
-sceneVisited:scene-choralchamb-slab01:Choral Chambers #6 unlocked=true done=true accepted=false
-sceneVisited:scene-choralchamb-song12:Choral Chambers #7 unlocked=true done=true accepted=false
-sceneVisited:scene-choralchamb-song13:Choral Chambers #8 unlocked=true done=true accepted=false
-sceneVisited:scene-choralchamb-song11:Choral Chambers #9 unlocked=false done=false accepted=false
-sceneVisited:scene-choralchamb-song10:Choral Chambers #10 unlocked=true done=true accepted=false
-sceneVisited:scene-choralchamb-song05:Choral Chambers #11 unlocked=true done=true accepted=false
-sceneVisited:scene-choralchamb-song02:Choral Chambers #12 unlocked=false done=false accepted=false
-sceneVisited:scene-choralchamb-song07:Choral Chambers #13 unlocked=true done=true accepted=false
-sceneVisited:scene-choralchamb-song28:Choral Chambers #14 unlocked=false done=false accepted=false
-sceneVisited:scene-choralchamb-song14:Choral Chambers #15 unlocked=false done=false accepted=false
-sceneVisited:scene-choralchamb-song26:Choral Chambers #16 unlocked=true done=true accepted=false
-sceneVisited:scene-choralchamb-song08:Choral Chambers #17 unlocked=false done=false accepted=false
-sceneVisited:scene-choralchamb-song15:Choral Chambers #18 unlocked=true done=true accepted=false
-sceneVisited:scene-choralchamb-song17:Choral Chambers #19 unlocked=false done=false accepted=false
-sceneVisited:scene-choralchamb-hang01:Choral Chambers #20 unlocked=true done=true accepted=false
-sceneVisited:scene-choralchamb-hang07:Choral Chambers #21 unlocked=false done=false accepted=false
-sceneVisited:scene-choralchamb-song09:Choral Chambers #22 unlocked=false done=false accepted=false
-sceneVisited:scene-choralchamb-song09b:Choral Chambers #23 unlocked=true done=true accepted=false
-sceneVisited:scene-choralchamb-song18:Choral Chambers #24 unlocked=false done=false accepted=false
-sceneVisited:scene-choralchamb-song27:Choral Chambers #25 unlocked=true done=true accepted=false
-sceneVisited:scene-choralchamb-song20:Choral Chambers #26 unlocked=false done=false accepted=false
-sceneVisited:scene-choralchamb-song24:Choral Chambers #27 unlocked=true done=true accepted=false
-sceneVisited:scene-choralchamb-bellwaycity:Choral Chambers #28 unlocked=true done=true accepted=false
-sceneVisited:scene-choralchamb-song20b:Choral Chambers #29 unlocked=false done=false accepted=false
-sceneVisited:scene-choralchamb-song29:Choral Chambers #30 unlocked=false done=false accepted=false
-sceneVisited:scene-choralchamb-songenclave:Choral Chambers #31 unlocked=false done=false accepted=false
-sceneVisited:scene-choralchamb-bellshrineenclave:Choral Chambers #32 unlocked=false done=false accepted=false
-sceneVisited:scene-choralchamb-library09:Choral Chambers #33 unlocked=true done=true accepted=false
-sceneVisited:scene-choralchamb-Song_Enclave_Tube:Choral Chambers #34 unlocked=false done=false accepted=false
-sceneVisited:scene-slab-02:The Slab #1 unlocked=false done=false accepted=false
-sceneVisited:scene-slab-03:The Slab #2 unlocked=false done=false accepted=true
-sceneVisited:scene-slab-12:The Slab #3 unlocked=true done=true accepted=false
-sceneVisited:scene-slab-07:The Slab #4 unlocked=true done=true accepted=false
-sceneVisited:scene-slab-19b:The Slab #5 unlocked=true done=true accepted=false
-sceneVisited:scene-slab-10c:The Slab #6 unlocked=true done=true accepted=false
-sceneVisited:scene-slab-10b:The Slab #7 unlocked=false done=false accepted=false
-sceneVisited:scene-slab-Memory_First_Sinner:The Slab #8 unlocked=false done=false accepted=false
-sceneVisited:scene-slab-06:The Slab #9 unlocked=true done=true accepted=false
-sceneVisited:scene-slab-05:The Slab #10 unlocked=false done=false accepted=false
-sceneVisited:scene-slab-08:The Slab #11 unlocked=false done=false accepted=false
-sceneVisited:scene-slab-Slab_Cell_Quiet:The Slab #12 unlocked=true done=true accepted=false
-sceneVisited:scene-slab-04:The Slab #13 unlocked=true done=true accepted=false
-sceneVisited:scene-slab-Cell:The Slab #14 unlocked=true done=true accepted=false
-sceneVisited:scene-slab-13:The Slab #15 unlocked=true done=true accepted=false
-sceneVisited:scene-slab-23:The Slab #16 unlocked=false done=false accepted=true
-sceneVisited:scene-slab-Slab_Cell_Creature:The Slab #17 unlocked=false done=false accepted=false
-sceneVisited:scene-slab-20:The Slab #18 unlocked=true done=true accepted=false
-sceneVisited:scene-slab-14:The Slab #19 unlocked=true done=true accepted=false
-sceneVisited:scene-slab-15:The Slab #20 unlocked=false done=false accepted=false
-sceneVisited:scene-slab-16:The Slab #21 unlocked=true done=true accepted=false
-sceneVisited:scene-slab-16b:The Slab #22 unlocked=true done=true accepted=false
-sceneVisited:scene-slab-17:The Slab #23 unlocked=false done=false accepted=false
-sceneVisited:scene-slab-18:The Slab #24 unlocked=false done=false accepted=false
-sceneVisited:scene-slab-21:The Slab #25 unlocked=true done=true accepted=false
-sceneVisited:scene-mountfay-01:Mount Fay #1 unlocked=true done=true accepted=false
-sceneVisited:scene-mountfay-02:Mount Fay #2 unlocked=false done=false accepted=false
-sceneVisited:scene-mountfay-peak10:Mount Fay #3 unlocked=true done=true accepted=false
-sceneVisited:scene-mountfay-04d:Mount Fay #4 unlocked=false done=false accepted=false
-sceneVisited:scene-mountfay-04:Mount Fay #5 unlocked=true done=true accepted=false
-sceneVisited:scene-mountfay-Bellway_Peak:Mount Fay #6 unlocked=false done=false accepted=false
-sceneVisited:scene-mountfay-Bellway_Peak_02:Mount Fay #7 unlocked=false done=false accepted=true
-sceneVisited:scene-mountfay-04c:Mount Fay #8 unlocked=true done=true accepted=false
-sceneVisited:scene-mountfay-05:Mount Fay #9 unlocked=false done=false accepted=false
-sceneVisited:scene-mountfay-05c:Mount Fay #10 unlocked=false done=false accepted=false
-sceneVisited:scene-mountfay-05e:Mount Fay #11 unlocked=false done=false accepted=false
-sceneVisited:scene-mountfay-06:Mount Fay #12 unlocked=true done=true accepted=false
-sceneVisited:scene-mountfay-06b:Mount Fay #13 unlocked=true done=true accepted=false
-sceneVisited:scene-mountfay-08:Mount Fay #14 unlocked=true done=true accepted=false
-sceneVisited:scene-mountfay-05d:Mount Fay #15 unlocked=false done=false accepted=false
-sceneVisited:scene-mountfay-Peak_Mask_Maker:Mount Fay #16 unlocked=true done=true accepted=false
-sceneVisited:scene-mountfay-08b:Mount Fay #17 unlocked=false done=false accepted=false
-sceneVisited:scene-mountfay-12:Mount Fay #18 unlocked=false done=false accepted=false
-sceneVisited:scene-mountfay-07:Mount Fay #19 unlocked=true done=true accepted=false
-sceneVisited:scene-mountfay-Slab_22:Mount Fay #20 unlocked=true done=true accepted=false
-sceneVisited:scene-underworks-01b:Underworks #1 unlocked=true done=true accepted=false
-sceneVisited:scene-underworks-02:Underworks #2 unlocked=true done=true accepted=false
-sceneVisited:scene-underworks-14:Underworks #3 unlocked=true done=true accepted=false
-sceneVisited:scene-underworks-16:Underworks #4 unlocked=true done=true accepted=false
-sceneVisited:scene-underworks-07c:Underworks #5 unlocked=false done=false accepted=true
-sceneVisited:scene-underworks-07:Underworks #6 unlocked=true done=true accepted=false
-sceneVisited:scene-underworks-06:Underworks #7 unlocked=true done=true accepted=false
-sceneVisited:scene-underworks-08:Underworks #8 unlocked=false done=false accepted=true
-sceneVisited:scene-underworks-03b:Underworks #9 unlocked=false done=false accepted=false
-sceneVisited:scene-underworks-03c:Underworks #10 unlocked=false done=false accepted=false
-sceneVisited:scene-underworks-03:Underworks #11 unlocked=true done=true accepted=false
-sceneVisited:scene-underworks-04:Underworks #12 unlocked=true done=true accepted=false
-sceneVisited:scene-underworks-03d:Underworks #13 unlocked=true done=true accepted=false
-sceneVisited:scene-underworks-05:Underworks #14 unlocked=true done=true accepted=false
-sceneVisited:scene-underworks-23:Underworks #15 unlocked=true done=true accepted=false
-sceneVisited:scene-underworks-11:Underworks #16 unlocked=true done=true accepted=false
-sceneVisited:scene-underworks-12:Underworks #17 unlocked=false done=false accepted=false
-sceneVisited:scene-underworks-10:Underworks #18 unlocked=false done=false accepted=false
-sceneVisited:scene-underworks-13:Underworks #19 unlocked=true done=true accepted=false
-sceneVisited:scene-underworks-22:Underworks #20 unlocked=true done=true accepted=false
-sceneVisited:scene-underworks-21:Underworks #21 unlocked=true done=true accepted=false
-sceneVisited:scene-underworks-17:Underworks #22 unlocked=false done=false accepted=false
-sceneVisited:scene-underworks-20:Underworks #23 unlocked=false done=false accepted=false
-sceneVisited:scene-underworks-18:Underworks #24 unlocked=true done=true accepted=false
-sceneVisited:scene-underworks-19c:Underworks #25 unlocked=false done=false accepted=false
-sceneVisited:scene-underworks-19b:Underworks #26 unlocked=true done=true accepted=false
-sceneVisited:scene-underworks-19:Underworks #27 unlocked=true done=true accepted=false
-sceneVisited:scene-underworks-Library_11b:Underworks #28 unlocked=true done=true accepted=false
-sceneVisited:scene-underworks-Library_11:Underworks #29 unlocked=false done=false accepted=false
-sceneVisited:scene-underworks-Library_12:Underworks #30 unlocked=false done=false accepted=false
-sceneVisited:scene-underworks-Library_12b:Underworks #31 unlocked=false done=false accepted=false
-sceneVisited:scene-whiteward-01:Whiteward #1 unlocked=false done=false accepted=false
-sceneVisited:scene-whiteward-02b:Whiteward #2 unlocked=false done=false accepted=false
-sceneVisited:scene-whiteward-02:Whiteward #3 unlocked=true done=true accepted=false
-sceneVisited:scene-whiteward-Memory_Silk_Heart_WardBoss:Whiteward #4 unlocked=true done=true accepted=false
-sceneVisited:scene-whiteward-05:Whiteward #5 unlocked=true done=true accepted=false
-sceneVisited:scene-whiteward-04:Whiteward #6 unlocked=true done=true accepted=false
-sceneVisited:scene-whiteward-03:Whiteward #7 unlocked=false done=false accepted=false
-sceneVisited:scene-whiteward-09:Whiteward #8 unlocked=true done=true accepted=false
-sceneVisited:scene-whiteward-07:Whiteward #9 unlocked=true done=true accepted=false
-sceneVisited:scene-whiteward-06:Whiteward #10 unlocked=false done=false accepted=true
-sceneVisited:scene-bilewater-organ01:Bilewater #1 unlocked=true done=true accepted=false
-sceneVisited:scene-bilewater-dust09:Bilewater #2 unlocked=false done=false accepted=false
-sceneVisited:scene-bilewater-Shadow_04:Bilewater #3 unlocked=false done=false accepted=false
-sceneVisited:scene-bilewater-Bellway_Shadow:Bilewater #4 unlocked=true done=true accepted=false
-sceneVisited:scene-bilewater-Shadow_04b:Bilewater #5 unlocked=false done=false accepted=false
-sceneVisited:scene-bilewater-Shadow_20:Bilewater #6 unlocked=true done=true accepted=false
-sceneVisited:scene-bilewater-Shadow_22:Bilewater #7 unlocked=true done=true accepted=false
-sceneVisited:scene-bilewater-Shadow_02:Bilewater #8 unlocked=true done=true accepted=false
-sceneVisited:scene-bilewater-Shadow_23:Bilewater #9 unlocked=true done=true accepted=false
-sceneVisited:scene-bilewater-Shadow_03:Bilewater #10 unlocked=false done=false accepted=false
-sceneVisited:scene-bilewater-Shadow_21:Bilewater #11 unlocked=true done=true accepted=false
-sceneVisited:scene-bilewater-Shadow_09:Bilewater #12 unlocked=false done=false accepted=false
-sceneVisited:scene-bilewater-Shadow_28:Bilewater #13 unlocked=false done=false accepted=false
-sceneVisited:scene-bilewater-Shadow_05:Bilewater #14 unlocked=true done=true accepted=false
-sceneVisited:scene-bilewater-Shadow_Weavehome:Bilewater #15 unlocked=true done=true accepted=false
-sceneVisited:scene-bilewater-Shadow_26:Bilewater #16 unlocked=true done=true accepted=false
-sceneVisited:scene-bilewater-Shadow_11:Bilewater #17 unlocked=true done=true accepted=false
-sceneVisited:scene-bilewater-Shadow_13:Bilewater #18 unlocked=true done=true accepted=false
-sceneVisited:scene-bilewater-Shadow_14:Bilewater #19 unlocked=true done=true accepted=false
-sceneVisited:scene-bilewater-Shadow_01:Bilewater #20 unlocked=true done=true accepted=false
-sceneVisited:scene-bilewater-Shadow_27:Bilewater #21 unlocked=true done=true accepted=false
-sceneVisited:scene-bilewater-Shadow_08:Bilewater #22 unlocked=false done=false accepted=false
-sceneVisited:scene-bilewater-Shadow_15:Bilewater #23 unlocked=false done=false accepted=false
-sceneVisited:scene-bilewater-Shadow_16:Bilewater #24 unlocked=true done=true accepted=false
-sceneVisited:scene-bilewater-Shadow_10:Bilewater #25 unlocked=false done=false accepted=false
-sceneVisited:scene-bilewater-Shadow_18:Bilewater #26 unlocked=true done=true accepted=false
-sceneVisited:scene-bilewater-Shadow_Bilehaven_Room:Bilewater #27 unlocked=true done=true accepted=false
-sceneVisited:scene-bilewater-Shadow_12:Bilewater #28 unlocked=false done=false accepted=false
-sceneVisited:scene-bilewater-Shadow_19:Bilewater #29 unlocked=true done=true accepted=false
-sceneVisited:scene-bilewater-Shadow_25:Bilewater #30 unlocked=true done=true accepted=false
-sceneVisited:scene-bilewater-Shadow_24:Bilewater #31 unlocked=false done=false accepted=false
-sceneVisited:scene-highhalls-02:High Halls #1 unlocked=true done=true accepted=false
-sceneVisited:scene-highhalls-03:High Halls #2 unlocked=true done=true accepted=false
-sceneVisited:scene-highhalls-015:High Halls #3 unlocked=true done=true accepted=false
-sceneVisited:scene-highhalls-03top:High Halls #4 unlocked=false done=false accepted=false
-sceneVisited:scene-highhalls-13:High Halls #5 unlocked=true done=true accepted=false
-sceneVisited:scene-highhalls-10:High Halls #6 unlocked=true done=true accepted=false
-sceneVisited:scene-highhalls-08:High Halls #7 unlocked=true done=true accepted=false
-sceneVisited:scene-highhalls-09:High Halls #8 unlocked=true done=true accepted=false
-sceneVisited:scene-highhalls-14:High Halls #9 unlocked=false done=false accepted=false
-sceneVisited:scene-highhalls-16:High Halls #10 unlocked=true done=true accepted=false
-sceneVisited:scene-highhalls-17b:High Halls #11 unlocked=true done=true accepted=false
-sceneVisited:scene-highhalls-06:High Halls #12 unlocked=true done=true accepted=false
-sceneVisited:scene-highhalls-06bank:High Halls #13 unlocked=false done=false accepted=true
-sceneVisited:scene-highhalls-06b:High Halls #14 unlocked=true done=true accepted=false
-sceneVisited:scene-highhalls-04:High Halls #15 unlocked=false done=false accepted=false
-sceneVisited:scene-highhalls-12:High Halls #16 unlocked=true done=true accepted=false
-sceneVisited:scene-cogworkcore-dancers:Cogwork Core #1 unlocked=true done=true accepted=false
-sceneVisited:scene-cogworkcore-pass:Cogwork Core #2 unlocked=true done=true accepted=false
-sceneVisited:scene-cogworkcore-04:Cogwork Core #3 unlocked=false done=false accepted=false
-sceneVisited:scene-cogworkcore-07:Cogwork Core #4 unlocked=true done=true accepted=false
-sceneVisited:scene-cogworkcore-06:Cogwork Core #5 unlocked=true done=true accepted=false
-sceneVisited:scene-cogworkcore-05:Cogwork Core #6 unlocked=true done=true accepted=false
-sceneVisited:scene-cogworkcore-10:Cogwork Core #7 unlocked=true done=true accepted=false
-sceneVisited:scene-cogworkcore-Bench:Cogwork Core #8 unlocked=false done=false accepted=false
-sceneVisited:scene-cogworkcore-08:Cogwork Core #9 unlocked=false done=false accepted=false
-sceneVisited:scene-cogworkcore-09:Cogwork Core #10 unlocked=false done=false accepted=false
-sceneVisited:scene-cogworkcore-09_Destroyed:Cogwork Core #11 unlocked=false done=false accepted=false
-sceneVisited:scene-cogworkcore-10_Destroyed:Cogwork Core #12 unlocked=true done=true accepted=false
-sceneVisited:scene-memorium-01:Memorium #1 unlocked=false done=false accepted=false
-sceneVisited:scene-memorium-09:Memorium #2 unlocked=true done=true accepted=false
-sceneVisited:scene-memorium-tube:Memorium #3 unlocked=true done=true accepted=false
-sceneVisited:scene-memorium-04:Memorium #4 unlocked=false done=false accepted=false
-sceneVisited:scene-memorium-02:Memorium #5 unlocked=false done=false accepted=false
-sceneVisited:scene-memorium-05:Memorium #6 unlocked=true done=true accepted=false
-sceneVisited:scene-memorium-06:Memorium #7 unlocked=true done=true accepted=false
-sceneVisited:scene-memorium-07:Memorium #8 unlocked=true done=true accepted=false
-sceneVisited:scene-memorium-08:Memorium #9 unlocked=false done=false accepted=false
-sceneVisited:scene-memorium-03:Memorium #10 unlocked=false done=false accepted=false
-sceneVisited:scene-memorium-10:Memorium #11 unlocked=true done=true accepted=false
-sceneVisited:scene-memorium-11:Memorium #12 unlocked=true done=true accepted=false
-sceneVisited:scene-whispering-13:Whispering Vaults #1 unlocked=false done=false accepted=true
-sceneVisited:scene-whispering-13b:Whispering Vaults #2 unlocked=true done=true accepted=false
-sceneVisited:scene-whispering-04:Whispering Vaults #3 unlocked=false done=false accepted=false
-sceneVisited:scene-whispering-16:Whispering Vaults #4 unlocked=true done=true accepted=false
-sceneVisited:scene-whispering-01:Whispering Vaults #5 unlocked=false done=false accepted=false
-sceneVisited:scene-whispering-02:Whispering Vaults #6 unlocked=true done=true accepted=false
-sceneVisited:scene-whispering-03:Whispering Vaults #7 unlocked=true done=true accepted=false
-sceneVisited:scene-whispering-15:Whispering Vaults #8 unlocked=true done=true accepted=false
-sceneVisited:scene-whispering-14:Whispering Vaults #9 unlocked=false done=false accepted=false
-sceneVisited:scene-whispering-08:Whispering Vaults #10 unlocked=true done=true accepted=false
-sceneVisited:scene-whispering-05:Whispering Vaults #11 unlocked=true done=true accepted=false
-sceneVisited:scene-whispering-10:Whispering Vaults #12 unlocked=false done=false accepted=false
-sceneVisited:scene-whispering-06:Whispering Vaults #13 unlocked=false done=false accepted=false
-sceneVisited:scene-whispering-07:Whispering Vaults #14 unlocked=true done=true accepted=false
-sceneVisited:scene-putrified-01:Putrified Ducts #1 unlocked=false done=false accepted=false
-sceneVisited:scene-putrified-02:Putrified Ducts #2 unlocked=true done=true accepted=false
-sceneVisited:scene-putrified-07:Putrified Ducts #3 unlocked=false done=false accepted=false
-sceneVisited:scene-putrified-04:Putrified Ducts #4 unlocked=true done=true accepted=false
-sceneVisited:scene-putrified-huntress:Putrified Ducts #5 unlocked=false done=false accepted=false
-sceneVisited:scene-putrified-bellway:Putrified Ducts #6 unlocked=false done=false accepted=false
-sceneVisited:scene-putrified-06:Putrified Ducts #7 unlocked=true done=true accepted=false
-sceneVisited:scene-putrified-08:Putrified Ducts #8 unlocked=true done=true accepted=false
-sceneVisited:scene-putrified-03:Putrified Ducts #9 unlocked=false done=false accepted=false
-sceneVisited:scene-putrified-05:Putrified Ducts #10 unlocked=false done=false accepted=false
-sceneVisited:scene-cradle-silk-heart-lace:The Cradle #1 unlocked=true done=true accepted=false
-sceneVisited:scene-cradle-silk-tower-destroyed:The Cradle #2 unlocked=false done=false accepted=false
-sceneVisited:scene-cradle-silk-tower-01:The Cradle #3 unlocked=true done=true accepted=false
-sceneVisited:scene-cradle-tube-hub:The Cradle #4 unlocked=false done=false accepted=false
-sceneVisited:scene-cradle-Cradle_01:The Cradle #5 unlocked=true done=true accepted=false
-sceneVisited:scene-cradle-Cradle_01_Destroyed:The Cradle #6 unlocked=true done=true accepted=false
-sceneVisited:scene-cradle-Cradle_02:The Cradle #7 unlocked=false done=false accepted=false
-sceneVisited:scene-cradle-Cradle_02b:The Cradle #8 unlocked=true done=true accepted=false
-sceneVisited:scene-cradle-Cradle_03:The Cradle #9 unlocked=true done=true accepted=false
-sceneVisited:scene-cradle-Cradle_03_Destroyed:The Cradle #10 unlocked=true done=true accepted=false
-sceneVisited:scene-cradle-Cradle_Destroyed_Challenge_01:The Cradle #11 unlocked=true done=true accepted=false
-sceneVisited:scene-cradle-Cradle_Destroyed_Challenge_02:The Cradle #12 unlocked=false done=false accepted=false
-sceneVisited:scene-cradle-Cradle_Destroyed_Challenge_Bench:The Cradle #13 unlocked=true done=true accepted=false
-sceneVisited:scene-cradle-Abandoned_town:The Cradle #14 unlocked=false done=false accepted=false
-sceneVisited:scene-abyss-Room_Diving_Bell_Abyss:The Abyss #1 unlocked=true done=true accepted=false
-sceneVisited:scene-abyss-Room_Diving_Bell_Abyss_Fixed:The Abyss #2 unlocked=false done=false accepted=false
-sceneVisited:scene-abyss-Abyss_03:The Abyss #3 unlocked=false done=false accepted=false
-sceneVisited:scene-abyss-Abyss_02:The Abyss #4 unlocked=true done=true accepted=false
-sceneVisited:scene-abyss-Abyss_02b:The Abyss #5 unlocked=false done=false accepted=false
-sceneVisited:scene-abyss-Abyss_11:The Abyss #6 unlocked=true done=true accepted=false
-sceneVisited:scene-abyss-Abyss_13:The Abyss #7 unlocked=true done=true accepted=false
-sceneVisited:scene-abyss-Abyss_09:The Abyss #8 unlocked=true done=true accepted=false
-sceneVisited:scene-abyss-Abyss_01:The Abyss #9 unlocked=false done=false accepted=false
-sceneVisited:scene-abyss-Abyss_04:The Abyss #10 unlocked=true done=true accepted=false
-sceneVisited:scene-abyss-Abyss_06:The Abyss #11 unlocked=true done=true accepted=false
-sceneVisited:scene-abyss-Abyss_07:The Abyss #12 unlocked=true done=true accepted=false
-sceneVisited:scene-abyss-Abyss_12:The Abyss #13 unlocked=false done=false accepted=false
-sceneVisited:scene-abyss-Abyss_05:The Abyss #14 unlocked=false done=false accepted=false
-sceneVisited:scene-abyss-Last_Dive:The Abyss #15 unlocked=false done=false accepted=false
-sceneVisited:scene-abyss-Last_Dive_Return:The Abyss #16 unlocked=true done=true accepted=false
-sceneVisited:scene-abyss-Abyss_Cocoon:The Abyss #17 unlocked=true done=true accepted=false
-sceneVisited:scene-abyss-Abyss_08:The Abyss #18 unlocked=true done=true accepted=false
-sceneVisited:scene-pharloom-bay-bay01:Pharloom Bay #1 unlocked=true done=true accepted=false
-sceneVisited:scene-pharloom-bay-bay02:Pharloom Bay #2 unlocked=true done=true accepted=false
-sceneVisited:scene-pharloom-bay-bay03:Pharloom Bay #3 unlocked=false done=false accepted=false
-sceneVisited:scene-pharloom-bay-bay04:Pharloom Bay #4 unlocked=false done=false accepted=false
-sceneVisited:scene-pharloom-bay-bay05:Pharloom Bay #5 unlocked=false done=false accepted=false
-sceneVisited:scene-pharloom-bay-bay06:Pharloom Bay #6 unlocked=true done=true accepted=false
-sceneVisited:scene-pharloom-bay-bayhouse:Pharloom Bay #7 unlocked=true done=true accepted=false
-sceneVisited:scene-pharloom-bay-bayshop:Pharloom Bay #8 unlocked=true done=true accepted=false
-sceneVisited:scene-drowned-depths-baycave01:Drowned Depths #1 unlocked=false done=false accepted=false
-sceneVisited:scene-drowned-depths-baycave02:Drowned Depths #2 unlocked=true done=true accepted=false
-sceneVisited:scene-drowned-depths-baycave03:Drowned Depths #3 unlocked=true done=true accepted=false
-sceneVisited:scene-drowned-depths-baycave04:Drowned Depths #4 unlocked=true done=true accepted=false
-sceneVisited:scene-drowned-depths-baycave05:Drowned Depths #5 unlocked=false done=false accepted=true
-sceneVisited:scene-drowned-depths-baycave06:Drowned Depths #6 unlocked=true done=true accepted=false
-sceneVisited:scene-drowned-depths-baycave07:Drowned Depths #7 unlocked=false done=false accepted=false
-sceneVisited:scene-drowned-depths-baycave08:Drowned Depths #8 unlocked=false done=false accepted=false
-sceneVisited:scene-drowned-depths-baycave09:Drowned Depths #9 unlocked=true done=true accepted=false
-sceneVisited:scene-drowned-depths-baycave10:Drowned Depths #10 unlocked=true done=true accepted=false
-sceneVisited:scene-drowned-depths-baycave11:Drowned Depths #11 unlocked=false done=false accepted=false
-sceneVisited:scene-drowned-depths-baycave12:Drowned Depths #12 unlocked=false done=false accepted=false
-sceneVisited:scene-drowned-depths-baycavesub:Drowned Depths #13 unlocked=true done=true accepted=false
-sceneVisited:scene-scourers-fort-bayfort01:Scourer's Fort #1 unlocked=false done=false accepted=false
-sceneVisited:scene-scourers-fort-bayfort01b:Scourer's Fort #2 unlocked=true done=true accepted=false
-sceneVisited:scene-scourers-fort-bayfort02:Scourer's Fort #3 unlocked=true done=true accepted=false
-sceneVisited:scene-scourers-fort-bayfort03:Scourer's Fort #4 unlocked=false done=false accepted=false
-sceneVisited:scene-scourers-fort-bayfort04:Scourer's Fort #5 unlocked=false done=false accepted=false
-sceneVisited:scene-scourers-fort-bayfort05:Scourer's Fort #6 unlocked=false done=false accepted=false
-sceneVisited:scene-scourers-fort-bayfort06:Scourer's Fort #7 unlocked=false done=false accepted=true
-sceneVisited:scene-scourers-fort-bayfort07:Scourer's Fort #8 unlocked=false done=false accepted=false
-sceneVisited:scene-scourers-fort-bayfort08:Scourer's Fort #9 unlocked=true done=true accepted=false
-sceneVisited:scene-scourers-fort-bayfort09:Scourer's Fort #10 unlocked=false done=false accepted=false
-sceneVisited:scene-scourers-fort-bayfort10:Scourer's Fort #11 unlocked=true done=true accepted=false
-sceneVisited:scene-scourers-fort-bayfort11:Scourer's Fort #12 unlocked=true done=true accepted=false
-sceneVisited:scene-scourers-fort-bayfort12:Scourer's Fort #13 unlocked=true done=true accepted=false
-sceneVisited:scene-scourers-fort-bayfort13:Scourer's Fort #14 unlocked=false done=false accepted=false
-sceneVisited:scene-scourers-fort-bayfort14:Scourer's Fort #15 unlocked=false done=false accepted=false
-sceneVisited:scene-scourers-fort-bayfort15:Scourer's Fort #16 unlocked=false done=false accepted=false
-sceneVisited:scene-scourers-fort-bayfortsub:Scourer's Fort #17 unlocked=false done=false accepted=false
-sceneVisited:scene-undersea-bayarmada:Undersea #1 unlocked=false done=false accepted=false
-sceneVisited:scene-undersea-bayisland:Undersea #2 unlocked=false done=false accepted=true
-sceneVisited:scene-undersea-bayislandbasement:Undersea #3 unlocked=true done=true accepted=false
-sceneVisited:scene-undersea-bayislandbasement03:Undersea #4 unlocked=true done=true accepted=false
-sceneVisited:scene-undersea-bayislandbasementboss:Undersea #5 unlocked=true done=true accepted=false
-sceneVisited:scene-undersea-bayislandclam:Undersea #6 unlocked=false done=false accepted=true
-sceneVisited:scene-undersea-bayislandlab:Undersea #7 unlocked=true done=true accepted=false
-sceneVisited:scene-undersea-bayislandpillars:Undersea #8 unlocked=false done=false accepted=false
-sceneVisited:scene-undersea-bayislandtavern:Undersea #9 unlocked=false done=false accepted=false
-sceneVisited:scene-undersea-bayislandtaverninterior:Undersea #10 unlocked=true done=true accepted=false
-sceneVisited:scene-undersea-bayislandtest:Undersea #11 unlocked=true done=true accepted=false
-sceneVisited:scene-undersea-bayislandtwins:Undersea #12 unlocked=true done=true accepted=false
-sceneVisited:scene-undersea-baymansion:Undersea #13 unlocked=false done=false accepted=false
-sceneVisited:scene-undersea-baymansionbasement:Undersea #14 unlocked=true done=true accepted=false
-sceneVisited:scene-undersea-baymansioninterior:Undersea #15 unlocked=false done=false accepted=false
-sceneVisited:scene-undersea-baymansioninteriortop:Undersea #16 unlocked=false done=false accepted=false
-sceneVisited:scene-undersea-bayraft:Undersea #17 unlocked=true done=true accepted=false
-sceneVisited:scene-undersea-bayship01:Undersea #18 unlocked=true done=true accepted=false
-sceneVisited:scene-undersea-bayship02:Undersea #19 unlocked=false done=false accepted=false
-sceneVisited:scene-undersea-bayship03:Undersea #20 unlocked=true done=true accepted=false
-sceneVisited:scene-undersea-bayship04:Undersea #21 unlocked=false done=false accepted=true
-sceneVisited:scene-undersea-bayship05:Undersea #22 unlocked=true done=true accepted=false
-sceneVisited:scene-undersea-bayship06:Undersea #23 unlocked=false done=false accepted=false
-sceneVisited:scene-undersea-bayship07:Undersea #24 unlocked=false done=false accepted=false
-sceneVisited:scene-undersea-bayship08:Undersea #25 unlocked=false done=false accepted=true
-sceneVisited:scene-undersea-bayship09:Undersea #26 unlocked=true done=true accepted=false
-sceneVisited:scene-undersea-baytreasureisland:Undersea #27 unlocked=false done=false accepted=false
+sceneVisited:scene-tut-01:Moss Grotto Centre (Tut_01) unlocked=false done=false accepted=false
+sceneVisited:scene-tut-02:Moss Grotto West (Tut_02) unlocked=false done=false accepted=false
+sceneVisited:scene-tut-01b:Moss Grotto East (Tut_01b) unlocked=true done=true accepted=false
+sceneVisited:scene-tut-03:Ruined Chapel (Tut_03) unlocked=false done=false accepted=false
+sceneVisited:scene-tut-04:Ruined Chapel Interior (Tut_04) unlocked=true done=true accepted=false
+sceneVisited:scene-tut-05:Tut_05 unlocked=false done=false accepted=false
+sceneVisited:scene-memory-red:Memory_Red unlocked=true done=true accepted=false
+sceneVisited:scene-bonetown:Bone Bottom Town (Bonetown) unlocked=true done=true accepted=false
+sceneVisited:scene-bonetown-station:Bellway_01 unlocked=false done=false accepted=false
+sceneVisited:scene-bonegrave:Bonegrave (Bonegrave) unlocked=true done=true accepted=false
+sceneVisited:scene-chapel-wanderer:Chapel of the Wanderer (Chapel_Wanderer) unlocked=false done=false accepted=true
+sceneVisited:scene-bone-01b:Mosshome Basement Passage (Bone_01b) unlocked=false done=false accepted=false
+sceneVisited:scene-bone-11b:Bone_11b unlocked=true done=true accepted=false
+sceneVisited:scene-bone-11:Mosshome Lower (Bone_11) unlocked=false done=false accepted=false
+sceneVisited:scene-mosstown-01:Mosshome Middle (Mosstown_01) unlocked=false done=false accepted=true
+sceneVisited:scene-mosstown-02:Mosshome Upper (Mosstown_02) unlocked=false done=false accepted=true
+sceneVisited:scene-bone-05b:Bone_05b unlocked=true done=true accepted=false
+sceneVisited:scene-mosstown-02c:Mosstown_02c unlocked=true done=true accepted=false
+sceneVisited:scene-aspid-01:The Big Fall (Aspid_01) unlocked=true done=true accepted=false
+sceneVisited:scene-bone-steel-servant:Bone_Steel_Servant unlocked=true done=true accepted=false
+sceneVisited:scene-bone-01:The Marrow Entrance (Bone_01) unlocked=true done=true accepted=false
+sceneVisited:scene-bone-01c:The Marrow Bell Bench (Bone_01c) unlocked=false done=false accepted=false
+sceneVisited:scene-bone-02:Bone_02 unlocked=false done=false accepted=false
+sceneVisited:scene-bone-16:The Marrow Lava Track (Bone_16) unlocked=true done=true accepted=false
+sceneVisited:scene-bone-09:Bone_09 unlocked=true done=true accepted=false
+sceneVisited:scene-bone-04:The Marrow Map Shop (Bone_04) unlocked=false done=false accepted=false
+sceneVisited:scene-bone-05:Bone_05 unlocked=false done=false accepted=false
+sceneVisited:scene-memory-bellbeast:Memory_Silk_Heart_BellBeast unlocked=true done=true accepted=false
+sceneVisited:scene-bone-bellshrine:The Marrow Bellshrine (Bellshrine) unlocked=true done=true accepted=false
+sceneVisited:scene-bone-03:The Marrow Shaft (Bone_03) unlocked=true done=true accepted=false
+sceneVisited:scene-bone-17:Bone_17 unlocked=true done=true accepted=false
+sceneVisited:scene-bone-10:The Marrow Flea Caravan (Bone_10) unlocked=false done=false accepted=false
+sceneVisited:scene-bone-caravan:Room_Caravan_Spa unlocked=false done=false accepted=false
+sceneVisited:scene-bone-15:Bone_15 unlocked=false done=false accepted=false
+sceneVisited:scene-bone-14:The Marrow Side House (Bone_14) unlocked=true done=true accepted=false
+sceneVisited:scene-bone-07:The Marrow Lower Pogo (Bone_07) unlocked=false done=false accepted=false
+sceneVisited:scene-bone-19:The Marrow Upper Pogo (Bone_19) unlocked=true done=true accepted=false
+sceneVisited:scene-bone-08:The Marrow Jail Pathway (Bone_08) unlocked=false done=false accepted=false
+sceneVisited:scene-bone-12:Bone_12 unlocked=true done=true accepted=false
+sceneVisited:scene-bone-06:Bone_06 unlocked=false done=false accepted=false
+sceneVisited:scene-bone-18:The Marrow Skull Wall Side Room (Bone_18) unlocked=true done=true accepted=false
+sceneVisited:scene-bone-atla:Weave_05b unlocked=true done=true accepted=false
+sceneVisited:scene-dock-08:Deep Docks Entrance (Dock_08) unlocked=true done=true accepted=false
+sceneVisited:scene-dock-01:Deep Docks Bench Shaft (Dock_01) unlocked=false done=false accepted=false
+sceneVisited:scene-dock-boneeast05:Deep Docks Upper Spire (Bone_East_05) unlocked=true done=true accepted=false
+sceneVisited:scene-dock-boneeast04b:Is this still Deep Docks? West (Bone_East_04b) unlocked=false done=false accepted=false
+sceneVisited:scene-dock-boneeast04:Is this still Deep Docks? East (Bone_East_04) unlocked=true done=true accepted=false
+sceneVisited:scene-dock-boneeast04c:Bone_East_04c unlocked=true done=true accepted=false
+sceneVisited:scene-dock-boneeast01:Deep Docks Map Shop (Bone_East_01) unlocked=false done=false accepted=false
+sceneVisited:scene-dock-bellway02:Deep Docks Bellway (Bellway_02) unlocked=true done=true accepted=false
+sceneVisited:scene-dock-16:Dock_16 unlocked=false done=false accepted=false
+sceneVisited:scene-dock-05:Dock_05 unlocked=true done=true accepted=false
+sceneVisited:scene-dock-boneeast03:Deep Docks Spire Lower (Bone_East_03) unlocked=false done=false accepted=false
+sceneVisited:scene-dock-boneeast12:Deep Docks Lace Intro (Bone_East_12) unlocked=false done=false accepted=false
+sceneVisited:scene-dock-bellshrine05:Deep Docks Bellshrine (Bellshrine_05) unlocked=false done=false accepted=false
+sceneVisited:scene-dock-forge:Deep Docks Forge (Room_Forge) unlocked=true done=true accepted=false
+sceneVisited:scene-dock-04:Dock_04 unlocked=true done=true accepted=false
+sceneVisited:scene-dock-Boneeast13:Deep Docks Spool East (Bone_East_13) unlocked=true done=true accepted=false
+sceneVisited:scene-dock-dock06church:Deep Docks Church (Dock_06_Church) unlocked=true done=true accepted=false
+sceneVisited:scene-dock-dock10:Dock_10 unlocked=true done=true accepted=false
+sceneVisited:scene-dock-dock15:Deep Docks Lower East Shaft (Dock_15) unlocked=true done=true accepted=false
+sceneVisited:scene-dock-dock13:Dock_13 unlocked=true done=true accepted=false
+sceneVisited:scene-dock-dock14:Deep Docks Silkeater Room (Dock_14) unlocked=false done=false accepted=false
+sceneVisited:scene-dock-dock11:Deep Docks Magma Slug Tunnels (Dock_11) unlocked=true done=true accepted=false
+sceneVisited:scene-dock-dock12:Dock_12 unlocked=true done=true accepted=false
+sceneVisited:scene-dock-divingbell:Room_Diving_Bell unlocked=false done=false accepted=false
+sceneVisited:scene-dock-dock02:Deep Docks Chains West (Dock_02) unlocked=false done=false accepted=false
+sceneVisited:scene-dock-dock09:Dock_09 unlocked=false done=false accepted=false
+sceneVisited:scene-dock-dock02b:Deep Docks Chains Centre (Dock_02b) unlocked=false done=false accepted=true
+sceneVisited:scene-dock-dock03:Deep Docks Chains Upper East (Dock_03) unlocked=true done=true accepted=false
+sceneVisited:scene-dock-dock03d:Dock_03d unlocked=true done=true accepted=false
+sceneVisited:scene-dock-dock03c:Deep Docks Chains Lower East (Dock_03c) unlocked=true done=true accepted=false
+sceneVisited:scene-farfields-02:Bone_East_02 unlocked=true done=true accepted=false
+sceneVisited:scene-farfields-02b:Far Fields Entrance West (Bone_East_02b) unlocked=false done=false accepted=false
+sceneVisited:scene-farfields-16:Far Fields Fort Lower Passage (Bone_East_16) unlocked=true done=true accepted=false
+sceneVisited:scene-farfields-17b:Far Fields Fort Flea Rescue (Bone_East_17b) unlocked=false done=false accepted=false
+sceneVisited:scene-farfields-17:Far Fields Fort Upper Passage (Bone_East_17) unlocked=true done=true accepted=false
+sceneVisited:scene-farfields-15:Far Fields Deep Docks Loopback (Bone_East_15) unlocked=false done=false accepted=false
+sceneVisited:scene-farfields-07:Far Fields Wind Shaft (Bone_East_07) unlocked=true done=true accepted=false
+sceneVisited:scene-farfields-dock03b:Far Fields Deep Docks Backdoor (Dock_03b) unlocked=true done=true accepted=false
+sceneVisited:scene-farfields-21:Bone_East_21 unlocked=true done=true accepted=false
+sceneVisited:scene-farfields-08:Far Fields Chorus (Bone_East_08) unlocked=true done=true accepted=false
+sceneVisited:scene-farfields-09:Bone_East_09 unlocked=false done=false accepted=false
+sceneVisited:scene-farfields-umbrella:Bone_East_Umbrella unlocked=false done=false accepted=false
+sceneVisited:scene-farfields-14:Far Fields Skull Room West (Bone_East_14) unlocked=true done=true accepted=false
+sceneVisited:scene-farfields-14b:Far Fields Skull Room East (Bone_East_14b) unlocked=true done=true accepted=false
+sceneVisited:scene-farfields-lavachallenge:Far Fields Skull Arena (Bone_East_LavaChallenge) unlocked=true done=true accepted=false
+sceneVisited:scene-farfields-weave:Bone_East_Weavehome unlocked=true done=true accepted=false
+sceneVisited:scene-farfields-20:Far Fields Pinstress Mask Shard (Bone_East_20) unlocked=true done=true accepted=false
+sceneVisited:scene-farfields-09b:Far Fields Pinstress Attic (Bone_East_09b) unlocked=true done=true accepted=false
+sceneVisited:scene-farfields-bellway:Far Fields Bellway (Bellway_03) unlocked=false done=false accepted=false
+sceneVisited:scene-farfields-22:Bone_East_22 unlocked=true done=true accepted=false
+sceneVisited:scene-farfields-church10:Far Fields Pilgrim's Rest Church (Bone_East_10_Church) unlocked=true done=true accepted=false
+sceneVisited:scene-farfields-10:Bone_East_10 unlocked=false done=false accepted=false
+sceneVisited:scene-farfields-10room:Bone_East_10_Room unlocked=true done=true accepted=false
+sceneVisited:scene-farfields-18c:Far Fields Pilgrim's Rest Deep Passage (Bone_East_18c) unlocked=true done=true accepted=false
+sceneVisited:scene-farfields-18:Far Fields Deep Lower West (Bone_East_18) unlocked=false done=false accepted=false
+sceneVisited:scene-farfields-18b:Bone_East_18b unlocked=true done=true accepted=false
+sceneVisited:scene-farfields-sprintmaster:Sprintmaster_Cave unlocked=false done=false accepted=false
+sceneVisited:scene-farfields-26:Bone_East_26 unlocked=false done=false accepted=false
+sceneVisited:scene-farfields-27:Bone_East_27 unlocked=false done=false accepted=false
+sceneVisited:scene-farfields-memoryantqueen:Memory_Ant_Queen unlocked=true done=true accepted=false
+sceneVisited:scene-farfields-antqueen:Ant_Queen unlocked=false done=false accepted=false
+sceneVisited:scene-farfields-25:Far Fields Deep Fort (Bone_East_25) unlocked=true done=true accepted=false
+sceneVisited:scene-farfields-24:Far Fields Deep Entrance (Bone_East_24) unlocked=true done=true accepted=false
+sceneVisited:scene-farfields-11:Far Fields Upper Shaft (Bone_East_11) unlocked=false done=false accepted=false
+sceneVisited:scene-huntersmarch-02:Hunter's March Entrance (Ant_02) unlocked=true done=true accepted=false
+sceneVisited:scene-huntersmarch-03:Ant_03 unlocked=false done=false accepted=false
+sceneVisited:scene-huntersmarch-04left:Hunter's March Early Pathway West (Ant_04_left) unlocked=true done=true accepted=false
+sceneVisited:scene-huntersmarch-04mid:Hunter's March Map Shop (Ant_04_mid) unlocked=false done=false accepted=false
+sceneVisited:scene-huntersmarch-04:Hunter's March Early Pathway East (Ant_04) unlocked=false done=false accepted=false
+sceneVisited:scene-huntersmarch-14:Ant_14 unlocked=true done=true accepted=false
+sceneVisited:scene-huntersmarch-05b:Hunter's March Deep Docks Passage (Ant_05b) unlocked=true done=true accepted=false
+sceneVisited:scene-huntersmarch-20:Ant_20 unlocked=false done=false accepted=false
+sceneVisited:scene-huntersmarch-19:Chapel of the Beast (Ant_19) unlocked=true done=true accepted=false
+sceneVisited:scene-huntersmarch-17:Hunter's March Trapped Bench (Ant_17) unlocked=true done=true accepted=false
+sceneVisited:scene-huntersmarch-merchant:Hunter's March Skarr Shop (Ant_Merchant) unlocked=true done=true accepted=false
+sceneVisited:scene-huntersmarch-21:Hunter's March Treasure Vault (Ant_21) unlocked=false done=false accepted=false
+sceneVisited:scene-huntersmarch-05c:Ant_05c unlocked=true done=true accepted=false
+sceneVisited:scene-huntersmarch-09:Ant_09 unlocked=true done=true accepted=false
+sceneVisited:scene-Weave-04:Weave_04 unlocked=false done=false accepted=false
+sceneVisited:scene-Weave-02:Weave_02 unlocked=true done=true accepted=false
+sceneVisited:scene-Weave-12:Weave_12 unlocked=false done=false accepted=false
+sceneVisited:scene-Weave-13:Weave_13 unlocked=true done=true accepted=false
+sceneVisited:scene-Weave-08:Weavenest Atla Lore (Weave_08) unlocked=false done=false accepted=false
+sceneVisited:scene-Weave-10:Weave_10 unlocked=false done=false accepted=false
+sceneVisited:scene-Weave-07:Weave_07 unlocked=true done=true accepted=false
+sceneVisited:scene-Weave-03:Weave_03 unlocked=false done=false accepted=false
+sceneVisited:scene-Weave-11:Weave_11 unlocked=false done=false accepted=false
+sceneVisited:scene-Weave-14:Weave_14 unlocked=false done=false accepted=false
+sceneVisited:scene-wormways-04:Crawl_04 unlocked=true done=true accepted=false
+sceneVisited:scene-wormways-02:Wormways Shaft (Crawl_02) unlocked=true done=true accepted=false
+sceneVisited:scene-wormways-06:Crawl_06 unlocked=true done=true accepted=false
+sceneVisited:scene-wormways-01:Crawl_01 unlocked=true done=true accepted=false
+sceneVisited:scene-wormways-03:Wormways Upper West (Crawl_03) unlocked=true done=true accepted=false
+sceneVisited:scene-wormways-08:Crawl_08 unlocked=false done=false accepted=false
+sceneVisited:scene-wormways-05:Crawl_05 unlocked=true done=true accepted=false
+sceneVisited:scene-wormways-03b:Crawl_03b unlocked=false done=false accepted=false
+sceneVisited:scene-wormways-07:Crawl_07 unlocked=true done=true accepted=false
+sceneVisited:scene-wormways-09:Wormways Lower West (Crawl_09) unlocked=false done=false accepted=false
+sceneVisited:scene-wormways-10:Crawl_10 unlocked=false done=false accepted=false
+sceneVisited:scene-shellwood-03moss:Greyroots Basement Tall Room (Mosstown_03) unlocked=true done=true accepted=false
+sceneVisited:scene-shellwood-25:Shellwood Diddy Basement Main (Shellwood_25) unlocked=true done=true accepted=false
+sceneVisited:scene-shellwood-25b:Shellwood_25b unlocked=false done=false accepted=false
+sceneVisited:scene-shellwood-03:Shellwood_03 unlocked=true done=true accepted=false
+sceneVisited:scene-shellwood-04b:Shellwood Left Side Long Pond Room (Shellwood_04b) unlocked=false done=false accepted=false
+sceneVisited:scene-shellwood-grave:Shellgrave unlocked=true done=true accepted=false
+sceneVisited:scene-shellwood-08c:Shellwood Lower Toll Bench (Shellwood_08c) unlocked=true done=true accepted=false
+sceneVisited:scene-shellwood-04c:Shellwood_04c unlocked=false done=false accepted=false
+sceneVisited:scene-shellwood-08:Shellwood_08 unlocked=true done=true accepted=false
+sceneVisited:scene-shellwood-03bell:Shellwood Bellshrine (Bellshrine_03) unlocked=false done=false accepted=false
+sceneVisited:scene-shellwood-19:Shellwood_19 unlocked=true done=true accepted=false
+sceneVisited:scene-shellwood-14:Shellwood Mask Shard Room (Shellwood_14) unlocked=true done=true accepted=false
+sceneVisited:scene-shellwood-16:Shellwood_16 unlocked=false done=false accepted=false
+sceneVisited:scene-shellwood-02:Shellwood_02 unlocked=true done=true accepted=false
+sceneVisited:scene-shellwood-witch:Shellwood_Witch unlocked=true done=true accepted=false
+sceneVisited:scene-shellwood-Room-Witch:Room_Witch unlocked=false done=false accepted=false
+sceneVisited:scene-shellwood-01:Shellwood Right Side Big Room (Shellwood_01) unlocked=false done=false accepted=false
+sceneVisited:scene-shellwood-01b:Shellwood Sister Splinter Bench (Shellwood_01b) unlocked=false done=false accepted=false
+sceneVisited:scene-shellwood-15:Shellwood Hidden Bellhart Connection (Shellwood_15) unlocked=true done=true accepted=false
+sceneVisited:scene-shellwood-13:Shellwood_13 unlocked=false done=false accepted=false
+sceneVisited:scene-shellwood-20:Shellwood_20 unlocked=false done=false accepted=false
+sceneVisited:scene-shellwood-10:Shellwood_10 unlocked=true done=true accepted=false
+sceneVisited:scene-shellwood-11:Cling Grip Side Room (Shellwood_11) unlocked=true done=true accepted=false
+sceneVisited:scene-shellwood-18:Shellwood_18 unlocked=true done=true accepted=false
+sceneVisited:scene-shellwood-26:Shellwood Top Room (Shellwood_26) unlocked=false done=false accepted=false
+sceneVisited:scene-shellwood-11b:Shellwood_11b unlocked=false done=false accepted=false
+sceneVisited:scene-shellwood-memory-11b:Shellwood_11b_Memory unlocked=false done=false accepted=false
+sceneVisited:scene-shellwood-22:Shellwood_22 unlocked=true done=true accepted=false
+sceneVisited:scene-shellwood-Under-27:Entrance to Nyleth (Under_27) unlocked=true done=true accepted=false
+sceneVisited:scene-bellhart-07:Bellhart Hallway to Shellwood (Belltown_07) unlocked=false done=false accepted=false
+sceneVisited:scene-bellTown-room-shellwood:Belltown_Room_shellwood unlocked=true done=true accepted=false
+sceneVisited:scene-bellhart:Belltown unlocked=true done=true accepted=false
+sceneVisited:scene-bellTown-room-pinsmith:Belltown_Room_pinsmith unlocked=true done=true accepted=false
+sceneVisited:scene-bellTown-room-relic:Belltown_Room_Relic unlocked=true done=true accepted=false
+sceneVisited:scene-bellTown-room-spare:Belltown_Room_Spare unlocked=true done=true accepted=false
+sceneVisited:scene-bellTown-basement:Belltown_basement unlocked=true done=true accepted=false
+sceneVisited:scene-bellTown-basement-03:Bellhart Lower (Belltown_basement_03) unlocked=true done=true accepted=false
+sceneVisited:scene-bellTown-BellTown-06:Belltown_06 unlocked=true done=true accepted=false
+sceneVisited:scene-bellTown-BellTown-shrine:Widow Boss Fight (Belltown_Shrine) unlocked=true done=true accepted=false
+sceneVisited:scene-bellTown-BellTown-memoryneedolin:Memory_Needolin unlocked=true done=true accepted=false
+sceneVisited:scene-bellTown-BellTown-04:Upper Bellhart (Belltown_04) unlocked=true done=true accepted=false
+sceneVisited:scene-bellTown-BellTown-08:Belltown_08 unlocked=true done=true accepted=false
+sceneVisited:scene-greymoor-08:Greymoor Entry to Bellhart (Greymoor_08) unlocked=true done=true accepted=false
+sceneVisited:scene-greymoor-07:Greymoor Western Room (Greymoor_07) unlocked=true done=true accepted=false
+sceneVisited:scene-greymoor-20b:Greymoor_20b unlocked=false done=false accepted=false
+sceneVisited:scene-greymoor-20c:Greymoor Chapel of the Reaper (Greymoor_20c) unlocked=true done=true accepted=false
+sceneVisited:scene-greymoor-wisp-03:Wisp_03 unlocked=false done=false accepted=false
+sceneVisited:scene-greymoor-room-doctor:Belltown_Room_doctor unlocked=false done=false accepted=false
+sceneVisited:scene-greymoor-wisp-06:Wisp_06 unlocked=true done=true accepted=false
+sceneVisited:scene-greymoor-greymoor-06:Greymoor Western Tower (Greymoor_06) unlocked=false done=false accepted=false
+sceneVisited:scene-greymoor-greymoor-11:Greymoor Upper Towers Path (Greymoor_11) unlocked=false done=false accepted=false
+sceneVisited:scene-greymoor-greymoor-10:Greymoor_10 unlocked=false done=false accepted=false
+sceneVisited:scene-greymoor-greymoor-05:Greymoor Towers Patio (Greymoor_05) unlocked=true done=true accepted=false
+sceneVisited:scene-greymoor-bellway-04:Bellway_04 unlocked=true done=true accepted=false
+sceneVisited:scene-greymoor-16:Greymoor Rat Tunnel (Greymoor_16) unlocked=true done=true accepted=false
+sceneVisited:scene-greymoor-04:Greymoor Eastern Tower (Greymoor_04) unlocked=true done=true accepted=false
+sceneVisited:scene-greymoor-03:Greymoor Halfway Home Exterior (Greymoor_03) unlocked=false done=false accepted=false
+sceneVisited:scene-greymoor-halfway-01:Halfway_01 unlocked=false done=false accepted=false
+sceneVisited:scene-greymoor-ant-08:Ant_08 unlocked=true done=true accepted=false
+sceneVisited:scene-greymoor-24:Greymoor_24 unlocked=true done=true accepted=false
+sceneVisited:scene-greymoor-12:Greymoor_12 unlocked=true done=true accepted=false
+sceneVisited:scene-greymoor-13:Greymoor_13 unlocked=true done=true accepted=false
+sceneVisited:scene-greymoor-21:Greymoor_21 unlocked=false done=false accepted=false
+sceneVisited:scene-greymoor-01:Greymoor West Bellshrine Room (Greymoor_01) unlocked=false done=false accepted=false
+sceneVisited:scene-greymoor-bell02:Greymoor Bellshrine (Bellshrine_02) unlocked=false done=false accepted=false
+sceneVisited:scene-greymoor-02:Greymoor East Bellshrine Room (Greymoor_02) unlocked=true done=true accepted=false
+sceneVisited:scene-greymoor-17:Greymoor Silver Shells Room (Greymoor_17) unlocked=true done=true accepted=false
+sceneVisited:scene-greymoor-15:Greymoor Craw Lake Entrance (Greymoor_15) unlocked=false done=false accepted=false
+sceneVisited:scene-greymoor-15b:Greymoor Craw Lake (Greymoor_15b) unlocked=false done=false accepted=true
+sceneVisited:scene-greymoor-crowcourt:Greymoor Craw Nest (Room_CrowCourt) unlocked=false done=false accepted=false
+sceneVisited:scene-greymoor-crowcourt-02:Greymoor Craw Court (Room_CrowCourt_02) unlocked=true done=true accepted=false
+sceneVisited:scene-greymoor-22:Greymoor Weaver Shrine (Greymoor_22) unlocked=false done=false accepted=true
+sceneVisited:scene-blastedstep-19:Coral_19 unlocked=true done=true accepted=false
+sceneVisited:scene-blastedstep-19b:Coral_19b unlocked=true done=true accepted=false
+sceneVisited:scene-blastedstep-02:Blasted Steps Toll Bench Bottom (Coral_02) unlocked=false done=false accepted=false
+sceneVisited:scene-blastedstep-03:Blasted Steps Wide Long Vertical (Coral_03) unlocked=true done=true accepted=false
+sceneVisited:scene-blastedstep-12:Blasted Steps Shakra Room (Coral_12) unlocked=false done=false accepted=false
+sceneVisited:scene-blastedstep-37:Blasted Steps Steel Soul (Coral_37) unlocked=true done=true accepted=false
+sceneVisited:scene-blastedstep-11:Coral_11 unlocked=true done=true accepted=false
+sceneVisited:scene-blastedstep-11b:Coral_11b unlocked=true done=true accepted=false
+sceneVisited:scene-blastedstep-34:Coral_34 unlocked=false done=false accepted=false
+sceneVisited:scene-blastedstep-pinstress:Room_Pinstress unlocked=true done=true accepted=false
+sceneVisited:scene-blastedstep-32:Pre Last Judge Room (Coral_32) unlocked=false done=false accepted=true
+sceneVisited:scene-blastedstep-judge-arena:Coral_Judge_Arena unlocked=true done=true accepted=false
+sceneVisited:scene-blastedstep-bellway-08:Blasted Steps Bellway (Bellway_08) unlocked=true done=true accepted=false
+sceneVisited:scene-blastedstep-coral-35:Blasted Steps Thin Long Vertical (Coral_35) unlocked=false done=false accepted=false
+sceneVisited:scene-blastedstep-coral-43:Coral_43 unlocked=false done=false accepted=false
+sceneVisited:scene-blastedstep-coral-33:Coral_33 unlocked=true done=true accepted=false
+sceneVisited:scene-blastedstep-coral-36:Blasted Steps Shell / Beast Shard (Coral_36) unlocked=true done=true accepted=false
+sceneVisited:scene-blastedstep-coral-42:Coral_42 unlocked=false done=false accepted=false
+sceneVisited:scene-wispthicket-04:Wisp Thicket Bench (Wisp_04) unlocked=true done=true accepted=false
+sceneVisited:scene-wispthicket-08:Wisp_08 unlocked=true done=true accepted=false
+sceneVisited:scene-wispthicket-07:Eastern Wisp Thicket (Wisp_07) unlocked=false done=false accepted=false
+sceneVisited:scene-wispthicket-02:Wisp_02 unlocked=true done=true accepted=false
+sceneVisited:scene-wispthicket-05:Wisp Thicket Secret Path (Wisp_05) unlocked=false done=false accepted=false
+sceneVisited:scene-wispthicket-09:Wisp Thicket Cave (Wisp_09) unlocked=true done=true accepted=false
+sceneVisited:scene-sinnersroad-01:Sinner's Road Entrance (Dust_01) unlocked=true done=true accepted=false
+sceneVisited:scene-sinnersroad-02:Sinner's Road Vertical Hall West (Dust_02) unlocked=true done=true accepted=false
+sceneVisited:scene-sinnersroad-03:Sinner's Road Muckroach Cages (Dust_03) unlocked=true done=true accepted=false
+sceneVisited:scene-sinnersroad-barb:Dust_Barb unlocked=true done=true accepted=false
+sceneVisited:scene-sinnersroad-chef:Sinner's Road Chef's Kitchen (Dust_Chef) unlocked=true done=true accepted=false
+sceneVisited:scene-sinnersroad-04:Sinner's Road Hanging Cages (Dust_04) unlocked=false done=false accepted=false
+sceneVisited:scene-sinnersroad-Shack:Dust_Shack unlocked=true done=true accepted=false
+sceneVisited:scene-sinnersroad-10:Sinner's Road Bench (Dust_10) unlocked=false done=false accepted=false
+sceneVisited:scene-sinnersroad-05:Sinner's Road North Hall (Dust_05) unlocked=true done=true accepted=false
+sceneVisited:scene-sinnersroad-Dust_Maze_08_completed:Dust_Maze_08_completed unlocked=true done=true accepted=false
+sceneVisited:scene-sinnersroad-06:Sinner's Road Vertical Hall East (Dust_06) unlocked=true done=true accepted=false
+sceneVisited:scene-sinnersroad-12:Dust_12 unlocked=false done=false accepted=false
+sceneVisited:scene-sinnersroad-11:Sinner's Road Styx Room (Dust_11) unlocked=true done=true accepted=false
+sceneVisited:scene-verdania-01:Dead Verdania Main (Clover_01) unlocked=false done=false accepted=false
+sceneVisited:scene-verdania-01b:Clover_01b unlocked=false done=false accepted=false
+sceneVisited:scene-verdania-20:Clover_20 unlocked=true done=true accepted=false
+sceneVisited:scene-verdania-02c:Clover_02c unlocked=false done=false accepted=false
+sceneVisited:scene-verdania-05c:Clover_05c unlocked=true done=true accepted=false
+sceneVisited:scene-verdania-21:Clover_21 unlocked=false done=false accepted=false
+sceneVisited:scene-verdania-16:Verdania Cloverstag Steps (Clover_16) unlocked=true done=true accepted=false
+sceneVisited:scene-verdania-06:Clover_06 unlocked=false done=false accepted=false
+sceneVisited:scene-verdania-19:Clover_19 unlocked=false done=false accepted=false
+sceneVisited:scene-verdania-04b:Clover_04b unlocked=true done=true accepted=false
+sceneVisited:scene-verdania-11:Clover_11 unlocked=true done=true accepted=false
+sceneVisited:scene-verdania-10:Clover_10 unlocked=true done=true accepted=false
+sceneVisited:scene-verdania-03:Clover_03 unlocked=false done=false accepted=false
+sceneVisited:scene-verdania-18:Clover_18 unlocked=false done=false accepted=false
+sceneVisited:scene-sandkarak-coral-25:Coral_25 unlocked=false done=false accepted=false
+sceneVisited:scene-sandkarak-coral-23:Sands of Karak Lower Left Long Room (Coral_23) unlocked=true done=true accepted=false
+sceneVisited:scene-sandkarak-coral-39:Coral_39 unlocked=true done=true accepted=false
+sceneVisited:scene-sandkarak-coral-35b:Sands of Karak Tall Centre Room (Coral_35b) unlocked=true done=true accepted=false
+sceneVisited:scene-sandkarak-coral-29:Coral_29 unlocked=false done=false accepted=false
+sceneVisited:scene-sandkarak-coral-40:Sands of Shakra (Coral_40) unlocked=true done=true accepted=false
+sceneVisited:scene-sandkarak-coral-41:Crustnut (Coral_41) unlocked=false done=false accepted=false
+sceneVisited:scene-sandkarak-coral-27:Sands of Karak Upper Left Long Room (Coral_27) unlocked=true done=true accepted=false
+sceneVisited:scene-sandkarak-coral-28:Coral_28 unlocked=true done=true accepted=false
+sceneVisited:scene-sandkarak-coral-tower:Coral_Tower_01 unlocked=false done=false accepted=false
+sceneVisited:scene-sandkarak-coral-tower-memory:Memory_Coral_Tower unlocked=false done=false accepted=false
+sceneVisited:scene-sandkarak-coral-24:Sands of Karak Lower Right Long Room (Coral_24) unlocked=false done=false accepted=false
+sceneVisited:scene-sandkarak-coral-44:Sands of Karak Upper Right Long Room (Coral_44) unlocked=true done=true accepted=false
+sceneVisited:scene-sandkarak-coral-26:Sands of Karak Right Side Tall Room (Coral_26) unlocked=false done=false accepted=false
+sceneVisited:scene-sandkarak-coral-38:Sands of Karak Elevator to Blasted Steps (Coral_38) unlocked=false done=false accepted=false
+sceneVisited:scene-sandkarak-coral-bellshrine:Sands of Karak Bellshrine (Bellshrine_Coral) unlocked=true done=true accepted=false
+sceneVisited:scene-grandgate-10-coral:Coral_10 unlocked=true done=true accepted=false
+sceneVisited:scene-grandgate-19-entrance:Grand Gate Courtroom (Song_19_entrance) unlocked=true done=true accepted=false
+sceneVisited:scene-grandgate-Song_01c:Song_01c unlocked=false done=false accepted=false
+sceneVisited:scene-grandgate-under-01:Grand Elevator (Under_01) unlocked=true done=true accepted=false
+sceneVisited:scene-choralchamb-01:Choral Chambers Below Ventrica (Song_01) unlocked=true done=true accepted=false
+sceneVisited:scene-choralchamb-under07:Under_07b unlocked=true done=true accepted=false
+sceneVisited:scene-choralchamb-song01b:Choral Chambers Ventrica Room (Song_01b) unlocked=false done=false accepted=false
+sceneVisited:scene-choralchamb-song03:Choral Chambers Above Ventrica (Song_03) unlocked=false done=false accepted=false
+sceneVisited:scene-choralchamb-song04:Choral Chambers Outside Spa (Song_04) unlocked=false done=false accepted=true
+sceneVisited:scene-choralchamb-slab01:Slab_01 unlocked=true done=true accepted=false
+sceneVisited:scene-choralchamb-song12:Song_12 unlocked=true done=true accepted=false
+sceneVisited:scene-choralchamb-song13:Song_13 unlocked=true done=true accepted=false
+sceneVisited:scene-choralchamb-song11:Choral Chambers Flea Shaft (Song_11) unlocked=false done=false accepted=false
+sceneVisited:scene-choralchamb-song10:Choral Chambers Spa (Song_10) unlocked=true done=true accepted=false
+sceneVisited:scene-choralchamb-song05:Song_05 unlocked=true done=true accepted=false
+sceneVisited:scene-choralchamb-song02:Song_02 unlocked=false done=false accepted=false
+sceneVisited:scene-choralchamb-song07:Choral Chambers Merchant Room (Song_07) unlocked=true done=true accepted=false
+sceneVisited:scene-choralchamb-song28:Song_28 unlocked=false done=false accepted=false
+sceneVisited:scene-choralchamb-song14:Song_14 unlocked=false done=false accepted=false
+sceneVisited:scene-choralchamb-song26:Song_26 unlocked=true done=true accepted=false
+sceneVisited:scene-choralchamb-song08:Song_08 unlocked=false done=false accepted=false
+sceneVisited:scene-choralchamb-song15:Choral Chambers Maintenance Tunnel (Song_15) unlocked=true done=true accepted=false
+sceneVisited:scene-choralchamb-song17:Corridor to High Halls (Song_17) unlocked=false done=false accepted=false
+sceneVisited:scene-choralchamb-hang01:Hang_01 unlocked=true done=true accepted=false
+sceneVisited:scene-choralchamb-hang07:Hang_07 unlocked=false done=false accepted=false
+sceneVisited:scene-choralchamb-song09:Choral Chambers Over Dining (Song_09) unlocked=false done=false accepted=false
+sceneVisited:scene-choralchamb-song09b:Choral Chambers Dining Room (Song_09b) unlocked=true done=true accepted=false
+sceneVisited:scene-choralchamb-song18:Song_18 unlocked=false done=false accepted=false
+sceneVisited:scene-choralchamb-song27:Choral Chambers East to West (Song_27) unlocked=true done=true accepted=false
+sceneVisited:scene-choralchamb-song20:Song_20 unlocked=false done=false accepted=false
+sceneVisited:scene-choralchamb-song24:Grand Bellway Side Room (Song_24) unlocked=true done=true accepted=false
+sceneVisited:scene-choralchamb-bellwaycity:Grand Bellway (Bellway_City) unlocked=true done=true accepted=false
+sceneVisited:scene-choralchamb-song20b:Rotating Tunnel (Song_20b) unlocked=false done=false accepted=false
+sceneVisited:scene-choralchamb-song29:Song_29 unlocked=false done=false accepted=false
+sceneVisited:scene-choralchamb-songenclave:Song_Enclave unlocked=false done=false accepted=false
+sceneVisited:scene-choralchamb-bellshrineenclave:Songclave Bellshrine (Bellshrine_Enclave) unlocked=false done=false accepted=false
+sceneVisited:scene-choralchamb-library09:Whispering Vaults Jumps (Library_09) unlocked=true done=true accepted=false
+sceneVisited:scene-choralchamb-Song_Enclave_Tube:Songclave Tube (Song_Enclave_Tube) unlocked=false done=false accepted=false
+sceneVisited:scene-slab-02:Slab Entrance (Slab_02) unlocked=false done=false accepted=false
+sceneVisited:scene-slab-03:Slab Cell (Slab_03) unlocked=false done=false accepted=true
+sceneVisited:scene-slab-12:Slab Window (Slab_12) unlocked=true done=true accepted=false
+sceneVisited:scene-slab-07:Slab Poodle (Slab_07) unlocked=true done=true accepted=false
+sceneVisited:scene-slab-19b:Slab Prelude (Slab_19b) unlocked=true done=true accepted=false
+sceneVisited:scene-slab-10c:Slab_10c unlocked=true done=true accepted=false
+sceneVisited:scene-slab-10b:Slab_10b unlocked=false done=false accepted=false
+sceneVisited:scene-slab-Memory_First_Sinner:Memory_First_Sinner unlocked=false done=false accepted=false
+sceneVisited:scene-slab-06:Slab Bellway (Slab_06) unlocked=true done=true accepted=false
+sceneVisited:scene-slab-05:Slab Infleatween Bottom (Slab_05) unlocked=false done=false accepted=false
+sceneVisited:scene-slab-08:Slab_08 unlocked=false done=false accepted=false
+sceneVisited:scene-slab-Slab_Cell_Quiet:Slab Quiet Cell (Slab_Cell_Quiet) unlocked=true done=true accepted=false
+sceneVisited:scene-slab-04:Slab_04 unlocked=true done=true accepted=false
+sceneVisited:scene-slab-Cell:Slab_Cell unlocked=true done=true accepted=false
+sceneVisited:scene-slab-13:Slab_13 unlocked=true done=true accepted=false
+sceneVisited:scene-slab-23:Slab Cavern Exit (Slab_23) unlocked=false done=false accepted=true
+sceneVisited:scene-slab-Slab_Cell_Creature:Slab_Cell_Creature unlocked=false done=false accepted=false
+sceneVisited:scene-slab-20:Slab_20 unlocked=true done=true accepted=false
+sceneVisited:scene-slab-14:Slab_14 unlocked=true done=true accepted=false
+sceneVisited:scene-slab-15:Slab Chilly Prison (Slab_15) unlocked=false done=false accepted=false
+sceneVisited:scene-slab-16:Slab_16 unlocked=true done=true accepted=false
+sceneVisited:scene-slab-16b:Slab_16b unlocked=true done=true accepted=false
+sceneVisited:scene-slab-17:Slab_17 unlocked=false done=false accepted=false
+sceneVisited:scene-slab-18:Slab Secret Side Room (Slab_18) unlocked=false done=false accepted=false
+sceneVisited:scene-slab-21:Slab Shaft (Slab_21) unlocked=true done=true accepted=false
+sceneVisited:scene-mountfay-01:Mount Fay Entrance (Peak_01) unlocked=true done=true accepted=false
+sceneVisited:scene-mountfay-02:Peak_02 unlocked=false done=false accepted=false
+sceneVisited:scene-mountfay-peak10:Peak_10 unlocked=true done=true accepted=false
+sceneVisited:scene-mountfay-04d:Peak_04d unlocked=false done=false accepted=false
+sceneVisited:scene-mountfay-04:Peak_04 unlocked=true done=true accepted=false
+sceneVisited:scene-mountfay-Bellway_Peak:Mount Fay Bench Toll (Bellway_Peak) unlocked=false done=false accepted=false
+sceneVisited:scene-mountfay-Bellway_Peak_02:Memory Crystal (Bellway_Peak_02) unlocked=false done=false accepted=true
+sceneVisited:scene-mountfay-04c:Mount Fay Mask Shard (Peak_04c) unlocked=true done=true accepted=false
+sceneVisited:scene-mountfay-05:Mount Fay Lower Slope (Peak_05) unlocked=false done=false accepted=false
+sceneVisited:scene-mountfay-05c:Peak_05c unlocked=false done=false accepted=false
+sceneVisited:scene-mountfay-05e:Peak_05e unlocked=false done=false accepted=false
+sceneVisited:scene-mountfay-06:Brightvein (Peak_06) unlocked=true done=true accepted=false
+sceneVisited:scene-mountfay-06b:Peak_06b unlocked=true done=true accepted=false
+sceneVisited:scene-mountfay-08:Peak_08 unlocked=true done=true accepted=false
+sceneVisited:scene-mountfay-05d:Peak_05d unlocked=false done=false accepted=false
+sceneVisited:scene-mountfay-Peak_Mask_Maker:Peak_Mask_Maker unlocked=true done=true accepted=false
+sceneVisited:scene-mountfay-08b:Peak_08b unlocked=false done=false accepted=false
+sceneVisited:scene-mountfay-12:Peak_12 unlocked=false done=false accepted=false
+sceneVisited:scene-mountfay-07:Mount Fay Right Side Middle Room (Peak_07) unlocked=true done=true accepted=false
+sceneVisited:scene-mountfay-Slab_22:Slab Chilly Top (Slab_22) unlocked=true done=true accepted=false
+sceneVisited:scene-underworks-01b:Under_01b unlocked=true done=true accepted=false
+sceneVisited:scene-underworks-02:Underworks Shaft (Under_02) unlocked=true done=true accepted=false
+sceneVisited:scene-underworks-14:Underworks Delver's Drill (Under_14) unlocked=true done=true accepted=false
+sceneVisited:scene-underworks-16:Underworks Map Room (Under_16) unlocked=true done=true accepted=false
+sceneVisited:scene-underworks-07c:Underworks Outside Choral Chambers (Under_07c) unlocked=false done=false accepted=true
+sceneVisited:scene-underworks-07:Underworks Western Gauntlet (Under_07) unlocked=true done=true accepted=false
+sceneVisited:scene-underworks-06:Under_06 unlocked=true done=true accepted=false
+sceneVisited:scene-underworks-08:Confession Toll (Under_08) unlocked=false done=false accepted=true
+sceneVisited:scene-underworks-03b:Underworks Saw Intro (Under_03b) unlocked=false done=false accepted=false
+sceneVisited:scene-underworks-03c:Under_03c unlocked=false done=false accepted=false
+sceneVisited:scene-underworks-03:Underworks Shard Room (Under_03) unlocked=true done=true accepted=false
+sceneVisited:scene-underworks-04:Underworks Crushing Path (Under_04) unlocked=true done=true accepted=false
+sceneVisited:scene-underworks-03d:Under_03d unlocked=true done=true accepted=false
+sceneVisited:scene-underworks-05:Underworks Central Shaft (Under_05) unlocked=true done=true accepted=false
+sceneVisited:scene-underworks-23:Underworks Wisp Thicket Passage (Under_23) unlocked=true done=true accepted=false
+sceneVisited:scene-underworks-11:Underworks Lever Spike Corridor (Under_11) unlocked=true done=true accepted=false
+sceneVisited:scene-underworks-12:Under_12 unlocked=false done=false accepted=false
+sceneVisited:scene-underworks-10:Underworks Eastern Gauntlet (Under_10) unlocked=false done=false accepted=false
+sceneVisited:scene-underworks-13:Under_13 unlocked=true done=true accepted=false
+sceneVisited:scene-underworks-22:Under_22 unlocked=true done=true accepted=false
+sceneVisited:scene-underworks-21:Under_21 unlocked=true done=true accepted=false
+sceneVisited:scene-underworks-17:Underworks Twelfth Architect (Under_17) unlocked=false done=false accepted=false
+sceneVisited:scene-underworks-20:Chapel of the Architect (Under_20) unlocked=false done=false accepted=false
+sceneVisited:scene-underworks-18:Underworks Clawline Room (Under_18) unlocked=true done=true accepted=false
+sceneVisited:scene-underworks-19c:Under_19c unlocked=false done=false accepted=false
+sceneVisited:scene-underworks-19b:Under_19b unlocked=true done=true accepted=false
+sceneVisited:scene-underworks-19:Under_19 unlocked=true done=true accepted=false
+sceneVisited:scene-underworks-Library_11b:Underworks Silk Spool (Library_11b) unlocked=true done=true accepted=false
+sceneVisited:scene-underworks-Library_11:Library_11 unlocked=false done=false accepted=false
+sceneVisited:scene-underworks-Library_12:Underworks Exhaust Organ Transit (Library_12) unlocked=false done=false accepted=false
+sceneVisited:scene-underworks-Library_12b:Underworks Below Vaultkeeper (Library_12b) unlocked=false done=false accepted=false
+sceneVisited:scene-whiteward-01:Whiteward Entrance (Ward_01) unlocked=false done=false accepted=false
+sceneVisited:scene-whiteward-02b:Ward_02b unlocked=false done=false accepted=false
+sceneVisited:scene-whiteward-02:Ward_02 unlocked=true done=true accepted=false
+sceneVisited:scene-whiteward-Memory_Silk_Heart_WardBoss:Memory_Silk_Heart_WardBoss unlocked=true done=true accepted=false
+sceneVisited:scene-whiteward-05:Whiteward Long Horizontal (Ward_05) unlocked=true done=true accepted=false
+sceneVisited:scene-whiteward-04:Whiteward Silkeater (Ward_04) unlocked=true done=true accepted=false
+sceneVisited:scene-whiteward-03:Ward_03 unlocked=false done=false accepted=false
+sceneVisited:scene-whiteward-09:Ward_09 unlocked=true done=true accepted=false
+sceneVisited:scene-whiteward-07:Ward_07 unlocked=true done=true accepted=false
+sceneVisited:scene-whiteward-06:Whiteward Descent (Ward_06) unlocked=false done=false accepted=true
+sceneVisited:scene-bilewater-organ01:Exhaust Organ Interior (Organ_01) unlocked=true done=true accepted=false
+sceneVisited:scene-bilewater-dust09:Dust_09 unlocked=false done=false accepted=false
+sceneVisited:scene-bilewater-Shadow_04:Bilewater Organ Entrance (Shadow_04) unlocked=false done=false accepted=false
+sceneVisited:scene-bilewater-Bellway_Shadow:Bilewater Bellway (Bellway_Shadow) unlocked=true done=true accepted=false
+sceneVisited:scene-bilewater-Shadow_04b:Shadow_04b unlocked=false done=false accepted=false
+sceneVisited:scene-bilewater-Shadow_20:Bilewater West Secret Rooms (Shadow_20) unlocked=true done=true accepted=false
+sceneVisited:scene-bilewater-Shadow_22:Shadow_22 unlocked=true done=true accepted=false
+sceneVisited:scene-bilewater-Shadow_02:Shadow_02 unlocked=true done=true accepted=false
+sceneVisited:scene-bilewater-Shadow_23:Shadow_23 unlocked=true done=true accepted=false
+sceneVisited:scene-bilewater-Shadow_03:Shadow_03 unlocked=false done=false accepted=false
+sceneVisited:scene-bilewater-Shadow_21:Shadow_21 unlocked=true done=true accepted=false
+sceneVisited:scene-bilewater-Shadow_09:Bilewater East Column (Shadow_09) unlocked=false done=false accepted=false
+sceneVisited:scene-bilewater-Shadow_28:Shadow_28 unlocked=false done=false accepted=false
+sceneVisited:scene-bilewater-Shadow_05:Bilewater Sinner's Entrance (Shadow_05) unlocked=true done=true accepted=false
+sceneVisited:scene-bilewater-Shadow_Weavehome:Shadow_Weavehome unlocked=true done=true accepted=false
+sceneVisited:scene-bilewater-Shadow_26:Shadow_26 unlocked=true done=true accepted=false
+sceneVisited:scene-bilewater-Shadow_11:Bilewater Spike Ball Ceiling Trap Room (Shadow_11) unlocked=true done=true accepted=false
+sceneVisited:scene-bilewater-Shadow_13:Shadow_13 unlocked=true done=true accepted=false
+sceneVisited:scene-bilewater-Shadow_14:Bilewater Upper West Column (Shadow_14) unlocked=true done=true accepted=false
+sceneVisited:scene-bilewater-Shadow_01:Bilewater Upper Bloatroach Tower (Shadow_01) unlocked=true done=true accepted=false
+sceneVisited:scene-bilewater-Shadow_27:Shadow_27 unlocked=true done=true accepted=false
+sceneVisited:scene-bilewater-Shadow_08:Bilewater East Bench (Shadow_08) unlocked=false done=false accepted=false
+sceneVisited:scene-bilewater-Shadow_15:Shadow_15 unlocked=false done=false accepted=false
+sceneVisited:scene-bilewater-Shadow_16:Shadow_16 unlocked=true done=true accepted=false
+sceneVisited:scene-bilewater-Shadow_10:Bilewater Lower Trap Gauntlet Hall (Shadow_10) unlocked=false done=false accepted=false
+sceneVisited:scene-bilewater-Shadow_18:Shadow_18 unlocked=true done=true accepted=false
+sceneVisited:scene-bilewater-Shadow_Bilehaven_Room:Shadow_Bilehaven_Room unlocked=true done=true accepted=false
+sceneVisited:scene-bilewater-Shadow_12:Shadow_12 unlocked=false done=false accepted=false
+sceneVisited:scene-bilewater-Shadow_19:Bilewater Vertical Sac Pogo Room (Shadow_19) unlocked=true done=true accepted=false
+sceneVisited:scene-bilewater-Shadow_25:Bilewater Northeast Tiny Room (Shadow_25) unlocked=true done=true accepted=false
+sceneVisited:scene-bilewater-Shadow_24:Shadow_24 unlocked=false done=false accepted=false
+sceneVisited:scene-highhalls-02:Hang_02 unlocked=true done=true accepted=false
+sceneVisited:scene-highhalls-03:Hang_03 unlocked=true done=true accepted=false
+sceneVisited:scene-highhalls-015:High Halls Small Room (Hang_15) unlocked=true done=true accepted=false
+sceneVisited:scene-highhalls-03top:Hang_03_top unlocked=false done=false accepted=false
+sceneVisited:scene-highhalls-13:Hang_13 unlocked=true done=true accepted=false
+sceneVisited:scene-highhalls-10:High Halls Flooded Room (Hang_10) unlocked=true done=true accepted=false
+sceneVisited:scene-highhalls-08:High Halls Big Shaft (Hang_08) unlocked=true done=true accepted=false
+sceneVisited:scene-highhalls-09:High Halls Cogfly Room (Hang_09) unlocked=true done=true accepted=false
+sceneVisited:scene-highhalls-14:Baby Room Interior Secret (Hang_14) unlocked=false done=false accepted=false
+sceneVisited:scene-highhalls-16:Hang_16 unlocked=true done=true accepted=false
+sceneVisited:scene-highhalls-17b:Hang_17b unlocked=true done=true accepted=false
+sceneVisited:scene-highhalls-06:Hang_06 unlocked=true done=true accepted=false
+sceneVisited:scene-highhalls-06bank:High Halls Rosary Bank (Hang_06_bank) unlocked=false done=false accepted=true
+sceneVisited:scene-highhalls-06b:Hang_06b unlocked=true done=true accepted=false
+sceneVisited:scene-highhalls-04:High Halls Arena (Hang_04) unlocked=false done=false accepted=false
+sceneVisited:scene-highhalls-12:Hang_12 unlocked=true done=true accepted=false
+sceneVisited:scene-cogworkcore-dancers:Cog Dancers (Cog_Dancers) unlocked=true done=true accepted=false
+sceneVisited:scene-cogworkcore-pass:Cog_Pass unlocked=true done=true accepted=false
+sceneVisited:scene-cogworkcore-04:Cogwork Core South Main (Cog_04) unlocked=false done=false accepted=false
+sceneVisited:scene-cogworkcore-07:Cogwork Core East Silk Spool & Gauntlet (Cog_07) unlocked=true done=true accepted=false
+sceneVisited:scene-cogworkcore-06:Cogwork Core East Choral Entrance (Cog_06) unlocked=true done=true accepted=false
+sceneVisited:scene-cogworkcore-05:Cogwork Core West Gauntlet (Cog_05) unlocked=true done=true accepted=false
+sceneVisited:scene-cogworkcore-10:Cogwork Core Second Sentinel (Cog_10) unlocked=true done=true accepted=false
+sceneVisited:scene-cogworkcore-Bench:Cogwork Core Bench & Map (Cog_Bench) unlocked=false done=false accepted=false
+sceneVisited:scene-cogworkcore-08:Cogwork Core North Main (Cog_08) unlocked=false done=false accepted=false
+sceneVisited:scene-cogworkcore-09:Cog_09 unlocked=false done=false accepted=false
+sceneVisited:scene-cogworkcore-09_Destroyed:Cog_09_Destroyed unlocked=false done=false accepted=false
+sceneVisited:scene-cogworkcore-10_Destroyed:Cog_10_Destroyed unlocked=true done=true accepted=false
+sceneVisited:scene-memorium-01:Arborium_01 unlocked=false done=false accepted=false
+sceneVisited:scene-memorium-09:Arborium_09 unlocked=true done=true accepted=false
+sceneVisited:scene-memorium-tube:Arborium_Tube unlocked=true done=true accepted=false
+sceneVisited:scene-memorium-04:Arborium_04 unlocked=false done=false accepted=false
+sceneVisited:scene-memorium-02:Arborium_02 unlocked=false done=false accepted=false
+sceneVisited:scene-memorium-05:Memorium Water Room (Arborium_05) unlocked=true done=true accepted=false
+sceneVisited:scene-memorium-06:Memorium Karak (Arborium_06) unlocked=true done=true accepted=false
+sceneVisited:scene-memorium-07:Memorium Voltnest (Arborium_07) unlocked=true done=true accepted=false
+sceneVisited:scene-memorium-08:BEEG flea (Arborium_08) unlocked=false done=false accepted=false
+sceneVisited:scene-memorium-03:Arborium_03 unlocked=false done=false accepted=false
+sceneVisited:scene-memorium-10:Arborium_10 unlocked=true done=true accepted=false
+sceneVisited:scene-memorium-11:Arborium_11 unlocked=true done=true accepted=false
+sceneVisited:scene-whispering-13:The Stage (Library_13) unlocked=false done=false accepted=true
+sceneVisited:scene-whispering-13b:Library_13b unlocked=true done=true accepted=false
+sceneVisited:scene-whispering-04:Whispering Vaults Hell (Library_04) unlocked=false done=false accepted=false
+sceneVisited:scene-whispering-16:Library_16 unlocked=true done=true accepted=false
+sceneVisited:scene-whispering-01:Whispering Vaults Flea Shaft (Library_01) unlocked=false done=false accepted=false
+sceneVisited:scene-whispering-02:Library_02 unlocked=true done=true accepted=false
+sceneVisited:scene-whispering-03:Grand Bellway Library (Library_03) unlocked=true done=true accepted=false
+sceneVisited:scene-whispering-15:Whispering Vaults Vaultborn Lever (Library_15) unlocked=true done=true accepted=false
+sceneVisited:scene-whispering-14:Whispering Vaults Silkeater (Library_14) unlocked=false done=false accepted=false
+sceneVisited:scene-whispering-08:Whispering Vaults Bench (Library_08) unlocked=true done=true accepted=false
+sceneVisited:scene-whispering-05:Library_05 unlocked=true done=true accepted=false
+sceneVisited:scene-whispering-10:Vaultkeeper Cauldron Entrance (Library_10) unlocked=false done=false accepted=false
+sceneVisited:scene-whispering-06:Whispering Vaults Below Bench (Library_06) unlocked=false done=false accepted=false
+sceneVisited:scene-whispering-07:Whispering Vaults Totally Not White Palace (Library_07) unlocked=true done=true accepted=false
+sceneVisited:scene-putrified-01:Putrified Ducts Entrance (Aqueduct_01) unlocked=false done=false accepted=false
+sceneVisited:scene-putrified-02:Putrified Ducts Tall Room (Aqueduct_02) unlocked=true done=true accepted=false
+sceneVisited:scene-putrified-07:Aqueduct_07 unlocked=false done=false accepted=false
+sceneVisited:scene-putrified-04:Putrified Ducts Connection to Bilewater (Aqueduct_04) unlocked=true done=true accepted=false
+sceneVisited:scene-putrified-huntress:Room_Huntress unlocked=false done=false accepted=false
+sceneVisited:scene-putrified-bellway:Putrified Ducts Bellway (Bellway_Aqueduct) unlocked=false done=false accepted=false
+sceneVisited:scene-putrified-06:Aqueduct_06 unlocked=true done=true accepted=false
+sceneVisited:scene-putrified-08:Putrified Ducts Rosary Room (Aqueduct_08) unlocked=true done=true accepted=false
+sceneVisited:scene-putrified-03:Putrified Ducts Lower Bridge Room (Aqueduct_03) unlocked=false done=false accepted=false
+sceneVisited:scene-putrified-05:Fleatopia (Aqueduct_05) unlocked=false done=false accepted=false
+sceneVisited:scene-cradle-silk-heart-lace:Memory_Silk_Heart_LaceTower unlocked=true done=true accepted=false
+sceneVisited:scene-cradle-silk-tower-destroyed:Song_Tower_Destroyed unlocked=false done=false accepted=false
+sceneVisited:scene-cradle-silk-tower-01:Song_Tower_01 unlocked=true done=true accepted=false
+sceneVisited:scene-cradle-tube-hub:Terminus Ventrica (Tube_Hub) unlocked=false done=false accepted=false
+sceneVisited:scene-cradle-Cradle_01:Cradle_01 unlocked=true done=true accepted=false
+sceneVisited:scene-cradle-Cradle_01_Destroyed:Cradle_01_Destroyed unlocked=true done=true accepted=false
+sceneVisited:scene-cradle-Cradle_02:Cradle_02 unlocked=false done=false accepted=false
+sceneVisited:scene-cradle-Cradle_02b:Cradle_02b unlocked=true done=true accepted=false
+sceneVisited:scene-cradle-Cradle_03:ACT2 GMS Arena (Cradle_03) unlocked=true done=true accepted=false
+sceneVisited:scene-cradle-Cradle_03_Destroyed:Cradle_03_Destroyed unlocked=true done=true accepted=false
+sceneVisited:scene-cradle-Cradle_Destroyed_Challenge_01:Cradle_Destroyed_Challenge_01 unlocked=true done=true accepted=false
+sceneVisited:scene-cradle-Cradle_Destroyed_Challenge_02:Cradle_Destroyed_Challenge_02 unlocked=false done=false accepted=false
+sceneVisited:scene-cradle-Cradle_Destroyed_Challenge_Bench:Cradle_Destroyed_Challenge_Bench unlocked=true done=true accepted=false
+sceneVisited:scene-cradle-Abandoned_town:Abandoned_town unlocked=false done=false accepted=false
+sceneVisited:scene-abyss-Room_Diving_Bell_Abyss:Room_Diving_Bell_Abyss unlocked=true done=true accepted=false
+sceneVisited:scene-abyss-Room_Diving_Bell_Abyss_Fixed:Room_Diving_Bell_Abyss_Fixed unlocked=false done=false accepted=false
+sceneVisited:scene-abyss-Abyss_03:Abyss Landing Zone (Abyss_03) unlocked=false done=false accepted=false
+sceneVisited:scene-abyss-Abyss_02:Abyss_02 unlocked=true done=true accepted=false
+sceneVisited:scene-abyss-Abyss_02b:Abyss_02b unlocked=false done=false accepted=false
+sceneVisited:scene-abyss-Abyss_11:Abyss_11 unlocked=true done=true accepted=false
+sceneVisited:scene-abyss-Abyss_13:Abyss_13 unlocked=true done=true accepted=false
+sceneVisited:scene-abyss-Abyss_09:Abyss Escape (Abyss_09) unlocked=true done=true accepted=false
+sceneVisited:scene-abyss-Abyss_01:Abyss_01 unlocked=false done=false accepted=false
+sceneVisited:scene-abyss-Abyss_04:Abyss_04 unlocked=true done=true accepted=false
+sceneVisited:scene-abyss-Abyss_06:Abyss_06 unlocked=true done=true accepted=false
+sceneVisited:scene-abyss-Abyss_07:Abyss_07 unlocked=true done=true accepted=false
+sceneVisited:scene-abyss-Abyss_12:Abyss_12 unlocked=false done=false accepted=false
+sceneVisited:scene-abyss-Abyss_05:Abyss Lower Big Room (Abyss_05) unlocked=false done=false accepted=false
+sceneVisited:scene-abyss-Last_Dive:Last_Dive unlocked=false done=false accepted=false
+sceneVisited:scene-abyss-Last_Dive_Return:Last_Dive_Return unlocked=true done=true accepted=false
+sceneVisited:scene-abyss-Abyss_Cocoon:Abyss_Cocoon unlocked=true done=true accepted=false
+sceneVisited:scene-abyss-Abyss_08:Abyss_08 unlocked=true done=true accepted=false
+sceneVisited:scene-pharloom-bay-bay01:Bay_01 unlocked=true done=true accepted=false
+sceneVisited:scene-pharloom-bay-bay02:Bay_02 unlocked=true done=true accepted=false
+sceneVisited:scene-pharloom-bay-bay03:Bay_03 unlocked=false done=false accepted=false
+sceneVisited:scene-pharloom-bay-bay04:Bay_04 unlocked=false done=false accepted=false
+sceneVisited:scene-pharloom-bay-bay05:Bay_05 unlocked=false done=false accepted=false
+sceneVisited:scene-pharloom-bay-bay06:Bay_06 unlocked=true done=true accepted=false
+sceneVisited:scene-pharloom-bay-bayhouse:Bay_House unlocked=true done=true accepted=false
+sceneVisited:scene-pharloom-bay-bayshop:Bay_Shop unlocked=true done=true accepted=false
+sceneVisited:scene-drowned-depths-baycave01:Bay_Cave_01 unlocked=false done=false accepted=false
+sceneVisited:scene-drowned-depths-baycave02:Bay_Cave_02 unlocked=true done=true accepted=false
+sceneVisited:scene-drowned-depths-baycave03:Bay_Cave_03 unlocked=true done=true accepted=false
+sceneVisited:scene-drowned-depths-baycave04:Bay_Cave_04 unlocked=true done=true accepted=false
+sceneVisited:scene-drowned-depths-baycave05:Bay_Cave_05 unlocked=false done=false accepted=true
+sceneVisited:scene-drowned-depths-baycave06:Bay_Cave_06 unlocked=true done=true accepted=false
+sceneVisited:scene-drowned-depths-baycave07:Bay_Cave_07 unlocked=false done=false accepted=false
+sceneVisited:scene-drowned-depths-baycave08:Bay_Cave_08 unlocked=false done=false accepted=false
+sceneVisited:scene-drowned-depths-baycave09:Bay_Cave_09 unlocked=true done=true accepted=false
+sceneVisited:scene-drowned-depths-baycave10:Bay_Cave_10 unlocked=true done=true accepted=false
+sceneVisited:scene-drowned-depths-baycave11:Bay_Cave_11 unlocked=false done=false accepted=false
+sceneVisited:scene-drowned-depths-baycave12:Bay_Cave_12 unlocked=false done=false accepted=false
+sceneVisited:scene-drowned-depths-baycavesub:Bay_Cave_Sub unlocked=true done=true accepted=false
+sceneVisited:scene-scourers-fort-bayfort01:Bay_Fort_01 unlocked=false done=false accepted=false
+sceneVisited:scene-scourers-fort-bayfort01b:Bay_Fort_01b unlocked=true done=true accepted=false
+sceneVisited:scene-scourers-fort-bayfort02:Bay_Fort_02 unlocked=true done=true accepted=false
+sceneVisited:scene-scourers-fort-bayfort03:Bay_Fort_03 unlocked=false done=false accepted=false
+sceneVisited:scene-scourers-fort-bayfort04:Bay_Fort_04 unlocked=false done=false accepted=false
+sceneVisited:scene-scourers-fort-bayfort05:Bay_Fort_05 unlocked=false done=false accepted=false
+sceneVisited:scene-scourers-fort-bayfort06:Bay_Fort_06 unlocked=false done=false accepted=true
+sceneVisited:scene-scourers-fort-bayfort07:Bay_Fort_07 unlocked=false done=false accepted=false
+sceneVisited:scene-scourers-fort-bayfort08:Bay_Fort_08 unlocked=true done=true accepted=false
+sceneVisited:scene-scourers-fort-bayfort09:Bay_Fort_09 unlocked=false done=false accepted=false
+sceneVisited:scene-scourers-fort-bayfort10:Bay_Fort_10 unlocked=true done=true accepted=false
+sceneVisited:scene-scourers-fort-bayfort11:Bay_Fort_11 unlocked=true done=true accepted=false
+sceneVisited:scene-scourers-fort-bayfort12:Bay_Fort_12 unlocked=true done=true accepted=false
+sceneVisited:scene-scourers-fort-bayfort13:Bay_Fort_13 unlocked=false done=false accepted=false
+sceneVisited:scene-scourers-fort-bayfort14:Bay_Fort_14 unlocked=false done=false accepted=false
+sceneVisited:scene-scourers-fort-bayfort15:Bay_Fort_15 unlocked=false done=false accepted=false
+sceneVisited:scene-scourers-fort-bayfortsub:Bay_Fort_Sub unlocked=false done=false accepted=false
+sceneVisited:scene-undersea-bayarmada:Bay_Armada unlocked=false done=false accepted=false
+sceneVisited:scene-undersea-bayisland:Bay_Island unlocked=false done=false accepted=true
+sceneVisited:scene-undersea-bayislandbasement:Bay_Island_Basement unlocked=true done=true accepted=false
+sceneVisited:scene-undersea-bayislandbasement03:Bay_Island_Basement_03 unlocked=true done=true accepted=false
+sceneVisited:scene-undersea-bayislandbasementboss:Bay_Island_Basement_boss unlocked=true done=true accepted=false
+sceneVisited:scene-undersea-bayislandclam:Bay_Island_Clam unlocked=false done=false accepted=true
+sceneVisited:scene-undersea-bayislandlab:Bay_Island_Lab unlocked=true done=true accepted=false
+sceneVisited:scene-undersea-bayislandpillars:Bay_Island_Pillars unlocked=false done=false accepted=false
+sceneVisited:scene-undersea-bayislandtavern:Bay_Island_Tavern unlocked=false done=false accepted=false
+sceneVisited:scene-undersea-bayislandtaverninterior:Bay_Island_Tavern_Interior unlocked=true done=true accepted=false
+sceneVisited:scene-undersea-bayislandtest:Bay_Island_Test unlocked=true done=true accepted=false
+sceneVisited:scene-undersea-bayislandtwins:Bay_Island_Twins unlocked=true done=true accepted=false
+sceneVisited:scene-undersea-baymansion:Bay_Mansion unlocked=false done=false accepted=false
+sceneVisited:scene-undersea-baymansionbasement:Bay_Mansion_Basement unlocked=true done=true accepted=false
+sceneVisited:scene-undersea-baymansioninterior:Bay_Mansion_Interior unlocked=false done=false accepted=false
+sceneVisited:scene-undersea-baymansioninteriortop:Bay_Mansion_Interior_top unlocked=false done=false accepted=false
+sceneVisited:scene-undersea-bayraft:Bay_Raft unlocked=true done=true accepted=false
+sceneVisited:scene-undersea-bayship01:Bay_Ship_01 unlocked=true done=true accepted=false
+sceneVisited:scene-undersea-bayship02:Bay_Ship_02 unlocked=false done=false accepted=false
+sceneVisited:scene-undersea-bayship03:Bay_Ship_03 unlocked=true done=true accepted=false
+sceneVisited:scene-undersea-bayship04:Bay_Ship_04 unlocked=false done=false accepted=true
+sceneVisited:scene-undersea-bayship05:Bay_Ship_05 unlocked=true done=true accepted=false
+sceneVisited:scene-undersea-bayship06:Bay_Ship_06 unlocked=false done=false accepted=false
+sceneVisited:scene-undersea-bayship07:Bay_Ship_07 unlocked=false done=false accepted=false
+sceneVisited:scene-undersea-bayship08:Bay_Ship_08 unlocked=false done=false accepted=true
+sceneVisited:scene-undersea-bayship09:Bay_Ship_09 unlocked=true done=true accepted=false
+sceneVisited:scene-undersea-baytreasureisland:Bay_Treasure_Island unlocked=false done=false accepted=false
