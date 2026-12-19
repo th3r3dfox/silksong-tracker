@@ -2,10 +2,10 @@ import {
   getHTMLElement,
   getHTMLElementOfType,
   getHTMLElementsOfType,
-} from "../elements.ts";
-import { getDroppedFileHandle } from "../file-system-access.ts";
-import { dropzone } from "../page-elements.ts";
-import { copyToClipboard, runInBackground, showToast } from "../utils.ts";
+} from "../app/elements.ts";
+import { getDroppedFileHandle } from "../app/file-system-access.ts";
+import { dropzone } from "../app/page-elements.ts";
+import { copyToClipboard, runInBackground, showToast } from "../app/utils.ts";
 import {
   loadDroppedFile,
   loadUnwatchedFile,

@@ -22,24 +22,26 @@ const mocks = vi.hoisted(() => ({
   uploadSaveFile: vi.fn<(file: unknown) => Promise<boolean>>(),
 }));
 
-vi.mock("../elements.ts", () => ({ getHTMLElementOfType: () => mocks.button }));
-vi.mock("../file-handle-store.ts", () => ({
+vi.mock("../app/elements.ts", () => ({
+  getHTMLElementOfType: () => mocks.button,
+}));
+vi.mock("../app/file-handle-store.ts", () => ({
   deleteStoredSaveFileHandle: mocks.deleteStoredSaveFileHandle,
   getStoredSaveFileHandle: mocks.getStoredSaveFileHandle,
   storeSaveFileHandle: mocks.storeSaveFileHandle,
 }));
-vi.mock("../file-system-access.ts", () => ({
+vi.mock("../app/file-system-access.ts", () => ({
   getShowOpenFilePicker: () => vi.fn(),
   hasReadPermission: mocks.hasReadPermission,
   pickSaveFileHandle: vi.fn(),
 }));
-vi.mock("../save-data.ts", () => ({
+vi.mock("../app/save-data.ts", () => ({
   clearLoadedSave: mocks.clearLoadedSave,
   readSaveFile: mocks.readSaveFile,
   showSave: mocks.showSave,
   uploadSaveFile: mocks.uploadSaveFile,
 }));
-vi.mock("../utils.ts", () => ({
+vi.mock("../app/utils.ts", () => ({
   runInBackground: async (promise: Promise<unknown>) => await promise,
   showToast: mocks.showToast,
 }));

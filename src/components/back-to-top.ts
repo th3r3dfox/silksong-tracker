@@ -1,5 +1,5 @@
-import { getHTMLElement } from "../elements.ts";
-import { mainElement } from "../page-elements.ts";
+import { getHTMLElement } from "../app/elements.ts";
+import { mainElement } from "../app/page-elements.ts";
 
 const backToTop = getHTMLElement("back-to-top");
 

@@ -1,16 +1,16 @@
 import type { SaveAnalysis } from "../analysis/analyze-save.ts";
 import { isObtainedIn, matchesMode } from "../analysis/category.ts";
 import { ALL_ITEMS } from "../analysis/items.ts";
-import { getAssetSrc, getItemMapSrc, WORLD_MAPS } from "../asset-paths.ts";
-import { showItemModal } from "../components/item-modal.ts";
-import { createMapPin } from "../components/map-pin.ts";
 import {
   createElement,
   getHTMLElement,
   getHTMLElementOfType,
-} from "../elements.ts";
-import { getActiveAnalysis } from "../manual-marks.ts";
-import { worldMap } from "../page-elements.ts";
+} from "../app/elements.ts";
+import { getActiveAnalysis } from "../app/manual-marks.ts";
+import { worldMap } from "../app/page-elements.ts";
+import { getAssetSrc, getItemMapSrc, WORLD_MAPS } from "../asset-paths.ts";
+import { showItemModal } from "../components/item-modal.ts";
+import { createMapPin } from "../components/map-pin.ts";
 import { formatSlug, fuzzyMatch } from "../strings.ts";
 import type { Item } from "../types/Item.ts";
 

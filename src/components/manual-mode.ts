@@ -1,7 +1,7 @@
-import { getHTMLElementOfType } from "../elements.ts";
-import { refreshProgress } from "../events.ts";
-import { copySaveProgressToMarks, setManualMode } from "../manual-marks.ts";
-import { showToast } from "../utils.ts";
+import { getHTMLElementOfType } from "../app/elements.ts";
+import { refreshProgress } from "../app/events.ts";
+import { copySaveProgressToMarks, setManualMode } from "../app/manual-marks.ts";
+import { showToast } from "../app/utils.ts";
 import { initStoredCheckbox } from "./stored-checkbox.ts";
 
 const LOCAL_STORAGE_KEY = "manualMode";

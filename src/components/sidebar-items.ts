@@ -8,10 +8,10 @@ import {
   getHTMLElement,
   getHTMLElements,
   getHTMLElementsOfType,
-} from "../elements.ts";
-import { mainElement } from "../page-elements.ts";
-import type { Tab } from "../render-tab.ts";
-import { renderActiveTab, setActiveTab, TABS } from "../render-tab.ts";
+} from "../app/elements.ts";
+import { mainElement } from "../app/page-elements.ts";
+import type { Tab } from "../app/render-tab.ts";
+import { renderActiveTab, setActiveTab, TABS } from "../app/render-tab.ts";
 
 const LOCAL_STORAGE_KEY = "activeTab";
 

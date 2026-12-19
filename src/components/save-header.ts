@@ -1,7 +1,7 @@
+import { createImage, getHTMLElement } from "../app/elements.ts";
+import { onProgressChanged } from "../app/events.ts";
+import { getLoadedSave } from "../app/save-store.ts";
 import { getAssetSrc } from "../asset-paths.ts";
-import { createImage, getHTMLElement } from "../elements.ts";
-import { onProgressChanged } from "../events.ts";
-import { getLoadedSave } from "../save-store.ts";
 import { formatPlayTime } from "../strings.ts";
 
 const shardsValue = getHTMLElement("shards-value");

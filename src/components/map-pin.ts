@@ -1,4 +1,4 @@
-import { createImage } from "../elements.ts";
+import { createImage } from "../app/elements.ts";
 import type { Item } from "../types/Item.ts";
 
 /** Creates a pin placed at the item's position on its map. */

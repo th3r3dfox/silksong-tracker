@@ -4,6 +4,14 @@ import {
 } from "../analysis/category.ts";
 import { formatPercent } from "../analysis/completion.ts";
 import { CATEGORY_GROUPS, getItemKey } from "../analysis/items.ts";
+import { createElement, getHTMLElement } from "../app/elements.ts";
+import { notifyProgressChanged, onReachabilityLoaded } from "../app/events.ts";
+import {
+  getActiveAnalysis,
+  isManualMode,
+  toggleManualItem,
+} from "../app/manual-marks.ts";
+import { getActiveOutOfReachKeys } from "../app/out-of-reach.ts";
 import { getActFilter } from "../components/acts-dropdown.ts";
 import { getAreaFilter } from "../components/area-filter.ts";
 import { createItemCard, initItemCardEvents } from "../components/item-card.ts";
@@ -18,14 +26,6 @@ import {
   observeVirtualBlock,
   resetVirtualBlocks,
 } from "../components/virtual-blocks.ts";
-import { createElement, getHTMLElement } from "../elements.ts";
-import { notifyProgressChanged, onReachabilityLoaded } from "../events.ts";
-import {
-  getActiveAnalysis,
-  isManualMode,
-  toggleManualItem,
-} from "../manual-marks.ts";
-import { getActiveOutOfReachKeys } from "../out-of-reach.ts";
 import type { Act } from "../types/Act.ts";
 import type { Category } from "../types/Category.ts";
 import type { Item } from "../types/Item.ts";

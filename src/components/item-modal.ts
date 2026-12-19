@@ -1,7 +1,7 @@
 import { getItemResultIn } from "../analysis/category.ts";
+import { createElement, createImage, getHTMLElement } from "../app/elements.ts";
+import { getActiveAnalysis } from "../app/manual-marks.ts";
 import { getAssetSrc, getItemMapSrc } from "../asset-paths.ts";
-import { createElement, createImage, getHTMLElement } from "../elements.ts";
-import { getActiveAnalysis } from "../manual-marks.ts";
 import type { Item } from "../types/Item.ts";
 import { createMapPin } from "./map-pin.ts";
 import { initModalClose } from "./modal.ts";

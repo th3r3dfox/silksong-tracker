@@ -1,10 +1,10 @@
-import type { SaveAnalysis } from "./analysis/analyze-save.ts";
+import type { SaveAnalysis } from "../analysis/analyze-save.ts";
 import {
   analyzeManualMarks,
   getObtainedItemKeys,
   setManualMark,
-} from "./analysis/analyze-save.ts";
-import { migrateManualKey } from "./analysis/migrate-manual-key.ts";
+} from "../analysis/analyze-save.ts";
+import { migrateManualKey } from "../analysis/migrate-manual-key.ts";
 import { getLoadedSave } from "./save-store.ts";
 import { readStoredArray } from "./utils.ts";
 

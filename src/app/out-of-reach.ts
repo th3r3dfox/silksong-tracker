@@ -1,5 +1,5 @@
-import type { SaveAnalysis } from "./analysis/analyze-save.ts";
-import type { getOutOfReachItemKeys } from "./analysis/reachability.ts";
+import type { SaveAnalysis } from "../analysis/analyze-save.ts";
+import type { getOutOfReachItemKeys } from "../analysis/reachability.ts";
 import { notifyReachabilityLoaded } from "./events.ts";
 import { getActiveAnalysis } from "./manual-marks.ts";
 import { getLoadedSave } from "./save-store.ts";
@@ -15,7 +15,7 @@ const cache = new WeakMap<SaveAnalysis, ReadonlySet<string>>();
 async function loadReachability() {
   loading = true;
   try {
-    const reachability = await import("./analysis/reachability.ts");
+    const reachability = await import("../analysis/reachability.ts");
     getKeys = reachability.getOutOfReachItemKeys;
   } finally {
     // If the download failed, the next render tries again.

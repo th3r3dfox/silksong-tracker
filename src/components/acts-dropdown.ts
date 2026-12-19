@@ -1,9 +1,9 @@
 import { assertDefined, includes, parseIntSafe } from "complete-common";
-import { getHTMLElement, getHTMLElementsOfType } from "../elements.ts";
-import { requestRender } from "../events.ts";
+import { getHTMLElement, getHTMLElementsOfType } from "../app/elements.ts";
+import { requestRender } from "../app/events.ts";
+import { readStoredArray } from "../app/utils.ts";
 import type { Act } from "../types/Act.ts";
 import { ACTS } from "../types/Act.ts";
-import { readStoredArray } from "../utils.ts";
 
 const LOCAL_STORAGE_KEY = "actsDropdown";
 

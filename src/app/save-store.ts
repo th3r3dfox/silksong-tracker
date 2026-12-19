@@ -1,6 +1,6 @@
 import type { ReadonlyRecord } from "complete-common";
-import type { SaveAnalysis } from "./analysis/analyze-save.ts";
-import type { SaveContext } from "./analysis/save-context.ts";
+import type { SaveAnalysis } from "../analysis/analyze-save.ts";
+import type { SaveContext } from "../analysis/save-context.ts";
 
 export interface LoadedSave {
   /** The decoded save file, for the Raw Save tab. */

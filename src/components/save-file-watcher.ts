@@ -2,25 +2,25 @@
 // again later. This is used to reload the save with one click (even after the page is reopened) and
 // to update the progress automatically whenever the game writes the save.
 
-import { getHTMLElementOfType } from "../elements.ts";
+import { getHTMLElementOfType } from "../app/elements.ts";
 import {
   deleteStoredSaveFileHandle,
   getStoredSaveFileHandle,
   storeSaveFileHandle,
-} from "../file-handle-store.ts";
-import type { ShowOpenFilePicker } from "../file-system-access.ts";
+} from "../app/file-handle-store.ts";
+import type { ShowOpenFilePicker } from "../app/file-system-access.ts";
 import {
   getShowOpenFilePicker,
   hasReadPermission,
   pickSaveFileHandle,
-} from "../file-system-access.ts";
+} from "../app/file-system-access.ts";
 import {
   clearLoadedSave,
   readSaveFile,
   showSave,
   uploadSaveFile,
-} from "../save-data.ts";
-import { runInBackground, showToast } from "../utils.ts";
+} from "../app/save-data.ts";
+import { runInBackground, showToast } from "../app/utils.ts";
 
 /** How often the save file is checked for changes. */
 const POLL_INTERVAL_MS = 2000;

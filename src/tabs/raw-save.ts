@@ -1,8 +1,8 @@
 import loader from "@monaco-editor/loader";
 import type * as monaco from "monaco-editor";
-import { createElement, getHTMLElement } from "../elements.ts";
-import { getLoadedSave } from "../save-store.ts";
-import { copyToClipboard, runInBackground, showToast } from "../utils.ts";
+import { createElement, getHTMLElement } from "../app/elements.ts";
+import { getLoadedSave } from "../app/save-store.ts";
+import { copyToClipboard, runInBackground, showToast } from "../app/utils.ts";
 
 const rawSaveDataCopy = getHTMLElement("raw-save-data-copy");
 const rawSaveJsonDataDownload = getHTMLElement("raw-save-json-data-download");

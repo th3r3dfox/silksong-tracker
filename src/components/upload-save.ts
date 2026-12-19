@@ -1,5 +1,5 @@
-import { getHTMLElement } from "../elements.ts";
-import { dropzone } from "../page-elements.ts";
+import { getHTMLElement } from "../app/elements.ts";
+import { dropzone } from "../app/page-elements.ts";
 import { showUploadOverlay } from "./upload-overlay.ts";
 
 const uploadSave = getHTMLElement("upload-save");

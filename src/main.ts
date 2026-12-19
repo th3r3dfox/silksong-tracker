@@ -1,3 +1,4 @@
+import { initRenderTab, renderActiveTab } from "./app/render-tab.ts";
 import { initActsDropdown } from "./components/acts-dropdown.ts";
 import { initAreaFilter } from "./components/area-filter.ts";
 import { initBackToTop } from "./components/back-to-top.ts";
@@ -14,7 +15,6 @@ import { initSidebarItems } from "./components/sidebar-items.ts";
 import { initTopbar } from "./components/topbar.ts";
 import { initUploadModal } from "./components/upload-modal.ts";
 import { initUploadSave } from "./components/upload-save.ts";
-import { initRenderTab, renderActiveTab } from "./render-tab.ts";
 import { initMapTab } from "./tabs/map.ts";
 import { initProgressTab } from "./tabs/progress.ts";
 import { initRawSaveData } from "./tabs/raw-save.ts";

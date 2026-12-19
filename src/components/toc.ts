@@ -1,4 +1,4 @@
-import { createElement, getHTMLElement } from "../elements.ts";
+import { createElement, getHTMLElement } from "../app/elements.ts";
 import { createHeadingId } from "../strings.ts";
 
 // DOM elements are mutable.

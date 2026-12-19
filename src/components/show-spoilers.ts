@@ -1,5 +1,5 @@
-import { getHTMLElementOfType } from "../elements.ts";
-import { requestRender } from "../events.ts";
+import { getHTMLElementOfType } from "../app/elements.ts";
+import { requestRender } from "../app/events.ts";
 import { initStoredCheckbox } from "./stored-checkbox.ts";
 
 export const showSpoilers = getHTMLElementOfType(

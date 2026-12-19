@@ -1,12 +1,12 @@
-import { analyzeSave } from "./analysis/analyze-save.ts";
-import { createSaveContext } from "./analysis/save-context.ts";
+import { analyzeSave } from "../analysis/analyze-save.ts";
+import { createSaveContext } from "../analysis/save-context.ts";
 import {
   hideUploadOverlay,
   showUploadOverlay,
-} from "./components/upload-overlay.ts";
+} from "../components/upload-overlay.ts";
+import { readSilksongSave } from "../save-parser.ts";
 import { refreshProgress } from "./events.ts";
 import { mainElement } from "./page-elements.ts";
-import { readSilksongSave } from "./save-parser.ts";
 import type { LoadedSave } from "./save-store.ts";
 import { setLoadedSave } from "./save-store.ts";
 import { showToast } from "./utils.ts";

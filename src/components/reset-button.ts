@@ -1,12 +1,12 @@
-import { getHTMLElementOfType } from "../elements.ts";
-import { onProgressChanged, refreshProgress } from "../events.ts";
+import { getHTMLElementOfType } from "../app/elements.ts";
+import { onProgressChanged, refreshProgress } from "../app/events.ts";
 import {
   clearManualItems,
   hasManualMarks,
   isManualMode,
-} from "../manual-marks.ts";
-import { getLoadedSave } from "../save-store.ts";
-import { showToast } from "../utils.ts";
+} from "../app/manual-marks.ts";
+import { getLoadedSave } from "../app/save-store.ts";
+import { showToast } from "../app/utils.ts";
 import { clearSaveFile } from "./save-file-watcher.ts";
 
 const clearDataBtn = getHTMLElementOfType("clear-data-btn", HTMLButtonElement);

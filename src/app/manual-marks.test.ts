@@ -1,7 +1,7 @@
 import { beforeEach, describe, expect, test, vi } from "vitest";
-import { analyzeSave, getObtainedItemKeys } from "./analysis/analyze-save.ts";
-import { createSaveContext } from "./analysis/save-context.ts";
-import { createSyntheticSave } from "./analysis/test-fixtures.ts";
+import { analyzeSave, getObtainedItemKeys } from "../analysis/analyze-save.ts";
+import { createSaveContext } from "../analysis/save-context.ts";
+import { createSyntheticSave } from "../analysis/test-fixtures.ts";
 import type { LoadedSave } from "./save-store.ts";
 
 const STORAGE_KEY = "manualCollected";

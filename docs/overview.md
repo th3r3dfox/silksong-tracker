@@ -19,6 +19,7 @@ silksong-tracker/
 │   ├── save-decoder.ts     # Binary decoding and AES decryption
 │   ├── save-parser.ts      # Save validation with Zod
 │   ├── analysis/           # Turns a save into the status of every item (no DOM)
+│   ├── app/                # State of the app, and helpers for the DOM and the browser
 │   ├── components/         # Header, sidebar, modals and other UI pieces
 │   ├── tabs/               # Progress, Map, Raw Save and Credits tabs
 │   ├── types/              # Zod schema and types of the data files
@@ -154,4 +155,4 @@ Items that cannot be reached yet with what the save has are marked with a lock i
 - `src/analysis/logic-schema.ts` defines the format of these files.
 - `src/analysis/logic-solver.ts` solves the logic for the items that are had. `compile-logic` also uses it, to leave out what cannot be reached even with every item.
 - `src/analysis/reachability.ts` reads those items from the save and applies the result to the tracker items. An item linked to locations is out of reach if none of them can be reached. Any other item with a scene is out of reach if no part of its room can be reached. Items the logic knows nothing about are never marked.
-- `src/out-of-reach.ts` downloads the logic the first time there is progress to show, so the lock icons can appear shortly after the items.
+- `src/app/out-of-reach.ts` downloads the logic the first time there is progress to show, so the lock icons can appear shortly after the items.

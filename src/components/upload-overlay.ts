@@ -1,4 +1,4 @@
-import { getHTMLElement } from "../elements.ts";
+import { getHTMLElement } from "../app/elements.ts";
 import { initModalClose } from "./modal.ts";
 
 const uploadOverlay = getHTMLElement("upload-overlay");
