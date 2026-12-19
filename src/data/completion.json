@@ -1146,7 +1146,7 @@
         {
           "act": 3,
           "area": "Shellwood",
-          "description": "Reward for defeating Nyleth in Shellwood. (This is missable since you can only get one heart-related memento.)",
+          "description": "Reward for defeating Nyleth in Shellwood. (This is missable since you can only get one heart-related memento per save file.)",
           "flag": "Flower Heart",
           "group": "BossHeart",
           "icon": "completion/Heart_Flower.png",

@@ -1351,7 +1351,7 @@
     },
     {
       "completionPercent": 1,
-      "description": "Limited use consumable tools that require Shell Shards to be replenished at Benches.",
+      "description": "Limited-use consumable tools that require Shell Shards to be replenished at Benches.",
       "items": [
         {
           "act": 1,

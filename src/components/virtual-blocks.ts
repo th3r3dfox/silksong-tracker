@@ -26,7 +26,7 @@ export interface VirtualBlock {
   readonly section: HTMLElement;
   readonly subgrid: HTMLElement;
   mounted: boolean;
-  /** The number of cards, used to estimate the height while the block was never rendered. */
+  /** The number of cards, used to estimate the height while the block has never been rendered. */
   cardCount: number;
   readonly render: (block: VirtualBlock) => void;
 }

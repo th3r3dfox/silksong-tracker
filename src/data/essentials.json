@@ -1128,7 +1128,7 @@
         {
           "act": 2,
           "area": "Underworks",
-          "description": "Underworks. Can't be initially reached from Underworks. Can be reached after passing a passage from Wisp Thicket and a challenging area with saw cubes.",
+          "description": "Underworks. Can't be initially reached from Underworks. Can be reached through a passage from Wisp Thicket and a challenging area with saw cubes.",
           "flag": "SavedFlea_Under_23",
           "icon": "icons/fleas.png",
           "id": "lost-flea-18",

@@ -150,7 +150,7 @@ async function reloadSaveFile() {
     return;
   }
 
-  // The same can happen while the file was being read.
+  // The same may have happened while the file was being read.
   if (watchedHandle !== handle) {
     return;
   }
