@@ -154,5 +154,6 @@ Items that cannot be reached yet with what the save has are marked with a lock i
 - `src/data/logic/locations.json` links tracker items to the randomizer locations that are the same in-game check.
 - `src/analysis/logic-schema.ts` defines the format of these files.
 - `src/analysis/logic-solver.ts` solves the logic for the items that are had. `compile-logic` also uses it, to leave out what cannot be reached even with every item.
+- `scripts/fold-logic.ts` folds what is always or never met into constants, and `scripts/logic-compiler.ts` turns the rest into the compact form.
 - `src/analysis/reachability.ts` reads those items from the save and applies the result to the tracker items. An item linked to locations is out of reach if none of them can be reached. Any other item with a scene is out of reach if no part of its room can be reached. Items the logic knows nothing about are never marked.
 - `src/app/out-of-reach.ts` downloads the logic the first time there is progress to show, so the lock icons can appear shortly after the items.
