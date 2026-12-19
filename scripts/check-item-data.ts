@@ -12,6 +12,7 @@ import { getFilePathsInDirectory, readFile } from "complete-node";
 import { globby } from "globby";
 import path from "node:path";
 import { z } from "zod";
+import { AREAS } from "../src/analysis/areas.ts";
 import { ALL_ITEMS, getItemKey } from "../src/analysis/items.ts";
 import { dataFileSchema } from "../src/types/Category.ts";
 import type { Item } from "../src/types/Item.ts";
@@ -93,6 +94,31 @@ export async function checkItemImages(): Promise<void> {
   }
 }
 
+/** The schema accepts any text for these, and a typo would otherwise not be noticed. */
+function checkItemReferences(items: readonly Item[], filePath: string) {
+  const toolIDs = new ReadonlySet(
+    items.filter((item) => item.type === "tool").map((item) => item.id),
+  );
+
+  for (const item of items) {
+    if (item.area !== undefined && !AREAS.includes(item.area)) {
+      throw new Error(
+        `Item "${item.id}" in file "${filePath}" has an area that is not in the Rooms list: ${item.area}`,
+      );
+    }
+
+    if (
+      item.type === "tool"
+      && item.upgradeOf !== undefined
+      && !toolIDs.has(item.upgradeOf)
+    ) {
+      throw new Error(
+        `Item "${item.id}" in file "${filePath}" is an upgrade of a tool that does not exist in that file: ${item.upgradeOf}`,
+      );
+    }
+  }
+}
+
 export async function checkJSONFiles(): Promise<void> {
   const jsonFilePaths = await getDataJSONFilePaths();
 
@@ -113,6 +139,7 @@ export async function checkJSONFiles(): Promise<void> {
         (category) => category.items,
       );
       checkUniqueItemIDs(items, jsonFilePath);
+      checkItemReferences(items, jsonFilePath);
 
       return {
         filePath: jsonFilePath,
