@@ -67,7 +67,8 @@
                     "mapViewer": {
                       "additionalProperties": false,
                       "properties": {
-                        "src": {
+                        "map": {
+                          "const": "rooms",
                           "type": "string"
                         },
                         "x": {
@@ -149,7 +150,8 @@
                     "mapViewer": {
                       "additionalProperties": false,
                       "properties": {
-                        "src": {
+                        "map": {
+                          "const": "rooms",
                           "type": "string"
                         },
                         "x": {
@@ -234,7 +236,8 @@
                     "mapViewer": {
                       "additionalProperties": false,
                       "properties": {
-                        "src": {
+                        "map": {
+                          "const": "rooms",
                           "type": "string"
                         },
                         "x": {
@@ -325,7 +328,8 @@
                     "mapViewer": {
                       "additionalProperties": false,
                       "properties": {
-                        "src": {
+                        "map": {
+                          "const": "rooms",
                           "type": "string"
                         },
                         "x": {
@@ -408,7 +412,8 @@
                     "mapViewer": {
                       "additionalProperties": false,
                       "properties": {
-                        "src": {
+                        "map": {
+                          "const": "rooms",
                           "type": "string"
                         },
                         "x": {
@@ -584,7 +589,8 @@
                     "mapViewer": {
                       "additionalProperties": false,
                       "properties": {
-                        "src": {
+                        "map": {
+                          "const": "rooms",
                           "type": "string"
                         },
                         "x": {
@@ -666,7 +672,8 @@
                     "mapViewer": {
                       "additionalProperties": false,
                       "properties": {
-                        "src": {
+                        "map": {
+                          "const": "rooms",
                           "type": "string"
                         },
                         "x": {
@@ -752,7 +759,8 @@
                     "mapViewer": {
                       "additionalProperties": false,
                       "properties": {
-                        "src": {
+                        "map": {
+                          "const": "rooms",
                           "type": "string"
                         },
                         "x": {
@@ -853,7 +861,8 @@
                     "mapViewer": {
                       "additionalProperties": false,
                       "properties": {
-                        "src": {
+                        "map": {
+                          "const": "rooms",
                           "type": "string"
                         },
                         "x": {
@@ -938,7 +947,8 @@
                     "mapViewer": {
                       "additionalProperties": false,
                       "properties": {
-                        "src": {
+                        "map": {
+                          "const": "rooms",
                           "type": "string"
                         },
                         "x": {
@@ -1026,7 +1036,8 @@
                     "mapViewer": {
                       "additionalProperties": false,
                       "properties": {
-                        "src": {
+                        "map": {
+                          "const": "rooms",
                           "type": "string"
                         },
                         "x": {
@@ -1117,7 +1128,8 @@
                     "mapViewer": {
                       "additionalProperties": false,
                       "properties": {
-                        "src": {
+                        "map": {
+                          "const": "rooms",
                           "type": "string"
                         },
                         "x": {
@@ -1206,7 +1218,8 @@
                     "mapViewer": {
                       "additionalProperties": false,
                       "properties": {
-                        "src": {
+                        "map": {
+                          "const": "rooms",
                           "type": "string"
                         },
                         "x": {
@@ -1294,7 +1307,8 @@
                     "mapViewer": {
                       "additionalProperties": false,
                       "properties": {
-                        "src": {
+                        "map": {
+                          "const": "rooms",
                           "type": "string"
                         },
                         "x": {
@@ -1383,7 +1397,8 @@
                     "mapViewer": {
                       "additionalProperties": false,
                       "properties": {
-                        "src": {
+                        "map": {
+                          "const": "rooms",
                           "type": "string"
                         },
                         "x": {
@@ -1520,7 +1535,8 @@
                     "mapViewer": {
                       "additionalProperties": false,
                       "properties": {
-                        "src": {
+                        "map": {
+                          "const": "rooms",
                           "type": "string"
                         },
                         "x": {

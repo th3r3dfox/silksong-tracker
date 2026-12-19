@@ -14,6 +14,7 @@ import path from "node:path";
 import { z } from "zod";
 import { AREAS } from "../src/analysis/areas.ts";
 import { ALL_ITEMS, getItemKey } from "../src/analysis/items.ts";
+import { WORLD_MAPS } from "../src/asset-paths.ts";
 import { dataFileSchema } from "../src/types/Category.ts";
 import type { Item } from "../src/types/Item.ts";
 import { REPO_ROOT } from "./constants.ts";
@@ -67,29 +68,29 @@ export async function checkDataSchemaIsUpToDate(): Promise<void> {
 
 /** The browser shows a placeholder for a missing icon, so it would not be noticed otherwise. */
 export async function checkItemImages(): Promise<void> {
-  const publicPath = path.join(REPO_ROOT, "public");
-  const filePaths = await globby("assets/**", { cwd: publicPath });
-  const publicFiles = new ReadonlySet(filePaths);
+  const assetsPath = path.join(REPO_ROOT, "public", "assets");
+  const filePaths = await globby("**", { cwd: assetsPath });
+  const assetFiles = new ReadonlySet(filePaths);
 
-  const missing = new Set<string>();
+  const paths = new Set<string>(
+    Object.values(WORLD_MAPS).map((worldMap) => worldMap.path),
+  );
   for (const item of ALL_ITEMS) {
-    const { icon, mapViewer } = item;
+    const { icon } = item;
     if (icon === PLACEHOLDER_ICON) {
       throw new Error(
         `Item "${getItemKey(item)}" uses the placeholder icon, which is only for icons that fail to load. Please add a real icon for it.`,
       );
     }
 
-    for (const src of [`assets/${icon}`, mapViewer?.src]) {
-      if (src !== undefined && !publicFiles.has(src)) {
-        missing.add(src);
-      }
-    }
+    paths.add(icon);
   }
 
-  if (missing.size > 0) {
+  const missing = [...paths].filter((assetPath) => !assetFiles.has(assetPath));
+
+  if (missing.length > 0) {
     throw new Error(
-      `Images of items that do not exist in "public": ${[...missing].join(", ")}`,
+      `Images that do not exist in "public/assets": ${missing.join(", ")}`,
     );
   }
 }

@@ -123,7 +123,7 @@ await lintCommands(import.meta.dirname, [
   // Ensure that the JSON files match the data schema and adhere to certain quality standards.
   ["check JSON files", checkJSONFiles()],
 
-  // Ensure that the icon and the map of every item exist.
+  // Ensure that the icon of every item and the world maps exist.
   ["check item images", checkItemImages()],
 
   // Ensure that the CSS does not contain selectors that nothing uses.

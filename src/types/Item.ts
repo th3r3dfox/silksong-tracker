@@ -9,8 +9,8 @@ const url = z.string().regex(/^https?:\/\/[^\s%]+$/v);
 
 const mapViewer = z
   .strictObject({
-    /** Defaults to the world map. */
-    src: z.string().optional(),
+    /** The map that the position is on. Defaults to the Act 3 map. */
+    map: z.literal("rooms").optional(),
     x: z.number(),
     y: z.number(),
   })

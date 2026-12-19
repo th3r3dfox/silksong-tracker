@@ -1,12 +1,7 @@
 import type { SaveAnalysis } from "../analysis/analyze-save.ts";
 import { isObtainedIn, matchesMode } from "../analysis/category.ts";
 import { ALL_ITEMS } from "../analysis/items.ts";
-import {
-  getAssetSrc,
-  getItemMapSrc,
-  getMapSrc,
-  WORLD_MAPS,
-} from "../asset-paths.ts";
+import { getAssetSrc, getItemMapSrc, WORLD_MAPS } from "../asset-paths.ts";
 import { showItemModal } from "../components/item-modal.ts";
 import { createMapPin } from "../components/map-pin.ts";
 import {
@@ -171,9 +166,9 @@ export function initWorldMapPins(): void {
   // The pins depend on which map image is shown.
   worldMap.addEventListener("load", updateWorldMapPins);
 
-  for (const { label, src } of WORLD_MAPS) {
+  for (const { label, path } of Object.values(WORLD_MAPS)) {
     const option = createElement("option", "", label);
-    option.value = getMapSrc(src);
+    option.value = getAssetSrc(path);
     mapActSelector.append(option);
   }
   mapActSelector.addEventListener("change", showSelectedMap);
