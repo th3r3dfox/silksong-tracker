@@ -120,9 +120,7 @@
         >
           Wiki
         </a>
-        <a href="/silksong-tracker/guides/" class="sidebar-wiki-btn">
-          Guides
-        </a>
+        <a href="%BASE_URL%/guides/" class="sidebar-wiki-btn"> Guides </a>
       </div>
       <div class="sidebar-actions">
         <a
@@ -350,8 +348,8 @@
               </p>
               <p>
                 Looking for where something is? The
-                <a href="/silksong-tracker/guides/">guides</a> list every
-                collectible, boss and upgrade with its location.
+                <a href="%BASE_URL%/guides/">guides</a> list every collectible,
+                boss and upgrade with its location.
               </p>
             </div>
 
@@ -423,17 +421,7 @@
           <h2>Interactive Map</h2>
           <div class="map-controls">
             <label for="map-act-select">Select Map:</label>
-            <select id="map-act-select" aria-label="Select map act">
-              <option
-                value="/silksong-tracker/assets/ui/labelled_map_act3.webp"
-                selected
-              >
-                Act 3
-              </option>
-              <option value="/silksong-tracker/assets/ui/scene's_name_map.webp">
-                Room Names
-              </option>
-            </select>
+            <select id="map-act-select" aria-label="Select map act"></select>
           </div>
 
           <div id="map-wrapper" class="map-wrapper">
@@ -441,8 +429,7 @@
               <div id="world-map-inner" class="world-map-inner">
                 <img
                   id="world-map"
-                  src="/assets/ui/labelled_map_act3.webp"
-                  alt="Map of Pharloom - Act 3"
+                  alt="Map of Pharloom"
                   loading="lazy"
                   draggable="false"
                 />

@@ -4,7 +4,8 @@ import { ALL_ITEMS } from "../analysis/items.ts";
 import {
   getAssetSrc,
   getItemMapSrc,
-  resolveMapImageSrc,
+  getMapSrc,
+  WORLD_MAPS,
 } from "../asset-paths.ts";
 import { showItemModal } from "../components/item-modal.ts";
 import { createMapPin } from "../components/map-pin.ts";
@@ -34,21 +35,20 @@ let categoryFilters: readonly HTMLInputElement[] = [];
 
 const pinItems = new WeakMap<Element, Item>();
 
+/** The URL of the selected map image. */
+let currentMapSrc = "";
+
 /** The progress and the map image that the current pins were rendered for. */
 let renderedFor:
   | { readonly analysis: SaveAnalysis | undefined; readonly mapSrc: string }
   | undefined;
-
-function getCurrentMapSrc(): string {
-  return resolveMapImageSrc(worldMap.getAttribute("src") ?? "");
-}
 
 /** Renders the pins again if the progress or the map image changed since the last time. */
 export function updateWorldMapPins(): void {
   if (
     renderedFor === undefined
     || renderedFor.analysis !== getActiveAnalysis()
-    || renderedFor.mapSrc !== getCurrentMapSrc()
+    || renderedFor.mapSrc !== currentMapSrc
   ) {
     renderWorldMapPins();
   }
@@ -57,7 +57,6 @@ export function updateWorldMapPins(): void {
 function renderWorldMapPins() {
   mapPinsOverlay.replaceChildren();
 
-  const currentResolved = getCurrentMapSrc();
   const searchTerm = mapSearch.value.trim().toLowerCase();
 
   const activeFilters = new Set(
@@ -69,7 +68,7 @@ function renderWorldMapPins() {
   const analysis = getActiveAnalysis();
   renderedFor = {
     analysis,
-    mapSrc: currentResolved,
+    mapSrc: currentMapSrc,
   };
   let matchCount = 0;
 
@@ -88,7 +87,7 @@ function renderWorldMapPins() {
 
     if (
       item.mapViewer === undefined
-      || getItemMapSrc(item.mapViewer) !== currentResolved
+      || getItemMapSrc(item.mapViewer) !== currentMapSrc
     ) {
       continue;
     }
@@ -169,18 +168,21 @@ export function initWorldMapPins(): void {
     setAllFilters(true);
   });
 
-  const setMapFromSelect = () => {
-    worldMap.src = resolveMapImageSrc(mapActSelector.value);
-    const selectedLabel = mapActSelector.selectedOptions[0]?.text.trim() ?? "";
-    worldMap.alt = `Map of Pharloom - ${selectedLabel}`;
-  };
-
-  mapActSelector.addEventListener("change", setMapFromSelect);
-
   // The pins depend on which map image is shown.
   worldMap.addEventListener("load", updateWorldMapPins);
 
-  if (!worldMap.complete) {
-    setMapFromSelect();
+  for (const { label, src } of WORLD_MAPS) {
+    const option = createElement("option", "", label);
+    option.value = getMapSrc(src);
+    mapActSelector.append(option);
   }
+  mapActSelector.addEventListener("change", showSelectedMap);
+  showSelectedMap();
+}
+
+function showSelectedMap() {
+  currentMapSrc = mapActSelector.value;
+  worldMap.src = currentMapSrc;
+  const selectedLabel = mapActSelector.selectedOptions[0]?.text ?? "";
+  worldMap.alt = `Map of Pharloom - ${selectedLabel}`;
 }
