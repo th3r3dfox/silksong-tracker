@@ -13,10 +13,13 @@ const mocks = vi.hoisted(() => ({
   clearAllData: vi.fn(),
   deleteStoredSaveFileHandle: vi.fn<() => Promise<void>>(),
   getStoredSaveFileHandle: vi.fn<() => Promise<unknown>>(),
-  handleSaveFile: vi.fn<(file: unknown, source?: string) => Promise<boolean>>(),
   hasReadPermission: vi.fn<() => Promise<boolean>>(),
+  readSaveFile:
+    vi.fn<(file: unknown) => Promise<{ save?: unknown; error?: string }>>(),
+  showSave: vi.fn<(save: unknown, message: string) => void>(),
   showToast: vi.fn(),
   storeSaveFileHandle: vi.fn<() => Promise<void>>(),
+  uploadSaveFile: vi.fn<(file: unknown) => Promise<boolean>>(),
 }));
 
 vi.mock("../elements.ts", () => ({ getHTMLElementOfType: () => mocks.button }));
@@ -32,7 +35,9 @@ vi.mock("../file-system-access.ts", () => ({
 }));
 vi.mock("../save-data.ts", () => ({
   clearAllData: mocks.clearAllData,
-  handleSaveFile: mocks.handleSaveFile,
+  readSaveFile: mocks.readSaveFile,
+  showSave: mocks.showSave,
+  uploadSaveFile: mocks.uploadSaveFile,
 }));
 vi.mock("../utils.ts", () => ({
   runInBackground: async (promise: Promise<unknown>) => await promise,
@@ -64,7 +69,6 @@ async function openPageWithFile(handle: FakeHandle) {
     undefined,
     Promise.resolve(handle as unknown as FileSystemHandle),
   );
-  mocks.handleSaveFile.mockClear();
   return watcher;
 }
 
@@ -76,6 +80,18 @@ function delayNextRead(handle: FakeHandle) {
   handle.getFile.mockReturnValueOnce(promise);
   return async () => {
     resolve({ lastModified: 2 });
+    await vi.advanceTimersByTimeAsync(0);
+  };
+}
+
+/** Makes the next decoding of a save wait until the returned function is called. */
+function delayNextDecode() {
+  const { promise, resolve } = Promise.withResolvers<{ save: unknown }>();
+  mocks.readSaveFile.mockReturnValueOnce(promise);
+  return async () => {
+    resolve({
+      save: {},
+    });
     await vi.advanceTimersByTimeAsync(0);
   };
 }
@@ -101,7 +117,11 @@ beforeEach(() => {
   vi.spyOn(console, "error").mockReturnValue();
   vi.spyOn(console, "warn").mockReturnValue();
   mocks.getStoredSaveFileHandle.mockResolvedValue(undefined);
-  mocks.handleSaveFile.mockResolvedValue(true);
+  mocks.readSaveFile.mockImplementation(async (file) => {
+    await Promise.resolve();
+    return { save: file };
+  });
+  mocks.uploadSaveFile.mockResolvedValue(true);
   mocks.hasReadPermission.mockResolvedValue(true);
 });
 
@@ -117,14 +137,14 @@ describe("watching", () => {
     await openPageWithFile(handle);
 
     await waitForPoll();
-    expect(mocks.handleSaveFile).not.toHaveBeenCalled();
+    expect(mocks.showSave).not.toHaveBeenCalled();
 
     handle.lastModified = 2;
     await waitForPoll();
     await waitForPoll();
-    expect(mocks.handleSaveFile).toHaveBeenCalledExactlyOnceWith(
+    expect(mocks.showSave).toHaveBeenCalledExactlyOnceWith(
       { lastModified: 2 },
-      "update",
+      "Save file updated.",
     );
   });
 
@@ -135,10 +155,10 @@ describe("watching", () => {
     handle.lastModified = 2;
     handle.getFile.mockRejectedValueOnce(new Error("The file is in use."));
     await waitForPoll();
-    expect(mocks.handleSaveFile).not.toHaveBeenCalled();
+    expect(mocks.showSave).not.toHaveBeenCalled();
 
     await waitForPoll();
-    expect(mocks.handleSaveFile).toHaveBeenCalledOnce();
+    expect(mocks.showSave).toHaveBeenCalledOnce();
   });
 
   test("stops when the save is cleared", async () => {
@@ -148,7 +168,7 @@ describe("watching", () => {
 
     handle.lastModified = 2;
     await waitForPoll();
-    expect(mocks.handleSaveFile).not.toHaveBeenCalled();
+    expect(mocks.showSave).not.toHaveBeenCalled();
     expect(mocks.deleteStoredSaveFileHandle).toHaveBeenCalledOnce();
     expect(mocks.clearAllData).toHaveBeenCalledOnce();
   });
@@ -161,7 +181,7 @@ describe("watching", () => {
 
     watcher.clearSaveFile();
     await finishRead();
-    expect(mocks.handleSaveFile).not.toHaveBeenCalled();
+    expect(mocks.showSave).not.toHaveBeenCalled();
   });
 
   test("ignores a read that finishes after another file is opened", async () => {
@@ -174,19 +194,45 @@ describe("watching", () => {
       undefined,
       Promise.resolve(new FakeHandle() as unknown as FileSystemHandle),
     );
-    mocks.handleSaveFile.mockClear();
     await finishRead();
-    expect(mocks.handleSaveFile).not.toHaveBeenCalled();
+    expect(mocks.showSave).not.toHaveBeenCalled();
+  });
+
+  test("ignores a save that is decoded after the save is cleared", async () => {
+    const handle = new FakeHandle();
+    const watcher = await openPageWithFile(handle);
+    const finishDecode = delayNextDecode();
+    handle.lastModified = 2;
+    await waitForPoll();
+    expect(mocks.readSaveFile).toHaveBeenCalledOnce();
+
+    watcher.clearSaveFile();
+    await finishDecode();
+    expect(mocks.showSave).not.toHaveBeenCalled();
+  });
+
+  test("keeps the progress when the changed file is not a valid save", async () => {
+    const handle = new FakeHandle();
+    await openPageWithFile(handle);
+    mocks.readSaveFile.mockResolvedValueOnce({ error: "Invalid" });
+    handle.lastModified = 2;
+    await waitForPoll();
+    expect(mocks.showSave).not.toHaveBeenCalled();
+    expect(mocks.showToast).not.toHaveBeenCalled();
+
+    handle.lastModified = 3;
+    await waitForPoll();
+    expect(mocks.showSave).toHaveBeenCalledOnce();
   });
 
   test("does not start for a file that is not a valid save", async () => {
-    mocks.handleSaveFile.mockResolvedValue(false);
+    mocks.uploadSaveFile.mockResolvedValue(false);
     const handle = new FakeHandle();
     await openPageWithFile(handle);
 
     handle.lastModified = 2;
     await waitForPoll();
-    expect(mocks.handleSaveFile).not.toHaveBeenCalled();
+    expect(mocks.showSave).not.toHaveBeenCalled();
     expect(mocks.storeSaveFileHandle).not.toHaveBeenCalled();
   });
 
@@ -200,7 +246,7 @@ describe("watching", () => {
       Promise.resolve(unreadable as unknown as FileSystemHandle),
     );
 
-    mocks.handleSaveFile.mockResolvedValue(false);
+    mocks.uploadSaveFile.mockResolvedValue(false);
     await watcher.loadDroppedFile(
       undefined,
       Promise.resolve(new FakeHandle() as unknown as FileSystemHandle),
@@ -208,12 +254,11 @@ describe("watching", () => {
     await watcher.loadUnwatchedFile(undefined);
     expect(mocks.deleteStoredSaveFileHandle).not.toHaveBeenCalled();
 
-    mocks.handleSaveFile.mockClear();
     handle.lastModified = 2;
     await waitForPoll();
-    expect(mocks.handleSaveFile).toHaveBeenCalledExactlyOnceWith(
+    expect(mocks.showSave).toHaveBeenCalledExactlyOnceWith(
       { lastModified: 2 },
-      "update",
+      "Save file updated.",
     );
   });
 
@@ -223,10 +268,9 @@ describe("watching", () => {
     await watcher.loadUnwatchedFile(undefined);
     expect(mocks.deleteStoredSaveFileHandle).toHaveBeenCalledOnce();
 
-    mocks.handleSaveFile.mockClear();
     handle.lastModified = 2;
     await waitForPoll();
-    expect(mocks.handleSaveFile).not.toHaveBeenCalled();
+    expect(mocks.showSave).not.toHaveBeenCalled();
   });
 });
 
@@ -238,12 +282,12 @@ describe("Reload button", () => {
 
     handle.getFile.mockRejectedValueOnce(new Error("The file is in use."));
     await clickReload();
-    expect(mocks.handleSaveFile).not.toHaveBeenCalled();
+    expect(mocks.showSave).not.toHaveBeenCalled();
     expect(mocks.showToast).toHaveBeenCalledOnce();
 
     handle.lastModified = 2;
     await waitForPoll();
-    expect(mocks.handleSaveFile).toHaveBeenCalledOnce();
+    expect(mocks.showSave).toHaveBeenCalledOnce();
   });
 
   test("ignores a read that finishes after the save is cleared", async () => {
@@ -255,7 +299,30 @@ describe("Reload button", () => {
 
     watcher.clearSaveFile();
     await finishRead();
-    expect(mocks.handleSaveFile).not.toHaveBeenCalled();
+    expect(mocks.showSave).not.toHaveBeenCalled();
+  });
+
+  test("ignores a save that is decoded after the save is cleared", async () => {
+    const handle = new FakeHandle();
+    const watcher = await openPageWithFile(handle);
+    watcher.initSaveFileWatcher();
+    const finishDecode = delayNextDecode();
+    await clickReload();
+    expect(mocks.readSaveFile).toHaveBeenCalledOnce();
+
+    watcher.clearSaveFile();
+    await finishDecode();
+    expect(mocks.showSave).not.toHaveBeenCalled();
+  });
+
+  test("shows a message when the file is not a valid save", async () => {
+    const handle = new FakeHandle();
+    const watcher = await openPageWithFile(handle);
+    watcher.initSaveFileWatcher();
+    mocks.readSaveFile.mockResolvedValueOnce({ error: "Invalid" });
+    await clickReload();
+    expect(mocks.showSave).not.toHaveBeenCalled();
+    expect(mocks.showToast).toHaveBeenCalledExactlyOnceWith("Invalid");
   });
 
   test("does not read the file without permission", async () => {
@@ -265,7 +332,7 @@ describe("Reload button", () => {
 
     mocks.hasReadPermission.mockResolvedValue(false);
     await clickReload();
-    expect(mocks.handleSaveFile).not.toHaveBeenCalled();
+    expect(mocks.showSave).not.toHaveBeenCalled();
   });
 });
 
@@ -276,16 +343,16 @@ describe("the file of a previous visit", () => {
     const watcher = await openPage();
     watcher.initSaveFileWatcher();
     await vi.advanceTimersByTimeAsync(0);
-    expect(mocks.handleSaveFile).toHaveBeenLastCalledWith(
+    expect(mocks.showSave).toHaveBeenLastCalledWith(
       { lastModified: 1 },
-      "restore",
+      "Loaded your last save file.",
     );
 
     handle.lastModified = 2;
     await waitForPoll();
-    expect(mocks.handleSaveFile).toHaveBeenLastCalledWith(
+    expect(mocks.showSave).toHaveBeenLastCalledWith(
       { lastModified: 2 },
-      "update",
+      "Save file updated.",
     );
   });
 
@@ -295,13 +362,13 @@ describe("the file of a previous visit", () => {
     const watcher = await openPage();
     watcher.initSaveFileWatcher();
     await vi.advanceTimersByTimeAsync(0);
-    expect(mocks.handleSaveFile).not.toHaveBeenCalled();
+    expect(mocks.showSave).not.toHaveBeenCalled();
 
     mocks.hasReadPermission.mockResolvedValue(true);
     await clickReload();
-    expect(mocks.handleSaveFile).toHaveBeenCalledExactlyOnceWith(
+    expect(mocks.showSave).toHaveBeenCalledExactlyOnceWith(
       { lastModified: 1 },
-      "reload",
+      "Save file reloaded.",
     );
   });
 });

@@ -8,96 +8,70 @@ import type { LoadedSave } from "./save-store.ts";
 import { setLoadedSave } from "./save-store.ts";
 import { showToast } from "./utils.ts";
 
-/** Returns undefined if the file is not a valid save. Throws if it cannot be decoded. */
-async function loadSaveFile(file: File): Promise<LoadedSave | undefined> {
+type SaveFileResult =
+  | { readonly save: LoadedSave; readonly error?: undefined }
+  | { readonly save?: undefined; readonly error: string };
+
+/** Reads and analyzes a save file without showing it. The error is a message for the user. */
+export async function readSaveFile(file: File): Promise<SaveFileResult> {
   const isJSON = file.name.toLowerCase().endsWith(".json");
-  const loaded = readSilksongSave(await file.arrayBuffer(), isJSON);
+
+  let loaded: ReturnType<typeof readSilksongSave>;
+  try {
+    loaded = readSilksongSave(await file.arrayBuffer(), isJSON);
+  } catch (error) {
+    console.error("[save] Decode error:", error);
+    return { error: "Error processing save file." };
+  }
 
   if (loaded === undefined) {
-    return undefined;
+    return { error: "Invalid or corrupted save file" };
   }
 
   const context = createSaveContext(loaded.save);
   return {
-    rawSave: loaded.rawSave,
-    context,
-    analysis: analyzeSave(context),
+    save: {
+      rawSave: loaded.rawSave,
+      context,
+      analysis: analyzeSave(context),
+    },
   };
 }
 
-/**
- * Loads a save file and shows its progress. Only an upload or a reload shows an error message if
- * the file cannot be read: an automatic update keeps the current progress, since the game may still
- * be writing the file, and the save of a previous visit that is restored on page load may be gone.
- *
- * @returns Whether the save was loaded.
- */
-export async function handleSaveFile(
-  file: File | undefined,
-  source: "upload" | "reload" | "restore" | "update" = "upload",
-): Promise<boolean> {
-  const showError = (message: string) => {
-    if (source === "upload" || source === "reload") {
-      showToast(message);
-    }
-    if (source === "upload") {
-      uploadOverlay.classList.remove("hidden");
-    }
-  };
-
-  if (file === undefined) {
-    showError("No file selected.");
-    return false;
-  }
-
+/** Shows the progress of a save, keeping the scroll position. */
+export function showSave(save: LoadedSave, message: string): void {
   const currentScroll = mainElement.scrollTop;
 
-  let loaded: LoadedSave | undefined;
-  try {
-    loaded = await loadSaveFile(file);
-  } catch (error) {
-    console.error("[save] Decode error:", error);
-    showError("Error processing save file.");
-    return false;
-  }
-
-  if (loaded === undefined) {
-    showError("Invalid or corrupted save file");
-    return false;
-  }
-
-  setLoadedSave(loaded);
-  renderSaveHeader(loaded.analysis);
-
+  setLoadedSave(save);
+  renderSaveHeader(save.analysis);
   refreshProgress();
 
   requestAnimationFrame(() => {
     mainElement.scrollTop = currentScroll;
   });
 
-  switch (source) {
-    case "upload": {
-      showToast("Save file loaded successfully!");
-      uploadOverlay.classList.add("hidden");
-      break;
-    }
+  showToast(message);
+}
 
-    case "reload": {
-      showToast("Save file reloaded.");
-      break;
-    }
+/**
+ * Loads a file that the user chose, and closes the upload window if it is a valid save.
+ *
+ * @returns Whether the save was loaded.
+ */
+export async function uploadSaveFile(file: File | undefined): Promise<boolean> {
+  const { save, error } =
+    file === undefined
+      ? { error: "No file selected." }
+      : await readSaveFile(file);
 
-    case "restore": {
-      showToast("Loaded your last save file.");
-      break;
-    }
-
-    case "update": {
-      showToast("Save file updated.");
-      break;
-    }
+  if (save === undefined) {
+    showToast(error);
+    uploadOverlay.classList.remove("hidden");
+    return false;
   }
 
+  showSave(save, "Save file loaded successfully!");
+  uploadOverlay.classList.add("hidden");
   return true;
 }
 

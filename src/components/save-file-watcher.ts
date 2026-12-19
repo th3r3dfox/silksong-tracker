@@ -14,7 +14,12 @@ import {
   hasReadPermission,
   pickSaveFileHandle,
 } from "../file-system-access.ts";
-import { clearAllData, handleSaveFile } from "../save-data.ts";
+import {
+  clearAllData,
+  readSaveFile,
+  showSave,
+  uploadSaveFile,
+} from "../save-data.ts";
 import { runInBackground, showToast } from "../utils.ts";
 
 /** How often the save file is checked for changes. */
@@ -71,7 +76,12 @@ async function loadIfChanged(handle: FileSystemFileHandle) {
   }
 
   ({ lastModified } = file);
-  await handleSaveFile(file, "update");
+  const { save } = await readSaveFile(file);
+
+  // An invalid save is ignored, since the game may still be writing the file.
+  if (save !== undefined && watchedHandle === handle) {
+    showSave(save, "Save file updated.");
+  }
 }
 
 /** Loads the watched file if it changed since it was last read. */
@@ -106,7 +116,7 @@ async function loadFromHandle(handle: FileSystemFileHandle) {
     return;
   }
 
-  const loaded = await handleSaveFile(file);
+  const loaded = await uploadSaveFile(file);
   if (!loaded) {
     return;
   }
@@ -150,14 +160,20 @@ async function reloadSaveFile() {
     return;
   }
 
-  // The same may have happened while the file was being read.
+  const { save, error } = await readSaveFile(file);
+
+  // The same may have happened, or the save may have been cleared, while the file was being read.
   if (watchedHandle !== handle) {
     return;
   }
 
-  if (await handleSaveFile(file, "reload")) {
-    watchFile(file);
+  if (save === undefined) {
+    showToast(error);
+    return;
   }
+
+  showSave(save, "Save file reloaded.");
+  watchFile(file);
 }
 
 /** Stops watching the save file and forgets it, such as when another file is loaded. */
@@ -215,7 +231,7 @@ export async function loadDroppedFile(
  * new one is a valid save.
  */
 export async function loadUnwatchedFile(file: File | undefined): Promise<void> {
-  if (await handleSaveFile(file)) {
+  if (await uploadSaveFile(file)) {
     forgetSaveFile();
   }
 }
@@ -283,11 +299,13 @@ async function loadStoredSave(handle: FileSystemFileHandle) {
   }
 
   const file = await handle.getFile();
+  const { save } = await readSaveFile(file);
 
   // Another file may have been opened in the meantime.
-  if (watchedHandle !== handle || !(await handleSaveFile(file, "restore"))) {
+  if (save === undefined || watchedHandle !== handle) {
     return;
   }
 
+  showSave(save, "Loaded your last save file.");
   watchFile(file);
 }
