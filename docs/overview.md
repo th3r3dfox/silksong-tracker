@@ -55,22 +55,31 @@ The Silksong save file is a C# serialized string holding Base64 text of AES-encr
 | 3    | AES decryption        | Decrypts (AES-ECB) using a static key in the same file.    |
 | 4    | JSON parsing          | Parses the decrypted text into a JavaScript object.        |
 
-**Decoded output example:**
+**Decoded output example** (shortened):
 
-```js
+```json
 {
-  "hasDash": true,
-  "Heart Piece": {
-    "Dock_08": true,
-    "Weave_05b": false
+  "playerData": {
+    "hasDash": true,
+    "PurchasedBonebottomHeartPiece": false,
+    "playTime": 17482.5,
+    "completionPercentage": 58,
+    "scenesVisited": ["Tut_01", "Crawl_02"],
+    "Collectables": {
+      "savedData": [{ "Name": "White Flower", "Data": { "Amount": 1 } }]
+    }
   },
-  "Silk Spool": {
-    "Bone_11b": true
-  },
-  "PlayTime": 17482,
-  "Completion": 58.25
+  "sceneData": {
+    "persistentBools": {
+      "serializedList": [
+        { "SceneName": "Crawl_02", "ID": "Heart Piece", "Value": true }
+      ]
+    }
+  }
 }
 ```
+
+`playerData` holds the fields of the player, and lists of named entries such as the tools and the wishes. `sceneData` holds the state of objects in the rooms, which are found by scene and ID.
 
 ### Save Parsing
 
@@ -82,18 +91,9 @@ The object is passed to the parser (`save-parser.ts`), which validates that it h
 
 Flags are internal variables stored in the Silksong save file that record the player's progress and actions. Each flag represents a specific state in the game: a collected item, a defeated boss, or a completed quest.
 
-Example of flags inside a decoded save file:
+The [decoded output example](#save-decoding-save-decoderts) shows where they are in a save: `hasDash` is a field of `playerData`, while `Heart Piece` is the ID of an object in the scene `Crawl_02`.
 
-```json
-{
-  "hasDash": true,
-  "PurchasedBonebottomHeartPiece": true,
-  "Collectable Item Pickup": false,
-  "Silk Spool": { "Bone_11b": true }
-}
-```
-
-These names come directly from the game's C# code (Unity serialization). When the player performs an action, the game sets the corresponding flag to `true` or updates its value (integer for upgrades).
+These names come directly from the game. When the player performs an action, the game sets the corresponding flag to `true` or updates its value (integer for upgrades).
 
 ### How Flags Are Used by the Tracker
 
@@ -117,11 +117,14 @@ For a `flag` item, the item is obtained if the flag is `true`.
 
 ### Example Flag Mapping
 
-| Item          | Flag                          | Example in save file                     | Result   |
-| ------------- | ----------------------------- | ---------------------------------------- | -------- |
-| Everbloom     | Collectable Item Pickup       | `"Collectable Item Pickup": true`        | Obtained |
-| Mask Shard #1 | PurchasedBonebottomHeartPiece | `"PurchasedBonebottomHeartPiece": false` | Missing  |
-| Swift Step    | hasDash                       | `"hasDash": true`                        | Obtained |
+These are the results for the decoded output example above:
+
+| Item          | Type          | Flag                            | Value in the save file | Result   |
+| ------------- | ------------- | ------------------------------- | ---------------------- | -------- |
+| Swift Step    | `flag`        | `hasDash`                       | `true`                 | Obtained |
+| Mask Shard #1 | `flag`        | `PurchasedBonebottomHeartPiece` | `false`                | Missing  |
+| Mask Shard #2 | `sceneBool`   | `Heart Piece` in `Crawl_02`     | `true`                 | Obtained |
+| Everbloom     | `collectable` | `White Flower`                  | `Amount` is 1          | Obtained |
 
 ### Finding Flags
 
