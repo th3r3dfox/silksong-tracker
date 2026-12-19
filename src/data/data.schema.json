@@ -1577,7 +1577,7 @@
           }
         },
         "readOnly": true,
-        "required": ["description", "items", "label"],
+        "required": ["items", "label"],
         "type": "object"
       },
       "type": "array"

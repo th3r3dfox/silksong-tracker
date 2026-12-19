@@ -79,12 +79,12 @@ function createCategorySection(
     heading.append(percentSpan);
   }
 
-  const section = createElement(
-    "div",
-    "main-section-block",
-    heading,
-    createElement("p", "category-description", category.description),
-  );
+  const section = createElement("div", "main-section-block", heading);
+  if (category.description !== undefined) {
+    section.append(
+      createElement("p", "category-description", category.description),
+    );
+  }
   const subgrid = createElement("div", "grid");
 
   const getTocText = () => `${category.label}${count.textContent}`;

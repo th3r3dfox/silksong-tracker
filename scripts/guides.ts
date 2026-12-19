@@ -51,7 +51,7 @@ function singleCategoryGuides(
       const label = LABEL_OVERRIDES.get(category.label) ?? category.label;
       return {
         completionTotal: getCompletionTotal(category),
-        description: category.description,
+        description: category.description ?? "",
         groups: [
           {
             items: category.items,

@@ -15,7 +15,7 @@ const categorySchema = z
     /** How much each item adds to the in-game completion percentage. */
     completionPercent: z.number().optional(),
 
-    description: z.string(),
+    description: z.string().optional(),
     items: z.array(itemSchema).readonly(),
     label: z.string(),
   })
