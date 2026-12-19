@@ -24,6 +24,7 @@ import {
   createVirtualBlock,
   estimateVirtualBlockHeights,
   observeVirtualBlock,
+  renderVirtualBlock,
   resetVirtualBlocks,
 } from "../components/virtual-blocks.ts";
 import type { Act } from "../types/Act.ts";
@@ -105,12 +106,16 @@ function getTocText({ category, count }: CategorySection): string {
   return `${category.label}${count.textContent}`;
 }
 
-/** Shows the current progress of a category, and its cards if its block is mounted. */
+/**
+ * Shows the current progress of a category, and its cards if `showCards` is true.
+ *
+ * @returns The number of cards, even if they are not shown.
+ */
 function updateCategorySection(
   categorySection: CategorySection,
-  block: VirtualBlock,
   viewOptions: ViewOptions,
-) {
+  showCards: boolean,
+): number {
   const { category, section, heading, count, percent, subgrid } =
     categorySection;
   const analysis = getActiveAnalysis();
@@ -132,7 +137,7 @@ function updateCategorySection(
 
   // A manual toggle updates every section containing the item, including off-screen ones, which
   // only need their count updated.
-  if (block.mounted) {
+  if (showCards) {
     const cardOptions = {
       manual: isManualMode(),
       spoilerOn: viewOptions.spoilerOn,
@@ -141,9 +146,9 @@ function updateCategorySection(
       ...cards.map((card) => createItemCard(card, cardOptions)),
     );
   }
-  block.cardCount = cards.length;
   section.style.display =
     cards.length === 0 && viewOptions.showMissingOnly ? "none" : "";
+  return cards.length;
 }
 
 /**
@@ -160,10 +165,9 @@ function addCategorySection(
   const { section, heading, subgrid } = categorySection;
 
   // Blocks start unmounted; the observer mounts the ones near the viewport.
-  const block = createVirtualBlock(section, subgrid, (mountedBlock) => {
-    updateCategorySection(categorySection, mountedBlock, viewOptions);
-  });
-  block.render(block);
+  const block = createVirtualBlock(section, subgrid, (mounted) =>
+    updateCategorySection(categorySection, viewOptions, mounted),
+  );
   if (block.cardCount === 0) {
     return undefined;
   }
@@ -227,24 +231,24 @@ function onManualToggle(item: Item) {
   // Rebuilding the whole tab is slow, so only the sections that can change are re-rendered: the
   // ones that contain this item, for their count, and the mounted ones, since any item can change
   // which cards are out of reach.
-  for (const { itemKeys, block } of renderedSections) {
-    if (block.mounted || itemKeys.has(itemKey)) {
-      block.render(block);
-    }
-  }
+  updateSections(
+    ({ itemKeys, block }) => block.mounted || itemKeys.has(itemKey),
+  );
 
   notifyProgressChanged();
 }
 
-function updateMountedSections() {
-  for (const { block } of renderedSections) {
-    if (block.mounted) {
-      block.render(block);
+function updateSections(shouldUpdate: (section: RenderedSection) => boolean) {
+  for (const section of renderedSections) {
+    if (shouldUpdate(section)) {
+      renderVirtualBlock(section.block);
     }
   }
 }
 
 export function initProgressTab(): void {
-  onReachabilityLoaded(updateMountedSections);
+  onReachabilityLoaded(() => {
+    updateSections(({ block }) => block.mounted);
+  });
   initItemCardEvents(allProgressGrid, onManualToggle);
 }

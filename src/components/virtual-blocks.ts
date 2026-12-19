@@ -20,6 +20,13 @@ const GRID_GAP_PX = 12;
 let rowPitchPx = 200;
 let rowPitchCalibrated = false;
 
+/**
+ * Updates the contents of a block, with its cards only if it is mounted.
+ *
+ * @returns The number of cards that the block has, even if they were not rendered.
+ */
+type RenderBlock = (mounted: boolean) => number;
+
 // The mount state is changed in place, and the elements are DOM nodes.
 // eslint-disable-next-line complete/type-declaration-immutability
 export interface VirtualBlock {
@@ -28,7 +35,7 @@ export interface VirtualBlock {
   mounted: boolean;
   /** The number of cards, used to estimate the height while the block has never been rendered. */
   cardCount: number;
-  readonly render: (block: VirtualBlock) => void;
+  readonly render: RenderBlock;
 }
 
 let blockObserver: IntersectionObserver | undefined;
@@ -74,6 +81,11 @@ function calibrateRowPitch(subgrid: HTMLElement) {
   estimateVirtualBlockHeights();
 }
 
+/** Updates the contents of a block, such as after the progress changed. */
+export function renderVirtualBlock(block: VirtualBlock): void {
+  block.cardCount = block.render(block.mounted);
+}
+
 function mount(block: VirtualBlock) {
   if (block.mounted) {
     return;
@@ -83,7 +95,7 @@ function mount(block: VirtualBlock) {
   estimatedBlocks.delete(block);
   block.subgrid.style.height = "";
   delete block.section.dataset["unmounted"];
-  block.render(block);
+  renderVirtualBlock(block);
   calibrateRowPitch(block.subgrid);
 }
 
@@ -134,17 +146,17 @@ export function resetVirtualBlocks(): void {
   );
 }
 
-/** Creates an unmounted block. `render` is called when the block mounts. */
+/** Creates an unmounted block and renders it, without its cards until it mounts. */
 export function createVirtualBlock(
   section: HTMLElement,
   subgrid: HTMLElement,
-  render: (block: VirtualBlock) => void,
+  render: RenderBlock,
 ): VirtualBlock {
   const block: VirtualBlock = {
     section,
     subgrid,
     mounted: false,
-    cardCount: 0,
+    cardCount: render(false),
     render,
   };
   section.dataset["unmounted"] = "";
