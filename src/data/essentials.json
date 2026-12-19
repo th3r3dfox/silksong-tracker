@@ -952,7 +952,7 @@
         {
           "act": 1,
           "area": "Wormways",
-          "description": "Wormways. The Flea is being carried by an Aknid. Defeat it to rescue the flea.",
+          "description": "Wormways. The flea is being carried by an Aknid. Defeat it to rescue the flea.",
           "flag": "SavedFlea_Crawl_06",
           "icon": "icons/fleas.png",
           "id": "lost-flea-14",

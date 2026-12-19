@@ -70,7 +70,7 @@
         {
           "act": 3,
           "area": "Greymoor",
-          "description": "Crawfather can be found in Greymoor, in the basement of the large building in Craw Lake. Once Hornet obtains the Craw Summons and presents it to the door inside the building, she can head down into the Craw Court.",
+          "description": "Crawfather can be found in Greymoor, in the basement of the large building in Craw Lake. Once Hornet obtains the Craw Summons and presents it to the door inside the building, she can head down into the Court of Craws.",
           "flag": "defeatedCrowCourt",
           "icon": "boss/Crawfather.png",
           "id": "crawfather",
@@ -200,7 +200,7 @@
         {
           "act": 2,
           "area": "The Cradle",
-          "description": "Grand Mother Silk is located at the top of The Cradle which is unlocked after defeating Lace in her second encounter.",
+          "description": "Grand Mother Silk is located at the top of The Cradle, which is unlocked after defeating Lace in her second encounter.",
           "flag": "Silk Boss",
           "icon": "boss/Grand_Mother_Silk.png",
           "id": "grand_mother_silk",

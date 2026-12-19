@@ -24,7 +24,7 @@
         {
           "act": 2,
           "area": "Whiteward",
-          "description": "Top-Left Room of Whiteward.",
+          "description": "Top-left room of Whiteward.",
           "flag": "Seal Chit Ward Corpse",
           "icon": "completion/Choral_Commandment.png",
           "id": "choral-commandment-2",
@@ -41,7 +41,7 @@
         {
           "act": 3,
           "area": "Whiteward",
-          "description": "At the end of a room above the Hidden Passage in Whiteward, easiest to reach via Silk Soar.",
+          "description": "At the end of a room above the hidden passage in Whiteward, easiest to reach via Silk Soar.",
           "flag": "Seal Chit Silk Siphon",
           "icon": "completion/Choral_Commandment.png",
           "id": "choral-commandment-3",
@@ -125,7 +125,7 @@
         {
           "act": 1,
           "area": "Greymoor",
-          "description": "Greymoor Secret Room. Swim all the way to the right.",
+          "description": "Greymoor secret room. Swim all the way to the right.",
           "flag": "Bone Record Greymoor_flooded_corridor",
           "icon": "completion/Bone_Scroll.png",
           "id": "bone-scroll-1",
@@ -1226,7 +1226,7 @@
       "label": "Mementos"
     },
     {
-      "description": "Sweet berries with poisonous seeds, that grow in moist environments. Initially gathered as a part of a wish, later used to trade for Rosaries and other rewards.",
+      "description": "Sweet berries with poisonous seeds, which grow in moist environments. Initially gathered as a part of a wish, later used to trade for Rosaries and other rewards.",
       "items": [
         {
           "act": 1,
@@ -15808,7 +15808,7 @@
         },
         {
           "act": 2,
-          "description": "Shell shard deposit in Trobbio (Library_13), a barrel. Hit it until it stops dropping shell shards.",
+          "description": "Shell shard deposit in The Stage (Library_13), a barrel. Hit it until it stops dropping shell shards.",
           "flag": "Song Shard Barrel",
           "icon": "completion/Shard_Barrel.png",
           "id": "shell-fossil-library-13-song-shard-barrel",
@@ -16029,7 +16029,7 @@
         },
         {
           "act": 3,
-          "description": "Shell shard deposit in ACT2 GMS Arena (Cradle_03). Hit it until it stops dropping shell shards.",
+          "description": "Shell shard deposit in Act 2 GMS Arena (Cradle_03). Hit it until it stops dropping shell shards.",
           "flag": "Shell Shard Fossil Mid Variant",
           "icon": "completion/Shards_large.png",
           "id": "shell-fossil-cradle-03-shell-shard-fossil-mid-variant",
@@ -18048,7 +18048,7 @@
         },
         {
           "act": 2,
-          "description": "Lever in Trobbio (Library_13). Hit it to open a gate, lift or shortcut.",
+          "description": "Lever in The Stage (Library_13). Hit it to open a gate, lift or shortcut.",
           "flag": "Song_lever_side",
           "icon": "completion/Lever.png",
           "id": "lever-library-13-song-lever-side",
@@ -18064,7 +18064,7 @@
         },
         {
           "act": 2,
-          "description": "Lever in Trobbio (Library_13). Hit it to open a gate, lift or shortcut.",
+          "description": "Lever in The Stage (Library_13). Hit it to open a gate, lift or shortcut.",
           "flag": "Song_lever_side (1)",
           "icon": "completion/Lever.png",
           "id": "lever-library-13-song-lever-side-1",

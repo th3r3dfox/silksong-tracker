@@ -966,7 +966,7 @@
         },
         {
           "act": 2,
-          "description": "Far Fields: On the upper side of a spinal bone platform. If the spinal bone is broken go straight up. Otherwise, it is accessible by coming around the top, from the direction of the Weavenest to the right.",
+          "description": "Far Fields: On the upper side of a spinal bone platform. If the spinal bone is broken, go straight up. Otherwise, it is accessible by coming around the top, from the direction of the Weavenest to the right.",
           "flag": "Shell Fossil Mimic",
           "icon": "mini-bosses/Shardillard.png",
           "id": "Shardillard_6",

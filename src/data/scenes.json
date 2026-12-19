@@ -7874,7 +7874,7 @@
           "description": "Area: The Cradle.",
           "icon": "scenes/cradle/Cradle_03.png",
           "id": "scene-cradle-Cradle_03",
-          "label": "ACT2 GMS Arena (Cradle_03)",
+          "label": "Act 2 GMS Arena (Cradle_03)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.webp",

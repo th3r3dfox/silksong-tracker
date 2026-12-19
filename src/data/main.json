@@ -1372,7 +1372,7 @@
         {
           "act": 1,
           "area": "Greymoor",
-          "description": "Located in Greymoor at Craw Lake. In the Secret Room, entered by walking through the wall.",
+          "description": "Located in Greymoor at Craw Lake, in a secret room entered by walking through the wall.",
           "flag": "Tri Pin",
           "icon": "icons/Threefold_Pin.png",
           "id": "red-threefold-pin",

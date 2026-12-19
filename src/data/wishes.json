@@ -276,7 +276,7 @@
         },
         {
           "act": 2,
-          "description": "Search for traces of the pilgrim Sherma and track his location.",
+          "description": "Search for traces of the pilgrim, Sherma, and track his location.",
           "flag": "Save Sherma",
           "icon": "quest/wayfarer.png",
           "id": "balm-for-the-wounded",
@@ -286,7 +286,7 @@
         },
         {
           "act": 2,
-          "description": "Search for traces of the merchant Jubilana and track her location.",
+          "description": "Search for traces of the merchant, Jubilana, and track her location.",
           "flag": "Save City Merchant",
           "icon": "quest/wayfarer.png",
           "id": "the-wandering-merchant",
@@ -296,7 +296,7 @@
         },
         {
           "act": 2,
-          "description": "Search for traces of the merchant Jubilana and track her location.",
+          "description": "Search for traces of the merchant, Jubilana, and track her location.",
           "flag": "Save City Merchant Bridge",
           "icon": "quest/wayfarer.png",
           "id": "the-lost-merchant",
@@ -552,7 +552,7 @@
         },
         {
           "act": 1,
-          "description": "Collect 3 Plasmium Buds in the Lower Wormways.",
+          "description": "Collect 3 Plasmium buds in the lower Wormways.",
           "flag": "Extractor Blue",
           "icon": "quest/Gather.png",
           "id": "alchemists-assistant",

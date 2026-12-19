@@ -2498,7 +2498,7 @@ sceneVisited:scene-cradle-Cradle_01:Cradle_01 unlocked=false done=false accepted
 sceneVisited:scene-cradle-Cradle_01_Destroyed:Cradle_01_Destroyed unlocked=false done=false accepted=false
 sceneVisited:scene-cradle-Cradle_02:Cradle_02 unlocked=false done=false accepted=false
 sceneVisited:scene-cradle-Cradle_02b:Cradle_02b unlocked=false done=false accepted=false
-sceneVisited:scene-cradle-Cradle_03:ACT2 GMS Arena (Cradle_03) unlocked=false done=false accepted=false
+sceneVisited:scene-cradle-Cradle_03:Act 2 GMS Arena (Cradle_03) unlocked=false done=false accepted=false
 sceneVisited:scene-cradle-Cradle_03_Destroyed:Cradle_03_Destroyed unlocked=false done=false accepted=false
 sceneVisited:scene-cradle-Cradle_Destroyed_Challenge_01:Cradle_Destroyed_Challenge_01 unlocked=false done=false accepted=false
 sceneVisited:scene-cradle-Cradle_Destroyed_Challenge_02:Cradle_Destroyed_Challenge_02 unlocked=false done=false accepted=false
