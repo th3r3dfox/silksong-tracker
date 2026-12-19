@@ -1,27 +1,22 @@
 import type { ReadonlyRecord } from "complete-common";
 import type { SaveAnalysis } from "./analysis/analyze-save.ts";
+import type { SaveContext } from "./analysis/save-context.ts";
 
-let loadedSaveData: ReadonlyRecord<string, unknown> | undefined;
-let loadedSaveAnalysis: SaveAnalysis | undefined;
-
-/** The decoded save file, for the Raw Save tab. Everything else reads `getSaveAnalysis`. */
-export function getSaveData(): ReadonlyRecord<string, unknown> | undefined {
-  return loadedSaveData;
+export interface LoadedSave {
+  /** The decoded save file, for the Raw Save tab. */
+  readonly rawSave: ReadonlyRecord<string, unknown>;
+  /** The indexed save, for the reachability logic. */
+  readonly context: SaveContext;
+  /** What everything else reads. */
+  readonly analysis: SaveAnalysis;
 }
 
-export function getSaveAnalysis(): SaveAnalysis | undefined {
-  return loadedSaveAnalysis;
+let loadedSave: LoadedSave | undefined;
+
+export function getLoadedSave(): LoadedSave | undefined {
+  return loadedSave;
 }
 
-export function setLoadedSave(
-  saveData: ReadonlyRecord<string, unknown>,
-  analysis: SaveAnalysis,
-): void {
-  loadedSaveData = saveData;
-  loadedSaveAnalysis = analysis;
-}
-
-export function clearLoadedSave(): void {
-  loadedSaveData = undefined;
-  loadedSaveAnalysis = undefined;
+export function setLoadedSave(save: LoadedSave | undefined): void {
+  loadedSave = save;
 }

@@ -4,7 +4,6 @@ import logicJSON from "../data/logic/compiled.json" with { type: "json" };
 import leavesJSON from "../data/logic/leaves.json" with { type: "json" };
 import locationsJSON from "../data/logic/locations.json" with { type: "json" };
 import type { Item } from "../types/Item.ts";
-import type { Mode } from "../types/Mode.ts";
 import type { SaveAnalysis } from "./analyze-save.ts";
 import type { ItemResult } from "./evaluate-item.ts";
 import { ALL_ITEMS, getItemKey, getItemScene } from "./items.ts";
@@ -41,10 +40,9 @@ const ITEMS_BY_ID: ReadonlyMap<string, Item | undefined> = (() => {
 })();
 
 /** Everything the logic needs to know about a save. */
-export interface ReachabilityInput {
-  readonly items: ReadonlyRecord<string, ItemResult>;
+interface ReachabilityInput extends Pick<SaveAnalysis, "items" | "mode"> {
+  /** Undefined when the analysis comes from manual marks without a loaded save. */
   readonly save: SaveContext | undefined;
-  readonly mode: Mode | undefined;
 }
 
 function isDone(
@@ -333,14 +331,19 @@ class Solver {
  * with what the save has. Items that the logic knows nothing about are never included.
  */
 export function getOutOfReachItemKeys(
-  input: ReachabilityInput,
+  { mode, items }: SaveAnalysis,
+  save: SaveContext | undefined,
 ): ReadonlySet<string> {
-  const solver = new Solver(input);
+  const solver = new Solver({
+    save,
+    mode,
+    items,
+  });
   const outOfReach = new Set<string>();
 
   for (const item of ALL_ITEMS) {
     const key = getItemKey(item);
-    if (input.items[key]?.countsAsObtained === true || outOfReach.has(key)) {
+    if (items[key]?.countsAsObtained === true || outOfReach.has(key)) {
       continue;
     }
 
@@ -361,18 +364,4 @@ export function getOutOfReachItemKeys(
   }
 
   return outOfReach;
-}
-
-const outOfReachCache = new WeakMap<SaveAnalysis, ReadonlySet<string>>();
-
-/** `getOutOfReachItemKeys` for an analysis, computed once per analysis. */
-export function getOutOfReachItemKeysIn(
-  analysis: SaveAnalysis,
-): ReadonlySet<string> {
-  let keys = outOfReachCache.get(analysis);
-  if (keys === undefined) {
-    keys = getOutOfReachItemKeys(analysis);
-    outOfReachCache.set(analysis, keys);
-  }
-  return keys;
 }

@@ -47,6 +47,7 @@ describe("logic data", () => {
 describe("reachability", () => {
   const nothing = getOutOfReachItemKeys(
     analyzeManualMarks(new Set(), undefined),
+    undefined,
   );
 
   test("the first room is reachable with nothing", () => {
@@ -66,7 +67,9 @@ describe("reachability", () => {
       ),
       undefined,
     );
-    expect([...getOutOfReachItemKeys(everythingButJournal)]).toStrictEqual([]);
+    expect([
+      ...getOutOfReachItemKeys(everythingButJournal, undefined),
+    ]).toStrictEqual([]);
   });
 
   test("obtained items are never out of reach", () => {
@@ -75,7 +78,9 @@ describe("reachability", () => {
       undefined,
     );
     expect(
-      getOutOfReachItemKeys(silkSoar).has(getKey("ability-silk-soar")),
+      getOutOfReachItemKeys(silkSoar, undefined).has(
+        getKey("ability-silk-soar"),
+      ),
     ).toBe(false);
   });
 });

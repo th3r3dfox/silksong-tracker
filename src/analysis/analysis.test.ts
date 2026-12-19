@@ -137,7 +137,7 @@ describe("journal entry", () => {
 describe("analyzeSave", () => {
   for (const [name, save] of Object.entries(FIXTURES)) {
     test(`matches the per-item results for ${name}`, () => {
-      const analysis = analyzeSave(save);
+      const analysis = analyzeSave(createSaveContext(save));
       const getResult = getResults(save);
 
       for (const item of ALL_ITEMS) {
@@ -152,9 +152,9 @@ describe("analyzeSave", () => {
   }
 
   test("reads the mode and stats", () => {
-    expect(analyzeSave(FIXTURES.seed2).mode).toBe("normal");
-    expect(analyzeSave(FIXTURES.seed3).mode).toBe("steel");
-    expect(analyzeSave(FIXTURES.empty).stats).toStrictEqual({
+    expect(analyzeSave(createSaveContext(FIXTURES.seed2)).mode).toBe("normal");
+    expect(analyzeSave(createSaveContext(FIXTURES.seed3)).mode).toBe("steel");
+    expect(analyzeSave(createSaveContext(FIXTURES.empty)).stats).toStrictEqual({
       completionPercent: 42,
       playTimeSeconds: 12_345.6,
       rosaries: 1234,
@@ -164,7 +164,7 @@ describe("analyzeSave", () => {
 });
 
 describe("analyzeManualMarks", () => {
-  const saveAnalysis = analyzeSave(FIXTURES.seed1);
+  const saveAnalysis = analyzeSave(createSaveContext(FIXTURES.seed1));
   const obtainedKeys = getObtainedItemKeys(saveAnalysis);
   const manualAnalysis = analyzeManualMarks(
     new Set(obtainedKeys),

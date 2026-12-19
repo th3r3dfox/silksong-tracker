@@ -5,7 +5,8 @@ import {
   setManualMark,
 } from "./analysis/analyze-save.ts";
 import { migrateManualKey } from "./analysis/items.ts";
-import { getSaveAnalysis } from "./save-store.ts";
+import { getOutOfReachItemKeys } from "./analysis/reachability.ts";
+import { getLoadedSave } from "./save-store.ts";
 import { readStoredArray } from "./utils.ts";
 
 const ITEMS_LOCAL_STORAGE_KEY = "manualCollected";
@@ -18,6 +19,9 @@ const markedItems = new Set<string>(loadMarkedItems());
 let manualAnalysis:
   | { analysis: SaveAnalysis; saveAnalysis: SaveAnalysis | undefined }
   | undefined;
+
+/** A new analysis is built whenever the save or the marks change, so the keys never get stale. */
+const outOfReachCache = new WeakMap<SaveAnalysis, ReadonlySet<string>>();
 
 export function isManualMode(): boolean {
   return manualMode;
@@ -32,11 +36,26 @@ export function setManualMode(enabled: boolean): void {
  * when there is no progress to show.
  */
 export function getActiveAnalysis(): SaveAnalysis | undefined {
-  return manualMode ? getManualAnalysis() : getSaveAnalysis();
+  return manualMode ? getManualAnalysis() : getLoadedSave()?.analysis;
+}
+
+/** The keys of the items that the active analysis cannot reach yet, computed once per analysis. */
+export function getActiveOutOfReachKeys(): ReadonlySet<string> | undefined {
+  const analysis = getActiveAnalysis();
+  if (analysis === undefined) {
+    return undefined;
+  }
+
+  let keys = outOfReachCache.get(analysis);
+  if (keys === undefined) {
+    keys = getOutOfReachItemKeys(analysis, getLoadedSave()?.context);
+    outOfReachCache.set(analysis, keys);
+  }
+  return keys;
 }
 
 function getManualAnalysis(): SaveAnalysis {
-  const saveAnalysis = getSaveAnalysis();
+  const saveAnalysis = getLoadedSave()?.analysis;
   if (
     manualAnalysis !== undefined
     && manualAnalysis.saveAnalysis === saveAnalysis
@@ -85,7 +104,7 @@ export function clearManualItems(): void {
  * @returns Whether any item was marked.
  */
 export function copySaveProgressToMarks(): boolean {
-  const saveAnalysis = getSaveAnalysis();
+  const saveAnalysis = getLoadedSave()?.analysis;
   const saveItemKeys =
     saveAnalysis === undefined ? [] : getObtainedItemKeys(saveAnalysis);
   if (markedItems.size > 0 || saveItemKeys.length === 0) {

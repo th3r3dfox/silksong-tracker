@@ -5,7 +5,7 @@ import {
   hasManualMarks,
   isManualMode,
 } from "../manual-marks.ts";
-import { getSaveAnalysis } from "../save-store.ts";
+import { getLoadedSave } from "../save-store.ts";
 import { showToast } from "../utils.ts";
 import { clearSaveFile } from "./save-file-watcher.ts";
 
@@ -22,7 +22,7 @@ export function initResetButton(): void {
 }
 
 function hasSomethingToReset(): boolean {
-  return isManualMode() ? hasManualMarks() : getSaveAnalysis() !== undefined;
+  return isManualMode() ? hasManualMarks() : getLoadedSave() !== undefined;
 }
 
 function updateResetButton() {

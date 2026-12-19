@@ -1,7 +1,7 @@
 import loader from "@monaco-editor/loader";
 import type * as monaco from "monaco-editor";
 import { createElement, getHTMLElement } from "../elements.ts";
-import { getSaveData } from "../save-store.ts";
+import { getLoadedSave } from "../save-store.ts";
 import { copyToClipboard, runInBackground, showToast } from "../utils.ts";
 
 const rawSaveDataCopy = getHTMLElement("raw-save-data-copy");
@@ -17,7 +17,7 @@ function formatSaveData(saveData: unknown): string {
 
 /** Returns the formatted save, or shows a message and returns undefined if no save is loaded. */
 function getFormattedSaveOrWarn(): string | undefined {
-  const saveData = getSaveData();
+  const saveData = getLoadedSave()?.rawSave;
   if (saveData === undefined) {
     showToast("No save loaded yet.");
     return undefined;
@@ -102,7 +102,7 @@ export async function updateTabRawSaveData(): Promise<void> {
   editorPromise ??= createEditor();
   const editor = await editorPromise;
 
-  const saveData = getSaveData();
+  const saveData = getLoadedSave()?.rawSave;
   editor.setValue(
     saveData === undefined ? "No save file loaded." : formatSaveData(saveData),
   );

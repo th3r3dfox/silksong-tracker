@@ -22,6 +22,7 @@ import { createElement, getHTMLElement } from "../elements.ts";
 import { notifyProgressChanged } from "../events.ts";
 import {
   getActiveAnalysis,
+  getActiveOutOfReachKeys,
   isManualMode,
   toggleManualItem,
 } from "../manual-marks.ts";
@@ -91,7 +92,10 @@ function createCategorySection(
 
   const renderSection = (block: VirtualBlock) => {
     const analysis = getActiveAnalysis();
-    const view = getCategoryView(analysis, items, viewOptions);
+    const view = getCategoryView(analysis, items, {
+      ...viewOptions,
+      outOfReachKeys: getActiveOutOfReachKeys(),
+    });
     count.textContent = ` ${view.obtained}/${view.total}`;
 
     const completion = getCategoryCompletionIn(analysis, category);

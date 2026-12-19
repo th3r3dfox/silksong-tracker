@@ -7,13 +7,14 @@ import { getItemArea } from "./areas.ts";
 import { getCategoryCompletion } from "./completion.ts";
 import { sumByGroup } from "./groups.ts";
 import { getItemKey, isToolUpgrade } from "./items.ts";
-import { getOutOfReachItemKeysIn } from "./reachability.ts";
 
 interface CategoryViewOptions {
   readonly acts: readonly Act[];
   /** Only show the items of this area. */
   readonly area?: string;
   readonly showMissingOnly: boolean;
+  /** The keys of the items to mark as out of reach. */
+  readonly outOfReachKeys?: ReadonlySet<string> | undefined;
 }
 
 export interface CategoryCard {
@@ -137,13 +138,11 @@ export function getCategoryView(
     () => 1,
   );
 
-  const outOfReach =
-    analysis === undefined ? undefined : getOutOfReachItemKeysIn(analysis);
   const cards = shown.map(({ excludedByGroup, item }): CategoryCard => ({
     item,
     result: getItemResultIn(analysis, item),
     excludedByGroup,
-    outOfReach: outOfReach?.has(getItemKey(item)) === true,
+    outOfReach: options.outOfReachKeys?.has(getItemKey(item)) === true,
   }));
 
   return {

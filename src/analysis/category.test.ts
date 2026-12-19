@@ -34,7 +34,6 @@ function analysisWith(
     mode,
     stats: undefined,
     items,
-    save: undefined,
   };
 }
 

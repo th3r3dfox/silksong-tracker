@@ -1,13 +1,11 @@
 import type { ReadonlyRecord } from "complete-common";
 import { includes } from "complete-common";
-import type { SilksongSave } from "../save-parser.ts";
 import type { Item } from "../types/Item.ts";
 import type { Mode } from "../types/Mode.ts";
 import type { ItemResult } from "./evaluate-item.ts";
 import { evaluateItem } from "./evaluate-item.ts";
 import { ALL_ITEMS, getItemKey } from "./items.ts";
 import type { SaveContext } from "./save-context.ts";
-import { createSaveContext } from "./save-context.ts";
 
 export type { ItemResult } from "./evaluate-item.ts";
 
@@ -24,8 +22,6 @@ export interface SaveAnalysis {
   readonly stats: SaveStats | undefined;
   /** Keyed by `getItemKey`. */
   readonly items: ReadonlyRecord<string, ItemResult>;
-  /** The loaded save, which the reachability logic reads. */
-  readonly save: SaveContext | undefined;
 }
 
 const STEEL_SOUL_MODES = [1, 2, 3, "On", "Dead"] as const;
@@ -35,9 +31,8 @@ export function getResultWithoutSave(item: Item): ItemResult {
   return evaluateItem(item, undefined);
 }
 
-export function analyzeSave(saveData: SilksongSave): SaveAnalysis {
-  const save = createSaveContext(saveData);
-  const { playerData } = saveData;
+export function analyzeSave(save: SaveContext): SaveAnalysis {
+  const { playerData } = save.saveData;
 
   const items: Record<string, ItemResult> = {};
   for (const item of ALL_ITEMS) {
@@ -55,7 +50,6 @@ export function analyzeSave(saveData: SilksongSave): SaveAnalysis {
       shellShards: playerData.ShellShards,
     },
     items,
-    save,
   };
 }
 
@@ -89,7 +83,6 @@ export function analyzeManualMarks(
     mode: saveAnalysis?.mode,
     stats: saveAnalysis?.stats,
     items,
-    save: saveAnalysis?.save,
   };
 }
 

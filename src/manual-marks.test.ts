@@ -1,7 +1,8 @@
 import { beforeEach, describe, expect, test, vi } from "vitest";
-import type { SaveAnalysis } from "./analysis/analyze-save.ts";
 import { analyzeSave, getObtainedItemKeys } from "./analysis/analyze-save.ts";
+import { createSaveContext } from "./analysis/save-context.ts";
 import { createSyntheticSave } from "./analysis/test-fixtures.ts";
+import type { LoadedSave } from "./save-store.ts";
 
 vi.mock("./elements.ts", () => ({ createElement: vi.fn() }));
 
@@ -11,13 +12,11 @@ const DASH = "flag:ability-swift-step";
 const storage = new Map<string, string>();
 
 /** Imports fresh modules, like opening the page again. */
-async function openPage(saveAnalysis?: SaveAnalysis) {
+async function openPage(loadedSave?: LoadedSave) {
   vi.resetModules();
   const marks = await import("./manual-marks.ts");
   const { setLoadedSave } = await import("./save-store.ts");
-  if (saveAnalysis !== undefined) {
-    setLoadedSave({}, saveAnalysis);
-  }
+  setLoadedSave(loadedSave);
   return marks;
 }
 
@@ -87,22 +86,27 @@ describe("stored marks", () => {
 });
 
 describe("copySaveProgressToMarks", () => {
-  const saveAnalysis = analyzeSave(createSyntheticSave(1));
+  const context = createSaveContext(createSyntheticSave(1));
+  const loadedSave = {
+    rawSave: {},
+    context,
+    analysis: analyzeSave(context),
+  } as const satisfies LoadedSave;
 
   test("marks every item obtained in the save", async () => {
-    const marks = await openPage(saveAnalysis);
+    const marks = await openPage(loadedSave);
     expect(marks.copySaveProgressToMarks()).toBe(true);
 
     marks.setManualMode(true);
     const analysis = marks.getActiveAnalysis();
     expect(analysis).toBeDefined();
     expect(analysis && getObtainedItemKeys(analysis)).toStrictEqual(
-      getObtainedItemKeys(saveAnalysis),
+      getObtainedItemKeys(loadedSave.analysis),
     );
   });
 
   test("does not change existing marks", async () => {
-    const marks = await openPage(saveAnalysis);
+    const marks = await openPage(loadedSave);
     marks.toggleManualItem(DASH);
     expect(marks.copySaveProgressToMarks()).toBe(false);
     expect(getStoredKeys()).toStrictEqual([DASH]);

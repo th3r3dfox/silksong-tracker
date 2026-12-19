@@ -1,30 +1,28 @@
-import type { ReadonlyRecord } from "complete-common";
-import type { SaveAnalysis } from "./analysis/analyze-save.ts";
 import { analyzeSave } from "./analysis/analyze-save.ts";
+import { createSaveContext } from "./analysis/save-context.ts";
 import { renderSaveHeader } from "./components/save-header.ts";
 import { mainElement, uploadOverlay } from "./elements.ts";
 import { refreshProgress } from "./events.ts";
 import { readSilksongSave } from "./save-parser.ts";
-import { clearLoadedSave, setLoadedSave } from "./save-store.ts";
+import type { LoadedSave } from "./save-store.ts";
+import { setLoadedSave } from "./save-store.ts";
 import { showToast } from "./utils.ts";
 
 /** Returns undefined if the file is not a valid save. Throws if it cannot be decoded. */
-async function loadSaveFile(
-  file: File,
-): Promise<
-  | { saveData: ReadonlyRecord<string, unknown>; analysis: SaveAnalysis }
-  | undefined
-> {
+async function loadSaveFile(file: File): Promise<LoadedSave | undefined> {
   const isJSON = file.name.toLowerCase().endsWith(".json");
   const loaded = readSilksongSave(await file.arrayBuffer(), isJSON);
 
-  // The decoded object is kept for the Raw Save tab.
-  return loaded === undefined
-    ? undefined
-    : {
-        saveData: loaded.rawSave,
-        analysis: analyzeSave(loaded.save),
-      };
+  if (loaded === undefined) {
+    return undefined;
+  }
+
+  const context = createSaveContext(loaded.save);
+  return {
+    rawSave: loaded.rawSave,
+    context,
+    analysis: analyzeSave(context),
+  };
 }
 
 /**
@@ -54,7 +52,7 @@ export async function handleSaveFile(
 
   const currentScroll = mainElement.scrollTop;
 
-  let loaded: Awaited<ReturnType<typeof loadSaveFile>>;
+  let loaded: LoadedSave | undefined;
   try {
     loaded = await loadSaveFile(file);
   } catch (error) {
@@ -68,7 +66,7 @@ export async function handleSaveFile(
     return false;
   }
 
-  setLoadedSave(loaded.saveData, loaded.analysis);
+  setLoadedSave(loaded);
   renderSaveHeader(loaded.analysis);
 
   refreshProgress();
@@ -104,7 +102,7 @@ export async function handleSaveFile(
 }
 
 export function clearAllData(): void {
-  clearLoadedSave();
+  setLoadedSave(undefined);
   renderSaveHeader(undefined);
 
   refreshProgress();
