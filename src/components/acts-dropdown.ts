@@ -1,42 +1,22 @@
-import { assertDefined, includes, parseIntSafe } from "complete-common";
-import { getHTMLElement, getHTMLElementsOfType } from "../app/elements.ts";
+import { assertDefined, includes } from "complete-common";
+import { createElement, getHTMLElement } from "../app/elements.ts";
 import { requestRender } from "../app/events.ts";
 import { readStoredArray } from "../app/utils.ts";
 import type { Act } from "../types/Act.ts";
-import { ACTS } from "../types/Act.ts";
+import { ACT_ROMAN_NUMERALS, ACTS } from "../types/Act.ts";
 
 const LOCAL_STORAGE_KEY = "actsDropdown";
 
 const actsDropdownButton = getHTMLElement("acts-dropdown-button");
 const actsDropdownMenu = getHTMLElement("acts-dropdown-menu");
 
-const checkboxInfos: ReadonlyArray<{ act: Act; checkbox: HTMLInputElement }> =
-  (() => {
-    const checkboxes = getHTMLElementsOfType(
-      actsDropdownMenu,
-      "input[type='checkbox']",
-      HTMLInputElement,
-    );
-
-    return checkboxes.map((checkbox) => {
-      const { value } = checkbox;
-
-      const act = parseIntSafe(value);
-      assertDefined(
-        act,
-        `Failed to parse an act number from a checkbox: ${value}`,
-      );
-
-      if (!includes(ACTS, act)) {
-        throw new TypeError(`An act checkbox has an invalid value: ${act}`);
-      }
-
-      return {
-        act,
-        checkbox,
-      };
-    });
-  })();
+const checkboxes: ReadonlyMap<Act, HTMLInputElement> = new Map(
+  ACTS.map((act) => {
+    const checkbox = createElement("input", "");
+    checkbox.type = "checkbox";
+    return [act, checkbox];
+  }),
+);
 
 export function initActsDropdown(): void {
   // Toggle the menu when the top nav button is clicked.
@@ -56,26 +36,22 @@ export function initActsDropdown(): void {
     }
   });
 
-  // Update the filter when any checkbox changes.
-  for (const checkboxInfo of checkboxInfos) {
-    const { checkbox } = checkboxInfo;
+  const storedActs = getStoredActs();
+  for (const [act, checkbox] of checkboxes) {
+    checkbox.checked = storedActs.includes(act);
     checkbox.addEventListener("change", onChange);
-  }
-
-  // Restore the previous state of the checkboxes from `localStorage`.
-  const actFilter = getStoredActs();
-  for (const checkboxInfo of checkboxInfos) {
-    const { act, checkbox } = checkboxInfo;
-    checkbox.checked = actFilter.includes(act);
+    actsDropdownMenu.append(
+      createElement("label", "", checkbox, ` Act ${ACT_ROMAN_NUMERALS[act]}`),
+    );
   }
 }
 
 function onChange() {
   // Keep Act 1 selected instead of showing an empty page.
   if (getActFilter().length === 0) {
-    const act1CheckboxInfo = checkboxInfos.find((info) => info.act === 1);
-    assertDefined(act1CheckboxInfo, "Failed to find the Act 1 checkbox.");
-    act1CheckboxInfo.checkbox.checked = true;
+    const act1Checkbox = checkboxes.get(1);
+    assertDefined(act1Checkbox, "Failed to find the Act 1 checkbox.");
+    act1Checkbox.checked = true;
   }
 
   localStorage.setItem(LOCAL_STORAGE_KEY, JSON.stringify(getActFilter()));
@@ -85,9 +61,7 @@ function onChange() {
 
 /** The acts whose checkbox is checked. */
 export function getActFilter(): readonly Act[] {
-  return checkboxInfos
-    .filter((checkboxInfo) => checkboxInfo.checkbox.checked)
-    .map((checkboxInfo) => checkboxInfo.act);
+  return ACTS.filter((act) => checkboxes.get(act)?.checked === true);
 }
 
 /** If there is not a valid stored value, this function will return the default value. */
