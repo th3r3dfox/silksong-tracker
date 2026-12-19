@@ -761,7 +761,7 @@
               "type": "flag"
             }
           ],
-          "description": "Defeating the Unravelled in The Whiteward.",
+          "description": "Defeating the Unravelled in Whiteward.",
           "icon": "icons/Silk_Heart.png",
           "id": "silk-heart-2",
           "label": "Silk Heart #2",

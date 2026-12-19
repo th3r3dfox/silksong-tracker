@@ -6,7 +6,7 @@
       "items": [
         {
           "act": 1,
-          "description": "Tut_01 .",
+          "description": "Tut_01.",
           "icon": "scenes/mossgrotto/Tut_01.png",
           "id": "scene-tut-01",
           "label": "Moss Grotto #1",
@@ -22,7 +22,7 @@
         },
         {
           "act": 1,
-          "description": "Tut_02 .",
+          "description": "Tut_02.",
           "icon": "scenes/mossgrotto/Tut_02.png",
           "id": "scene-tut-02",
           "label": "Moss Grotto #2",
@@ -38,7 +38,7 @@
         },
         {
           "act": 1,
-          "description": "Tut_01b .",
+          "description": "Tut_01b.",
           "icon": "scenes/mossgrotto/Tut_01b.png",
           "id": "scene-tut-01b",
           "label": "Moss Grotto #3",
@@ -53,7 +53,7 @@
         },
         {
           "act": 1,
-          "description": "Tut_03 .",
+          "description": "Tut_03.",
           "icon": "scenes/mossgrotto/Tut_03.png",
           "id": "scene-tut-03",
           "label": "Moss Grotto #4",
@@ -68,7 +68,7 @@
         },
         {
           "act": 1,
-          "description": "Tut_04 .",
+          "description": "Tut_04.",
           "icon": "scenes/mossgrotto/Tut_03.png",
           "id": "scene-tut-04",
           "label": "Moss Grotto #5",
@@ -83,7 +83,7 @@
         },
         {
           "act": 1,
-          "description": "Tut_05 .",
+          "description": "Tut_05.",
           "icon": "scenes/mossgrotto/Tut_03.png",
           "id": "scene-tut-05",
           "label": "Moss Grotto #6",
@@ -98,7 +98,7 @@
         },
         {
           "act": 1,
-          "description": "Memory_Red .",
+          "description": "Memory_Red.",
           "icon": "scenes/mossgrotto/Tut_03.png",
           "id": "scene-memory-red",
           "label": "Memory Red #7",
@@ -119,7 +119,7 @@
       "items": [
         {
           "act": 1,
-          "description": "Bonetown .",
+          "description": "Bonetown.",
           "icon": "scenes/bonetown/Bonetown.png",
           "id": "scene-bonetown",
           "label": "Bone Bottom #1",
@@ -135,7 +135,7 @@
         },
         {
           "act": 1,
-          "description": "Bellway_01 .",
+          "description": "Bellway_01.",
           "icon": "scenes/bonetown/Bonetown.png",
           "id": "scene-bonetown-station",
           "label": "Bellway #2",
@@ -150,7 +150,7 @@
         },
         {
           "act": 1,
-          "description": "Bonegrave .",
+          "description": "Bonegrave.",
           "icon": "scenes/bonetown/Bonegrave.png",
           "id": "scene-bonegrave",
           "label": "Bone Bottom #3",
@@ -166,7 +166,7 @@
         },
         {
           "act": 1,
-          "description": "Chapel_Wanderer .",
+          "description": "Chapel_Wanderer.",
           "icon": "scenes/bonetown/Bonegrave.png",
           "id": "scene-chapel-wanderer",
           "label": "Chapel of the Wanderer #4",
@@ -182,7 +182,7 @@
         },
         {
           "act": 1,
-          "description": "Bone_01b .",
+          "description": "Bone_01b.",
           "icon": "scenes/bonetown/Bone_01b.png",
           "id": "scene-bone-01b",
           "label": "Bone Bottom #5",
@@ -197,7 +197,7 @@
         },
         {
           "act": 1,
-          "description": "Bone_11b .",
+          "description": "Bone_11b.",
           "icon": "scenes/bonetown/Bone_11b.png",
           "id": "scene-bone-11b",
           "label": "Bone Bottom #6",
@@ -212,7 +212,7 @@
         },
         {
           "act": 1,
-          "description": "Bone_11 .",
+          "description": "Bone_11.",
           "icon": "scenes/bonetown/Bone_11.png",
           "id": "scene-bone-11",
           "label": "Bone Bottom #7",
@@ -227,7 +227,7 @@
         },
         {
           "act": 1,
-          "description": "Mosstown_01 .",
+          "description": "Mosstown_01.",
           "icon": "scenes/bonetown/Mosstown_01.png",
           "id": "scene-mosstown-01",
           "label": "Bone Bottom #8",
@@ -243,7 +243,7 @@
         },
         {
           "act": 1,
-          "description": "Mosstown_02 .",
+          "description": "Mosstown_02.",
           "icon": "scenes/bonetown/Mosstown_02.png",
           "id": "scene-mosstown-02",
           "label": "Bone Bottom #9",
@@ -259,7 +259,7 @@
         },
         {
           "act": 1,
-          "description": "Bone_05b .",
+          "description": "Bone_05b.",
           "icon": "scenes/bonetown/Bone_05b.png",
           "id": "scene-bone-05b",
           "label": "Bone Bottom #10",
@@ -274,7 +274,7 @@
         },
         {
           "act": 1,
-          "description": "Mosstown_02c .",
+          "description": "Mosstown_02c.",
           "icon": "scenes/bonetown/Mosstown_02c.png",
           "id": "scene-mosstown-02c",
           "label": "Bone Bottom #11",
@@ -289,7 +289,7 @@
         },
         {
           "act": 1,
-          "description": "Aspid_01 .",
+          "description": "Aspid_01.",
           "icon": "scenes/bonetown/Aspid_01.png",
           "id": "scene-aspid-01",
           "label": "Bone Bottom #12",
@@ -304,7 +304,7 @@
         },
         {
           "act": 1,
-          "description": "Bone_Steel_Servant .",
+          "description": "Bone_Steel_Servant.",
           "icon": "scenes/bonetown/Bone_steel_servant.png",
           "id": "scene-bone-steel-servant",
           "label": "Bone Bottom #13",
@@ -326,7 +326,7 @@
       "items": [
         {
           "act": 1,
-          "description": "Bone_01 .",
+          "description": "Bone_01.",
           "icon": "scenes/marrow/Bone_01.png",
           "id": "scene-bone-01",
           "label": "The Marrow #1",
@@ -341,7 +341,7 @@
         },
         {
           "act": 1,
-          "description": "Bone_01c .",
+          "description": "Bone_01c.",
           "icon": "scenes/marrow/Bone_01c.png",
           "id": "scene-bone-01c",
           "label": "The Marrow #2",
@@ -356,7 +356,7 @@
         },
         {
           "act": 1,
-          "description": "Bone_02 .",
+          "description": "Bone_02.",
           "icon": "scenes/marrow/Bone_02.png",
           "id": "scene-bone-02",
           "label": "The Marrow #3",
@@ -371,7 +371,7 @@
         },
         {
           "act": 1,
-          "description": "Bone_16 .",
+          "description": "Bone_16.",
           "icon": "scenes/marrow/Bone_16.png",
           "id": "scene-bone-16",
           "label": "The Marrow #4",
@@ -386,7 +386,7 @@
         },
         {
           "act": 1,
-          "description": "Bone_09 .",
+          "description": "Bone_09.",
           "icon": "scenes/marrow/Bone_09.png",
           "id": "scene-bone-09",
           "label": "The Marrow #5",
@@ -401,7 +401,7 @@
         },
         {
           "act": 1,
-          "description": "Bone_04 .",
+          "description": "Bone_04.",
           "icon": "scenes/marrow/Bone_04.png",
           "id": "scene-bone-04",
           "label": "The Marrow #6",
@@ -416,7 +416,7 @@
         },
         {
           "act": 1,
-          "description": "Bone_05 .",
+          "description": "Bone_05.",
           "icon": "scenes/marrow/Bone_05.png",
           "id": "scene-bone-05",
           "label": "The Marrow #7",
@@ -431,7 +431,7 @@
         },
         {
           "act": 1,
-          "description": "Memory_Silk_Heart_BellBeast .",
+          "description": "Memory_Silk_Heart_BellBeast.",
           "icon": "scenes/marrow/Bone_05.png",
           "id": "scene-memory-bellbeast",
           "label": "The Marrow #8",
@@ -446,7 +446,7 @@
         },
         {
           "act": 1,
-          "description": "Bellshrine .",
+          "description": "Bellshrine.",
           "icon": "scenes/marrow/Bellshrine.png",
           "id": "scene-bone-bellshrine",
           "label": "The Marrow #9",
@@ -461,7 +461,7 @@
         },
         {
           "act": 1,
-          "description": "Bone_03 .",
+          "description": "Bone_03.",
           "icon": "scenes/marrow/Bone_03.png",
           "id": "scene-bone-03",
           "label": "The Marrow #10",
@@ -476,7 +476,7 @@
         },
         {
           "act": 1,
-          "description": "Bone_17 .",
+          "description": "Bone_17.",
           "icon": "scenes/marrow/Bone_17.png",
           "id": "scene-bone-17",
           "label": "The Marrow #11",
@@ -491,7 +491,7 @@
         },
         {
           "act": 1,
-          "description": "Bone_10 .",
+          "description": "Bone_10.",
           "icon": "scenes/marrow/Bone_10.png",
           "id": "scene-bone-10",
           "label": "The Marrow #12",
@@ -506,7 +506,7 @@
         },
         {
           "act": 1,
-          "description": "Room_Caravan_Spa .",
+          "description": "Room_Caravan_Spa.",
           "icon": "scenes/marrow/Bone_10.png",
           "id": "scene-bone-caravan",
           "label": "The Marrow #13",
@@ -521,7 +521,7 @@
         },
         {
           "act": 1,
-          "description": "Bone_15 .",
+          "description": "Bone_15.",
           "icon": "scenes/marrow/Bone_15.png",
           "id": "scene-bone-15",
           "label": "The Marrow #14",
@@ -537,7 +537,7 @@
         },
         {
           "act": 1,
-          "description": "Bone_14 .",
+          "description": "Bone_14.",
           "icon": "scenes/marrow/Bone_14.png",
           "id": "scene-bone-14",
           "label": "The Marrow #15",
@@ -552,7 +552,7 @@
         },
         {
           "act": 1,
-          "description": "Bone_07 .",
+          "description": "Bone_07.",
           "icon": "scenes/marrow/Bone_07.png",
           "id": "scene-bone-07",
           "label": "The Marrow #15",
@@ -568,7 +568,7 @@
         },
         {
           "act": 1,
-          "description": "Bone_19 .",
+          "description": "Bone_19.",
           "icon": "scenes/marrow/Bone_19.png",
           "id": "scene-bone-19",
           "label": "The Marrow #16",
@@ -583,7 +583,7 @@
         },
         {
           "act": 1,
-          "description": "Bone_08 .",
+          "description": "Bone_08.",
           "icon": "scenes/marrow/Bone_08.png",
           "id": "scene-bone-08",
           "label": "The Marrow #17",
@@ -599,7 +599,7 @@
         },
         {
           "act": 1,
-          "description": "Bone_12 .",
+          "description": "Bone_12.",
           "icon": "scenes/marrow/Bone_08.png",
           "id": "scene-bone-12",
           "label": "The Marrow #18",
@@ -614,7 +614,7 @@
         },
         {
           "act": 1,
-          "description": "Bone_06 .",
+          "description": "Bone_06.",
           "icon": "scenes/marrow/Bone_06.png",
           "id": "scene-bone-06",
           "label": "The Marrow #19",
@@ -629,7 +629,7 @@
         },
         {
           "act": 1,
-          "description": "Bone_18 .",
+          "description": "Bone_18.",
           "icon": "scenes/marrow/Bone_18.png",
           "id": "scene-bone-18",
           "label": "The Marrow #20",
@@ -644,7 +644,7 @@
         },
         {
           "act": 1,
-          "description": "Weave_05b .",
+          "description": "Weave_05b.",
           "icon": "scenes/marrow/Weave_05b.png",
           "id": "scene-bone-atla",
           "label": "The Marrow #21",
@@ -665,7 +665,7 @@
       "items": [
         {
           "act": 1,
-          "description": "Dock_08 .",
+          "description": "Dock_08.",
           "icon": "scenes/deepdocks/Dock_08.png",
           "id": "scene-dock-08",
           "label": "Deep Docks #1",
@@ -680,7 +680,7 @@
         },
         {
           "act": 1,
-          "description": "Dock_01 .",
+          "description": "Dock_01.",
           "icon": "scenes/deepdocks/Dock_01.png",
           "id": "scene-dock-01",
           "label": "Deep Docks #2",
@@ -695,7 +695,7 @@
         },
         {
           "act": 1,
-          "description": "Bone_East_05 .",
+          "description": "Bone_East_05.",
           "icon": "scenes/deepdocks/Bone_East_05.png",
           "id": "scene-dock-boneeast05",
           "label": "Deep Docks #3",
@@ -710,7 +710,7 @@
         },
         {
           "act": 1,
-          "description": "Bone_East_04b .",
+          "description": "Bone_East_04b.",
           "icon": "scenes/deepdocks/Bone_East_04b.png",
           "id": "scene-dock-boneeast04b",
           "label": "Deep Docks #4",
@@ -726,7 +726,7 @@
         },
         {
           "act": 1,
-          "description": "Bone_East_04 .",
+          "description": "Bone_East_04.",
           "icon": "scenes/deepdocks/Bone_East_04.png",
           "id": "scene-dock-boneeast04",
           "label": "Deep Docks #5",
@@ -741,7 +741,7 @@
         },
         {
           "act": 1,
-          "description": "Bone_East_04c .",
+          "description": "Bone_East_04c.",
           "icon": "scenes/deepdocks/Bone_East_04c.png",
           "id": "scene-dock-boneeast04c",
           "label": "Deep Docks #6",
@@ -756,7 +756,7 @@
         },
         {
           "act": 1,
-          "description": "Bone_East_01 .",
+          "description": "Bone_East_01.",
           "icon": "scenes/deepdocks/Bone_East_01.png",
           "id": "scene-dock-boneeast01",
           "label": "Deep Docks #7",
@@ -771,7 +771,7 @@
         },
         {
           "act": 1,
-          "description": "Bellway_02 .",
+          "description": "Bellway_02.",
           "icon": "scenes/deepdocks/Bellway_02.png",
           "id": "scene-dock-bellway02",
           "label": "Bellway #8",
@@ -786,7 +786,7 @@
         },
         {
           "act": 1,
-          "description": "Dock_16 .",
+          "description": "Dock_16.",
           "icon": "scenes/deepdocks/Dock_16.png",
           "id": "scene-dock-16",
           "label": "Deep Docks #9",
@@ -801,7 +801,7 @@
         },
         {
           "act": 1,
-          "description": "Dock_05 .",
+          "description": "Dock_05.",
           "icon": "scenes/deepdocks/Dock_05.png",
           "id": "scene-dock-05",
           "label": "Deep Docks #10",
@@ -816,7 +816,7 @@
         },
         {
           "act": 1,
-          "description": "Bone_East_03 .",
+          "description": "Bone_East_03.",
           "icon": "scenes/deepdocks/Bone_East_03.png",
           "id": "scene-dock-boneeast03",
           "label": "Deep Docks #11",
@@ -831,7 +831,7 @@
         },
         {
           "act": 1,
-          "description": "Bone_East_12 .",
+          "description": "Bone_East_12.",
           "icon": "scenes/deepdocks/Bone_East_12.png",
           "id": "scene-dock-boneeast12",
           "label": "Deep Docks #12",
@@ -846,7 +846,7 @@
         },
         {
           "act": 1,
-          "description": "Bellshrine_05 .",
+          "description": "Bellshrine_05.",
           "icon": "scenes/deepdocks/Bellshrine_05.png",
           "id": "scene-dock-bellshrine05",
           "label": "Deep Docks #13",
@@ -861,7 +861,7 @@
         },
         {
           "act": 1,
-          "description": "Room_Forge .",
+          "description": "Room_Forge.",
           "icon": "scenes/deepdocks/Room_Forge.png",
           "id": "scene-dock-forge",
           "label": "Deep Docks #14",
@@ -877,7 +877,7 @@
         },
         {
           "act": 1,
-          "description": "Dock_04 .",
+          "description": "Dock_04.",
           "icon": "scenes/deepdocks/Dock_04.png",
           "id": "scene-dock-04",
           "label": "Deep Docks #15",
@@ -892,7 +892,7 @@
         },
         {
           "act": 1,
-          "description": "Bone_East_13 .",
+          "description": "Bone_East_13.",
           "icon": "scenes/deepdocks/Bone_East_13.png",
           "id": "scene-dock-Boneeast13",
           "label": "Deep Docks #16",
@@ -907,7 +907,7 @@
         },
         {
           "act": 1,
-          "description": "Dock_06_Church .",
+          "description": "Dock_06_Church.",
           "icon": "scenes/deepdocks/Dock_06_Church.png",
           "id": "scene-dock-dock06church",
           "label": "Deep Docks #17",
@@ -922,7 +922,7 @@
         },
         {
           "act": 1,
-          "description": "Dock_10 .",
+          "description": "Dock_10.",
           "icon": "scenes/deepdocks/Dock_10.png",
           "id": "scene-dock-dock10",
           "label": "Deep Docks #18",
@@ -937,7 +937,7 @@
         },
         {
           "act": 1,
-          "description": "Dock_15 .",
+          "description": "Dock_15.",
           "icon": "scenes/deepdocks/Dock_15.png",
           "id": "scene-dock-dock15",
           "label": "Deep Docks #19",
@@ -952,7 +952,7 @@
         },
         {
           "act": 1,
-          "description": "Dock_13 .",
+          "description": "Dock_13.",
           "icon": "scenes/deepdocks/Dock_13.png",
           "id": "scene-dock-dock13",
           "label": "Deep Docks #20",
@@ -967,7 +967,7 @@
         },
         {
           "act": 1,
-          "description": "Dock_14 .",
+          "description": "Dock_14.",
           "icon": "scenes/deepdocks/Dock_14.png",
           "id": "scene-dock-dock14",
           "label": "Deep Docks #21",
@@ -982,7 +982,7 @@
         },
         {
           "act": 1,
-          "description": "Dock_11 .",
+          "description": "Dock_11.",
           "icon": "scenes/deepdocks/Dock_11.png",
           "id": "scene-dock-dock11",
           "label": "Deep Docks #22",
@@ -998,7 +998,7 @@
         },
         {
           "act": 1,
-          "description": "Dock_12 .",
+          "description": "Dock_12.",
           "icon": "scenes/deepdocks/Dock_12.png",
           "id": "scene-dock-dock12",
           "label": "Deep Docks #23",
@@ -1013,7 +1013,7 @@
         },
         {
           "act": 1,
-          "description": "Room_Diving_Bell .",
+          "description": "Room_Diving_Bell.",
           "icon": "scenes/deepdocks/Dock_12.png",
           "id": "scene-dock-divingbell",
           "label": "Deep Docks #24",
@@ -1028,7 +1028,7 @@
         },
         {
           "act": 1,
-          "description": "Dock_02 .",
+          "description": "Dock_02.",
           "icon": "scenes/deepdocks/Dock_02.png",
           "id": "scene-dock-dock02",
           "label": "Deep Docks #25",
@@ -1043,7 +1043,7 @@
         },
         {
           "act": 1,
-          "description": "Dock_09 .",
+          "description": "Dock_09.",
           "icon": "scenes/deepdocks/Dock_09.png",
           "id": "scene-dock-dock09",
           "label": "Deep Docks #26",
@@ -1058,7 +1058,7 @@
         },
         {
           "act": 1,
-          "description": "Dock_02b .",
+          "description": "Dock_02b.",
           "icon": "scenes/deepdocks/Dock_02b.png",
           "id": "scene-dock-dock02b",
           "label": "Deep Docks #27",
@@ -1074,7 +1074,7 @@
         },
         {
           "act": 1,
-          "description": "Dock_03 .",
+          "description": "Dock_03.",
           "icon": "scenes/deepdocks/Dock_03.png",
           "id": "scene-dock-dock03",
           "label": "Deep Docks #28",
@@ -1089,7 +1089,7 @@
         },
         {
           "act": 1,
-          "description": "Dock_03d .",
+          "description": "Dock_03d.",
           "icon": "scenes/deepdocks/Dock_03d.png",
           "id": "scene-dock-dock03d",
           "label": "Deep Docks #29",
@@ -1104,7 +1104,7 @@
         },
         {
           "act": 1,
-          "description": "Dock_03c .",
+          "description": "Dock_03c.",
           "icon": "scenes/deepdocks/Dock_03c.png",
           "id": "scene-dock-dock03c",
           "label": "Deep Docks #30",
@@ -1126,7 +1126,7 @@
       "items": [
         {
           "act": 1,
-          "description": "Bone_East_02 .",
+          "description": "Bone_East_02.",
           "icon": "scenes/farfields/Bone_East_02.png",
           "id": "scene-farfields-02",
           "label": "Far Fields #1",
@@ -1141,7 +1141,7 @@
         },
         {
           "act": 1,
-          "description": "Bone_East_02b .",
+          "description": "Bone_East_02b.",
           "icon": "scenes/farfields/Bone_East_02b.png",
           "id": "scene-farfields-02b",
           "label": "Far Fields #2",
@@ -1156,7 +1156,7 @@
         },
         {
           "act": 1,
-          "description": "Bone_East_16 .",
+          "description": "Bone_East_16.",
           "icon": "scenes/farfields/Bone_East_16.png",
           "id": "scene-farfields-16",
           "label": "Far Fields #3",
@@ -1171,7 +1171,7 @@
         },
         {
           "act": 1,
-          "description": "Bone_East_17b .",
+          "description": "Bone_East_17b.",
           "icon": "scenes/farfields/Bone_East_17b.png",
           "id": "scene-farfields-17b",
           "label": "Far Fields #4",
@@ -1186,7 +1186,7 @@
         },
         {
           "act": 1,
-          "description": "Bone_East_17 .",
+          "description": "Bone_East_17.",
           "icon": "scenes/farfields/Bone_East_17.png",
           "id": "scene-farfields-17",
           "label": "Far Fields #5",
@@ -1201,7 +1201,7 @@
         },
         {
           "act": 1,
-          "description": "Bone_East_15 .",
+          "description": "Bone_East_15.",
           "icon": "scenes/farfields/Bone_East_15.png",
           "id": "scene-farfields-15",
           "label": "Far Fields #6",
@@ -1216,7 +1216,7 @@
         },
         {
           "act": 1,
-          "description": "Bone_East_07 .",
+          "description": "Bone_East_07.",
           "icon": "scenes/farfields/Bone_East_07.png",
           "id": "scene-farfields-07",
           "label": "Far Fields #7",
@@ -1232,7 +1232,7 @@
         },
         {
           "act": 1,
-          "description": "Dock_03b .",
+          "description": "Dock_03b.",
           "icon": "scenes/farfields/Dock_03b.png",
           "id": "scene-farfields-dock03b",
           "label": "Far Fields #8",
@@ -1247,7 +1247,7 @@
         },
         {
           "act": 1,
-          "description": "Bone_East_21 .",
+          "description": "Bone_East_21.",
           "icon": "scenes/farfields/Bone_East_21.png",
           "id": "scene-farfields-21",
           "label": "Far Fields #9",
@@ -1262,7 +1262,7 @@
         },
         {
           "act": 1,
-          "description": "Bone_East_08 .",
+          "description": "Bone_East_08.",
           "icon": "scenes/farfields/Bone_East_08.png",
           "id": "scene-farfields-08",
           "label": "Far Fields #10",
@@ -1277,7 +1277,7 @@
         },
         {
           "act": 1,
-          "description": "Bone_East_09 .",
+          "description": "Bone_East_09.",
           "icon": "scenes/farfields/Bone_East_09.png",
           "id": "scene-farfields-09",
           "label": "Far Fields #11",
@@ -1292,7 +1292,7 @@
         },
         {
           "act": 1,
-          "description": ". .",
+          "description": "..",
           "icon": "scenes/farfields/Bone_East_09.png",
           "id": "scene-farfields-umbrella",
           "label": "Far Fields #12",
@@ -1307,7 +1307,7 @@
         },
         {
           "act": 1,
-          "description": "Bone_East_14 .",
+          "description": "Bone_East_14.",
           "icon": "scenes/farfields/Bone_East_14.png",
           "id": "scene-farfields-14",
           "label": "Far Fields #13",
@@ -1322,7 +1322,7 @@
         },
         {
           "act": 1,
-          "description": "Bone_East_14b .",
+          "description": "Bone_East_14b.",
           "icon": "scenes/farfields/Bone_East_14b.png",
           "id": "scene-farfields-14b",
           "label": "Far Fields #14",
@@ -1337,7 +1337,7 @@
         },
         {
           "act": 1,
-          "description": "Bone_East_LavaChallenge .",
+          "description": "Bone_East_LavaChallenge.",
           "icon": "scenes/farfields/Bone_East_14b_lava_room.png",
           "id": "scene-farfields-lavachallenge",
           "label": "Far Fields #15",
@@ -1353,7 +1353,7 @@
         },
         {
           "act": 1,
-          "description": "Bone_East_Weavehome .",
+          "description": "Bone_East_Weavehome.",
           "icon": "scenes/farfields/Bone_East_Weavehome.png",
           "id": "scene-farfields-weave",
           "label": "Far Fields #16",
@@ -1368,7 +1368,7 @@
         },
         {
           "act": 1,
-          "description": "Bone_East_20 .",
+          "description": "Bone_East_20.",
           "icon": "scenes/farfields/Bone_East_20.png",
           "id": "scene-farfields-20",
           "label": "Far Fields #17",
@@ -1383,7 +1383,7 @@
         },
         {
           "act": 1,
-          "description": "Bone_East_09b .",
+          "description": "Bone_East_09b.",
           "icon": "scenes/farfields/Bone_East_09b.png",
           "id": "scene-farfields-09b",
           "label": "Far Fields #18",
@@ -1398,7 +1398,7 @@
         },
         {
           "act": 1,
-          "description": "Bellway_03 .",
+          "description": "Bellway_03.",
           "icon": "scenes/farfields/Bellway_03.png",
           "id": "scene-farfields-bellway",
           "label": "Bellway #19",
@@ -1413,7 +1413,7 @@
         },
         {
           "act": 1,
-          "description": "Bone_East_22 .",
+          "description": "Bone_East_22.",
           "icon": "scenes/farfields/Bone_East_22.png",
           "id": "scene-farfields-22",
           "label": "Far Fields #20",
@@ -1428,7 +1428,7 @@
         },
         {
           "act": 1,
-          "description": "Bone_East_10_Church .",
+          "description": "Bone_East_10_Church.",
           "icon": "scenes/farfields/Bone_East_10_Church.png",
           "id": "scene-farfields-church10",
           "label": "Far Fields #21",
@@ -1443,7 +1443,7 @@
         },
         {
           "act": 1,
-          "description": "Bone_East_10 .",
+          "description": "Bone_East_10.",
           "icon": "scenes/farfields/Bone_East_10.png",
           "id": "scene-farfields-10",
           "label": "Far Fields #22",
@@ -1458,7 +1458,7 @@
         },
         {
           "act": 1,
-          "description": "Bone_East_10_Room .",
+          "description": "Bone_East_10_Room.",
           "icon": "scenes/farfields/Bone_East_10_Room.png",
           "id": "scene-farfields-10room",
           "label": "Far Fields #23",
@@ -1473,7 +1473,7 @@
         },
         {
           "act": 1,
-          "description": "Bone_East_18c .",
+          "description": "Bone_East_18c.",
           "icon": "scenes/farfields/Bone_East_18c.png",
           "id": "scene-farfields-18c",
           "label": "Far Fields #24",
@@ -1488,7 +1488,7 @@
         },
         {
           "act": 1,
-          "description": "Bone_East_18 .",
+          "description": "Bone_East_18.",
           "icon": "scenes/farfields/Bone_East_18.png",
           "id": "scene-farfields-18",
           "label": "Far Fields #25",
@@ -1503,7 +1503,7 @@
         },
         {
           "act": 1,
-          "description": "Bone_East_18b .",
+          "description": "Bone_East_18b.",
           "icon": "scenes/farfields/Bone_East_18b.png",
           "id": "scene-farfields-18b",
           "label": "Far Fields #26",
@@ -1518,7 +1518,7 @@
         },
         {
           "act": 1,
-          "description": "Sprintmaster_Cave .",
+          "description": "Sprintmaster_Cave.",
           "icon": "scenes/farfields/Sprintmaster_Cave.png",
           "id": "scene-farfields-sprintmaster",
           "label": "Sprintmaster Cave #27",
@@ -1533,7 +1533,7 @@
         },
         {
           "act": 1,
-          "description": "Bone_East_26 .",
+          "description": "Bone_East_26.",
           "icon": "scenes/farfields/Bone_East_26.png",
           "id": "scene-farfields-26",
           "label": "Far Fields #28",
@@ -1548,7 +1548,7 @@
         },
         {
           "act": 1,
-          "description": "Bone_East_27 .",
+          "description": "Bone_East_27.",
           "icon": "scenes/farfields/Bone_East_27.png",
           "id": "scene-farfields-27",
           "label": "Far Fields #29",
@@ -1563,7 +1563,7 @@
         },
         {
           "act": 1,
-          "description": "Memory_Ant_Queen .",
+          "description": "Memory_Ant_Queen.",
           "icon": "scenes/farfields/Ant_Queen.png",
           "id": "scene-farfields-memoryantqueen",
           "label": "Far Fields #30",
@@ -1578,7 +1578,7 @@
         },
         {
           "act": 1,
-          "description": "Ant_Queen .",
+          "description": "Ant_Queen.",
           "icon": "scenes/farfields/Ant_Queen.png",
           "id": "scene-farfields-antqueen",
           "label": "Far Fields #31",
@@ -1593,7 +1593,7 @@
         },
         {
           "act": 1,
-          "description": "Bone_East_25 .",
+          "description": "Bone_East_25.",
           "icon": "scenes/farfields/Bone_East_25.png",
           "id": "scene-farfields-25",
           "label": "Far Fields #32",
@@ -1608,7 +1608,7 @@
         },
         {
           "act": 1,
-          "description": "Bone_East_24 .",
+          "description": "Bone_East_24.",
           "icon": "scenes/farfields/Bone_East_24.png",
           "id": "scene-farfields-24",
           "label": "Far Fields #33",
@@ -1623,7 +1623,7 @@
         },
         {
           "act": 1,
-          "description": "Bone_East_11 .",
+          "description": "Bone_East_11.",
           "icon": "scenes/farfields/Bone_East_11.png",
           "id": "scene-farfields-11",
           "label": "Far Fields #34",
@@ -1644,7 +1644,7 @@
       "items": [
         {
           "act": 1,
-          "description": "Ant_02 .",
+          "description": "Ant_02.",
           "icon": "scenes/huntersmarch/Ant_02.png",
           "id": "scene-huntersmarch-02",
           "label": "Hunter's March #1",
@@ -1659,7 +1659,7 @@
         },
         {
           "act": 1,
-          "description": "Ant_03 .",
+          "description": "Ant_03.",
           "icon": "scenes/huntersmarch/Ant_03.png",
           "id": "scene-huntersmarch-03",
           "label": "Hunter's March #2",
@@ -1674,7 +1674,7 @@
         },
         {
           "act": 1,
-          "description": "Ant_04_left .",
+          "description": "Ant_04_left.",
           "icon": "scenes/huntersmarch/Ant_04_left.png",
           "id": "scene-huntersmarch-04left",
           "label": "Hunter's March #3",
@@ -1689,7 +1689,7 @@
         },
         {
           "act": 1,
-          "description": "Ant_04_mid .",
+          "description": "Ant_04_mid.",
           "icon": "scenes/huntersmarch/Ant_04_mid.png",
           "id": "scene-huntersmarch-04mid",
           "label": "Hunter's March #4",
@@ -1704,7 +1704,7 @@
         },
         {
           "act": 1,
-          "description": "Ant_04 .",
+          "description": "Ant_04.",
           "icon": "scenes/huntersmarch/Ant_04.png",
           "id": "scene-huntersmarch-04",
           "label": "Hunter's March #5",
@@ -1719,7 +1719,7 @@
         },
         {
           "act": 1,
-          "description": "Ant_14 .",
+          "description": "Ant_14.",
           "icon": "scenes/huntersmarch/Ant_14.png",
           "id": "scene-huntersmarch-14",
           "label": "Hunter's March #6",
@@ -1734,7 +1734,7 @@
         },
         {
           "act": 1,
-          "description": "Ant_05b .",
+          "description": "Ant_05b.",
           "icon": "scenes/huntersmarch/Ant_05b.png",
           "id": "scene-huntersmarch-05b",
           "label": "Hunter's March #7",
@@ -1750,7 +1750,7 @@
         },
         {
           "act": 1,
-          "description": "Ant_20 .",
+          "description": "Ant_20.",
           "icon": "scenes/huntersmarch/Ant_20.png",
           "id": "scene-huntersmarch-20",
           "label": "Hunter's March #8",
@@ -1765,7 +1765,7 @@
         },
         {
           "act": 1,
-          "description": "Ant_19 .",
+          "description": "Ant_19.",
           "icon": "scenes/huntersmarch/Ant_19.png",
           "id": "scene-huntersmarch-19",
           "label": "Hunter's March #9",
@@ -1780,7 +1780,7 @@
         },
         {
           "act": 1,
-          "description": "Ant_17 .",
+          "description": "Ant_17.",
           "icon": "scenes/huntersmarch/Ant_17.png",
           "id": "scene-huntersmarch-17",
           "label": "Hunter's March #10",
@@ -1795,7 +1795,7 @@
         },
         {
           "act": 1,
-          "description": "Ant_Merchant .",
+          "description": "Ant_Merchant.",
           "icon": "scenes/huntersmarch/Ant_Merchant.png",
           "id": "scene-huntersmarch-merchant",
           "label": "Hunter's March #11",
@@ -1810,7 +1810,7 @@
         },
         {
           "act": 1,
-          "description": "Ant_21 .",
+          "description": "Ant_21.",
           "icon": "scenes/huntersmarch/Ant_21.png",
           "id": "scene-huntersmarch-21",
           "label": "Hunter's March #12",
@@ -1825,7 +1825,7 @@
         },
         {
           "act": 1,
-          "description": "Ant_05c .",
+          "description": "Ant_05c.",
           "icon": "scenes/huntersmarch/Ant_05c.png",
           "id": "scene-huntersmarch-05c",
           "label": "Hunter's March #13",
@@ -1840,7 +1840,7 @@
         },
         {
           "act": 1,
-          "description": "Ant_09 .",
+          "description": "Ant_09.",
           "icon": "scenes/huntersmarch/Ant_09.png",
           "id": "scene-huntersmarch-09",
           "label": "Hunter's March #14",
@@ -1861,7 +1861,7 @@
       "items": [
         {
           "act": 1,
-          "description": "Weave_04 .",
+          "description": "Weave_04.",
           "icon": "scenes/weavenestatla/Weave_04.png",
           "id": "scene-Weave-04",
           "label": "Weavenest Atla #1",
@@ -1876,7 +1876,7 @@
         },
         {
           "act": 1,
-          "description": "Weave_02 .",
+          "description": "Weave_02.",
           "icon": "scenes/weavenestatla/Weave_02.png",
           "id": "scene-Weave-02",
           "label": "Weavenest Atla #2",
@@ -1891,7 +1891,7 @@
         },
         {
           "act": 1,
-          "description": "Weave_12 .",
+          "description": "Weave_12.",
           "icon": "scenes/weavenestatla/Weave_12.png",
           "id": "scene-Weave-12",
           "label": "Weavenest Atla #3",
@@ -1906,7 +1906,7 @@
         },
         {
           "act": 1,
-          "description": "Weave_13 .",
+          "description": "Weave_13.",
           "icon": "scenes/weavenestatla/Weave_13.png",
           "id": "scene-Weave-13",
           "label": "Weavenest Atla #4",
@@ -1921,7 +1921,7 @@
         },
         {
           "act": 1,
-          "description": "Weave_08 .",
+          "description": "Weave_08.",
           "icon": "scenes/weavenestatla/Weave_08.png",
           "id": "scene-Weave-08",
           "label": "Weavenest Atla #5",
@@ -1936,7 +1936,7 @@
         },
         {
           "act": 1,
-          "description": "Weave_10 .",
+          "description": "Weave_10.",
           "icon": "scenes/weavenestatla/Weave_10.png",
           "id": "scene-Weave-10",
           "label": "Weavenest Atla #6",
@@ -1951,7 +1951,7 @@
         },
         {
           "act": 1,
-          "description": "Weave_07 .",
+          "description": "Weave_07.",
           "icon": "scenes/weavenestatla/Weave_07.png",
           "id": "scene-Weave-07",
           "label": "Weavenest Atla #7",
@@ -1966,7 +1966,7 @@
         },
         {
           "act": 1,
-          "description": "Weave_03 .",
+          "description": "Weave_03.",
           "icon": "scenes/weavenestatla/Weave_03.png",
           "id": "scene-Weave-03",
           "label": "Weavenest Atla #8",
@@ -1981,7 +1981,7 @@
         },
         {
           "act": 1,
-          "description": "Weave_11 .",
+          "description": "Weave_11.",
           "icon": "scenes/weavenestatla/Weave_11.png",
           "id": "scene-Weave-11",
           "label": "Weavenest Atla #9",
@@ -1996,7 +1996,7 @@
         },
         {
           "act": 1,
-          "description": "Weave_14 .",
+          "description": "Weave_14.",
           "icon": "scenes/weavenestatla/Weave_14.png",
           "id": "scene-Weave-14",
           "label": "Weavenest Atla #10",
@@ -2017,7 +2017,7 @@
       "items": [
         {
           "act": 1,
-          "description": "Crawl_04 .",
+          "description": "Crawl_04.",
           "icon": "scenes/wormways/Crawl_04.png",
           "id": "scene-wormways-04",
           "label": "Wormways #1",
@@ -2032,7 +2032,7 @@
         },
         {
           "act": 1,
-          "description": "Crawl_02 .",
+          "description": "Crawl_02.",
           "icon": "scenes/wormways/Crawl_02.png",
           "id": "scene-wormways-02",
           "label": "Wormways #2",
@@ -2047,7 +2047,7 @@
         },
         {
           "act": 1,
-          "description": "Crawl_06 .",
+          "description": "Crawl_06.",
           "icon": "scenes/wormways/Crawl_06.png",
           "id": "scene-wormways-06",
           "label": "Wormways #3",
@@ -2062,7 +2062,7 @@
         },
         {
           "act": 1,
-          "description": "Crawl_01 .",
+          "description": "Crawl_01.",
           "icon": "scenes/wormways/Crawl_01.png",
           "id": "scene-wormways-01",
           "label": "Wormways #4",
@@ -2077,7 +2077,7 @@
         },
         {
           "act": 1,
-          "description": "Crawl_03 .",
+          "description": "Crawl_03.",
           "icon": "scenes/wormways/Crawl_03.png",
           "id": "scene-wormways-03",
           "label": "Wormways #6",
@@ -2092,7 +2092,7 @@
         },
         {
           "act": 1,
-          "description": "Crawl_08 .",
+          "description": "Crawl_08.",
           "icon": "scenes/wormways/Crawl_08.png",
           "id": "scene-wormways-08",
           "label": "Wormways #7",
@@ -2107,7 +2107,7 @@
         },
         {
           "act": 1,
-          "description": "Crawl_05 .",
+          "description": "Crawl_05.",
           "icon": "scenes/wormways/Crawl_05.png",
           "id": "scene-wormways-05",
           "label": "Wormways #8",
@@ -2122,7 +2122,7 @@
         },
         {
           "act": 1,
-          "description": "Crawl_03b .",
+          "description": "Crawl_03b.",
           "icon": "scenes/wormways/Crawl_03b.png",
           "id": "scene-wormways-03b",
           "label": "Wormways #9",
@@ -2137,7 +2137,7 @@
         },
         {
           "act": 1,
-          "description": "Crawl_07 .",
+          "description": "Crawl_07.",
           "icon": "scenes/wormways/Crawl_07.png",
           "id": "scene-wormways-07",
           "label": "Wormways #10",
@@ -2152,7 +2152,7 @@
         },
         {
           "act": 1,
-          "description": "Crawl_09 .",
+          "description": "Crawl_09.",
           "icon": "scenes/wormways/Crawl_09.png",
           "id": "scene-wormways-09",
           "label": "Wormways #11",
@@ -2167,7 +2167,7 @@
         },
         {
           "act": 1,
-          "description": "Crawl_10 .",
+          "description": "Crawl_10.",
           "icon": "scenes/wormways/Crawl_10.png",
           "id": "scene-wormways-10",
           "label": "Wormways #12",
@@ -2188,7 +2188,7 @@
       "items": [
         {
           "act": 1,
-          "description": "Mosstown_03 .",
+          "description": "Mosstown_03.",
           "icon": "scenes/shellwood/Mosstown_03.png",
           "id": "scene-shellwood-03moss",
           "label": "Shellwood #1",
@@ -2203,7 +2203,7 @@
         },
         {
           "act": 1,
-          "description": "Shellwood_25 .",
+          "description": "Shellwood_25.",
           "icon": "scenes/shellwood/shellwood_25.png",
           "id": "scene-shellwood-25",
           "label": "Shellwood #2",
@@ -2218,7 +2218,7 @@
         },
         {
           "act": 1,
-          "description": "Shellwood_25b .",
+          "description": "Shellwood_25b.",
           "icon": "scenes/shellwood/shellwood_25.png",
           "id": "scene-shellwood-25b",
           "label": "Shellwood #3",
@@ -2233,7 +2233,7 @@
         },
         {
           "act": 1,
-          "description": "Shellwood_03 .",
+          "description": "Shellwood_03.",
           "icon": "scenes/shellwood/Shellwood_03.png",
           "id": "scene-shellwood-03",
           "label": "Shellwood #4",
@@ -2248,7 +2248,7 @@
         },
         {
           "act": 1,
-          "description": "Shellwood_04b .",
+          "description": "Shellwood_04b.",
           "icon": "scenes/shellwood/Shellwood_04b.png",
           "id": "scene-shellwood-04b",
           "label": "Shellwood #5",
@@ -2263,7 +2263,7 @@
         },
         {
           "act": 1,
-          "description": "Shellgrave .",
+          "description": "Shellgrave.",
           "icon": "scenes/shellwood/Shellgrave.png",
           "id": "scene-shellwood-grave",
           "label": "Shellwood #6",
@@ -2278,7 +2278,7 @@
         },
         {
           "act": 1,
-          "description": "Shellwood_08c .",
+          "description": "Shellwood_08c.",
           "icon": "scenes/shellwood/Shellwood_08c.png",
           "id": "scene-shellwood-08c",
           "label": "Shellwood #7",
@@ -2293,7 +2293,7 @@
         },
         {
           "act": 1,
-          "description": "Shellwood_04c .",
+          "description": "Shellwood_04c.",
           "icon": "scenes/shellwood/Shellwood_04c.png",
           "id": "scene-shellwood-04c",
           "label": "Shellwood #8",
@@ -2308,7 +2308,7 @@
         },
         {
           "act": 1,
-          "description": "Shellwood_08 .",
+          "description": "Shellwood_08.",
           "icon": "scenes/shellwood/Shellwood_08.png",
           "id": "scene-shellwood-08",
           "label": "Shellwood #9",
@@ -2323,7 +2323,7 @@
         },
         {
           "act": 1,
-          "description": "Bellshrine_03 .",
+          "description": "Bellshrine_03.",
           "icon": "scenes/shellwood/Bellshrine_03.png",
           "id": "scene-shellwood-03bell",
           "label": "Shellwood #10",
@@ -2338,7 +2338,7 @@
         },
         {
           "act": 1,
-          "description": "Shellwood_19 .",
+          "description": "Shellwood_19.",
           "icon": "scenes/shellwood/Shellwood_19.png",
           "id": "scene-shellwood-19",
           "label": "Shellwood #11",
@@ -2353,7 +2353,7 @@
         },
         {
           "act": 1,
-          "description": "Shellwood_14 .",
+          "description": "Shellwood_14.",
           "icon": "scenes/shellwood/Shellwood_14.png",
           "id": "scene-shellwood-14",
           "label": "Shellwood #12",
@@ -2368,7 +2368,7 @@
         },
         {
           "act": 1,
-          "description": "Shellwood_16 .",
+          "description": "Shellwood_16.",
           "icon": "scenes/shellwood/Shellwood_16.png",
           "id": "scene-shellwood-16",
           "label": "Shellwood #13",
@@ -2383,7 +2383,7 @@
         },
         {
           "act": 1,
-          "description": "Shellwood_02 .",
+          "description": "Shellwood_02.",
           "icon": "scenes/shellwood/Shellwood_02.png",
           "id": "scene-shellwood-02",
           "label": "Shellwood #14",
@@ -2398,7 +2398,7 @@
         },
         {
           "act": 1,
-          "description": "Shellwood_Witch .",
+          "description": "Shellwood_Witch.",
           "icon": "scenes/shellwood/Shellwood_Witch.png",
           "id": "scene-shellwood-witch",
           "label": "Shellwood #15",
@@ -2413,7 +2413,7 @@
         },
         {
           "act": 1,
-          "description": "Room_Witch .",
+          "description": "Room_Witch.",
           "icon": "scenes/shellwood/Room_Witch.png",
           "id": "scene-shellwood-Room-Witch",
           "label": "Shellwood #16",
@@ -2428,7 +2428,7 @@
         },
         {
           "act": 1,
-          "description": "Shellwood_01 .",
+          "description": "Shellwood_01.",
           "icon": "scenes/shellwood/Shellwood_01.png",
           "id": "scene-shellwood-01",
           "label": "Shellwood #17",
@@ -2443,7 +2443,7 @@
         },
         {
           "act": 1,
-          "description": "Shellwood_01b .",
+          "description": "Shellwood_01b.",
           "icon": "scenes/shellwood/Shellwood_01b.png",
           "id": "scene-shellwood-01b",
           "label": "Shellwood #18",
@@ -2459,7 +2459,7 @@
         },
         {
           "act": 1,
-          "description": "Shellwood_15 .",
+          "description": "Shellwood_15.",
           "icon": "scenes/shellwood/Shellwood_15.png",
           "id": "scene-shellwood-15",
           "label": "Shellwood #19",
@@ -2474,7 +2474,7 @@
         },
         {
           "act": 1,
-          "description": "Shellwood_13 .",
+          "description": "Shellwood_13.",
           "icon": "scenes/shellwood/Shellwood_13.png",
           "id": "scene-shellwood-13",
           "label": "Shellwood #20",
@@ -2489,7 +2489,7 @@
         },
         {
           "act": 1,
-          "description": "Shellwood_20 .",
+          "description": "Shellwood_20.",
           "icon": "scenes/shellwood/Shellwood_20.png",
           "id": "scene-shellwood-20",
           "label": "Shellwood #21",
@@ -2504,7 +2504,7 @@
         },
         {
           "act": 1,
-          "description": "Shellwood_10 .",
+          "description": "Shellwood_10.",
           "icon": "scenes/shellwood/Shellwood_10.png",
           "id": "scene-shellwood-10",
           "label": "Shellwood #22",
@@ -2519,7 +2519,7 @@
         },
         {
           "act": 1,
-          "description": "Shellwood_11 .",
+          "description": "Shellwood_11.",
           "icon": "scenes/shellwood/Shellwood_11.png",
           "id": "scene-shellwood-11",
           "label": "Shellwood #23",
@@ -2534,7 +2534,7 @@
         },
         {
           "act": 1,
-          "description": "Shellwood_18 .",
+          "description": "Shellwood_18.",
           "icon": "scenes/shellwood/Shellwood_18.png",
           "id": "scene-shellwood-18",
           "label": "Shellwood #24",
@@ -2549,7 +2549,7 @@
         },
         {
           "act": 1,
-          "description": "Shellwood_26 .",
+          "description": "Shellwood_26.",
           "icon": "scenes/shellwood/Shellwood_26.png",
           "id": "scene-shellwood-26",
           "label": "Shellwood #25",
@@ -2564,7 +2564,7 @@
         },
         {
           "act": 1,
-          "description": "Shellwood_11b .",
+          "description": "Shellwood_11b.",
           "icon": "scenes/shellwood/Shellwood_11b.png",
           "id": "scene-shellwood-11b",
           "label": "Shellwood #26",
@@ -2579,7 +2579,7 @@
         },
         {
           "act": 1,
-          "description": "Shellwood_11b_Memory .",
+          "description": "Shellwood_11b_Memory.",
           "icon": "scenes/shellwood/Shellwood_11b_Memory.png",
           "id": "scene-shellwood-memory-11b",
           "label": "Shellwood #27",
@@ -2594,7 +2594,7 @@
         },
         {
           "act": 1,
-          "description": "Shellwood_22 .",
+          "description": "Shellwood_22.",
           "icon": "scenes/shellwood/Shellwood_22.png",
           "id": "scene-shellwood-22",
           "label": "Shellwood #28",
@@ -2609,7 +2609,7 @@
         },
         {
           "act": 1,
-          "description": "Under_27 .",
+          "description": "Under_27.",
           "icon": "scenes/shellwood/Under_27.png",
           "id": "scene-shellwood-Under-27",
           "label": "Shellwood #29",
@@ -2631,7 +2631,7 @@
       "items": [
         {
           "act": 1,
-          "description": "BellTown_07 .",
+          "description": "BellTown_07.",
           "icon": "scenes/Bellhart/Belltown_07.png",
           "id": "scene-bellhart-07",
           "label": "Bellhart #1",
@@ -2647,7 +2647,7 @@
         },
         {
           "act": 1,
-          "description": "BellTown_Room_shellwood .",
+          "description": "BellTown_Room_shellwood.",
           "icon": "scenes/Bellhart/Belltown_Room_shellwood.png",
           "id": "scene-bellTown-room-shellwood",
           "label": "Bellhart #2",
@@ -2662,7 +2662,7 @@
         },
         {
           "act": 1,
-          "description": "BellTown .",
+          "description": "BellTown.",
           "icon": "scenes/Bellhart/Belltown.png",
           "id": "scene-bellhart",
           "label": "Bellhart #3",
@@ -2678,7 +2678,7 @@
         },
         {
           "act": 1,
-          "description": "BellTown_Room_pinsmith .",
+          "description": "BellTown_Room_pinsmith.",
           "icon": "scenes/Bellhart/Belltown.png",
           "id": "scene-bellTown-room-pinsmith",
           "label": "Bellhart #4",
@@ -2693,7 +2693,7 @@
         },
         {
           "act": 1,
-          "description": "BellTown_Room_Relic .",
+          "description": "BellTown_Room_Relic.",
           "icon": "scenes/Bellhart/Belltown.png",
           "id": "scene-bellTown-room-relic",
           "label": "Bellhart #5",
@@ -2708,7 +2708,7 @@
         },
         {
           "act": 1,
-          "description": "BellTown_Room_Spare .",
+          "description": "BellTown_Room_Spare.",
           "icon": "scenes/Bellhart/Belltown.png",
           "id": "scene-bellTown-room-spare",
           "label": "Bellhart #6",
@@ -2723,7 +2723,7 @@
         },
         {
           "act": 1,
-          "description": "BellTown_basement .",
+          "description": "BellTown_basement.",
           "icon": "scenes/Bellhart/Belltown_basement.png",
           "id": "scene-bellTown-basement",
           "label": "Bellhart #7",
@@ -2738,7 +2738,7 @@
         },
         {
           "act": 1,
-          "description": "BellTown_basement_03 .",
+          "description": "BellTown_basement_03.",
           "icon": "scenes/Bellhart/Belltown_basement_03.png",
           "id": "scene-bellTown-basement-03",
           "label": "Bellhart #8",
@@ -2753,7 +2753,7 @@
         },
         {
           "act": 1,
-          "description": "BellTown_06 .",
+          "description": "BellTown_06.",
           "icon": "scenes/Bellhart/Belltown_06.png",
           "id": "scene-bellTown-BellTown-06",
           "label": "Bellhart #9",
@@ -2768,7 +2768,7 @@
         },
         {
           "act": 1,
-          "description": "BellTown_Shrine .",
+          "description": "BellTown_Shrine.",
           "icon": "scenes/Bellhart/Belltown_Shrine.png",
           "id": "scene-bellTown-BellTown-shrine",
           "label": "Bellhart #10",
@@ -2783,7 +2783,7 @@
         },
         {
           "act": 1,
-          "description": "Memory_Needolin .",
+          "description": "Memory_Needolin.",
           "icon": "scenes/Bellhart/Belltown_Shrine.png",
           "id": "scene-bellTown-BellTown-memoryneedolin",
           "label": "Bellhart #11",
@@ -2798,7 +2798,7 @@
         },
         {
           "act": 1,
-          "description": "Belltown_04 .",
+          "description": "Belltown_04.",
           "icon": "scenes/Bellhart/Belltown_04.png",
           "id": "scene-bellTown-BellTown-04",
           "label": "Bellhart #12",
@@ -2814,7 +2814,7 @@
         },
         {
           "act": 1,
-          "description": "Belltown_08 .",
+          "description": "Belltown_08.",
           "icon": "scenes/Bellhart/Belltown_08.png",
           "id": "scene-bellTown-BellTown-08",
           "label": "Bellhart #13",
@@ -2835,7 +2835,7 @@
       "items": [
         {
           "act": 1,
-          "description": "Greymoor_08 .",
+          "description": "Greymoor_08.",
           "icon": "scenes/Greymoor/Greymoor_08.png",
           "id": "scene-greymoor-08",
           "label": "Greymoor #1",
@@ -2850,7 +2850,7 @@
         },
         {
           "act": 1,
-          "description": "Greymoor_07 .",
+          "description": "Greymoor_07.",
           "icon": "scenes/Greymoor/Greymoor_07.png",
           "id": "scene-greymoor-07",
           "label": "Greymoor #2",
@@ -2865,7 +2865,7 @@
         },
         {
           "act": 1,
-          "description": "Greymoor_20b .",
+          "description": "Greymoor_20b.",
           "icon": "scenes/Greymoor/Greymoor_20b.png",
           "id": "scene-greymoor-20b",
           "label": "Greymoor #3",
@@ -2880,7 +2880,7 @@
         },
         {
           "act": 1,
-          "description": "Greymoor_20c .",
+          "description": "Greymoor_20c.",
           "icon": "scenes/Greymoor/Greymoor_20b.png",
           "id": "scene-greymoor-20c",
           "label": "Greymoor #4",
@@ -2895,7 +2895,7 @@
         },
         {
           "act": 1,
-          "description": "Wisp_03 .",
+          "description": "Wisp_03.",
           "icon": "scenes/Greymoor/Wisp_03.png",
           "id": "scene-greymoor-wisp-03",
           "label": "Greymoor #5",
@@ -2910,7 +2910,7 @@
         },
         {
           "act": 1,
-          "description": "Belltown_Room_doctor .",
+          "description": "Belltown_Room_doctor.",
           "icon": "scenes/Greymoor/Wisp_03.png",
           "id": "scene-greymoor-room-doctor",
           "label": "Greymoor #6",
@@ -2925,7 +2925,7 @@
         },
         {
           "act": 1,
-          "description": "Wisp_06 .",
+          "description": "Wisp_06.",
           "icon": "scenes/Greymoor/Wisp_06.png",
           "id": "scene-greymoor-wisp-06",
           "label": "Greymoor #7",
@@ -2940,7 +2940,7 @@
         },
         {
           "act": 1,
-          "description": "Greymoor_06 .",
+          "description": "Greymoor_06.",
           "icon": "scenes/Greymoor/Greymoor_06.png",
           "id": "scene-greymoor-greymoor-06",
           "label": "Greymoor #8",
@@ -2955,7 +2955,7 @@
         },
         {
           "act": 1,
-          "description": "Greymoor_11 .",
+          "description": "Greymoor_11.",
           "icon": "scenes/Greymoor/Greymoor_11.png",
           "id": "scene-greymoor-greymoor-11",
           "label": "Greymoor #9",
@@ -2970,7 +2970,7 @@
         },
         {
           "act": 1,
-          "description": "Greymoor_10 .",
+          "description": "Greymoor_10.",
           "icon": "scenes/Greymoor/Greymoor_10.png",
           "id": "scene-greymoor-greymoor-10",
           "label": "Greymoor #10",
@@ -2985,7 +2985,7 @@
         },
         {
           "act": 1,
-          "description": "Greymoor_05 .",
+          "description": "Greymoor_05.",
           "icon": "scenes/Greymoor/Greymoor_05.png",
           "id": "scene-greymoor-greymoor-05",
           "label": "Greymoor #11",
@@ -3000,7 +3000,7 @@
         },
         {
           "act": 1,
-          "description": "Bellway_04 .",
+          "description": "Bellway_04.",
           "icon": "scenes/Greymoor/Bellway_04.png",
           "id": "scene-greymoor-bellway-04",
           "label": "Greymoor #12",
@@ -3015,7 +3015,7 @@
         },
         {
           "act": 1,
-          "description": "Greymoor_16 .",
+          "description": "Greymoor_16.",
           "icon": "scenes/Greymoor/Greymoor_16.png",
           "id": "scene-greymoor-16",
           "label": "Greymoor #13",
@@ -3030,7 +3030,7 @@
         },
         {
           "act": 1,
-          "description": "Greymoor_04 .",
+          "description": "Greymoor_04.",
           "icon": "scenes/Greymoor/Greymoor_04.png",
           "id": "scene-greymoor-04",
           "label": "Greymoor #14",
@@ -3045,7 +3045,7 @@
         },
         {
           "act": 1,
-          "description": "Greymoor_03 .",
+          "description": "Greymoor_03.",
           "icon": "scenes/Greymoor/Greymoor_03.png",
           "id": "scene-greymoor-03",
           "label": "Greymoor #15",
@@ -3060,7 +3060,7 @@
         },
         {
           "act": 1,
-          "description": "Halfway_01 .",
+          "description": "Halfway_01.",
           "icon": "scenes/Greymoor/Greymoor_03.png",
           "id": "scene-greymoor-halfway-01",
           "label": "Greymoor #16",
@@ -3075,7 +3075,7 @@
         },
         {
           "act": 1,
-          "description": "ant_08 .",
+          "description": "ant_08.",
           "icon": "scenes/Greymoor/Greymoor_03.png",
           "id": "scene-greymoor-ant-08",
           "label": "Greymoor #17",
@@ -3090,7 +3090,7 @@
         },
         {
           "act": 1,
-          "description": "Greymoor_24 .",
+          "description": "Greymoor_24.",
           "icon": "scenes/Greymoor/Greymoor_24.png",
           "id": "scene-greymoor-24",
           "label": "Greymoor #18",
@@ -3105,7 +3105,7 @@
         },
         {
           "act": 1,
-          "description": "Greymoor_12 .",
+          "description": "Greymoor_12.",
           "icon": "scenes/Greymoor/Greymoor_12.png",
           "id": "scene-greymoor-12",
           "label": "Greymoor #19",
@@ -3120,7 +3120,7 @@
         },
         {
           "act": 1,
-          "description": "Greymoor_13 .",
+          "description": "Greymoor_13.",
           "icon": "scenes/Greymoor/Greymoor_13.png",
           "id": "scene-greymoor-13",
           "label": "Greymoor #20",
@@ -3135,7 +3135,7 @@
         },
         {
           "act": 1,
-          "description": "Greymoor_21 .",
+          "description": "Greymoor_21.",
           "icon": "scenes/Greymoor/Greymoor_21.png",
           "id": "scene-greymoor-21",
           "label": "Greymoor #21",
@@ -3150,7 +3150,7 @@
         },
         {
           "act": 1,
-          "description": "Greymoor_01 .",
+          "description": "Greymoor_01.",
           "icon": "scenes/Greymoor/Greymoor_01.png",
           "id": "scene-greymoor-01",
           "label": "Greymoor #22",
@@ -3165,7 +3165,7 @@
         },
         {
           "act": 1,
-          "description": "Bellshrine_02 .",
+          "description": "Bellshrine_02.",
           "icon": "scenes/Greymoor/Bellshrine_02.png",
           "id": "scene-greymoor-bell02",
           "label": "Greymoor #23",
@@ -3180,7 +3180,7 @@
         },
         {
           "act": 1,
-          "description": "Greymoor_02 .",
+          "description": "Greymoor_02.",
           "icon": "scenes/Greymoor/Greymoor_02.png",
           "id": "scene-greymoor-02",
           "label": "Greymoor #24",
@@ -3195,7 +3195,7 @@
         },
         {
           "act": 1,
-          "description": "Greymoor_17 .",
+          "description": "Greymoor_17.",
           "icon": "scenes/Greymoor/Greymoor_17.png",
           "id": "scene-greymoor-17",
           "label": "Greymoor #25",
@@ -3210,7 +3210,7 @@
         },
         {
           "act": 1,
-          "description": "Greymoor_15 .",
+          "description": "Greymoor_15.",
           "icon": "scenes/Greymoor/Greymoor_15.png",
           "id": "scene-greymoor-15",
           "label": "Greymoor #26",
@@ -3225,7 +3225,7 @@
         },
         {
           "act": 1,
-          "description": "Greymoor_15b .",
+          "description": "Greymoor_15b.",
           "icon": "scenes/Greymoor/Greymoor_15b.png",
           "id": "scene-greymoor-15b",
           "label": "Greymoor #27",
@@ -3244,7 +3244,7 @@
         },
         {
           "act": 1,
-          "description": "Room_CrowCourt .",
+          "description": "Room_CrowCourt.",
           "icon": "scenes/Greymoor/Greymoor_15b.png",
           "id": "scene-greymoor-crowcourt",
           "label": "Greymoor #28",
@@ -3259,7 +3259,7 @@
         },
         {
           "act": 1,
-          "description": "Room_CrowCourt_02 .",
+          "description": "Room_CrowCourt_02.",
           "icon": "scenes/Greymoor/Greymoor_15b.png",
           "id": "scene-greymoor-crowcourt-02",
           "label": "Greymoor #29",
@@ -3275,7 +3275,7 @@
         },
         {
           "act": 1,
-          "description": "Greymoor_22 .",
+          "description": "Greymoor_22.",
           "icon": "scenes/Greymoor/Greymoor_22.png",
           "id": "scene-greymoor-22",
           "label": "Greymoor #30",
@@ -3297,7 +3297,7 @@
       "items": [
         {
           "act": 1,
-          "description": "Coral_19 .",
+          "description": "Coral_19.",
           "icon": "scenes/blastedstep/Coral_19.png",
           "id": "scene-blastedstep-19",
           "label": "Blasted Steps #1",
@@ -3312,7 +3312,7 @@
         },
         {
           "act": 1,
-          "description": "Coral_19b .",
+          "description": "Coral_19b.",
           "icon": "scenes/blastedstep/Coral_19b.png",
           "id": "scene-blastedstep-19b",
           "label": "Blasted Steps #2",
@@ -3327,7 +3327,7 @@
         },
         {
           "act": 1,
-          "description": "Coral_02 .",
+          "description": "Coral_02.",
           "icon": "scenes/blastedstep/Coral_02.png",
           "id": "scene-blastedstep-02",
           "label": "Blasted Steps #3",
@@ -3342,7 +3342,7 @@
         },
         {
           "act": 1,
-          "description": "Coral_03 .",
+          "description": "Coral_03.",
           "icon": "scenes/blastedstep/Coral_03.png",
           "id": "scene-blastedstep-03",
           "label": "Blasted Steps #4",
@@ -3357,7 +3357,7 @@
         },
         {
           "act": 1,
-          "description": "Coral_12 .",
+          "description": "Coral_12.",
           "icon": "scenes/blastedstep/Coral_12.png",
           "id": "scene-blastedstep-12",
           "label": "Blasted Steps #5",
@@ -3372,7 +3372,7 @@
         },
         {
           "act": 1,
-          "description": "Coral_37 .",
+          "description": "Coral_37.",
           "icon": "scenes/blastedstep/Coral_37.png",
           "id": "scene-blastedstep-37",
           "label": "Blasted Steps #6",
@@ -3387,7 +3387,7 @@
         },
         {
           "act": 1,
-          "description": "Coral_11 .",
+          "description": "Coral_11.",
           "icon": "scenes/blastedstep/Coral_11.png",
           "id": "scene-blastedstep-11",
           "label": "Blasted Steps #7",
@@ -3402,7 +3402,7 @@
         },
         {
           "act": 1,
-          "description": "Coral_11b .",
+          "description": "Coral_11b.",
           "icon": "scenes/blastedstep/Coral_11b.png",
           "id": "scene-blastedstep-11b",
           "label": "Blasted Steps #8",
@@ -3417,7 +3417,7 @@
         },
         {
           "act": 1,
-          "description": "Coral_34 .",
+          "description": "Coral_34.",
           "icon": "scenes/blastedstep/Coral_34.png",
           "id": "scene-blastedstep-34",
           "label": "Blasted Steps #9",
@@ -3432,7 +3432,7 @@
         },
         {
           "act": 1,
-          "description": "Room_Pinstress .",
+          "description": "Room_Pinstress.",
           "icon": "scenes/blastedstep/Coral_34.png",
           "id": "scene-blastedstep-pinstress",
           "label": "Blasted Steps #10",
@@ -3447,7 +3447,7 @@
         },
         {
           "act": 1,
-          "description": "Coral_32 .",
+          "description": "Coral_32.",
           "icon": "scenes/blastedstep/Coral_32.png",
           "id": "scene-blastedstep-32",
           "label": "Blasted Steps #11",
@@ -3463,7 +3463,7 @@
         },
         {
           "act": 1,
-          "description": "Coral_Judge_Arena .",
+          "description": "Coral_Judge_Arena.",
           "icon": "scenes/blastedstep/Coral_Judge_Arena.png",
           "id": "scene-blastedstep-judge-arena",
           "label": "Blasted Steps #12",
@@ -3478,7 +3478,7 @@
         },
         {
           "act": 1,
-          "description": "Bellway_08 .",
+          "description": "Bellway_08.",
           "icon": "scenes/blastedstep/Bellway_08.png",
           "id": "scene-blastedstep-bellway-08",
           "label": "Blasted Steps #13",
@@ -3493,7 +3493,7 @@
         },
         {
           "act": 1,
-          "description": "Coral_35 .",
+          "description": "Coral_35.",
           "icon": "scenes/blastedstep/Coral_35.png",
           "id": "scene-blastedstep-coral-35",
           "label": "Blasted Steps #14",
@@ -3508,7 +3508,7 @@
         },
         {
           "act": 1,
-          "description": "Coral_43 .",
+          "description": "Coral_43.",
           "icon": "scenes/blastedstep/Coral_43.png",
           "id": "scene-blastedstep-coral-43",
           "label": "Blasted Steps #15",
@@ -3523,7 +3523,7 @@
         },
         {
           "act": 1,
-          "description": "Coral_33 .",
+          "description": "Coral_33.",
           "icon": "scenes/blastedstep/Coral_33.png",
           "id": "scene-blastedstep-coral-33",
           "label": "Blasted Steps #16",
@@ -3538,7 +3538,7 @@
         },
         {
           "act": 1,
-          "description": "Coral_36 .",
+          "description": "Coral_36.",
           "icon": "scenes/blastedstep/Coral_36.png",
           "id": "scene-blastedstep-coral-36",
           "label": "Blasted Steps #17",
@@ -3553,7 +3553,7 @@
         },
         {
           "act": 1,
-          "description": "Coral_42 .",
+          "description": "Coral_42.",
           "icon": "scenes/blastedstep/Coral_42.png",
           "id": "scene-blastedstep-coral-42",
           "label": "Blasted Steps #18",
@@ -3574,7 +3574,7 @@
       "items": [
         {
           "act": 1,
-          "description": "Wisp_04 .",
+          "description": "Wisp_04.",
           "icon": "scenes/wispthicket/Wisp_04.png",
           "id": "scene-wispthicket-04",
           "label": "Wisp Thicket #1",
@@ -3589,7 +3589,7 @@
         },
         {
           "act": 1,
-          "description": "Wisp_08 .",
+          "description": "Wisp_08.",
           "icon": "scenes/wispthicket/Wisp_08.png",
           "id": "scene-wispthicket-08",
           "label": "Wisp Thicket #2",
@@ -3604,7 +3604,7 @@
         },
         {
           "act": 1,
-          "description": "Wisp_07 .",
+          "description": "Wisp_07.",
           "icon": "scenes/wispthicket/Wisp_07.png",
           "id": "scene-wispthicket-07",
           "label": "Wisp Thicket #3",
@@ -3620,7 +3620,7 @@
         },
         {
           "act": 1,
-          "description": "Wisp_02 .",
+          "description": "Wisp_02.",
           "icon": "scenes/wispthicket/Wisp_02.png",
           "id": "scene-wispthicket-02",
           "label": "Wisp Thicket #4",
@@ -3635,7 +3635,7 @@
         },
         {
           "act": 1,
-          "description": "Wisp_05 .",
+          "description": "Wisp_05.",
           "icon": "scenes/wispthicket/Wisp_05.png",
           "id": "scene-wispthicket-05",
           "label": "Wisp Thicket #5",
@@ -3650,7 +3650,7 @@
         },
         {
           "act": 1,
-          "description": "Wisp_09 .",
+          "description": "Wisp_09.",
           "icon": "scenes/wispthicket/Wisp_09.png",
           "id": "scene-wispthicket-09",
           "label": "Wisp Thicket #6",
@@ -3671,7 +3671,7 @@
       "items": [
         {
           "act": 1,
-          "description": "Dust_01 .",
+          "description": "Dust_01.",
           "icon": "scenes/sinnersroad/Dust_01.png",
           "id": "scene-sinnersroad-01",
           "label": "Sinner's Road #1",
@@ -3686,7 +3686,7 @@
         },
         {
           "act": 1,
-          "description": "Dust_02 .",
+          "description": "Dust_02.",
           "icon": "scenes/sinnersroad/Dust_02.png",
           "id": "scene-sinnersroad-02",
           "label": "Sinner's Road #2",
@@ -3701,7 +3701,7 @@
         },
         {
           "act": 1,
-          "description": "Dust_03 .",
+          "description": "Dust_03.",
           "icon": "scenes/sinnersroad/Dust_03.png",
           "id": "scene-sinnersroad-03",
           "label": "Sinner's Road #3",
@@ -3717,7 +3717,7 @@
         },
         {
           "act": 1,
-          "description": "Dust_Barb .",
+          "description": "Dust_Barb.",
           "icon": "scenes/sinnersroad/Dust_Barb.png",
           "id": "scene-sinnersroad-barb",
           "label": "Sinner's Road #4",
@@ -3732,7 +3732,7 @@
         },
         {
           "act": 1,
-          "description": "Dust_Chef .",
+          "description": "Dust_Chef.",
           "icon": "scenes/sinnersroad/Dust_Chef.png",
           "id": "scene-sinnersroad-chef",
           "label": "Sinner's Road #5",
@@ -3747,7 +3747,7 @@
         },
         {
           "act": 1,
-          "description": "Dust_04 .",
+          "description": "Dust_04.",
           "icon": "scenes/sinnersroad/Dust_04.png",
           "id": "scene-sinnersroad-04",
           "label": "Sinner's Road #6",
@@ -3762,7 +3762,7 @@
         },
         {
           "act": 1,
-          "description": "Dust_Shack .",
+          "description": "Dust_Shack.",
           "icon": "scenes/sinnersroad/Dust_04.png",
           "id": "scene-sinnersroad-Shack",
           "label": "Sinner's Road #7",
@@ -3777,7 +3777,7 @@
         },
         {
           "act": 1,
-          "description": "Dust_10 .",
+          "description": "Dust_10.",
           "icon": "scenes/sinnersroad/Dust_10.png",
           "id": "scene-sinnersroad-10",
           "label": "Sinner's Road #8",
@@ -3792,7 +3792,7 @@
         },
         {
           "act": 1,
-          "description": "Dust_05 .",
+          "description": "Dust_05.",
           "icon": "scenes/sinnersroad/Dust_05.png",
           "id": "scene-sinnersroad-05",
           "label": "Sinner's Road #9",
@@ -3807,7 +3807,7 @@
         },
         {
           "act": 1,
-          "description": "Dust_Maze_08_completed .",
+          "description": "Dust_Maze_08_completed.",
           "icon": "scenes/sinnersroad/Dust_Maze_08_completed.png",
           "id": "scene-sinnersroad-Dust_Maze_08_completed",
           "label": "Sinner's Road #10",
@@ -3822,7 +3822,7 @@
         },
         {
           "act": 1,
-          "description": "Dust_06 .",
+          "description": "Dust_06.",
           "icon": "scenes/sinnersroad/Dust_06.png",
           "id": "scene-sinnersroad-06",
           "label": "Sinner's Road #11",
@@ -3837,7 +3837,7 @@
         },
         {
           "act": 1,
-          "description": "Dust_12 .",
+          "description": "Dust_12.",
           "icon": "scenes/sinnersroad/Dust_12.png",
           "id": "scene-sinnersroad-12",
           "label": "Sinner's Road #12",
@@ -3852,7 +3852,7 @@
         },
         {
           "act": 1,
-          "description": "Dust_11 .",
+          "description": "Dust_11.",
           "icon": "scenes/sinnersroad/Dust_11.png",
           "id": "scene-sinnersroad-11",
           "label": "Sinner's Road #13",
@@ -3874,7 +3874,7 @@
       "items": [
         {
           "act": 1,
-          "description": "Clover_01 .",
+          "description": "Clover_01.",
           "icon": "scenes/Verdania/Clover_01.png",
           "id": "scene-verdania-01",
           "label": "Verdania #1",
@@ -3889,7 +3889,7 @@
         },
         {
           "act": 1,
-          "description": "Clover_01b .",
+          "description": "Clover_01b.",
           "icon": "scenes/Verdania/Clover_01b.png",
           "id": "scene-verdania-01b",
           "label": "Verdania #2",
@@ -3904,7 +3904,7 @@
         },
         {
           "act": 1,
-          "description": "Clover_20 .",
+          "description": "Clover_20.",
           "icon": "scenes/Verdania/Clover_20.png",
           "id": "scene-verdania-20",
           "label": "Verdania #3",
@@ -3919,7 +3919,7 @@
         },
         {
           "act": 1,
-          "description": "Clover_02c .",
+          "description": "Clover_02c.",
           "icon": "scenes/Verdania/Clover_02c.png",
           "id": "scene-verdania-02c",
           "label": "Verdania #4",
@@ -3934,7 +3934,7 @@
         },
         {
           "act": 1,
-          "description": "Clover_05c .",
+          "description": "Clover_05c.",
           "icon": "scenes/Verdania/Clover_05c.png",
           "id": "scene-verdania-05c",
           "label": "Verdania #5",
@@ -3949,7 +3949,7 @@
         },
         {
           "act": 1,
-          "description": "Clover_21 .",
+          "description": "Clover_21.",
           "icon": "scenes/Verdania/Clover_21.png",
           "id": "scene-verdania-21",
           "label": "Verdania #6",
@@ -3964,7 +3964,7 @@
         },
         {
           "act": 1,
-          "description": "Clover_16 .",
+          "description": "Clover_16.",
           "icon": "scenes/Verdania/Clover_16.png",
           "id": "scene-verdania-16",
           "label": "Verdania #7",
@@ -3979,7 +3979,7 @@
         },
         {
           "act": 1,
-          "description": "Clover_06 .",
+          "description": "Clover_06.",
           "icon": "scenes/Verdania/Clover_06.png",
           "id": "scene-verdania-06",
           "label": "Verdania #8",
@@ -3994,7 +3994,7 @@
         },
         {
           "act": 1,
-          "description": "Clover_19 .",
+          "description": "Clover_19.",
           "icon": "scenes/Verdania/Clover_19.png",
           "id": "scene-verdania-19",
           "label": "Verdania #9",
@@ -4009,7 +4009,7 @@
         },
         {
           "act": 1,
-          "description": "Clover_04b .",
+          "description": "Clover_04b.",
           "icon": "scenes/Verdania/Clover_04b.png",
           "id": "scene-verdania-04b",
           "label": "Verdania #10",
@@ -4024,7 +4024,7 @@
         },
         {
           "act": 1,
-          "description": "Clover_11 .",
+          "description": "Clover_11.",
           "icon": "scenes/Verdania/Clover_11.png",
           "id": "scene-verdania-11",
           "label": "Verdania #11",
@@ -4039,7 +4039,7 @@
         },
         {
           "act": 1,
-          "description": "Clover_10 .",
+          "description": "Clover_10.",
           "icon": "scenes/Verdania/Clover_10.png",
           "id": "scene-verdania-10",
           "label": "Verdania #12",
@@ -4054,7 +4054,7 @@
         },
         {
           "act": 1,
-          "description": "Clover_03 .",
+          "description": "Clover_03.",
           "icon": "scenes/Verdania/Clover_03.png",
           "id": "scene-verdania-03",
           "label": "Verdania #13",
@@ -4069,7 +4069,7 @@
         },
         {
           "act": 1,
-          "description": "Clover_18 .",
+          "description": "Clover_18.",
           "icon": "scenes/Verdania/Clover_18.png",
           "id": "scene-verdania-18",
           "label": "Verdania #14",
@@ -4090,7 +4090,7 @@
       "items": [
         {
           "act": 1,
-          "description": "Coral_25 .",
+          "description": "Coral_25.",
           "icon": "scenes/karaksand/Coral_25.png",
           "id": "scene-sandkarak-coral-25",
           "label": "Sands of Karak #1",
@@ -4105,7 +4105,7 @@
         },
         {
           "act": 1,
-          "description": "Coral_23 .",
+          "description": "Coral_23.",
           "icon": "scenes/karaksand/Coral_23.png",
           "id": "scene-sandkarak-coral-23",
           "label": "Sands of Karak #2",
@@ -4120,7 +4120,7 @@
         },
         {
           "act": 1,
-          "description": "Coral_39 .",
+          "description": "Coral_39.",
           "icon": "scenes/karaksand/Coral_39.png",
           "id": "scene-sandkarak-coral-39",
           "label": "Sands of Karak #3",
@@ -4135,7 +4135,7 @@
         },
         {
           "act": 1,
-          "description": "Coral_35b .",
+          "description": "Coral_35b.",
           "icon": "scenes/karaksand/Coral_35b.png",
           "id": "scene-sandkarak-coral-35b",
           "label": "Sands of Karak #4",
@@ -4150,7 +4150,7 @@
         },
         {
           "act": 1,
-          "description": "Coral_29 .",
+          "description": "Coral_29.",
           "icon": "scenes/karaksand/Coral_29.png",
           "id": "scene-sandkarak-coral-29",
           "label": "Sands of Karak #5",
@@ -4165,7 +4165,7 @@
         },
         {
           "act": 1,
-          "description": "Coral_40 .",
+          "description": "Coral_40.",
           "icon": "scenes/karaksand/Coral_40.png",
           "id": "scene-sandkarak-coral-40",
           "label": "Sands of Karak #6",
@@ -4180,7 +4180,7 @@
         },
         {
           "act": 1,
-          "description": "Coral_41 .",
+          "description": "Coral_41.",
           "icon": "scenes/karaksand/Coral_41.png",
           "id": "scene-sandkarak-coral-41",
           "label": "Sands of Karak #7",
@@ -4196,7 +4196,7 @@
         },
         {
           "act": 1,
-          "description": "Coral_27 .",
+          "description": "Coral_27.",
           "icon": "scenes/karaksand/Coral_27.png",
           "id": "scene-sandkarak-coral-27",
           "label": "Sands of Karak #8",
@@ -4211,7 +4211,7 @@
         },
         {
           "act": 1,
-          "description": "Coral_28 .",
+          "description": "Coral_28.",
           "icon": "scenes/karaksand/Coral_28.png",
           "id": "scene-sandkarak-coral-28",
           "label": "Sands of Karak #9",
@@ -4226,7 +4226,7 @@
         },
         {
           "act": 1,
-          "description": "Coral_Tower_01 .",
+          "description": "Coral_Tower_01.",
           "icon": "scenes/karaksand/Coral_28.png",
           "id": "scene-sandkarak-coral-tower",
           "label": "Sands of Karak #10",
@@ -4241,7 +4241,7 @@
         },
         {
           "act": 1,
-          "description": "Memory_Coral_Tower .",
+          "description": "Memory_Coral_Tower.",
           "icon": "scenes/karaksand/Coral_28.png",
           "id": "scene-sandkarak-coral-tower-memory",
           "label": "Sands of Karak #11",
@@ -4256,7 +4256,7 @@
         },
         {
           "act": 1,
-          "description": "Coral_24 .",
+          "description": "Coral_24.",
           "icon": "scenes/karaksand/Coral_24.png",
           "id": "scene-sandkarak-coral-24",
           "label": "Sands of Karak #13",
@@ -4271,7 +4271,7 @@
         },
         {
           "act": 1,
-          "description": "Coral_44 .",
+          "description": "Coral_44.",
           "icon": "scenes/karaksand/Coral_44.png",
           "id": "scene-sandkarak-coral-44",
           "label": "Sands of Karak #14",
@@ -4286,7 +4286,7 @@
         },
         {
           "act": 1,
-          "description": "Coral_26 .",
+          "description": "Coral_26.",
           "icon": "scenes/karaksand/Coral_26.png",
           "id": "scene-sandkarak-coral-26",
           "label": "Sands of Karak #15",
@@ -4301,7 +4301,7 @@
         },
         {
           "act": 1,
-          "description": "Coral_38 .",
+          "description": "Coral_38.",
           "icon": "scenes/karaksand/Coral_38.png",
           "id": "scene-sandkarak-coral-38",
           "label": "Sands of Karak #16",
@@ -4317,7 +4317,7 @@
         },
         {
           "act": 1,
-          "description": "Bellshrine_Coral .",
+          "description": "Bellshrine_Coral.",
           "icon": "scenes/karaksand/Bellshrine_Coral.png",
           "id": "scene-sandkarak-coral-bellshrine",
           "label": "Sands of Karak #17",
@@ -4338,7 +4338,7 @@
       "items": [
         {
           "act": 1,
-          "description": "coral_10 .",
+          "description": "coral_10.",
           "icon": "scenes/grandgate/Coral_10.png",
           "id": "scene-grandgate-10-coral",
           "label": "Grand Gate #1",
@@ -4353,7 +4353,7 @@
         },
         {
           "act": 1,
-          "description": "Song_19_entrance .",
+          "description": "Song_19_entrance.",
           "icon": "scenes/grandgate/Song_19_entrance.png",
           "id": "scene-grandgate-19-entrance",
           "label": "Grand Gate #2",
@@ -4368,7 +4368,7 @@
         },
         {
           "act": 1,
-          "description": "Song_01c .",
+          "description": "Song_01c.",
           "icon": "scenes/grandgate/Song_01c.png",
           "id": "scene-grandgate-Song_01c",
           "label": "Grand Gate #3",
@@ -4383,7 +4383,7 @@
         },
         {
           "act": 1,
-          "description": "Under_01 .",
+          "description": "Under_01.",
           "icon": "scenes/grandgate/Under_01.png",
           "id": "scene-grandgate-under-01",
           "label": "Grand Gate #4",
@@ -4404,7 +4404,7 @@
       "items": [
         {
           "act": 1,
-          "description": "Song_01 .",
+          "description": "Song_01.",
           "icon": "scenes/choralchambers/Song_01.png",
           "id": "scene-choralchamb-01",
           "label": "Choral Chambers #1",
@@ -4419,7 +4419,7 @@
         },
         {
           "act": 1,
-          "description": "Under_07b .",
+          "description": "Under_07b.",
           "icon": "scenes/choralchambers/Under_07b.png",
           "id": "scene-choralchamb-under07",
           "label": "Choral Chambers #2",
@@ -4434,7 +4434,7 @@
         },
         {
           "act": 1,
-          "description": "Song_01b .",
+          "description": "Song_01b.",
           "icon": "scenes/choralchambers/Song_01b.png",
           "id": "scene-choralchamb-song01b",
           "label": "Choral Chambers #3",
@@ -4450,7 +4450,7 @@
         },
         {
           "act": 1,
-          "description": "Song_03 .",
+          "description": "Song_03.",
           "icon": "scenes/choralchambers/Song_03.png",
           "id": "scene-choralchamb-song03",
           "label": "Choral Chambers #4",
@@ -4465,7 +4465,7 @@
         },
         {
           "act": 1,
-          "description": "Song_04 .",
+          "description": "Song_04.",
           "icon": "scenes/choralchambers/Song_04.png",
           "id": "scene-choralchamb-song04",
           "label": "Choral Chambers #5",
@@ -4481,7 +4481,7 @@
         },
         {
           "act": 1,
-          "description": "Slab_01 .",
+          "description": "Slab_01.",
           "icon": "scenes/choralchambers/Slab_01.png",
           "id": "scene-choralchamb-slab01",
           "label": "Choral Chambers #6",
@@ -4496,7 +4496,7 @@
         },
         {
           "act": 1,
-          "description": "Song_12 .",
+          "description": "Song_12.",
           "icon": "scenes/choralchambers/Song_12.png",
           "id": "scene-choralchamb-song12",
           "label": "Choral Chambers #7",
@@ -4511,7 +4511,7 @@
         },
         {
           "act": 1,
-          "description": "Song_13 .",
+          "description": "Song_13.",
           "icon": "scenes/choralchambers/Song_13.png",
           "id": "scene-choralchamb-song13",
           "label": "Choral Chambers #8",
@@ -4526,7 +4526,7 @@
         },
         {
           "act": 1,
-          "description": "Song_11 .",
+          "description": "Song_11.",
           "icon": "scenes/choralchambers/Song_11.png",
           "id": "scene-choralchamb-song11",
           "label": "Choral Chambers #8",
@@ -4541,7 +4541,7 @@
         },
         {
           "act": 1,
-          "description": "Song_10 .",
+          "description": "Song_10.",
           "icon": "scenes/choralchambers/Song_10.png",
           "id": "scene-choralchamb-song10",
           "label": "Choral Chambers #9",
@@ -4561,7 +4561,7 @@
         },
         {
           "act": 1,
-          "description": "Song_05 .",
+          "description": "Song_05.",
           "icon": "scenes/choralchambers/Song_05.png",
           "id": "scene-choralchamb-song05",
           "label": "Choral Chambers #10",
@@ -4576,7 +4576,7 @@
         },
         {
           "act": 1,
-          "description": "Song_02 .",
+          "description": "Song_02.",
           "icon": "scenes/choralchambers/Song__02.png",
           "id": "scene-choralchamb-song02",
           "label": "Choral Chambers #11",
@@ -4591,7 +4591,7 @@
         },
         {
           "act": 1,
-          "description": "Song_07 .",
+          "description": "Song_07.",
           "icon": "scenes/choralchambers/Song_07.png",
           "id": "scene-choralchamb-song07",
           "label": "Choral Chambers #12",
@@ -4606,7 +4606,7 @@
         },
         {
           "act": 1,
-          "description": "Song_28 .",
+          "description": "Song_28.",
           "icon": "scenes/choralchambers/Song_28.png",
           "id": "scene-choralchamb-song28",
           "label": "Choral Chambers #13",
@@ -4621,7 +4621,7 @@
         },
         {
           "act": 1,
-          "description": "Song_14 .",
+          "description": "Song_14.",
           "icon": "scenes/choralchambers/Song_14.png",
           "id": "scene-choralchamb-song14",
           "label": "Choral Chambers #14",
@@ -4636,7 +4636,7 @@
         },
         {
           "act": 1,
-          "description": "Song_26 .",
+          "description": "Song_26.",
           "icon": "scenes/choralchambers/Song_26.png",
           "id": "scene-choralchamb-song26",
           "label": "Choral Chambers #15",
@@ -4651,7 +4651,7 @@
         },
         {
           "act": 1,
-          "description": "Song_08 .",
+          "description": "Song_08.",
           "icon": "scenes/choralchambers/Song_08.png",
           "id": "scene-choralchamb-song08",
           "label": "Choral Chambers #16",
@@ -4666,7 +4666,7 @@
         },
         {
           "act": 1,
-          "description": "Song_15 .",
+          "description": "Song_15.",
           "icon": "scenes/choralchambers/Song_15.png",
           "id": "scene-choralchamb-song15",
           "label": "Choral Chambers #17",
@@ -4681,7 +4681,7 @@
         },
         {
           "act": 1,
-          "description": "Song_17 .",
+          "description": "Song_17.",
           "icon": "scenes/choralchambers/Song_17.png",
           "id": "scene-choralchamb-song17",
           "label": "Choral Chambers #18",
@@ -4696,7 +4696,7 @@
         },
         {
           "act": 1,
-          "description": "Hang_01 .",
+          "description": "Hang_01.",
           "icon": "scenes/choralchambers/Hang_01.png",
           "id": "scene-choralchamb-hang01",
           "label": "Choral Chambers #19",
@@ -4711,7 +4711,7 @@
         },
         {
           "act": 1,
-          "description": "Hang_07 .",
+          "description": "Hang_07.",
           "icon": "scenes/choralchambers/Hang_07.png",
           "id": "scene-choralchamb-hang07",
           "label": "Choral Chambers #20",
@@ -4726,7 +4726,7 @@
         },
         {
           "act": 1,
-          "description": "Song_09 .",
+          "description": "Song_09.",
           "icon": "scenes/choralchambers/Song_09.png",
           "id": "scene-choralchamb-song09",
           "label": "Choral Chambers #21",
@@ -4749,7 +4749,7 @@
         },
         {
           "act": 1,
-          "description": "Song_09b .",
+          "description": "Song_09b.",
           "icon": "scenes/choralchambers/Song_09b.png",
           "id": "scene-choralchamb-song09b",
           "label": "Choral Chambers #22",
@@ -4764,7 +4764,7 @@
         },
         {
           "act": 1,
-          "description": "Song_18 .",
+          "description": "Song_18.",
           "icon": "scenes/choralchambers/Song_18.png",
           "id": "scene-choralchamb-song18",
           "label": "Choral Chambers #23",
@@ -4779,7 +4779,7 @@
         },
         {
           "act": 1,
-          "description": "Song_27 .",
+          "description": "Song_27.",
           "icon": "scenes/choralchambers/Song_27.png",
           "id": "scene-choralchamb-song27",
           "label": "Choral Chambers #24",
@@ -4794,7 +4794,7 @@
         },
         {
           "act": 1,
-          "description": "Song_20 .",
+          "description": "Song_20.",
           "icon": "scenes/choralchambers/Song_20.png",
           "id": "scene-choralchamb-song20",
           "label": "Choral Chambers #25",
@@ -4809,7 +4809,7 @@
         },
         {
           "act": 1,
-          "description": "Song_24 .",
+          "description": "Song_24.",
           "icon": "scenes/choralchambers/Song_24.png",
           "id": "scene-choralchamb-song24",
           "label": "Choral Chambers #26",
@@ -4824,7 +4824,7 @@
         },
         {
           "act": 1,
-          "description": "Bellway_City .",
+          "description": "Bellway_City.",
           "icon": "scenes/choralchambers/Bellway_City.png",
           "id": "scene-choralchamb-bellwaycity",
           "label": "Choral Chambers #27",
@@ -4839,7 +4839,7 @@
         },
         {
           "act": 1,
-          "description": "Song_20b .",
+          "description": "Song_20b.",
           "icon": "scenes/choralchambers/Song_20b.png",
           "id": "scene-choralchamb-song20b",
           "label": "Choral Chambers #28",
@@ -4854,7 +4854,7 @@
         },
         {
           "act": 1,
-          "description": "Song_29 .",
+          "description": "Song_29.",
           "icon": "scenes/choralchambers/Song_29.png",
           "id": "scene-choralchamb-song29",
           "label": "Choral Chambers #29",
@@ -4869,7 +4869,7 @@
         },
         {
           "act": 1,
-          "description": "Song_Enclave .",
+          "description": "Song_Enclave.",
           "icon": "scenes/choralchambers/Song_Enclave.png",
           "id": "scene-choralchamb-songenclave",
           "label": "Choral Chambers #30",
@@ -4884,7 +4884,7 @@
         },
         {
           "act": 1,
-          "description": "Bellshrine_Enclave .",
+          "description": "Bellshrine_Enclave.",
           "icon": "scenes/choralchambers/Bellshrine_Enclave.png",
           "id": "scene-choralchamb-bellshrineenclave",
           "label": "Choral Chambers #31",
@@ -4899,7 +4899,7 @@
         },
         {
           "act": 1,
-          "description": "Library_09 .",
+          "description": "Library_09.",
           "icon": "scenes/choralchambers/Library_09.png",
           "id": "scene-choralchamb-library09",
           "label": "Choral Chambers #32",
@@ -4915,7 +4915,7 @@
         },
         {
           "act": 1,
-          "description": "Song_Enclave_Tube .",
+          "description": "Song_Enclave_Tube.",
           "icon": "scenes/choralchambers/Song_Enclave_Tube.png",
           "id": "scene-choralchamb-Song_Enclave_Tube",
           "label": "Choral Chambers #33",
@@ -4937,7 +4937,7 @@
       "items": [
         {
           "act": 1,
-          "description": "Slab_02 .",
+          "description": "Slab_02.",
           "icon": "scenes/slab/Slab_02.png",
           "id": "scene-slab-02",
           "label": "The Slab #1",
@@ -4952,7 +4952,7 @@
         },
         {
           "act": 1,
-          "description": "Slab_03 .",
+          "description": "Slab_03.",
           "icon": "scenes/slab/Slab_03.png",
           "id": "scene-slab-03",
           "label": "The Slab #2",
@@ -4968,7 +4968,7 @@
         },
         {
           "act": 1,
-          "description": "Slab_12 .",
+          "description": "Slab_12.",
           "icon": "scenes/slab/Slab_12.png",
           "id": "scene-slab-12",
           "label": "The Slab #3",
@@ -4983,7 +4983,7 @@
         },
         {
           "act": 1,
-          "description": "Slab_07 .",
+          "description": "Slab_07.",
           "icon": "scenes/slab/Slab_07.png",
           "id": "scene-slab-07",
           "label": "The Slab #4",
@@ -4998,7 +4998,7 @@
         },
         {
           "act": 1,
-          "description": "Slab_19b .",
+          "description": "Slab_19b.",
           "icon": "scenes/slab/Slab_19b.png",
           "id": "scene-slab-19b",
           "label": "The Slab #5",
@@ -5013,7 +5013,7 @@
         },
         {
           "act": 1,
-          "description": "Slab_10c .",
+          "description": "Slab_10c.",
           "icon": "scenes/slab/Slab_10c.png",
           "id": "scene-slab-10c",
           "label": "The Slab #6",
@@ -5028,7 +5028,7 @@
         },
         {
           "act": 1,
-          "description": "Slab_10b .",
+          "description": "Slab_10b.",
           "icon": "scenes/slab/Slab_10c.png",
           "id": "scene-slab-10b",
           "label": "The Slab #7",
@@ -5043,7 +5043,7 @@
         },
         {
           "act": 1,
-          "description": "Memory_First_Sinner .",
+          "description": "Memory_First_Sinner.",
           "icon": "scenes/slab/Slab_10c.png",
           "id": "scene-slab-Memory_First_Sinner",
           "label": "The Slab #8",
@@ -5058,7 +5058,7 @@
         },
         {
           "act": 1,
-          "description": "Slab_06 .",
+          "description": "Slab_06.",
           "icon": "scenes/slab/Slab_06.png",
           "id": "scene-slab-06",
           "label": "The Slab #9",
@@ -5073,7 +5073,7 @@
         },
         {
           "act": 1,
-          "description": "Slab_05 .",
+          "description": "Slab_05.",
           "icon": "scenes/slab/Slab_05.png",
           "id": "scene-slab-05",
           "label": "The Slab #10",
@@ -5088,7 +5088,7 @@
         },
         {
           "act": 1,
-          "description": "Slab_08 .",
+          "description": "Slab_08.",
           "icon": "scenes/slab/Slab_08.png",
           "id": "scene-slab-08",
           "label": "The Slab #11",
@@ -5103,7 +5103,7 @@
         },
         {
           "act": 1,
-          "description": "Slab_Cell_Quiet .",
+          "description": "Slab_Cell_Quiet.",
           "icon": "scenes/slab/Slab_08.png",
           "id": "scene-slab-Slab_Cell_Quiet",
           "label": "The Slab #12",
@@ -5118,7 +5118,7 @@
         },
         {
           "act": 1,
-          "description": "Slab_04 .",
+          "description": "Slab_04.",
           "icon": "scenes/slab/Slab_04.png",
           "id": "scene-slab-04",
           "label": "The Slab #13",
@@ -5133,7 +5133,7 @@
         },
         {
           "act": 1,
-          "description": "Slab_Cell .",
+          "description": "Slab_Cell.",
           "icon": "scenes/slab/Slab_13.png",
           "id": "scene-slab-Cell",
           "label": "The Slab #14",
@@ -5148,7 +5148,7 @@
         },
         {
           "act": 1,
-          "description": "Slab_13 .",
+          "description": "Slab_13.",
           "icon": "scenes/slab/Slab_13.png",
           "id": "scene-slab-13",
           "label": "The Slab #14",
@@ -5163,7 +5163,7 @@
         },
         {
           "act": 1,
-          "description": "Slab_23 .",
+          "description": "Slab_23.",
           "icon": "scenes/slab/Slab_23.png",
           "id": "scene-slab-23",
           "label": "The Slab #15",
@@ -5179,7 +5179,7 @@
         },
         {
           "act": 1,
-          "description": "Slab_Cell_Creature .",
+          "description": "Slab_Cell_Creature.",
           "icon": "scenes/slab/Slab_23.png",
           "id": "scene-slab-Slab_Cell_Creature",
           "label": "The Slab #16",
@@ -5194,7 +5194,7 @@
         },
         {
           "act": 1,
-          "description": "Slab_20 .",
+          "description": "Slab_20.",
           "icon": "scenes/slab/Slab_20.png",
           "id": "scene-slab-20",
           "label": "The Slab #17",
@@ -5209,7 +5209,7 @@
         },
         {
           "act": 1,
-          "description": "Slab_14 .",
+          "description": "Slab_14.",
           "icon": "scenes/slab/Slab_14.png",
           "id": "scene-slab-14",
           "label": "The Slab #18",
@@ -5224,7 +5224,7 @@
         },
         {
           "act": 1,
-          "description": "Slab_15 .",
+          "description": "Slab_15.",
           "icon": "scenes/slab/Slab_15.png",
           "id": "scene-slab-15",
           "label": "The Slab #19",
@@ -5239,7 +5239,7 @@
         },
         {
           "act": 1,
-          "description": "Slab_16 .",
+          "description": "Slab_16.",
           "icon": "scenes/slab/Slab_16.png",
           "id": "scene-slab-16",
           "label": "The Slab #20",
@@ -5254,7 +5254,7 @@
         },
         {
           "act": 1,
-          "description": "Slab_16b .",
+          "description": "Slab_16b.",
           "icon": "scenes/slab/Slab_16.png",
           "id": "scene-slab-16b",
           "label": "The Slab #21",
@@ -5269,7 +5269,7 @@
         },
         {
           "act": 1,
-          "description": "Slab_17 .",
+          "description": "Slab_17.",
           "icon": "scenes/slab/Slab_17.png",
           "id": "scene-slab-17",
           "label": "The Slab #22",
@@ -5284,7 +5284,7 @@
         },
         {
           "act": 1,
-          "description": "Slab_18 .",
+          "description": "Slab_18.",
           "icon": "scenes/slab/Slab_18.png",
           "id": "scene-slab-18",
           "label": "The Slab #23",
@@ -5299,7 +5299,7 @@
         },
         {
           "act": 1,
-          "description": "Slab_21 .",
+          "description": "Slab_21.",
           "icon": "scenes/slab/Slab_21.png",
           "id": "scene-slab-21",
           "label": "The Slab #14",
@@ -5320,7 +5320,7 @@
       "items": [
         {
           "act": 1,
-          "description": "Peak_01 .",
+          "description": "Peak_01.",
           "icon": "scenes/mountfay/Peak_01.png",
           "id": "scene-mountfay-01",
           "label": "Mount Fay #1",
@@ -5336,7 +5336,7 @@
         },
         {
           "act": 1,
-          "description": "Peak_02 .",
+          "description": "Peak_02.",
           "icon": "scenes/mountfay/Peak_02.png",
           "id": "scene-mountfay-02",
           "label": "Mount Fay #2",
@@ -5351,7 +5351,7 @@
         },
         {
           "act": 1,
-          "description": "Peak_10 .",
+          "description": "Peak_10.",
           "icon": "scenes/mountfay/Peak_10.png",
           "id": "scene-mountfay-peak10",
           "label": "Mount Fay #3",
@@ -5366,7 +5366,7 @@
         },
         {
           "act": 1,
-          "description": "Peak_04d .",
+          "description": "Peak_04d.",
           "icon": "scenes/mountfay/Peak_04d.png",
           "id": "scene-mountfay-04d",
           "label": "Mount Fay #4",
@@ -5381,7 +5381,7 @@
         },
         {
           "act": 1,
-          "description": "Peak_04 .",
+          "description": "Peak_04.",
           "icon": "scenes/mountfay/Peak_04.png",
           "id": "scene-mountfay-04",
           "label": "Mount Fay #5",
@@ -5396,7 +5396,7 @@
         },
         {
           "act": 1,
-          "description": "Bellway_Peak .",
+          "description": "Bellway_Peak.",
           "icon": "scenes/mountfay/Bellway_Peak.png",
           "id": "scene-mountfay-Bellway_Peak",
           "label": "Mount Fay #6",
@@ -5412,7 +5412,7 @@
         },
         {
           "act": 1,
-          "description": "Bellway_Peak_02 .",
+          "description": "Bellway_Peak_02.",
           "icon": "scenes/mountfay/Bellway_Peak_02.png",
           "id": "scene-mountfay-Bellway_Peak_02",
           "label": "Mount Fay #7",
@@ -5428,7 +5428,7 @@
         },
         {
           "act": 1,
-          "description": "Peak_04c .",
+          "description": "Peak_04c.",
           "icon": "scenes/mountfay/Peak_04c.png",
           "id": "scene-mountfay-04c",
           "label": "Mount Fay #8",
@@ -5443,7 +5443,7 @@
         },
         {
           "act": 1,
-          "description": "Peak_05 .",
+          "description": "Peak_05.",
           "icon": "scenes/mountfay/Peak_05.png",
           "id": "scene-mountfay-05",
           "label": "Mount Fay #9",
@@ -5458,7 +5458,7 @@
         },
         {
           "act": 1,
-          "description": "Peak_05c .",
+          "description": "Peak_05c.",
           "icon": "scenes/mountfay/Peak_05c.png",
           "id": "scene-mountfay-05c",
           "label": "Mount Fay #10",
@@ -5473,7 +5473,7 @@
         },
         {
           "act": 1,
-          "description": "Peak_05e .",
+          "description": "Peak_05e.",
           "icon": "scenes/mountfay/Peak_05e.png",
           "id": "scene-mountfay-05e",
           "label": "Mount Fay #11",
@@ -5488,7 +5488,7 @@
         },
         {
           "act": 1,
-          "description": "Peak_06 .",
+          "description": "Peak_06.",
           "icon": "scenes/mountfay/Peak_06.png",
           "id": "scene-mountfay-06",
           "label": "Mount Fay #12",
@@ -5504,7 +5504,7 @@
         },
         {
           "act": 1,
-          "description": "Peak_06b .",
+          "description": "Peak_06b.",
           "icon": "scenes/mountfay/Peak_06.png",
           "id": "scene-mountfay-06b",
           "label": "Mount Fay #13",
@@ -5519,7 +5519,7 @@
         },
         {
           "act": 1,
-          "description": "Peak_08 .",
+          "description": "Peak_08.",
           "icon": "scenes/mountfay/Peak_08.png",
           "id": "scene-mountfay-08",
           "label": "Mount Fay #14",
@@ -5534,7 +5534,7 @@
         },
         {
           "act": 1,
-          "description": "Peak_05d .",
+          "description": "Peak_05d.",
           "icon": "scenes/mountfay/Peak_05d.png",
           "id": "scene-mountfay-05d",
           "label": "Mount Fay #15",
@@ -5549,7 +5549,7 @@
         },
         {
           "act": 1,
-          "description": "Peak_Mask_Maker .",
+          "description": "Peak_Mask_Maker.",
           "icon": "scenes/mountfay/Peak_05d.png",
           "id": "scene-mountfay-Peak_Mask_Maker",
           "label": "Mount Fay #16",
@@ -5564,7 +5564,7 @@
         },
         {
           "act": 1,
-          "description": "Peak_08b .",
+          "description": "Peak_08b.",
           "icon": "scenes/mountfay/Peak_08b.png",
           "id": "scene-mountfay-08b",
           "label": "Mount Fay #17",
@@ -5579,7 +5579,7 @@
         },
         {
           "act": 1,
-          "description": "Peak_12 .",
+          "description": "Peak_12.",
           "icon": "scenes/mountfay/Peak_12.png",
           "id": "scene-mountfay-12",
           "label": "Mount Fay #18",
@@ -5594,7 +5594,7 @@
         },
         {
           "act": 1,
-          "description": "Peak_07 .",
+          "description": "Peak_07.",
           "icon": "scenes/mountfay/Peak_07.png",
           "id": "scene-mountfay-07",
           "label": "Mount Fay #19",
@@ -5609,7 +5609,7 @@
         },
         {
           "act": 1,
-          "description": "Slab_22 .",
+          "description": "Slab_22.",
           "icon": "scenes/mountfay/Slab_22.png",
           "id": "scene-mountfay-Slab_22",
           "label": "Mount Fay #20",
@@ -5630,7 +5630,7 @@
       "items": [
         {
           "act": 1,
-          "description": "Under_01b .",
+          "description": "Under_01b.",
           "icon": "scenes/underworks/Under_01b.png",
           "id": "scene-underworks-01b",
           "label": "Underworks #1",
@@ -5645,7 +5645,7 @@
         },
         {
           "act": 1,
-          "description": "Under_02 .",
+          "description": "Under_02.",
           "icon": "scenes/underworks/Under_02.png",
           "id": "scene-underworks-02",
           "label": "Underworks #2",
@@ -5660,7 +5660,7 @@
         },
         {
           "act": 1,
-          "description": "Under_14 .",
+          "description": "Under_14.",
           "icon": "scenes/underworks/Under_14.png",
           "id": "scene-underworks-14",
           "label": "Underworks #3",
@@ -5675,7 +5675,7 @@
         },
         {
           "act": 1,
-          "description": "Under_16 .",
+          "description": "Under_16.",
           "icon": "scenes/underworks/Under_16.png",
           "id": "scene-underworks-16",
           "label": "Underworks #4",
@@ -5690,7 +5690,7 @@
         },
         {
           "act": 1,
-          "description": "Under_07c .",
+          "description": "Under_07c.",
           "icon": "scenes/underworks/Under_07c.png",
           "id": "scene-underworks-07c",
           "label": "Underworks #5",
@@ -5706,7 +5706,7 @@
         },
         {
           "act": 1,
-          "description": "Under_07 .",
+          "description": "Under_07.",
           "icon": "scenes/underworks/Under_07.png",
           "id": "scene-underworks-07",
           "label": "Underworks #6",
@@ -5721,7 +5721,7 @@
         },
         {
           "act": 1,
-          "description": "Under_06 .",
+          "description": "Under_06.",
           "icon": "scenes/underworks/Under_06.png",
           "id": "scene-underworks-06",
           "label": "Underworks #7",
@@ -5736,7 +5736,7 @@
         },
         {
           "act": 1,
-          "description": "Under_08 .",
+          "description": "Under_08.",
           "icon": "scenes/underworks/Under_08.png",
           "id": "scene-underworks-08",
           "label": "Underworks #8",
@@ -5756,7 +5756,7 @@
         },
         {
           "act": 1,
-          "description": "Under_03b .",
+          "description": "Under_03b.",
           "icon": "scenes/underworks/Under_03b.png",
           "id": "scene-underworks-03b",
           "label": "Underworks #9",
@@ -5771,7 +5771,7 @@
         },
         {
           "act": 1,
-          "description": "Under_03c .",
+          "description": "Under_03c.",
           "icon": "scenes/underworks/Under_03c.png",
           "id": "scene-underworks-03c",
           "label": "Underworks #10",
@@ -5786,7 +5786,7 @@
         },
         {
           "act": 1,
-          "description": "Under_03 .",
+          "description": "Under_03.",
           "icon": "scenes/underworks/Under_03.png",
           "id": "scene-underworks-03",
           "label": "Underworks #11",
@@ -5802,7 +5802,7 @@
         },
         {
           "act": 1,
-          "description": "Under_04 .",
+          "description": "Under_04.",
           "icon": "scenes/underworks/Under_04.png",
           "id": "scene-underworks-04",
           "label": "Underworks #12",
@@ -5817,7 +5817,7 @@
         },
         {
           "act": 1,
-          "description": "Under_03d .",
+          "description": "Under_03d.",
           "icon": "scenes/underworks/Under_03d.png",
           "id": "scene-underworks-03d",
           "label": "Underworks #13",
@@ -5832,7 +5832,7 @@
         },
         {
           "act": 1,
-          "description": "Under_05 .",
+          "description": "Under_05.",
           "icon": "scenes/underworks/Under_05.png",
           "id": "scene-underworks-05",
           "label": "Underworks #14",
@@ -5847,7 +5847,7 @@
         },
         {
           "act": 1,
-          "description": "Under_23 .",
+          "description": "Under_23.",
           "icon": "scenes/underworks/Under_23.png",
           "id": "scene-underworks-23",
           "label": "Underworks #15",
@@ -5862,7 +5862,7 @@
         },
         {
           "act": 1,
-          "description": "Under_11 .",
+          "description": "Under_11.",
           "icon": "scenes/underworks/Under_11.png",
           "id": "scene-underworks-11",
           "label": "Underworks #16",
@@ -5877,7 +5877,7 @@
         },
         {
           "act": 1,
-          "description": "Under_12 .",
+          "description": "Under_12.",
           "icon": "scenes/underworks/Under_12.png",
           "id": "scene-underworks-12",
           "label": "Underworks #17",
@@ -5892,7 +5892,7 @@
         },
         {
           "act": 1,
-          "description": "Under_10 .",
+          "description": "Under_10.",
           "icon": "scenes/underworks/Under_10.png",
           "id": "scene-underworks-10",
           "label": "Underworks #18",
@@ -5907,7 +5907,7 @@
         },
         {
           "act": 1,
-          "description": "Under_13 .",
+          "description": "Under_13.",
           "icon": "scenes/underworks/Under_13.png",
           "id": "scene-underworks-13",
           "label": "Underworks #19",
@@ -5922,7 +5922,7 @@
         },
         {
           "act": 1,
-          "description": "Under_22 .",
+          "description": "Under_22.",
           "icon": "scenes/underworks/Under_22.png",
           "id": "scene-underworks-22",
           "label": "Underworks #20",
@@ -5937,7 +5937,7 @@
         },
         {
           "act": 1,
-          "description": "Under_21 .",
+          "description": "Under_21.",
           "icon": "scenes/underworks/Under_21.png",
           "id": "scene-underworks-21",
           "label": "Underworks #21",
@@ -5952,7 +5952,7 @@
         },
         {
           "act": 1,
-          "description": "Under_17 .",
+          "description": "Under_17.",
           "icon": "scenes/underworks/Under_17.png",
           "id": "scene-underworks-17",
           "label": "Underworks #22",
@@ -5968,7 +5968,7 @@
         },
         {
           "act": 1,
-          "description": "Under_20 .",
+          "description": "Under_20.",
           "icon": "scenes/underworks/Under_20.png",
           "id": "scene-underworks-20",
           "label": "Underworks #23",
@@ -5983,7 +5983,7 @@
         },
         {
           "act": 1,
-          "description": "Under_18 .",
+          "description": "Under_18.",
           "icon": "scenes/underworks/Under_18.png",
           "id": "scene-underworks-18",
           "label": "Underworks #24",
@@ -5998,7 +5998,7 @@
         },
         {
           "act": 1,
-          "description": "Under_19c .",
+          "description": "Under_19c.",
           "icon": "scenes/underworks/Under_19c.png",
           "id": "scene-underworks-19c",
           "label": "Underworks #25",
@@ -6013,7 +6013,7 @@
         },
         {
           "act": 1,
-          "description": "Under_19b .",
+          "description": "Under_19b.",
           "icon": "scenes/underworks/Under_19b.png",
           "id": "scene-underworks-19b",
           "label": "Underworks #26",
@@ -6028,7 +6028,7 @@
         },
         {
           "act": 1,
-          "description": "Under_19 .",
+          "description": "Under_19.",
           "icon": "scenes/underworks/Under_19.png",
           "id": "scene-underworks-19",
           "label": "Underworks #27",
@@ -6043,7 +6043,7 @@
         },
         {
           "act": 1,
-          "description": "Library_11b .",
+          "description": "Library_11b.",
           "icon": "scenes/underworks/Library_11b.png",
           "id": "scene-underworks-Library_11b",
           "label": "Underworks #28",
@@ -6058,7 +6058,7 @@
         },
         {
           "act": 1,
-          "description": "Library_11 .",
+          "description": "Library_11.",
           "icon": "scenes/underworks/Library_11.png",
           "id": "scene-underworks-Library_11",
           "label": "Underworks #29",
@@ -6073,7 +6073,7 @@
         },
         {
           "act": 1,
-          "description": "Library_12 .",
+          "description": "Library_12.",
           "icon": "scenes/underworks/Library_12.png",
           "id": "scene-underworks-Library_12",
           "label": "Underworks #30",
@@ -6089,7 +6089,7 @@
         },
         {
           "act": 1,
-          "description": "Library_12b .",
+          "description": "Library_12b.",
           "icon": "scenes/underworks/Library_12b.png",
           "id": "scene-underworks-Library_12b",
           "label": "Underworks #31",
@@ -6110,7 +6110,7 @@
       "items": [
         {
           "act": 1,
-          "description": "Ward_01 .",
+          "description": "Ward_01.",
           "icon": "scenes/whiteward/Ward_01.png",
           "id": "scene-whiteward-01",
           "label": "Whiteward #1",
@@ -6125,7 +6125,7 @@
         },
         {
           "act": 1,
-          "description": "Ward_02b .",
+          "description": "Ward_02b.",
           "icon": "scenes/whiteward/Ward_02b.png",
           "id": "scene-whiteward-02b",
           "label": "Whiteward #2",
@@ -6140,7 +6140,7 @@
         },
         {
           "act": 1,
-          "description": "Ward_02 .",
+          "description": "Ward_02.",
           "icon": "scenes/whiteward/Ward_02.png",
           "id": "scene-whiteward-02",
           "label": "Whiteward #3",
@@ -6155,7 +6155,7 @@
         },
         {
           "act": 1,
-          "description": "Memory_Silk_Heart_WardBoss .",
+          "description": "Memory_Silk_Heart_WardBoss.",
           "icon": "scenes/whiteward/Memory_Silk_Heart_WardBoss.png",
           "id": "scene-whiteward-Memory_Silk_Heart_WardBoss",
           "label": "Whiteward #4",
@@ -6170,7 +6170,7 @@
         },
         {
           "act": 1,
-          "description": "Ward_05 .",
+          "description": "Ward_05.",
           "icon": "scenes/whiteward/Ward_05.png",
           "id": "scene-whiteward-05",
           "label": "Whiteward #5",
@@ -6185,7 +6185,7 @@
         },
         {
           "act": 1,
-          "description": "Ward_04 .",
+          "description": "Ward_04.",
           "icon": "scenes/whiteward/Ward_04.png",
           "id": "scene-whiteward-04",
           "label": "Whiteward #6",
@@ -6200,7 +6200,7 @@
         },
         {
           "act": 1,
-          "description": "Ward_03 .",
+          "description": "Ward_03.",
           "icon": "scenes/whiteward/Ward_03.png",
           "id": "scene-whiteward-03",
           "label": "Whiteward #7",
@@ -6215,7 +6215,7 @@
         },
         {
           "act": 1,
-          "description": "Ward_09 .",
+          "description": "Ward_09.",
           "icon": "scenes/whiteward/Ward_03.png",
           "id": "scene-whiteward-09",
           "label": "Whiteward #8",
@@ -6230,7 +6230,7 @@
         },
         {
           "act": 1,
-          "description": "Ward_07 .",
+          "description": "Ward_07.",
           "icon": "scenes/whiteward/Ward_07.png",
           "id": "scene-whiteward-07",
           "label": "Whiteward #9",
@@ -6245,7 +6245,7 @@
         },
         {
           "act": 1,
-          "description": "Ward_06 .",
+          "description": "Ward_06.",
           "icon": "scenes/whiteward/Ward_06.png",
           "id": "scene-whiteward-06",
           "label": "Whiteward #10",
@@ -6267,7 +6267,7 @@
       "items": [
         {
           "act": 1,
-          "description": "Organ_01 .",
+          "description": "Organ_01.",
           "icon": "scenes/bilewater/Dust_09.png",
           "id": "scene-bilewater-organ01",
           "label": "Bilewater #1",
@@ -6282,7 +6282,7 @@
         },
         {
           "act": 1,
-          "description": "Dust_09 .",
+          "description": "Dust_09.",
           "icon": "scenes/bilewater/Dust_09.png",
           "id": "scene-bilewater-dust09",
           "label": "Bilewater #2",
@@ -6297,7 +6297,7 @@
         },
         {
           "act": 1,
-          "description": "Shadow_04 .",
+          "description": "Shadow_04.",
           "icon": "scenes/bilewater/Shadow_04.png",
           "id": "scene-bilewater-Shadow_04",
           "label": "Bilewater #3",
@@ -6312,7 +6312,7 @@
         },
         {
           "act": 1,
-          "description": "Bellway_Shadow .",
+          "description": "Bellway_Shadow.",
           "icon": "scenes/bilewater/Bellway_Shadow.png",
           "id": "scene-bilewater-Bellway_Shadow",
           "label": "Bilewater #4",
@@ -6327,7 +6327,7 @@
         },
         {
           "act": 1,
-          "description": "Shadow_04b .",
+          "description": "Shadow_04b.",
           "icon": "scenes/bilewater/Shadow_04b.png",
           "id": "scene-bilewater-Shadow_04b",
           "label": "Bilewater #5",
@@ -6342,7 +6342,7 @@
         },
         {
           "act": 1,
-          "description": "Shadow_20 .",
+          "description": "Shadow_20.",
           "icon": "scenes/bilewater/Shadow_20.png",
           "id": "scene-bilewater-Shadow_20",
           "label": "Bilewater #6",
@@ -6358,7 +6358,7 @@
         },
         {
           "act": 1,
-          "description": "Shadow_22 .",
+          "description": "Shadow_22.",
           "icon": "scenes/bilewater/Shadow_22.png",
           "id": "scene-bilewater-Shadow_22",
           "label": "Bilewater #7",
@@ -6373,7 +6373,7 @@
         },
         {
           "act": 1,
-          "description": "Shadow_02 .",
+          "description": "Shadow_02.",
           "icon": "scenes/bilewater/Shadow_02.png",
           "id": "scene-bilewater-Shadow_02",
           "label": "Bilewater #8",
@@ -6388,7 +6388,7 @@
         },
         {
           "act": 1,
-          "description": "Shadow_23 .",
+          "description": "Shadow_23.",
           "icon": "scenes/bilewater/Shadow_23.png",
           "id": "scene-bilewater-Shadow_23",
           "label": "Bilewater #9",
@@ -6403,7 +6403,7 @@
         },
         {
           "act": 1,
-          "description": "Shadow_03 .",
+          "description": "Shadow_03.",
           "icon": "scenes/bilewater/Shadow_03.png",
           "id": "scene-bilewater-Shadow_03",
           "label": "Bilewater #10",
@@ -6418,7 +6418,7 @@
         },
         {
           "act": 1,
-          "description": "Shadow_21 .",
+          "description": "Shadow_21.",
           "icon": "scenes/bilewater/Shadow_21.png",
           "id": "scene-bilewater-Shadow_21",
           "label": "Bilewater #11",
@@ -6433,7 +6433,7 @@
         },
         {
           "act": 1,
-          "description": "Shadow_09 .",
+          "description": "Shadow_09.",
           "icon": "scenes/bilewater/Shadow_09.png",
           "id": "scene-bilewater-Shadow_09",
           "label": "Bilewater #12",
@@ -6448,7 +6448,7 @@
         },
         {
           "act": 1,
-          "description": "Shadow_28 .",
+          "description": "Shadow_28.",
           "icon": "scenes/bilewater/Shadow_28.png",
           "id": "scene-bilewater-Shadow_28",
           "label": "Bilewater #13",
@@ -6463,7 +6463,7 @@
         },
         {
           "act": 1,
-          "description": "Shadow_05 .",
+          "description": "Shadow_05.",
           "icon": "scenes/bilewater/Shadow_05.png",
           "id": "scene-bilewater-Shadow_05",
           "label": "Bilewater #14",
@@ -6478,7 +6478,7 @@
         },
         {
           "act": 1,
-          "description": "Shadow_Weavehome .",
+          "description": "Shadow_Weavehome.",
           "icon": "scenes/bilewater/Shadow_Weavehome.png",
           "id": "scene-bilewater-Shadow_Weavehome",
           "label": "Bilewater #15",
@@ -6493,7 +6493,7 @@
         },
         {
           "act": 1,
-          "description": "Shadow_26 .",
+          "description": "Shadow_26.",
           "icon": "scenes/bilewater/Shadow_26.png",
           "id": "scene-bilewater-Shadow_26",
           "label": "Bilewater #16",
@@ -6508,7 +6508,7 @@
         },
         {
           "act": 1,
-          "description": "Shadow_11 .",
+          "description": "Shadow_11.",
           "icon": "scenes/bilewater/Shadow_11.png",
           "id": "scene-bilewater-Shadow_11",
           "label": "Bilewater #17",
@@ -6523,7 +6523,7 @@
         },
         {
           "act": 1,
-          "description": "Shadow_13 .",
+          "description": "Shadow_13.",
           "icon": "scenes/bilewater/Shadow_13.png",
           "id": "scene-bilewater-Shadow_13",
           "label": "Bilewater #18",
@@ -6538,7 +6538,7 @@
         },
         {
           "act": 1,
-          "description": "Shadow_14 .",
+          "description": "Shadow_14.",
           "icon": "scenes/bilewater/Shadow_14.png",
           "id": "scene-bilewater-Shadow_14",
           "label": "Bilewater #19",
@@ -6553,7 +6553,7 @@
         },
         {
           "act": 1,
-          "description": "Shadow_01 .",
+          "description": "Shadow_01.",
           "icon": "scenes/bilewater/Shadow_01.png",
           "id": "scene-bilewater-Shadow_01",
           "label": "Bilewater #20",
@@ -6569,7 +6569,7 @@
         },
         {
           "act": 1,
-          "description": "Shadow_27 .",
+          "description": "Shadow_27.",
           "icon": "scenes/bilewater/Shadow_27.png",
           "id": "scene-bilewater-Shadow_27",
           "label": "Bilewater #21",
@@ -6584,7 +6584,7 @@
         },
         {
           "act": 1,
-          "description": "Shadow_08 .",
+          "description": "Shadow_08.",
           "icon": "scenes/bilewater/Shadow_08.png",
           "id": "scene-bilewater-Shadow_08",
           "label": "Bilewater #22",
@@ -6603,7 +6603,7 @@
         },
         {
           "act": 1,
-          "description": "Shadow_15 .",
+          "description": "Shadow_15.",
           "icon": "scenes/bilewater/Shadow_15.png",
           "id": "scene-bilewater-Shadow_15",
           "label": "Bilewater #23",
@@ -6618,7 +6618,7 @@
         },
         {
           "act": 1,
-          "description": "Shadow_16 .",
+          "description": "Shadow_16.",
           "icon": "scenes/bilewater/Shadow_16.png",
           "id": "scene-bilewater-Shadow_16",
           "label": "Bilewater #24",
@@ -6633,7 +6633,7 @@
         },
         {
           "act": 1,
-          "description": "Shadow_10 .",
+          "description": "Shadow_10.",
           "icon": "scenes/bilewater/Shadow_10.png",
           "id": "scene-bilewater-Shadow_10",
           "label": "Bilewater #25",
@@ -6649,7 +6649,7 @@
         },
         {
           "act": 1,
-          "description": "Shadow_18 .",
+          "description": "Shadow_18.",
           "icon": "scenes/bilewater/Shadow_18.png",
           "id": "scene-bilewater-Shadow_18",
           "label": "Bilewater #26",
@@ -6664,7 +6664,7 @@
         },
         {
           "act": 1,
-          "description": "Shadow_Bilehaven_Room .",
+          "description": "Shadow_Bilehaven_Room.",
           "icon": "scenes/bilewater/Shadow_18.png",
           "id": "scene-bilewater-Shadow_Bilehaven_Room",
           "label": "Bilewater #27",
@@ -6679,7 +6679,7 @@
         },
         {
           "act": 1,
-          "description": "Shadow_12 .",
+          "description": "Shadow_12.",
           "icon": "scenes/bilewater/Shadow_12.png",
           "id": "scene-bilewater-Shadow_12",
           "label": "Bilewater #28",
@@ -6694,7 +6694,7 @@
         },
         {
           "act": 1,
-          "description": "Shadow_19 .",
+          "description": "Shadow_19.",
           "icon": "scenes/bilewater/Shadow_19.png",
           "id": "scene-bilewater-Shadow_19",
           "label": "Bilewater #29",
@@ -6709,7 +6709,7 @@
         },
         {
           "act": 1,
-          "description": "Shadow_25 .",
+          "description": "Shadow_25.",
           "icon": "scenes/bilewater/Shadow_25.png",
           "id": "scene-bilewater-Shadow_25",
           "label": "Bilewater #30",
@@ -6724,7 +6724,7 @@
         },
         {
           "act": 1,
-          "description": "Shadow_24 .",
+          "description": "Shadow_24.",
           "icon": "scenes/bilewater/Shadow_24.png",
           "id": "scene-bilewater-Shadow_24",
           "label": "Bilewater #31",
@@ -6745,7 +6745,7 @@
       "items": [
         {
           "act": 1,
-          "description": "Hang_02 .",
+          "description": "Hang_02.",
           "icon": "scenes/highhalls/Hang_02.png",
           "id": "scene-highhalls-02",
           "label": "High Halls #1",
@@ -6760,7 +6760,7 @@
         },
         {
           "act": 1,
-          "description": "Hang_03 .",
+          "description": "Hang_03.",
           "icon": "scenes/highhalls/Hang_03.png",
           "id": "scene-highhalls-03",
           "label": "High Halls #2",
@@ -6775,7 +6775,7 @@
         },
         {
           "act": 1,
-          "description": "Hang_15 .",
+          "description": "Hang_15.",
           "icon": "scenes/highhalls/Hang_15.png",
           "id": "scene-highhalls-015",
           "label": "High Halls #3",
@@ -6790,7 +6790,7 @@
         },
         {
           "act": 1,
-          "description": "Hang_03_top .",
+          "description": "Hang_03_top.",
           "icon": "scenes/highhalls/Hang_03_top.png",
           "id": "scene-highhalls-03top",
           "label": "High Halls #4",
@@ -6805,7 +6805,7 @@
         },
         {
           "act": 1,
-          "description": "Hang_13 .",
+          "description": "Hang_13.",
           "icon": "scenes/highhalls/Hang_13.png",
           "id": "scene-highhalls-13",
           "label": "High Halls #5",
@@ -6820,7 +6820,7 @@
         },
         {
           "act": 1,
-          "description": "Hang_10 .",
+          "description": "Hang_10.",
           "icon": "scenes/highhalls/Hang_10.png",
           "id": "scene-highhalls-10",
           "label": "High Halls #6",
@@ -6835,7 +6835,7 @@
         },
         {
           "act": 1,
-          "description": "Hang_08 .",
+          "description": "Hang_08.",
           "icon": "scenes/highhalls/Hang_08.png",
           "id": "scene-highhalls-08",
           "label": "High Halls #7",
@@ -6851,7 +6851,7 @@
         },
         {
           "act": 1,
-          "description": "Hang_09 .",
+          "description": "Hang_09.",
           "icon": "scenes/highhalls/Hang_09.png",
           "id": "scene-highhalls-09",
           "label": "High Halls #8",
@@ -6867,7 +6867,7 @@
         },
         {
           "act": 2,
-          "description": "Hang_14 .",
+          "description": "Hang_14.",
           "icon": "scenes/highhalls/Hang_14.png",
           "id": "scene-highhalls-14",
           "label": "High Halls #9",
@@ -6882,7 +6882,7 @@
         },
         {
           "act": 1,
-          "description": "Hang_16 .",
+          "description": "Hang_16.",
           "icon": "scenes/highhalls/Hang_16.png",
           "id": "scene-highhalls-16",
           "label": "High Halls #10",
@@ -6897,7 +6897,7 @@
         },
         {
           "act": 1,
-          "description": "Hang_17b .",
+          "description": "Hang_17b.",
           "icon": "scenes/highhalls/Hang_17b.png",
           "id": "scene-highhalls-17b",
           "label": "High Halls #11",
@@ -6912,7 +6912,7 @@
         },
         {
           "act": 1,
-          "description": "Hang_06 .",
+          "description": "Hang_06.",
           "icon": "scenes/highhalls/Hang_06.png",
           "id": "scene-highhalls-06",
           "label": "High Halls #12",
@@ -6927,7 +6927,7 @@
         },
         {
           "act": 1,
-          "description": "Hang_06_bank .",
+          "description": "Hang_06_bank.",
           "icon": "scenes/highhalls/Hang_06.png",
           "id": "scene-highhalls-06bank",
           "label": "High Halls #13",
@@ -6947,7 +6947,7 @@
         },
         {
           "act": 1,
-          "description": "Hang_06b .",
+          "description": "Hang_06b.",
           "icon": "scenes/highhalls/Hang_06b.png",
           "id": "scene-highhalls-06b",
           "label": "High Halls #14",
@@ -6962,7 +6962,7 @@
         },
         {
           "act": 1,
-          "description": "Hang_04 .",
+          "description": "Hang_04.",
           "icon": "scenes/highhalls/Hang_04.png",
           "id": "scene-highhalls-04",
           "label": "High Halls #15",
@@ -6977,7 +6977,7 @@
         },
         {
           "act": 1,
-          "description": "Hang_12 .",
+          "description": "Hang_12.",
           "icon": "scenes/highhalls/Hang_12.png",
           "id": "scene-highhalls-12",
           "label": "High Halls #16",
@@ -6998,7 +6998,7 @@
       "items": [
         {
           "act": 1,
-          "description": "Cog_Dancers .",
+          "description": "Cog_Dancers.",
           "icon": "scenes/cogworkcore/Cog_Dancers.png",
           "id": "scene-cogworkcore-dancers",
           "label": "Cogwork Core #1",
@@ -7013,7 +7013,7 @@
         },
         {
           "act": 1,
-          "description": "Cog_Pass .",
+          "description": "Cog_Pass.",
           "icon": "scenes/cogworkcore/Cog_04.png",
           "id": "scene-cogworkcore-pass",
           "label": "Cogwork Core #2",
@@ -7028,7 +7028,7 @@
         },
         {
           "act": 1,
-          "description": "Cog_04 .",
+          "description": "Cog_04.",
           "icon": "scenes/cogworkcore/Cog_04.png",
           "id": "scene-cogworkcore-04",
           "label": "Cogwork Core #3",
@@ -7043,7 +7043,7 @@
         },
         {
           "act": 1,
-          "description": "Cog_07 .",
+          "description": "Cog_07.",
           "icon": "scenes/cogworkcore/Cog_07.png",
           "id": "scene-cogworkcore-07",
           "label": "Cogwork Core #4",
@@ -7058,7 +7058,7 @@
         },
         {
           "act": 1,
-          "description": "Cog_06 .",
+          "description": "Cog_06.",
           "icon": "scenes/cogworkcore/Cog_06.png",
           "id": "scene-cogworkcore-06",
           "label": "Cogwork Core #5",
@@ -7073,7 +7073,7 @@
         },
         {
           "act": 1,
-          "description": "Cog_05 .",
+          "description": "Cog_05.",
           "icon": "scenes/cogworkcore/Cog_05.png",
           "id": "scene-cogworkcore-05",
           "label": "Cogwork Core #6",
@@ -7088,7 +7088,7 @@
         },
         {
           "act": 1,
-          "description": "Cog_10 .",
+          "description": "Cog_10.",
           "icon": "scenes/cogworkcore/Cog_10.png",
           "id": "scene-cogworkcore-10",
           "label": "Cogwork Core #7",
@@ -7103,7 +7103,7 @@
         },
         {
           "act": 1,
-          "description": "Cog_Bench .",
+          "description": "Cog_Bench.",
           "icon": "scenes/cogworkcore/Cog_04.png",
           "id": "scene-cogworkcore-Bench",
           "label": "Cogwork Core #8",
@@ -7118,7 +7118,7 @@
         },
         {
           "act": 1,
-          "description": "Cog_08 .",
+          "description": "Cog_08.",
           "icon": "scenes/cogworkcore/Cog_08.png",
           "id": "scene-cogworkcore-08",
           "label": "Cogwork Core #9",
@@ -7133,7 +7133,7 @@
         },
         {
           "act": 1,
-          "description": "Cog_09 .",
+          "description": "Cog_09.",
           "icon": "scenes/cogworkcore/Cog_09.png",
           "id": "scene-cogworkcore-09",
           "label": "Cogwork Core #10",
@@ -7148,7 +7148,7 @@
         },
         {
           "act": 1,
-          "description": "Cog_09_Destroyed .",
+          "description": "Cog_09_Destroyed.",
           "icon": "scenes/cogworkcore/Cog_09_Destroyed.png",
           "id": "scene-cogworkcore-09_Destroyed",
           "label": "Cogwork Core #11",
@@ -7163,7 +7163,7 @@
         },
         {
           "act": 1,
-          "description": "Cog_10_Destroyed .",
+          "description": "Cog_10_Destroyed.",
           "icon": "scenes/cogworkcore/Cog_10_Destroyed.png",
           "id": "scene-cogworkcore-10_Destroyed",
           "label": "Cogwork Core #12",
@@ -7184,7 +7184,7 @@
       "items": [
         {
           "act": 1,
-          "description": "Arborium_01 .",
+          "description": "Arborium_01.",
           "icon": "scenes/memorium/Arborium_01.png",
           "id": "scene-memorium-01",
           "label": "Memorium #1",
@@ -7199,7 +7199,7 @@
         },
         {
           "act": 1,
-          "description": "Arborium_09 .",
+          "description": "Arborium_09.",
           "icon": "scenes/memorium/Arborium_09.png",
           "id": "scene-memorium-09",
           "label": "Memorium #2",
@@ -7215,7 +7215,7 @@
         },
         {
           "act": 1,
-          "description": "Arborium_Tube .",
+          "description": "Arborium_Tube.",
           "icon": "scenes/memorium/Arborium_tube.png",
           "id": "scene-memorium-tube",
           "label": "Memorium #3",
@@ -7230,7 +7230,7 @@
         },
         {
           "act": 1,
-          "description": "Arborium_04 .",
+          "description": "Arborium_04.",
           "icon": "scenes/memorium/Arborium_04.png",
           "id": "scene-memorium-04",
           "label": "Memorium #4",
@@ -7246,7 +7246,7 @@
         },
         {
           "act": 1,
-          "description": "Arborium_02 .",
+          "description": "Arborium_02.",
           "icon": "scenes/memorium/Arborium_02.png",
           "id": "scene-memorium-02",
           "label": "Memorium #5",
@@ -7261,7 +7261,7 @@
         },
         {
           "act": 1,
-          "description": "Arborium_05 .",
+          "description": "Arborium_05.",
           "icon": "scenes/memorium/Arborium_05.png",
           "id": "scene-memorium-05",
           "label": "Memorium #6",
@@ -7276,7 +7276,7 @@
         },
         {
           "act": 1,
-          "description": "Arborium_06 .",
+          "description": "Arborium_06.",
           "icon": "scenes/memorium/Arborium_06.png",
           "id": "scene-memorium-06",
           "label": "Memorium #7",
@@ -7291,7 +7291,7 @@
         },
         {
           "act": 1,
-          "description": "Arborium_07 .",
+          "description": "Arborium_07.",
           "icon": "scenes/memorium/Arborium_07.png",
           "id": "scene-memorium-07",
           "label": "Memorium #8",
@@ -7306,7 +7306,7 @@
         },
         {
           "act": 1,
-          "description": "Arborium_08 .",
+          "description": "Arborium_08.",
           "icon": "scenes/memorium/Arborium_08.png",
           "id": "scene-memorium-08",
           "label": "Memorium #9",
@@ -7321,7 +7321,7 @@
         },
         {
           "act": 1,
-          "description": "Arborium_03 .",
+          "description": "Arborium_03.",
           "icon": "scenes/memorium/Arborium_03.png",
           "id": "scene-memorium-03",
           "label": "Memorium #10",
@@ -7336,7 +7336,7 @@
         },
         {
           "act": 1,
-          "description": "Arborium_10 .",
+          "description": "Arborium_10.",
           "icon": "scenes/memorium/Arborium_10.png",
           "id": "scene-memorium-10",
           "label": "Memorium #11",
@@ -7351,7 +7351,7 @@
         },
         {
           "act": 1,
-          "description": "Arborium_11 .",
+          "description": "Arborium_11.",
           "icon": "scenes/memorium/Arborium_11.png",
           "id": "scene-memorium-11",
           "label": "Memorium #12",
@@ -7373,7 +7373,7 @@
       "items": [
         {
           "act": 1,
-          "description": "Library_13 .",
+          "description": "Library_13.",
           "icon": "scenes/whisperingvaults/Library_13.png",
           "id": "scene-whispering-13",
           "label": "Whispering Vaults #1",
@@ -7389,7 +7389,7 @@
         },
         {
           "act": 1,
-          "description": "Library_13b .",
+          "description": "Library_13b.",
           "icon": "scenes/whisperingvaults/Library_13b.png",
           "id": "scene-whispering-13b",
           "label": "Whispering Vaults #2",
@@ -7404,7 +7404,7 @@
         },
         {
           "act": 1,
-          "description": "Library_04 .",
+          "description": "Library_04.",
           "icon": "scenes/whisperingvaults/Library_04.png",
           "id": "scene-whispering-04",
           "label": "Whispering Vaults #3",
@@ -7420,7 +7420,7 @@
         },
         {
           "act": 1,
-          "description": "Library_16 .",
+          "description": "Library_16.",
           "icon": "scenes/whisperingvaults/Library_16.png",
           "id": "scene-whispering-16",
           "label": "Whispering Vaults #4",
@@ -7435,7 +7435,7 @@
         },
         {
           "act": 1,
-          "description": "Library_01 .",
+          "description": "Library_01.",
           "icon": "scenes/whisperingvaults/Library_01.png",
           "id": "scene-whispering-01",
           "label": "Whispering Vaults #5",
@@ -7450,7 +7450,7 @@
         },
         {
           "act": 1,
-          "description": "Library_02 .",
+          "description": "Library_02.",
           "icon": "scenes/whisperingvaults/Library_02.png",
           "id": "scene-whispering-02",
           "label": "Whispering Vaults #6",
@@ -7465,7 +7465,7 @@
         },
         {
           "act": 1,
-          "description": "Library_03 .",
+          "description": "Library_03.",
           "icon": "scenes/whisperingvaults/Library_03.png",
           "id": "scene-whispering-03",
           "label": "Whispering Vaults #7",
@@ -7481,7 +7481,7 @@
         },
         {
           "act": 1,
-          "description": "Library_15 .",
+          "description": "Library_15.",
           "icon": "scenes/whisperingvaults/Library_15.png",
           "id": "scene-whispering-15",
           "label": "Whispering Vaults #8",
@@ -7496,7 +7496,7 @@
         },
         {
           "act": 1,
-          "description": "Library_14 .",
+          "description": "Library_14.",
           "icon": "scenes/whisperingvaults/Library_14.png",
           "id": "scene-whispering-14",
           "label": "Whispering Vaults #9",
@@ -7511,7 +7511,7 @@
         },
         {
           "act": 1,
-          "description": "Library_08 .",
+          "description": "Library_08.",
           "icon": "scenes/whisperingvaults/Library_08.png",
           "id": "scene-whispering-08",
           "label": "Whispering Vaults #10",
@@ -7526,7 +7526,7 @@
         },
         {
           "act": 1,
-          "description": "Library_05 .",
+          "description": "Library_05.",
           "icon": "scenes/whisperingvaults/Library_05.png",
           "id": "scene-whispering-05",
           "label": "Whispering Vaults #11",
@@ -7541,7 +7541,7 @@
         },
         {
           "act": 1,
-          "description": "Library_10 .",
+          "description": "Library_10.",
           "icon": "scenes/whisperingvaults/Library_10.png",
           "id": "scene-whispering-10",
           "label": "Whispering Vaults #12",
@@ -7557,7 +7557,7 @@
         },
         {
           "act": 1,
-          "description": "Library_06 .",
+          "description": "Library_06.",
           "icon": "scenes/whisperingvaults/Library_06.png",
           "id": "scene-whispering-06",
           "label": "Whispering Vaults #13",
@@ -7572,7 +7572,7 @@
         },
         {
           "act": 1,
-          "description": "Library_07 .",
+          "description": "Library_07.",
           "icon": "scenes/whisperingvaults/Library_07.png",
           "id": "scene-whispering-07",
           "label": "Whispering Vaults #14",
@@ -7593,7 +7593,7 @@
       "items": [
         {
           "act": 1,
-          "description": "Aqueduct_01 .",
+          "description": "Aqueduct_01.",
           "icon": "scenes/putrifiedduct/Aqueduct_01.png",
           "id": "scene-putrified-01",
           "label": "Putrified Ducts #1",
@@ -7608,7 +7608,7 @@
         },
         {
           "act": 1,
-          "description": "Aqueduct_02 .",
+          "description": "Aqueduct_02.",
           "icon": "scenes/putrifiedduct/Aqueduct_02.png",
           "id": "scene-putrified-02",
           "label": "Putrified Ducts #2",
@@ -7623,7 +7623,7 @@
         },
         {
           "act": 1,
-          "description": "Aqueduct_07 .",
+          "description": "Aqueduct_07.",
           "icon": "scenes/putrifiedduct/Aqueduct_07.png",
           "id": "scene-putrified-07",
           "label": "Putrified Ducts #3",
@@ -7638,7 +7638,7 @@
         },
         {
           "act": 1,
-          "description": "Aqueduct_04 .",
+          "description": "Aqueduct_04.",
           "icon": "scenes/putrifiedduct/Aqueduct_04.png",
           "id": "scene-putrified-04",
           "label": "Putrified Ducts #4",
@@ -7653,7 +7653,7 @@
         },
         {
           "act": 1,
-          "description": "Room_Huntress .",
+          "description": "Room_Huntress.",
           "icon": "scenes/putrifiedduct/Aqueduct_04.png",
           "id": "scene-putrified-huntress",
           "label": "Putrified Ducts #5",
@@ -7668,7 +7668,7 @@
         },
         {
           "act": 1,
-          "description": "Bellway_Aqueduct .",
+          "description": "Bellway_Aqueduct.",
           "icon": "scenes/putrifiedduct/Bellway_Aqueduct.png",
           "id": "scene-putrified-bellway",
           "label": "Putrified Ducts #6",
@@ -7683,7 +7683,7 @@
         },
         {
           "act": 1,
-          "description": "Aqueduct_06 .",
+          "description": "Aqueduct_06.",
           "icon": "scenes/putrifiedduct/Aqueduct_06.png",
           "id": "scene-putrified-06",
           "label": "Putrified Ducts #7",
@@ -7698,7 +7698,7 @@
         },
         {
           "act": 1,
-          "description": "Aqueduct_08 .",
+          "description": "Aqueduct_08.",
           "icon": "scenes/putrifiedduct/Aqueduct_08.png",
           "id": "scene-putrified-08",
           "label": "Putrified Ducts #8",
@@ -7714,7 +7714,7 @@
         },
         {
           "act": 1,
-          "description": "Aqueduct_03 .",
+          "description": "Aqueduct_03.",
           "icon": "scenes/putrifiedduct/Aqueduct_03.png",
           "id": "scene-putrified-03",
           "label": "Putrified Ducts #9",
@@ -7729,7 +7729,7 @@
         },
         {
           "act": 1,
-          "description": "Aqueduct_05 .",
+          "description": "Aqueduct_05.",
           "icon": "scenes/putrifiedduct/Aqueduct_05.png",
           "id": "scene-putrified-05",
           "label": "Putrified Ducts #10",
@@ -7750,7 +7750,7 @@
       "items": [
         {
           "act": 1,
-          "description": "Memory_Silk_Heart_LaceTower .",
+          "description": "Memory_Silk_Heart_LaceTower.",
           "icon": "scenes/cradle/Song_Tower_01.png",
           "id": "scene-cradle-silk-heart-lace",
           "label": "The Cradle #1",
@@ -7765,7 +7765,7 @@
         },
         {
           "act": 1,
-          "description": "Song_Tower_Destroyed .",
+          "description": "Song_Tower_Destroyed.",
           "icon": "scenes/cradle/Song_Tower_Destroyed.png",
           "id": "scene-cradle-silk-tower-destroyed",
           "label": "The Cradle #2",
@@ -7780,7 +7780,7 @@
         },
         {
           "act": 1,
-          "description": "Song_Tower_01 .",
+          "description": "Song_Tower_01.",
           "icon": "scenes/cradle/Song_Tower_01.png",
           "id": "scene-cradle-silk-tower-01",
           "label": "The Cradle #3",
@@ -7795,7 +7795,7 @@
         },
         {
           "act": 1,
-          "description": "Tube_Hub .",
+          "description": "Tube_Hub.",
           "icon": "scenes/cradle/Tube_Hub.png",
           "id": "scene-cradle-tube-hub",
           "label": "The Cradle #4",
@@ -7811,7 +7811,7 @@
         },
         {
           "act": 1,
-          "description": "Cradle_01 .",
+          "description": "Cradle_01.",
           "icon": "scenes/cradle/Cradle_01.png",
           "id": "scene-cradle-Cradle_01",
           "label": "The Cradle #5",
@@ -7826,7 +7826,7 @@
         },
         {
           "act": 1,
-          "description": "Cradle_01_Destroyed .",
+          "description": "Cradle_01_Destroyed.",
           "icon": "scenes/cradle/Cradle_01_Destroyed.png",
           "id": "scene-cradle-Cradle_01_Destroyed",
           "label": "The Cradle #6",
@@ -7841,7 +7841,7 @@
         },
         {
           "act": 1,
-          "description": "Cradle_02 .",
+          "description": "Cradle_02.",
           "icon": "scenes/cradle/Cradle_02.png",
           "id": "scene-cradle-Cradle_02",
           "label": "The Cradle #7",
@@ -7856,7 +7856,7 @@
         },
         {
           "act": 1,
-          "description": "Cradle_02b .",
+          "description": "Cradle_02b.",
           "icon": "scenes/cradle/Cradle_02b.png",
           "id": "scene-cradle-Cradle_02b",
           "label": "The Cradle #8",
@@ -7871,7 +7871,7 @@
         },
         {
           "act": 1,
-          "description": "Cradle_03 .",
+          "description": "Cradle_03.",
           "icon": "scenes/cradle/Cradle_03.png",
           "id": "scene-cradle-Cradle_03",
           "label": "The Cradle #9",
@@ -7887,7 +7887,7 @@
         },
         {
           "act": 1,
-          "description": "Cradle_03_Destroyed .",
+          "description": "Cradle_03_Destroyed.",
           "icon": "scenes/cradle/Cradle_03_Destroyed.png",
           "id": "scene-cradle-Cradle_03_Destroyed",
           "label": "The Cradle #10",
@@ -7902,7 +7902,7 @@
         },
         {
           "act": 1,
-          "description": "Cradle_Destroyed_Challenge_01 .",
+          "description": "Cradle_Destroyed_Challenge_01.",
           "icon": "scenes/cradle/Cradle_03_Destroyed.png",
           "id": "scene-cradle-Cradle_Destroyed_Challenge_01",
           "label": "The Cradle #11",
@@ -7917,7 +7917,7 @@
         },
         {
           "act": 1,
-          "description": "Cradle_Destroyed_Challenge_02 .",
+          "description": "Cradle_Destroyed_Challenge_02.",
           "icon": "scenes/cradle/Cradle_03_Destroyed.png",
           "id": "scene-cradle-Cradle_Destroyed_Challenge_02",
           "label": "The Cradle #12",
@@ -7932,7 +7932,7 @@
         },
         {
           "act": 1,
-          "description": "Cradle_Destroyed_Challenge_Bench .",
+          "description": "Cradle_Destroyed_Challenge_Bench.",
           "icon": "scenes/cradle/Cradle_03_Destroyed.png",
           "id": "scene-cradle-Cradle_Destroyed_Challenge_Bench",
           "label": "The Cradle #13",
@@ -7947,7 +7947,7 @@
         },
         {
           "act": 1,
-          "description": "Abandoned_town .",
+          "description": "Abandoned_town.",
           "icon": "scenes/cradle/Cradle_03_Destroyed.png",
           "id": "scene-cradle-Abandoned_town",
           "label": "The Cradle #14",
@@ -7968,7 +7968,7 @@
       "items": [
         {
           "act": 1,
-          "description": "Room_Diving_Bell_Abyss .",
+          "description": "Room_Diving_Bell_Abyss.",
           "icon": "scenes/abyss/Abyss_03.png",
           "id": "scene-abyss-Room_Diving_Bell_Abyss",
           "label": "The Abyss #1",
@@ -7983,7 +7983,7 @@
         },
         {
           "act": 1,
-          "description": "Room_Diving_Bell_Abyss_Fixed .",
+          "description": "Room_Diving_Bell_Abyss_Fixed.",
           "icon": "scenes/abyss/Abyss_03.png",
           "id": "scene-abyss-Room_Diving_Bell_Abyss_Fixed",
           "label": "The Abyss #2",
@@ -7998,7 +7998,7 @@
         },
         {
           "act": 1,
-          "description": "Abyss_03 .",
+          "description": "Abyss_03.",
           "icon": "scenes/abyss/Abyss_03.png",
           "id": "scene-abyss-Abyss_03",
           "label": "The Abyss #3",
@@ -8013,7 +8013,7 @@
         },
         {
           "act": 1,
-          "description": "Abyss_02 .",
+          "description": "Abyss_02.",
           "icon": "scenes/abyss/Abyss_02.png",
           "id": "scene-abyss-Abyss_02",
           "label": "The Abyss #4",
@@ -8028,7 +8028,7 @@
         },
         {
           "act": 1,
-          "description": "Abyss_02b .",
+          "description": "Abyss_02b.",
           "icon": "scenes/abyss/Abyss_02b.png",
           "id": "scene-abyss-Abyss_02b",
           "label": "The Abyss #5",
@@ -8043,7 +8043,7 @@
         },
         {
           "act": 1,
-          "description": "Abyss_11 .",
+          "description": "Abyss_11.",
           "icon": "scenes/abyss/Abyss_11.png",
           "id": "scene-abyss-Abyss_11",
           "label": "The Abyss #6",
@@ -8058,7 +8058,7 @@
         },
         {
           "act": 1,
-          "description": "Abyss_13 .",
+          "description": "Abyss_13.",
           "icon": "scenes/abyss/Abyss_13.png",
           "id": "scene-abyss-Abyss_13",
           "label": "The Abyss #7",
@@ -8073,7 +8073,7 @@
         },
         {
           "act": 1,
-          "description": "Abyss_09 .",
+          "description": "Abyss_09.",
           "icon": "scenes/abyss/Abyss_09.png",
           "id": "scene-abyss-Abyss_09",
           "label": "The Abyss #8",
@@ -8088,7 +8088,7 @@
         },
         {
           "act": 1,
-          "description": "Abyss_01 .",
+          "description": "Abyss_01.",
           "icon": "scenes/abyss/Abyss_01.png",
           "id": "scene-abyss-Abyss_01",
           "label": "The Abyss #9",
@@ -8103,7 +8103,7 @@
         },
         {
           "act": 1,
-          "description": "Abyss_04 .",
+          "description": "Abyss_04.",
           "icon": "scenes/abyss/Abyss_04.png",
           "id": "scene-abyss-Abyss_04",
           "label": "The Abyss #10",
@@ -8118,7 +8118,7 @@
         },
         {
           "act": 1,
-          "description": "Abyss_06 .",
+          "description": "Abyss_06.",
           "icon": "scenes/abyss/Abyss_06.png",
           "id": "scene-abyss-Abyss_06",
           "label": "The Abyss #11",
@@ -8133,7 +8133,7 @@
         },
         {
           "act": 1,
-          "description": "Abyss_07 .",
+          "description": "Abyss_07.",
           "icon": "scenes/abyss/Abyss_07.png",
           "id": "scene-abyss-Abyss_07",
           "label": "The Abyss #12",
@@ -8148,7 +8148,7 @@
         },
         {
           "act": 1,
-          "description": "Abyss_12 .",
+          "description": "Abyss_12.",
           "icon": "scenes/abyss/Abyss_12.png",
           "id": "scene-abyss-Abyss_12",
           "label": "The Abyss #13",
@@ -8163,7 +8163,7 @@
         },
         {
           "act": 1,
-          "description": "Abyss_05 .",
+          "description": "Abyss_05.",
           "icon": "scenes/abyss/Abyss_05.png",
           "id": "scene-abyss-Abyss_05",
           "label": "The Abyss #14",
@@ -8178,7 +8178,7 @@
         },
         {
           "act": 1,
-          "description": "Last_Dive .",
+          "description": "Last_Dive.",
           "icon": "scenes/abyss/Abyss_05.png",
           "id": "scene-abyss-Last_Dive",
           "label": "The Abyss #15",
@@ -8193,7 +8193,7 @@
         },
         {
           "act": 1,
-          "description": "Last_Dive_Return .",
+          "description": "Last_Dive_Return.",
           "icon": "scenes/abyss/Abyss_05.png",
           "id": "scene-abyss-Last_Dive_Return",
           "label": "The Abyss #16",
@@ -8208,7 +8208,7 @@
         },
         {
           "act": 1,
-          "description": "Abyss_Cocoon .",
+          "description": "Abyss_Cocoon.",
           "icon": "scenes/abyss/Abyss_05.png",
           "id": "scene-abyss-Abyss_Cocoon",
           "label": "The Abyss #17",
@@ -8223,7 +8223,7 @@
         },
         {
           "act": 1,
-          "description": "Abyss_08 .",
+          "description": "Abyss_08.",
           "icon": "scenes/abyss/Abyss_08.png",
           "id": "scene-abyss-Abyss_08",
           "label": "The Abyss #18",

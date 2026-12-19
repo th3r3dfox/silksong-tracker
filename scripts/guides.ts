@@ -111,7 +111,7 @@ export function getGuides(): readonly Guide[] {
       "wishes",
       "Wishes",
       "Wishes",
-      "Every wish (quest) in Hollow Knight: Silksong, from the main story wishes to the ones posted on the Wish Boards.",
+      "Every wish (quest) in Hollow Knight: Silksong, from the main story wishes to the ones posted on the Wishwalls.",
     ),
     mergedGuide(
       "journal",

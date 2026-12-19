@@ -2623,7 +2623,7 @@
         },
         {
           "act": 1,
-          "description": "Wave arena in Greymoor Chapel of The Reaper (Greymoor_20c). The exit closes until every wave is cleared.",
+          "description": "Wave arena in Greymoor Chapel of the Reaper (Greymoor_20c). The exit closes until every wave is cleared.",
           "flag": "Battle Scene",
           "icon": "scenes/Greymoor/Greymoor_20b.png",
           "id": "arena-greymoor-20c-battle-scene",
@@ -9339,7 +9339,7 @@
         },
         {
           "act": 2,
-          "description": "Breakable wall, often hidden. Hit it to open the passage. Room: Putrified Ducts Connection To Bilewater (Aqueduct_04).",
+          "description": "Breakable wall, often hidden. Hit it to open the passage. Room: Putrified Ducts Connection to Bilewater (Aqueduct_04).",
           "flag": "Breakable Wall bot mid",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-aqueduct-04-breakable-wall-bot-mid",
@@ -9355,7 +9355,7 @@
         },
         {
           "act": 2,
-          "description": "One-way wall. It can only be opened from one side, usually as a shortcut back. Room: Putrified Ducts Connection To Bilewater (Aqueduct_04).",
+          "description": "One-way wall. It can only be opened from one side, usually as a shortcut back. Room: Putrified Ducts Connection to Bilewater (Aqueduct_04).",
           "flag": "One Way Wall",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-aqueduct-04-one-way-wall",
@@ -10034,7 +10034,7 @@
         },
         {
           "act": 2,
-          "description": "Shortcut that stays open once it has been opened. Room: Putrified Ducts Connection To Bilewater (Aqueduct_04).",
+          "description": "Shortcut that stays open once it has been opened. Room: Putrified Ducts Connection to Bilewater (Aqueduct_04).",
           "flag": "drop_planks",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-aqueduct-04-drop-planks",
@@ -15876,7 +15876,7 @@
         },
         {
           "act": 2,
-          "description": "Shell shard deposit in Putrified Ducts Connection To Bilewater (Aqueduct_04). Hit it until it stops dropping shell shards.",
+          "description": "Shell shard deposit in Putrified Ducts Connection to Bilewater (Aqueduct_04). Hit it until it stops dropping shell shards.",
           "flag": "Shell Shard Fossil Tiny Egg",
           "icon": "completion/Shards_large.png",
           "id": "shell-fossil-aqueduct-04-shell-shard-fossil-tiny-egg",
@@ -15893,7 +15893,7 @@
         },
         {
           "act": 2,
-          "description": "Shell shard deposit in Putrified Ducts Connection To Bilewater (Aqueduct_04). Hit it until it stops dropping shell shards.",
+          "description": "Shell shard deposit in Putrified Ducts Connection to Bilewater (Aqueduct_04). Hit it until it stops dropping shell shards.",
           "flag": "Shell Shard Fossil Tiny Egg (1)",
           "icon": "completion/Shards_large.png",
           "id": "shell-fossil-aqueduct-04-shell-shard-fossil-tiny-egg-1",
@@ -15910,7 +15910,7 @@
         },
         {
           "act": 2,
-          "description": "Shell shard deposit in Putrified Ducts Connection To Bilewater (Aqueduct_04). Hit it until it stops dropping shell shards.",
+          "description": "Shell shard deposit in Putrified Ducts Connection to Bilewater (Aqueduct_04). Hit it until it stops dropping shell shards.",
           "flag": "Shell Shard Fossil Tiny Egg (2)",
           "icon": "completion/Shards_large.png",
           "id": "shell-fossil-aqueduct-04-shell-shard-fossil-tiny-egg-2",
@@ -15927,7 +15927,7 @@
         },
         {
           "act": 2,
-          "description": "Shell shard deposit in Putrified Ducts Connection To Bilewater (Aqueduct_04). Hit it until it stops dropping shell shards.",
+          "description": "Shell shard deposit in Putrified Ducts Connection to Bilewater (Aqueduct_04). Hit it until it stops dropping shell shards.",
           "flag": "Shell Shard Fossil Tiny Front",
           "icon": "completion/Shards_large.png",
           "id": "shell-fossil-aqueduct-04-shell-shard-fossil-tiny-front",
@@ -15944,7 +15944,7 @@
         },
         {
           "act": 2,
-          "description": "Shell shard deposit in Putrified Ducts Connection To Bilewater (Aqueduct_04). Hit it until it stops dropping shell shards.",
+          "description": "Shell shard deposit in Putrified Ducts Connection to Bilewater (Aqueduct_04). Hit it until it stops dropping shell shards.",
           "flag": "Shell Shard Fossil Tiny Front (1)",
           "icon": "completion/Shards_large.png",
           "id": "shell-fossil-aqueduct-04-shell-shard-fossil-tiny-front-1",
