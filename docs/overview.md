@@ -152,5 +152,6 @@ Items that cannot be reached yet with what the save has are marked with a lock i
 - `src/data/logic/leaves.json` says how to read each item that the logic checks for from the save: from tracker items, a player data field, the game mode, or a constant. `leaves-evidence.json` says where each of these was confirmed in the code of the game or the randomizer. It is a separate file so that it is not sent to the browser.
 - `src/data/logic/locations.json` links tracker items to the randomizer locations that are the same in-game check.
 - `src/analysis/logic-schema.ts` defines the format of these files.
-- `src/analysis/reachability.ts` solves the logic for a save. An item linked to locations is out of reach if none of them can be reached. Any other item with a scene is out of reach if no part of its room can be reached. Items the logic knows nothing about are never marked.
+- `src/analysis/logic-solver.ts` solves the logic for the items that are had. `compile-logic` also uses it, to leave out what cannot be reached even with every item.
+- `src/analysis/reachability.ts` reads those items from the save and applies the result to the tracker items. An item linked to locations is out of reach if none of them can be reached. Any other item with a scene is out of reach if no part of its room can be reached. Items the logic knows nothing about are never marked.
 - `src/out-of-reach.ts` downloads the logic the first time there is progress to show, so the lock icons can appear shortly after the items.

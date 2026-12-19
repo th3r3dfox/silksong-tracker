@@ -7,13 +7,9 @@ import type { Item } from "../types/Item.ts";
 import type { SaveAnalysis } from "./analyze-save.ts";
 import type { ItemResult } from "./evaluate-item.ts";
 import { ALL_ITEMS, getItemKey, getItemScene } from "./items.ts";
-import type {
-  Alternative,
-  BaseLeaf,
-  CompiledLogic,
-  Leaf,
-} from "./logic-schema.ts";
+import type { BaseLeaf, CompiledLogic, Leaf } from "./logic-schema.ts";
 import { leafSchema, stringsSchema } from "./logic-schema.ts";
+import { indexLogic, LogicSolver } from "./logic-solver.ts";
 import type { SaveContext } from "./save-context.ts";
 import {
   getCollectableAmount,
@@ -29,6 +25,7 @@ import {
 
 // Checked by a test instead of here, since validating this much data is slow.
 const LOGIC = logicJSON as unknown as CompiledLogic;
+const INDEXED_LOGIC = indexLogic(LOGIC);
 const LEAVES = z.record(z.string(), leafSchema).parse(leavesJSON);
 const LOCATIONS = z.record(z.string(), stringsSchema).parse(locationsJSON);
 
@@ -172,164 +169,16 @@ function getLeafCount(leaf: Leaf, input: ReachabilityInput): number {
   return getBaseLeafCount(leaf, input);
 }
 
-/**
- * For each node, the rules that must be checked again when it becomes reachable: the rules that
- * name it, and every rule that needs a location, since a location can depend on any node.
- */
-const RULE_DEPENDENTS: ReadonlyArray<readonly number[]> = (() => {
-  const dependents = LOGIC.rules.map(() => new Set<number>());
-  const locationRules: number[] = [];
-  for (const [ruleIndex, alternatives] of LOGIC.rules.entries()) {
-    for (const alternative of alternatives) {
-      if (alternative.r !== undefined) {
-        locationRules.push(ruleIndex);
-      }
-      const symbols = [...(alternative.a ?? []), ...(alternative.o ?? [])];
-      for (const symbol of symbols) {
-        dependents[symbol - LOGIC.leaves.length]?.add(ruleIndex);
-      }
-    }
-  }
-  return dependents.map((rules) => [...rules, ...locationRules]);
-})();
-
-class Solver {
-  private readonly counts: readonly number[];
-  private readonly nodeValues: boolean[];
-  private readonly hasCrest: boolean;
-  private readonly hasSpear: boolean;
-  private readonly crestRequired: ReadonlySet<number>;
-  private readonly reachableLocations = new Map<string, boolean>();
-
-  constructor(input: ReachabilityInput) {
-    this.counts = LOGIC.leaves.map((name) => {
-      const leaf = LEAVES[name];
-      if (leaf === undefined) {
-        throw new Error(
-          `The logic leaf "${name}" has no entry in "src/data/logic/leaves.json".`,
-        );
-      }
-      return getLeafCount(leaf, input);
-    });
-    this.hasCrest = LOGIC.crestLeaves.some(
-      (symbol) => this.getCount(symbol) > 0,
-    );
-    this.hasSpear =
-      this.getCount(LOGIC.silkspearLeaf) > 0
-      && LOGIC.crestLeaves.some(
-        (symbol) =>
-          LOGIC.leaves[symbol] !== "Crest: Architect"
-          && this.getCount(symbol) > 0,
+function getLeafCounts(input: ReachabilityInput): readonly number[] {
+  return LOGIC.leaves.map((name) => {
+    const leaf = LEAVES[name];
+    if (leaf === undefined) {
+      throw new Error(
+        `The logic leaf "${name}" has no entry in "src/data/logic/leaves.json".`,
       );
-    this.crestRequired = new Set(LOGIC.crestRequiredLeaves);
-    this.nodeValues = LOGIC.rules.map(() => false);
-
-    // The least fixed point: every rule is checked once, then only the rules that depend on a node
-    // that has just been marked are checked again.
-    const queue = LOGIC.rules.map((_alternatives, index) => index);
-    const queued = LOGIC.rules.map(() => true);
-    for (let index = queue.pop(); index !== undefined; index = queue.pop()) {
-      queued[index] = false;
-      const alternatives = LOGIC.rules[index] ?? [];
-      if (
-        this.nodeValues[index] === true
-        || alternatives.every((alternative) => !this.isMet(alternative, []))
-      ) {
-        continue;
-      }
-
-      this.nodeValues[index] = true;
-      const dependents = RULE_DEPENDENTS[index] ?? [];
-      for (const dependent of dependents) {
-        if (queued[dependent] === true || this.nodeValues[dependent] === true) {
-          continue;
-        }
-
-        queued[dependent] = true;
-        queue.push(dependent);
-      }
     }
-  }
-
-  private getCount(symbol: number): number {
-    return this.counts[symbol] ?? 0;
-  }
-
-  private has(symbol: number): boolean {
-    if (symbol < 0) {
-      return true;
-    }
-    if (symbol >= LOGIC.leaves.length) {
-      return this.nodeValues[symbol - LOGIC.leaves.length] === true;
-    }
-    return (
-      this.getCount(symbol) > 0
-      && (this.hasCrest || !this.crestRequired.has(symbol))
-    );
-  }
-
-  private isMet(
-    alternative: Alternative,
-    locationStack: readonly string[],
-  ): boolean {
-    if (alternative.k === 1 && !this.hasCrest) {
-      return false;
-    }
-    if (alternative.s === 1 && !this.hasSpear) {
-      return false;
-    }
-    if (alternative.a?.some((symbol) => !this.has(symbol)) === true) {
-      return false;
-    }
-    if (alternative.o !== undefined || alternative.m !== undefined) {
-      const met = (alternative.o ?? []).filter((symbol) =>
-        this.has(symbol),
-      ).length;
-      if (met < (alternative.m ?? 1)) {
-        return false;
-      }
-    }
-    const countsMet = (alternative.c ?? []).every(
-      ([symbols, minimum]) =>
-        symbols.reduce((sum, symbol) => sum + this.getCount(symbol), 0)
-        >= minimum,
-    );
-    return (
-      countsMet
-      && (alternative.r ?? []).every((name) =>
-        this.checkLocation(name, locationStack),
-      )
-    );
-  }
-
-  private checkLocation(
-    name: string,
-    locationStack: readonly string[],
-  ): boolean {
-    if (locationStack.includes(name)) {
-      return false;
-    }
-    const alternatives = LOGIC.locations[name] ?? [];
-    const stack = [...locationStack, name];
-    return alternatives.some((alternative) => this.isMet(alternative, stack));
-  }
-
-  /** Only called once the nodes are solved, so the result can be cached. */
-  isLocationReachable(name: string): boolean {
-    let reachable = this.reachableLocations.get(name);
-    if (reachable === undefined) {
-      reachable = this.checkLocation(name, []);
-      this.reachableLocations.set(name, reachable);
-    }
-    return reachable;
-  }
-
-  isRoomReachable(scene: string): boolean | undefined {
-    const nodes = LOGIC.rooms[scene];
-    return nodes === undefined
-      ? undefined
-      : nodes.some((symbol) => this.has(symbol));
-  }
+    return getLeafCount(leaf, input);
+  });
 }
 
 /**
@@ -340,11 +189,12 @@ export function getOutOfReachItemKeys(
   { mode, items }: SaveAnalysis,
   save: SaveContext | undefined,
 ): ReadonlySet<string> {
-  const solver = new Solver({
+  const counts = getLeafCounts({
     save,
     mode,
     items,
   });
+  const solver = new LogicSolver(INDEXED_LOGIC, counts);
   const outOfReach = new Set<string>();
 
   for (const item of ALL_ITEMS) {

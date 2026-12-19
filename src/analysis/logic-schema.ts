@@ -8,39 +8,43 @@ const symbolsSchema = z.array(z.int()).readonly();
 export const stringsSchema = z.array(z.string()).readonly();
 const countSchema = z.tuple([symbolsSchema, z.int()]).readonly();
 
-const alternativeSchema = z.object({
-  /** Symbols that must all be met. */
-  a: symbolsSchema.optional(),
-  /** Leaves whose summed counts must reach a minimum. */
-  c: z.array(countSchema).readonly().optional(),
-  /** Requires any crest. */
-  k: z.literal(1).optional(),
-  /** How many symbols of `o` must be met (default 1). */
-  m: z.int().optional(),
-  /** Symbols of which at least `m` must be met. */
-  o: symbolsSchema.optional(),
-  /** Locations that must be reachable. */
-  r: stringsSchema.optional(),
-  /** Requires Silkspear with a crest other than Architect. */
-  s: z.literal(1).optional(),
-});
+const alternativeSchema = z
+  .object({
+    /** Symbols that must all be met. */
+    a: symbolsSchema.optional(),
+    /** Leaves whose summed counts must reach a minimum. */
+    c: z.array(countSchema).readonly().optional(),
+    /** Requires any crest. */
+    k: z.literal(1).optional(),
+    /** How many symbols of `o` must be met (default 1). */
+    m: z.int().optional(),
+    /** Symbols of which at least `m` must be met. */
+    o: symbolsSchema.optional(),
+    /** Locations that must be reachable. */
+    r: stringsSchema.optional(),
+    /** Requires Silkspear with a crest other than Architect. */
+    s: z.literal(1).optional(),
+  })
+  .readonly();
 
 export type Alternative = z.infer<typeof alternativeSchema>;
 
 const alternativesSchema = z.array(alternativeSchema).readonly();
 
-export const logicSchema = z.object({
-  crestLeaves: symbolsSchema,
-  crestRequiredLeaves: symbolsSchema,
-  leaves: stringsSchema,
-  locations: z.record(z.string(), alternativesSchema),
-  /** The room nodes of each scene. -1 stands for a node that is always reachable. */
-  rooms: z.record(z.string(), symbolsSchema),
-  rules: z.array(alternativesSchema).readonly(),
-  silkspearLeaf: z.int(),
-  /** Where the logic comes from, for credit. */
-  source: z.string(),
-});
+export const logicSchema = z
+  .object({
+    crestLeaves: symbolsSchema,
+    crestRequiredLeaves: symbolsSchema,
+    leaves: stringsSchema,
+    locations: z.record(z.string(), alternativesSchema).readonly(),
+    /** The room nodes of each scene. -1 stands for a node that is always reachable. */
+    rooms: z.record(z.string(), symbolsSchema).readonly(),
+    rules: z.array(alternativesSchema).readonly(),
+    silkspearLeaf: z.int(),
+    /** Where the logic comes from, for credit. */
+    source: z.string(),
+  })
+  .readonly();
 
 export type CompiledLogic = z.infer<typeof logicSchema>;
 

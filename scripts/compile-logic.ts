@@ -15,6 +15,7 @@ import { z } from "zod";
 import { ALL_ITEMS, getItemScene } from "../src/analysis/items.ts";
 import type { CompiledLogic } from "../src/analysis/logic-schema.ts";
 import { stringsSchema } from "../src/analysis/logic-schema.ts";
+import { indexLogic, LogicSolver } from "../src/analysis/logic-solver.ts";
 import { REPO_ROOT } from "./constants.ts";
 
 const LOGIC_DIR = path.join(REPO_ROOT, "src", "data", "logic");
@@ -286,68 +287,6 @@ class LogicCompiler {
   }
 }
 
-/**
- * Returns a function that says whether the logic can reach a name (a node, or a location prefixed
- * with "Location: ") when every leaf is had.
- */
-function getReachableWithEverything(
-  compiler: LogicCompiler,
-): (name: string) => boolean {
-  const reachable = new Set<string>();
-
-  const has = (name: string) =>
-    reachable.has(name)
-    || compiler.getConstant(name) === true
-    || (!compiler.isNode(name) && compiler.getConstant(name) === undefined);
-
-  const isMet = (
-    alternative: Alternative,
-    locationStack: readonly string[],
-  ): boolean =>
-    alternative.allOf.every((name) => has(name))
-    && (alternative.anyOf.length === 0
-      || alternative.anyOf.filter((name) => has(name)).length
-        >= alternative.minimumAnyOf)
-    && alternative.requiredLocations.every((name) =>
-      isLocationReachable(name, locationStack),
-    );
-
-  function isLocationReachable(
-    name: string,
-    locationStack: readonly string[],
-  ): boolean {
-    if (locationStack.includes(name)) {
-      return false;
-    }
-    const stack = [...locationStack, name];
-    return compiler
-      .getLocation(name)
-      .some((alternative) => isMet(alternative, stack));
-  }
-
-  let grew = true;
-  while (grew) {
-    grew = false;
-    for (const [name, alternatives] of compiler.getNodes()) {
-      if (
-        reachable.has(name)
-        || alternatives.every((alternative) => !isMet(alternative, []))
-      ) {
-        continue;
-      }
-
-      reachable.add(name);
-      grew = true;
-    }
-  }
-
-  const locationPrefix = "Location: ";
-  return (name) =>
-    name.startsWith(locationPrefix)
-      ? isLocationReachable(name.slice(locationPrefix.length), [])
-      : has(name);
-}
-
 function getTrackerScenes(): ReadonlySet<string> {
   return new Set(
     ALL_ITEMS.map((item) => getItemScene(item)).filter(
@@ -502,44 +441,6 @@ function collectUsedLogic(
   };
 }
 
-/**
- * Locations and rooms that the logic cannot reach even with every item are gaps in the logic, not
- * in the save, so the tracker says nothing about them.
- */
-function removeUnreachableWithEverything(
-  compiler: LogicCompiler,
-  used: UsedLogic,
-): UsedLogic {
-  const isReachableWithEverything = getReachableWithEverything(compiler);
-  const isRoomReachable = (nodes: readonly string[]) =>
-    nodes.some((node) => isReachableWithEverything(node));
-
-  const unreachable = [
-    ...used.locations
-      .keys()
-      .filter((name) => !isReachableWithEverything(`Location: ${name}`)),
-    ...used.rooms
-      .entries()
-      .filter(([, nodes]) => !isRoomReachable(nodes))
-      .map(([scene]) => scene),
-  ];
-  console.log(
-    `Left out because the logic cannot reach them with every item: ${unreachable.join(", ")}`,
-  );
-
-  return {
-    ...used,
-    locations: new Map(
-      used.locations
-        .entries()
-        .filter(([name]) => isReachableWithEverything(`Location: ${name}`)),
-    ),
-    rooms: new Map(
-      used.rooms.entries().filter(([, nodes]) => isRoomReachable(nodes)),
-    ),
-  };
-}
-
 /** The names that the save decides, sorted. */
 function getLeaves(
   compiler: LogicCompiler,
@@ -620,6 +521,37 @@ function compileLogic(compiler: LogicCompiler, used: UsedLogic): CompiledLogic {
   };
 }
 
+/**
+ * Locations and rooms that the logic cannot reach even with every item are gaps in the logic, not
+ * in the save, so the tracker says nothing about them.
+ */
+function removeUnreachableWithEverything(logic: CompiledLogic): CompiledLogic {
+  const solver = new LogicSolver(
+    indexLogic(logic),
+    logic.leaves.map(() => Infinity),
+  );
+  const locations = Object.entries(logic.locations);
+  const rooms = Object.entries(logic.rooms);
+
+  const unreachable = [
+    ...locations.filter(([name]) => !solver.isLocationReachable(name)),
+    ...rooms.filter(([scene]) => solver.isRoomReachable(scene) === false),
+  ].map(([name]) => name);
+  console.log(
+    `Left out because the logic cannot reach them with every item: ${unreachable.join(", ")}`,
+  );
+
+  return {
+    ...logic,
+    locations: Object.fromEntries(
+      locations.filter(([name]) => solver.isLocationReachable(name)),
+    ),
+    rooms: Object.fromEntries(
+      rooms.filter(([scene]) => solver.isRoomReachable(scene) === true),
+    ),
+  };
+}
+
 async function main() {
   const sourcePath = process.argv[2];
   if (sourcePath === undefined) {
@@ -638,15 +570,12 @@ async function main() {
     .record(z.string(), stringsSchema)
     .parse(JSON.parse(locationsText));
 
-  const used = removeUnreachableWithEverything(
-    compiler,
-    collectUsedLogic(compiler, source, locationMap),
-  );
-  const output = compileLogic(compiler, used);
+  const used = collectUsedLogic(compiler, source, locationMap);
+  const output = removeUnreachableWithEverything(compileLogic(compiler, used));
 
   await writeFile(OUTPUT_PATH, `${escapeNonASCII(JSON.stringify(output))}\n`);
   console.log(
-    `Wrote ${OUTPUT_PATH}: ${output.leaves.length} leaves, ${output.rules.length} nodes, ${used.locations.size} locations, ${used.rooms.size} rooms.`,
+    `Wrote ${OUTPUT_PATH}: ${output.leaves.length} leaves, ${output.rules.length} nodes, ${Object.keys(output.locations).length} locations, ${Object.keys(output.rooms).length} rooms.`,
   );
 }
 
