@@ -41,14 +41,14 @@ function getCardState(
   { result, excludedByGroup }: CategoryCard,
   { spoilerOn }: CardOptions,
 ): CardState {
+  if (excludedByGroup) {
+    return "unobtainable";
+  }
   if (result.status === "done") {
     return "done";
   }
   if (result.status === "inProgress") {
     return "accepted";
-  }
-  if (excludedByGroup) {
-    return "unobtainable";
   }
   return spoilerOn ? "unlocked" : "locked";
 }
@@ -80,7 +80,8 @@ export function createItemCard(
   options: CardOptions,
 ): HTMLDivElement {
   const { item, result, excludedByGroup, outOfReach } = card;
-  const div = createElement("div", "item-card");
+  const state = getCardState(card, options);
+  const div = createElement("div", `item-card ${state}`);
 
   if (isToolUpgrade(item)) {
     div.append(
@@ -110,10 +111,6 @@ export function createItemCard(
     );
   }
 
-  if (excludedByGroup) {
-    div.classList.add("unobtainable", "done");
-  }
-
   if (item.missable === true) {
     div.append(
       createBadge(
@@ -134,9 +131,6 @@ export function createItemCard(
       ),
     );
   }
-
-  const state = getCardState(card, options);
-  div.classList.add(state);
 
   const iconPath = getAssetSrc(item.icon);
   const img = createElement("img", "");
