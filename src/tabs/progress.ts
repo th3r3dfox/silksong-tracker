@@ -37,7 +37,6 @@ const allProgressGrid = getHTMLElement("allprogress-grid");
 interface RenderedSection {
   readonly itemKeys: ReadonlySet<string>;
   readonly block: VirtualBlock;
-  readonly render: () => void;
 }
 
 let renderedSections: RenderedSection[] = [];
@@ -59,25 +58,28 @@ interface ViewOptions {
   readonly spoilerOn: boolean;
 }
 
-/**
- * Creates the section of a category and registers it to be re-rendered when an item is toggled.
- *
- * @returns Undefined if the filters leave nothing to show in the category.
- */
-function createCategorySection(
-  category: Category,
-  viewOptions: ViewOptions,
-): TocGroup["sections"][number] | undefined {
-  const { items } = category;
+// DOM elements are mutable.
+// eslint-disable-next-line complete/type-declaration-immutability
+interface CategorySection {
+  readonly category: Category;
+  readonly section: HTMLElement;
+  readonly heading: HTMLElement;
+  readonly count: HTMLElement;
+  /** Undefined if the category does not count towards the in-game completion percentage. */
+  readonly percent: HTMLElement | undefined;
+  readonly subgrid: HTMLElement;
+}
 
+/** Creates the elements of a category, without its progress and its cards. */
+function createCategorySection(category: Category): CategorySection {
   const count = createElement("span", "category-count");
   const heading = createElement("h3", "category-title", category.label, count);
 
-  let percentSpan: HTMLSpanElement | undefined;
+  let percent: HTMLElement | undefined;
   if (category.completionPercent !== undefined) {
-    percentSpan = createElement("span", "category-percent");
-    percentSpan.title = "Counts towards the in-game completion percentage";
-    heading.append(percentSpan);
+    percent = createElement("span", "category-percent");
+    percent.title = "Counts towards the in-game completion percentage";
+    heading.append(percent);
   }
 
   const section = createElement("div", "main-section-block", heading);
@@ -87,71 +89,95 @@ function createCategorySection(
     );
   }
   const subgrid = createElement("div", "grid");
+  section.append(subgrid);
 
-  const getTocText = () => `${category.label}${count.textContent}`;
-
-  const renderSection = (block: VirtualBlock) => {
-    const analysis = getActiveAnalysis();
-    const view = getCategoryView(analysis, items, {
-      ...viewOptions,
-      outOfReachKeys: getActiveOutOfReachKeys(),
-    });
-    count.textContent = ` ${view.obtained}/${view.total}`;
-
-    const completion = getCategoryCompletionIn(analysis, category);
-    if (percentSpan !== undefined && completion !== undefined) {
-      percentSpan.textContent =
-        analysis === undefined
-          ? formatPercent(completion.total)
-          : `${formatPercent(completion.obtained)} / ${formatPercent(completion.total)}`;
-    }
-
-    updateTocLink(heading, getTocText());
-
-    // A manual toggle re-renders every section containing the item, including off-screen ones,
-    // which only need their count updated.
-    if (block.mounted) {
-      const cardOptions = {
-        manual: isManualMode(),
-        spoilerOn: viewOptions.spoilerOn,
-      };
-      subgrid.replaceChildren(
-        ...view.cards.map((card) => createItemCard(card, cardOptions)),
-      );
-    }
-    const visible = view.cards.length;
-    block.cardCount = visible;
-    section.style.display =
-      visible === 0 && viewOptions.showMissingOnly ? "none" : "";
-
-    return visible;
+  return {
+    category,
+    section,
+    heading,
+    count,
+    percent,
+    subgrid,
   };
+}
+
+function getTocText({ category, count }: CategorySection): string {
+  return `${category.label}${count.textContent}`;
+}
+
+/** Shows the current progress of a category, and its cards if its block is mounted. */
+function updateCategorySection(
+  categorySection: CategorySection,
+  block: VirtualBlock,
+  viewOptions: ViewOptions,
+) {
+  const { category, section, heading, count, percent, subgrid } =
+    categorySection;
+  const analysis = getActiveAnalysis();
+  const { cards, obtained, total } = getCategoryView(analysis, category.items, {
+    ...viewOptions,
+    outOfReachKeys: getActiveOutOfReachKeys(),
+  });
+  count.textContent = ` ${obtained}/${total}`;
+
+  const completion = getCategoryCompletionIn(analysis, category);
+  if (percent !== undefined && completion !== undefined) {
+    percent.textContent =
+      analysis === undefined
+        ? formatPercent(completion.total)
+        : `${formatPercent(completion.obtained)} / ${formatPercent(completion.total)}`;
+  }
+
+  updateTocLink(heading, getTocText(categorySection));
+
+  // A manual toggle updates every section containing the item, including off-screen ones, which
+  // only need their count updated.
+  if (block.mounted) {
+    const cardOptions = {
+      manual: isManualMode(),
+      spoilerOn: viewOptions.spoilerOn,
+    };
+    subgrid.replaceChildren(
+      ...cards.map((card) => createItemCard(card, cardOptions)),
+    );
+  }
+  block.cardCount = cards.length;
+  section.style.display =
+    cards.length === 0 && viewOptions.showMissingOnly ? "none" : "";
+}
+
+/**
+ * Adds the section of a category to the page and registers it to be updated when an item is toggled.
+ *
+ * @returns Undefined if the filters leave nothing to show in the category.
+ */
+function addCategorySection(
+  category: Category,
+  viewOptions: ViewOptions,
+): TocGroup["sections"][number] | undefined {
+  const categorySection = createCategorySection(category);
+  const { section, heading, subgrid } = categorySection;
 
   // Blocks start unmounted; the observer mounts the ones near the viewport.
   const block = createVirtualBlock(section, subgrid, (mountedBlock) => {
-    renderSection(mountedBlock);
+    updateCategorySection(categorySection, mountedBlock, viewOptions);
   });
-
-  renderedSections.push({
-    itemKeys: new Set(items.map((item) => getItemKey(item))),
-    block,
-    render: () => {
-      renderSection(block);
-    },
-  });
-
-  if (renderSection(block) === 0) {
+  block.render(block);
+  if (block.cardCount === 0) {
     return undefined;
   }
 
-  section.append(subgrid);
+  renderedSections.push({
+    itemKeys: new Set(category.items.map((item) => getItemKey(item))),
+    block,
+  });
   allProgressGrid.append(section);
   observeVirtualBlock(block);
 
   return {
     heading,
     label: category.label,
-    text: getTocText(),
+    text: getTocText(categorySection),
   };
 }
 
@@ -175,7 +201,7 @@ export function updateTabProgress(): void {
 
     const sections: Array<TocGroup["sections"][number]> = [];
     for (const category of categories) {
-      const tocSection = createCategorySection(category, viewOptions);
+      const tocSection = addCategorySection(category, viewOptions);
       if (tocSection !== undefined) {
         sections.push(tocSection);
       }
@@ -200,9 +226,9 @@ function onManualToggle(item: Item) {
   // Rebuilding the whole tab is slow, so only the sections that can change are re-rendered: the
   // ones that contain this item, for their count, and the mounted ones, since any item can change
   // which cards are out of reach.
-  for (const { itemKeys, block, render } of renderedSections) {
+  for (const { itemKeys, block } of renderedSections) {
     if (block.mounted || itemKeys.has(itemKey)) {
-      render();
+      block.render(block);
     }
   }
 
