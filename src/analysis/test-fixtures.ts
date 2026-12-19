@@ -1,7 +1,7 @@
 import type { SilksongSave } from "../save-parser.ts";
 import { parseSilksongSave } from "../save-parser.ts";
 import type { Item } from "../types/Item.ts";
-import { ALL_ITEMS } from "./items.ts";
+import { ALL_ITEMS, getItemKey } from "./items.ts";
 
 /**
  * Synthetic save files for tests. Each item in the data files gets a random state (missing, in
@@ -32,12 +32,21 @@ interface SaveBuilder {
   geoRocks: SceneEntry[];
 }
 
-/** Park-Miller, so that a seed always produces the same save. */
-function createRandom(seed: number): () => number {
-  let state = seed;
+const PARK_MILLER_MULTIPLIER = 48_271;
+const PARK_MILLER_MODULUS = 2_147_483_647;
+
+/** Park-Miller, so that a seed always produces the same numbers. */
+function createRandom(seed: string): () => number {
+  let state = 1;
+  for (const character of seed) {
+    state =
+      ((state + (character.codePointAt(0) ?? 0)) * PARK_MILLER_MULTIPLIER)
+      % PARK_MILLER_MODULUS;
+  }
+
   return () => {
-    state = (state * 48_271) % 2_147_483_647;
-    return state / 2_147_483_647;
+    state = (state * PARK_MILLER_MULTIPLIER) % PARK_MILLER_MODULUS;
+    return state / PARK_MILLER_MODULUS;
   };
 }
 
@@ -268,8 +277,10 @@ export function createSyntheticSave(
   }
 
   if (seed !== undefined) {
-    const random = createRandom(seed);
+    // Each item has its own random numbers, so that adding or removing one does not change the
+    // state of the others.
     for (const item of ALL_ITEMS) {
+      const random = createRandom(`${getItemKey(item)}/${seed}/`);
       setItemState(save, item, random);
     }
   }

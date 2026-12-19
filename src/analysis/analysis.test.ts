@@ -49,7 +49,7 @@ describe("baseline", () => {
       for (const item of ALL_ITEMS) {
         const { isAccepted, isDone, unlocked } = getResult(item);
         lines.add(
-          `${getItemKey(item)}:${item.label} unlocked=${unlocked} done=${isDone} accepted=${isAccepted}`,
+          `${getItemKey(item)} unlocked=${unlocked} done=${isDone} accepted=${isAccepted}`,
         );
       }
 
