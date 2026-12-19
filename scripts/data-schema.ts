@@ -5,10 +5,10 @@ import { isArray, isObject } from "complete-common";
 import path from "node:path";
 import { z } from "zod";
 import { dataFileSchema } from "../src/types/Category.ts";
+import { REPO_ROOT } from "./constants.ts";
 
-export const SCHEMA_PATH = path.resolve(
-  import.meta.dirname,
-  "..",
+export const SCHEMA_PATH = path.join(
+  REPO_ROOT,
   "src",
   "data",
   "data.schema.json",

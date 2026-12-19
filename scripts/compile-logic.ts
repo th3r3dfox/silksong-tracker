@@ -15,8 +15,8 @@ import { z } from "zod";
 import { ALL_ITEMS, getItemScene } from "../src/analysis/items.ts";
 import type { CompiledLogic } from "../src/analysis/logic-schema.ts";
 import { stringsSchema } from "../src/analysis/logic-schema.ts";
+import { REPO_ROOT } from "./constants.ts";
 
-const REPO_ROOT = path.resolve(import.meta.dirname, "..");
 const LOGIC_DIR = path.join(REPO_ROOT, "src", "data", "logic");
 const LOCATIONS_PATH = path.join(LOGIC_DIR, "locations.json");
 const OUTPUT_PATH = path.join(LOGIC_DIR, "compiled.json");

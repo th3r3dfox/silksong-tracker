@@ -13,6 +13,7 @@ import { BASE_PATH } from "../src/constants.ts";
 import { escapeHTML } from "../src/strings.ts";
 import { ACT_ROMAN_NUMERALS } from "../src/types/Act.ts";
 import type { Item } from "../src/types/Item.ts";
+import { REPO_ROOT } from "./constants.ts";
 import type { Guide } from "./guides.ts";
 import { countItems } from "./guides.ts";
 
@@ -23,13 +24,11 @@ const MODE_TAGS: ReadonlyMap<string, string> = new Map([
   ["steel", "Steel Soul only"],
 ]);
 
-const ROOT_DIR = path.resolve(import.meta.dirname, "..");
-
 /** Changes the URL of the stylesheet with its contents, so that browsers do not use an old copy. */
 const GUIDE_CSS_HASH = createHash("sha256")
   .update(
     fs.readFileSync(
-      path.join(ROOT_DIR, "public", "assets", "css", "guide.css"),
+      path.join(REPO_ROOT, "public", "assets", "css", "guide.css"),
     ),
   )
   .digest("hex")

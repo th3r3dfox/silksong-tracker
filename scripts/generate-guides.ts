@@ -3,10 +3,11 @@
 
 import fs from "node:fs";
 import path from "node:path";
+import { REPO_ROOT } from "./constants.ts";
 import { getGuides } from "./guides.ts";
 import { renderGuide, renderIndex, renderSitemap } from "./render-guides.ts";
 
-const DIST_DIR = path.resolve(import.meta.dirname, "..", "dist");
+const DIST_DIR = path.join(REPO_ROOT, "dist");
 
 function writeFile(relativePath: string, content: string) {
   const filePath = path.join(DIST_DIR, relativePath);
