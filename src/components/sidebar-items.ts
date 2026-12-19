@@ -11,7 +11,12 @@ import {
 } from "../app/elements.ts";
 import { mainElement } from "../app/page-elements.ts";
 import type { Tab } from "../app/render-tab.ts";
-import { renderActiveTab, setActiveTab, TABS } from "../app/render-tab.ts";
+import {
+  DEFAULT_TAB,
+  renderActiveTab,
+  setActiveTab,
+  TABS,
+} from "../app/render-tab.ts";
 
 const LOCAL_STORAGE_KEY = "activeTab";
 
@@ -82,11 +87,7 @@ function showTab(tab: Tab) {
 
 function getStoredActiveTab(): Tab {
   const storedActiveTab = localStorage.getItem(LOCAL_STORAGE_KEY);
-  if (storedActiveTab !== null && includes(TABS, storedActiveTab)) {
-    return storedActiveTab;
-  }
-
-  const firstTab = TABS[0];
-  assertDefined(firstTab, "Failed to get the first tab.");
-  return firstTab;
+  return storedActiveTab !== null && includes(TABS, storedActiveTab)
+    ? storedActiveTab
+    : DEFAULT_TAB;
 }

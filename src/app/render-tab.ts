@@ -18,6 +18,9 @@ export const TABS = Object.keys(TAB_TO_UPDATE_FUNCTION) as ReadonlyArray<
 >;
 export type Tab = (typeof TABS)[number];
 
+/** The tab that is shown on the first visit. */
+export const DEFAULT_TAB: Tab = "allprogress";
+
 /** Set by the sidebar before the first render. */
 let activeTab: Tab | undefined;
 

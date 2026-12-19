@@ -15,8 +15,8 @@ import { getActiveOutOfReachKeys } from "../app/out-of-reach.ts";
 import { getActFilter } from "../components/acts-dropdown.ts";
 import { getAreaFilter } from "../components/area-filter.ts";
 import { createItemCard, initItemCardEvents } from "../components/item-card.ts";
-import { showOnlyMissing } from "../components/show-only-missing.ts";
-import { showSpoilers } from "../components/show-spoilers.ts";
+import { isShowOnlyMissing } from "../components/show-only-missing.ts";
+import { isShowSpoilers } from "../components/show-spoilers.ts";
 import type { TocGroup } from "../components/toc.ts";
 import { buildTOC } from "../components/toc.ts";
 import type { VirtualBlock } from "../components/virtual-blocks.ts";
@@ -190,8 +190,8 @@ export function updateTabProgress(): void {
   const viewOptions: ViewOptions = {
     acts: getActFilter(),
     area: getAreaFilter(),
-    showMissingOnly: showOnlyMissing.checked,
-    spoilerOn: showSpoilers.checked,
+    showMissingOnly: isShowOnlyMissing(),
+    spoilerOn: isShowSpoilers(),
   };
   allProgressGrid.replaceChildren();
   renderedSections = [];
