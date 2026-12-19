@@ -3757,7 +3757,7 @@
         },
         {
           "act": 1,
-          "description": "Top of The Slab near Mount Fay, left side, mid height. Needs Faydown Cloak or Cling Grip.",
+          "description": "Top of The Slab near Mount Fay, left side, mid-height. Needs Faydown Cloak or Cling Grip.",
           "flag": "Collectable Item Pickup",
           "icon": "completion/Rosary_Necklace.png",
           "id": "rosary-item-slab-22-collectable-item-pickup",

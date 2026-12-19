@@ -71,7 +71,7 @@ export function initActsDropdown(): void {
 }
 
 function onChange() {
-  // Keep Act 1 selected instead of showing empty page.
+  // Keep Act 1 selected instead of showing an empty page.
   if (getActFilter().length === 0) {
     const act1CheckboxInfo = checkboxInfos.find((info) => info.act === 1);
     assertDefined(act1CheckboxInfo, "Failed to find the Act 1 checkbox.");

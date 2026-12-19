@@ -34,7 +34,7 @@
   // Language settings
   // -----------------
 
-  // By default, VSCode will not automatically fill-in function arguments.
+  // By default, VSCode will not automatically fill in function arguments.
   "javascript.suggest.completeFunctionCalls": true,
   "typescript.suggest.completeFunctionCalls": true,
 
