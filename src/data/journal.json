@@ -2,7 +2,7 @@
   "$schema": "./data.schema.json",
   "categories": [
     {
-      "description": "Major adversaries encountered throughout Pharloom. Defeating them marks your progress in Hollow Knight: Silksong.",
+      "description": "Creatures of Pharloom recorded in the Hunter's Journal. Defeat enough of each one to complete its entry.",
       "items": [
         {
           "act": 1,
