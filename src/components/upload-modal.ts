@@ -4,14 +4,14 @@ import {
   getHTMLElementsOfType,
 } from "../elements.ts";
 import { getDroppedFileHandle } from "../file-system-access.ts";
-import { dropzone, uploadOverlay } from "../page-elements.ts";
+import { dropzone } from "../page-elements.ts";
 import { copyToClipboard, runInBackground, showToast } from "../utils.ts";
-import { initModalClose } from "./modal.ts";
 import {
   loadDroppedFile,
   loadUnwatchedFile,
   pickSaveFile,
 } from "./save-file-watcher.ts";
+import { hideUploadOverlay, initUploadOverlay } from "./upload-overlay.ts";
 
 const fileInput = getHTMLElementOfType("file-input", HTMLInputElement);
 const closeUploadModal = getHTMLElement("close-upload-modal");
@@ -30,8 +30,8 @@ const STEAM_CLOUD_URL =
   "https://store.steampowered.com/account/remotestorageapp/?appid=1030300";
 
 export function initUploadModal(): void {
-  closeUploadModal.addEventListener("click", closeModal);
-  initModalClose(uploadOverlay, closeModal);
+  closeUploadModal.addEventListener("click", hideUploadOverlay);
+  initUploadOverlay();
 
   dropzone.addEventListener("click", openFilePicker);
   dropzone.addEventListener("keydown", (e) => {
@@ -117,10 +117,6 @@ export function initUploadModal(): void {
       );
     });
   }
-}
-
-function closeModal() {
-  uploadOverlay.classList.add("hidden");
 }
 
 function openFilePicker() {

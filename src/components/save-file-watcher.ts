@@ -15,7 +15,7 @@ import {
   pickSaveFileHandle,
 } from "../file-system-access.ts";
 import {
-  clearAllData,
+  clearLoadedSave,
   readSaveFile,
   showSave,
   uploadSaveFile,
@@ -250,7 +250,7 @@ export async function loadUnwatchedFile(file: File | undefined): Promise<void> {
 /** Forgets the save file and clears its progress. */
 export function clearSaveFile(): void {
   forgetSaveFile();
-  clearAllData();
+  clearLoadedSave();
 }
 
 export function initSaveFileWatcher(): void {

@@ -4,6 +4,5 @@
 import { getHTMLElement, getHTMLElementOfType } from "./elements.ts";
 
 export const dropzone = getHTMLElement("dropzone");
-export const uploadOverlay = getHTMLElement("upload-overlay");
 export const worldMap = getHTMLElementOfType("world-map", HTMLImageElement);
 export const mainElement = getHTMLElement("main");

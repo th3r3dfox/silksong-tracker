@@ -1,8 +1,11 @@
 import { analyzeSave } from "./analysis/analyze-save.ts";
 import { createSaveContext } from "./analysis/save-context.ts";
-import { renderSaveHeader } from "./components/save-header.ts";
+import {
+  hideUploadOverlay,
+  showUploadOverlay,
+} from "./components/upload-overlay.ts";
 import { refreshProgress } from "./events.ts";
-import { mainElement, uploadOverlay } from "./page-elements.ts";
+import { mainElement } from "./page-elements.ts";
 import { readSilksongSave } from "./save-parser.ts";
 import type { LoadedSave } from "./save-store.ts";
 import { setLoadedSave } from "./save-store.ts";
@@ -43,7 +46,6 @@ export function showSave(save: LoadedSave, message: string): void {
   const currentScroll = mainElement.scrollTop;
 
   setLoadedSave(save);
-  renderSaveHeader(save.analysis);
   refreshProgress();
 
   requestAnimationFrame(() => {
@@ -66,19 +68,18 @@ export async function uploadSaveFile(file: File | undefined): Promise<boolean> {
 
   if (save === undefined) {
     showToast(error);
-    uploadOverlay.classList.remove("hidden");
+    showUploadOverlay();
     return false;
   }
 
   showSave(save, "Save file loaded successfully!");
-  uploadOverlay.classList.add("hidden");
+  hideUploadOverlay();
   return true;
 }
 
-export function clearAllData(): void {
+/** Clears the progress of the loaded save, but not the manual marks. */
+export function clearLoadedSave(): void {
   setLoadedSave(undefined);
-  renderSaveHeader(undefined);
-
   refreshProgress();
 
   showToast("Data cleared.");

@@ -1,5 +1,6 @@
 import { getHTMLElement } from "../elements.ts";
-import { dropzone, uploadOverlay } from "../page-elements.ts";
+import { dropzone } from "../page-elements.ts";
+import { showUploadOverlay } from "./upload-overlay.ts";
 
 const uploadSave = getHTMLElement("upload-save");
 
@@ -8,6 +9,6 @@ export function initUploadSave(): void {
 }
 
 function onClick() {
-  uploadOverlay.classList.remove("hidden");
+  showUploadOverlay();
   dropzone.focus();
 }

@@ -10,7 +10,7 @@ const mocks = vi.hoisted(() => ({
     },
     title: "",
   },
-  clearAllData: vi.fn(),
+  clearLoadedSave: vi.fn(),
   deleteStoredSaveFileHandle: vi.fn<() => Promise<void>>(),
   getStoredSaveFileHandle: vi.fn<() => Promise<unknown>>(),
   hasReadPermission: vi.fn<() => Promise<boolean>>(),
@@ -34,7 +34,7 @@ vi.mock("../file-system-access.ts", () => ({
   pickSaveFileHandle: vi.fn(),
 }));
 vi.mock("../save-data.ts", () => ({
-  clearAllData: mocks.clearAllData,
+  clearLoadedSave: mocks.clearLoadedSave,
   readSaveFile: mocks.readSaveFile,
   showSave: mocks.showSave,
   uploadSaveFile: mocks.uploadSaveFile,
@@ -170,7 +170,7 @@ describe("watching", () => {
     await waitForPoll();
     expect(mocks.showSave).not.toHaveBeenCalled();
     expect(mocks.deleteStoredSaveFileHandle).toHaveBeenCalledOnce();
-    expect(mocks.clearAllData).toHaveBeenCalledOnce();
+    expect(mocks.clearLoadedSave).toHaveBeenCalledOnce();
   });
 
   test("ignores a read that finishes after the save is cleared", async () => {

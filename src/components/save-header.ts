@@ -1,6 +1,7 @@
-import type { SaveAnalysis } from "../analysis/analyze-save.ts";
 import { getAssetSrc } from "../asset-paths.ts";
 import { createImage, getHTMLElement } from "../elements.ts";
+import { onProgressChanged } from "../events.ts";
+import { getLoadedSave } from "../save-store.ts";
 import { formatPlayTime } from "../strings.ts";
 
 const shardsValue = getHTMLElement("shards-value");
@@ -9,8 +10,13 @@ const playtimeValue = getHTMLElement("playtime-value");
 const modeBanner = getHTMLElement("mode-banner");
 const completionValue = getHTMLElement("completion-value");
 
+export function initSaveHeader(): void {
+  onProgressChanged(renderSaveHeader);
+}
+
 /** Shows the stats and mode of the loaded save in the header, or resets them. */
-export function renderSaveHeader(analysis: SaveAnalysis | undefined): void {
+function renderSaveHeader() {
+  const analysis = getLoadedSave()?.analysis;
   const stats = analysis?.stats;
   if (stats === undefined) {
     modeBanner.classList.add("hidden");
