@@ -67,6 +67,30 @@ function stopPolling() {
   pollTimer = undefined;
 }
 
+/**
+ * Shows the save in a file of the watched handle and keeps watching it. Does nothing if another file
+ * was opened, or the save cleared, while the file was being read.
+ *
+ * @returns A message for the user if the file is not a valid save.
+ */
+async function showWatchedSave(
+  handle: FileSystemFileHandle,
+  file: File,
+  message: string,
+): Promise<string | undefined> {
+  const { save, error } = await readSaveFile(file);
+  if (watchedHandle !== handle) {
+    return undefined;
+  }
+  if (save === undefined) {
+    return error;
+  }
+
+  showSave(save, message);
+  watchFile(file);
+  return undefined;
+}
+
 async function loadIfChanged(handle: FileSystemFileHandle) {
   const file = await handle.getFile();
 
@@ -75,13 +99,10 @@ async function loadIfChanged(handle: FileSystemFileHandle) {
     return;
   }
 
+  // Set before the save is read, so that an invalid one is not read again until the file changes.
+  // It is ignored, since the game may still be writing the file.
   ({ lastModified } = file);
-  const { save } = await readSaveFile(file);
-
-  // An invalid save is ignored, since the game may still be writing the file.
-  if (save !== undefined && watchedHandle === handle) {
-    showSave(save, "Save file updated.");
-  }
+  await showWatchedSave(handle, file, "Save file updated.");
 }
 
 /** Loads the watched file if it changed since it was last read. */
@@ -160,20 +181,10 @@ async function reloadSaveFile() {
     return;
   }
 
-  const { save, error } = await readSaveFile(file);
-
-  // The same may have happened, or the save may have been cleared, while the file was being read.
-  if (watchedHandle !== handle) {
-    return;
-  }
-
-  if (save === undefined) {
+  const error = await showWatchedSave(handle, file, "Save file reloaded.");
+  if (error !== undefined) {
     showToast(error);
-    return;
   }
-
-  showSave(save, "Save file reloaded.");
-  watchFile(file);
 }
 
 /** Stops watching the save file and forgets it, such as when another file is loaded. */
@@ -299,13 +310,5 @@ async function loadStoredSave(handle: FileSystemFileHandle) {
   }
 
   const file = await handle.getFile();
-  const { save } = await readSaveFile(file);
-
-  // Another file may have been opened in the meantime.
-  if (save === undefined || watchedHandle !== handle) {
-    return;
-  }
-
-  showSave(save, "Loaded your last save file.");
-  watchFile(file);
+  await showWatchedSave(handle, file, "Loaded your last save file.");
 }
