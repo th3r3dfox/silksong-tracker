@@ -24,6 +24,18 @@ describe("migrateManualKey", () => {
     );
   });
 
+  test("maps the keys of misspelled IDs, with or without a label", () => {
+    expect(
+      migrateManualKey("quest:delivery-songclade-supplies:Songclave Supplies"),
+    ).toBe("quest:delivery-songclave-supplies");
+    expect(
+      migrateManualKey("quest:delivery-songclade-supplies:Fleatopia Supplies"),
+    ).toBe("quest:delivery-fleatopia-supplies");
+    expect(migrateManualKey("sceneVisited:scene-farfields-umnrella")).toBe(
+      "sceneVisited:scene-farfields-umbrella",
+    );
+  });
+
   test("maps the Shardillard kills to their new type", () => {
     expect(migrateManualKey("sceneBool:Shardillard_1:Kill #1")).toBe(
       "sceneInt:Shardillard_1",
@@ -57,6 +69,10 @@ describe("migrateManualKey", () => {
       "tool:blue-druids-eye:Druid's Eyes",
       "sceneVisited:scene-dock-boneeast04b:Bellway #8",
       "quest:delivery-songclade-supplies:Fleatopia Supplies",
+      "quest:delivery-songclade-supplies",
+      "sceneVisited:scene-bone-atlas",
+      "sceneVisited:scene-cradle-tub-hub",
+      "sceneVisited:scene-farfields-umnrella",
     ]) {
       expect(keys.has(migrateManualKey(oldKey))).toBe(true);
     }

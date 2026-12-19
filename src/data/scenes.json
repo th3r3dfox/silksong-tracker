@@ -646,7 +646,7 @@
           "act": 1,
           "description": "Weave_05b .",
           "icon": "scenes/marrow/Weave_05b.png",
-          "id": "scene-bone-atlas",
+          "id": "scene-bone-atla",
           "label": "The Marrow #21",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
@@ -1294,7 +1294,7 @@
           "act": 1,
           "description": ". .",
           "icon": "scenes/farfields/Bone_East_09.png",
-          "id": "scene-farfields-umnrella",
+          "id": "scene-farfields-umbrella",
           "label": "Far Fields #12",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
@@ -7797,7 +7797,7 @@
           "act": 1,
           "description": "Tube_Hub .",
           "icon": "scenes/cradle/Tube_Hub.png",
-          "id": "scene-cradle-tub-hub",
+          "id": "scene-cradle-tube-hub",
           "label": "The Cradle #4",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {

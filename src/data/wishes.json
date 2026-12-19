@@ -931,7 +931,7 @@
           "description": "Deliver supplies to the Caretaker in Songclave.",
           "flag": "Courier Delivery Songclave",
           "icon": "quest/Delivery.png",
-          "id": "delivery-songclade-supplies",
+          "id": "delivery-songclave-supplies",
           "label": "Songclave Supplies",
           "link": "https://hollowknight.wiki/w/Songclave_Supplies",
           "type": "quest"

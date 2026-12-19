@@ -1718,7 +1718,7 @@ quest:rebuilding-the-bay:Rebuilding the Bay unlocked=false done=false accepted=f
 quest:delivery-bonebottom:Bone Bottom Supplies unlocked=false done=false accepted=false
 quest:delivery-pilgrim-rest:Pilgrim's Rest Supplies unlocked=false done=false accepted=false
 quest:queens-egg:Queen's Egg unlocked=false done=false accepted=false
-quest:delivery-songclade-supplies:Songclave Supplies unlocked=false done=false accepted=false
+quest:delivery-songclave-supplies:Songclave Supplies unlocked=false done=false accepted=false
 quest:delivery-fleatopia-supplies:Fleatopia Supplies unlocked=false done=false accepted=false
 quest:liquid-lacquer:Liquid Lacquer unlocked=false done=false accepted=false
 quest:survivor-supplies:Survivor's Camp Supplies unlocked=false done=false accepted=false
@@ -2032,7 +2032,7 @@ sceneVisited:scene-bone-08:The Marrow #17 unlocked=false done=false accepted=fal
 sceneVisited:scene-bone-12:The Marrow #18 unlocked=false done=false accepted=false
 sceneVisited:scene-bone-06:The Marrow #19 unlocked=false done=false accepted=false
 sceneVisited:scene-bone-18:The Marrow #20 unlocked=false done=false accepted=false
-sceneVisited:scene-bone-atlas:The Marrow #21 unlocked=false done=false accepted=false
+sceneVisited:scene-bone-atla:The Marrow #21 unlocked=false done=false accepted=false
 sceneVisited:scene-dock-08:Deep Docks #1 unlocked=false done=false accepted=false
 sceneVisited:scene-dock-01:Deep Docks #2 unlocked=false done=false accepted=false
 sceneVisited:scene-dock-boneeast05:Deep Docks #3 unlocked=false done=false accepted=false
@@ -2074,7 +2074,7 @@ sceneVisited:scene-farfields-dock03b:Far Fields #8 unlocked=false done=false acc
 sceneVisited:scene-farfields-21:Far Fields #9 unlocked=false done=false accepted=false
 sceneVisited:scene-farfields-08:Far Fields #10 unlocked=false done=false accepted=false
 sceneVisited:scene-farfields-09:Far Fields #11 unlocked=false done=false accepted=false
-sceneVisited:scene-farfields-umnrella:Far Fields #12 unlocked=false done=false accepted=false
+sceneVisited:scene-farfields-umbrella:Far Fields #12 unlocked=false done=false accepted=false
 sceneVisited:scene-farfields-14:Far Fields #13 unlocked=false done=false accepted=false
 sceneVisited:scene-farfields-14b:Far Fields #14 unlocked=false done=false accepted=false
 sceneVisited:scene-farfields-lavachallenge:Far Fields #15 unlocked=false done=false accepted=false
@@ -2493,7 +2493,7 @@ sceneVisited:scene-putrified-05:Putrified Ducts #10 unlocked=false done=false ac
 sceneVisited:scene-cradle-silk-heart-lace:The Cradle #1 unlocked=false done=false accepted=false
 sceneVisited:scene-cradle-silk-tower-destroyed:The Cradle #2 unlocked=false done=false accepted=false
 sceneVisited:scene-cradle-silk-tower-01:The Cradle #3 unlocked=false done=false accepted=false
-sceneVisited:scene-cradle-tub-hub:The Cradle #4 unlocked=false done=false accepted=false
+sceneVisited:scene-cradle-tube-hub:The Cradle #4 unlocked=false done=false accepted=false
 sceneVisited:scene-cradle-Cradle_01:The Cradle #5 unlocked=false done=false accepted=false
 sceneVisited:scene-cradle-Cradle_01_Destroyed:The Cradle #6 unlocked=false done=false accepted=false
 sceneVisited:scene-cradle-Cradle_02:The Cradle #7 unlocked=false done=false accepted=false
