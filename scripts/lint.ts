@@ -121,29 +121,24 @@ await lintCommands(import.meta.dirname, [
   ["check for illegal characters", checkForIllegalCharacters()],
 
   // Ensure that the JSON files match the data schema and adhere to certain quality standards.
-
   ["check JSON files", checkJSONFiles()],
 
   // Ensure that the icon and the map of every item exist.
-
   ["check item images", checkItemImages()],
 
   // Ensure that the CSS does not contain selectors that nothing uses.
   [
     "check for unused CSS",
-
     checkForUnusedCSS("src/styles/*.css", ["index.html", "src/**/*.ts"]),
   ],
   [
     "check for unused guide CSS",
-
     checkForUnusedCSS("public/assets/css/guide.css", [
       "scripts/render-guides.ts",
     ]),
   ],
 
   // Ensure that the generated data schema matches the zod schema.
-
   ["check that the data schema is up to date", checkDataSchemaIsUpToDate()],
 
   // Ensure that the Monaco types match the version of the editor that is used at runtime.
