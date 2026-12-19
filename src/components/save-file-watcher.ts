@@ -68,8 +68,8 @@ function stopPolling() {
 }
 
 /**
- * Shows the save in a file of the watched handle and keeps watching it. Does nothing if another file
- * was opened, or the save cleared, while the file was being read.
+ * Shows the save in a file of the watched handle and keeps watching it. Does nothing if another
+ * file was opened, or the save cleared, while the file was being read.
  *
  * @returns A message for the user if the file is not a valid save.
  */

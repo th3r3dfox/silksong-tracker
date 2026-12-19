@@ -7,8 +7,13 @@ import type { Item } from "../types/Item.ts";
 import type { SaveAnalysis } from "./analyze-save.ts";
 import type { ItemResult } from "./evaluate-item.ts";
 import { ALL_ITEMS, getItemKey, getItemScene } from "./items.ts";
-import type { Alternative, BaseLeaf, Leaf } from "./logic-schema.ts";
-import { leafSchema, logicSchema, stringsSchema } from "./logic-schema.ts";
+import type {
+  Alternative,
+  BaseLeaf,
+  CompiledLogic,
+  Leaf,
+} from "./logic-schema.ts";
+import { leafSchema, stringsSchema } from "./logic-schema.ts";
 import type { SaveContext } from "./save-context.ts";
 import {
   getCollectableAmount,
@@ -22,7 +27,8 @@ import {
  * Silksong Archipelago Randomizer (compiled by "scripts/compile-logic.ts").
  */
 
-const LOGIC = logicSchema.parse(logicJSON);
+// Checked by a test instead of here, since validating this much data is slow.
+const LOGIC = logicJSON as unknown as CompiledLogic;
 const LEAVES = z.record(z.string(), leafSchema).parse(leavesJSON);
 const LOCATIONS = z.record(z.string(), stringsSchema).parse(locationsJSON);
 

@@ -5,7 +5,6 @@ import {
   setManualMark,
 } from "./analysis/analyze-save.ts";
 import { migrateManualKey } from "./analysis/migrate-manual-key.ts";
-import { getOutOfReachItemKeys } from "./analysis/reachability.ts";
 import { getLoadedSave } from "./save-store.ts";
 import { readStoredArray } from "./utils.ts";
 
@@ -19,9 +18,6 @@ const markedItems = new Set<string>(loadMarkedItems());
 let manualAnalysis:
   | { analysis: SaveAnalysis; saveAnalysis: SaveAnalysis | undefined }
   | undefined;
-
-/** A new analysis is built whenever the save or the marks change, so the keys never get stale. */
-const outOfReachCache = new WeakMap<SaveAnalysis, ReadonlySet<string>>();
 
 export function isManualMode(): boolean {
   return manualMode;
@@ -37,21 +33,6 @@ export function setManualMode(enabled: boolean): void {
  */
 export function getActiveAnalysis(): SaveAnalysis | undefined {
   return manualMode ? getManualAnalysis() : getLoadedSave()?.analysis;
-}
-
-/** The keys of the items that the active analysis cannot reach yet, computed once per analysis. */
-export function getActiveOutOfReachKeys(): ReadonlySet<string> | undefined {
-  const analysis = getActiveAnalysis();
-  if (analysis === undefined) {
-    return undefined;
-  }
-
-  let keys = outOfReachCache.get(analysis);
-  if (keys === undefined) {
-    keys = getOutOfReachItemKeys(analysis, getLoadedSave()?.context);
-    outOfReachCache.set(analysis, keys);
-  }
-  return keys;
 }
 
 function getManualAnalysis(): SaveAnalysis {

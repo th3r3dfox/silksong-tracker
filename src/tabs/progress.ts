@@ -19,13 +19,13 @@ import {
   resetVirtualBlocks,
 } from "../components/virtual-blocks.ts";
 import { createElement, getHTMLElement } from "../elements.ts";
-import { notifyProgressChanged } from "../events.ts";
+import { notifyProgressChanged, onReachabilityLoaded } from "../events.ts";
 import {
   getActiveAnalysis,
-  getActiveOutOfReachKeys,
   isManualMode,
   toggleManualItem,
 } from "../manual-marks.ts";
+import { getActiveOutOfReachKeys } from "../out-of-reach.ts";
 import type { Act } from "../types/Act.ts";
 import type { Category } from "../types/Category.ts";
 import type { Item } from "../types/Item.ts";
@@ -147,7 +147,8 @@ function updateCategorySection(
 }
 
 /**
- * Adds the section of a category to the page and registers it to be updated when an item is toggled.
+ * Adds the section of a category to the page and registers it to be updated when an item is
+ * toggled.
  *
  * @returns Undefined if the filters leave nothing to show in the category.
  */
@@ -235,6 +236,15 @@ function onManualToggle(item: Item) {
   notifyProgressChanged();
 }
 
+function updateMountedSections() {
+  for (const { block } of renderedSections) {
+    if (block.mounted) {
+      block.render(block);
+    }
+  }
+}
+
 export function initProgressTab(): void {
+  onReachabilityLoaded(updateMountedSections);
   initItemCardEvents(allProgressGrid, onManualToggle);
 }

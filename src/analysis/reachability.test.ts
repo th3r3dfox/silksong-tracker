@@ -1,9 +1,11 @@
 import { describe, expect, test } from "vitest";
+import logicJSON from "../data/logic/compiled.json" with { type: "json" };
 import evidenceJSON from "../data/logic/leaves-evidence.json" with { type: "json" };
 import leavesJSON from "../data/logic/leaves.json" with { type: "json" };
 import locationsJSON from "../data/logic/locations.json" with { type: "json" };
 import { analyzeManualMarks } from "./analyze-save.ts";
 import { ALL_ITEMS, getItemKey } from "./items.ts";
+import { logicSchema } from "./logic-schema.ts";
 import { getOutOfReachItemKeys } from "./reachability.ts";
 
 const ITEM_IDS: ReadonlySet<string> = new Set(
@@ -19,6 +21,10 @@ function getKey(id: string): string {
 }
 
 describe("logic data", () => {
+  test("the compiled logic matches its schema", () => {
+    expect(logicSchema.parse(logicJSON)).toStrictEqual(logicJSON);
+  });
+
   test("location map keys are tracker items", () => {
     const unknown = Object.keys(locationsJSON).filter(
       (id) => !ITEM_IDS.has(id),

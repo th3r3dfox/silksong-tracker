@@ -3,6 +3,7 @@
 
 const RENDER_REQUESTED_EVENT = "render-requested";
 const PROGRESS_CHANGED_EVENT = "progress-changed";
+const REACHABILITY_LOADED_EVENT = "reachability-loaded";
 
 /** Asks for the active tab to be re-rendered, such as when a filter changes. */
 export function requestRender(): void {
@@ -29,4 +30,13 @@ export function onProgressChanged(listener: () => void): void {
 export function refreshProgress(): void {
   requestRender();
   notifyProgressChanged();
+}
+
+/** Tells the Progress tab that the items that are out of reach can now be worked out. */
+export function notifyReachabilityLoaded(): void {
+  globalThis.dispatchEvent(new Event(REACHABILITY_LOADED_EVENT));
+}
+
+export function onReachabilityLoaded(listener: () => void): void {
+  globalThis.addEventListener(REACHABILITY_LOADED_EVENT, listener);
 }
