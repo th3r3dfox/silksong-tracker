@@ -4,7 +4,7 @@ import {
   getObtainedItemKeys,
   setManualMark,
 } from "./analysis/analyze-save.ts";
-import { migrateManualKey } from "./analysis/items.ts";
+import { migrateManualKey } from "./analysis/migrate-manual-key.ts";
 import { getOutOfReachItemKeys } from "./analysis/reachability.ts";
 import { getLoadedSave } from "./save-store.ts";
 import { readStoredArray } from "./utils.ts";
