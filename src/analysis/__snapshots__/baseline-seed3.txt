@@ -231,7 +231,7 @@ flag:father_flame:Father of the Flame unlocked=false done=false accepted=false
 flag:first_sinner:First Sinner unlocked=false done=false accepted=false
 flag:forebrothers:Forebrothers Signis & Gron unlocked=false done=false accepted=false
 flag:fourth_chorus:Fourth Chorus unlocked=true done=true accepted=false
-journal:garmond_zaza:Garmond and Zaza unlocked=true done=true accepted=false
+journal:garmond_zaza:Garmond & Zaza unlocked=true done=true accepted=false
 journal:grand_mother_silk:Grand Mother Silk unlocked=false done=false accepted=false
 flag:great_conchflies:Great Conchflies unlocked=false done=false accepted=false
 flag:groal_the_great:Groal the Great unlocked=false done=false accepted=false
@@ -345,7 +345,7 @@ relic:arcane-egg:Arcane Egg unlocked=true done=true accepted=false
 relic:choral-commandment-5:Choral Commandment 5 unlocked=true done=false accepted=true
 relic:bone-scroll-5:Bone Scroll 5 unlocked=true done=true accepted=false
 relic:psalm-cylinder-grindle:Psalm Cylinder - Grindle unlocked=false done=false accepted=false
-relic:psalm-cylinder-vaultkeeper:Psalm Cylinder - Vaultkeeper Cardinius Lair unlocked=false done=false accepted=false
+relic:psalm-cylinder-vaultkeeper:Psalm Cylinder - Vaultkeeper Cardinius's Lair unlocked=false done=false accepted=false
 relic:psalm-cylinder-vaults:Psalm Cylinder - Whispering Vaults unlocked=true done=true accepted=false
 relic:psalm-cylinder-high-halls:Psalm Cylinder - High Halls unlocked=false done=false accepted=false
 relic:psalm-cylinder-underworks:Psalm Cylinder - Underworks unlocked=true done=true accepted=false
@@ -2026,13 +2026,13 @@ sceneVisited:scene-bone-10:The Marrow #12 unlocked=true done=true accepted=false
 sceneVisited:scene-bone-caravan:The Marrow #13 unlocked=false done=false accepted=false
 sceneVisited:scene-bone-15:The Marrow #14 unlocked=true done=true accepted=false
 sceneVisited:scene-bone-14:The Marrow #15 unlocked=true done=true accepted=false
-sceneVisited:scene-bone-07:The Marrow #15 unlocked=false done=false accepted=false
-sceneVisited:scene-bone-19:The Marrow #16 unlocked=true done=true accepted=false
-sceneVisited:scene-bone-08:The Marrow #17 unlocked=true done=true accepted=false
-sceneVisited:scene-bone-12:The Marrow #18 unlocked=true done=true accepted=false
-sceneVisited:scene-bone-06:The Marrow #19 unlocked=false done=false accepted=false
-sceneVisited:scene-bone-18:The Marrow #20 unlocked=true done=true accepted=false
-sceneVisited:scene-bone-atla:The Marrow #21 unlocked=true done=true accepted=false
+sceneVisited:scene-bone-07:The Marrow #16 unlocked=false done=false accepted=false
+sceneVisited:scene-bone-19:The Marrow #17 unlocked=true done=true accepted=false
+sceneVisited:scene-bone-08:The Marrow #18 unlocked=true done=true accepted=false
+sceneVisited:scene-bone-12:The Marrow #19 unlocked=true done=true accepted=false
+sceneVisited:scene-bone-06:The Marrow #20 unlocked=false done=false accepted=false
+sceneVisited:scene-bone-18:The Marrow #21 unlocked=true done=true accepted=false
+sceneVisited:scene-bone-atla:The Marrow #22 unlocked=true done=true accepted=false
 sceneVisited:scene-dock-08:Deep Docks #1 unlocked=true done=true accepted=false
 sceneVisited:scene-dock-01:Deep Docks #2 unlocked=false done=false accepted=false
 sceneVisited:scene-dock-boneeast05:Deep Docks #3 unlocked=true done=true accepted=false
@@ -2125,13 +2125,13 @@ sceneVisited:scene-wormways-04:Wormways #1 unlocked=false done=false accepted=fa
 sceneVisited:scene-wormways-02:Wormways #2 unlocked=true done=true accepted=false
 sceneVisited:scene-wormways-06:Wormways #3 unlocked=true done=true accepted=false
 sceneVisited:scene-wormways-01:Wormways #4 unlocked=true done=true accepted=false
-sceneVisited:scene-wormways-03:Wormways #6 unlocked=false done=false accepted=false
-sceneVisited:scene-wormways-08:Wormways #7 unlocked=true done=true accepted=false
-sceneVisited:scene-wormways-05:Wormways #8 unlocked=true done=true accepted=false
-sceneVisited:scene-wormways-03b:Wormways #9 unlocked=true done=true accepted=false
-sceneVisited:scene-wormways-07:Wormways #10 unlocked=true done=true accepted=false
-sceneVisited:scene-wormways-09:Wormways #11 unlocked=true done=true accepted=false
-sceneVisited:scene-wormways-10:Wormways #12 unlocked=false done=false accepted=false
+sceneVisited:scene-wormways-03:Wormways #5 unlocked=false done=false accepted=false
+sceneVisited:scene-wormways-08:Wormways #6 unlocked=true done=true accepted=false
+sceneVisited:scene-wormways-05:Wormways #7 unlocked=true done=true accepted=false
+sceneVisited:scene-wormways-03b:Wormways #8 unlocked=true done=true accepted=false
+sceneVisited:scene-wormways-07:Wormways #9 unlocked=true done=true accepted=false
+sceneVisited:scene-wormways-09:Wormways #10 unlocked=true done=true accepted=false
+sceneVisited:scene-wormways-10:Wormways #11 unlocked=false done=false accepted=false
 sceneVisited:scene-shellwood-03moss:Shellwood #1 unlocked=false done=false accepted=false
 sceneVisited:scene-shellwood-25:Shellwood #2 unlocked=true done=true accepted=false
 sceneVisited:scene-shellwood-25b:Shellwood #3 unlocked=false done=false accepted=false
@@ -2266,11 +2266,11 @@ sceneVisited:scene-sandkarak-coral-27:Sands of Karak #8 unlocked=true done=true 
 sceneVisited:scene-sandkarak-coral-28:Sands of Karak #9 unlocked=false done=false accepted=false
 sceneVisited:scene-sandkarak-coral-tower:Sands of Karak #10 unlocked=false done=false accepted=false
 sceneVisited:scene-sandkarak-coral-tower-memory:Sands of Karak #11 unlocked=true done=true accepted=false
-sceneVisited:scene-sandkarak-coral-24:Sands of Karak #13 unlocked=true done=true accepted=false
-sceneVisited:scene-sandkarak-coral-44:Sands of Karak #14 unlocked=true done=true accepted=false
-sceneVisited:scene-sandkarak-coral-26:Sands of Karak #15 unlocked=true done=true accepted=false
-sceneVisited:scene-sandkarak-coral-38:Sands of Karak #16 unlocked=false done=false accepted=true
-sceneVisited:scene-sandkarak-coral-bellshrine:Sands of Karak #17 unlocked=true done=true accepted=false
+sceneVisited:scene-sandkarak-coral-24:Sands of Karak #12 unlocked=true done=true accepted=false
+sceneVisited:scene-sandkarak-coral-44:Sands of Karak #13 unlocked=true done=true accepted=false
+sceneVisited:scene-sandkarak-coral-26:Sands of Karak #14 unlocked=true done=true accepted=false
+sceneVisited:scene-sandkarak-coral-38:Sands of Karak #15 unlocked=false done=false accepted=true
+sceneVisited:scene-sandkarak-coral-bellshrine:Sands of Karak #16 unlocked=true done=true accepted=false
 sceneVisited:scene-grandgate-10-coral:Grand Gate #1 unlocked=false done=false accepted=false
 sceneVisited:scene-grandgate-19-entrance:Grand Gate #2 unlocked=true done=true accepted=false
 sceneVisited:scene-grandgate-Song_01c:Grand Gate #3 unlocked=false done=false accepted=false
@@ -2283,32 +2283,32 @@ sceneVisited:scene-choralchamb-song04:Choral Chambers #5 unlocked=true done=true
 sceneVisited:scene-choralchamb-slab01:Choral Chambers #6 unlocked=true done=true accepted=false
 sceneVisited:scene-choralchamb-song12:Choral Chambers #7 unlocked=false done=false accepted=false
 sceneVisited:scene-choralchamb-song13:Choral Chambers #8 unlocked=false done=false accepted=false
-sceneVisited:scene-choralchamb-song11:Choral Chambers #8 unlocked=false done=false accepted=false
-sceneVisited:scene-choralchamb-song10:Choral Chambers #9 unlocked=false done=false accepted=false
-sceneVisited:scene-choralchamb-song05:Choral Chambers #10 unlocked=false done=false accepted=false
-sceneVisited:scene-choralchamb-song02:Choral Chambers #11 unlocked=true done=true accepted=false
-sceneVisited:scene-choralchamb-song07:Choral Chambers #12 unlocked=true done=true accepted=false
-sceneVisited:scene-choralchamb-song28:Choral Chambers #13 unlocked=false done=false accepted=false
-sceneVisited:scene-choralchamb-song14:Choral Chambers #14 unlocked=true done=true accepted=false
-sceneVisited:scene-choralchamb-song26:Choral Chambers #15 unlocked=true done=true accepted=false
-sceneVisited:scene-choralchamb-song08:Choral Chambers #16 unlocked=true done=true accepted=false
-sceneVisited:scene-choralchamb-song15:Choral Chambers #17 unlocked=true done=true accepted=false
-sceneVisited:scene-choralchamb-song17:Choral Chambers #18 unlocked=true done=true accepted=false
-sceneVisited:scene-choralchamb-hang01:Choral Chambers #19 unlocked=false done=false accepted=false
-sceneVisited:scene-choralchamb-hang07:Choral Chambers #20 unlocked=true done=true accepted=false
-sceneVisited:scene-choralchamb-song09:Choral Chambers #21 unlocked=false done=false accepted=true
-sceneVisited:scene-choralchamb-song09b:Choral Chambers #22 unlocked=true done=true accepted=false
-sceneVisited:scene-choralchamb-song18:Choral Chambers #23 unlocked=false done=false accepted=false
-sceneVisited:scene-choralchamb-song27:Choral Chambers #24 unlocked=false done=false accepted=false
-sceneVisited:scene-choralchamb-song20:Choral Chambers #25 unlocked=true done=true accepted=false
-sceneVisited:scene-choralchamb-song24:Choral Chambers #26 unlocked=false done=false accepted=false
-sceneVisited:scene-choralchamb-bellwaycity:Choral Chambers #27 unlocked=true done=true accepted=false
-sceneVisited:scene-choralchamb-song20b:Choral Chambers #28 unlocked=false done=false accepted=false
-sceneVisited:scene-choralchamb-song29:Choral Chambers #29 unlocked=true done=true accepted=false
-sceneVisited:scene-choralchamb-songenclave:Choral Chambers #30 unlocked=true done=true accepted=false
-sceneVisited:scene-choralchamb-bellshrineenclave:Choral Chambers #31 unlocked=true done=true accepted=false
-sceneVisited:scene-choralchamb-library09:Choral Chambers #32 unlocked=false done=false accepted=false
-sceneVisited:scene-choralchamb-Song_Enclave_Tube:Choral Chambers #33 unlocked=false done=false accepted=false
+sceneVisited:scene-choralchamb-song11:Choral Chambers #9 unlocked=false done=false accepted=false
+sceneVisited:scene-choralchamb-song10:Choral Chambers #10 unlocked=false done=false accepted=false
+sceneVisited:scene-choralchamb-song05:Choral Chambers #11 unlocked=false done=false accepted=false
+sceneVisited:scene-choralchamb-song02:Choral Chambers #12 unlocked=true done=true accepted=false
+sceneVisited:scene-choralchamb-song07:Choral Chambers #13 unlocked=true done=true accepted=false
+sceneVisited:scene-choralchamb-song28:Choral Chambers #14 unlocked=false done=false accepted=false
+sceneVisited:scene-choralchamb-song14:Choral Chambers #15 unlocked=true done=true accepted=false
+sceneVisited:scene-choralchamb-song26:Choral Chambers #16 unlocked=true done=true accepted=false
+sceneVisited:scene-choralchamb-song08:Choral Chambers #17 unlocked=true done=true accepted=false
+sceneVisited:scene-choralchamb-song15:Choral Chambers #18 unlocked=true done=true accepted=false
+sceneVisited:scene-choralchamb-song17:Choral Chambers #19 unlocked=true done=true accepted=false
+sceneVisited:scene-choralchamb-hang01:Choral Chambers #20 unlocked=false done=false accepted=false
+sceneVisited:scene-choralchamb-hang07:Choral Chambers #21 unlocked=true done=true accepted=false
+sceneVisited:scene-choralchamb-song09:Choral Chambers #22 unlocked=false done=false accepted=true
+sceneVisited:scene-choralchamb-song09b:Choral Chambers #23 unlocked=true done=true accepted=false
+sceneVisited:scene-choralchamb-song18:Choral Chambers #24 unlocked=false done=false accepted=false
+sceneVisited:scene-choralchamb-song27:Choral Chambers #25 unlocked=false done=false accepted=false
+sceneVisited:scene-choralchamb-song20:Choral Chambers #26 unlocked=true done=true accepted=false
+sceneVisited:scene-choralchamb-song24:Choral Chambers #27 unlocked=false done=false accepted=false
+sceneVisited:scene-choralchamb-bellwaycity:Choral Chambers #28 unlocked=true done=true accepted=false
+sceneVisited:scene-choralchamb-song20b:Choral Chambers #29 unlocked=false done=false accepted=false
+sceneVisited:scene-choralchamb-song29:Choral Chambers #30 unlocked=true done=true accepted=false
+sceneVisited:scene-choralchamb-songenclave:Choral Chambers #31 unlocked=true done=true accepted=false
+sceneVisited:scene-choralchamb-bellshrineenclave:Choral Chambers #32 unlocked=true done=true accepted=false
+sceneVisited:scene-choralchamb-library09:Choral Chambers #33 unlocked=false done=false accepted=false
+sceneVisited:scene-choralchamb-Song_Enclave_Tube:Choral Chambers #34 unlocked=false done=false accepted=false
 sceneVisited:scene-slab-02:The Slab #1 unlocked=false done=false accepted=false
 sceneVisited:scene-slab-03:The Slab #2 unlocked=true done=true accepted=false
 sceneVisited:scene-slab-12:The Slab #3 unlocked=true done=true accepted=false
@@ -2323,17 +2323,17 @@ sceneVisited:scene-slab-08:The Slab #11 unlocked=false done=false accepted=false
 sceneVisited:scene-slab-Slab_Cell_Quiet:The Slab #12 unlocked=true done=true accepted=false
 sceneVisited:scene-slab-04:The Slab #13 unlocked=true done=true accepted=false
 sceneVisited:scene-slab-Cell:The Slab #14 unlocked=true done=true accepted=false
-sceneVisited:scene-slab-13:The Slab #14 unlocked=false done=false accepted=false
-sceneVisited:scene-slab-23:The Slab #15 unlocked=true done=true accepted=false
-sceneVisited:scene-slab-Slab_Cell_Creature:The Slab #16 unlocked=true done=true accepted=false
-sceneVisited:scene-slab-20:The Slab #17 unlocked=false done=false accepted=false
-sceneVisited:scene-slab-14:The Slab #18 unlocked=false done=false accepted=false
-sceneVisited:scene-slab-15:The Slab #19 unlocked=true done=true accepted=false
-sceneVisited:scene-slab-16:The Slab #20 unlocked=false done=false accepted=false
-sceneVisited:scene-slab-16b:The Slab #21 unlocked=true done=true accepted=false
-sceneVisited:scene-slab-17:The Slab #22 unlocked=true done=true accepted=false
-sceneVisited:scene-slab-18:The Slab #23 unlocked=true done=true accepted=false
-sceneVisited:scene-slab-21:The Slab #14 unlocked=true done=true accepted=false
+sceneVisited:scene-slab-13:The Slab #15 unlocked=false done=false accepted=false
+sceneVisited:scene-slab-23:The Slab #16 unlocked=true done=true accepted=false
+sceneVisited:scene-slab-Slab_Cell_Creature:The Slab #17 unlocked=true done=true accepted=false
+sceneVisited:scene-slab-20:The Slab #18 unlocked=false done=false accepted=false
+sceneVisited:scene-slab-14:The Slab #19 unlocked=false done=false accepted=false
+sceneVisited:scene-slab-15:The Slab #20 unlocked=true done=true accepted=false
+sceneVisited:scene-slab-16:The Slab #21 unlocked=false done=false accepted=false
+sceneVisited:scene-slab-16b:The Slab #22 unlocked=true done=true accepted=false
+sceneVisited:scene-slab-17:The Slab #23 unlocked=true done=true accepted=false
+sceneVisited:scene-slab-18:The Slab #24 unlocked=true done=true accepted=false
+sceneVisited:scene-slab-21:The Slab #25 unlocked=true done=true accepted=false
 sceneVisited:scene-mountfay-01:Mount Fay #1 unlocked=false done=false accepted=true
 sceneVisited:scene-mountfay-02:Mount Fay #2 unlocked=true done=true accepted=false
 sceneVisited:scene-mountfay-peak10:Mount Fay #3 unlocked=false done=false accepted=false

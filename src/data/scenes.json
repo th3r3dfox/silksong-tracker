@@ -555,7 +555,7 @@
           "description": "Bone_07.",
           "icon": "scenes/marrow/Bone_07.png",
           "id": "scene-bone-07",
-          "label": "The Marrow #15",
+          "label": "The Marrow #16",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.webp",
@@ -571,7 +571,7 @@
           "description": "Bone_19.",
           "icon": "scenes/marrow/Bone_19.png",
           "id": "scene-bone-19",
-          "label": "The Marrow #16",
+          "label": "The Marrow #17",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.webp",
@@ -586,7 +586,7 @@
           "description": "Bone_08.",
           "icon": "scenes/marrow/Bone_08.png",
           "id": "scene-bone-08",
-          "label": "The Marrow #17",
+          "label": "The Marrow #18",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.webp",
@@ -602,7 +602,7 @@
           "description": "Bone_12.",
           "icon": "scenes/marrow/Bone_08.png",
           "id": "scene-bone-12",
-          "label": "The Marrow #18",
+          "label": "The Marrow #19",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.webp",
@@ -617,7 +617,7 @@
           "description": "Bone_06.",
           "icon": "scenes/marrow/Bone_06.png",
           "id": "scene-bone-06",
-          "label": "The Marrow #19",
+          "label": "The Marrow #20",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.webp",
@@ -632,7 +632,7 @@
           "description": "Bone_18.",
           "icon": "scenes/marrow/Bone_18.png",
           "id": "scene-bone-18",
-          "label": "The Marrow #20",
+          "label": "The Marrow #21",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.webp",
@@ -647,7 +647,7 @@
           "description": "Weave_05b.",
           "icon": "scenes/marrow/Weave_05b.png",
           "id": "scene-bone-atla",
-          "label": "The Marrow #21",
+          "label": "The Marrow #22",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.webp",
@@ -2080,7 +2080,7 @@
           "description": "Crawl_03.",
           "icon": "scenes/wormways/Crawl_03.png",
           "id": "scene-wormways-03",
-          "label": "Wormways #6",
+          "label": "Wormways #5",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.webp",
@@ -2095,7 +2095,7 @@
           "description": "Crawl_08.",
           "icon": "scenes/wormways/Crawl_08.png",
           "id": "scene-wormways-08",
-          "label": "Wormways #7",
+          "label": "Wormways #6",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.webp",
@@ -2110,7 +2110,7 @@
           "description": "Crawl_05.",
           "icon": "scenes/wormways/Crawl_05.png",
           "id": "scene-wormways-05",
-          "label": "Wormways #8",
+          "label": "Wormways #7",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.webp",
@@ -2125,7 +2125,7 @@
           "description": "Crawl_03b.",
           "icon": "scenes/wormways/Crawl_03b.png",
           "id": "scene-wormways-03b",
-          "label": "Wormways #9",
+          "label": "Wormways #8",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.webp",
@@ -2140,7 +2140,7 @@
           "description": "Crawl_07.",
           "icon": "scenes/wormways/Crawl_07.png",
           "id": "scene-wormways-07",
-          "label": "Wormways #10",
+          "label": "Wormways #9",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.webp",
@@ -2155,7 +2155,7 @@
           "description": "Crawl_09.",
           "icon": "scenes/wormways/Crawl_09.png",
           "id": "scene-wormways-09",
-          "label": "Wormways #11",
+          "label": "Wormways #10",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.webp",
@@ -2170,7 +2170,7 @@
           "description": "Crawl_10.",
           "icon": "scenes/wormways/Crawl_10.png",
           "id": "scene-wormways-10",
-          "label": "Wormways #12",
+          "label": "Wormways #11",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.webp",
@@ -4259,7 +4259,7 @@
           "description": "Coral_24.",
           "icon": "scenes/karaksand/Coral_24.png",
           "id": "scene-sandkarak-coral-24",
-          "label": "Sands of Karak #13",
+          "label": "Sands of Karak #12",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.webp",
@@ -4274,7 +4274,7 @@
           "description": "Coral_44.",
           "icon": "scenes/karaksand/Coral_44.png",
           "id": "scene-sandkarak-coral-44",
-          "label": "Sands of Karak #14",
+          "label": "Sands of Karak #13",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.webp",
@@ -4289,7 +4289,7 @@
           "description": "Coral_26.",
           "icon": "scenes/karaksand/Coral_26.png",
           "id": "scene-sandkarak-coral-26",
-          "label": "Sands of Karak #15",
+          "label": "Sands of Karak #14",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.webp",
@@ -4304,7 +4304,7 @@
           "description": "Coral_38.",
           "icon": "scenes/karaksand/Coral_38.png",
           "id": "scene-sandkarak-coral-38",
-          "label": "Sands of Karak #16",
+          "label": "Sands of Karak #15",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.webp",
@@ -4320,7 +4320,7 @@
           "description": "Bellshrine_Coral.",
           "icon": "scenes/karaksand/Bellshrine_Coral.png",
           "id": "scene-sandkarak-coral-bellshrine",
-          "label": "Sands of Karak #17",
+          "label": "Sands of Karak #16",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.webp",
@@ -4529,7 +4529,7 @@
           "description": "Song_11.",
           "icon": "scenes/choralchambers/Song_11.png",
           "id": "scene-choralchamb-song11",
-          "label": "Choral Chambers #8",
+          "label": "Choral Chambers #9",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.webp",
@@ -4544,7 +4544,7 @@
           "description": "Song_10.",
           "icon": "scenes/choralchambers/Song_10.png",
           "id": "scene-choralchamb-song10",
-          "label": "Choral Chambers #9",
+          "label": "Choral Chambers #10",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.webp",
@@ -4564,7 +4564,7 @@
           "description": "Song_05.",
           "icon": "scenes/choralchambers/Song_05.png",
           "id": "scene-choralchamb-song05",
-          "label": "Choral Chambers #10",
+          "label": "Choral Chambers #11",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.webp",
@@ -4579,7 +4579,7 @@
           "description": "Song_02.",
           "icon": "scenes/choralchambers/Song__02.png",
           "id": "scene-choralchamb-song02",
-          "label": "Choral Chambers #11",
+          "label": "Choral Chambers #12",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.webp",
@@ -4594,7 +4594,7 @@
           "description": "Song_07.",
           "icon": "scenes/choralchambers/Song_07.png",
           "id": "scene-choralchamb-song07",
-          "label": "Choral Chambers #12",
+          "label": "Choral Chambers #13",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.webp",
@@ -4609,7 +4609,7 @@
           "description": "Song_28.",
           "icon": "scenes/choralchambers/Song_28.png",
           "id": "scene-choralchamb-song28",
-          "label": "Choral Chambers #13",
+          "label": "Choral Chambers #14",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.webp",
@@ -4624,7 +4624,7 @@
           "description": "Song_14.",
           "icon": "scenes/choralchambers/Song_14.png",
           "id": "scene-choralchamb-song14",
-          "label": "Choral Chambers #14",
+          "label": "Choral Chambers #15",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.webp",
@@ -4639,7 +4639,7 @@
           "description": "Song_26.",
           "icon": "scenes/choralchambers/Song_26.png",
           "id": "scene-choralchamb-song26",
-          "label": "Choral Chambers #15",
+          "label": "Choral Chambers #16",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.webp",
@@ -4654,7 +4654,7 @@
           "description": "Song_08.",
           "icon": "scenes/choralchambers/Song_08.png",
           "id": "scene-choralchamb-song08",
-          "label": "Choral Chambers #16",
+          "label": "Choral Chambers #17",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.webp",
@@ -4669,7 +4669,7 @@
           "description": "Song_15.",
           "icon": "scenes/choralchambers/Song_15.png",
           "id": "scene-choralchamb-song15",
-          "label": "Choral Chambers #17",
+          "label": "Choral Chambers #18",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.webp",
@@ -4684,7 +4684,7 @@
           "description": "Song_17.",
           "icon": "scenes/choralchambers/Song_17.png",
           "id": "scene-choralchamb-song17",
-          "label": "Choral Chambers #18",
+          "label": "Choral Chambers #19",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.webp",
@@ -4699,7 +4699,7 @@
           "description": "Hang_01.",
           "icon": "scenes/choralchambers/Hang_01.png",
           "id": "scene-choralchamb-hang01",
-          "label": "Choral Chambers #19",
+          "label": "Choral Chambers #20",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.webp",
@@ -4714,7 +4714,7 @@
           "description": "Hang_07.",
           "icon": "scenes/choralchambers/Hang_07.png",
           "id": "scene-choralchamb-hang07",
-          "label": "Choral Chambers #20",
+          "label": "Choral Chambers #21",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.webp",
@@ -4729,7 +4729,7 @@
           "description": "Song_09.",
           "icon": "scenes/choralchambers/Song_09.png",
           "id": "scene-choralchamb-song09",
-          "label": "Choral Chambers #21",
+          "label": "Choral Chambers #22",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.webp",
@@ -4752,7 +4752,7 @@
           "description": "Song_09b.",
           "icon": "scenes/choralchambers/Song_09b.png",
           "id": "scene-choralchamb-song09b",
-          "label": "Choral Chambers #22",
+          "label": "Choral Chambers #23",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.webp",
@@ -4767,7 +4767,7 @@
           "description": "Song_18.",
           "icon": "scenes/choralchambers/Song_18.png",
           "id": "scene-choralchamb-song18",
-          "label": "Choral Chambers #23",
+          "label": "Choral Chambers #24",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.webp",
@@ -4782,7 +4782,7 @@
           "description": "Song_27.",
           "icon": "scenes/choralchambers/Song_27.png",
           "id": "scene-choralchamb-song27",
-          "label": "Choral Chambers #24",
+          "label": "Choral Chambers #25",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.webp",
@@ -4797,7 +4797,7 @@
           "description": "Song_20.",
           "icon": "scenes/choralchambers/Song_20.png",
           "id": "scene-choralchamb-song20",
-          "label": "Choral Chambers #25",
+          "label": "Choral Chambers #26",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.webp",
@@ -4812,7 +4812,7 @@
           "description": "Song_24.",
           "icon": "scenes/choralchambers/Song_24.png",
           "id": "scene-choralchamb-song24",
-          "label": "Choral Chambers #26",
+          "label": "Choral Chambers #27",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.webp",
@@ -4827,7 +4827,7 @@
           "description": "Bellway_City.",
           "icon": "scenes/choralchambers/Bellway_City.png",
           "id": "scene-choralchamb-bellwaycity",
-          "label": "Choral Chambers #27",
+          "label": "Choral Chambers #28",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.webp",
@@ -4842,7 +4842,7 @@
           "description": "Song_20b.",
           "icon": "scenes/choralchambers/Song_20b.png",
           "id": "scene-choralchamb-song20b",
-          "label": "Choral Chambers #28",
+          "label": "Choral Chambers #29",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.webp",
@@ -4857,7 +4857,7 @@
           "description": "Song_29.",
           "icon": "scenes/choralchambers/Song_29.png",
           "id": "scene-choralchamb-song29",
-          "label": "Choral Chambers #29",
+          "label": "Choral Chambers #30",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.webp",
@@ -4872,7 +4872,7 @@
           "description": "Song_Enclave.",
           "icon": "scenes/choralchambers/Song_Enclave.png",
           "id": "scene-choralchamb-songenclave",
-          "label": "Choral Chambers #30",
+          "label": "Choral Chambers #31",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.webp",
@@ -4887,7 +4887,7 @@
           "description": "Bellshrine_Enclave.",
           "icon": "scenes/choralchambers/Bellshrine_Enclave.png",
           "id": "scene-choralchamb-bellshrineenclave",
-          "label": "Choral Chambers #31",
+          "label": "Choral Chambers #32",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.webp",
@@ -4902,7 +4902,7 @@
           "description": "Library_09.",
           "icon": "scenes/choralchambers/Library_09.png",
           "id": "scene-choralchamb-library09",
-          "label": "Choral Chambers #32",
+          "label": "Choral Chambers #33",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.webp",
@@ -4918,7 +4918,7 @@
           "description": "Song_Enclave_Tube.",
           "icon": "scenes/choralchambers/Song_Enclave_Tube.png",
           "id": "scene-choralchamb-Song_Enclave_Tube",
-          "label": "Choral Chambers #33",
+          "label": "Choral Chambers #34",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.webp",
@@ -5151,7 +5151,7 @@
           "description": "Slab_13.",
           "icon": "scenes/slab/Slab_13.png",
           "id": "scene-slab-13",
-          "label": "The Slab #14",
+          "label": "The Slab #15",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.webp",
@@ -5166,7 +5166,7 @@
           "description": "Slab_23.",
           "icon": "scenes/slab/Slab_23.png",
           "id": "scene-slab-23",
-          "label": "The Slab #15",
+          "label": "The Slab #16",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.webp",
@@ -5182,7 +5182,7 @@
           "description": "Slab_Cell_Creature.",
           "icon": "scenes/slab/Slab_23.png",
           "id": "scene-slab-Slab_Cell_Creature",
-          "label": "The Slab #16",
+          "label": "The Slab #17",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.webp",
@@ -5197,7 +5197,7 @@
           "description": "Slab_20.",
           "icon": "scenes/slab/Slab_20.png",
           "id": "scene-slab-20",
-          "label": "The Slab #17",
+          "label": "The Slab #18",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.webp",
@@ -5212,7 +5212,7 @@
           "description": "Slab_14.",
           "icon": "scenes/slab/Slab_14.png",
           "id": "scene-slab-14",
-          "label": "The Slab #18",
+          "label": "The Slab #19",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.webp",
@@ -5227,7 +5227,7 @@
           "description": "Slab_15.",
           "icon": "scenes/slab/Slab_15.png",
           "id": "scene-slab-15",
-          "label": "The Slab #19",
+          "label": "The Slab #20",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.webp",
@@ -5242,7 +5242,7 @@
           "description": "Slab_16.",
           "icon": "scenes/slab/Slab_16.png",
           "id": "scene-slab-16",
-          "label": "The Slab #20",
+          "label": "The Slab #21",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.webp",
@@ -5257,7 +5257,7 @@
           "description": "Slab_16b.",
           "icon": "scenes/slab/Slab_16.png",
           "id": "scene-slab-16b",
-          "label": "The Slab #21",
+          "label": "The Slab #22",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.webp",
@@ -5272,7 +5272,7 @@
           "description": "Slab_17.",
           "icon": "scenes/slab/Slab_17.png",
           "id": "scene-slab-17",
-          "label": "The Slab #22",
+          "label": "The Slab #23",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.webp",
@@ -5287,7 +5287,7 @@
           "description": "Slab_18.",
           "icon": "scenes/slab/Slab_18.png",
           "id": "scene-slab-18",
-          "label": "The Slab #23",
+          "label": "The Slab #24",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.webp",
@@ -5302,7 +5302,7 @@
           "description": "Slab_21.",
           "icon": "scenes/slab/Slab_21.png",
           "id": "scene-slab-21",
-          "label": "The Slab #14",
+          "label": "The Slab #25",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/scene's_name_map.webp",

@@ -67,7 +67,7 @@
           "id": "Covetous_Pilgrim_1",
           "label": "Kill #1",
           "link": "https://hollowknight.wiki/w/Covetous_Pilgrim",
-          "mapCategory": "covetous-Pilgrim",
+          "mapCategory": "covetous-pilgrim",
           "mapViewer": {
             "x": 0.273,
             "y": 0.587
@@ -84,7 +84,7 @@
           "id": "Covetous_Pilgrim_2",
           "label": "Kill #2",
           "link": "https://hollowknight.wiki/w/Covetous_Pilgrim",
-          "mapCategory": "covetous-Pilgrim",
+          "mapCategory": "covetous-pilgrim",
           "mapViewer": {
             "x": 0.751,
             "y": 0.409
@@ -100,7 +100,7 @@
           "id": "Covetous_Pilgrim_3",
           "label": "Kill #3",
           "link": "https://hollowknight.wiki/w/Covetous_Pilgrim",
-          "mapCategory": "covetous-Pilgrim",
+          "mapCategory": "covetous-pilgrim",
           "mapViewer": {
             "x": 0.126,
             "y": 0.726

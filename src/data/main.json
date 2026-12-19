@@ -1536,7 +1536,7 @@
         {
           "act": 2,
           "area": "Mount Fay",
-          "description": "Obtained by repairing the Ruined Tool found in Weavenest Murglin. Repairing at a room near the peak of Mount Fay for 1 Craftmetal provides this variant.",
+          "description": "Obtained by repairing the Ruined Tool found in Weavenest Murglin. Repairing in a room near the peak of Mount Fay for 1 Craftmetal provides this variant.",
           "flag": "WebShot Weaver",
           "group": "Silkshot",
           "icon": "icons/Silkshot_Weaver.png",
