@@ -53,7 +53,7 @@ export default defineConfig(
           patterns: [
             {
               message: "Analysis code must not depend on the DOM or app state.",
-              regex: String.raw`(^|/)(elements|events|file-handle-store|file-system-access|manual-marks|render-tab|save-data|save-store|utils)\.ts$`,
+              regex: String.raw`(^|/)(elements|events|file-handle-store|file-system-access|manual-marks|page-elements|render-tab|save-data|save-store|utils)\.ts$`,
             },
             {
               message: "Analysis code must not depend on the DOM or app state.",

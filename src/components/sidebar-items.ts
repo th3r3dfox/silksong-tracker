@@ -8,8 +8,8 @@ import {
   getHTMLElement,
   getHTMLElements,
   getHTMLElementsOfType,
-  mainElement,
 } from "../elements.ts";
+import { mainElement } from "../page-elements.ts";
 import type { Tab } from "../render-tab.ts";
 import { renderActiveTab, setActiveTab, TABS } from "../render-tab.ts";
 

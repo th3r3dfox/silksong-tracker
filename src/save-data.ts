@@ -1,8 +1,8 @@
 import { analyzeSave } from "./analysis/analyze-save.ts";
 import { createSaveContext } from "./analysis/save-context.ts";
 import { renderSaveHeader } from "./components/save-header.ts";
-import { mainElement, uploadOverlay } from "./elements.ts";
 import { refreshProgress } from "./events.ts";
+import { mainElement, uploadOverlay } from "./page-elements.ts";
 import { readSilksongSave } from "./save-parser.ts";
 import type { LoadedSave } from "./save-store.ts";
 import { setLoadedSave } from "./save-store.ts";

@@ -4,8 +4,6 @@ import { createSaveContext } from "./analysis/save-context.ts";
 import { createSyntheticSave } from "./analysis/test-fixtures.ts";
 import type { LoadedSave } from "./save-store.ts";
 
-vi.mock("./elements.ts", () => ({ createElement: vi.fn() }));
-
 const STORAGE_KEY = "manualCollected";
 const DASH = "flag:ability-swift-step";
 

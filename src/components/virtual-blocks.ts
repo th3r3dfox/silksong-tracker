@@ -1,4 +1,4 @@
-import { mainElement } from "../elements.ts";
+import { mainElement } from "../page-elements.ts";
 
 /**
  * Keeps only the card grids near the viewport in the DOM. Blocks start unmounted with an estimated

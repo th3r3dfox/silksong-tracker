@@ -1,6 +1,7 @@
 import type { PanZoomView } from "../components/pan-zoom.ts";
 import { attachPanZoom } from "../components/pan-zoom.ts";
-import { getHTMLElement, worldMap } from "../elements.ts";
+import { getHTMLElement } from "../elements.ts";
+import { worldMap } from "../page-elements.ts";
 import { initWorldMapPins, updateWorldMapPins } from "./map-pins.ts";
 
 const showMapFiltersButton = getHTMLElement("toggle-map-filters-collapsed");

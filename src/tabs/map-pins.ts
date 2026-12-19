@@ -13,9 +13,9 @@ import {
   createElement,
   getHTMLElement,
   getHTMLElementOfType,
-  worldMap,
 } from "../elements.ts";
 import { getActiveAnalysis } from "../manual-marks.ts";
+import { worldMap } from "../page-elements.ts";
 import { formatSlug, fuzzyMatch } from "../strings.ts";
 import type { Item } from "../types/Item.ts";
 

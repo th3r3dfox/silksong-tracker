@@ -1,11 +1,10 @@
 import {
-  dropzone,
   getHTMLElement,
   getHTMLElementOfType,
   getHTMLElementsOfType,
-  uploadOverlay,
 } from "../elements.ts";
 import { getDroppedFileHandle } from "../file-system-access.ts";
+import { dropzone, uploadOverlay } from "../page-elements.ts";
 import { copyToClipboard, runInBackground, showToast } from "../utils.ts";
 import { initModalClose } from "./modal.ts";
 import {
