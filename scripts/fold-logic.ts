@@ -24,7 +24,7 @@ const FORCED_OFF_PREFIXES = [
 ] as const;
 
 /** A requirement after constant folding, still using names. */
-export interface Alternative {
+export interface FoldedAlternative {
   readonly allOf: readonly string[];
   readonly anyOf: readonly string[];
   readonly minimumAnyOf: number;
@@ -42,7 +42,7 @@ const ALWAYS_TRUE = {
   itemCounts: [],
   requireCrest: false,
   requireSpear: false,
-} as const satisfies Alternative;
+} as const satisfies FoldedAlternative;
 
 function getForcedConstant(name: string, alternativeCount: number) {
   if (SAVE_OPTIONS.has(name)) {
@@ -54,7 +54,7 @@ function getForcedConstant(name: string, alternativeCount: number) {
   return name.startsWith("Option:") ? alternativeCount > 0 : undefined;
 }
 
-function isAlwaysTrue(alternative: Alternative): boolean {
+function isAlwaysTrue(alternative: FoldedAlternative): boolean {
   return (
     !alternative.requireCrest
     && !alternative.requireSpear
@@ -69,7 +69,7 @@ export class FoldedLogic {
   private readonly abstractRequirements: SourceGroups;
   private readonly locationRequirements: SourceGroups;
   private readonly constants = new Map<string, boolean>();
-  private readonly graph = new Map<string, readonly Alternative[]>();
+  private readonly graph = new Map<string, readonly FoldedAlternative[]>();
 
   constructor({ logic }: Pick<LogicSource, "logic">) {
     this.abstractRequirements = logic.abstract_requirements;
@@ -127,7 +127,7 @@ export class FoldedLogic {
   /** Returns undefined if the alternative can never be met. */
   private foldAlternative(
     alternative: SourceAlternative,
-  ): Alternative | undefined {
+  ): FoldedAlternative | undefined {
     if ((alternative.minimum_skip_tier ?? 0) > 0) {
       return undefined;
     }
@@ -168,8 +168,8 @@ export class FoldedLogic {
   /** Returns true or false for a constant group, otherwise the folded alternatives. */
   private foldGroup(
     alternatives: readonly SourceAlternative[],
-  ): readonly Alternative[] | boolean {
-    const folded: Alternative[] = [];
+  ): readonly FoldedAlternative[] | boolean {
+    const folded: FoldedAlternative[] = [];
     for (const alternative of alternatives) {
       const result = this.foldAlternative(alternative);
       if (result === undefined) {
@@ -188,7 +188,7 @@ export class FoldedLogic {
     return this.constants.get(name);
   }
 
-  getNode(name: string): readonly Alternative[] | undefined {
+  getNode(name: string): readonly FoldedAlternative[] | undefined {
     return this.graph.get(name);
   }
 
@@ -200,11 +200,11 @@ export class FoldedLogic {
     return this.locationRequirements[name] !== undefined;
   }
 
-  getNodes(): ReadonlyMap<string, readonly Alternative[]> {
+  getNodes(): ReadonlyMap<string, readonly FoldedAlternative[]> {
     return this.graph;
   }
 
-  getLocation(name: string): readonly Alternative[] {
+  getLocation(name: string): readonly FoldedAlternative[] {
     const group = this.locationRequirements[name];
     if (group === undefined) {
       return [];

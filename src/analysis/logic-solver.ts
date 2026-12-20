@@ -1,7 +1,7 @@
 // Works out what the compiled logic can reach. Used by the tracker and by
 // "scripts/compile-logic.ts".
 
-import type { Alternative, CompiledLogic } from "./logic-schema.ts";
+import type { CompiledAlternative, CompiledLogic } from "./logic-schema.ts";
 
 /** The logic, with what every solver of it needs, so that this is only worked out once. */
 export interface IndexedLogic {
@@ -20,10 +20,13 @@ export function indexLogic(logic: CompiledLogic): IndexedLogic {
   const locationRules: number[] = [];
   for (const [ruleIndex, alternatives] of logic.rules.entries()) {
     for (const alternative of alternatives) {
-      if (alternative.r !== undefined) {
+      if (alternative.requiredLocations !== undefined) {
         locationRules.push(ruleIndex);
       }
-      const symbols = [...(alternative.a ?? []), ...(alternative.o ?? [])];
+      const symbols = [
+        ...(alternative.allOf ?? []),
+        ...(alternative.anyOf ?? []),
+      ];
       for (const symbol of symbols) {
         dependents[symbol - logic.leaves.length]?.add(ruleIndex);
       }
@@ -107,34 +110,37 @@ export class LogicSolver {
   }
 
   private isMet(
-    alternative: Alternative,
+    alternative: CompiledAlternative,
     locationStack: readonly string[],
   ): boolean {
-    if (alternative.k === 1 && !this.hasCrest) {
+    if (alternative.requireCrest === true && !this.hasCrest) {
       return false;
     }
-    if (alternative.s === 1 && !this.hasSpear) {
+    if (alternative.requireSpear === true && !this.hasSpear) {
       return false;
     }
-    if (alternative.a?.some((symbol) => !this.has(symbol)) === true) {
+    if (alternative.allOf?.some((symbol) => !this.has(symbol)) === true) {
       return false;
     }
-    if (alternative.o !== undefined || alternative.m !== undefined) {
-      const met = (alternative.o ?? []).filter((symbol) =>
+    if (
+      alternative.anyOf !== undefined
+      || alternative.minimumAnyOf !== undefined
+    ) {
+      const met = (alternative.anyOf ?? []).filter((symbol) =>
         this.has(symbol),
       ).length;
-      if (met < (alternative.m ?? 1)) {
+      if (met < (alternative.minimumAnyOf ?? 1)) {
         return false;
       }
     }
-    const countsMet = (alternative.c ?? []).every(
+    const countsMet = (alternative.itemCounts ?? []).every(
       ([symbols, minimum]) =>
         symbols.reduce((sum, symbol) => sum + this.getCount(symbol), 0)
         >= minimum,
     );
     return (
       countsMet
-      && (alternative.r ?? []).every((name) =>
+      && (alternative.requiredLocations ?? []).every((name) =>
         this.checkLocation(name, locationStack),
       )
     );

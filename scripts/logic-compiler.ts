@@ -1,8 +1,11 @@
 // Compiles the randomizer logic into the compact form read by "src/analysis/reachability.ts".
 
-import type { CompiledLogic } from "../src/analysis/logic-schema.ts";
+import type {
+  CompiledAlternative,
+  CompiledLogic,
+} from "../src/analysis/logic-schema.ts";
 import { indexLogic, LogicSolver } from "../src/analysis/logic-solver.ts";
-import type { Alternative } from "./fold-logic.ts";
+import type { FoldedAlternative } from "./fold-logic.ts";
 import { FoldedLogic } from "./fold-logic.ts";
 import type { LogicSource } from "./logic-source.ts";
 
@@ -50,27 +53,33 @@ function getIndex(indexes: ReadonlyMap<string, number>, name: string): number {
 }
 
 function compileAlternative(
-  alternative: Alternative,
+  alternative: FoldedAlternative,
   symbolIndexes: ReadonlyMap<string, number>,
   leafIndexes: ReadonlyMap<string, number>,
-): CompiledLogic["rules"][number][number] {
+): CompiledAlternative {
   const getSymbols = (names: readonly string[]) =>
     names.map((name) => getIndex(symbolIndexes, name));
-  const counts = alternative.itemCounts.map(
+  const itemCounts = alternative.itemCounts.map(
     ({ items, minimum }) =>
       [items.map((name) => getIndex(leafIndexes, name)), minimum] as const,
   );
 
   return {
-    ...(alternative.allOf.length > 0 && { a: getSymbols(alternative.allOf) }),
-    ...(counts.length > 0 && { c: counts }),
-    ...(alternative.requireCrest && { k: 1 as const }),
-    ...(alternative.minimumAnyOf !== 1 && { m: alternative.minimumAnyOf }),
-    ...(alternative.anyOf.length > 0 && { o: getSymbols(alternative.anyOf) }),
-    ...(alternative.requiredLocations.length > 0 && {
-      r: alternative.requiredLocations,
+    ...(alternative.allOf.length > 0 && {
+      allOf: getSymbols(alternative.allOf),
     }),
-    ...(alternative.requireSpear && { s: 1 as const }),
+    ...(alternative.anyOf.length > 0 && {
+      anyOf: getSymbols(alternative.anyOf),
+    }),
+    ...(itemCounts.length > 0 && { itemCounts }),
+    ...(alternative.minimumAnyOf !== 1 && {
+      minimumAnyOf: alternative.minimumAnyOf,
+    }),
+    ...(alternative.requireCrest && { requireCrest: true as const }),
+    ...(alternative.requiredLocations.length > 0 && {
+      requiredLocations: alternative.requiredLocations,
+    }),
+    ...(alternative.requireSpear && { requireSpear: true as const }),
   };
 }
 
@@ -82,7 +91,7 @@ interface CompileResult {
 
 /** The locations and rooms that the tracker uses, and the nodes that they depend on. */
 interface UsedLogic {
-  readonly locations: ReadonlyMap<string, readonly Alternative[]>;
+  readonly locations: ReadonlyMap<string, readonly FoldedAlternative[]>;
   /** The nodes of each room, by scene. */
   readonly rooms: ReadonlyMap<string, readonly string[]>;
   readonly usedNodes: ReadonlySet<string>;
@@ -134,10 +143,10 @@ function collectUsedLogic(
   const pendingLocations = [...getTrackerLocations(folded, locationMap)];
   const pendingNodes = rooms.values().toArray().flat();
 
-  const locations = new Map<string, readonly Alternative[]>();
+  const locations = new Map<string, readonly FoldedAlternative[]>();
   const usedNodes = new Set<string>();
 
-  const visit = (alternatives: readonly Alternative[]) => {
+  const visit = (alternatives: readonly FoldedAlternative[]) => {
     for (const alternative of alternatives) {
       pendingNodes.push(...alternative.allOf, ...alternative.anyOf);
       pendingLocations.push(...alternative.requiredLocations);
@@ -218,7 +227,7 @@ function compileUsedLogic(folded: FoldedLogic, used: UsedLogic): CompiledLogic {
   );
 
   const compile = (
-    alternatives: readonly Alternative[],
+    alternatives: readonly FoldedAlternative[],
   ): CompiledLogic["rules"][number] =>
     alternatives.map((alternative) =>
       compileAlternative(alternative, symbolIndexes, leafIndexes),

@@ -52,11 +52,11 @@ function canReach(
 }
 
 describe("alternatives", () => {
-  test("need every symbol of `a`", () => {
-    expect(canReach({ a: [KEY, SILKSPEAR] }, { [KEY]: 1 })).toBe(false);
+  test("need every symbol of `allOf`", () => {
+    expect(canReach({ allOf: [KEY, SILKSPEAR] }, { [KEY]: 1 })).toBe(false);
     expect(
       canReach(
-        { a: [KEY, SILKSPEAR] },
+        { allOf: [KEY, SILKSPEAR] },
         {
           [KEY]: 1,
           [SILKSPEAR]: 1,
@@ -65,31 +65,31 @@ describe("alternatives", () => {
     ).toBe(true);
   });
 
-  test("need `m` symbols of `o`, or one by default", () => {
-    const o = [KEY, SILKSPEAR];
-    expect(canReach({ o }, {})).toBe(false);
-    expect(canReach({ o }, { [KEY]: 1 })).toBe(true);
+  test("need `minimumAnyOf` symbols of `anyOf`, or one by default", () => {
+    const anyOf = [KEY, SILKSPEAR];
+    expect(canReach({ anyOf }, {})).toBe(false);
+    expect(canReach({ anyOf }, { [KEY]: 1 })).toBe(true);
     expect(
       canReach(
         {
-          m: 2,
-          o,
+          anyOf,
+          minimumAnyOf: 2,
         },
         { [KEY]: 1 },
       ),
     ).toBe(false);
   });
 
-  test("need the summed counts of `c`", () => {
-    expect(canReach({ c: [[[KEY], 3]] }, { [KEY]: 2 })).toBe(false);
-    expect(canReach({ c: [[[KEY], 3]] }, { [KEY]: 3 })).toBe(true);
+  test("need the summed counts of `itemCounts`", () => {
+    expect(canReach({ itemCounts: [[[KEY], 3]] }, { [KEY]: 2 })).toBe(false);
+    expect(canReach({ itemCounts: [[[KEY], 3]] }, { [KEY]: 3 })).toBe(true);
   });
 
   test("only count a skill that requires a crest when one is had", () => {
-    expect(canReach({ a: [DASH] }, { [DASH]: 1 })).toBe(false);
+    expect(canReach({ allOf: [DASH] }, { [DASH]: 1 })).toBe(false);
     expect(
       canReach(
-        { a: [DASH] },
+        { allOf: [DASH] },
         {
           [DASH]: 1,
           [HUNTER]: 1,
@@ -98,10 +98,10 @@ describe("alternatives", () => {
     ).toBe(true);
   });
 
-  test("need Silkspear with a crest that it can be used with for `s`", () => {
+  test("need Silkspear with a crest that it can be used with for `requireSpear`", () => {
     expect(
       canReach(
-        { s: 1 },
+        { requireSpear: true },
         {
           [ARCHITECT]: 1,
           [SILKSPEAR]: 1,
@@ -110,7 +110,7 @@ describe("alternatives", () => {
     ).toBe(false);
     expect(
       canReach(
-        { s: 1 },
+        { requireSpear: true },
         {
           [HUNTER]: 1,
           [SILKSPEAR]: 1,
@@ -123,7 +123,7 @@ describe("alternatives", () => {
 describe("nodes and locations", () => {
   test("nodes that only lead to each other are not reachable", () => {
     const rooms = { room: [NODE_B] };
-    const loop = [[{ a: [NODE_B] }], [{ a: [NODE_A] }]];
+    const loop = [[{ allOf: [NODE_B] }], [{ allOf: [NODE_A] }]];
     expect(
       solve(
         {
@@ -134,7 +134,10 @@ describe("nodes and locations", () => {
       ).isRoomReachable("room"),
     ).toBe(false);
 
-    const loopWithEntry = [[{ a: [NODE_B] }, { a: [KEY] }], [{ a: [NODE_A] }]];
+    const loopWithEntry = [
+      [{ allOf: [NODE_B] }, { allOf: [KEY] }],
+      [{ allOf: [NODE_A] }],
+    ];
     expect(
       solve(
         {
@@ -149,12 +152,12 @@ describe("nodes and locations", () => {
   test("a node can need a location that depends on another node", () => {
     const logic = {
       locations: {
-        chest: [{ a: [NODE_B] }],
+        chest: [{ allOf: [NODE_B] }],
       },
       rooms: {
         room: [NODE_A],
       },
-      rules: [[{ r: ["chest"] }], [{ a: [KEY] }]],
+      rules: [[{ requiredLocations: ["chest"] }], [{ allOf: [KEY] }]],
     };
     expect(solve(logic, {}).isRoomReachable("room")).toBe(false);
     expect(solve(logic, { [KEY]: 1 }).isRoomReachable("room")).toBe(true);
@@ -162,8 +165,8 @@ describe("nodes and locations", () => {
 
   test("locations that need each other are not reachable", () => {
     const locations = {
-      a: [{ r: ["b"] }],
-      b: [{ r: ["a"] }],
+      a: [{ requiredLocations: ["b"] }],
+      b: [{ requiredLocations: ["a"] }],
     };
     expect(solve({ locations }, {}).isLocationReachable("a")).toBe(false);
   });
