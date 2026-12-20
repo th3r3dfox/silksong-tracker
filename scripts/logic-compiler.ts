@@ -243,9 +243,12 @@ function compileUsedLogic(folded: FoldedLogic, used: UsedLogic): CompiledLogic {
     ).map((name) => getIndex(leafIndexes, name)),
     leaves,
     locations: Object.fromEntries(
-      [...used.locations]
-        .toSorted(([a], [b]) => a.localeCompare(b))
-        .map(([name, alternatives]) => [name, compile(alternatives)]),
+      // The "json/sort-keys" lint rule requires the order of the default sort.
+      used.locations
+        .keys()
+        .toArray()
+        .toSorted()
+        .map((name) => [name, compile(used.locations.get(name) ?? [])]),
     ),
     rooms: Object.fromEntries(
       [...used.rooms].map(([scene, roomNodes]) => [

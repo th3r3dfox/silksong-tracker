@@ -317,6 +317,9 @@
     "Blasted Steps - Shell Shard Cache #4": [{ "allOf": [3095] }],
     "Blasted Steps - Shell Shard Cache #5": [{ "allOf": [3095] }],
     "Blasted Steps - Silkeater": [{ "allOf": [3098, 83] }],
+    "Bone Bottom (Silkspear Passage) - Frayed Rosary String": [
+      { "allOf": [3183] }
+    ],
     "Bone Bottom - Mossberry": [{}],
     "Bone Bottom - Rosary Cache #4": [{}],
     "Bone Bottom - Rosary Cache #5": [{}],
@@ -326,9 +329,6 @@
     "Bone Bottom - Rosary Cache #9": [{}],
     "Bone Bottom - Rosary Dish": [{ "allOf": [3160] }],
     "Bone Bottom - Spool Fragment": [{}],
-    "Bone Bottom (Silkspear Passage) - Frayed Rosary String": [
-      { "allOf": [3183] }
-    ],
     "Bone Bottom Icon of Hope Statue": [{ "allOf": [2582, 159, 322] }],
     "Bone Bottom Shop - Craftmetal (Grindle in Act 3)": [{}],
     "Bone Bottom Shop - Magnetite Brooch (Grindle in Act 3)": [{}],
@@ -392,7 +392,6 @@
       { "allOf": [3233, 2247, 306] },
       { "allOf": [3233, 2247, 123] }
     ],
-    "Choral Chambers - closed Ventrica door budget": [{ "allOf": [3247] }],
     "Choral Chambers - Flea professional saws dodger": [
       { "allOf": [3226, 2419, 123] },
       { "allOf": [3226, 2419, 54, 2081] }
@@ -407,10 +406,10 @@
     "Choral Chambers - Maintenance Head chief's embezzled rosaries": [
       { "allOf": [3230] }
     ],
+    "Choral Chambers - Maintenance Worker's Wage cache": [{ "allOf": [3230] }],
     "Choral Chambers - Maintenance tunnel's leftover budget": [
       { "allOf": [3230] }
     ],
-    "Choral Chambers - Maintenance Worker's Wage cache": [{ "allOf": [3230] }],
     "Choral Chambers - Map Purchase": [{ "allOf": [3255] }],
     "Choral Chambers - Memory Locket": [{ "allOf": [3256, 2397] }],
     "Choral Chambers - Merchant's funds": [
@@ -425,12 +424,13 @@
     "Choral Chambers - Saw Flea's kidnappers bonus": [{ "allOf": [3224] }],
     "Choral Chambers - Saw Flea's stolen rosaries": [{ "allOf": [3224] }],
     "Choral Chambers - Silk eater left to Grand Bellway": [{ "allOf": [3264] }],
-    "Choral Chambers - stored Ventrica funds": [{ "allOf": [3247] }],
     "Choral Chambers - Ventrica": [{ "allOf": [3247, 2003] }],
     "Choral Chambers - Ventrica Attic hidden chest": [{ "allOf": [3198] }],
     "Choral Chambers - Ventrica Attic old gains": [{ "allOf": [3199] }],
     "Choral Chambers - Ventrica Attic treasury": [{ "allOf": [3199] }],
     "Choral Chambers - Ventrica maintenance fees": [{ "allOf": [3247] }],
+    "Choral Chambers - closed Ventrica door budget": [{ "allOf": [3247] }],
+    "Choral Chambers - stored Ventrica funds": [{ "allOf": [3247] }],
     "Claw Mirror": [{ "allOf": [4846, 2479] }],
     "Clawline": [{ "allOf": [4609] }],
     "Cling Grip": [{ "allOf": [4169] }],
@@ -473,6 +473,10 @@
     "Dark Hearts - Mask Shard": [{ "allOf": [4961, 2266] }],
     "Dark Mirror": [{ "allOf": [4846, 2031] }],
     "Dead Bug's Purse": [{ "allOf": [5017, 83] }],
+    "Deep Docks (Central) - Spool Fragment": [{ "allOf": [3448] }],
+    "Deep Docks (Southeast) - Spool Fragment": [
+      { "allOf": [3374, 2225, 2491, 2549] }
+    ],
     "Deep Docks - Bellshrine": [{ "allOf": [3342, 2203] }],
     "Deep Docks - Bellway": [{ "allOf": [3343, 2400] }],
     "Deep Docks - Church donations": [{ "allOf": [3391] }],
@@ -485,15 +489,10 @@
       { "allOf": [3391, 159] }
     ],
     "Deep Docks - Craftmetal": [{ "allOf": [3365] }],
-    "Deep Docks - ever heard of Firewalking? shell shard": [
-      { "allOf": [3449] }
-    ],
-    "Deep Docks - floor is lava shell shard": [{ "allOf": [3449] }],
     "Deep Docks - Forge daughter's bone scraps": [{ "allOf": [3405, 2453] }],
     "Deep Docks - Frayed Rosary String": [{ "allOf": [3460] }],
     "Deep Docks - Map Purchase": [{ "allOf": [3429] }],
     "Deep Docks - Memory Locket": [{ "allOf": [3438] }],
-    "Deep Docks - ouch my feet shell shard": [{ "allOf": [3449] }],
     "Deep Docks - Priest's rosaries": [{ "allOf": [3391] }],
     "Deep Docks - Priest's wage": [
       { "allOf": [3391] },
@@ -512,10 +511,11 @@
     ],
     "Deep Docks - That bomb thrower's bombs budget": [{ "allOf": [3389] }],
     "Deep Docks - That bomb thrower's rosary stash": [{ "allOf": [3389] }],
-    "Deep Docks (Central) - Spool Fragment": [{ "allOf": [3448] }],
-    "Deep Docks (Southeast) - Spool Fragment": [
-      { "allOf": [3374, 2225, 2491, 2549] }
+    "Deep Docks - ever heard of Firewalking? shell shard": [
+      { "allOf": [3449] }
     ],
+    "Deep Docks - floor is lava shell shard": [{ "allOf": [3449] }],
+    "Deep Docks - ouch my feet shell shard": [{ "allOf": [3449] }],
     "Delver's Drill": [{ "allOf": [4621] }],
     "Drifter's Cloak": [{ "allOf": [3574, 2301] }],
     "Druid's Eye": [{ "allOf": [3178, 2276] }],
@@ -536,6 +536,12 @@
     ],
     "Exhaust Organ - Silk Grub Listening To Mozart In the Cocoon": [
       { "allOf": [3059] }
+    ],
+    "Far Fields (Above the Seamstress) - Mask Shard": [
+      { "allOf": [3575, 54] },
+      { "allOf": [3575, 123] },
+      { "allOf": [3575, 61] },
+      { "allOf": [3575, 47] }
     ],
     "Far Fields - Bellway": [{ "allOf": [3464, 2312] }],
     "Far Fields - Deep Entrance - Curveclaw Reserve": [{ "allOf": [3488] }],
@@ -593,12 +599,6 @@
     "Far Fields - Skull Room East - Hoker Grave Beads 2": [{ "allOf": [3602] }],
     "Far Fields - Swift Race 3 - Fastest in Pharloom - Mask Shard": [
       { "allOf": [3647, 2428] }
-    ],
-    "Far Fields (Above the Seamstress) - Mask Shard": [
-      { "allOf": [3575, 54] },
-      { "allOf": [3575, 123] },
-      { "allOf": [3575, 61] },
-      { "allOf": [3575, 47] }
     ],
     "Far Fields Chorus - Choir's Final Rites Beads": [{ "allOf": [3471] }],
     "Far Fields Wind Shaft - Rosary Stowaway": [{ "allOf": [3638] }],
@@ -686,35 +686,98 @@
     "Greymoor - Another rosary cache behind the big rat above the pit": [
       { "allOf": [3769, 2503] }
     ],
-    "Greymoor - another smaller hanging rosary string at the left side of the room": [
-      { "allOf": [3793] }
-    ],
     "Greymoor - Bellshrine": [{ "allOf": [3674, 2101] }],
     "Greymoor - Bellway": [{ "allOf": [3675, 2169] }],
-    "Greymoor - craw court rosary vault stash": [
-      { "allOf": [3685, 305] },
-      { "allOf": [3685, 306] }
-    ],
     "Greymoor - Craw gang lunch money": [{ "allOf": [3719] }],
     "Greymoor - Craw gang savings": [{ "allOf": [3719] }],
-    "Greymoor - entrance food savings": [{ "allOf": [3717] }],
-    "Greymoor - entrance rosary stash": [{ "allOf": [3717] }],
-    "Greymoor - flea segment rosaries": [{ "allOf": [3692] }],
-    "Greymoor - flying rat stolen rosaries above the west tower entrance": [
-      { "allOf": [3781] }
-    ],
     "Greymoor - Frayed Rosary String from dead bug guarded by rat": [
       { "allOf": [3711] }
     ],
     "Greymoor - Frayed Rosary String in tiny ass hole above left lower entrance": [
       { "allOf": [3700] }
     ],
-    "Greymoor - hanging rosaries below scissor fucker": [{ "allOf": [3807] }],
     "Greymoor - Map Purchase": [{ "allOf": [3723] }],
+    "Greymoor - Memory Locket": [{ "allOf": [3771] }],
+    "Greymoor - Rosary Cache #18": [
+      { "allOf": [3712, 123] },
+      { "allOf": [3712, 61] },
+      { "allOf": [3712, 309] },
+      { "allOf": [3712, 5045] },
+      { "allOf": [3712, 303] },
+      { "allOf": [3712, 54] },
+      { "allOf": [3712, 306] },
+      { "allOf": [3712, 305, 309] },
+      { "allOf": [3712, 305, 5045] },
+      { "allOf": [3712, 305, 303] },
+      { "allOf": [3712, 305, 54] },
+      { "allOf": [3712, 305, 306] }
+    ],
+    "Greymoor - Rosary Cache above rosary machine": [{ "allOf": [3800] }],
+    "Greymoor - Rosary Cache behind the big rat above the pit": [
+      { "allOf": [3769, 2503] }
+    ],
+    "Greymoor - Rosary Cache bellow sinners road entrance": [
+      { "allOf": [3755] }
+    ],
+    "Greymoor - Rosary Cache hanging at the left side of the room": [
+      { "allOf": [3793] }
+    ],
+    "Greymoor - Rosary Cache next to the lowest airstream": [
+      { "allOf": [3732] }
+    ],
+    "Greymoor - Rosary Cache under the flea below the hatch": [
+      { "allOf": [3695] }
+    ],
+    "Greymoor - Rosary Dish": [{ "allOf": [3807] }],
+    "Greymoor - Rosary cache below a spike wheel": [{ "allOf": [3818] }],
+    "Greymoor - Secret dead bug rosaries near rat tunnel": [
+      { "allOf": [3740] }
+    ],
+    "Greymoor - Shell Shard Cache next to the pit with with fat fuck": [
+      { "allOf": [3764] }
+    ],
+    "Greymoor - Shell Shard Cache of the silver room": [{ "allOf": [3772] }],
+    "Greymoor - Silkeater": [
+      { "allOf": [3735, 123] },
+      { "allOf": [3735, 54, 45, 2339] },
+      { "allOf": [3735, 54, 46, 2339] },
+      { "allOf": [3735, 54, 47, 2339] },
+      { "allOf": [3735, 54, 43, 2339] },
+      { "allOf": [3735, 54, 48, 2339] },
+      { "allOf": [3735, 54, 44, 2339] },
+      { "allOf": [3735, 54, 49, 2339] },
+      { "allOf": [3735, 54, 61, 2339] },
+      { "allOf": [3735, 54, 303, 2339] },
+      { "allOf": [3735, 54, 5045, 2339] }
+    ],
+    "Greymoor - Someones rosary pocket change above the airstream": [
+      { "allOf": [3793, 54] },
+      { "allOf": [3793, 123, 308] },
+      { "allOf": [3793, 123, 5045] },
+      { "allOf": [3793, 123, 304] },
+      { "allOf": [3793, 123, 61] }
+    ],
+    "Greymoor - Spool Fragment": [{ "allOf": [3727] }],
+    "Greymoor - The other Shell Shard Cache in the pit with the fat fuck": [
+      { "allOf": [3764] }
+    ],
+    "Greymoor - another smaller hanging rosary string at the left side of the room": [
+      { "allOf": [3793] }
+    ],
+    "Greymoor - craw court rosary vault stash": [
+      { "allOf": [3685, 305] },
+      { "allOf": [3685, 306] }
+    ],
+    "Greymoor - entrance food savings": [{ "allOf": [3717] }],
+    "Greymoor - entrance rosary stash": [{ "allOf": [3717] }],
+    "Greymoor - flea segment rosaries": [{ "allOf": [3692] }],
+    "Greymoor - flying rat stolen rosaries above the west tower entrance": [
+      { "allOf": [3781] }
+    ],
+    "Greymoor - hanging rosaries below scissor fucker": [{ "allOf": [3807] }],
     "Greymoor - mathematician nest rosaries if you know you know": [
       { "allOf": [3699] }
     ],
-    "Greymoor - Memory Locket": [{ "allOf": [3771] }],
     "Greymoor - nest mortage at the inner left": [
       { "allOf": [3716, 61, 309] },
       { "allOf": [3716, 61, 5045] },
@@ -789,58 +852,6 @@
     "Greymoor - rosaries hanging left of the weaver shrine": [
       { "allOf": [3796] }
     ],
-    "Greymoor - Rosary Cache #18": [
-      { "allOf": [3712, 123] },
-      { "allOf": [3712, 61] },
-      { "allOf": [3712, 309] },
-      { "allOf": [3712, 5045] },
-      { "allOf": [3712, 303] },
-      { "allOf": [3712, 54] },
-      { "allOf": [3712, 306] },
-      { "allOf": [3712, 305, 309] },
-      { "allOf": [3712, 305, 5045] },
-      { "allOf": [3712, 305, 303] },
-      { "allOf": [3712, 305, 54] },
-      { "allOf": [3712, 305, 306] }
-    ],
-    "Greymoor - Rosary Cache above rosary machine": [{ "allOf": [3800] }],
-    "Greymoor - Rosary Cache behind the big rat above the pit": [
-      { "allOf": [3769, 2503] }
-    ],
-    "Greymoor - Rosary Cache bellow sinners road entrance": [
-      { "allOf": [3755] }
-    ],
-    "Greymoor - Rosary cache below a spike wheel": [{ "allOf": [3818] }],
-    "Greymoor - Rosary Cache hanging at the left side of the room": [
-      { "allOf": [3793] }
-    ],
-    "Greymoor - Rosary Cache next to the lowest airstream": [
-      { "allOf": [3732] }
-    ],
-    "Greymoor - Rosary Cache under the flea below the hatch": [
-      { "allOf": [3695] }
-    ],
-    "Greymoor - Rosary Dish": [{ "allOf": [3807] }],
-    "Greymoor - Secret dead bug rosaries near rat tunnel": [
-      { "allOf": [3740] }
-    ],
-    "Greymoor - Shell Shard Cache next to the pit with with fat fuck": [
-      { "allOf": [3764] }
-    ],
-    "Greymoor - Shell Shard Cache of the silver room": [{ "allOf": [3772] }],
-    "Greymoor - Silkeater": [
-      { "allOf": [3735, 123] },
-      { "allOf": [3735, 54, 45, 2339] },
-      { "allOf": [3735, 54, 46, 2339] },
-      { "allOf": [3735, 54, 47, 2339] },
-      { "allOf": [3735, 54, 43, 2339] },
-      { "allOf": [3735, 54, 48, 2339] },
-      { "allOf": [3735, 54, 44, 2339] },
-      { "allOf": [3735, 54, 49, 2339] },
-      { "allOf": [3735, 54, 61, 2339] },
-      { "allOf": [3735, 54, 303, 2339] },
-      { "allOf": [3735, 54, 5045, 2339] }
-    ],
     "Greymoor - sinner road entrance guards lunch money": [{ "allOf": [3755] }],
     "Greymoor - some craw rosaries i guess and he will hit you": [
       { "allOf": [3796] }
@@ -849,20 +860,18 @@
       { "allOf": [3715] }
     ],
     "Greymoor - someones mortage at the top of the room": [{ "allOf": [3785] }],
-    "Greymoor - Someones rosary pocket change above the airstream": [
-      { "allOf": [3793, 54] },
-      { "allOf": [3793, 123, 308] },
-      { "allOf": [3793, 123, 5045] },
-      { "allOf": [3793, 123, 304] },
-      { "allOf": [3793, 123, 61] }
-    ],
-    "Greymoor - Spool Fragment": [{ "allOf": [3727] }],
     "Greymoor - that one rosary i hate in tiny platform to the right": [
       { "allOf": [3811] }
     ],
     "Greymoor - the final craw court rosary vault stash": [
       { "allOf": [3685, 305] },
       { "allOf": [3685, 306] }
+    ],
+    "Greymoor - the other Rosary Cache behind the big rat above the pit with the other big rat": [
+      { "allOf": [3769, 2503] }
+    ],
+    "Greymoor - the other Shell Shard Cache of the silver room": [
+      { "allOf": [3772] }
     ],
     "Greymoor - the other craw court rosary vault stash": [
       { "allOf": [3685, 305] },
@@ -872,26 +881,17 @@
     "Greymoor - the other hanging rosaries below scissor fucker": [
       { "allOf": [3807] }
     ],
-    "Greymoor - the other other other other Shell Shard Cache of the silver room idk why so many": [
+    "Greymoor - the other other Shell Shard Cache of the silver room": [
       { "allOf": [3772] }
     ],
     "Greymoor - the other other other Shell Shard Cache of the silver room": [
       { "allOf": [3772] }
     ],
-    "Greymoor - the other other Shell Shard Cache of the silver room": [
+    "Greymoor - the other other other other Shell Shard Cache of the silver room idk why so many": [
       { "allOf": [3772] }
     ],
-    "Greymoor - the other Rosary Cache behind the big rat above the pit with the other big rat": [
-      { "allOf": [3769, 2503] }
-    ],
-    "Greymoor - The other Shell Shard Cache in the pit with the fat fuck": [
-      { "allOf": [3764] }
-    ],
-    "Greymoor - the other Shell Shard Cache of the silver room": [
-      { "allOf": [3772] }
-    ],
-    "Grindle - Crafting Kit": [{ "allOf": [3070] }],
     "Grindle (Blasted Steps) - Spool Fragment": [{ "allOf": [3070] }],
+    "Grindle - Crafting Kit": [{ "allOf": [3070] }],
     "Guardian's Memento": [{ "allOf": [4073, 2281, 2239, 1996] }],
     "Halfway Home - Memory Locket": [
       { "allOf": [3742, 123] },
@@ -899,8 +899,6 @@
       { "allOf": [3742, 61, 305] }
     ],
     "Hero's Memento": [{ "allOf": [3138, 2652] }],
-    "High Halls - a small room's Maestro remains": [{ "allOf": [3883] }],
-    "High Halls - flooded relic psalm cylinder": [{ "allOf": [3865] }],
     "High Halls - Map Purchase": [{ "allOf": [3892] }],
     "High Halls - Minister's shaft chest": [{ "allOf": [3852] }],
     "High Halls - Rosary Cache #1": [{ "allOf": [3872] }],
@@ -909,6 +907,8 @@
     "High Halls - Rosary Cache #4": [{ "allOf": [3872] }],
     "High Halls - Spool Fragment": [{ "allOf": [3882] }],
     "High Halls - Ventrica": [{ "allOf": [3892, 2423] }],
+    "High Halls - a small room's Maestro remains": [{ "allOf": [3883] }],
+    "High Halls - flooded relic psalm cylinder": [{ "allOf": [3865] }],
     "Hornet Statuette": [{ "allOf": [4962, 2350] }],
     "Hunter's Heart": [{ "allOf": [3644, 271, 239] }],
     "Hunter's March - Map Purchase": [
@@ -1289,7 +1289,6 @@
     "Multibinder": [{ "allOf": [2910, 2231, 2469, 325] }],
     "Needle Strike": [{ "allOf": [3157] }],
     "Needolin": [{ "allOf": [2919, 2469, 1932] }],
-    "Over dining - food budget": [{ "allOf": [3240] }],
     "Over dining - Great Gourmand's necklace": [
       { "allOf": [3238, 2464, 305] },
       { "allOf": [3238, 2464, 306] },
@@ -1300,6 +1299,7 @@
     ],
     "Over dining - Great Gourmand's treasury": [{ "allOf": [3240] }],
     "Over dining - Mergwin's hidden stash": [{ "allOf": [3240] }],
+    "Over dining - food budget": [{ "allOf": [3240] }],
     "Pale Nails": [{ "allOf": [4401] }],
     "Pilgrim's Rest - Beast Shard": [{ "allOf": [3565, 2038] }],
     "Pimpillo": [{ "allOf": [3836], "itemCounts": [[[31], 1]] }],
@@ -2651,15 +2651,15 @@
     "Rosary Bank - Mizello's chest": [{ "allOf": [3872] }],
     "Rosary Bank - Romino's chest": [{ "allOf": [3872] }],
     "Rosary Bank - Vault repair funds": [{ "allOf": [3872] }],
-    "Rosary cache: Shellwood Top Room": [
-      { "allOf": [4260, 61] },
-      { "allOf": [4260, 123] },
-      { "allOf": [4260, 305, 306] }
-    ],
     "Rosary Cannon": [
       { "allOf": [3869, 2058, 305] },
       { "allOf": [3869, 2058, 61] },
       { "allOf": [3869, 2058] }
+    ],
+    "Rosary cache: Shellwood Top Room": [
+      { "allOf": [4260, 61] },
+      { "allOf": [4260, 123] },
+      { "allOf": [4260, 305, 306] }
     ],
     "Ruined Chapel - Rosary Cache": [{ "allOf": [3995] }],
     "Rune Rage": [{ "allOf": [4536, 2091] }],
@@ -2868,6 +2868,12 @@
     "The Cradle - Shell Shard Cache": [{ "allOf": [4397] }],
     "The Cradle - Silkeater": [{ "allOf": [4416] }],
     "The Hidden Hunter - Mask Shard": [{ "allOf": [2910, 2001] }],
+    "The Marrow (Flea Caravan Passage) - Frayed Rosary String": [{}],
+    "The Marrow (Flea Caravan) - Rosary Dish": [{}],
+    "The Marrow (Mosshome Basement) - Rosary Dish": [{}],
+    "The Marrow (Mosslands Passage) - Rosary Cache #1": [{}],
+    "The Marrow (Mosslands Passage) - Rosary Cache #2": [{}],
+    "The Marrow (Upper Pogo) - Rosary Chest": [{ "allOf": [4479] }],
     "The Marrow - Bellshrine": [{ "allOf": [4427, 2132] }],
     "The Marrow - Craftmetal": [{ "allOf": [4458] }],
     "The Marrow - Deep Docks Passage - Mask Shard": [{ "allOf": [3397] }],
@@ -2895,12 +2901,7 @@
     "The Marrow - Shell Shard Cache #4": [{ "allOf": [4457] }],
     "The Marrow - Shell Shard Cache #5": [{ "allOf": [4466] }],
     "The Marrow - Shell Shard Cache #6": [{ "allOf": [4466] }],
-    "The Marrow (Flea Caravan Passage) - Frayed Rosary String": [{}],
-    "The Marrow (Flea Caravan) - Rosary Dish": [{}],
-    "The Marrow (Mosshome Basement) - Rosary Dish": [{}],
-    "The Marrow (Mosslands Passage) - Rosary Cache #1": [{}],
-    "The Marrow (Mosslands Passage) - Rosary Cache #2": [{}],
-    "The Marrow (Upper Pogo) - Rosary Chest": [{ "allOf": [4479] }],
+    "The Slab (Key of the Apostate) - Mask Shard": [{ "allOf": [4569] }],
     "The Slab - Bellway": [{ "allOf": [4491, 1980] }],
     "The Slab - Frayed Rosary String #1": [{ "allOf": [4535] }],
     "The Slab - Frayed Rosary String #2": [{ "allOf": [4561] }],
@@ -2930,7 +2931,6 @@
       { "allOf": [4034, 305] },
       { "allOf": [4034, 306, 61] }
     ],
-    "The Slab (Key of the Apostate) - Mask Shard": [{ "allOf": [4569] }],
     "The Unravelled - Silk Heart": [{ "allOf": [4959, 2524] }],
     "Thief's Mark": [{ "allOf": [3070] }],
     "Thread Storm": [
@@ -2945,6 +2945,8 @@
     "Threefold Pin": [{ "allOf": [3699] }],
     "Throwing Ring": [{ "allOf": [3030, 2013, 331, 2910] }],
     "Twelfth Architect - Crafting Kit": [{ "allOf": [4716] }],
+    "Underworks (East) - Spool Fragment": [{ "allOf": [4712] }],
+    "Underworks (Gauntlet) - Spool Fragment": [{ "allOf": [4637] }],
     "Underworks - Craftmetal": [{ "allOf": [4616] }],
     "Underworks - Frayed Rosary String #2": [{ "allOf": [4681] }],
     "Underworks - Map Pickup": [{ "allOf": [4670] }],
@@ -2962,8 +2964,6 @@
     "Underworks - Shell Shard Cache #8": [{ "allOf": [4653] }],
     "Underworks - Shell Shard Cache #9": [{ "allOf": [4652] }],
     "Underworks - Ventrica": [{ "allOf": [4728] }],
-    "Underworks (East) - Spool Fragment": [{ "allOf": [4712] }],
-    "Underworks (Gauntlet) - Spool Fragment": [{ "allOf": [4637] }],
     "Underworks Arena Station Payroll": [{ "allOf": [4732] }],
     "Underworks Fan Insured Rosary String": [{ "allOf": [4673] }],
     "Underworks Flea Crying In The Crushers": [{ "allOf": [4733] }],
