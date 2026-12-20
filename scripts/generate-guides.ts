@@ -17,7 +17,7 @@ const GUIDE_CSS_PATH = path.join(
   "guide.css",
 );
 
-function writeFile(relativePath: string, content: string) {
+function writeDistFile(relativePath: string, content: string) {
   const filePath = path.join(DIST_DIR, relativePath);
   fs.mkdirSync(path.dirname(filePath), { recursive: true });
   fs.writeFileSync(filePath, content);
@@ -39,13 +39,16 @@ function main() {
   };
 
   for (const guide of guides) {
-    writeFile(
+    writeDistFile(
       path.join("guides", guide.slug, "index.html"),
       renderGuide(guide, guides, options),
     );
   }
-  writeFile(path.join("guides", "index.html"), renderIndex(guides, options));
-  writeFile("sitemap.xml", renderSitemap(guides));
+  writeDistFile(
+    path.join("guides", "index.html"),
+    renderIndex(guides, options),
+  );
+  writeDistFile("sitemap.xml", renderSitemap(guides));
 
   console.log(`Generated ${guides.length} guide pages.`);
 }
