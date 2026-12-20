@@ -9,7 +9,7 @@ import type { ItemResult } from "./evaluate-item.ts";
 import { sumByGroup } from "./groups.ts";
 import { getItemKey, isToolUpgrade } from "./items.ts";
 
-interface CategoryViewOptions {
+export interface CategoryViewOptions {
   readonly acts: readonly Act[];
   /** Only show the items of this area. */
   readonly area?: string;

@@ -10,6 +10,8 @@ export const stringsSchema = z.array(z.string()).readonly();
 /** The randomizer locations of each tracker item, by item key. */
 export const locationMapSchema = z.record(z.string(), stringsSchema).readonly();
 
+export type LocationMap = z.infer<typeof locationMapSchema>;
+
 const countSchema = z.tuple([symbolsSchema, z.int()]).readonly();
 
 const alternativeSchema = z

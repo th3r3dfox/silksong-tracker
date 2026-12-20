@@ -102,10 +102,10 @@ function addCategorySection(
 
 export function updateTabProgress(): void {
   const viewOptions: ViewOptions = {
+    spoilerOn: isShowSpoilers(),
     acts: getActFilter(),
     area: getAreaFilter(),
     showMissingOnly: isShowOnlyMissing(),
-    spoilerOn: isShowSpoilers(),
   };
   allProgressGrid.replaceChildren();
   resetVirtualBlocks();

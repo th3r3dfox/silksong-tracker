@@ -3,6 +3,7 @@
 import type {
   CompiledAlternative,
   CompiledLogic,
+  LocationMap,
 } from "../src/analysis/logic-schema.ts";
 import { indexLogic, LogicSolver } from "../src/analysis/logic-solver.ts";
 import type { FoldedAlternative } from "./fold-logic.ts";
@@ -99,7 +100,7 @@ interface UsedLogic {
 
 function getTrackerLocations(
   folded: FoldedLogic,
-  locationMap: Readonly<Record<string, readonly string[]>>,
+  locationMap: LocationMap,
 ): readonly string[] {
   const locationNames: string[] = [];
   for (const [itemKey, names] of Object.entries(locationMap)) {
@@ -136,7 +137,7 @@ function getTrackerRooms(
 function collectUsedLogic(
   folded: FoldedLogic,
   source: LogicSource,
-  locationMap: Readonly<Record<string, readonly string[]>>,
+  locationMap: LocationMap,
   scenes: readonly string[],
 ): UsedLogic {
   const rooms = getTrackerRooms(folded, source, scenes);
@@ -305,7 +306,7 @@ function removeUnreachableWithEverything(logic: CompiledLogic): CompileResult {
  */
 export function compileLogic(
   source: LogicSource,
-  locationMap: Readonly<Record<string, readonly string[]>>,
+  locationMap: LocationMap,
   scenes: readonly string[],
 ): CompileResult {
   const folded = new FoldedLogic(source);

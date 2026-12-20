@@ -1,3 +1,4 @@
+import type { CategoryViewOptions } from "../analysis/category.ts";
 import {
   getCategoryCompletionIn,
   getCategoryView,
@@ -8,13 +9,12 @@ import { createElement } from "../app/elements.ts";
 import { isManualMode } from "../app/manual-marks.ts";
 import { getActiveOutOfReachKeys } from "../app/out-of-reach.ts";
 import { createItemCard } from "../components/item-card.ts";
-import type { Act } from "../types/Act.ts";
 import type { Category } from "../types/Category.ts";
 
-export interface ViewOptions {
-  readonly acts: readonly Act[];
-  readonly area: string | undefined;
-  readonly showMissingOnly: boolean;
+export interface ViewOptions extends Omit<
+  CategoryViewOptions,
+  "outOfReachKeys"
+> {
   readonly spoilerOn: boolean;
 }
 
