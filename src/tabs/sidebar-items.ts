@@ -10,13 +10,13 @@ import {
   getHTMLElementsOfType,
 } from "../app/elements.ts";
 import { mainElement } from "../app/page-elements.ts";
-import type { Tab } from "../tabs/render-tab.ts";
+import type { Tab } from "./render-tab.ts";
 import {
   DEFAULT_TAB,
   renderActiveTab,
   setActiveTab,
   TABS,
-} from "../tabs/render-tab.ts";
+} from "./render-tab.ts";
 
 const LOCAL_STORAGE_KEY = "activeTab";
 

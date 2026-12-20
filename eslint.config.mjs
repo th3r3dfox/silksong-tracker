@@ -80,6 +80,24 @@ export default defineConfig(
     },
   },
 
+  // The tabs are built from the components, not the other way around.
+  {
+    files: ["src/components/**/*.ts"],
+    rules: {
+      "no-restricted-imports": [
+        "warn",
+        {
+          patterns: [
+            {
+              message: "Components must not depend on the tabs.",
+              regex: "(^|/)tabs/",
+            },
+          ],
+        },
+      ],
+    },
+  },
+
   {
     files: ["**/*.test.ts"],
     rules: {

@@ -3,21 +3,21 @@ import { initAreaFilter } from "./components/area-filter.ts";
 import { initBackToTop } from "./components/back-to-top.ts";
 import { initIconFallback } from "./components/icon-fallback.ts";
 import { initItemModal } from "./components/item-modal.ts";
-import { initLogoLink } from "./components/logo-link.ts";
 import { initManualMode } from "./components/manual-mode.ts";
 import { initResetButton } from "./components/reset-button.ts";
 import { initSaveFileWatcher } from "./components/save-file-watcher.ts";
 import { initSaveHeader } from "./components/save-header.ts";
 import { initShowOnlyMissing } from "./components/show-only-missing.ts";
 import { initShowSpoilers } from "./components/show-spoilers.ts";
-import { initSidebarItems } from "./components/sidebar-items.ts";
 import { initTopbar } from "./components/topbar.ts";
 import { initUploadModal } from "./components/upload-modal.ts";
 import { initUploadSave } from "./components/upload-save.ts";
+import { initLogoLink } from "./tabs/logo-link.ts";
 import { initMapTab } from "./tabs/map.ts";
 import { initProgressTab } from "./tabs/progress.ts";
 import { initRawSaveData } from "./tabs/raw-save.ts";
 import { initRenderTab, renderActiveTab } from "./tabs/render-tab.ts";
+import { initSidebarItems } from "./tabs/sidebar-items.ts";
 
 function main() {
   document.addEventListener("DOMContentLoaded", () => {

@@ -1,6 +1,6 @@
 import { getHTMLElement } from "../app/elements.ts";
 import { mainElement } from "../app/page-elements.ts";
-import { DEFAULT_TAB } from "../tabs/render-tab.ts";
+import { DEFAULT_TAB } from "./render-tab.ts";
 import { openTab } from "./sidebar-items.ts";
 
 const logoLink = getHTMLElement("logo-link");
