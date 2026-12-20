@@ -83,62 +83,49 @@
   border-bottom: 1px solid var(--stroke-soft);
 }
 
+.map-filter-btn {
+  border: 1px solid var(--stroke);
+  align-items: center;
+  font-family: "TrajanPro", serif;
+  font-weight: bold;
+  text-transform: uppercase;
+  white-space: nowrap;
+  transition:
+    background 0.15s,
+    color 0.15s,
+    border-color 0.15s;
+}
+
 .map-filter-toggle {
   background: transparent;
-  border: 1px solid var(--stroke);
   border-radius: 6px;
   color: var(--ink-3);
   height: 28px;
   padding: 0 10px;
   display: flex;
-  align-items: center;
   gap: 6px;
-  font-family: "TrajanPro", serif;
   font-size: 0.75rem;
-  font-weight: bold;
-  text-transform: uppercase;
-  cursor: var(--cursor-image), pointer;
-  white-space: nowrap;
-  transition:
-    background 0.15s,
-    color 0.15s,
-    border-color 0.15s;
 }
 
 .map-filter-toggle:hover {
-  background: rgba(197, 106, 45, 0.12);
-  border-color: var(--accent);
-  color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 12%, transparent);
 }
 
 .map-filter-show-btn {
   background: var(--accent);
-  border: 1px solid var(--stroke);
   border-radius: 8px;
   color: var(--ink-2);
   height: 34px;
   padding: 0 14px;
   display: none;
-  align-items: center;
   gap: 8px;
-  font-family: "TrajanPro", serif;
   font-size: 0.78rem;
-  font-weight: bold;
-  text-transform: uppercase;
   letter-spacing: 0.05em;
-  cursor: var(--cursor-image), pointer;
-  white-space: nowrap;
-  transition:
-    background 0.15s,
-    color 0.15s,
-    border-color 0.15s;
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
 }
 
 .map-filter-show-btn:hover {
-  background: rgba(197, 106, 45, 0.15);
-  border-color: var(--accent);
-  color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 15%, transparent);
 }
 
 .map-sidebar.collapsed .map-filter-show-btn {

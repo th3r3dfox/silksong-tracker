@@ -92,7 +92,8 @@ button {
   cursor: var(--cursor-image), pointer;
 }
 
-a {
+a,
+.pill {
   color: var(--accent);
   text-decoration: none;
   transition:
@@ -100,9 +101,15 @@ a {
     text-shadow 0.2s ease;
 }
 
-a:hover {
+a:hover,
+.pill:hover {
   color: var(--accent-hover);
-  text-shadow: 0 0 8px rgba(197, 106, 45, 0.4);
+  text-shadow: 0 0 8px color-mix(in srgb, var(--accent) 40%, transparent);
+}
+
+.accent-hover:hover {
+  border-color: var(--accent);
+  color: var(--accent);
 }
 
 .btn-primary {
@@ -119,7 +126,7 @@ a:hover {
 
 .btn-primary:hover {
   background: var(--accent-dark);
-  box-shadow: 0 0 12px rgba(197, 106, 45, 0.4);
+  box-shadow: 0 0 12px color-mix(in srgb, var(--accent) 40%, transparent);
 }
 
 .muted {

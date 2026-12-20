@@ -113,6 +113,7 @@
 }
 
 .toc-category > .active,
+.toc-category.open > a,
 .toc-item .active {
   color: #e3b47b;
   text-shadow: 0 0 6px rgba(227, 180, 123, 0.3);
@@ -120,11 +121,6 @@
 
 .toc-item .active {
   background: rgba(197, 100, 50, 0.1);
-}
-
-.toc-category.open > a {
-  color: #e3b47b;
-  text-shadow: 0 0 6px rgba(227, 180, 123, 0.3);
 }
 
 .toc-sublist {

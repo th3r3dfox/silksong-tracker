@@ -100,17 +100,11 @@
   background: #242424;
   border: 1px solid #333;
   border-radius: 10px;
-  color: var(--accent);
   font: inherit;
-  transition:
-    color 0.2s ease,
-    text-shadow 0.2s ease;
 }
 
 .pill:hover {
   background: #2a2a2a;
-  color: var(--accent-hover);
-  text-shadow: 0 0 8px rgba(197, 106, 45, 0.4);
 }
 
 #info-content {
@@ -189,7 +183,7 @@
   font-weight: bold;
   font-size: 1.1rem;
   letter-spacing: 1px;
-  text-shadow: 0 0 10px rgba(197, 106, 45, 0.6);
+  text-shadow: 0 0 10px color-mix(in srgb, var(--accent) 60%, transparent);
   animation: fadeBlink 1.6s ease-in-out infinite;
 }
 

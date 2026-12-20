@@ -1,8 +1,3 @@
-.credits-intro {
-  margin: -0.6rem 0 1.5rem;
-  color: var(--ink-3);
-}
-
 .credits-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);

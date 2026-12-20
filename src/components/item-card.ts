@@ -127,7 +127,7 @@ function createBadges({
   if (completion !== undefined) {
     badges.push(
       createBadge(
-        "completion-percent",
+        "card-pill completion-percent",
         `+${formatPercent(completion.percent)}`,
         getCompletionTooltip(completion.category, completion.percent),
       ),
@@ -169,7 +169,7 @@ export function createItemCard(
     div.append(
       createElement(
         "span",
-        "journal-counter",
+        "card-pill journal-counter",
         value >= item.required ? String(value) : `${value}/${item.required}`,
       ),
     );

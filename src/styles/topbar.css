@@ -22,7 +22,8 @@
   flex-wrap: wrap;
 }
 
-.topbar .btn-primary {
+.topbar .btn-primary,
+.btn-reset {
   font-size: 0.85rem;
   padding: 6px 12px;
   height: 32px;
@@ -83,8 +84,6 @@
 
 .dropdown-toggle:hover {
   background: rgba(255, 255, 255, 0.08);
-  border-color: var(--accent);
-  color: var(--accent);
 }
 
 .dropdown-menu {
@@ -103,7 +102,6 @@
 }
 
 .dropdown-menu input[type="checkbox"] {
-  accent-color: var(--accent);
   transform: scale(1.1);
 }
 
@@ -178,14 +176,9 @@
   background: rgba(255, 77, 77, 0.1);
   color: var(--red);
   border: 1px solid rgba(255, 77, 77, 0.3);
-  padding: 6px 12px;
-  border-radius: 8px;
   font-family: "TrajanPro", serif;
-  font-size: 0.85rem;
   font-weight: 600;
-  cursor: var(--cursor-image), pointer;
   transition: all 0.2s ease;
-  height: 32px;
   display: flex;
   align-items: center;
   gap: 6px;

@@ -32,6 +32,7 @@
 }
 
 .app-name {
+  margin: 0;
   font-size: 1.4rem;
   font-weight: 700;
   color: #fff;
@@ -60,9 +61,7 @@
 }
 
 .icon-btn:hover {
-  background: rgba(197, 106, 45, 0.15);
-  border-color: var(--accent);
-  color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 15%, transparent);
   transform: translateY(-1px);
 }
 
@@ -144,8 +143,4 @@
   justify-content: center;
   align-items: center;
   margin: 10px 0;
-}
-
-h1.app-name {
-  margin: 0;
 }
