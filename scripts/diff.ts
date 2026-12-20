@@ -5,98 +5,59 @@
 import { parseArgs } from "node:util";
 import { analyzeSaveData } from "../src/analysis/analyze-save.ts";
 import { diffAnalyses, diffRawFlags } from "../src/analysis/diff.ts";
-import type { ItemResult } from "../src/analysis/evaluate-item.ts";
-import { ITEMS_BY_KEY } from "../src/analysis/items.ts";
+import { runScript } from "./cli.ts";
+import { formatChanges } from "./format-save.ts";
 import { loadSave } from "./load-save.ts";
 
 const USAGE = "Usage: npm run diff -- <before> <after> [--flags] [--json]";
 
-const { values, positionals } = parseArgs({
-  options: {
-    flags: {
-      default: false,
-      type: "boolean",
-    },
-    json: {
-      default: false,
-      type: "boolean",
-    },
-  },
-  allowPositionals: true,
-});
-
-const [beforePath, afterPath] = positionals;
-if (
-  beforePath === undefined
-  || afterPath === undefined
-  || positionals.length > 2
-) {
-  console.error(USAGE);
-  process.exit(1);
-}
-
-const beforeFile = loadSave(beforePath);
-const afterFile = loadSave(afterPath);
-
-const itemChanges = diffAnalyses(
-  analyzeSaveData(beforeFile.save).analysis,
-  analyzeSaveData(afterFile.save).analysis,
-);
-const flagChanges = values.flags
-  ? diffRawFlags(beforeFile.rawSave, afterFile.rawSave)
-  : [];
-
-function formatResult(result: ItemResult | undefined): string {
-  if (result === undefined) {
-    return "absent";
-  }
-
-  const { value, secrets, status } = result;
-  const parts: string[] = [status];
-  if (value !== undefined) {
-    parts.push(`value ${value}`);
-  }
-  if (secrets.length > 0) {
-    const found = secrets.filter((secret) => secret.found).length;
-    parts.push(`secrets ${found}/${secrets.length}`);
-  }
-
-  return parts.join(", ");
-}
-
-function formatValue(value: unknown): string {
-  return value === undefined ? "absent" : JSON.stringify(value);
-}
-
-function printChanges() {
-  console.log(`Items changed: ${itemChanges.length}`);
-  for (const { key, before, after } of itemChanges) {
-    const item = ITEMS_BY_KEY.get(key);
-    const name = item === undefined ? key : `${item.label} (${key})`;
-    console.log(`  ${name}: ${formatResult(before)} -> ${formatResult(after)}`);
-  }
-
-  if (!values.flags) {
-    return;
-  }
-
-  console.log(`\nRaw values changed: ${flagChanges.length}`);
-  for (const { key, before, after } of flagChanges) {
-    console.log(`  ${key}: ${formatValue(before)} -> ${formatValue(after)}`);
-  }
-}
-
-if (values.json) {
-  console.log(
-    JSON.stringify(
-      {
-        flags: flagChanges,
-        items: itemChanges,
+function main() {
+  const { values, positionals } = parseArgs({
+    options: {
+      flags: {
+        default: false,
+        type: "boolean",
       },
-      undefined,
-      2,
-    ),
+      json: {
+        default: false,
+        type: "boolean",
+      },
+    },
+    allowPositionals: true,
+  });
+
+  const [beforePath, afterPath] = positionals;
+  if (
+    beforePath === undefined
+    || afterPath === undefined
+    || positionals.length > 2
+  ) {
+    throw new Error(USAGE);
+  }
+
+  const beforeFile = loadSave(beforePath);
+  const afterFile = loadSave(afterPath);
+
+  const itemChanges = diffAnalyses(
+    analyzeSaveData(beforeFile.save).analysis,
+    analyzeSaveData(afterFile.save).analysis,
   );
-} else {
-  printChanges();
+  const flagChanges = values.flags
+    ? diffRawFlags(beforeFile.rawSave, afterFile.rawSave)
+    : undefined;
+
+  console.log(
+    values.json
+      ? JSON.stringify(
+          {
+            flags: flagChanges ?? [],
+            items: itemChanges,
+          },
+          undefined,
+          2,
+        )
+      : formatChanges(itemChanges, flagChanges),
+  );
 }
+
+await runScript(main);

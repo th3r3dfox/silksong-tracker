@@ -3,82 +3,39 @@
 
 import { parseArgs } from "node:util";
 import { analyzeSaveData } from "../src/analysis/analyze-save.ts";
-import { getCategoryView } from "../src/analysis/category.ts";
-import { CATEGORY_GROUPS, getItemKey } from "../src/analysis/items.ts";
-import { formatPlayTime } from "../src/strings.ts";
-import { ACTS } from "../src/types/Act.ts";
+import { runScript } from "./cli.ts";
+import { formatAnalysis } from "./format-save.ts";
 import { loadSave } from "./load-save.ts";
 
-const STATUS_LABELS = {
-  done: "[x]",
-  inProgress: "[~]",
-  missing: "[ ]",
-} as const;
+const USAGE =
+  "Usage: npm run analyze -- <save.dat | save.json> [--missing] [--json]";
 
-const { values, positionals } = parseArgs({
-  options: {
-    json: {
-      default: false,
-      type: "boolean",
+function main() {
+  const { values, positionals } = parseArgs({
+    options: {
+      json: {
+        default: false,
+        type: "boolean",
+      },
+      missing: {
+        default: false,
+        type: "boolean",
+      },
     },
-    missing: {
-      default: false,
-      type: "boolean",
-    },
-  },
-  allowPositionals: true,
-});
+    allowPositionals: true,
+  });
 
-const [filePath] = positionals;
-if (filePath === undefined || positionals.length > 1) {
-  console.error(
-    "Usage: npm run analyze -- <save.dat | save.json> [--missing] [--json]",
+  const [filePath] = positionals;
+  if (filePath === undefined || positionals.length > 1) {
+    throw new Error(USAGE);
+  }
+
+  const { analysis } = analyzeSaveData(loadSave(filePath).save);
+  console.log(
+    values.json
+      ? JSON.stringify(analysis, undefined, 2)
+      : formatAnalysis(analysis, values.missing),
   );
-  process.exit(1);
 }
 
-const { save } = loadSave(filePath);
-const { analysis } = analyzeSaveData(save);
-
-function printAnalysis() {
-  const { mode, stats } = analysis;
-  if (stats !== undefined) {
-    console.log(
-      `Mode: ${mode}, completion: ${stats.completionPercent}%, play time: ${formatPlayTime(stats.playTimeSeconds)}, rosaries: ${stats.rosaries}, shell shards: ${stats.shellShards}`,
-    );
-  }
-
-  for (const { categories, title } of CATEGORY_GROUPS) {
-    console.log(`\n== ${title} ==`);
-
-    for (const category of categories) {
-      const { cards, obtained, total } = getCategoryView(
-        analysis,
-        category.items,
-        {
-          acts: ACTS,
-          showMissingOnly: false,
-        },
-      );
-
-      console.log(`\n${category.label} (${obtained}/${total})`);
-
-      for (const { item, result } of cards) {
-        if (values.missing && result.status === "done") {
-          continue;
-        }
-
-        const value = result.value === undefined ? "" : ` = ${result.value}`;
-        console.log(
-          `  ${STATUS_LABELS[result.status]} ${item.label} (${getItemKey(item)})${value}`,
-        );
-      }
-    }
-  }
-}
-
-if (values.json) {
-  console.log(JSON.stringify(analysis, undefined, 2));
-} else {
-  printAnalysis();
-}
+await runScript(main);
