@@ -9,7 +9,7 @@
   left: 0;
   top: 0;
   overflow-y: auto;
-  z-index: 20;
+  z-index: var(--z-sidebar);
 }
 
 #logo-link {

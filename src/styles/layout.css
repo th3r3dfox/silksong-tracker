@@ -6,7 +6,7 @@ main {
   box-sizing: border-box;
   background: var(--bg-1);
   color: var(--ink-2);
-  z-index: 3;
+  z-index: var(--z-main);
   scrollbar-width: thin;
   scrollbar-color: #555 #111;
   padding-top: var(--topbar-height);
@@ -51,7 +51,7 @@ main::-webkit-scrollbar-thumb:hover {
   transition:
     opacity 0.3s,
     transform 0.3s;
-  z-index: 1000;
+  z-index: var(--z-back-to-top);
   flex-direction: column;
   align-items: center;
 }

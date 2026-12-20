@@ -68,7 +68,7 @@
   backdrop-filter: blur(8px);
   overflow-y: auto;
   padding: 1.2rem 1.4rem;
-  z-index: 100;
+  z-index: var(--z-toc);
 }
 
 .toc-category {

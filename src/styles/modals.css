@@ -6,7 +6,7 @@
 
 .overlay {
   background: rgba(0, 0, 0, 0.7);
-  z-index: 999;
+  z-index: var(--z-overlay);
   position: fixed;
   inset: 0;
   display: flex;

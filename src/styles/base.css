@@ -22,7 +22,7 @@
   padding: 10px 18px;
   border-radius: 6px;
   font-size: 0.9rem;
-  z-index: 9999;
+  z-index: var(--z-toast);
   box-shadow: 0 0 6px rgba(0, 0, 0, 0.3);
 }
 
@@ -54,6 +54,18 @@
   --radius-sm: 10px;
 
   --topbar-height: 44px;
+
+  /* The layers of the page, from back to front. */
+  --z-main: 1;
+  --z-topbar: 2;
+  --z-sidebar: 3;
+  --z-toast: 4;
+
+  /* The layers inside of the main element, from back to front. */
+  --z-tab: 1;
+  --z-toc: 2;
+  --z-back-to-top: 3;
+  --z-overlay: 4;
 }
 
 html,
@@ -125,7 +137,7 @@ a:hover {
 
 .tab {
   position: relative;
-  z-index: 2;
+  z-index: var(--z-tab);
   display: block;
 }
 
