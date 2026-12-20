@@ -16,6 +16,9 @@ const mapViewer = z
   })
   .readonly();
 
+/** Where an item is on a map, as a fraction of the map's size. */
+export type MapPosition = z.infer<typeof mapViewer>;
+
 const itemBase = {
   act: z.literal(ACTS),
 

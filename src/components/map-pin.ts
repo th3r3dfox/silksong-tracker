@@ -1,9 +1,9 @@
 import { createImage } from "../app/elements.ts";
-import type { Item } from "../types/Item.ts";
+import type { MapPosition } from "../types/Item.ts";
 
 /** Creates a pin placed at the item's position on its map. */
 export function createMapPin(
-  mapViewer: NonNullable<Item["mapViewer"]>,
+  mapViewer: MapPosition,
   iconSrc: string,
   className: string,
 ): HTMLImageElement {

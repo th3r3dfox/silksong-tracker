@@ -1,4 +1,3 @@
-import { includes } from "complete-common";
 import type { SaveAnalysis } from "../analysis/analyze-save.ts";
 import { isObtainedIn, matchesMode } from "../analysis/category.ts";
 import { ALL_ITEMS } from "../analysis/items.ts";
@@ -9,17 +8,13 @@ import {
 } from "../app/elements.ts";
 import { getActiveAnalysis } from "../app/manual-marks.ts";
 import { worldMap } from "../app/page-elements.ts";
-import {
-  getAssetSrc,
-  getItemMap,
-  getWorldMapSrc,
-  WORLD_MAP_NAMES,
-  WORLD_MAPS,
-} from "../asset-paths.ts";
+import type { WorldMap } from "../asset-paths.ts";
+import { getAssetSrc, getItemMap } from "../asset-paths.ts";
 import { showItemModal } from "../components/item-modal.ts";
 import { createMapPin } from "../components/map-pin.ts";
 import { formatSlug, fuzzyMatch } from "../strings.ts";
 import type { Item } from "../types/Item.ts";
+import { getSelectedMap } from "./map-selector.ts";
 
 const showAllMapFilters = getHTMLElement("show-all-filters");
 const hideAllMapFilters = getHTMLElement("hide-all-filters");
@@ -27,22 +22,15 @@ const mapFilters = getHTMLElement("map-filters");
 const mapSearchCount = getHTMLElement("map-search-count");
 const mapSearch = getHTMLElementOfType("map-search", HTMLInputElement);
 const mapPinsOverlay = getHTMLElement("map-pins-overlay");
-const mapActSelector = getHTMLElementOfType(
-  "map-act-select",
-  HTMLSelectElement,
-);
 
 /** The checkbox of each map category, whose value is the category. */
 let categoryFilters: readonly HTMLInputElement[] = [];
 
 const pinItems = new WeakMap<Element, Item>();
 
-/** The name of the selected map. */
-let currentMap = "";
-
 /** The progress and the map that the current pins were rendered for. */
 let renderedFor:
-  | { readonly analysis: SaveAnalysis | undefined; readonly map: string }
+  | { readonly analysis: SaveAnalysis | undefined; readonly map: WorldMap }
   | undefined;
 
 /** Renders the pins again if the progress or the map changed since the last time. */
@@ -50,7 +38,7 @@ export function updateWorldMapPins(): void {
   if (
     renderedFor === undefined
     || renderedFor.analysis !== getActiveAnalysis()
-    || renderedFor.map !== currentMap
+    || renderedFor.map !== getSelectedMap()
   ) {
     renderWorldMapPins();
   }
@@ -68,9 +56,10 @@ function renderWorldMapPins() {
   );
 
   const analysis = getActiveAnalysis();
+  const selectedMap = getSelectedMap();
   renderedFor = {
     analysis,
-    map: currentMap,
+    map: selectedMap,
   };
   let matchCount = 0;
 
@@ -89,7 +78,7 @@ function renderWorldMapPins() {
 
     if (
       item.mapViewer === undefined
-      || getItemMap(item.mapViewer) !== currentMap
+      || getItemMap(item.mapViewer) !== selectedMap
     ) {
       continue;
     }
@@ -172,23 +161,4 @@ export function initWorldMapPins(): void {
 
   // The pins depend on which map image is shown.
   worldMap.addEventListener("load", updateWorldMapPins);
-
-  for (const name of WORLD_MAP_NAMES) {
-    const option = createElement("option", "", WORLD_MAPS[name].label);
-    option.value = name;
-    mapActSelector.append(option);
-  }
-  mapActSelector.addEventListener("change", showSelectedMap);
-  showSelectedMap();
-}
-
-function showSelectedMap() {
-  const { value } = mapActSelector;
-  if (!includes(WORLD_MAP_NAMES, value)) {
-    throw new Error(`The selected map was not valid: ${value}`);
-  }
-
-  currentMap = value;
-  worldMap.src = getWorldMapSrc(value);
-  worldMap.alt = `Map of Pharloom - ${WORLD_MAPS[value].label}`;
 }

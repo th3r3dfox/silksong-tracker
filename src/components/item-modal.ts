@@ -2,7 +2,7 @@ import { getItemResultIn } from "../analysis/category.ts";
 import { createElement, createImage, getHTMLElement } from "../app/elements.ts";
 import { getActiveAnalysis } from "../app/manual-marks.ts";
 import { getAssetSrc, getItemMap, getWorldMapSrc } from "../asset-paths.ts";
-import type { Item } from "../types/Item.ts";
+import type { Item, MapPosition } from "../types/Item.ts";
 import { createMapPin } from "./map-pin.ts";
 import { initModalClose } from "./modal.ts";
 import { attachPanZoom } from "./pan-zoom.ts";
@@ -51,7 +51,7 @@ function createSecretAreas(item: Item): readonly HTMLElement[] {
 }
 
 function createMapViewer(
-  mapViewer: NonNullable<Item["mapViewer"]>,
+  mapViewer: MapPosition,
   pinIconSrc: string,
   showPin: boolean,
 ): HTMLElement {

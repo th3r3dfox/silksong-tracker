@@ -1,5 +1,5 @@
 import { BASE_PATH } from "./constants.ts";
-import type { Item } from "./types/Item.ts";
+import type { MapPosition } from "./types/Item.ts";
 
 /** The maps of the Interactive Map tab, starting with the one that is shown first. */
 export const WORLD_MAPS = {
@@ -13,7 +13,7 @@ export const WORLD_MAPS = {
   },
 } as const;
 
-type WorldMap = keyof typeof WORLD_MAPS;
+export type WorldMap = keyof typeof WORLD_MAPS;
 
 export const WORLD_MAP_NAMES = Object.keys(WORLD_MAPS) as readonly WorldMap[];
 
@@ -27,8 +27,6 @@ export function getWorldMapSrc(worldMap: WorldMap): string {
 }
 
 /** Returns the map that the position of an item is on. */
-export function getItemMap(
-  mapViewer: NonNullable<Item["mapViewer"]>,
-): WorldMap {
+export function getItemMap(mapViewer: MapPosition): WorldMap {
   return mapViewer.map ?? "act3";
 }

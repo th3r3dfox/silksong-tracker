@@ -1,3 +1,5 @@
+import { clamp } from "complete-common";
+
 /** The position of content panned and zoomed inside a viewport, centered by default. */
 // The position is changed in place by the callers and the event listeners.
 // eslint-disable-next-line complete/type-declaration-immutability
@@ -56,9 +58,10 @@ export function attachPanZoom(
 
       const factor =
         event.deltaY < 0 ? WHEEL_ZOOM_FACTOR : 1 / WHEEL_ZOOM_FACTOR;
-      const newScale = Math.max(
+      const newScale = clamp(
+        view.scale * factor,
         options.getMinScale(),
-        Math.min(view.scale * factor, MAX_SCALE),
+        MAX_SCALE,
       );
 
       if (newScale !== view.scale) {
