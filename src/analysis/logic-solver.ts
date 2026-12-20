@@ -17,18 +17,21 @@ export interface IndexedLogic {
 
 export function indexLogic(logic: CompiledLogic): IndexedLogic {
   const dependents = logic.rules.map(() => new Set<number>());
-  const locationRules: number[] = [];
+  const locationRules = new Set<number>();
   for (const [ruleIndex, alternatives] of logic.rules.entries()) {
     for (const alternative of alternatives) {
       if (alternative.requiredLocations !== undefined) {
-        locationRules.push(ruleIndex);
+        locationRules.add(ruleIndex);
       }
       const symbols = [
         ...(alternative.allOf ?? []),
         ...(alternative.anyOf ?? []),
       ];
       for (const symbol of symbols) {
-        dependents[symbol - logic.leaves.length]?.add(ruleIndex);
+        // Only nodes can become reachable while solving: leaves are known from the start.
+        if (symbol >= logic.leaves.length) {
+          dependents[symbol - logic.leaves.length]?.add(ruleIndex);
+        }
       }
     }
   }
@@ -36,7 +39,12 @@ export function indexLogic(logic: CompiledLogic): IndexedLogic {
   return {
     logic,
     crestRequired: new Set(logic.crestRequiredLeaves),
-    ruleDependents: dependents.map((rules) => [...rules, ...locationRules]),
+    ruleDependents: dependents.map((rules) => {
+      for (const rule of locationRules) {
+        rules.add(rule);
+      }
+      return [...rules];
+    }),
   };
 }
 
@@ -64,14 +72,20 @@ export class LogicSolver {
       this.getCount(logic.silkspearLeaf) > 0
       && logic.silkspearCrestLeaves.some((symbol) => this.getCount(symbol) > 0);
     this.nodeValues = logic.rules.map(() => false);
+    this.solveNodes(ruleDependents);
+  }
 
-    // The least fixed point: every rule is checked once, then only the rules that depend on a node
-    // that has just been marked are checked again.
-    const queue = logic.rules.map((_alternatives, index) => index);
-    const queued = logic.rules.map(() => true);
+  /**
+   * Finds the least fixed point: every rule is checked once, then only the rules that depend on a
+   * node that has just been marked are checked again.
+   */
+  private solveNodes(ruleDependents: IndexedLogic["ruleDependents"]) {
+    const { rules } = this.logic;
+    const queue = rules.map((_alternatives, index) => index);
+    const queued = rules.map(() => true);
     for (let index = queue.pop(); index !== undefined; index = queue.pop()) {
       queued[index] = false;
-      const alternatives = logic.rules[index] ?? [];
+      const alternatives = rules[index] ?? [];
       if (
         this.nodeValues[index] === true
         || alternatives.every((alternative) => !this.isMet(alternative, []))
