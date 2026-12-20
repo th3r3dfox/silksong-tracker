@@ -106,12 +106,17 @@
   background: #242424;
   border: 1px solid #333;
   border-radius: 10px;
-  cursor: var(--cursor-image), default;
+  color: var(--accent);
+  font: inherit;
+  transition:
+    color 0.2s ease,
+    text-shadow 0.2s ease;
 }
 
 .pill:hover {
   background: #2a2a2a;
-  cursor: var(--cursor-image), pointer;
+  color: var(--accent-hover);
+  text-shadow: 0 0 8px rgba(197, 106, 45, 0.4);
 }
 
 #info-overlay {

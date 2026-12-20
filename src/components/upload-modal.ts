@@ -95,7 +95,7 @@ export function initUploadModal(): void {
   const pills = getHTMLElementsOfType(
     document,
     ".pill[data-platform]",
-    HTMLAnchorElement,
+    HTMLButtonElement,
   );
   for (const btn of pills) {
     btn.addEventListener("click", () => {

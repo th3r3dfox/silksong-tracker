@@ -92,11 +92,7 @@
   </head>
   <body>
     <aside class="sidebar">
-      <a
-        href="%BASE_URL%/"
-        id="logo-link"
-        style="text-decoration: none; color: inherit; cursor: pointer"
-      >
+      <a href="%BASE_URL%/" id="logo-link">
         <div class="sidebar-header">
           <img
             src="/assets/misc/favicon.png"
@@ -512,10 +508,18 @@
               <h4>Need help finding your save?</h4>
               <p class="muted">What do you play on?</p>
               <div class="platforms">
-                <a class="pill" data-platform="mac">Mac</a>
-                <a class="pill" data-platform="windows">Windows</a>
-                <a class="pill" data-platform="linux">Linux</a>
-                <a class="pill" data-platform="steam-cloud">Steam Cloud</a>
+                <button type="button" class="pill" data-platform="mac">
+                  Mac
+                </button>
+                <button type="button" class="pill" data-platform="windows">
+                  Windows
+                </button>
+                <button type="button" class="pill" data-platform="linux">
+                  Linux
+                </button>
+                <button type="button" class="pill" data-platform="steam-cloud">
+                  Steam Cloud
+                </button>
               </div>
             </div>
           </div>
