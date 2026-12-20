@@ -94,3 +94,16 @@ export const ALL_ITEMS: readonly Item[] = CATEGORY_GROUPS.flatMap(
 export function getItemKey(item: Item): string {
   return `${item.type}:${item.id}`;
 }
+
+/** The first item of each key, since an item can be listed in more than one data file. */
+export const UNIQUE_ITEMS: readonly Item[] = (() => {
+  const keys = new Set<string>();
+  return ALL_ITEMS.filter((item) => {
+    const key = getItemKey(item);
+    if (keys.has(key)) {
+      return false;
+    }
+    keys.add(key);
+    return true;
+  });
+})();

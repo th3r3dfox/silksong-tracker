@@ -4,7 +4,7 @@ import type { Item } from "../types/Item.ts";
 import type { Mode } from "../types/Mode.ts";
 import type { ItemResult } from "./evaluate-item.ts";
 import { evaluateItem } from "./evaluate-item.ts";
-import { ALL_ITEMS, getItemKey } from "./items.ts";
+import { getItemKey, UNIQUE_ITEMS } from "./items.ts";
 import type { SaveContext } from "./save-context.ts";
 
 interface SaveStats {
@@ -54,8 +54,8 @@ export function analyzeSave(save: SaveContext): SaveAnalysis {
   const { playerData } = save.saveData;
 
   const items: Record<string, ItemResult> = {};
-  for (const item of ALL_ITEMS) {
-    items[getItemKey(item)] ??= evaluateItem(item, save);
+  for (const item of UNIQUE_ITEMS) {
+    items[getItemKey(item)] = evaluateItem(item, save);
   }
 
   return {
@@ -90,9 +90,9 @@ export function analyzeManualMarks(
   saveAnalysis: SaveAnalysis | undefined,
 ): SaveAnalysis {
   const items: Record<string, ItemResult> = {};
-  for (const item of ALL_ITEMS) {
+  for (const item of UNIQUE_ITEMS) {
     const key = getItemKey(item);
-    items[key] ??= getManualResult(
+    items[key] = getManualResult(
       markedKeys.has(key),
       getItemResultIn(saveAnalysis, item),
     );

@@ -3,7 +3,7 @@ import logicJSON from "../data/logic/compiled.json" with { type: "json" };
 import leavesJSON from "../data/logic/leaves.json" with { type: "json" };
 import locationsJSON from "../data/logic/locations.json" with { type: "json" };
 import type { SaveAnalysis } from "./analyze-save.ts";
-import { ALL_ITEMS, getItemKey, getItemScene } from "./items.ts";
+import { getItemKey, getItemScene, UNIQUE_ITEMS } from "./items.ts";
 import type { BaseLeaf, CompiledLogic, Leaf } from "./logic-schema.ts";
 import { leafSchema, locationMapSchema } from "./logic-schema.ts";
 import { indexLogic, LogicSolver } from "./logic-solver.ts";
@@ -170,9 +170,9 @@ export function getOutOfReachItemKeys(
   const solver = new LogicSolver(INDEXED_LOGIC, counts);
   const outOfReach = new Set<string>();
 
-  for (const item of ALL_ITEMS) {
+  for (const item of UNIQUE_ITEMS) {
     const key = getItemKey(item);
-    if (items[key]?.countsAsObtained === true || outOfReach.has(key)) {
+    if (items[key]?.countsAsObtained === true) {
       continue;
     }
 
