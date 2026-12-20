@@ -22,15 +22,7 @@ const FIXTURES = {
 function getResults(saveData: SilksongSave) {
   const save = createSaveContext(saveData);
 
-  return (item: Item) => {
-    const { value, status, countsAsObtained } = evaluateItem(item, save);
-    return {
-      isAccepted: status === "inProgress",
-      isDone: status === "done",
-      unlocked: countsAsObtained,
-      value,
-    };
-  };
+  return (item: Item) => evaluateItem(item, save);
 }
 
 function findItem(predicate: (item: Item) => boolean): Item {
@@ -47,9 +39,9 @@ describe("baseline", () => {
       const getResult = getResults(save);
       const lines = new Set<string>();
       for (const item of ALL_ITEMS) {
-        const { isAccepted, isDone, unlocked } = getResult(item);
+        const { status, countsAsObtained } = getResult(item);
         lines.add(
-          `${getItemKey(item)} unlocked=${unlocked} done=${isDone} accepted=${isAccepted}`,
+          `${getItemKey(item)} unlocked=${countsAsObtained} done=${status === "done"} accepted=${status === "inProgress"}`,
         );
       }
 
@@ -90,9 +82,8 @@ describe("relic collected but not deposited", () => {
 
   test("counts toward the category total but is not done", () => {
     const result = getResults(save)(relic);
-    expect(result.unlocked).toBe(true);
-    expect(result.isDone).toBe(false);
-    expect(result.isAccepted).toBe(true);
+    expect(result.countsAsObtained).toBe(true);
+    expect(result.status).toBe("inProgress");
   });
 });
 
@@ -122,15 +113,14 @@ describe("journal entry", () => {
 
   test("is in progress below the required kills", () => {
     const result = withKills(required - 1);
-    expect(result.unlocked).toBe(false);
-    expect(result.isDone).toBe(false);
-    expect(result.isAccepted).toBe(true);
+    expect(result.countsAsObtained).toBe(false);
+    expect(result.status).toBe("inProgress");
   });
 
   test("is done at the required kills", () => {
     const result = withKills(required);
-    expect(result.unlocked).toBe(true);
-    expect(result.isDone).toBe(true);
+    expect(result.countsAsObtained).toBe(true);
+    expect(result.status).toBe("done");
   });
 });
 
@@ -141,12 +131,7 @@ describe("analyzeSave", () => {
       const getResult = getResults(save);
 
       for (const item of ALL_ITEMS) {
-        const expected = getResult(item);
-        const actual = analysis.items[getItemKey(item)];
-        expect(actual?.value).toStrictEqual(expected.value);
-        expect(actual?.countsAsObtained).toBe(expected.unlocked);
-        expect(actual?.status === "done").toBe(expected.isDone);
-        expect(actual?.status === "inProgress").toBe(expected.isAccepted);
+        expect(analysis.items[getItemKey(item)]).toStrictEqual(getResult(item));
       }
     });
   }
