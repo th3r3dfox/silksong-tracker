@@ -11,10 +11,6 @@ type CompletionCategory = Pick<
   "completionItemsNeeded" | "completionPercent"
 >;
 
-export function formatPercent(value: number): string {
-  return `${Number(value.toFixed(2))}%`;
-}
-
 /**
  * Returns how much an item adds to the in-game completion percentage, or undefined if its category
  * does not count. When a category needs several items for one upgrade (e.g. 4 mask shards for a

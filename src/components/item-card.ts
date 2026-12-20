@@ -1,8 +1,9 @@
 import type { CategoryCard } from "../analysis/category.ts";
-import { COMPLETION_PERCENTS, formatPercent } from "../analysis/completion.ts";
+import { COMPLETION_PERCENTS } from "../analysis/completion.ts";
 import { isToolUpgrade } from "../analysis/items.ts";
 import { createElement, createIcon } from "../app/elements.ts";
 import { getAssetSrc } from "../asset-paths.ts";
+import { formatPercent } from "../strings.ts";
 import { ACT_ROMAN_NUMERALS } from "../types/Act.ts";
 import type { Category } from "../types/Category.ts";
 import type { Item } from "../types/Item.ts";

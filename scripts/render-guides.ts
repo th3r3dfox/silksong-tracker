@@ -4,13 +4,10 @@ import { createHash } from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
 import { getItemArea } from "../src/analysis/areas.ts";
-import {
-  COMPLETION_PERCENTS,
-  formatPercent,
-} from "../src/analysis/completion.ts";
+import { COMPLETION_PERCENTS } from "../src/analysis/completion.ts";
 import { getAssetSrc } from "../src/asset-paths.ts";
 import { BASE_PATH } from "../src/constants.ts";
-import { escapeHTML } from "../src/strings.ts";
+import { escapeHTML, formatPercent } from "../src/strings.ts";
 import { ACT_ROMAN_NUMERALS } from "../src/types/Act.ts";
 import type { Item } from "../src/types/Item.ts";
 import type { Mode } from "../src/types/Mode.ts";

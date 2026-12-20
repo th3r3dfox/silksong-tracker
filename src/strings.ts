@@ -49,6 +49,11 @@ export function formatPlayTime(seconds: number): string {
   return `${hours}h ${minutes.toString().padStart(2, "0")}m`;
 }
 
+/** Formats a percentage with at most 2 decimals, such as 1.25 as "1.25%". */
+export function formatPercent(value: number): string {
+  return `${Number(value.toFixed(2))}%`;
+}
+
 /**
  * Matches a substring, or for patterns of 3 or more characters, the characters of the pattern in
  * order within a short span of the text. `pattern` must already be in lower case.
