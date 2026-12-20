@@ -228,7 +228,12 @@ function evaluateStatus(
     }
 
     case "materium": {
-      return doneIf(isMateriumCollected(item, save));
+      if (isMateriumCollected(item, save)) {
+        return DONE;
+      }
+      // The souls of the Soul Snare wish are carried as collectables until the wish is completed.
+      const amount = getCollectableAmount(save, item.flag) ?? 0;
+      return amount > 0 ? COLLECTED : MISSING;
     }
 
     case "device": {

@@ -87,6 +87,39 @@ describe("relic collected but not deposited", () => {
   });
 });
 
+describe("soul carried before the Soul Snare wish is completed", () => {
+  const soul = findItem(
+    (item) =>
+      item.type === "materium" && item.id === "materium-snare-soul-swamp-bug",
+  );
+
+  function withAmount(amount: number) {
+    const save = createSaveWith({
+      Collectables: {
+        savedData: [
+          {
+            Data: {
+              Amount: amount,
+            },
+            Name: soul.type === "materium" ? soul.flag : "",
+          },
+        ],
+      },
+    });
+    return getResults(save)(soul);
+  }
+
+  test("counts toward the category total but is not done", () => {
+    const result = withAmount(1);
+    expect(result.countsAsObtained).toBe(true);
+    expect(result.status).toBe("inProgress");
+  });
+
+  test("is missing when it is not carried and the wish is not completed", () => {
+    expect(withAmount(0).status).toBe("missing");
+  });
+});
+
 describe("journal entry", () => {
   const entry = findItem(
     (item) => item.type === "journal" && item.required > 1,
