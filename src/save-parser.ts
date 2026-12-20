@@ -27,8 +27,14 @@ const journalEntry = z
   })
   .readonly();
 
-/** A number in older saves and a string in newer ones. */
-const permadeathMode = z.literal([0, 1, 2, 3, "Off", "On", "Dead"]);
+// The permadeath mode is a number in older saves and a string in newer ones.
+const NORMAL_PERMADEATH_MODES = [0, "Off"] as const;
+export const STEEL_SOUL_PERMADEATH_MODES = [1, 2, 3, "On", "Dead"] as const;
+
+const permadeathMode = z.literal([
+  ...NORMAL_PERMADEATH_MODES,
+  ...STEEL_SOUL_PERMADEATH_MODES,
+]);
 
 const playerData = z
   .looseObject({

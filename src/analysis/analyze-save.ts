@@ -1,6 +1,7 @@
 import type { ReadonlyRecord } from "complete-common";
 import { includes } from "complete-common";
 import type { SilksongSave } from "../save-parser.ts";
+import { STEEL_SOUL_PERMADEATH_MODES } from "../save-parser.ts";
 import type { Item } from "../types/Item.ts";
 import type { Mode } from "../types/Mode.ts";
 import type { ItemResult } from "./evaluate-item.ts";
@@ -23,8 +24,6 @@ export interface SaveAnalysis {
   /** Keyed by `getItemKey`. */
   readonly items: ReadonlyRecord<string, ItemResult>;
 }
-
-const STEEL_SOUL_MODES = [1, 2, 3, "On", "Dead"] as const;
 
 /** The result of an item in an analysis, or its result before any save is loaded. */
 export function getItemResultIn(
@@ -61,7 +60,7 @@ function analyzeSave(save: SaveContext): SaveAnalysis {
   }
 
   return {
-    mode: includes(STEEL_SOUL_MODES, playerData.permadeathMode)
+    mode: includes(STEEL_SOUL_PERMADEATH_MODES, playerData.permadeathMode)
       ? "steel"
       : "normal",
     stats: {
