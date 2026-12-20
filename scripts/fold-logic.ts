@@ -82,30 +82,23 @@ export class FoldedLogic {
       }
     }
 
+    // A new constant can make other groups constant, so fold again until nothing changes. The
+    // groups of the last pass were folded with every constant.
     let changed = true;
     while (changed) {
       changed = false;
+      this.graph.clear();
       for (const [name, group] of Object.entries(this.abstractRequirements)) {
         if (this.constants.has(name) || SAVE_OPTIONS.has(name)) {
           continue;
         }
         const result = this.foldGroup(group.alternatives);
-        if (typeof result !== "boolean") {
-          continue;
+        if (typeof result === "boolean") {
+          this.constants.set(name, result);
+          changed = true;
+        } else {
+          this.graph.set(name, result);
         }
-
-        this.constants.set(name, result);
-        changed = true;
-      }
-    }
-
-    for (const [name, group] of Object.entries(this.abstractRequirements)) {
-      if (this.constants.has(name) || SAVE_OPTIONS.has(name)) {
-        continue;
-      }
-      const result = this.foldGroup(group.alternatives);
-      if (typeof result !== "boolean") {
-        this.graph.set(name, result);
       }
     }
   }
