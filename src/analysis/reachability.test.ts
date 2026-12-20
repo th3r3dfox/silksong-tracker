@@ -15,6 +15,7 @@ import {
   getLogicLeaves,
   getOutOfReachItemKeys,
 } from "./reachability.ts";
+import { flagItem } from "./test-fixtures.ts";
 
 function getKey(id: string): string {
   const item = ALL_ITEMS.find((element) => element.id === id);
@@ -147,19 +148,9 @@ function analysisWith(obtainedKeys: readonly string[]): SaveAnalysis {
 }
 
 describe("findOutOfReachKeys", () => {
-  const dash = {
-    act: 1,
-    description: "",
-    flag: "dash",
-    icon: "icon.png",
-    id: "dash",
-    label: "dash",
-    link: "https://example.com",
-    type: "flag",
-  } as const satisfies Item;
   const data = {
     items: [
-      dash,
+      flagItem("dash"),
       sceneItem("start", "Room_Start"),
       sceneItem("far", "Room_Far"),
       sceneItem("chest", "Room_Start"),

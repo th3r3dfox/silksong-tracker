@@ -8,6 +8,44 @@ import { ALL_ITEMS, getItemKey } from "./items.ts";
  * progress or done), so every item type and its edge cases show up without committing real saves.
  */
 
+type ItemOfType<Type extends Item["type"]> = Extract<Item, { type: Type }>;
+
+/** A flag item that is not in the data files, with any of its fields replaced. */
+export function flagItem(id: string, extra: Partial<Item> = {}): Item {
+  return {
+    act: 1,
+    description: "",
+    flag: id,
+    icon: "icon.png",
+    id,
+    label: id,
+    link: "https://example.com",
+    type: "flag",
+    ...extra,
+  } as Item;
+}
+
+function isItemOfType<Type extends Item["type"]>(
+  item: Item,
+  type: Type,
+): item is ItemOfType<Type> {
+  return item.type === type;
+}
+
+/** Returns the first item of the data files with a type that matches. */
+export function findItem<Type extends Item["type"]>(
+  type: Type,
+  predicate: (item: ItemOfType<Type>) => boolean = () => true,
+): ItemOfType<Type> {
+  for (const item of ALL_ITEMS) {
+    if (isItemOfType(item, type) && predicate(item)) {
+      return item;
+    }
+  }
+
+  throw new Error(`No item of type "${type}" matched.`);
+}
+
 interface SavedDataEntry {
   Name: string;
   Data: Record<string, unknown>;

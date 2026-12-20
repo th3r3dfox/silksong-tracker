@@ -1,19 +1,6 @@
 import { describe, expect, test } from "vitest";
-import type { Item } from "../types/Item.ts";
 import { getCategoryCompletion } from "./completion.ts";
-
-function flagItem(id: string, extra: Partial<Item> = {}): Item {
-  return {
-    act: 1,
-    flag: id,
-    icon: "icon.png",
-    id,
-    label: id,
-    link: "https://example.com",
-    type: "flag",
-    ...extra,
-  } as Item;
-}
+import { flagItem } from "./test-fixtures.ts";
 
 describe("getCategoryCompletion", () => {
   test("counts the items of a group once", () => {

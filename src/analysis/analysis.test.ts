@@ -10,7 +10,7 @@ import {
 import { evaluateItem } from "./evaluate-item.ts";
 import { ALL_ITEMS, getItemKey } from "./items.ts";
 import { createSaveContext } from "./save-context.ts";
-import { createSyntheticSave } from "./test-fixtures.ts";
+import { createSyntheticSave, findItem } from "./test-fixtures.ts";
 
 const FIXTURES = {
   empty: createSyntheticSave(undefined),
@@ -23,14 +23,6 @@ function getResults(saveData: SilksongSave) {
   const save = createSaveContext(saveData);
 
   return (item: Item) => evaluateItem(item, save);
-}
-
-function findItem(predicate: (item: Item) => boolean): Item {
-  const item = ALL_ITEMS.find((element) => predicate(element));
-  if (item === undefined) {
-    throw new Error("No item matched.");
-  }
-  return item;
 }
 
 describe("baseline", () => {
@@ -66,7 +58,7 @@ function createSaveWith(
 }
 
 describe("relic collected but not deposited", () => {
-  const relic = findItem((item) => item.type === "relic");
+  const relic = findItem("relic");
   const save = createSaveWith({
     Relics: {
       savedData: [
@@ -74,7 +66,7 @@ describe("relic collected but not deposited", () => {
           Data: {
             IsCollected: true,
           },
-          Name: relic.type === "relic" ? relic.flag : "",
+          Name: relic.flag,
         },
       ],
     },
@@ -89,8 +81,8 @@ describe("relic collected but not deposited", () => {
 
 describe("soul carried before the Soul Snare wish is completed", () => {
   const soul = findItem(
-    (item) =>
-      item.type === "materium" && item.id === "materium-snare-soul-swamp-bug",
+    "materium",
+    (item) => item.id === "materium-snare-soul-swamp-bug",
   );
 
   function withAmount(amount: number) {
@@ -101,7 +93,7 @@ describe("soul carried before the Soul Snare wish is completed", () => {
             Data: {
               Amount: amount,
             },
-            Name: soul.type === "materium" ? soul.flag : "",
+            Name: soul.flag,
           },
         ],
       },
@@ -121,11 +113,8 @@ describe("soul carried before the Soul Snare wish is completed", () => {
 });
 
 describe("journal entry", () => {
-  const entry = findItem(
-    (item) => item.type === "journal" && item.required > 1,
-  );
-  const flag = entry.type === "journal" ? entry.flag : "";
-  const required = entry.type === "journal" ? entry.required : 0;
+  const entry = findItem("journal", (item) => item.required > 1);
+  const { flag, required } = entry;
 
   function withKills(kills: number) {
     const save = createSaveWith({

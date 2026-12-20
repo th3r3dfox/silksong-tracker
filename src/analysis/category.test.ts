@@ -5,19 +5,7 @@ import { matchesMode } from "./analyze-save.ts";
 import { getCategoryView } from "./category.ts";
 import type { ItemResult } from "./evaluate-item.ts";
 import { getItemKey } from "./items.ts";
-
-function flagItem(id: string, extra: Partial<Item> = {}): Item {
-  return {
-    act: 1,
-    flag: id,
-    icon: "",
-    id,
-    label: id,
-    link: "",
-    type: "flag",
-    ...extra,
-  } as Item;
-}
+import { flagItem } from "./test-fixtures.ts";
 
 function analysisWith(
   results: ReadonlyArray<[Item, ItemResult["status"], boolean?]>,
