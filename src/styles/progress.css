@@ -320,6 +320,12 @@
   padding-right: 1.5rem;
 }
 
+.progress-empty {
+  margin-top: 2rem;
+  text-align: center;
+  color: var(--ink-3);
+}
+
 .category-header {
   display: flex;
   gap: 10px;

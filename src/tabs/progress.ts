@@ -26,17 +26,26 @@ import {
 } from "./category-section.ts";
 
 const allProgressGrid = getHTMLElement("allprogress-grid");
+const allProgressEmpty = getHTMLElement("allprogress-empty");
 
 // The blocks are mutable.
 // eslint-disable-next-line complete/type-declaration-immutability
 interface RenderedSection {
   readonly itemKeys: ReadonlySet<string>;
   readonly block: VirtualBlock;
+  readonly tocSection: TocSection;
 }
 
-let renderedSections: RenderedSection[] = [];
+// eslint-disable-next-line complete/type-declaration-immutability
+interface RenderedGroup {
+  readonly heading: HTMLElement;
+  /** Only the categories that had something to show when the tab was rendered. */
+  readonly sections: readonly RenderedSection[];
+}
 
-/** The table of contents link of each category heading. */
+let renderedGroups: readonly RenderedGroup[] = [];
+
+/** The table of contents link of each group and category heading. */
 let tocLinks: ReadonlyMap<HTMLElement, HTMLAnchorElement> = new Map();
 
 function updateTocLink(heading: HTMLElement, text: string, isHidden: boolean) {
@@ -49,16 +58,27 @@ function updateTocLink(heading: HTMLElement, text: string, isHidden: boolean) {
   tocLink.parentElement?.classList.toggle("hidden", isHidden);
 }
 
+/** Hides the groups with nothing to show, and shows a message if that is all of them. */
+function updateGroupVisibility() {
+  let isEmpty = true;
+  for (const { heading, sections } of renderedGroups) {
+    const isHidden = sections.every(({ block }) => block.cardCount === 0);
+    heading.classList.toggle("hidden", isHidden);
+    tocLinks.get(heading)?.parentElement?.classList.toggle("hidden", isHidden);
+    isEmpty &&= isHidden;
+  }
+  allProgressEmpty.classList.toggle("hidden", !isEmpty);
+}
+
 /**
- * Adds the section of a category to the page and registers it to be updated when an item is
- * toggled.
+ * Adds the section of a category to the page.
  *
  * @returns Undefined if the filters leave nothing to show in the category.
  */
 function addCategorySection(
   category: Category,
   viewOptions: ViewOptions,
-): TocSection | undefined {
+): RenderedSection | undefined {
   const categorySection = createCategorySection(category);
   const { section, heading, subgrid } = categorySection;
 
@@ -78,17 +98,17 @@ function addCategorySection(
     return undefined;
   }
 
-  renderedSections.push({
-    itemKeys: new Set(category.items.map((item) => getItemKey(item))),
-    block,
-  });
   allProgressGrid.append(section);
   observeVirtualBlock(block);
 
   return {
-    heading,
-    label: category.label,
-    text: tocText,
+    itemKeys: new Set(category.items.map((item) => getItemKey(item))),
+    block,
+    tocSection: {
+      heading,
+      label: category.label,
+      text: tocText,
+    },
   };
 }
 
@@ -100,26 +120,30 @@ export function updateTabProgress(): void {
     spoilerOn: isShowSpoilers(),
   };
   allProgressGrid.replaceChildren();
-  renderedSections = [];
   tocLinks = new Map();
   resetVirtualBlocks();
 
+  const groups: RenderedGroup[] = [];
   const tocGroups: TocGroup[] = [];
 
   for (const { categories, title } of CATEGORY_GROUPS) {
     const categoryHeader = createElement("h2", "category-header", title);
     allProgressGrid.append(categoryHeader);
 
-    const sections: TocSection[] = [];
+    const sections: RenderedSection[] = [];
     for (const category of categories) {
-      const tocSection = addCategorySection(category, viewOptions);
-      if (tocSection !== undefined) {
-        sections.push(tocSection);
+      const section = addCategorySection(category, viewOptions);
+      if (section !== undefined) {
+        sections.push(section);
       }
     }
 
-    tocGroups.push({
+    groups.push({
+      heading: categoryHeader,
       sections,
+    });
+    tocGroups.push({
+      sections: sections.map(({ tocSection }) => tocSection),
       heading: categoryHeader,
       label: title,
     });
@@ -127,7 +151,9 @@ export function updateTabProgress(): void {
 
   estimateVirtualBlockHeights();
 
+  renderedGroups = groups;
   tocLinks = buildTOC(tocGroups);
+  updateGroupVisibility();
 }
 
 function onManualToggle(item: Item) {
@@ -145,11 +171,14 @@ function onManualToggle(item: Item) {
 }
 
 function updateSections(shouldUpdate: (section: RenderedSection) => boolean) {
-  for (const section of renderedSections) {
-    if (shouldUpdate(section)) {
-      renderVirtualBlock(section.block);
+  for (const { sections } of renderedGroups) {
+    for (const section of sections) {
+      if (shouldUpdate(section)) {
+        renderVirtualBlock(section.block);
+      }
     }
   }
+  updateGroupVisibility();
 }
 
 export function initProgressTab(): void {
