@@ -1,5 +1,8 @@
 import type { SilksongSave } from "../save-parser.ts";
-import { parseSilksongSave } from "../save-parser.ts";
+import {
+  parseSilksongSave,
+  REQUIRED_SAVED_DATA_LISTS,
+} from "../save-parser.ts";
 import type { Item } from "../types/Item.ts";
 import { ALL_ITEMS, getItemKey } from "./items.ts";
 
@@ -323,16 +326,7 @@ export function createSyntheticSave(
     geoRocks: [],
   };
 
-  for (const key of [
-    "Collectables",
-    "MateriumCollected",
-    "MementosDeposited",
-    "QuestCompletionData",
-    "ReelbugsDeposited",
-    "Relics",
-    "ToolEquips",
-    "Tools",
-  ]) {
+  for (const key of REQUIRED_SAVED_DATA_LISTS) {
     save.savedData(key);
   }
 

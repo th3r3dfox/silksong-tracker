@@ -36,9 +36,24 @@ const permadeathMode = z.literal([
   ...STEEL_SOUL_PERMADEATH_MODES,
 ]);
 
+/** The lists of named entries of the player data that every save has. */
+const requiredSavedDataLists = {
+  Collectables: objectWithSavedData,
+  MateriumCollected: objectWithSavedData,
+  MementosDeposited: objectWithSavedData,
+  QuestCompletionData: objectWithSavedData,
+  Relics: objectWithSavedData,
+  ToolEquips: objectWithSavedData,
+  Tools: objectWithSavedData,
+} as const;
+
+export const REQUIRED_SAVED_DATA_LISTS = Object.keys(
+  requiredSavedDataLists,
+) as ReadonlyArray<keyof typeof requiredSavedDataLists>;
+
 const playerData = z
   .looseObject({
-    Collectables: objectWithSavedData,
+    ...requiredSavedDataLists,
     completionPercentage: z.int(),
     EnemyJournalKillData: z
       .looseObject({
@@ -46,20 +61,14 @@ const playerData = z
       })
       .readonly(),
     geo: z.int(),
-    MateriumCollected: objectWithSavedData,
-    MementosDeposited: objectWithSavedData,
     permadeathMode: permadeathMode.optional(),
     playTime: z.number(),
-    QuestCompletionData: objectWithSavedData,
 
     /** Missing from saves made before the Sea of Sorrow update. */
     ReelbugsDeposited: objectWithSavedData.optional(),
 
-    Relics: objectWithSavedData,
     scenesVisited: z.array(z.string()).readonly(),
     ShellShards: z.int(),
-    ToolEquips: objectWithSavedData,
-    Tools: objectWithSavedData,
   })
   .readonly();
 
