@@ -61,6 +61,25 @@ export default defineConfig(
     },
   },
 
+  // The app state and helpers are used by the components and the tabs, not the other way around.
+  {
+    files: ["src/app/**/*.ts"],
+    rules: {
+      "no-restricted-imports": [
+        "warn",
+        {
+          patterns: [
+            {
+              message:
+                "App code must not depend on the components or the tabs.",
+              regex: "(^|/)(components|tabs)/",
+            },
+          ],
+        },
+      ],
+    },
+  },
+
   {
     files: ["**/*.test.ts"],
     rules: {

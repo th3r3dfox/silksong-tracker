@@ -14,13 +14,9 @@ import {
   hasReadPermission,
   pickSaveFileHandle,
 } from "../app/file-system-access.ts";
-import {
-  clearLoadedSave,
-  readSaveFile,
-  showSave,
-  uploadSaveFile,
-} from "../app/save-data.ts";
+import { clearLoadedSave, readSaveFile, showSave } from "../app/save-data.ts";
 import { runInBackground, showToast } from "../app/utils.ts";
+import { uploadSaveFile } from "./upload-save-file.ts";
 
 /** How often the save file is checked for changes. */
 const POLL_INTERVAL_MS = 2000;

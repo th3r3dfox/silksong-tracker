@@ -1,4 +1,3 @@
-import { initRenderTab, renderActiveTab } from "./app/render-tab.ts";
 import { initActsDropdown } from "./components/acts-dropdown.ts";
 import { initAreaFilter } from "./components/area-filter.ts";
 import { initBackToTop } from "./components/back-to-top.ts";
@@ -18,6 +17,7 @@ import { initUploadSave } from "./components/upload-save.ts";
 import { initMapTab } from "./tabs/map.ts";
 import { initProgressTab } from "./tabs/progress.ts";
 import { initRawSaveData } from "./tabs/raw-save.ts";
+import { initRenderTab, renderActiveTab } from "./tabs/render-tab.ts";
 
 function main() {
   document.addEventListener("DOMContentLoaded", () => {

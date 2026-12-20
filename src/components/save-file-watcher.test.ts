@@ -39,11 +39,13 @@ vi.mock("../app/save-data.ts", () => ({
   clearLoadedSave: mocks.clearLoadedSave,
   readSaveFile: mocks.readSaveFile,
   showSave: mocks.showSave,
-  uploadSaveFile: mocks.uploadSaveFile,
 }));
 vi.mock("../app/utils.ts", () => ({
   runInBackground: async (promise: Promise<unknown>) => await promise,
   showToast: mocks.showToast,
+}));
+vi.mock("./upload-save-file.ts", () => ({
+  uploadSaveFile: mocks.uploadSaveFile,
 }));
 
 class FakeHandle {

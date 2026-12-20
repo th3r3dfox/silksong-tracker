@@ -1,9 +1,5 @@
 import { analyzeSave } from "../analysis/analyze-save.ts";
 import { createSaveContext } from "../analysis/save-context.ts";
-import {
-  hideUploadOverlay,
-  showUploadOverlay,
-} from "../components/upload-overlay.ts";
 import { readSilksongSave } from "../save-parser.ts";
 import { refreshProgress } from "./events.ts";
 import { mainElement } from "./page-elements.ts";
@@ -53,28 +49,6 @@ export function showSave(save: LoadedSave, message: string): void {
   });
 
   showToast(message);
-}
-
-/**
- * Loads a file that the user chose, and closes the upload window if it is a valid save.
- *
- * @returns Whether the save was loaded.
- */
-export async function uploadSaveFile(file: File | undefined): Promise<boolean> {
-  const { save, error } =
-    file === undefined
-      ? { error: "No file selected." }
-      : await readSaveFile(file);
-
-  if (save === undefined) {
-    showToast(error);
-    showUploadOverlay();
-    return false;
-  }
-
-  showSave(save, "Save file loaded successfully!");
-  hideUploadOverlay();
-  return true;
 }
 
 /** Clears the progress of the loaded save, but not the manual marks. */

@@ -1,10 +1,10 @@
 import { assertDefined } from "complete-common";
-import { updateTabCredits } from "../tabs/credits.ts";
-import { updateTabMap } from "../tabs/map.ts";
-import { updateTabProgress } from "../tabs/progress.ts";
-import { updateTabRawSaveData } from "../tabs/raw-save.ts";
-import { onRenderRequested } from "./events.ts";
-import { runInBackground } from "./utils.ts";
+import { onRenderRequested } from "../app/events.ts";
+import { runInBackground } from "../app/utils.ts";
+import { updateTabCredits } from "./credits.ts";
+import { updateTabMap } from "./map.ts";
+import { updateTabProgress } from "./progress.ts";
+import { updateTabRawSaveData } from "./raw-save.ts";
 
 const TAB_TO_UPDATE_FUNCTION = {
   allprogress: updateTabProgress,
