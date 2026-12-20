@@ -10,28 +10,37 @@ import Utf8 from "crypto-js/enc-utf8.js";
 import ECB from "crypto-js/mode-ecb.js";
 import Pkcs7 from "crypto-js/pad-pkcs7.js";
 
-const CSHARP_HEADER = new Uint8Array([
+/** Every save is a string serialized by the C# BinaryFormatter, which starts with this header. */
+export const SAVE_HEADER = new Uint8Array([
   0, 1, 0, 0, 0, 255, 255, 255, 255, 1, 0, 0, 0, 0, 0, 0, 0, 6, 1, 0, 0, 0,
 ]);
 
+/** The BinaryFormatter "MessageEnd" record, which ends the file. */
+export const SAVE_FOOTER = new Uint8Array([11]);
+
 /** The AES key used by Silksong to encrypt saves. */
-const AES_KEY_STRING = "UKu52ePUBwetZ9wNX88o54dnfKRu0T1l";
+export const AES_KEY = "UKu52ePUBwetZ9wNX88o54dnfKRu0T1l";
 
-/** Removes the header and length prefix from the .dat file. */
+function hasSaveHeader(bytes: Uint8Array): boolean {
+  return SAVE_HEADER.every((byte, i) => bytes[i] === byte);
+}
+
+/** Removes the header, the length prefix of the string and the footer from the .dat file. */
 function removeHeader(bytes: Uint8Array) {
-  const withoutHeader = bytes.subarray(CSHARP_HEADER.length, -1);
-
-  let lengthCount = 0;
-  for (let i = 0; i < 5; i++) {
-    lengthCount++;
-    const byte = withoutHeader[i];
-    // eslint-disable-next-line no-bitwise
-    if (byte !== undefined && (byte & 0x80) === 0) {
-      break;
-    }
+  if (!hasSaveHeader(bytes)) {
+    throw new Error("Not a Silksong save file.");
   }
 
-  return withoutHeader.subarray(lengthCount);
+  const withoutHeader = bytes.subarray(SAVE_HEADER.length, -SAVE_FOOTER.length);
+
+  // C# stores the length of a string 7 bits at a time, with the high bit set on all but the last.
+  let lastPrefixByte = 0;
+  // eslint-disable-next-line no-bitwise
+  while (((withoutHeader[lastPrefixByte] ?? 0) & 0x80) !== 0) {
+    lastPrefixByte++;
+  }
+
+  return withoutHeader.subarray(lastPrefixByte + 1);
 }
 
 function decryptSave(arrayBuffer: ArrayBuffer): unknown {
@@ -40,21 +49,16 @@ function decryptSave(arrayBuffer: ArrayBuffer): unknown {
   // Step 1: Remove Unity/C# header
   const bytesWithoutHeader = removeHeader(bytes);
 
-  // Step 2: Convert to base64 string (chunked for safety)
-  let b64String = "";
-  const CHUNK_SIZE = 0x80_00;
-  for (let i = 0; i < bytesWithoutHeader.length; i += CHUNK_SIZE) {
-    b64String += String.fromCodePoint(
-      ...bytesWithoutHeader.slice(i, i + CHUNK_SIZE),
-    );
-  }
+  // Step 2: The string is Base64 text, so it is ASCII
+  const textDecoder = new TextDecoder();
+  const b64String = textDecoder.decode(bytesWithoutHeader);
 
   // Step 3: Decrypt AES ECB PKCS7
   const encryptedWords = Base64.parse(b64String);
   const cipherParams = CryptoJS.lib.CipherParams.create({
     ciphertext: encryptedWords,
   });
-  const key = Utf8.parse(AES_KEY_STRING);
+  const key = Utf8.parse(AES_KEY);
 
   const decrypted = AES.decrypt(cipherParams, key, {
     mode: ECB,
