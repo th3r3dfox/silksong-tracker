@@ -7,8 +7,6 @@ import { evaluateItem } from "./evaluate-item.ts";
 import { ALL_ITEMS, getItemKey } from "./items.ts";
 import type { SaveContext } from "./save-context.ts";
 
-export type { ItemResult } from "./evaluate-item.ts";
-
 interface SaveStats {
   readonly completionPercent: number;
   readonly playTimeSeconds: number;

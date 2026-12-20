@@ -17,7 +17,7 @@ import { getAreaFilter } from "../components/area-filter.ts";
 import { createItemCard, initItemCardEvents } from "../components/item-card.ts";
 import { isShowOnlyMissing } from "../components/show-only-missing.ts";
 import { isShowSpoilers } from "../components/show-spoilers.ts";
-import type { TocGroup } from "../components/toc.ts";
+import type { TocGroup, TocSection } from "../components/toc.ts";
 import { buildTOC } from "../components/toc.ts";
 import type { VirtualBlock } from "../components/virtual-blocks.ts";
 import {
@@ -163,7 +163,7 @@ function updateCategorySection(
 function addCategorySection(
   category: Category,
   viewOptions: ViewOptions,
-): TocGroup["sections"][number] | undefined {
+): TocSection | undefined {
   const categorySection = createCategorySection(category);
   const { section, heading, subgrid } = categorySection;
 
@@ -207,7 +207,7 @@ export function updateTabProgress(): void {
     const categoryHeader = createElement("h2", "category-header", title);
     allProgressGrid.append(categoryHeader);
 
-    const sections: Array<TocGroup["sections"][number]> = [];
+    const sections: TocSection[] = [];
     for (const category of categories) {
       const tocSection = addCategorySection(category, viewOptions);
       if (tocSection !== undefined) {

@@ -1,6 +1,7 @@
 import type { ReadonlyRecord } from "complete-common";
 import { isArray, isObject } from "complete-common";
-import type { ItemResult, SaveAnalysis } from "./analyze-save.ts";
+import type { SaveAnalysis } from "./analyze-save.ts";
+import type { ItemResult } from "./evaluate-item.ts";
 
 interface Change<T> {
   readonly key: string;

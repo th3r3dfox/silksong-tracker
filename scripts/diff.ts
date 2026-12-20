@@ -3,9 +3,9 @@
 // [--flags] [--json]
 
 import { parseArgs } from "node:util";
-import type { ItemResult } from "../src/analysis/analyze-save.ts";
 import { analyzeSave } from "../src/analysis/analyze-save.ts";
 import { diffAnalyses, diffRawFlags } from "../src/analysis/diff.ts";
+import type { ItemResult } from "../src/analysis/evaluate-item.ts";
 import { ALL_ITEMS, getItemKey } from "../src/analysis/items.ts";
 import { createSaveContext } from "../src/analysis/save-context.ts";
 import { loadSave } from "./load-save.ts";

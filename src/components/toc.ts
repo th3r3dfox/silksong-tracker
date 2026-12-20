@@ -3,7 +3,7 @@ import { createHeadingId } from "../strings.ts";
 
 // DOM elements are mutable.
 // eslint-disable-next-line complete/type-declaration-immutability
-interface TocSection {
+export interface TocSection {
   readonly heading: HTMLElement;
   /** The text of the heading without its progress, which the ID is created from. */
   readonly label: string;

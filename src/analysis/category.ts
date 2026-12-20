@@ -1,10 +1,11 @@
 import type { Act } from "../types/Act.ts";
 import type { Category } from "../types/Category.ts";
 import type { Item } from "../types/Item.ts";
-import type { ItemResult, SaveAnalysis } from "./analyze-save.ts";
+import type { SaveAnalysis } from "./analyze-save.ts";
 import { getResultWithoutSave } from "./analyze-save.ts";
 import { getItemArea } from "./areas.ts";
 import { getCategoryCompletion } from "./completion.ts";
+import type { ItemResult } from "./evaluate-item.ts";
 import { sumByGroup } from "./groups.ts";
 import { getItemKey, isToolUpgrade } from "./items.ts";
 
