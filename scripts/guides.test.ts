@@ -1,6 +1,6 @@
 import { describe, expect, test } from "vitest";
 import { DATA_FILES } from "../src/analysis/items.ts";
-import { countItems, getGuides } from "./guides.ts";
+import { countItems, getGuides, MIN_ITEMS } from "./guides.ts";
 
 const GUIDES = getGuides();
 
@@ -32,7 +32,7 @@ describe("getGuides", () => {
     expect(GUIDES.map(({ label }) => label)).not.toContain("Materium");
     expect(
       Math.min(...GUIDES.map((guide) => countItems(guide))),
-    ).toBeGreaterThanOrEqual(3);
+    ).toBeGreaterThanOrEqual(MIN_ITEMS);
   });
 
   test("has the completion total of a category that counts towards it", () => {

@@ -22,7 +22,8 @@ export interface Guide {
   }>;
 }
 
-const MIN_ITEMS = 3;
+/** The fewest items that a guide of a single category can have. */
+export const MIN_ITEMS = 3;
 
 // Categories that are not a list of things to find in the world.
 const EXCLUDED_CATEGORIES = new ReadonlySet<string>(["Materium"]);
