@@ -50,4 +50,20 @@ describe("getCategoryCompletion", () => {
       total: 1.25,
     });
   });
+
+  test("does not count items worth nothing toward an upgrade", () => {
+    const shards = ["a", "b", "c"].map((id) => flagItem(id));
+    const starting = flagItem("starting", { completionPercent: 0 });
+    const category = {
+      completionItemsNeeded: 4,
+      completionPercent: 1,
+    };
+
+    expect(
+      getCategoryCompletion(category, [...shards, starting], () => true),
+    ).toStrictEqual({
+      obtained: 0,
+      total: 0.75,
+    });
+  });
 });

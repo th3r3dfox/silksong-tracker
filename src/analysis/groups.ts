@@ -2,7 +2,8 @@ import type { Item } from "../types/Item.ts";
 
 /**
  * Sums a value over items. The items of a group replace each other, so each group counts once: as
- * its obtained item if it has one, otherwise as any of its items.
+ * its obtained item if it has one, otherwise as any of its items. `obtainedItems` only counts the
+ * obtained items with a value.
  */
 export function sumByGroup(
   items: readonly Item[],
@@ -40,7 +41,9 @@ export function sumByGroup(
     }
 
     obtained += value;
-    obtainedItems++;
+    if (value > 0) {
+      obtainedItems++;
+    }
   }
 
   return {
