@@ -4,7 +4,6 @@ using BepInEx.Logging;
 using HarmonyLib;
 using System;
 using System.Collections.Generic;
-using System.IO;
 using System.Text;
 using UnityEngine;
 
@@ -19,7 +18,6 @@ public class WhatDidIPickUp : BaseUnityPlugin
     internal static ManualLogSource logger;
 
     // Game data
-    private List<EnemyJournalRecord> _allEnemies;
     internal static Dictionary<string, bool> persistentBools;
     internal static Dictionary<string, int> persistentInts;
 
@@ -37,7 +35,6 @@ public class WhatDidIPickUp : BaseUnityPlugin
 
         persistentBools = new Dictionary<string, bool>();
         persistentInts = new Dictionary<string, int>();
-        _allEnemies = new List<EnemyJournalRecord>();
 
         ignoredBools = new List<string>() { "hasKilled", "disablePause", "disableInventory", "atBench", "isInvincible", };
         ignoredInts = new List<string>() { "previousDarkness", "currentInvPane", };
@@ -60,11 +57,8 @@ public class WhatDidIPickUp : BaseUnityPlugin
     // Dump all journal enemies to console
     private void GetAllEnemies()
     {
-        _allEnemies = EnemyJournalManager.GetAllEnemies();
-
-        foreach (EnemyJournalRecord allEnemy in _allEnemies)
+        foreach (EnemyJournalRecord allEnemy in EnemyJournalManager.GetAllEnemies())
         {
-            int kills = allEnemy.KillsRequired;
             string onlysteel = "";
             if (allEnemy.name.Equals("Abyss Mass"))
             {
@@ -119,8 +113,8 @@ public class WhatDidIPickUp : BaseUnityPlugin
 
     private void Update()
     {
-        if (Input.GetKeyDown(_printJournalEntries.Value)) { StartCoroutine("GetAllEnemies"); }
-        if (Input.GetKeyDown(_saveRestorePoint.Value)) { StartCoroutine("SaveRestorePoint"); }
+        if (Input.GetKeyDown(_printJournalEntries.Value)) { GetAllEnemies(); }
+        if (Input.GetKeyDown(_saveRestorePoint.Value)) { SaveRestorePoint(); }
     }
 
     private static string GetKey<T>(PersistentItemData<T> itemData)
