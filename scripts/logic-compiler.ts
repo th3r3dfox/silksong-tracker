@@ -90,12 +90,13 @@ interface CompileResult {
   readonly unreachable: readonly string[];
 }
 
-/** The locations and rooms that the tracker uses, and the nodes that they depend on. */
+/** The locations and rooms that the tracker uses, and the symbols that they depend on. */
 interface UsedLogic {
   readonly locations: ReadonlyMap<string, readonly FoldedAlternative[]>;
   /** The nodes of each room, by scene. */
   readonly rooms: ReadonlyMap<string, readonly string[]>;
-  readonly usedNodes: ReadonlySet<string>;
+  /** The nodes, leaves and constants that are needed. */
+  readonly usedSymbols: ReadonlySet<string>;
 }
 
 function getTrackerLocations(
@@ -142,19 +143,19 @@ function collectUsedLogic(
 ): UsedLogic {
   const rooms = getTrackerRooms(folded, source, scenes);
   const pendingLocations = [...getTrackerLocations(folded, locationMap)];
-  const pendingNodes = rooms.values().toArray().flat();
+  const pendingSymbols = rooms.values().toArray().flat();
 
   const locations = new Map<string, readonly FoldedAlternative[]>();
-  const usedNodes = new Set<string>();
+  const usedSymbols = new Set<string>();
 
   const visit = (alternatives: readonly FoldedAlternative[]) => {
     for (const alternative of alternatives) {
-      pendingNodes.push(...alternative.allOf, ...alternative.anyOf);
+      pendingSymbols.push(...alternative.allOf, ...alternative.anyOf);
       pendingLocations.push(...alternative.requiredLocations);
     }
   };
 
-  while (pendingLocations.length > 0 || pendingNodes.length > 0) {
+  while (pendingLocations.length > 0 || pendingSymbols.length > 0) {
     const locationName = pendingLocations.pop();
     if (locationName !== undefined) {
       if (!locations.has(locationName)) {
@@ -165,34 +166,34 @@ function collectUsedLogic(
       continue;
     }
 
-    const node = pendingNodes.pop();
-    if (node === undefined || usedNodes.has(node)) {
+    const symbol = pendingSymbols.pop();
+    if (symbol === undefined || usedSymbols.has(symbol)) {
       continue;
     }
 
-    usedNodes.add(node);
-    visit(folded.getNode(node) ?? []);
+    usedSymbols.add(symbol);
+    visit(folded.getNode(symbol) ?? []);
   }
 
   return {
     locations,
     rooms,
-    usedNodes,
+    usedSymbols,
   };
 }
 
 /** The names that the save decides, sorted. */
 function getLeaves(
   folded: FoldedLogic,
-  { locations, usedNodes }: UsedLogic,
+  { locations, usedSymbols }: UsedLogic,
 ): readonly string[] {
   const leafNames = new Set<string>([...CREST_LEAVES, "Silkspear"]);
-  for (const name of usedNodes) {
+  for (const name of usedSymbols) {
     if (!folded.isNode(name) && folded.getConstant(name) === undefined) {
       leafNames.add(name);
     }
   }
-  const usedNodeAlternatives = [...usedNodes].map(
+  const usedNodeAlternatives = [...usedSymbols].map(
     (name) => folded.getNode(name) ?? [],
   );
   for (const alternatives of [...usedNodeAlternatives, ...locations.values()]) {
@@ -209,7 +210,7 @@ function getLeaves(
 
 function compileUsedLogic(folded: FoldedLogic, used: UsedLogic): CompiledLogic {
   const leaves = getLeaves(folded, used);
-  const nodes = [...used.usedNodes]
+  const nodes = [...used.usedSymbols]
     .filter((name) => folded.isNode(name))
     .toSorted();
 
@@ -218,7 +219,7 @@ function compileUsedLogic(folded: FoldedLogic, used: UsedLogic): CompiledLogic {
   for (const [index, name] of [...leaves, ...nodes].entries()) {
     symbolIndexes.set(name, index);
   }
-  for (const name of used.usedNodes) {
+  for (const name of used.usedSymbols) {
     if (folded.getConstant(name) === true) {
       symbolIndexes.set(name, -1);
     }
