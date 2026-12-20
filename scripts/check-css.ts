@@ -4,6 +4,13 @@ import path from "node:path";
 import { PurgeCSS } from "purgecss";
 import { REPO_ROOT } from "./constants.ts";
 
+function getKeyframeNames(css: string): readonly string[] {
+  return css
+    .matchAll(/@keyframes\s+(?<name>[\w\-]+)/gv)
+    .map((match) => match.groups?.["name"] ?? "")
+    .toArray();
+}
+
 /** Throws if the CSS has selectors, keyframes or variables that nothing uses. */
 export async function checkForUnusedCSS(
   cssGlob: string,
@@ -33,19 +40,21 @@ export async function checkForUnusedCSS(
     skippedContentGlobs: [path.join(REPO_ROOT, "src", "**", "*.test.ts")],
   });
 
-  const unused = results.flatMap((result) => [
-    ...(result.rejected ?? []),
-    // PurgeCSS only reports selectors, so removed keyframes and variables are found by comparing
-    // the purged CSS with the original.
-    ...css
-      .matchAll(/@keyframes\s+(?<name>[\w\-]+)/gv)
-      .map((match) => `@keyframes ${match.groups?.["name"] ?? ""}`)
-      .filter((keyframes) => !result.css.includes(keyframes)),
-    ...css
-      .matchAll(/(?<name>--[a-z][\w\-]*):/giv)
-      .map((match) => match.groups?.["name"] ?? "")
-      .filter((variable) => !result.css.includes(`${variable}:`)),
-  ]);
+  const unused = results.flatMap((result) => {
+    const keptKeyframes = new Set(getKeyframeNames(result.css));
+    return [
+      ...(result.rejected ?? []),
+      // PurgeCSS only reports selectors, so removed keyframes and variables are found by comparing
+      // the purged CSS with the original.
+      ...getKeyframeNames(css)
+        .filter((name) => !keptKeyframes.has(name))
+        .map((name) => `@keyframes ${name}`),
+      ...css
+        .matchAll(/(?<name>--[a-z][\w\-]*):/giv)
+        .map((match) => match.groups?.["name"] ?? "")
+        .filter((variable) => !result.css.includes(`${variable}:`)),
+    ];
+  });
   if (unused.length > 0) {
     throw new Error(
       `Unused CSS selectors, keyframes or variables: ${unused.join(", ")}`,
