@@ -365,18 +365,13 @@ export function renderIndex(
 }
 
 export function renderSitemap(guides: readonly Guide[]): string {
-  const now = new Date();
-  const today = now.toISOString().slice(0, 10);
   const urls = [
     `${SITE_URL}/`,
     guideURL(),
     ...guides.map((guide) => guideURL(guide.slug)),
   ];
   const entries = urls
-    .map(
-      (url) =>
-        `  <url>\n    <loc>${url}</loc>\n    <lastmod>${today}</lastmod>\n  </url>`,
-    )
+    .map((url) => `  <url>\n    <loc>${url}</loc>\n  </url>`)
     .join("\n");
 
   return `<?xml version="1.0" encoding="UTF-8"?>
