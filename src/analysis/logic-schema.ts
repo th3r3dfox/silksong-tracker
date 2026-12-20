@@ -22,7 +22,7 @@ const alternativeSchema = z
     o: symbolsSchema.optional(),
     /** Locations that must be reachable. */
     r: stringsSchema.optional(),
-    /** Requires Silkspear with a crest other than Architect. */
+    /** Requires Silkspear with a crest that it can be used with. */
     s: z.literal(1).optional(),
   })
   .readonly();
@@ -40,6 +40,8 @@ export const logicSchema = z
     /** The room nodes of each scene. -1 stands for a node that is always reachable. */
     rooms: z.record(z.string(), symbolsSchema).readonly(),
     rules: z.array(alternativesSchema).readonly(),
+    /** The crests that Silkspear can be used with. */
+    silkspearCrestLeaves: symbolsSchema,
     silkspearLeaf: z.int(),
     /** Where the logic comes from, for credit. */
     source: z.string(),

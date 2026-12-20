@@ -59,11 +59,7 @@ export class LogicSolver {
     );
     this.hasSpear =
       this.getCount(logic.silkspearLeaf) > 0
-      && logic.crestLeaves.some(
-        (symbol) =>
-          logic.leaves[symbol] !== "Crest: Architect"
-          && this.getCount(symbol) > 0,
-      );
+      && logic.silkspearCrestLeaves.some((symbol) => this.getCount(symbol) > 0);
     this.nodeValues = logic.rules.map(() => false);
 
     // The least fixed point: every rule is checked once, then only the rules that depend on a node

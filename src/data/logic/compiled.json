@@ -27417,6 +27417,7 @@
       { "a": [153, 142, 49, 17, 158] }
     ]
   ],
+  "silkspearCrestLeaves": [45, 46, 47, 48, 44, 49],
   "silkspearLeaf": 129,
   "source": "Silksong Archipelago Randomizer (MIT license): https://github.com/Batatvideogames/silksong-archipelago-randomizer"
 }

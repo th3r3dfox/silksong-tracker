@@ -245,6 +245,9 @@ function compileUsedLogic(folded: FoldedLogic, used: UsedLogic): CompiledLogic {
       ]),
     ),
     rules: nodes.map((name) => compile(folded.getNode(name) ?? [])),
+    silkspearCrestLeaves: CREST_LEAVES.filter(
+      (name) => name !== "Crest: Architect",
+    ).map((name) => getIndex(leafIndexes, name)),
     silkspearLeaf: getIndex(leafIndexes, "Silkspear"),
     source:
       "Silksong Archipelago Randomizer (MIT license): https://github.com/Batatvideogames/silksong-archipelago-randomizer",

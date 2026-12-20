@@ -19,6 +19,7 @@ const BASE_LOGIC = {
   locations: {},
   rooms: {},
   rules: [],
+  silkspearCrestLeaves: [HUNTER],
   silkspearLeaf: SILKSPEAR,
   source: "",
 } as const satisfies CompiledLogic;
@@ -97,7 +98,7 @@ describe("alternatives", () => {
     ).toBe(true);
   });
 
-  test("need Silkspear with a crest other than Architect for `s`", () => {
+  test("need Silkspear with a crest that it can be used with for `s`", () => {
     expect(
       canReach(
         { s: 1 },
