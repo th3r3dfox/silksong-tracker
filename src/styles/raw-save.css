@@ -12,13 +12,6 @@
   box-shadow: 0 0 20px rgba(0, 0, 0, 0.4);
 }
 
-.rawsave-container h2 {
-  font-family: "TrajanPro", serif;
-  color: var(--accent);
-  font-size: 1.1rem;
-  margin-bottom: 15px;
-}
-
 #raw-save-data-output {
   white-space: pre-wrap;
   overflow-wrap: break-word;

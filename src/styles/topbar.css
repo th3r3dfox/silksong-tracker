@@ -78,30 +78,6 @@
   color: var(--ink-2);
 }
 
-#mode-banner.hidden {
-  opacity: 0;
-  pointer-events: none;
-}
-
-#mode-banner.steel {
-  background: #1a1b1c;
-  border: 1px solid #6e7680;
-  color: #ccd5db;
-  text-shadow:
-    0 0 6px #ccd5db,
-    0 0 12px #596066;
-  animation: modeBannerBlinkSteel 1.2s infinite alternate;
-}
-
-#mode-banner .mode-icon {
-  height: 20px;
-  width: 20px;
-  vertical-align: middle;
-  margin-right: 8px;
-  transform: translateY(-1px);
-  filter: drop-shadow(0 0 5px rgba(255, 255, 255, 0.4));
-}
-
 .dropdown {
   position: relative;
   z-index: 3000;
@@ -180,6 +156,25 @@
   width: auto;
   box-shadow: 0 0 6px rgba(0, 0, 0, 0.4);
   animation: modeBannerBlink 1.2s infinite alternate;
+}
+
+#mode-banner.steel {
+  background: #1a1b1c;
+  border: 1px solid #6e7680;
+  color: #ccd5db;
+  text-shadow:
+    0 0 6px #ccd5db,
+    0 0 12px #596066;
+  animation: modeBannerBlinkSteel 1.2s infinite alternate;
+}
+
+#mode-banner .mode-icon {
+  height: 20px;
+  width: 20px;
+  vertical-align: middle;
+  margin-right: 8px;
+  transform: translateY(-1px);
+  filter: drop-shadow(0 0 5px rgba(255, 255, 255, 0.4));
 }
 
 @keyframes modeBannerBlink {
