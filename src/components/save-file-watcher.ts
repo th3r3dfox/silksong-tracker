@@ -24,6 +24,12 @@ const reloadSaveButton = getHTMLElementOfType("reload-save", HTMLButtonElement);
 /** The poller of the watched file. It is only started once the file can be read. */
 let watchedFile: FilePoller | undefined;
 
+/**
+ * "superseded" means that another file was opened, or the save cleared, while the file was being
+ * read. The error is a message for the user.
+ */
+type ShowResult = "shown" | "superseded" | { readonly error: string };
+
 /** Replaces the watched file, without starting to check it for changes. */
 function setWatchedFile(poller: FilePoller | undefined) {
   watchedFile?.stop();
@@ -57,28 +63,23 @@ async function getFileOrWarn(
   }
 }
 
-/**
- * Shows the save in the watched file and keeps watching it. Does nothing if another file was
- * opened, or the save cleared, while the file was being read.
- *
- * @returns A message for the user if the file is not a valid save.
- */
+/** Shows the save in the watched file and keeps watching it, unless it was superseded. */
 async function showWatchedSave(
   poller: FilePoller,
   file: File,
   message: string,
-): Promise<string | undefined> {
+): Promise<ShowResult> {
   const { save, error } = await readSaveFile(file);
   if (watchedFile !== poller) {
-    return undefined;
+    return "superseded";
   }
   if (save === undefined) {
-    return error;
+    return { error };
   }
 
   showSave(save, message);
   poller.start(file);
-  return undefined;
+  return "shown";
 }
 
 /**
@@ -138,9 +139,9 @@ async function reloadSaveFile() {
     return;
   }
 
-  const error = await showWatchedSave(poller, file, "Save file reloaded.");
-  if (error !== undefined) {
-    showToast(error);
+  const result = await showWatchedSave(poller, file, "Save file reloaded.");
+  if (typeof result === "object") {
+    showToast(result.error);
   }
 }
 
