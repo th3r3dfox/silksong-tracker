@@ -1,5 +1,5 @@
 .sidebar {
-  width: 220px;
+  width: var(--sidebar-width);
   background: var(--bg-2);
   border-right: 1px solid var(--stroke);
   padding: 16px 14px;

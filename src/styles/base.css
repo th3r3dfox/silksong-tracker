@@ -53,6 +53,8 @@
   --radius-lg: 12px;
   --radius-sm: 10px;
 
+  --sidebar-width: 220px;
+  --toc-width: 310px;
   --topbar-height: 44px;
 
   /* The layers of the page, from back to front. */

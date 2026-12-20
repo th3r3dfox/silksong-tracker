@@ -4,7 +4,7 @@
   justify-content: space-between;
   z-index: var(--z-topbar);
   gap: 14px;
-  min-height: 44px;
+  min-height: var(--topbar-height);
   padding: 6px 14px;
   box-sizing: border-box;
   background: #18191b;

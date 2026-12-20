@@ -58,10 +58,11 @@
 
 .toc-container {
   position: fixed;
-  top: var(--topbar-rendered-height, 44px);
+  top: var(--topbar-rendered-height, var(--topbar-height));
   right: 0;
   bottom: 0;
-  width: 260px;
+  box-sizing: border-box;
+  width: var(--toc-width);
   background: rgba(17, 17, 18, 0.95);
   border-left: 2px solid rgba(197, 100, 50, 0.4);
   box-shadow: -3px 0 10px rgba(0, 0, 0, 0.45);
