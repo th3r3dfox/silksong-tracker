@@ -24,6 +24,9 @@ const LOGIC_DIR = path.join(REPO_ROOT, "src", "data", "logic");
 const LOCATIONS_PATH = path.join(LOGIC_DIR, "locations.json");
 const OUTPUT_PATH = path.join(LOGIC_DIR, "compiled.json");
 
+const USAGE =
+  "Usage: npm run compile-logic -- <path to APWorld/silksong/map_logic.json>";
+
 function getTrackerScenes(): readonly string[] {
   return [
     ...new Set(
@@ -47,9 +50,7 @@ async function main() {
   const { positionals } = parseArgs({ allowPositionals: true });
   const [sourcePath] = positionals;
   if (sourcePath === undefined || positionals.length > 1) {
-    throw new Error(
-      "Usage: npm run compile-logic -- <path to APWorld/silksong/map_logic.json>",
-    );
+    throw new Error(USAGE);
   }
 
   const [sourceText, locationsText] = await Promise.all([
