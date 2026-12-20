@@ -96,7 +96,7 @@ function createBadges({
   if (item.group !== undefined) {
     badges.push(
       createBadge(
-        "missable-icon unobtainable-icon",
+        "exclusive-icon",
         createIcon("fa-code-branch"),
         "Mutually exclusive item - only one of these can be obtained",
       ),

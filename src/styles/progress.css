@@ -148,7 +148,7 @@
 
 .upgrade-icon i,
 .missable-icon i,
-.unobtainable-icon i {
+.exclusive-icon i {
   display: block;
   font-size: 13px;
   color: inherit;
@@ -230,7 +230,7 @@
 
 .upgrade-icon,
 .missable-icon,
-.unobtainable-icon,
+.exclusive-icon,
 .out-of-reach-icon {
   position: absolute;
   top: 5px;
@@ -268,7 +268,7 @@
   transform-origin: center center;
 }
 
-.unobtainable-icon {
+.exclusive-icon {
   text-shadow:
     0 0 6px rgba(0, 0, 0, 0.7),
     0 0 8px rgba(255, 107, 107, 0.4),
@@ -277,7 +277,7 @@
 
 .upgrade-icon:hover,
 .missable-icon:hover,
-.unobtainable-icon:hover {
+.exclusive-icon:hover {
   transform: scale(1.18);
   filter: brightness(1.25) drop-shadow(0 0 2px #e07b31cc);
   box-shadow: 0 0 2px 1px #e07b3155;
@@ -289,7 +289,7 @@
   border-radius: 30%;
 }
 
-.unobtainable-icon:hover {
+.exclusive-icon:hover {
   filter: brightness(1.25) drop-shadow(0 0 2px #ff6b6bcc);
   box-shadow: 0 0 2px 1px #ff6b6b55;
   text-shadow:
