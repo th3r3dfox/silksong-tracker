@@ -6,6 +6,16 @@
 import { completeConfigBase } from "eslint-config-complete";
 import { defineConfig } from "eslint/config";
 
+/**
+ * The options of "no-restricted-globals" in the base config. Options that are set for a rule
+ * replace the ones of the base config, so they must be repeated to keep them.
+ */
+const BASE_RESTRICTED_GLOBALS =
+  completeConfigBase
+    .map((config) => config.rules?.["no-restricted-globals"])
+    .findLast((ruleEntry) => typeof ruleEntry === "object")
+    ?.slice(1) ?? [];
+
 export default defineConfig(
   ...completeConfigBase,
 
@@ -37,6 +47,7 @@ export default defineConfig(
     rules: {
       "no-restricted-globals": [
         "warn",
+        ...BASE_RESTRICTED_GLOBALS,
         {
           message: "Analysis code must not use the DOM.",
           name: "document",
