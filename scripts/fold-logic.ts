@@ -200,10 +200,6 @@ export class FoldedLogic {
     return this.locationRequirements[name] !== undefined;
   }
 
-  getNodes(): ReadonlyMap<string, readonly FoldedAlternative[]> {
-    return this.graph;
-  }
-
   getLocation(name: string): readonly FoldedAlternative[] {
     const group = this.locationRequirements[name];
     if (group === undefined) {

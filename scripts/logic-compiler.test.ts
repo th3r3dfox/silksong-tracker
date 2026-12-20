@@ -164,6 +164,36 @@ describe("what is kept", () => {
     expect(canReachChest(logic, ["Key"])).toBe(true);
   });
 
+  test("the counted items of an unused node are not leaves", () => {
+    const { logic } = compile(
+      { [LOCATION]: [{ all_of: ["Used"] }] },
+      {
+        Unused: [
+          {
+            item_counts: [
+              {
+                items: ["Unused Item"],
+                minimum: 2,
+              },
+            ],
+          },
+        ],
+        Used: [
+          {
+            item_counts: [
+              {
+                items: ["Used Item"],
+                minimum: 2,
+              },
+            ],
+          },
+        ],
+      },
+    );
+    expect(logic.leaves).toContain("Used Item");
+    expect(logic.leaves).not.toContain("Unused Item");
+  });
+
   test("a room is found by its scene in any letter case", () => {
     const { logic } = compile(
       { [LOCATION]: [{}] },

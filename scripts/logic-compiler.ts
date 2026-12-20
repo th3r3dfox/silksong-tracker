@@ -192,10 +192,10 @@ function getLeaves(
       leafNames.add(name);
     }
   }
-  for (const alternatives of [
-    ...folded.getNodes().values(),
-    ...locations.values(),
-  ]) {
+  const usedNodeAlternatives = [...usedNodes].map(
+    (name) => folded.getNode(name) ?? [],
+  );
+  for (const alternatives of [...usedNodeAlternatives, ...locations.values()]) {
     for (const { itemCounts } of alternatives) {
       for (const { items } of itemCounts) {
         for (const item of items) {
