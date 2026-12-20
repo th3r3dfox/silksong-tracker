@@ -119,6 +119,12 @@ export function getGuides(): readonly Guide[] {
       "Hunter's Journal",
       "Every creature you can record in the Hunter's Journal, in the order they appear in the game.",
     ),
+    mergedGuide(
+      "reelbugs",
+      "Reelbugs",
+      "Reelbugs",
+      "Every reelbug you can catch with the Linecaster in Hollow Knight: Silksong, and where to find it.",
+    ),
     ...singleCategoryGuides("completion", "Collectibles and World"),
   ];
 

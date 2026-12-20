@@ -16,6 +16,7 @@ export interface SaveContext {
   readonly quests: SavedData;
   readonly relics: SavedData;
   readonly materium: SavedData;
+  readonly reelbugsDeposited: SavedData;
   /** The kill count of each journal entry. */
   readonly journalKills: ReadonlyMap<string, number>;
   readonly sceneBools: SceneValues<boolean>;
@@ -62,6 +63,9 @@ export function createSaveContext(saveData: SilksongSave): SaveContext {
     quests: indexSavedData(playerData.QuestCompletionData),
     relics: indexSavedData(playerData.Relics, playerData.MementosDeposited),
     materium: indexSavedData(playerData.MateriumCollected),
+    reelbugsDeposited: indexSavedData(
+      playerData.ReelbugsDeposited ?? { savedData: [] },
+    ),
     journalKills: indexJournalKills(playerData),
     sceneBools: indexSceneList(sceneData.persistentBools),
     sceneInts: indexSceneList(sceneData.persistentInts),

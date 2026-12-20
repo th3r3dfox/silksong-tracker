@@ -1359,6 +1359,89 @@
                     "area": {
                       "type": "string"
                     },
+                    "completionPercent": {
+                      "type": "number"
+                    },
+                    "description": {
+                      "type": "string"
+                    },
+                    "flag": {
+                      "type": "string"
+                    },
+                    "group": {
+                      "minLength": 1,
+                      "type": "string"
+                    },
+                    "icon": {
+                      "minLength": 1,
+                      "type": "string"
+                    },
+                    "id": {
+                      "type": "string"
+                    },
+                    "label": {
+                      "type": "string"
+                    },
+                    "link": {
+                      "pattern": "^https?:\\/\\/[^\\s%]+$",
+                      "type": "string"
+                    },
+                    "mapCategory": {
+                      "minLength": 1,
+                      "type": "string"
+                    },
+                    "mapViewer": {
+                      "additionalProperties": false,
+                      "properties": {
+                        "map": {
+                          "const": "rooms",
+                          "type": "string"
+                        },
+                        "x": {
+                          "type": "number"
+                        },
+                        "y": {
+                          "type": "number"
+                        }
+                      },
+                      "readOnly": true,
+                      "required": ["x", "y"],
+                      "type": "object"
+                    },
+                    "missable": {
+                      "type": "boolean"
+                    },
+                    "mode": {
+                      "enum": ["normal", "steel"],
+                      "type": "string"
+                    },
+                    "type": {
+                      "const": "reelbug",
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "act",
+                    "description",
+                    "icon",
+                    "id",
+                    "label",
+                    "link",
+                    "flag",
+                    "type"
+                  ],
+                  "type": "object"
+                },
+                {
+                  "additionalProperties": false,
+                  "properties": {
+                    "act": {
+                      "enum": [1, 2, 3],
+                      "type": "number"
+                    },
+                    "area": {
+                      "type": "string"
+                    },
                     "collectedByDefault": {
                       "const": true,
                       "type": "boolean"

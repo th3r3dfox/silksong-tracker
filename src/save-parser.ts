@@ -50,6 +50,10 @@ const playerData = z
     permadeathMode: permadeathMode.optional(),
     playTime: z.number(),
     QuestCompletionData: objectWithSavedData,
+
+    /** Missing from saves made before the Sea of Sorrow update. */
+    ReelbugsDeposited: objectWithSavedData.optional(),
+
     Relics: objectWithSavedData,
     scenesVisited: z.array(z.string()).readonly(),
     ShellShards: z.int(),

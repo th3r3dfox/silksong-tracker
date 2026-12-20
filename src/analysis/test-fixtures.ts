@@ -194,6 +194,28 @@ function setItemState(save: SaveBuilder, item: Item, random: () => number) {
       break;
     }
 
+    case "reelbug": {
+      const state = pick(random, ["absent", "caught", "deposited"]);
+      if (state !== "absent") {
+        save.savedData("Collectables").push({
+          Name: item.flag,
+          Data: {
+            Amount: state === "caught" ? 1 : 0,
+          },
+        });
+      }
+      if (state === "deposited") {
+        save.savedData("ReelbugsDeposited").push({
+          Name: item.flag,
+          Data: {
+            HasSeenInRelicBoard: true,
+            IsDeposited: true,
+          },
+        });
+      }
+      break;
+    }
+
     case "materium": {
       const state = pick(random, ["absent", "none", "collected", "deposited"]);
       if (state !== "absent") {
@@ -269,6 +291,7 @@ export function createSyntheticSave(
     "MateriumCollected",
     "MementosDeposited",
     "QuestCompletionData",
+    "ReelbugsDeposited",
     "Relics",
     "ToolEquips",
     "Tools",

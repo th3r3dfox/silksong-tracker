@@ -4,6 +4,7 @@ import essentialsJSON from "../data/essentials.json" with { type: "json" };
 import journalJSON from "../data/journal.json" with { type: "json" };
 import mainJSON from "../data/main.json" with { type: "json" };
 import miniBossesJSON from "../data/mini-bosses.json" with { type: "json" };
+import reelbugsJSON from "../data/reelbugs.json" with { type: "json" };
 import scenesJSON from "../data/scenes.json" with { type: "json" };
 import wishesJSON from "../data/wishes.json" with { type: "json" };
 import type { Category } from "../types/Category.ts";
@@ -17,6 +18,7 @@ export const DATA_FILES = {
   journal: journalJSON.categories as Category[],
   main: mainJSON.categories as Category[],
   "mini-bosses": miniBossesJSON.categories as Category[],
+  reelbugs: reelbugsJSON.categories as Category[],
   scenes: scenesJSON.categories as Category[],
   wishes: wishesJSON.categories as Category[],
 } as const;
@@ -50,6 +52,10 @@ export const CATEGORY_GROUPS = [
   {
     categories: DATA_FILES.journal,
     title: "Journal",
+  },
+  {
+    categories: DATA_FILES.reelbugs,
+    title: "Reelbugs",
   },
   {
     categories: DATA_FILES.scenes,

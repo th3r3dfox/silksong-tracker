@@ -219,6 +219,14 @@ function evaluateStatus(
         : MISSING;
     }
 
+    case "reelbug": {
+      if (save?.reelbugsDeposited.get(item.flag)?.["IsDeposited"] === true) {
+        return DONE;
+      }
+      const amount = getCollectableAmount(save, item.flag) ?? 0;
+      return amount > 0 ? COLLECTED : MISSING;
+    }
+
     case "materium": {
       return doneIf(isMateriumCollected(item, save));
     }

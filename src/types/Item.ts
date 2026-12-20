@@ -186,6 +186,13 @@ const relicItem = z.strictObject({
   type: z.literal("relic"),
 });
 
+/** Done once deposited with Saltservant Scratch, and counted once caught. */
+const reelbugItem = z.strictObject({
+  ...itemBase,
+  flag: z.string(),
+  type: z.literal("reelbug"),
+});
+
 /** A player data test of the game. A number test passes when the value is more than `moreThan`. */
 const playerDataTest = z.union([
   z.strictObject({
@@ -250,6 +257,7 @@ export const itemSchema = z
     questItem,
     journalItem,
     relicItem,
+    reelbugItem,
     materiumItem,
     deviceItem,
   ])
