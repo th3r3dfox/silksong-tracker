@@ -1,0 +1,43 @@
+/* The fonts and colours shared by the app and the guide pages. */
+
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap");
+
+@font-face {
+  font-family: "TrajanPro";
+  src: url("../fonts/TrajanPro-Regular.woff2") format("woff2");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "TrajanPro";
+  src: url("../fonts/TrajanPro-Bold.woff2") format("woff2");
+  font-weight: bold;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --bg-1: #0f0f10;
+  --bg-2: #171819;
+  --bg-3: #1f2022;
+
+  --ink-1: #f2f2f3;
+  --ink-2: #cfcfd3;
+  --ink-3: #9aa0a6;
+
+  --stroke: #2a2b2e;
+  --stroke-soft: #242527;
+  --accent: #c56a2d;
+  --accent-hover: #e69b50;
+  --accent-dark: #a95b22;
+
+  --gold: #d7b98a;
+  --gold-border: #8a6a3a;
+  --gold-bg: #181715;
+
+  --green: #2ecc71;
+  --yellow: #f1c40f;
+  --red: #ff4d4d;
+}

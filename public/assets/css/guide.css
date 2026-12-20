@@ -1,25 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap");
-
-@font-face {
-  font-family: "TrajanPro";
-  src: url("../fonts/TrajanPro-Regular.woff2") format("woff2");
-  font-weight: normal;
-  font-style: normal;
-  font-display: swap;
-}
-
-:root {
-  --bg-1: #0f0f10;
-  --bg-2: #171819;
-  --bg-3: #1f2022;
-  --ink-1: #f2f2f3;
-  --ink-2: #cfcfd3;
-  --ink-3: #9aa0a6;
-  --stroke: #2a2b2e;
-  --stroke-soft: #242527;
-  --accent: #c56a2d;
-  --gold: #d7b98a;
-}
+@import url("./tokens.css");
 
 * {
   box-sizing: border-box;

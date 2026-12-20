@@ -129,7 +129,10 @@ await lintCommands(import.meta.dirname, [
   // Ensure that the CSS does not contain selectors that nothing uses.
   [
     "check for unused CSS",
-    checkForUnusedCSS("src/styles/*.css", ["index.html", "src/**/*.ts"]),
+    checkForUnusedCSS("{src/styles/*.css,public/assets/css/tokens.css}", [
+      "index.html",
+      "src/**/*.ts",
+    ]),
   ],
   [
     "check for unused guide CSS",

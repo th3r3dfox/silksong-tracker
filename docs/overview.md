@@ -15,7 +15,7 @@ silksong-tracker/
 │
 ├── src/
 │   ├── main.ts             # Entry point that initializes every component
-│   ├── styles/             # Styles of the app, by area (the guide pages use "public/assets/css/guide.css")
+│   ├── styles/             # Styles of the app, by area (the guide pages use "public/assets/css/guide.css", and both use the fonts and colours of "public/assets/css/tokens.css")
 │   ├── save-decoder.ts     # Binary decoding and AES decryption
 │   ├── save-parser.ts      # Save validation with Zod
 │   ├── analysis/           # Turns a save into the status of every item (no DOM)

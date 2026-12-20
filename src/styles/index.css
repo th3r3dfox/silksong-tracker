@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap");
+@import url("/assets/css/tokens.css");
 @import url("./base.css");
 @import url("./layout.css");
 @import url("./sidebar.css");

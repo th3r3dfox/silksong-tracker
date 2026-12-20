@@ -124,7 +124,11 @@ export default {
       files: ["src/styles/*.css"],
 
       // The theme variables are set in one file and used in the others.
-      referenceFiles: ["src/styles/base.css"],
+      referenceFiles: ["public/assets/css/tokens.css", "src/styles/base.css"],
+    },
+    {
+      files: ["public/assets/css/guide.css"],
+      referenceFiles: ["public/assets/css/tokens.css"],
     },
   ],
 };
