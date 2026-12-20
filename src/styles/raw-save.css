@@ -27,9 +27,6 @@
 }
 
 .rawsave-header {
-  position: sticky;
-  top: 0;
-  z-index: 5;
   background: rgba(31, 32, 34, 0.85);
   backdrop-filter: blur(6px);
   display: flex;

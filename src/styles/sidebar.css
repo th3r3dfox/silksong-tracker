@@ -137,11 +137,6 @@
   transform: translateY(-1px);
 }
 
-.sidebar-wiki-btn i {
-  font-size: 1rem;
-  opacity: 0.9;
-}
-
 .sidebar-actions {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
@@ -153,10 +148,4 @@
 
 h1.app-name {
   margin: 0;
-}
-
-@media (width <= 1000px) {
-  .sidebar {
-    flex-shrink: 0;
-  }
 }

@@ -134,11 +134,9 @@
   display: flex;
   flex-direction: column;
   gap: 0.45rem;
-  transition: all 0.25s ease;
 }
 
 .toc-category.open > .toc-sublist {
-  display: flex;
   animation: fadeIn 0.25s ease-in-out;
 }
 

@@ -15,15 +15,6 @@
   overflow: visible;
 }
 
-.item-card .title,
-.item-card div {
-  text-align: center;
-  white-space: normal;
-  overflow-wrap: break-word;
-  line-height: 1.2em;
-  max-width: 100%;
-}
-
 .item-card:hover {
   border-color: #3b3d40;
   transform: translateY(-1px);
@@ -35,7 +26,6 @@
   margin: 8px auto 10px;
   object-fit: contain;
   filter: none;
-  z-index: 1;
 }
 
 .item-card.locked::after {
@@ -52,6 +42,7 @@
   font-weight: 700;
   font-size: 1rem;
   line-height: 1.2;
+  overflow-wrap: break-word;
 }
 
 .item-card.done {
@@ -74,7 +65,6 @@
 }
 
 .main-section-block {
-  flex: 1 1 300px;
   min-width: 280px;
   margin-bottom: 2rem;
   padding-top: 0;
@@ -157,12 +147,6 @@
   width: auto;
   height: auto;
   transform: translateY(-0.5px);
-}
-
-.category-title {
-  display: flex;
-  align-items: center;
-  gap: 0.4rem;
 }
 
 .category-count {
@@ -309,7 +293,6 @@
 
 #allprogress-grid {
   min-height: 100vh;
-  contain-intrinsic-size: 0 1000px;
   padding-right: 1.5rem;
 }
 

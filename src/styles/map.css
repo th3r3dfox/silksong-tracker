@@ -175,9 +175,6 @@
 
 #world-map-inner {
   position: relative;
-  left: auto;
-  top: auto;
-  transform: none;
 }
 
 .map-controls {
@@ -216,7 +213,6 @@
   pointer-events: auto;
   z-index: 10;
   object-fit: contain;
-  transition: transform 0.1s ease;
 }
 
 .map-pin.obtained {

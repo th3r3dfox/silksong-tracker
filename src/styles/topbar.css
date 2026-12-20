@@ -2,7 +2,6 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  top: 0;
   z-index: var(--z-topbar);
   gap: 14px;
   min-height: 44px;
@@ -63,7 +62,6 @@
 
 .dropdown {
   position: relative;
-  display: inline-block;
 }
 
 .dropdown-toggle {

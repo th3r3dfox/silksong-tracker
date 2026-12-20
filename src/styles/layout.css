@@ -78,7 +78,6 @@ main::-webkit-scrollbar-thumb:hover {
 
 @media (width <= 1000px) {
   .main-wrapper {
-    flex: 1;
     overflow-y: auto;
     height: 100vh;
     margin-left: 220px;
