@@ -8,6 +8,7 @@ import {
   getStoredSaveFileHandle,
   storeSaveFileHandle,
 } from "../app/file-handle-store.ts";
+import { FilePoller } from "../app/file-poller.ts";
 import type { ShowOpenFilePicker } from "../app/file-system-access.ts";
 import {
   getShowOpenFilePicker,
@@ -18,64 +19,57 @@ import { clearLoadedSave, readSaveFile, showSave } from "../app/save-data.ts";
 import { runInBackground, showToast } from "../app/utils.ts";
 import { uploadSaveFile } from "./upload-save-file.ts";
 
-/** How often the save file is checked for changes. */
-const POLL_INTERVAL_MS = 2000;
-
 const reloadSaveButton = getHTMLElementOfType("reload-save", HTMLButtonElement);
 
-let watchedHandle: FileSystemFileHandle | undefined;
-let lastModified: number | undefined;
-let pollTimer: number | undefined;
-let checking = false;
+/** The poller of the watched file. It is only started once the file can be read. */
+let watchedFile: FilePoller | undefined;
 
-function setWatchedHandle(handle: FileSystemFileHandle | undefined) {
-  watchedHandle = handle;
-  lastModified = undefined;
-  reloadSaveButton.classList.toggle("hidden", handle === undefined);
+/** Replaces the watched file, without starting to check it for changes. */
+function setWatchedFile(poller: FilePoller | undefined) {
+  watchedFile?.stop();
+  watchedFile = poller;
+  reloadSaveButton.classList.toggle("hidden", poller === undefined);
   reloadSaveButton.title =
-    handle === undefined
+    poller === undefined
       ? ""
-      : `Reload ${handle.name}. It also updates by itself when the game saves, while this page is open.`;
+      : `Reload ${poller.handle.name}. It also updates by itself when the game saves, while this page is open.`;
 }
 
-/** Starts checking a file that was just read for changes. */
-function watchFile(file: File) {
-  ({ lastModified } = file);
-  startPolling();
+function createPoller(handle: FileSystemFileHandle): FilePoller {
+  const poller = new FilePoller(handle, async (file) => {
+    // An invalid save is ignored, since the game may still be writing the file.
+    await showWatchedSave(poller, file, "Save file updated.");
+  });
+  return poller;
 }
 
-function startPolling() {
-  stopPolling();
-  pollTimer = globalThis.setInterval(() => {
-    runInBackground(
-      checkForChanges(),
-      "[save] Failed to check the save file for changes",
-    );
-  }, POLL_INTERVAL_MS);
-}
-
-function stopPolling() {
-  if (pollTimer === undefined) {
-    return;
+/** Returns undefined and shows a message if the file cannot be read. */
+async function getFileOrWarn(
+  handle: FileSystemFileHandle,
+  message: string,
+): Promise<File | undefined> {
+  try {
+    return await handle.getFile();
+  } catch (error) {
+    console.error("[save] Failed to read the save file:", error);
+    showToast(message);
+    return undefined;
   }
-
-  globalThis.clearInterval(pollTimer);
-  pollTimer = undefined;
 }
 
 /**
- * Shows the save in a file of the watched handle and keeps watching it. Does nothing if another
- * file was opened, or the save cleared, while the file was being read.
+ * Shows the save in the watched file and keeps watching it. Does nothing if another file was
+ * opened, or the save cleared, while the file was being read.
  *
  * @returns A message for the user if the file is not a valid save.
  */
 async function showWatchedSave(
-  handle: FileSystemFileHandle,
+  poller: FilePoller,
   file: File,
   message: string,
 ): Promise<string | undefined> {
   const { save, error } = await readSaveFile(file);
-  if (watchedHandle !== handle) {
+  if (watchedFile !== poller) {
     return undefined;
   }
   if (save === undefined) {
@@ -83,40 +77,8 @@ async function showWatchedSave(
   }
 
   showSave(save, message);
-  watchFile(file);
+  poller.start(file);
   return undefined;
-}
-
-async function loadIfChanged(handle: FileSystemFileHandle) {
-  const file = await handle.getFile();
-
-  // Another file may have been opened, or the save cleared, while the file was being read.
-  if (watchedHandle !== handle || file.lastModified === lastModified) {
-    return;
-  }
-
-  // Set before the save is read, so that an invalid one is not read again until the file changes.
-  // It is ignored, since the game may still be writing the file.
-  ({ lastModified } = file);
-  await showWatchedSave(handle, file, "Save file updated.");
-}
-
-/** Loads the watched file if it changed since it was last read. */
-async function checkForChanges() {
-  const handle = watchedHandle;
-  if (handle === undefined || pollTimer === undefined || checking) {
-    return;
-  }
-
-  checking = true;
-  try {
-    await loadIfChanged(handle);
-  } catch (error) {
-    // The game may be replacing the file, so it is checked again on the next tick.
-    console.warn("[save] Failed to read the watched save file:", error);
-  } finally {
-    checking = false;
-  }
 }
 
 /**
@@ -124,12 +86,11 @@ async function checkForChanges() {
  * is still watched, since its progress is still shown.
  */
 async function loadFromHandle(handle: FileSystemFileHandle) {
-  let file: File;
-  try {
-    file = await handle.getFile();
-  } catch (error) {
-    console.error("[save] Failed to read the save file:", error);
-    showToast("The save file could not be read. Please upload it again.");
+  const file = await getFileOrWarn(
+    handle,
+    "The save file could not be read. Please upload it again.",
+  );
+  if (file === undefined) {
     return;
   }
 
@@ -138,8 +99,9 @@ async function loadFromHandle(handle: FileSystemFileHandle) {
     return;
   }
 
-  setWatchedHandle(handle);
-  watchFile(file);
+  const poller = createPoller(handle);
+  setWatchedFile(poller);
+  poller.start(file);
   runInBackground(
     storeSaveFileHandle(handle),
     "[save] Failed to store the save file handle",
@@ -151,33 +113,32 @@ async function loadFromHandle(handle: FileSystemFileHandle) {
  * the middle of writing it.
  */
 async function reloadSaveFile() {
-  const handle = watchedHandle;
-  if (handle === undefined) {
+  const poller = watchedFile;
+  if (poller === undefined) {
     return;
   }
 
-  if (!(await hasReadPermission(handle, true))) {
+  if (!(await hasReadPermission(poller.handle, true))) {
     showToast("Permission to read the save file was not given.");
     return;
   }
 
   // Another file may have been opened while the browser was asking for permission.
-  if (watchedHandle !== handle) {
+  if (watchedFile !== poller) {
     return;
   }
 
-  startPolling();
+  poller.start();
 
-  let file: File;
-  try {
-    file = await handle.getFile();
-  } catch (error) {
-    console.error("[save] Failed to read the save file:", error);
-    showToast("The save file could not be read. Please try again.");
+  const file = await getFileOrWarn(
+    poller.handle,
+    "The save file could not be read. Please try again.",
+  );
+  if (file === undefined) {
     return;
   }
 
-  const error = await showWatchedSave(handle, file, "Save file reloaded.");
+  const error = await showWatchedSave(poller, file, "Save file reloaded.");
   if (error !== undefined) {
     showToast(error);
   }
@@ -185,8 +146,7 @@ async function reloadSaveFile() {
 
 /** Stops watching the save file and forgets it, such as when another file is loaded. */
 function forgetSaveFile() {
-  stopPolling();
-  setWatchedHandle(undefined);
+  setWatchedFile(undefined);
   runInBackground(
     deleteStoredSaveFileHandle(),
     "[save] Failed to forget the save file handle",
@@ -257,10 +217,7 @@ export function initSaveFileWatcher(): void {
   // Background tabs only run timers about once a minute, so check as soon as the tab is shown.
   document.addEventListener("visibilitychange", () => {
     if (document.visibilityState === "visible") {
-      runInBackground(
-        checkForChanges(),
-        "[save] Failed to check the save file for changes",
-      );
+      watchedFile?.checkInBackground();
     }
   });
 
@@ -284,13 +241,14 @@ async function restoreStoredHandle() {
     return;
   }
 
-  if (handle === undefined || watchedHandle !== undefined) {
+  if (handle === undefined || watchedFile !== undefined) {
     return;
   }
 
-  setWatchedHandle(handle);
+  const poller = createPoller(handle);
+  setWatchedFile(poller);
   try {
-    await loadStoredSave(handle);
+    await loadStoredSave(poller);
   } catch (error) {
     console.warn("[save] Failed to load the stored save file:", error);
   }
@@ -300,11 +258,11 @@ async function restoreStoredHandle() {
  * Loads the save of a previous visit if the browser still allows reading it (e.g. the user chose
  * "Allow on every visit"). Otherwise, the Reload button asks for permission when it is clicked.
  */
-async function loadStoredSave(handle: FileSystemFileHandle) {
-  if (!(await hasReadPermission(handle, false))) {
+async function loadStoredSave(poller: FilePoller) {
+  if (!(await hasReadPermission(poller.handle, false))) {
     return;
   }
 
-  const file = await handle.getFile();
-  await showWatchedSave(handle, file, "Loaded your last save file.");
+  const file = await poller.handle.getFile();
+  await showWatchedSave(poller, file, "Loaded your last save file.");
 }

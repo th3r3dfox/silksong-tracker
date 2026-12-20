@@ -43,7 +43,7 @@ silksong-tracker/
 2. The file is read using the File API and converted to a `Uint8Array`.
 3. The bytes are passed to the decoder, which returns a JavaScript object.
 
-In Chromium browsers (Chrome, Edge, Opera), the file is opened with the File System Access API instead (`save-file-watcher.ts`). The file handle is kept in IndexedDB, so the "Reload" button can read the save again, even after the page is reopened. When the page is reopened and the browser still allows reading the file (e.g. the user chose "Allow on every visit"), the save is loaded automatically. While the page is open, the file is checked every 2 seconds and reloaded when the game writes it.
+In Chromium browsers (Chrome, Edge, Opera), the file is opened with the File System Access API instead (`save-file-watcher.ts`). The file handle is kept in IndexedDB, so the "Reload" button can read the save again, even after the page is reopened. When the page is reopened and the browser still allows reading the file (e.g. the user chose "Allow on every visit"), the save is loaded automatically. While the page is open, the file is checked every 2 seconds (`file-poller.ts`) and reloaded when the game writes it.
 
 ### Save Decoding (`save-decoder.ts`)
 
