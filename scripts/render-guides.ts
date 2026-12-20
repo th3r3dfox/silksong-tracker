@@ -67,7 +67,7 @@ function renderHead(
     <meta name="description" content="${escapeHTML(description)}" />
     <link rel="canonical" href="${url}" />
     <meta name="theme-color" content="#0f0f10" />
-    <link rel="icon" type="image/png" href="${BASE_PATH}/assets/misc/favicon.png" />
+    <link rel="icon" type="image/png" href="${getAssetSrc("misc/favicon.png")}" />
     <meta property="og:site_name" content="Silksong Tracker" />
     <meta property="og:title" content="${escapeHTML(title)}" />
     <meta property="og:description" content="${escapeHTML(description)}" />
@@ -75,7 +75,7 @@ function renderHead(
     <meta property="og:type" content="article" />
     <meta property="og:url" content="${url}" />
     <meta name="twitter:card" content="summary_large_image" />
-    <link rel="stylesheet" href="${BASE_PATH}/assets/css/guide.css?v=${GUIDE_CSS_HASH}" />
+    <link rel="stylesheet" href="${getAssetSrc("css/guide.css")}?v=${GUIDE_CSS_HASH}" />
     ${scripts}
   </head>`;
 }
@@ -83,7 +83,7 @@ function renderHead(
 function renderHeader(): string {
   return `<header class="guide-header">
       <a class="guide-logo" href="${BASE_PATH}/">
-        <img src="${BASE_PATH}/assets/misc/favicon.png" width="40" height="40" alt="" />
+        <img src="${getAssetSrc("misc/favicon.png")}" width="40" height="40" alt="" />
         <span>Silksong Tracker</span>
       </a>
       <nav class="guide-nav">
