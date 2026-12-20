@@ -1,8 +1,4 @@
-import { ALL_ITEMS, getItemKey } from "./items.ts";
-
-const ITEM_KEYS: ReadonlySet<string> = new Set(
-  ALL_ITEMS.map((item) => getItemKey(item)),
-);
+import { ITEMS_BY_KEY } from "./items.ts";
 
 /** Old keys, with their label, of items that shared an ID with another item. */
 export const RENAMED_LABELED_KEYS: ReadonlyMap<string, string> = new Map([
@@ -48,7 +44,7 @@ export function migrateManualKey(key: string): string {
 
   // The "boss" and "key" types were replaced by "flag" and "anyOf".
   if (type === "boss" || type === "key") {
-    return ITEM_KEYS.has(`anyOf:${id}`) ? `anyOf:${id}` : `flag:${id}`;
+    return ITEMS_BY_KEY.has(`anyOf:${id}`) ? `anyOf:${id}` : `flag:${id}`;
   }
 
   // The Silk Hearts changed from "sceneVisited" to "anyOf".

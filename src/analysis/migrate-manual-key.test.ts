@@ -1,5 +1,5 @@
 import { describe, expect, test } from "vitest";
-import { ALL_ITEMS, getItemKey } from "./items.ts";
+import { ITEMS_BY_KEY } from "./items.ts";
 import {
   migrateManualKey,
   RENAMED_ITEM_KEYS,
@@ -66,12 +66,11 @@ describe("migrateManualKey", () => {
   });
 
   test("every renamed key points to an existing item", () => {
-    const keys = new Set(ALL_ITEMS.map((item) => getItemKey(item)));
     for (const oldKey of [
       ...RENAMED_LABELED_KEYS.keys(),
       ...RENAMED_ITEM_KEYS.keys(),
     ]) {
-      expect(keys.has(migrateManualKey(oldKey))).toBe(true);
+      expect(ITEMS_BY_KEY.has(migrateManualKey(oldKey))).toBe(true);
     }
   });
 });

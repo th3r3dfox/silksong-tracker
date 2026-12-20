@@ -107,3 +107,7 @@ export const UNIQUE_ITEMS: readonly Item[] = (() => {
     return true;
   });
 })();
+
+export const ITEMS_BY_KEY: ReadonlyMap<string, Item> = new Map(
+  UNIQUE_ITEMS.map((item) => [getItemKey(item), item]),
+);

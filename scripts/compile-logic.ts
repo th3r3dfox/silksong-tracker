@@ -11,7 +11,7 @@
 
 import { readFile, writeFile } from "complete-node";
 import path from "node:path";
-import { ALL_ITEMS, getItemScene } from "../src/analysis/items.ts";
+import { getItemScene, UNIQUE_ITEMS } from "../src/analysis/items.ts";
 import { locationMapSchema } from "../src/analysis/logic-schema.ts";
 import { REPO_ROOT } from "./constants.ts";
 import { compileLogic } from "./logic-compiler.ts";
@@ -24,7 +24,7 @@ const OUTPUT_PATH = path.join(LOGIC_DIR, "compiled.json");
 function getTrackerScenes(): readonly string[] {
   return [
     ...new Set(
-      ALL_ITEMS.map((item) => getItemScene(item)).filter(
+      UNIQUE_ITEMS.map((item) => getItemScene(item)).filter(
         (scene) => scene !== undefined,
       ),
     ),

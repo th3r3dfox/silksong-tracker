@@ -4,13 +4,9 @@ import evidenceJSON from "../data/logic/leaves-evidence.json" with { type: "json
 import leavesJSON from "../data/logic/leaves.json" with { type: "json" };
 import locationsJSON from "../data/logic/locations.json" with { type: "json" };
 import { analyzeManualMarks } from "./analyze-save.ts";
-import { ALL_ITEMS, getItemKey } from "./items.ts";
+import { ALL_ITEMS, getItemKey, ITEMS_BY_KEY } from "./items.ts";
 import { logicSchema } from "./logic-schema.ts";
 import { getOutOfReachItemKeys } from "./reachability.ts";
-
-const ITEM_KEYS: ReadonlySet<string> = new Set(
-  ALL_ITEMS.map((item) => getItemKey(item)),
-);
 
 function getKey(id: string): string {
   const item = ALL_ITEMS.find((element) => element.id === id);
@@ -27,7 +23,7 @@ describe("logic data", () => {
 
   test("location map keys are tracker item keys", () => {
     const unknown = Object.keys(locationsJSON).filter(
-      (key) => !ITEM_KEYS.has(key),
+      (key) => !ITEMS_BY_KEY.has(key),
     );
     expect(unknown).toStrictEqual([]);
   });
@@ -46,7 +42,7 @@ describe("logic data", () => {
         : []),
     ]);
     const unknown = keys.filter(
-      (key) => key === undefined || !ITEM_KEYS.has(key),
+      (key) => key === undefined || !ITEMS_BY_KEY.has(key),
     );
     expect(unknown).toStrictEqual([]);
   });

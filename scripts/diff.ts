@@ -6,7 +6,7 @@ import { parseArgs } from "node:util";
 import { analyzeSaveData } from "../src/analysis/analyze-save.ts";
 import { diffAnalyses, diffRawFlags } from "../src/analysis/diff.ts";
 import type { ItemResult } from "../src/analysis/evaluate-item.ts";
-import { ALL_ITEMS, getItemKey } from "../src/analysis/items.ts";
+import { ITEMS_BY_KEY } from "../src/analysis/items.ts";
 import { loadSave } from "./load-save.ts";
 
 const USAGE = "Usage: npm run diff -- <before> <after> [--flags] [--json]";
@@ -46,8 +46,6 @@ const flagChanges = values.flags
   ? diffRawFlags(beforeFile.rawSave, afterFile.rawSave)
   : [];
 
-const itemsByKey = new Map(ALL_ITEMS.map((item) => [getItemKey(item), item]));
-
 function formatResult(result: ItemResult | undefined): string {
   if (result === undefined) {
     return "absent";
@@ -73,7 +71,7 @@ function formatValue(value: unknown): string {
 function printChanges() {
   console.log(`Items changed: ${itemChanges.length}`);
   for (const { key, before, after } of itemChanges) {
-    const item = itemsByKey.get(key);
+    const item = ITEMS_BY_KEY.get(key);
     const name = item === undefined ? key : `${item.label} (${key})`;
     console.log(`  ${name}: ${formatResult(before)} -> ${formatResult(after)}`);
   }
