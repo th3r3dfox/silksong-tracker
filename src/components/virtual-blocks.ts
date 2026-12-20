@@ -9,10 +9,6 @@ import { mainElement } from "../app/page-elements.ts";
 /** How far outside the scroll viewport (in px) a block stays rendered. */
 const VIRTUALIZE_MARGIN_PX = 1500;
 
-/** Matches the `.main-section-block .grid` CSS. */
-const GRID_MIN_COLUMN_PX = 140;
-const GRID_GAP_PX = 12;
-
 /**
  * Height of one row of cards, including the badge space above and the gap. Refined by measuring a
  * real card.
@@ -44,20 +40,21 @@ const virtualBlocks = new WeakMap<Element, VirtualBlock>();
 /** Unmounted blocks that were never rendered, so their height is still a guess. */
 const estimatedBlocks = new Set<VirtualBlock>();
 
+/** The number of columns that the CSS gives a grid, even if it has no cards yet. */
+function getColumnCount(grid: HTMLElement): number {
+  // The computed value has the width of each column (e.g. "150px 150px 150px").
+  return getComputedStyle(grid).gridTemplateColumns.split(" ").length;
+}
+
 /** Sets the guessed height of every block that was never rendered. */
 export function estimateVirtualBlockHeights(): void {
   const blocks = [...estimatedBlocks];
 
-  // Read every width before writing any height to avoid repeated layouts.
-  const widths = blocks.map((block) => block.subgrid.clientWidth);
+  // Read every grid before writing any height to avoid repeated layouts.
+  const columnCounts = blocks.map((block) => getColumnCount(block.subgrid));
 
   for (const [index, block] of blocks.entries()) {
-    const width = widths[index] ?? 0;
-    const columns = Math.max(
-      1,
-      Math.floor((width + GRID_GAP_PX) / (GRID_MIN_COLUMN_PX + GRID_GAP_PX)),
-    );
-    const rows = Math.ceil(block.cardCount / columns);
+    const rows = Math.ceil(block.cardCount / (columnCounts[index] ?? 1));
     block.subgrid.style.height = `${rows * rowPitchPx}px`;
   }
 }
@@ -73,10 +70,12 @@ function calibrateRowPitch(subgrid: HTMLElement) {
     return;
   }
 
-  // The computed margin has a unit (e.g. "4px"), which `Number` does not accept.
-  // eslint-disable-next-line unicorn/prefer-number-coercion
+  // The computed values have a unit (e.g. "4px"), which `Number` does not accept.
+  /* eslint-disable unicorn/prefer-number-coercion */
   const marginTop = Number.parseFloat(getComputedStyle(card).marginTop);
-  rowPitchPx = card.offsetHeight + marginTop + GRID_GAP_PX;
+  const rowGap = Number.parseFloat(getComputedStyle(subgrid).rowGap);
+  /* eslint-enable unicorn/prefer-number-coercion */
+  rowPitchPx = card.offsetHeight + marginTop + rowGap;
   rowPitchCalibrated = true;
   estimateVirtualBlockHeights();
 }
