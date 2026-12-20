@@ -9,7 +9,6 @@ import { initMapSelector } from "./map-selector.ts";
 const showMapFiltersButton = getHTMLElement("toggle-map-filters-collapsed");
 const hideMapFiltersButton = getHTMLElement("toggle-map-filters");
 const mapSidebar = getHTMLElement("map-sidebar");
-const mapFiltersBody = getHTMLElement("map-filters-body");
 const mapWrapper = getHTMLElement("map-wrapper");
 const worldMapStage = getHTMLElement("world-map-stage");
 
@@ -128,11 +127,9 @@ export function initMapTab(): void {
 }
 
 function openFilters() {
-  mapFiltersBody.classList.add("open");
   mapSidebar.classList.remove("collapsed");
 }
 
 function closeFilters() {
-  mapFiltersBody.classList.remove("open");
   mapSidebar.classList.add("collapsed");
 }

@@ -71,11 +71,7 @@
   padding: 16px;
 }
 
-#map-filters-body.open {
-  display: flex;
-}
-
-#map-filters-body:not(.open) {
+.map-sidebar.collapsed #map-filters-body {
   display: none;
 }
 
