@@ -18,14 +18,15 @@ export interface ViewOptions {
   readonly spoilerOn: boolean;
 }
 
-// DOM elements are mutable.
+// DOM elements are mutable, and the count is changed in place.
 // eslint-disable-next-line complete/type-declaration-immutability
 export interface CategorySection {
   readonly category: Category;
   readonly section: HTMLElement;
   readonly heading: HTMLElement;
-  /** Shows the obtained and total items, such as "3/10". */
   readonly count: HTMLElement;
+  /** The obtained and total items, such as "3/10", also for the table of contents. */
+  countText: string;
   /** Undefined if the category does not count towards the in-game completion percentage. */
   readonly percent: HTMLElement | undefined;
   readonly subgrid: HTMLElement;
@@ -57,6 +58,7 @@ export function createCategorySection(category: Category): CategorySection {
     section,
     heading,
     count,
+    countText: "",
     percent,
     subgrid,
   };
@@ -79,7 +81,8 @@ export function updateCategorySection(
     ...viewOptions,
     outOfReachKeys: getActiveOutOfReachKeys(),
   });
-  count.textContent = ` ${obtained}/${total}`;
+  categorySection.countText = `${obtained}/${total}`;
+  count.textContent = ` ${categorySection.countText}`;
 
   const completion = getCategoryCompletionIn(analysis, category);
   if (percent !== undefined && completion !== undefined) {

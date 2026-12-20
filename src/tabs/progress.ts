@@ -57,12 +57,9 @@ function updateOverview() {
   let isEmpty = true;
   for (const { heading, sections } of renderedGroups) {
     for (const { block, categorySection } of sections) {
-      const { category, count } = categorySection;
-      setTocEntryText(
-        categorySection.heading,
-        `${category.label}${count.textContent}`,
-      );
-      setTocEntryHidden(categorySection.heading, block.cardCount === 0);
+      const { category, heading: sectionHeading, countText } = categorySection;
+      setTocEntryText(sectionHeading, `${category.label} ${countText}`);
+      setTocEntryHidden(sectionHeading, block.cardCount === 0);
     }
 
     const isHidden = sections.every(({ block }) => block.cardCount === 0);
