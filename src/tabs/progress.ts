@@ -45,11 +45,14 @@ let renderedSections: RenderedSection[] = [];
 /** The table of contents link of each category heading. */
 let tocLinks: ReadonlyMap<HTMLElement, HTMLAnchorElement> = new Map();
 
-function updateTocLink(heading: HTMLElement, text: string) {
+function updateTocLink(heading: HTMLElement, text: string, isHidden: boolean) {
   const tocLink = tocLinks.get(heading);
-  if (tocLink !== undefined) {
-    tocLink.textContent = text;
+  if (tocLink === undefined) {
+    return;
   }
+
+  tocLink.textContent = text;
+  tocLink.parentElement?.classList.toggle("hidden", isHidden);
 }
 
 interface ViewOptions {
@@ -133,7 +136,9 @@ function updateCategorySection(
         : `${formatPercent(completion.obtained)} / ${formatPercent(completion.total)}`;
   }
 
-  updateTocLink(heading, getTocText(categorySection));
+  const isHidden = cards.length === 0 && viewOptions.showMissingOnly;
+  section.style.display = isHidden ? "none" : "";
+  updateTocLink(heading, getTocText(categorySection), isHidden);
 
   // A manual toggle updates every section containing the item, including off-screen ones, which
   // only need their count updated.
@@ -146,8 +151,6 @@ function updateCategorySection(
       ...cards.map((card) => createItemCard(card, cardOptions)),
     );
   }
-  section.style.display =
-    cards.length === 0 && viewOptions.showMissingOnly ? "none" : "";
   return cards.length;
 }
 
