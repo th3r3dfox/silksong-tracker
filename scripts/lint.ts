@@ -1,6 +1,6 @@
 import { includes, isASCII, ReadonlyMap } from "complete-common";
 import type { LintCommand } from "complete-node";
-import { lintCommands, readFile } from "complete-node";
+import { isFile, lintCommands, readFile } from "complete-node";
 import { globby } from "globby";
 import path from "node:path";
 import { z } from "zod";
@@ -60,19 +60,26 @@ async function checkForIllegalCharacters() {
 /** The types come from "monaco-editor", but the editor that runs is downloaded by the loader. */
 async function checkMonacoVersion() {
   const nodeModules = path.join(REPO_ROOT, "node_modules");
+
+  // This file is not part of the public API of the loader, so it may move in a new version.
+  const loaderConfigPath = path.join(
+    nodeModules,
+    "@monaco-editor",
+    "loader",
+    "lib",
+    "es",
+    "config",
+    "index.js",
+  );
+  if (!(await isFile(loaderConfigPath))) {
+    throw new Error(
+      `Failed to find the URL that "@monaco-editor/loader" downloads the editor from, since "${loaderConfigPath}" does not exist. Update "checkMonacoVersion" in the "lint.ts" file for the new version of the loader.`,
+    );
+  }
+
   const [packageText, loaderConfig] = await Promise.all([
     readFile(path.join(nodeModules, "monaco-editor", "package.json")),
-    readFile(
-      path.join(
-        nodeModules,
-        "@monaco-editor",
-        "loader",
-        "lib",
-        "es",
-        "config",
-        "index.js",
-      ),
-    ),
+    readFile(loaderConfigPath),
   ]);
   const { version } = z
     .object({ version: z.string() })
