@@ -1,4 +1,5 @@
 import { includes, isASCII, ReadonlyMap } from "complete-common";
+import type { LintCommand } from "complete-node";
 import { lintCommands, readFile } from "complete-node";
 import { globby } from "globby";
 import path from "node:path";
@@ -83,6 +84,17 @@ async function checkMonacoVersion() {
   }
 }
 
+/**
+ * The checks start before "lintCommands" awaits them, so a check that fails early would crash the
+ * script with an unhandled rejection instead of being reported with the others. Handling the
+ * rejection here does not hide it from "lintCommands", which awaits the same promise.
+ */
+function check(name: string, promise: Promise<void>): LintCommand {
+  // eslint-disable-next-line unicorn/prefer-await
+  promise.catch(() => undefined);
+  return [name, promise];
+}
+
 await lintCommands(import.meta.dirname, [
   // Use TypeScript to type-check the code.
   "tsc --noEmit",
@@ -107,33 +119,36 @@ await lintCommands(import.meta.dirname, [
 
   // Ensure that certain characters do not appear in any files.
   // eslint-disable-next-line unicorn/prefer-top-level-await
-  ["check for illegal characters", checkForIllegalCharacters()],
+  check("check for illegal characters", checkForIllegalCharacters()),
 
   // Ensure that the JSON files match the data schema and adhere to certain quality standards.
-  ["check JSON files", checkJSONFiles()],
+  check("check JSON files", checkJSONFiles()),
 
   // Ensure that the icon of every item and the world maps exist.
-  ["check item images", checkItemImages()],
+  check("check item images", checkItemImages()),
 
   // Ensure that the CSS does not contain selectors that nothing uses.
-  [
+  check(
     "check for unused CSS",
     checkForUnusedCSS("{src/styles/*.css,public/assets/css/tokens.css}", [
       "index.html",
       "src/**/*.ts",
     ]),
-  ],
-  [
+  ),
+  check(
     "check for unused guide CSS",
     checkForUnusedCSS("public/assets/css/guide.css", [
       "scripts/render-guides.ts",
     ]),
-  ],
+  ),
 
   // Ensure that the generated data schema matches the zod schema.
-  ["check that the data schema is up to date", checkDataSchemaIsUpToDate()],
+  check(
+    "check that the data schema is up to date",
+    checkDataSchemaIsUpToDate(),
+  ),
 
   // Ensure that the Monaco types match the version of the editor that is used at runtime.
   // eslint-disable-next-line unicorn/prefer-top-level-await
-  ["check the Monaco version", checkMonacoVersion()],
+  check("check the Monaco version", checkMonacoVersion()),
 ]);
