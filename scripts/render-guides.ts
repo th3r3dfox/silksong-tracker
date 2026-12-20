@@ -13,16 +13,17 @@ import { BASE_PATH } from "../src/constants.ts";
 import { escapeHTML } from "../src/strings.ts";
 import { ACT_ROMAN_NUMERALS } from "../src/types/Act.ts";
 import type { Item } from "../src/types/Item.ts";
+import type { Mode } from "../src/types/Mode.ts";
 import { REPO_ROOT } from "./constants.ts";
 import type { Guide } from "./guides.ts";
 import { countItems } from "./guides.ts";
 
 const SITE_URL = `https://th3r3dfox.github.io${BASE_PATH}`;
 
-const MODE_TAGS: ReadonlyMap<string, string> = new Map([
-  ["normal", "Not in Steel Soul"],
-  ["steel", "Steel Soul only"],
-]);
+const MODE_TAGS = {
+  normal: "Not in Steel Soul",
+  steel: "Steel Soul only",
+} as const satisfies Record<Mode, string>;
 
 /** Changes the URL of the stylesheet with its contents, so that browsers do not use an old copy. */
 const GUIDE_CSS_HASH = createHash("sha256")
@@ -108,48 +109,89 @@ function renderFooter(): string {
     </footer>`;
 }
 
-function renderItem(item: Item): string {
-  const area = getItemArea(item);
-  const completion = COMPLETION_PERCENTS.get(item);
-  const tags = [
-    {
-      className: "tag-gold",
-      text:
-        completion === undefined
-          ? undefined
-          : `+${formatPercent(completion.percent)} completion`,
-    },
-    {
-      className: "",
-      text: `Act ${ACT_ROMAN_NUMERALS[item.act]}`,
-    },
-    {
-      className: "",
-      text: area,
-    },
-    {
-      className: "",
-      text:
-        item.group === undefined
-          ? undefined
-          : `Only one ${item.group} can be obtained`,
-    },
-    {
-      className: "",
-      text: MODE_TAGS.get(item.mode ?? ""),
-    },
-    {
-      className: "tag-warn",
-      text: item.missable === true ? "Missable" : undefined,
-    },
-  ]
-    .filter((tag) => tag.text !== undefined && tag.text !== "")
-    .map(
-      (tag) =>
-        `<span class="tag${tag.className === "" ? "" : ` ${tag.className}`}">${escapeHTML(tag.text ?? "")}</span>`,
-    )
-    .join("");
+/** Renders a whole page. `main` is the HTML inside of the main element. */
+function renderPage(
+  title: string,
+  description: string,
+  url: string,
+  jsonLD: readonly unknown[],
+  main: string,
+): string {
+  return `${renderHead(title, description, url, jsonLD)}
+  <body>
+    ${renderHeader()}
+    <main class="guide-main">
+      ${main}
+    </main>
+    ${renderFooter()}
+  </body>
+</html>
+`;
+}
 
+/** Renders a heading with links to guides below it. */
+function renderGuideLinks(
+  heading: string,
+  guides: readonly Guide[],
+  showCounts: boolean,
+): string {
+  const links = guides
+    .map((guide) => {
+      const count = showCounts
+        ? ` <span class="count">${countItems(guide)}</span>`
+        : "";
+      return `<li><a href="${BASE_PATH}/guides/${guide.slug}/">${escapeHTML(guide.label)}</a>${count}</li>`;
+    })
+    .join("\n          ");
+
+  return `<section class="guide-related">
+        <h2>${escapeHTML(heading)}</h2>
+        <ul>
+          ${links}
+        </ul>
+      </section>`;
+}
+
+function renderTag(text: string, className = "tag"): string {
+  return `<span class="${className}">${escapeHTML(text)}</span>`;
+}
+
+function renderTags(item: Item): string {
+  const tags: string[] = [];
+
+  const completion = COMPLETION_PERCENTS.get(item);
+  if (completion !== undefined) {
+    tags.push(
+      renderTag(
+        `+${formatPercent(completion.percent)} completion`,
+        "tag tag-gold",
+      ),
+    );
+  }
+
+  tags.push(renderTag(`Act ${ACT_ROMAN_NUMERALS[item.act]}`));
+
+  const area = getItemArea(item);
+  if (area !== undefined) {
+    tags.push(renderTag(area));
+  }
+
+  if (item.group !== undefined) {
+    tags.push(renderTag(`Only one ${item.group} can be obtained`));
+  }
+
+  if (item.mode !== undefined) {
+    tags.push(renderTag(MODE_TAGS[item.mode]));
+  }
+
+  if (item.missable === true) {
+    tags.push(renderTag("Missable", "tag tag-warn"));
+  }
+
+  return tags.join("");
+}
+
+function renderItem(item: Item): string {
   const icon = `<img src="${escapeHTML(getAssetSrc(item.icon))}" width="48" height="48" alt="" loading="lazy" />`;
 
   const wikiLink = item.link.startsWith("https://hollowknight.wiki")
@@ -160,7 +202,7 @@ function renderItem(item: Item): string {
             ${icon}
             <div>
               <h3>${escapeHTML(item.label)}</h3>
-              <div class="tags">${tags}</div>
+              <div class="tags">${renderTags(item)}</div>
               <p>${escapeHTML(item.description)}${wikiLink}</p>
             </div>
           </li>`;
@@ -230,31 +272,20 @@ export function renderGuide(guide: Guide, allGuides: readonly Guide[]): string {
     })
     .join("\n        ");
 
-  const related = allGuides
-    .filter(
-      (other) => other.section === guide.section && other.slug !== guide.slug,
-    )
-    .map(
-      (other) =>
-        `<li><a href="${BASE_PATH}/guides/${other.slug}/">${escapeHTML(other.label)}</a></li>`,
-    )
-    .join("\n          ");
-
+  const related = allGuides.filter(
+    (other) => other.section === guide.section && other.slug !== guide.slug,
+  );
   const relatedBlock =
-    related === ""
+    related.length === 0
       ? ""
-      : `<section class="guide-related">
-        <h2>More ${escapeHTML(guide.section)} guides</h2>
-        <ul>
-          ${related}
-        </ul>
-      </section>`;
+      : renderGuideLinks(`More ${guide.section} guides`, related, false);
 
-  return `${renderHead(title, description, url, jsonLD)}
-  <body>
-    ${renderHeader()}
-    <main class="guide-main">
-      <nav class="breadcrumb" aria-label="Breadcrumb">
+  return renderPage(
+    title,
+    description,
+    url,
+    jsonLD,
+    `<nav class="breadcrumb" aria-label="Breadcrumb">
         <a href="${BASE_PATH}/">Silksong Tracker</a> /
         <a href="${BASE_PATH}/guides/">Guides</a> /
         <span>${escapeHTML(guide.label)}</span>
@@ -274,12 +305,8 @@ export function renderGuide(guide: Guide, allGuides: readonly Guide[]): string {
       <section>
         ${groups}
       </section>
-      ${relatedBlock}
-    </main>
-    ${renderFooter()}
-  </body>
-</html>
-`;
+      ${relatedBlock}`,
+  );
 }
 
 export function renderIndex(guides: readonly Guide[]): string {
@@ -289,21 +316,13 @@ export function renderIndex(guides: readonly Guide[]): string {
     "Checklists for every collectible in Hollow Knight: Silksong: mask shards, spool fragments, fleas, memory lockets, tools, crests, bosses, wishes and more, with locations.";
 
   const sections = [...new Set(guides.map((guide) => guide.section))]
-    .map((section) => {
-      const links = guides
-        .filter((guide) => guide.section === section)
-        .map(
-          (guide) =>
-            `<li><a href="${BASE_PATH}/guides/${guide.slug}/">${escapeHTML(guide.label)}</a> <span class="count">${countItems(guide)}</span></li>`,
-        )
-        .join("\n          ");
-      return `<section class="guide-related">
-        <h2>${escapeHTML(section)}</h2>
-        <ul>
-          ${links}
-        </ul>
-      </section>`;
-    })
+    .map((section) =>
+      renderGuideLinks(
+        section,
+        guides.filter((guide) => guide.section === section),
+        true,
+      ),
+    )
     .join("\n      ");
 
   const jsonLD = [
@@ -320,11 +339,12 @@ export function renderIndex(guides: readonly Guide[]): string {
     },
   ];
 
-  return `${renderHead(title, description, url, jsonLD)}
-  <body>
-    ${renderHeader()}
-    <main class="guide-main">
-      <h1>Hollow Knight: Silksong guides</h1>
+  return renderPage(
+    title,
+    description,
+    url,
+    jsonLD,
+    `<h1>Hollow Knight: Silksong guides</h1>
       <p class="guide-intro">
         Full lists of everything you can collect, beat or unlock in Silksong, with where to find
         it and what you need to reach it. Each list comes from the same data the tracker uses to
@@ -334,12 +354,8 @@ export function renderIndex(guides: readonly Guide[]): string {
         <p>Want to know what is left in your own game? Upload your save and see it at a glance.</p>
         <a class="guide-btn" href="${BASE_PATH}/">Open the tracker</a>
       </div>
-      ${sections}
-    </main>
-    ${renderFooter()}
-  </body>
-</html>
-`;
+      ${sections}`,
+  );
 }
 
 export function renderSitemap(guides: readonly Guide[]): string {
