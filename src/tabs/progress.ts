@@ -8,7 +8,11 @@ import { initItemCardEvents } from "../components/item-card.ts";
 import { isShowOnlyMissing } from "../components/show-only-missing.ts";
 import { isShowSpoilers } from "../components/show-spoilers.ts";
 import type { TocGroup, TocSection } from "../components/toc.ts";
-import { buildTOC } from "../components/toc.ts";
+import {
+  buildTOC,
+  setTocEntryHidden,
+  setTocEntryText,
+} from "../components/toc.ts";
 import type { VirtualBlock } from "../components/virtual-blocks.ts";
 import {
   createVirtualBlock,
@@ -45,27 +49,13 @@ interface RenderedGroup {
 
 let renderedGroups: readonly RenderedGroup[] = [];
 
-/** The table of contents link of each group and category heading. */
-let tocLinks: ReadonlyMap<HTMLElement, HTMLAnchorElement> = new Map();
-
-function setTocLinkHidden(heading: HTMLElement, isHidden: boolean) {
-  tocLinks.get(heading)?.parentElement?.classList.toggle("hidden", isHidden);
-}
-
-function setTocLinkText(heading: HTMLElement, text: string) {
-  const tocLink = tocLinks.get(heading);
-  if (tocLink !== undefined) {
-    tocLink.textContent = text;
-  }
-}
-
 /** Hides the groups with nothing to show, and shows a message if that is all of them. */
 function updateGroupVisibility() {
   let isEmpty = true;
   for (const { heading, sections } of renderedGroups) {
     const isHidden = sections.every(({ block }) => block.cardCount === 0);
     heading.classList.toggle("hidden", isHidden);
-    setTocLinkHidden(heading, isHidden);
+    setTocEntryHidden(heading, isHidden);
     isEmpty &&= isHidden;
   }
   allProgressEmpty.classList.toggle("hidden", !isEmpty);
@@ -92,8 +82,8 @@ function addCategorySection(
       mounted,
     );
     tocText = `${category.label} ${countText}`;
-    setTocLinkText(heading, tocText);
-    setTocLinkHidden(heading, cardCount === 0);
+    setTocEntryText(heading, tocText);
+    setTocEntryHidden(heading, cardCount === 0);
     return cardCount;
   });
   if (block.cardCount === 0) {
@@ -122,7 +112,6 @@ export function updateTabProgress(): void {
     spoilerOn: isShowSpoilers(),
   };
   allProgressGrid.replaceChildren();
-  tocLinks = new Map();
   resetVirtualBlocks();
 
   const groups: RenderedGroup[] = [];
@@ -154,7 +143,7 @@ export function updateTabProgress(): void {
   estimateVirtualBlockHeights();
 
   renderedGroups = groups;
-  tocLinks = buildTOC(tocGroups);
+  buildTOC(tocGroups);
   updateGroupVisibility();
 }
 

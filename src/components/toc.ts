@@ -18,6 +18,12 @@ export interface TocGroup extends TocSection {
 }
 
 // eslint-disable-next-line complete/type-declaration-immutability
+interface TocEntry {
+  readonly link: HTMLAnchorElement;
+  readonly listItem: HTMLLIElement;
+}
+
+// eslint-disable-next-line complete/type-declaration-immutability
 interface TocCategory {
   readonly category: HTMLLIElement;
   /** The ID of the group heading. */
@@ -30,56 +36,66 @@ const tocList = getHTMLElement("toc-list");
 /** How long the scroll spy waits after a click before following the scroll again. */
 const MANUAL_SCROLL_MS = 800;
 
+/** The entry of each group and category heading. */
+let tocEntries: ReadonlyMap<HTMLElement, TocEntry> = new Map();
+let tocCategories: readonly TocCategory[] = [];
+
 let tocObserver: IntersectionObserver | undefined;
 let isManualScroll = false;
 let manualScrollTimeout: ReturnType<typeof setTimeout> | undefined;
+
+/** The header ID of the TOC category whose sections are shown. */
+let openTocCategoryId: string | undefined;
 
 /**
  * The header ID of the TOC category that the user collapsed by clicking on it while it was open.
  */
 let collapsedTocCategoryId: string | undefined;
 
-function createTocLink(section: TocSection) {
-  const link = createElement("a", "", section.text ?? section.label);
-  link.href = `#${section.heading.id}`;
-  return link;
+/** Does nothing if the heading is not in the table of contents. */
+export function setTocEntryText(heading: HTMLElement, text: string): void {
+  const entry = tocEntries.get(heading);
+  if (entry !== undefined) {
+    entry.link.textContent = text;
+  }
 }
 
-/**
- * Builds the table of contents of the Progress tab and highlights the section being read.
- *
- * @returns The link of each heading, so that its text can be updated with the progress.
- */
-export function buildTOC(
-  groups: readonly TocGroup[],
-): ReadonlyMap<HTMLElement, HTMLAnchorElement> {
-  const links = new Map<HTMLElement, HTMLAnchorElement>();
+/** Does nothing if the heading is not in the table of contents. */
+export function setTocEntryHidden(
+  heading: HTMLElement,
+  isHidden: boolean,
+): void {
+  tocEntries.get(heading)?.listItem.classList.toggle("hidden", isHidden);
+}
+
+/** Builds the table of contents of the Progress tab and highlights the section being read. */
+export function buildTOC(groups: readonly TocGroup[]): void {
+  const entries = new Map<HTMLElement, TocEntry>();
   const categories: TocCategory[] = [];
   const usedIds = new Set<string>();
-  const addLink = (section: TocSection) => {
-    section.heading.id = createHeadingId(section.label, usedIds);
-    usedIds.add(section.heading.id);
+  const addEntry = (section: TocSection, className: string) => {
+    const { heading, label, text = label } = section;
+    heading.id = createHeadingId(label, usedIds);
+    usedIds.add(heading.id);
 
-    const link = createTocLink(section);
-    links.set(section.heading, link);
-    return link;
+    const link = createElement("a", "", text);
+    link.href = `#${heading.id}`;
+    const listItem = createElement("li", className, link);
+    entries.set(heading, {
+      link,
+      listItem,
+    });
+    return listItem;
   };
 
-  tocList.replaceChildren();
-
   for (const group of groups) {
-    const groupLink = addLink(group);
-
+    const category = addEntry(group, "toc-category");
     const sublist = createElement(
       "ul",
       "toc-sublist hidden",
-      ...group.sections.map((section) =>
-        createElement("li", "toc-item", addLink(section)),
-      ),
+      ...group.sections.map((section) => addEntry(section, "toc-item")),
     );
-
-    const category = createElement("li", "toc-category", groupLink, sublist);
-    tocList.append(category);
+    category.append(sublist);
     categories.push({
       category,
       id: group.heading.id,
@@ -87,63 +103,62 @@ export function buildTOC(
     });
   }
 
-  initScrollSpy(links, categories);
+  tocList.replaceChildren(...categories.map(({ category }) => category));
+  tocEntries = entries;
+  tocCategories = categories;
+  openTocCategoryId = undefined;
 
-  return links;
+  initScrollSpy();
 }
 
-function initScrollSpy(
-  links: ReadonlyMap<HTMLElement, HTMLAnchorElement>,
-  categories: readonly TocCategory[],
-) {
-  tocObserver?.disconnect();
+/** Shows the sections of one category and hides the others, or hides them all. */
+function openTocCategory(id: string | undefined) {
+  openTocCategoryId = id;
 
-  const linksByTargetId = new Map<string, HTMLAnchorElement>();
-  for (const [heading, link] of links) {
-    linksByTargetId.set(heading.id, link);
+  // Toggling with an explicit state does not touch the DOM when nothing changes.
+  for (const { category, id: categoryId, sublist } of tocCategories) {
+    const isOpen = categoryId === id;
+    category.classList.toggle("open", isOpen);
+    sublist.classList.toggle("hidden", !isOpen);
+  }
+}
+
+/** Highlights the link of a heading and opens its category. */
+function highlightTocEntry(heading: HTMLElement) {
+  const activeLink = tocEntries.get(heading)?.link;
+  if (activeLink === undefined) {
+    return;
   }
 
-  const updateTocState = (targetId: string) => {
-    const match = linksByTargetId.get(targetId);
-    if (match === undefined) {
-      return;
-    }
+  for (const { link } of tocEntries.values()) {
+    link.classList.toggle("active", link === activeLink);
+  }
 
-    const parentCategory = categories.find(({ category }) =>
-      category.contains(match),
-    );
+  const parentCategory = tocCategories.find(({ category }) =>
+    category.contains(activeLink),
+  );
 
-    // A collapsed category stays collapsed until the user leaves it.
-    if (parentCategory?.id !== collapsedTocCategoryId) {
-      collapsedTocCategoryId = undefined;
-    }
+  // A collapsed category stays collapsed until the user leaves it.
+  if (parentCategory?.id !== collapsedTocCategoryId) {
+    collapsedTocCategoryId = undefined;
+  }
+  openTocCategory(
+    collapsedTocCategoryId === undefined ? parentCategory?.id : undefined,
+  );
+}
 
-    // Toggling with an explicit state does not touch the DOM when nothing changes.
-    for (const link of links.values()) {
-      link.classList.toggle("active", link === match);
-    }
-
-    for (const { category, sublist } of categories) {
-      const isOpen =
-        category === parentCategory?.category
-        && collapsedTocCategoryId === undefined;
-      category.classList.toggle("open", isOpen);
-      sublist.classList.toggle("hidden", !isOpen);
-    }
-  };
-
+function initScrollSpy() {
+  tocObserver?.disconnect();
   tocObserver = new IntersectionObserver(
-    (entries: readonly IntersectionObserverEntry[]) => {
+    (observerEntries: readonly IntersectionObserverEntry[]) => {
       // A click on a link has already highlighted its section.
       if (isManualScroll) {
         return;
       }
 
-      for (const entry of entries) {
-        if (entry.isIntersecting) {
-          updateTocState(entry.target.id);
-          break;
-        }
+      const visible = observerEntries.find((entry) => entry.isIntersecting);
+      if (visible?.target instanceof HTMLElement) {
+        highlightTocEntry(visible.target);
       }
     },
     {
@@ -152,36 +167,26 @@ function initScrollSpy(
     },
   );
 
-  for (const [heading, link] of links) {
+  for (const [heading, { link }] of tocEntries) {
     link.addEventListener("click", (event) => {
       event.preventDefault();
-      onTocLinkClick(link, heading, updateTocState);
+      onTocLinkClick(heading);
     });
 
     tocObserver.observe(heading);
   }
 }
 
-function onTocLinkClick(
-  link: HTMLAnchorElement,
-  heading: HTMLElement,
-  updateTocState: (targetId: string) => void,
-) {
-  const category = link.parentElement;
-  if (
-    category !== null
-    && category.classList.contains("toc-category")
-    && category.classList.contains("open")
-  ) {
+function onTocLinkClick(heading: HTMLElement) {
+  if (heading.id === openTocCategoryId) {
     collapsedTocCategoryId = heading.id;
-    category.classList.remove("open");
-    category.querySelector(".toc-sublist")?.classList.add("hidden");
+    openTocCategory(undefined);
     return;
   }
 
   collapsedTocCategoryId = undefined;
   isManualScroll = true;
-  updateTocState(heading.id);
+  highlightTocEntry(heading);
 
   heading.scrollIntoView({ behavior: "instant" });
 
