@@ -6,8 +6,9 @@ const SCENE_AREAS: ReadonlyMap<string, string> = (() => {
   const sceneAreas = new Map<string, string>();
   for (const category of DATA_FILES.scenes) {
     for (const item of category.items) {
-      if ("scene" in item && item.scene !== undefined) {
-        sceneAreas.set(item.scene, category.label);
+      const scene = getItemScene(item);
+      if (scene !== undefined) {
+        sceneAreas.set(scene, category.label);
       }
     }
   }

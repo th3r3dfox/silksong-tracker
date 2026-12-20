@@ -10,58 +10,37 @@ import wishesJSON from "../data/wishes.json" with { type: "json" };
 import type { Category } from "../types/Category.ts";
 import type { Item } from "../types/Item.ts";
 
-/** The categories of each data file, by file name. */
-export const DATA_FILES = {
-  bosses: bossesJSON.categories as Category[],
-  completion: completionJSON.categories as Category[],
-  essentials: essentialsJSON.categories as Category[],
-  journal: journalJSON.categories as Category[],
-  main: mainJSON.categories as Category[],
-  "mini-bosses": miniBossesJSON.categories as Category[],
-  reelbugs: reelbugsJSON.categories as Category[],
-  scenes: scenesJSON.categories as Category[],
-  wishes: wishesJSON.categories as Category[],
-} as const;
+function dataFile<const Name extends string>(
+  name: Name,
+  title: string,
+  json: { readonly categories: unknown },
+) {
+  return {
+    categories: json.categories as readonly Category[],
+    name,
+    title,
+  };
+}
 
 /** Every data file, in the order the Progress tab shows them. */
 export const CATEGORY_GROUPS = [
-  {
-    categories: DATA_FILES.main,
-    title: "Main Progress",
-  },
-  {
-    categories: DATA_FILES.essentials,
-    title: "Essential Items",
-  },
-  {
-    categories: DATA_FILES.bosses,
-    title: "Bosses",
-  },
-  {
-    categories: DATA_FILES["mini-bosses"],
-    title: "Mini-Bosses",
-  },
-  {
-    categories: DATA_FILES.completion,
-    title: "Completion",
-  },
-  {
-    categories: DATA_FILES.wishes,
-    title: "Wishes",
-  },
-  {
-    categories: DATA_FILES.journal,
-    title: "Journal",
-  },
-  {
-    categories: DATA_FILES.reelbugs,
-    title: "Reelbugs",
-  },
-  {
-    categories: DATA_FILES.scenes,
-    title: "Rooms",
-  },
+  dataFile("main", "Main Progress", mainJSON),
+  dataFile("essentials", "Essential Items", essentialsJSON),
+  dataFile("bosses", "Bosses", bossesJSON),
+  dataFile("mini-bosses", "Mini-Bosses", miniBossesJSON),
+  dataFile("completion", "Completion", completionJSON),
+  dataFile("wishes", "Wishes", wishesJSON),
+  dataFile("journal", "Journal", journalJSON),
+  dataFile("reelbugs", "Reelbugs", reelbugsJSON),
+  dataFile("scenes", "Rooms", scenesJSON),
 ] as const;
+
+type DataFileName = (typeof CATEGORY_GROUPS)[number]["name"];
+
+/** The categories of each data file, by file name. */
+export const DATA_FILES = Object.fromEntries(
+  CATEGORY_GROUPS.map(({ categories, name }) => [name, categories]),
+) as Readonly<Record<DataFileName, readonly Category[]>>;
 
 /** Upgrades of other tools do not count towards the category total. */
 export function isToolUpgrade(item: Item): boolean {
