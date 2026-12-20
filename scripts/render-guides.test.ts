@@ -1,4 +1,5 @@
 import { describe, expect, test } from "vitest";
+import { SITE_URL } from "../src/constants.ts";
 import type { Item } from "../src/types/Item.ts";
 import type { Guide } from "./guides.ts";
 import { renderGuide, renderIndex, renderSitemap } from "./render-guides.ts";
@@ -187,12 +188,11 @@ test("the sitemap has the app, the index and every guide", () => {
     .matchAll(/<loc>(?<url>.*?)<\/loc>/gv)
     .map((match) => match.groups?.["url"])
     .toArray();
-  const site = "https://th3r3dfox.github.io/silksong-tracker";
   expect(urls).toStrictEqual([
-    `${site}/`,
-    `${site}/guides/`,
-    `${site}/guides/relics/`,
-    `${site}/guides/keys/`,
-    `${site}/guides/bosses/`,
+    `${SITE_URL}/`,
+    `${SITE_URL}/guides/`,
+    `${SITE_URL}/guides/relics/`,
+    `${SITE_URL}/guides/keys/`,
+    `${SITE_URL}/guides/bosses/`,
   ]);
 });

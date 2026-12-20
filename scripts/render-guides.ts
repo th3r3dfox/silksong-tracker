@@ -6,7 +6,7 @@ import path from "node:path";
 import { getItemArea } from "../src/analysis/areas.ts";
 import { COMPLETION_PERCENTS } from "../src/analysis/completion.ts";
 import { getAssetSrc } from "../src/asset-paths.ts";
-import { BASE_PATH } from "../src/constants.ts";
+import { BASE_PATH, SITE_URL } from "../src/constants.ts";
 import { escapeHTML, formatPercent } from "../src/strings.ts";
 import { ACT_ROMAN_NUMERALS } from "../src/types/Act.ts";
 import type { Item } from "../src/types/Item.ts";
@@ -14,8 +14,6 @@ import type { Mode } from "../src/types/Mode.ts";
 import { REPO_ROOT } from "./constants.ts";
 import type { Guide } from "./guides.ts";
 import { countItems } from "./guides.ts";
-
-const SITE_URL = `https://th3r3dfox.github.io${BASE_PATH}`;
 
 const MODE_TAGS = {
   normal: "Not in Steel Soul",
@@ -31,6 +29,15 @@ const GUIDE_CSS_HASH = createHash("sha256")
   )
   .digest("hex")
   .slice(0, 8);
+
+/** Returns the path of a guide page, or of the index of the guides if no slug is given. */
+function guidePath(slug?: string): string {
+  return slug === undefined ? "/guides/" : `/guides/${slug}/`;
+}
+
+function guideURL(slug?: string): string {
+  return `${SITE_URL}${guidePath(slug)}`;
+}
 
 function pageTitle(guide: Guide): string {
   return (
@@ -87,7 +94,7 @@ function renderHeader(): string {
         <span>Silksong Tracker</span>
       </a>
       <nav class="guide-nav">
-        <a class="guide-nav-link" href="${BASE_PATH}/guides/">All guides</a>
+        <a class="guide-nav-link" href="${BASE_PATH}${guidePath()}">All guides</a>
         <a class="guide-btn" href="${BASE_PATH}/">Open the tracker</a>
       </nav>
     </header>`;
@@ -137,7 +144,7 @@ function renderGuideLinks(
       const count = showCounts
         ? ` <span class="count">${countItems(guide)}</span>`
         : "";
-      return `<li><a href="${BASE_PATH}/guides/${guide.slug}/">${escapeHTML(guide.label)}</a>${count}</li>`;
+      return `<li><a href="${BASE_PATH}${guidePath(guide.slug)}">${escapeHTML(guide.label)}</a>${count}</li>`;
     })
     .join("\n          ");
 
@@ -206,7 +213,7 @@ function renderItem(item: Item): string {
 }
 
 export function renderGuide(guide: Guide, allGuides: readonly Guide[]): string {
-  const url = `${SITE_URL}/guides/${guide.slug}/`;
+  const url = guideURL(guide.slug);
   const title = pageTitle(guide);
   const description = metaDescription(guide);
   const allItems = guide.groups.flatMap((group) => group.items);
@@ -228,7 +235,7 @@ export function renderGuide(guide: Guide, allGuides: readonly Guide[]): string {
         },
         {
           "@type": "ListItem",
-          item: `${SITE_URL}/guides/`,
+          item: guideURL(),
           name: "Guides",
           position: 2,
         },
@@ -284,7 +291,7 @@ export function renderGuide(guide: Guide, allGuides: readonly Guide[]): string {
     jsonLD,
     `<nav class="breadcrumb" aria-label="Breadcrumb">
         <a href="${BASE_PATH}/">Silksong Tracker</a> /
-        <a href="${BASE_PATH}/guides/">Guides</a> /
+        <a href="${BASE_PATH}${guidePath()}">Guides</a> /
         <span>${escapeHTML(guide.label)}</span>
       </nav>
       <h1>All ${escapeHTML(guide.label)} in Hollow Knight: Silksong</h1>
@@ -307,7 +314,7 @@ export function renderGuide(guide: Guide, allGuides: readonly Guide[]): string {
 }
 
 export function renderIndex(guides: readonly Guide[]): string {
-  const url = `${SITE_URL}/guides/`;
+  const url = guideURL();
   const title = "Silksong Guides - Every Collectible, Boss and Upgrade";
   const description =
     "Checklists for every collectible in Hollow Knight: Silksong: mask shards, spool fragments, fleas, memory lockets, tools, crests, bosses, wishes and more, with locations.";
@@ -360,8 +367,8 @@ export function renderSitemap(guides: readonly Guide[]): string {
   const today = now.toISOString().slice(0, 10);
   const urls = [
     `${SITE_URL}/`,
-    `${SITE_URL}/guides/`,
-    ...guides.map((guide) => `${SITE_URL}/guides/${guide.slug}/`),
+    guideURL(),
+    ...guides.map((guide) => guideURL(guide.slug)),
   ];
   const entries = urls
     .map(
