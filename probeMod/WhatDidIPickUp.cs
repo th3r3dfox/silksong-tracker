@@ -5,6 +5,7 @@ using HarmonyLib;
 using System;
 using System.Collections.Generic;
 using System.IO;
+using System.Text;
 using UnityEngine;
 
 [BepInPlugin("com.brickoyster.whatdidipickup", "WhatDidIPickUp", "1.0.0")]
@@ -69,21 +70,51 @@ public class WhatDidIPickUp : BaseUnityPlugin
             {
                 onlysteel = "\n  \"mode\": \"steel\",";
             }
+            string displayName = allEnemy.DisplayName.ToString();
+            string wikiName = displayName.Replace(" ", "_");
             logger.LogInfo($"" +
                 $"\n{{" +
                 $"\n  \"act\": 1," +
-                $"\n  \"description\": \"{allEnemy.Description.ToString().Replace("\u2019", "'")}\"," +
-                $"\n  \"flag\": \"{allEnemy.name}\"," +
-                $"\n  \"hornetDescription\": \"{allEnemy.Notes.ToString().Replace("\u2019", "'")}\"," +
-                $"\n  \"icon\": \"journal/{allEnemy.DisplayName.ToString().Replace(" ", "_")}.png\"," +
-                $"\n  \"id\": \"{allEnemy.DisplayName.ToString().ToLower().Replace(" ", "-")}\"," +
-                $"\n  \"label\": \"{allEnemy.DisplayName}\"," +
-                $"\n  \"link\": \"https://hollowknight.wiki/w/{allEnemy.DisplayName.ToString().Replace(" ", "_")}\"," +
+                $"\n  \"description\": {ToJsonString(allEnemy.Description.ToString().Replace("\u2019", "'"))}," +
+                $"\n  \"flag\": {ToJsonString(allEnemy.name)}," +
+                $"\n  \"hornetDescription\": {ToJsonString(allEnemy.Notes.ToString().Replace("\u2019", "'"))}," +
+                $"\n  \"icon\": {ToJsonString("journal/" + wikiName + ".png")}," +
+                $"\n  \"id\": {ToJsonString(displayName.ToLower().Replace(" ", "-"))}," +
+                $"\n  \"label\": {ToJsonString(displayName)}," +
+                $"\n  \"link\": {ToJsonString("https://hollowknight.wiki/w/" + wikiName)}," +
                 $"{onlysteel}" +
                 $"\n  \"required\": {allEnemy.KillsRequired}," +
                 $"\n  \"type\": \"journal\"" +
                 $"\n}},");
         }
+    }
+
+    // Quotes a string for JSON, escaping the characters that JSON does not allow in a string
+    private static string ToJsonString(string value)
+    {
+        var builder = new StringBuilder("\"");
+        foreach (char c in value)
+        {
+            switch (c)
+            {
+                case '"': builder.Append("\\\""); break;
+                case '\\': builder.Append("\\\\"); break;
+                case '\n': builder.Append("\\n"); break;
+                case '\r': builder.Append("\\r"); break;
+                case '\t': builder.Append("\\t"); break;
+                default:
+                    if (c < ' ')
+                    {
+                        builder.Append($"\\u{(int)c:x4}");
+                    }
+                    else
+                    {
+                        builder.Append(c);
+                    }
+                    break;
+            }
+        }
+        return builder.Append('"').ToString();
     }
 
     private void Update()
