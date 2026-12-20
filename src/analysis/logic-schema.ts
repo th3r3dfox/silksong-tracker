@@ -6,6 +6,10 @@ import { MODES } from "../types/Mode.ts";
 
 const symbolsSchema = z.array(z.int()).readonly();
 export const stringsSchema = z.array(z.string()).readonly();
+
+/** The randomizer locations of each tracker item, by item key. */
+export const locationMapSchema = z.record(z.string(), stringsSchema).readonly();
+
 const countSchema = z.tuple([symbolsSchema, z.int()]).readonly();
 
 const alternativeSchema = z

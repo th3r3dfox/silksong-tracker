@@ -11,9 +11,8 @@
 
 import { readFile, writeFile } from "complete-node";
 import path from "node:path";
-import { z } from "zod";
 import { ALL_ITEMS, getItemScene } from "../src/analysis/items.ts";
-import { stringsSchema } from "../src/analysis/logic-schema.ts";
+import { locationMapSchema } from "../src/analysis/logic-schema.ts";
 import { REPO_ROOT } from "./constants.ts";
 import { compileLogic } from "./logic-compiler.ts";
 import { sourceSchema } from "./logic-source.ts";
@@ -54,9 +53,7 @@ async function main() {
     readFile(LOCATIONS_PATH),
   ]);
   const source = sourceSchema.parse(JSON.parse(sourceText));
-  const locationMap = z
-    .record(z.string(), stringsSchema)
-    .parse(JSON.parse(locationsText));
+  const locationMap = locationMapSchema.parse(JSON.parse(locationsText));
 
   const { logic, unreachable } = compileLogic(
     source,

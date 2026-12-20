@@ -5,7 +5,7 @@ import locationsJSON from "../data/logic/locations.json" with { type: "json" };
 import type { SaveAnalysis } from "./analyze-save.ts";
 import { ALL_ITEMS, getItemKey, getItemScene } from "./items.ts";
 import type { BaseLeaf, CompiledLogic, Leaf } from "./logic-schema.ts";
-import { leafSchema, stringsSchema } from "./logic-schema.ts";
+import { leafSchema, locationMapSchema } from "./logic-schema.ts";
 import { indexLogic, LogicSolver } from "./logic-solver.ts";
 import type { SaveContext } from "./save-context.ts";
 import {
@@ -24,7 +24,7 @@ import {
 const LOGIC = logicJSON as unknown as CompiledLogic;
 const INDEXED_LOGIC = indexLogic(LOGIC);
 const LEAVES = z.record(z.string(), leafSchema).parse(leavesJSON);
-const LOCATIONS = z.record(z.string(), stringsSchema).parse(locationsJSON);
+const LOCATIONS = locationMapSchema.parse(locationsJSON);
 
 /** Everything the logic needs to know about a save. */
 interface ReachabilityInput extends Pick<SaveAnalysis, "items" | "mode"> {
