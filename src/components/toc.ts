@@ -3,13 +3,10 @@ import { createHeadingId } from "../strings.ts";
 
 // DOM elements are mutable.
 // eslint-disable-next-line complete/type-declaration-immutability
-export interface TocSection {
+interface TocSection {
   readonly heading: HTMLElement;
   /** The text of the heading without its progress, which the ID is created from. */
   readonly label: string;
-
-  /** The text of the link, when it is not the label. */
-  readonly text?: string;
 }
 
 // eslint-disable-next-line complete/type-declaration-immutability
@@ -74,11 +71,11 @@ export function buildTOC(groups: readonly TocGroup[]): void {
   const categories: TocCategory[] = [];
   const usedIds = new Set<string>();
   const addEntry = (section: TocSection, className: string) => {
-    const { heading, label, text = label } = section;
+    const { heading, label } = section;
     heading.id = createHeadingId(label, usedIds);
     usedIds.add(heading.id);
 
-    const link = createElement("a", "", text);
+    const link = createElement("a", "", label);
     link.href = `#${heading.id}`;
     const listItem = createElement("li", className, link);
     entries.set(heading, {

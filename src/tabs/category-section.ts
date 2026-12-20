@@ -20,21 +20,15 @@ export interface ViewOptions {
 
 // DOM elements are mutable.
 // eslint-disable-next-line complete/type-declaration-immutability
-interface CategorySection {
+export interface CategorySection {
   readonly category: Category;
   readonly section: HTMLElement;
   readonly heading: HTMLElement;
+  /** Shows the obtained and total items, such as "3/10". */
   readonly count: HTMLElement;
   /** Undefined if the category does not count towards the in-game completion percentage. */
   readonly percent: HTMLElement | undefined;
   readonly subgrid: HTMLElement;
-}
-
-interface CategorySectionUpdate {
-  /** The number of cards, even if they are not shown. The section is hidden if there are none. */
-  readonly cardCount: number;
-  /** The obtained and total items, such as "3/10". */
-  readonly countText: string;
 }
 
 /** Creates the elements of a category, without its progress and its cards. */
@@ -68,20 +62,24 @@ export function createCategorySection(category: Category): CategorySection {
   };
 }
 
-/** Shows the current progress of a category, and its cards if `showCards` is true. */
+/**
+ * Shows the current progress of a category, and its cards if `showCards` is true. The section is
+ * hidden if it has no cards.
+ *
+ * @returns The number of cards, even if they are not shown.
+ */
 export function updateCategorySection(
   categorySection: CategorySection,
   viewOptions: ViewOptions,
   showCards: boolean,
-): CategorySectionUpdate {
+): number {
   const { category, section, count, percent, subgrid } = categorySection;
   const analysis = getActiveAnalysis();
   const { cards, obtained, total } = getCategoryView(analysis, category.items, {
     ...viewOptions,
     outOfReachKeys: getActiveOutOfReachKeys(),
   });
-  const countText = `${obtained}/${total}`;
-  count.textContent = ` ${countText}`;
+  count.textContent = ` ${obtained}/${total}`;
 
   const completion = getCategoryCompletionIn(analysis, category);
   if (percent !== undefined && completion !== undefined) {
@@ -105,8 +103,5 @@ export function updateCategorySection(
     );
   }
 
-  return {
-    cardCount: cards.length,
-    countText,
-  };
+  return cards.length;
 }

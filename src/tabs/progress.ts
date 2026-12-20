@@ -7,7 +7,7 @@ import { getAreaFilter } from "../components/area-filter.ts";
 import { initItemCardEvents } from "../components/item-card.ts";
 import { isShowOnlyMissing } from "../components/show-only-missing.ts";
 import { isShowSpoilers } from "../components/show-spoilers.ts";
-import type { TocGroup, TocSection } from "../components/toc.ts";
+import type { TocGroup } from "../components/toc.ts";
 import {
   buildTOC,
   setTocEntryHidden,
@@ -23,7 +23,7 @@ import {
 } from "../components/virtual-blocks.ts";
 import type { Category } from "../types/Category.ts";
 import type { Item } from "../types/Item.ts";
-import type { ViewOptions } from "./category-section.ts";
+import type { CategorySection, ViewOptions } from "./category-section.ts";
 import {
   createCategorySection,
   updateCategorySection,
@@ -37,7 +37,7 @@ const allProgressEmpty = getHTMLElement("allprogress-empty");
 interface RenderedSection {
   readonly itemKeys: ReadonlySet<string>;
   readonly block: VirtualBlock;
-  readonly tocSection: TocSection;
+  readonly categorySection: CategorySection;
 }
 
 // eslint-disable-next-line complete/type-declaration-immutability
@@ -49,10 +49,22 @@ interface RenderedGroup {
 
 let renderedGroups: readonly RenderedGroup[] = [];
 
-/** Hides the groups with nothing to show, and shows a message if that is all of them. */
-function updateGroupVisibility() {
+/**
+ * Updates the table of contents to match the sections, hides the groups with nothing to show, and
+ * shows a message if that is all of them.
+ */
+function updateOverview() {
   let isEmpty = true;
   for (const { heading, sections } of renderedGroups) {
+    for (const { block, categorySection } of sections) {
+      const { category, count } = categorySection;
+      setTocEntryText(
+        categorySection.heading,
+        `${category.label}${count.textContent}`,
+      );
+      setTocEntryHidden(categorySection.heading, block.cardCount === 0);
+    }
+
     const isHidden = sections.every(({ block }) => block.cardCount === 0);
     heading.classList.toggle("hidden", isHidden);
     setTocEntryHidden(heading, isHidden);
@@ -71,21 +83,12 @@ function addCategorySection(
   viewOptions: ViewOptions,
 ): RenderedSection | undefined {
   const categorySection = createCategorySection(category);
-  const { section, heading, subgrid } = categorySection;
+  const { section, subgrid } = categorySection;
 
   // Blocks start unmounted; the observer mounts the ones near the viewport.
-  let tocText = category.label;
-  const block = createVirtualBlock(section, subgrid, (mounted) => {
-    const { cardCount, countText } = updateCategorySection(
-      categorySection,
-      viewOptions,
-      mounted,
-    );
-    tocText = `${category.label} ${countText}`;
-    setTocEntryText(heading, tocText);
-    setTocEntryHidden(heading, cardCount === 0);
-    return cardCount;
-  });
+  const block = createVirtualBlock(section, subgrid, (mounted) =>
+    updateCategorySection(categorySection, viewOptions, mounted),
+  );
   if (block.cardCount === 0) {
     return undefined;
   }
@@ -96,11 +99,7 @@ function addCategorySection(
   return {
     itemKeys: new Set(category.items.map((item) => getItemKey(item))),
     block,
-    tocSection: {
-      heading,
-      label: category.label,
-      text: tocText,
-    },
+    categorySection,
   };
 }
 
@@ -134,7 +133,10 @@ export function updateTabProgress(): void {
       sections,
     });
     tocGroups.push({
-      sections: sections.map(({ tocSection }) => tocSection),
+      sections: sections.map(({ categorySection }) => ({
+        heading: categorySection.heading,
+        label: categorySection.category.label,
+      })),
       heading: categoryHeader,
       label: title,
     });
@@ -144,7 +146,7 @@ export function updateTabProgress(): void {
 
   renderedGroups = groups;
   buildTOC(tocGroups);
-  updateGroupVisibility();
+  updateOverview();
 }
 
 function onManualToggle(item: Item) {
@@ -169,7 +171,7 @@ function updateSections(shouldUpdate: (section: RenderedSection) => boolean) {
       }
     }
   }
-  updateGroupVisibility();
+  updateOverview();
 }
 
 export function initProgressTab(): void {
