@@ -2,6 +2,7 @@ import { describe, expect, test } from "vitest";
 import { SITE_URL } from "../src/constants.ts";
 import type { Item } from "../src/types/Item.ts";
 import type { Guide } from "./guides.ts";
+import type { RenderOptions } from "./render-guides.ts";
 import { renderGuide, renderIndex, renderSitemap } from "./render-guides.ts";
 
 const ITEM = {
@@ -43,6 +44,8 @@ const OTHER_GUIDE = {
 
 const GUIDES = [GUIDE, RELATED_GUIDE, OTHER_GUIDE] as const;
 
+const OPTIONS = { cssVersion: "test" } as const satisfies RenderOptions;
+
 /** Renders a guide that only has one item. */
 function renderWithItem(item: Item): string {
   return renderGuide(
@@ -56,6 +59,7 @@ function renderWithItem(item: Item): string {
       ],
     },
     GUIDES,
+    OPTIONS,
   );
 }
 
@@ -144,6 +148,7 @@ describe("renderGuide", () => {
         ],
       },
       GUIDES,
+      OPTIONS,
     );
     expect(html).toContain('<h2>Small <span class="count">1</span></h2>');
     expect(html).toContain('<h2>Large <span class="count">1</span></h2>');
@@ -152,7 +157,7 @@ describe("renderGuide", () => {
 
   test("only mentions the completion when the guide counts towards it", () => {
     const sentence = "of the in-game completion.";
-    expect(renderGuide(GUIDE, GUIDES)).not.toContain(sentence);
+    expect(renderGuide(GUIDE, GUIDES, OPTIONS)).not.toContain(sentence);
     expect(
       renderGuide(
         {
@@ -160,22 +165,29 @@ describe("renderGuide", () => {
           completionTotal: 5,
         },
         GUIDES,
+        OPTIONS,
       ),
     ).toContain(`Together they are worth 5% ${sentence}`);
   });
 
+  test("adds the version of the stylesheet to its URL", () => {
+    expect(renderGuide(GUIDE, GUIDES, OPTIONS)).toContain(
+      `guide.css?v=${OPTIONS.cssVersion}"`,
+    );
+  });
+
   test("links to the other guides of its section", () => {
-    const html = renderGuide(GUIDE, GUIDES);
+    const html = renderGuide(GUIDE, GUIDES, OPTIONS);
     expect(html).toContain("/guides/keys/");
     expect(html).not.toContain("/guides/bosses/");
-    expect(renderGuide(OTHER_GUIDE, GUIDES)).not.toContain(
+    expect(renderGuide(OTHER_GUIDE, GUIDES, OPTIONS)).not.toContain(
       "More Bosses and Enemies guides",
     );
   });
 });
 
 test("the index links to every guide under its section", () => {
-  const html = renderIndex(GUIDES);
+  const html = renderIndex(GUIDES, OPTIONS);
   for (const { slug } of GUIDES) {
     expect(html).toContain(`/guides/${slug}/`);
   }

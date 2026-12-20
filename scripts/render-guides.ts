@@ -1,8 +1,5 @@
 // The HTML of the guide pages, and the sitemap.
 
-import { createHash } from "node:crypto";
-import fs from "node:fs";
-import path from "node:path";
 import { getItemArea } from "../src/analysis/areas.ts";
 import { COMPLETION_PERCENTS } from "../src/analysis/completion.ts";
 import { getAssetSrc } from "../src/asset-paths.ts";
@@ -11,7 +8,6 @@ import { escapeHTML, formatPercent } from "../src/strings.ts";
 import { ACT_ROMAN_NUMERALS } from "../src/types/Act.ts";
 import type { Item } from "../src/types/Item.ts";
 import type { Mode } from "../src/types/Mode.ts";
-import { REPO_ROOT } from "./constants.ts";
 import type { Guide } from "./guides.ts";
 import { countItems } from "./guides.ts";
 
@@ -20,15 +16,10 @@ const MODE_TAGS = {
   steel: "Steel Soul only",
 } as const satisfies Record<Mode, string>;
 
-/** Changes the URL of the stylesheet with its contents, so that browsers do not use an old copy. */
-const GUIDE_CSS_HASH = createHash("sha256")
-  .update(
-    fs.readFileSync(
-      path.join(REPO_ROOT, "public", "assets", "css", "guide.css"),
-    ),
-  )
-  .digest("hex")
-  .slice(0, 8);
+export interface RenderOptions {
+  /** Added to the URL of the stylesheet, so that browsers do not use an old copy. */
+  readonly cssVersion: string;
+}
 
 /** Returns the path of a guide page, or of the index of the guides if no slug is given. */
 function guidePath(slug?: string): string {
@@ -57,6 +48,7 @@ function renderHead(
   description: string,
   url: string,
   jsonLD: readonly unknown[],
+  options: RenderOptions,
 ): string {
   const scripts = jsonLD
     .map(
@@ -82,7 +74,7 @@ function renderHead(
     <meta property="og:type" content="article" />
     <meta property="og:url" content="${url}" />
     <meta name="twitter:card" content="summary_large_image" />
-    <link rel="stylesheet" href="${getAssetSrc("css/guide.css")}?v=${GUIDE_CSS_HASH}" />
+    <link rel="stylesheet" href="${getAssetSrc("css/guide.css")}?v=${options.cssVersion}" />
     ${scripts}
   </head>`;
 }
@@ -120,8 +112,9 @@ function renderPage(
   url: string,
   jsonLD: readonly unknown[],
   main: string,
+  options: RenderOptions,
 ): string {
-  return `${renderHead(title, description, url, jsonLD)}
+  return `${renderHead(title, description, url, jsonLD, options)}
   <body>
     ${renderHeader()}
     <main class="guide-main">
@@ -212,7 +205,11 @@ function renderItem(item: Item): string {
           </li>`;
 }
 
-export function renderGuide(guide: Guide, allGuides: readonly Guide[]): string {
+export function renderGuide(
+  guide: Guide,
+  allGuides: readonly Guide[],
+  options: RenderOptions,
+): string {
   const url = guideURL(guide.slug);
   const title = pageTitle(guide);
   const description = metaDescription(guide);
@@ -310,10 +307,14 @@ export function renderGuide(guide: Guide, allGuides: readonly Guide[]): string {
         ${groups}
       </section>
       ${relatedBlock}`,
+    options,
   );
 }
 
-export function renderIndex(guides: readonly Guide[]): string {
+export function renderIndex(
+  guides: readonly Guide[],
+  options: RenderOptions,
+): string {
   const url = guideURL();
   const title = "Silksong Guides - Every Collectible, Boss and Upgrade";
   const description =
@@ -359,6 +360,7 @@ export function renderIndex(guides: readonly Guide[]): string {
         <a class="guide-btn" href="${BASE_PATH}/">Open the tracker</a>
       </div>
       ${sections}`,
+    options,
   );
 }
 
