@@ -334,9 +334,11 @@ export function createSyntheticSave(
     },
   };
 
-  const parsedSave = parseSilksongSave(rawSave);
-  if (parsedSave === undefined) {
-    throw new Error("The synthetic save is not a valid save.");
+  const { save: parsedSave, error } = parseSilksongSave(rawSave);
+  if (error !== undefined) {
+    throw new Error("The synthetic save is not a valid save.", {
+      cause: error,
+    });
   }
 
   return parsedSave;

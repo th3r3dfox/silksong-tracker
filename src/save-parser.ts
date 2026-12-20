@@ -95,15 +95,13 @@ const silksongSaveSchema = z
 
 export type SilksongSave = z.infer<typeof silksongSaveSchema>;
 
-export function parseSilksongSave(saveFile: unknown): SilksongSave | undefined {
-  const result = silksongSaveSchema.safeParse(saveFile);
-  if (!result.success) {
-    const issues = JSON.stringify(result.error.issues, undefined, 2);
-    console.error(`Failed to parse the save file: ${issues}`);
-    return undefined;
-  }
+type ParseResult =
+  | { readonly save: SilksongSave; readonly error?: undefined }
+  | { readonly save?: undefined; readonly error: z.ZodError };
 
-  return result.data;
+export function parseSilksongSave(saveFile: unknown): ParseResult {
+  const result = silksongSaveSchema.safeParse(saveFile);
+  return result.success ? { save: result.data } : { error: result.error };
 }
 
 /** Whether a file is a decrypted save instead of an encrypted ".dat" one. */
@@ -111,27 +109,49 @@ function isDecryptedSaveFileName(fileName: string): boolean {
   return fileName.toLowerCase().endsWith(".json");
 }
 
+function parseJSONSave(fileContents: ArrayBuffer): unknown {
+  try {
+    const textDecoder = new TextDecoder();
+    return JSON.parse(textDecoder.decode(fileContents));
+  } catch (error) {
+    throw new Error("Failed to read the JSON save file.", { cause: error });
+  }
+}
+
 /**
  * Decodes a ".dat" save, or reads a decrypted ".json" one, and validates it. The decoded object is
  * returned too, since parsing does not keep the key order.
  *
- * @returns Undefined if the file is not a valid save. Throws if it cannot be decoded.
+ * @returns The validation error if the file is not a valid save. Throws if it cannot be decoded.
  */
 export function readSilksongSave(
   fileContents: ArrayBuffer,
   fileName: string,
 ):
-  { rawSave: ReadonlyRecord<string, unknown>; save: SilksongSave } | undefined {
-  const textDecoder = new TextDecoder();
-  const rawSave: unknown = isDecryptedSaveFileName(fileName)
-    ? JSON.parse(textDecoder.decode(fileContents))
+  | {
+      readonly rawSave: ReadonlyRecord<string, unknown>;
+      readonly save: SilksongSave;
+      readonly error?: undefined;
+    }
+  | {
+      readonly rawSave?: undefined;
+      readonly save?: undefined;
+      readonly error: z.ZodError;
+    } {
+  const rawSave = isDecryptedSaveFileName(fileName)
+    ? parseJSONSave(fileContents)
     : decodeSilksongSave(fileContents);
 
-  const save = parseSilksongSave(rawSave);
-  return save === undefined || !isObject(rawSave)
-    ? undefined
-    : {
-        rawSave,
-        save,
-      };
+  const { save, error } = parseSilksongSave(rawSave);
+  if (error !== undefined) {
+    return { error };
+  }
+  if (!isObject(rawSave)) {
+    throw new TypeError("A valid save is always an object.");
+  }
+
+  return {
+    rawSave,
+    save,
+  };
 }

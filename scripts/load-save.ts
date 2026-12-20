@@ -1,5 +1,6 @@
 import type { ReadonlyRecord } from "complete-common";
 import fs from "node:fs";
+import { z } from "zod";
 import type { SilksongSave } from "../src/save-parser.ts";
 import { readSilksongSave } from "../src/save-parser.ts";
 
@@ -13,8 +14,10 @@ export function loadSave(filePath: string): {
     Uint8Array.from(fileContents).buffer,
     filePath,
   );
-  if (loaded === undefined) {
-    console.error(`Not a valid Silksong save file: ${filePath}`);
+  if (loaded.error !== undefined) {
+    console.error(
+      `Not a valid Silksong save file: ${filePath}\n${z.prettifyError(loaded.error)}`,
+    );
     process.exit(1);
   }
 
