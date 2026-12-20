@@ -188,7 +188,7 @@ public class WhatDidIPickUp : BaseUnityPlugin
     // Print quest info
     [HarmonyPostfix]
     [HarmonyPatch(typeof(QuestManager), "ShowQuestAccepted")]
-    private static void PostShowQuestAccepted(QuestManager __instance, FullQuestBase quest, object afterPrompt)
+    private static void PostShowQuestAccepted(FullQuestBase quest)
     {
         logger.LogInfo("\nQuest accepted: " + quest.DisplayName + "(" + quest.name + ").");
     }
@@ -232,7 +232,7 @@ public class WhatDidIPickUp : BaseUnityPlugin
             restorePointData.SetDateString();
             string jsonData = SaveDataUtility.SerializeSaveData(restorePointData);
             byte[] bytesForSaveJson = __instance.GetBytesForSaveJson(jsonData);
-            Platform.Current.CreateSaveRestorePoint(saveSlot, $"UserRestorePoint_{lastRestore}", true, bytesForSaveJson, callback);
+            Platform.Current.CreateSaveRestorePoint(saveSlot, $"UserRestorePoint_{lastRestore}", true, false, bytesForSaveJson, callback);
             logger.LogInfo($"\nManual restore point created: UserRestorePoint_{lastRestore} in slot {saveSlot}.");
             isManualRestore = false;
             return false; // Skip original method

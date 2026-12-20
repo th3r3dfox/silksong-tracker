@@ -165,3 +165,7 @@ Thumbs.db
 
 # Ignore local build artifacts
 /public/assets/scenes/*.tmp
+
+# Build output of the probe mod
+/probeMod/bin/
+/probeMod/obj/

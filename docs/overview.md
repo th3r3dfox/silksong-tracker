@@ -134,6 +134,8 @@ There are two ways to find the flag of something in the game:
 - Save before and after the action, then compare the two saves with `npm run diff -- <before> <after> --flags`.
 - Install the `WhatDidIPickUp` mod from `probeMod/` ([BepInEx](https://github.com/BepInEx/BepInEx) is required). It logs save values as the game changes them, and has keys to print every journal entry in the format of `journal.json` and to create a restore point.
 
+The mod is built from `probeMod/WhatDidIPickUp.csproj` with the [.NET SDK](https://dotnet.microsoft.com/download), against the assemblies of the installed game and of BepInEx: `dotnet build probeMod -c Release -p:GameDir="<path to the Hollow Knight Silksong folder>"`. BepInEx is looked for in the `BepInEx` folder of the game, unless `-p:BepInExDir=<path>` is given. Copy `WhatDidIPickUp.dll` from `probeMod/bin/Release/netstandard2.1` to `BepInEx/plugins`.
+
 ### Why Flags Have Readable Names
 
 Flags such as `"Collectable Item Pickup"`, `"Heart Piece"`, or `"Beastfly Hunt"` are not arbitrary -
