@@ -1,6 +1,6 @@
 import type { SaveAnalysis } from "../analysis/analyze-save.ts";
 import { isObtainedIn, matchesMode } from "../analysis/analyze-save.ts";
-import { ALL_ITEMS } from "../analysis/items.ts";
+import { UNIQUE_ITEMS } from "../analysis/items.ts";
 import { getActiveAnalysis } from "../app/active-analysis.ts";
 import {
   createElement,
@@ -63,7 +63,7 @@ function renderWorldMapPins() {
   };
   let matchCount = 0;
 
-  for (const item of ALL_ITEMS) {
+  for (const item of UNIQUE_ITEMS) {
     if (
       item.mapCategory === undefined
       || !activeFilters.has(item.mapCategory)
@@ -106,7 +106,7 @@ function generateFilterCheckboxes(): readonly HTMLInputElement[] {
 
   const uniqueCategories = new Set<string>();
 
-  for (const item of ALL_ITEMS) {
+  for (const item of UNIQUE_ITEMS) {
     if (item.mapCategory !== undefined) {
       uniqueCategories.add(item.mapCategory);
     }
