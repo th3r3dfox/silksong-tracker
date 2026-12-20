@@ -193,50 +193,38 @@ public class WhatDidIPickUp : BaseUnityPlugin
         logger.LogInfo("\nQuest accepted: " + quest.DisplayName + "(" + quest.name + ").");
     }
 
-    // rename manual restore points
+    // Saves manual restore points as ones that the game does not trim
     [HarmonyPrefix]
     [HarmonyPatch(typeof(GameManager), "DoSaveRestorePoint")]
     private static bool DoSaveRestorePoint(GameManager __instance, int saveSlot, AutoSaveName autoSaveName, SaveGameData saveData, Action<bool> callback)
     {
-        if (isManualRestore)
+        if (!isManualRestore)
         {
-            string path = Application.persistentDataPath;
-            string saveDir = "";
-            // Try to find a directory whose name is all digits (typical save folder)
-            foreach (var dir in Directory.EnumerateDirectories(path))
-            {
-                var name = Path.GetFileName(dir);
-                if (string.IsNullOrEmpty(name)) continue;
+            return true;
+        }
 
-                bool allDigits = true;
-                for (int i = 0; i < name.Length; i++)
-                {
-                    if (!char.IsDigit(name[i])) { allDigits = false; break; }
-                }
-
-                if (allDigits) { saveDir = name; break; }
-            }
-            string RestoreDir = $"Restore_Points{saveSlot}";
-            // Try to find number of .dat files
-            int lastRestore = 0;
-            foreach (var dir in Directory.EnumerateFiles($"{path}/{saveDir}/{RestoreDir}"))
-            {
-                var name = Path.GetFileName(dir);
-                if (string.IsNullOrEmpty(name)) continue;
-
-                if (name.EndsWith(".dat")) { lastRestore += 1; }
-            }
-
+        try
+        {
+            // The game names the file itself. It only keeps the newest untrimmed restore point of each
+            // identifier, so every manual one needs its own.
+            string identifier = $"UserRestorePoint_{DateTime.Now:yyyy-MM-dd_HH-mm-ss}";
             RestorePointData restorePointData = new RestorePointData(saveData, autoSaveName);
             restorePointData.SetVersion();
             restorePointData.SetDateString();
             string jsonData = SaveDataUtility.SerializeSaveData(restorePointData);
             byte[] bytesForSaveJson = __instance.GetBytesForSaveJson(jsonData);
-            Platform.Current.CreateSaveRestorePoint(saveSlot, $"UserRestorePoint_{lastRestore}", true, false, bytesForSaveJson, callback);
-            logger.LogInfo($"\nManual restore point created: UserRestorePoint_{lastRestore} in slot {saveSlot}.");
-            isManualRestore = false;
+            Platform.Current.CreateSaveRestorePoint(saveSlot, identifier, true, false, bytesForSaveJson, callback);
+            logger.LogInfo($"\nManual restore point created: {identifier} in slot {saveSlot}.");
             return false; // Skip original method
         }
-        return true;
+        catch (Exception e)
+        {
+            logger.LogError($"\nFailed to create a manual restore point, so a normal one is created instead: {e}");
+            return true;
+        }
+        finally
+        {
+            isManualRestore = false;
+        }
     }
 }
