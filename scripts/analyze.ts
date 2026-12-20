@@ -4,7 +4,7 @@
 import { parseArgs } from "node:util";
 import { analyzeSave } from "../src/analysis/analyze-save.ts";
 import { getCategoryView } from "../src/analysis/category.ts";
-import { CATEGORY_GROUPS } from "../src/analysis/items.ts";
+import { CATEGORY_GROUPS, getItemKey } from "../src/analysis/items.ts";
 import { createSaveContext } from "../src/analysis/save-context.ts";
 import { formatPlayTime } from "../src/strings.ts";
 import { ACTS } from "../src/types/Act.ts";
@@ -71,7 +71,7 @@ function printAnalysis() {
 
         const value = result.value === undefined ? "" : ` = ${result.value}`;
         console.log(
-          `  ${STATUS_LABELS[result.status]} ${item.label} (${item.type}:${item.id})${value}`,
+          `  ${STATUS_LABELS[result.status]} ${item.label} (${getItemKey(item)})${value}`,
         );
       }
     }

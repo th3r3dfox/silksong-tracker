@@ -75,8 +75,7 @@ function printChanges() {
   console.log(`Items changed: ${itemChanges.length}`);
   for (const { key, before, after } of itemChanges) {
     const item = itemsByKey.get(key);
-    const name =
-      item === undefined ? key : `${item.label} (${item.type}:${item.id})`;
+    const name = item === undefined ? key : `${item.label} (${key})`;
     console.log(`  ${name}: ${formatResult(before)} -> ${formatResult(after)}`);
   }
 
