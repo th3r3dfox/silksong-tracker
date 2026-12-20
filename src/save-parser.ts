@@ -106,6 +106,11 @@ export function parseSilksongSave(saveFile: unknown): SilksongSave | undefined {
   return result.data;
 }
 
+/** Whether a file is a decrypted save instead of an encrypted ".dat" one. */
+function isDecryptedSaveFileName(fileName: string): boolean {
+  return fileName.toLowerCase().endsWith(".json");
+}
+
 /**
  * Decodes a ".dat" save, or reads a decrypted ".json" one, and validates it. The decoded object is
  * returned too, since parsing does not keep the key order.
@@ -114,11 +119,11 @@ export function parseSilksongSave(saveFile: unknown): SilksongSave | undefined {
  */
 export function readSilksongSave(
   fileContents: ArrayBuffer,
-  isJSON: boolean,
+  fileName: string,
 ):
   { rawSave: ReadonlyRecord<string, unknown>; save: SilksongSave } | undefined {
   const textDecoder = new TextDecoder();
-  const rawSave: unknown = isJSON
+  const rawSave: unknown = isDecryptedSaveFileName(fileName)
     ? JSON.parse(textDecoder.decode(fileContents))
     : decodeSilksongSave(fileContents);
 

@@ -13,11 +13,9 @@ type SaveFileResult =
 
 /** Reads and analyzes a save file without showing it. The error is a message for the user. */
 export async function readSaveFile(file: File): Promise<SaveFileResult> {
-  const isJSON = file.name.toLowerCase().endsWith(".json");
-
   let loaded: ReturnType<typeof readSilksongSave>;
   try {
-    loaded = readSilksongSave(await file.arrayBuffer(), isJSON);
+    loaded = readSilksongSave(await file.arrayBuffer(), file.name);
   } catch (error) {
     console.error("[save] Decode error:", error);
     return { error: "Error processing save file." };
