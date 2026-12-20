@@ -1,11 +1,9 @@
 import { assertDefined, includes } from "complete-common";
 import { createElement, getHTMLElement } from "../app/elements.ts";
 import { requestRender } from "../app/events.ts";
-import { readStoredArray } from "../app/utils.ts";
+import { readStoredArray, writeStoredArray } from "../app/storage.ts";
 import type { Act } from "../types/Act.ts";
 import { ACT_ROMAN_NUMERALS, ACTS } from "../types/Act.ts";
-
-const LOCAL_STORAGE_KEY = "actsDropdown";
 
 const actsDropdownButton = getHTMLElement("acts-dropdown-button");
 const actsDropdownMenu = getHTMLElement("acts-dropdown-menu");
@@ -54,7 +52,7 @@ function onChange() {
     act1Checkbox.checked = true;
   }
 
-  localStorage.setItem(LOCAL_STORAGE_KEY, JSON.stringify(getActFilter()));
+  writeStoredArray("actFilter", getActFilter());
 
   requestRender();
 }
@@ -66,7 +64,7 @@ export function getActFilter(): readonly Act[] {
 
 /** If there is not a valid stored value, this function will return the default value. */
 function getStoredActs(): readonly Act[] {
-  const actFilter = readStoredArray(LOCAL_STORAGE_KEY);
+  const actFilter = readStoredArray("actFilter");
   return actFilter !== undefined
     && actFilter.length > 0
     && actFilter.every((act) => includes(ACTS, act))

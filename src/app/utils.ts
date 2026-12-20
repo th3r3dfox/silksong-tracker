@@ -1,4 +1,3 @@
-import { isArray } from "complete-common";
 import { createElement } from "./elements.ts";
 
 export function showToast(message: string): void {
@@ -34,23 +33,4 @@ export async function copyToClipboard(
   }
 
   showToast(successMessage);
-}
-
-/** Returns undefined if the value is missing, is not valid JSON or is not an array. */
-export function readStoredArray(
-  localStorageKey: string,
-): readonly unknown[] | undefined {
-  const stored = localStorage.getItem(localStorageKey);
-  if (stored === null) {
-    return undefined;
-  }
-
-  let parsed: unknown;
-  try {
-    parsed = JSON.parse(stored);
-  } catch {
-    return undefined;
-  }
-
-  return isArray(parsed) ? parsed : undefined;
 }

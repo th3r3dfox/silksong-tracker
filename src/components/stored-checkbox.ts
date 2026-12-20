@@ -1,16 +1,19 @@
+import type { StoredValue } from "../app/storage.ts";
+import { readStoredString, writeStoredString } from "../app/storage.ts";
+
 /**
  * Restores a checkbox from `localStorage`, then saves it and calls `onChange` whenever the user
  * changes it. `onChange` is not called for the restored value.
  */
 export function initStoredCheckbox(
   checkbox: HTMLInputElement,
-  localStorageKey: string,
+  storedValue: StoredValue,
   onChange: () => void,
 ): void {
-  checkbox.checked = localStorage.getItem(localStorageKey) === "true";
+  checkbox.checked = readStoredString(storedValue) === "true";
 
   checkbox.addEventListener("change", () => {
-    localStorage.setItem(localStorageKey, checkbox.checked.toString());
+    writeStoredString(storedValue, checkbox.checked.toString());
     onChange();
   });
 }

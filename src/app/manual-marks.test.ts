@@ -3,8 +3,9 @@ import { analyzeSave, getObtainedItemKeys } from "../analysis/analyze-save.ts";
 import { createSaveContext } from "../analysis/save-context.ts";
 import { createSyntheticSave } from "../analysis/test-fixtures.ts";
 import type { LoadedSave } from "./save-store.ts";
+import { STORAGE_KEYS } from "./storage.ts";
 
-const STORAGE_KEY = "manualCollected";
+const STORAGE_KEY = STORAGE_KEYS.manualMarks;
 const DASH = "flag:ability-swift-step";
 
 const storage = new Map<string, string>();

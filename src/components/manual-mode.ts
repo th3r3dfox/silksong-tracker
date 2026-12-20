@@ -4,15 +4,13 @@ import { copySaveProgressToMarks, setManualMode } from "../app/manual-marks.ts";
 import { showToast } from "../app/utils.ts";
 import { initStoredCheckbox } from "./stored-checkbox.ts";
 
-const LOCAL_STORAGE_KEY = "manualMode";
-
 const manualModeCheckbox = getHTMLElementOfType(
   "manual-mode",
   HTMLInputElement,
 );
 
 export function initManualMode(): void {
-  initStoredCheckbox(manualModeCheckbox, LOCAL_STORAGE_KEY, onChange);
+  initStoredCheckbox(manualModeCheckbox, "manualMode", onChange);
   applyManualMode();
 }
 

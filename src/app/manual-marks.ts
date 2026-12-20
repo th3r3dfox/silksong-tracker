@@ -6,9 +6,7 @@ import {
 } from "../analysis/analyze-save.ts";
 import { migrateManualKey } from "../analysis/migrate-manual-key.ts";
 import { getLoadedSave } from "./save-store.ts";
-import { readStoredArray } from "./utils.ts";
-
-const ITEMS_LOCAL_STORAGE_KEY = "manualCollected";
+import { readStoredArray, writeStoredArray } from "./storage.ts";
 
 let manualMode = false;
 
@@ -94,15 +92,12 @@ export function copySaveProgressToMarks(): boolean {
 }
 
 function loadMarkedItems(): readonly string[] {
-  const stored = readStoredArray(ITEMS_LOCAL_STORAGE_KEY) ?? [];
+  const stored = readStoredArray("manualMarks") ?? [];
   return stored
     .filter((value) => typeof value === "string")
     .map((key) => migrateManualKey(key));
 }
 
 function saveMarkedItems() {
-  localStorage.setItem(
-    ITEMS_LOCAL_STORAGE_KEY,
-    JSON.stringify([...markedItems]),
-  );
+  writeStoredArray("manualMarks", [...markedItems]);
 }

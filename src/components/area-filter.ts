@@ -2,10 +2,9 @@ import { includes } from "complete-common";
 import { AREAS } from "../analysis/areas.ts";
 import { createElement, getHTMLElementOfType } from "../app/elements.ts";
 import { requestRender } from "../app/events.ts";
+import { readStoredString, writeStoredString } from "../app/storage.ts";
 
 const areaFilter = getHTMLElementOfType("area-filter", HTMLSelectElement);
-
-const LOCAL_STORAGE_KEY = "areaFilter";
 
 export function initAreaFilter(): void {
   for (const area of AREAS) {
@@ -17,7 +16,7 @@ export function initAreaFilter(): void {
   areaFilter.value = getStoredArea() ?? "";
 
   areaFilter.addEventListener("change", () => {
-    localStorage.setItem(LOCAL_STORAGE_KEY, areaFilter.value);
+    writeStoredString("areaFilter", areaFilter.value);
     requestRender();
   });
 }
@@ -28,6 +27,6 @@ export function getAreaFilter(): string | undefined {
 }
 
 function getStoredArea(): string | undefined {
-  const area = localStorage.getItem(LOCAL_STORAGE_KEY);
-  return area !== null && includes(AREAS, area) ? area : undefined;
+  const area = readStoredString("areaFilter");
+  return area !== undefined && includes(AREAS, area) ? area : undefined;
 }

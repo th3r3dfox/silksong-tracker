@@ -10,6 +10,7 @@ import {
   getHTMLElementsOfType,
 } from "../app/elements.ts";
 import { mainElement } from "../app/page-elements.ts";
+import { readStoredString, writeStoredString } from "../app/storage.ts";
 import type { Tab } from "./render-tab.ts";
 import {
   DEFAULT_TAB,
@@ -17,8 +18,6 @@ import {
   setActiveTab,
   TABS,
 } from "./render-tab.ts";
-
-const LOCAL_STORAGE_KEY = "activeTab";
 
 const sidebarItems = getHTMLElementsOfType(
   document,
@@ -63,7 +62,7 @@ function onClick(pointerEvent: PointerEvent) {
 /** Switches to a tab and remembers it for the next visit. */
 export function openTab(tab: Tab): void {
   showTab(tab);
-  localStorage.setItem(LOCAL_STORAGE_KEY, tab);
+  writeStoredString("activeTab", tab);
 
   renderActiveTab();
 }
@@ -91,8 +90,8 @@ function showTab(tab: Tab) {
 }
 
 function getStoredActiveTab(): Tab {
-  const storedActiveTab = localStorage.getItem(LOCAL_STORAGE_KEY);
-  return storedActiveTab !== null && includes(TABS, storedActiveTab)
+  const storedActiveTab = readStoredString("activeTab");
+  return storedActiveTab !== undefined && includes(TABS, storedActiveTab)
     ? storedActiveTab
     : DEFAULT_TAB;
 }
