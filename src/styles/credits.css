@@ -89,10 +89,6 @@
   object-fit: cover;
 }
 
-.credit-list[hidden] {
-  display: none;
-}
-
 .credit-card .credit-note {
   margin: 14px 0 0;
 }
