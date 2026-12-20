@@ -26,31 +26,29 @@ export interface SaveContext {
   readonly scenesVisited: ReadonlySet<string>;
 }
 
-/** When a name is listed more than once, the first entry wins. */
-function indexSavedData(...lists: readonly ObjectWithSavedData[]): SavedData {
-  const index = new Map<string, ReadonlyRecord<string, unknown>>();
-  for (const list of lists) {
-    for (const { Data, Name } of list.savedData) {
-      if (!index.has(Name)) {
-        index.set(Name, Data);
-      }
+/** Indexes entries by name. When a name is listed more than once, the first entry wins. */
+function indexByName<Entry extends { readonly Name: string }, Value>(
+  entries: readonly Entry[],
+  getValue: (entry: Entry) => Value,
+): ReadonlyMap<string, Value> {
+  const index = new Map<string, Value>();
+  for (const entry of entries) {
+    if (!index.has(entry.Name)) {
+      index.set(entry.Name, getValue(entry));
     }
   }
 
   return index;
 }
 
-function indexJournalKills(
-  playerData: SilksongSave["playerData"],
-): ReadonlyMap<string, number> {
-  const kills = new Map<string, number>();
-  for (const { Name, Record } of playerData.EnemyJournalKillData.list) {
-    if (!kills.has(Name)) {
-      kills.set(Name, Record.Kills);
-    }
-  }
-
-  return kills;
+/** Lists that are missing from older saves are treated as empty. */
+function indexSavedData(
+  ...lists: ReadonlyArray<ObjectWithSavedData | undefined>
+): SavedData {
+  return indexByName(
+    lists.flatMap((list) => list?.savedData ?? []),
+    (entry) => entry.Data,
+  );
 }
 
 export function createSaveContext(saveData: SilksongSave): SaveContext {
@@ -63,10 +61,11 @@ export function createSaveContext(saveData: SilksongSave): SaveContext {
     quests: indexSavedData(playerData.QuestCompletionData),
     relics: indexSavedData(playerData.Relics, playerData.MementosDeposited),
     materium: indexSavedData(playerData.MateriumCollected),
-    reelbugsDeposited: indexSavedData(
-      playerData.ReelbugsDeposited ?? { savedData: [] },
+    reelbugsDeposited: indexSavedData(playerData.ReelbugsDeposited),
+    journalKills: indexByName(
+      playerData.EnemyJournalKillData.list,
+      (entry) => entry.Record.Kills,
     ),
-    journalKills: indexJournalKills(playerData),
     sceneBools: indexSceneList(sceneData.persistentBools),
     sceneInts: indexSceneList(sceneData.persistentInts),
     geoRocks: indexSceneList(sceneData.geoRocks),
