@@ -49,7 +49,7 @@ const COLLECTED = {
   status: "inProgress",
 } as const;
 
-function doneIf(condition: boolean): ItemStatusResult {
+export function doneIf(condition: boolean): ItemStatusResult {
   return condition ? DONE : MISSING;
 }
 
@@ -157,6 +157,7 @@ function isCheckDone(check: ItemCheck, save: SaveContext | undefined): boolean {
 function evaluateStatus(
   item: Item,
   save: SaveContext | undefined,
+  secrets: ItemResult["secrets"],
 ): ItemStatusResult & { readonly value?: number } {
   switch (item.type) {
     case "flag":
@@ -266,10 +267,7 @@ function evaluateStatus(
       if (!isCheckDone(item, save)) {
         return MISSING;
       }
-      const allSecretsFound = getSecretAreas(item, save).every(
-        (secret) => secret.found,
-      );
-      return allSecretsFound ? DONE : IN_PROGRESS;
+      return secrets.every((secret) => secret.found) ? DONE : IN_PROGRESS;
     }
 
     case "anyOf": {
@@ -283,10 +281,15 @@ export function evaluateItem(
   item: Item,
   save: SaveContext | undefined,
 ): ItemResult {
-  const { status, countsAsObtained, value } = evaluateStatus(item, save);
+  const secrets = getSecretAreas(item, save);
+  const { status, countsAsObtained, value } = evaluateStatus(
+    item,
+    save,
+    secrets,
+  );
   return {
     value,
-    secrets: getSecretAreas(item, save),
+    secrets,
     status,
     countsAsObtained,
   };

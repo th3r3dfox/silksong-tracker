@@ -5,7 +5,7 @@ import { STEEL_SOUL_PERMADEATH_MODES } from "../save-parser.ts";
 import type { Item } from "../types/Item.ts";
 import type { Mode } from "../types/Mode.ts";
 import type { ItemResult } from "./evaluate-item.ts";
-import { evaluateItem } from "./evaluate-item.ts";
+import { doneIf, evaluateItem } from "./evaluate-item.ts";
 import { getItemKey, UNIQUE_ITEMS } from "./items.ts";
 import type { SaveContext } from "./save-context.ts";
 import { createSaveContext } from "./save-context.ts";
@@ -94,15 +94,15 @@ export function analyzeSaveData(saveData: SilksongSave): {
   };
 }
 
+/** Manual marks only replace the status, so the secret areas still come from the save. */
 function getManualResult(
   marked: boolean,
-  saveResult: ItemResult | undefined,
+  secrets: ItemResult["secrets"],
 ): ItemResult {
   return {
+    ...doneIf(marked),
     value: undefined,
-    secrets: saveResult?.secrets ?? [],
-    status: marked ? "done" : "missing",
-    countsAsObtained: marked,
+    secrets,
   };
 }
 
@@ -116,7 +116,7 @@ export function analyzeManualMarks(
     const key = getItemKey(item);
     items[key] = getManualResult(
       markedKeys.has(key),
-      getItemResultIn(saveAnalysis, item),
+      getItemResultIn(saveAnalysis, item).secrets,
     );
   }
 
@@ -133,12 +133,11 @@ export function setManualMark(
   key: string,
   marked: boolean,
 ): SaveAnalysis {
-  const current = analysis.items[key];
   return {
     ...analysis,
     items: {
       ...analysis.items,
-      [key]: getManualResult(marked, current),
+      [key]: getManualResult(marked, analysis.items[key]?.secrets ?? []),
     },
   };
 }
