@@ -224,8 +224,10 @@
 }
 
 .item-card.unobtainable {
+  opacity: 0.4;
+  border: 2px solid #d22;
   box-shadow: 0 0 8px #d22;
-  border-color: #d22;
+  text-decoration: line-through;
 }
 
 .upgrade-icon,
@@ -303,16 +305,6 @@
   inset: auto auto 5px 5px;
   font-size: 0.95em;
   color: #ff6b6b;
-}
-
-.unobtainable {
-  position: relative;
-  opacity: 0.4;
-  color: #333;
-  border: 2px solid #c70404;
-  padding: 10px;
-  text-align: center;
-  text-decoration: line-through;
 }
 
 #allprogress-grid {
