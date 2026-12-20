@@ -89,6 +89,7 @@
     </script>
 
     <link rel="stylesheet" href="./src/styles/index.css" />
+    <script type="module" src="./src/main.ts"></script>
   </head>
   <body>
     <aside class="sidebar">
@@ -124,6 +125,7 @@
           class="icon-btn accent-hover"
           title="Steam Discussions"
           target="_blank"
+          rel="noopener"
         >
           <i class="fab fa-steam"></i>
         </a>
@@ -132,6 +134,7 @@
           class="icon-btn accent-hover"
           title="Discord"
           target="_blank"
+          rel="noopener"
         >
           <i class="fab fa-discord"></i>
         </a>
@@ -140,6 +143,7 @@
           class="icon-btn accent-hover"
           title="Reddit"
           target="_blank"
+          rel="noopener"
         >
           <i class="fab fa-reddit-alien"></i>
         </a>
@@ -148,6 +152,7 @@
           class="icon-btn accent-hover"
           title="GitHub Repository"
           target="_blank"
+          rel="noopener"
         >
           <i class="fab fa-github"></i>
         </a>
@@ -155,14 +160,12 @@
 
       <div class="sidebar-divider"></div>
 
-      <!-- Progress -->
-      <div class="sidebar-section">
-        <a href="#" class="sidebar-item" data-tab="allprogress">Progress</a>
-        <a href="#" class="sidebar-item" data-tab="map">Interactive Map</a>
-        <a href="#" class="sidebar-item" data-tab="rawsave">Raw Save Data</a>
-        <a href="#" class="sidebar-item" data-tab="credits">Credits</a>
-        <!-- add other items here -->
-      </div>
+      <nav>
+        <button class="sidebar-item" data-tab="allprogress">Progress</button>
+        <button class="sidebar-item" data-tab="map">Interactive Map</button>
+        <button class="sidebar-item" data-tab="rawsave">Raw Save Data</button>
+        <button class="sidebar-item" data-tab="credits">Credits</button>
+      </nav>
     </aside>
 
     <div class="main-wrapper">
@@ -484,9 +487,6 @@
           </div>
         </section>
 
-        <!-- Scripts -->
-        <script type="module" src="./src/main.ts"></script>
-
         <div
           id="upload-overlay"
           class="overlay hidden"
@@ -531,7 +531,12 @@
             </div>
           </div>
         </div>
-        <div id="info-overlay" class="overlay hidden">
+        <div
+          id="info-overlay"
+          class="overlay hidden"
+          role="dialog"
+          aria-modal="true"
+        >
           <div id="info-content" class="modal"></div>
         </div>
         <!-- Table of Contents (TOC) -->

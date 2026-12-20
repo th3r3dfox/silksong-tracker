@@ -22,14 +22,14 @@ import {
 const sidebarItems = getHTMLElementsOfType(
   document,
   ".sidebar-item",
-  HTMLAnchorElement,
+  HTMLButtonElement,
 );
 
 const tocContainer = getHTMLElement("toc");
 
 export function initSidebarItems(): void {
-  for (const anchor of sidebarItems) {
-    anchor.addEventListener("click", onClick);
+  for (const sidebarItem of sidebarItems) {
+    sidebarItem.addEventListener("click", onClick);
   }
 
   // Restore the previous active tab from `localStorage`.
@@ -37,20 +37,18 @@ export function initSidebarItems(): void {
 }
 
 function onClick(pointerEvent: PointerEvent) {
-  pointerEvent.preventDefault();
-
   const { currentTarget } = pointerEvent;
   assertNotNull(currentTarget, "Failed to get the target of a pointer event.");
   assertIs(
     currentTarget,
-    HTMLAnchorElement,
-    "Failed to narrow the target of a pointer event to an HTML anchor element.",
+    HTMLButtonElement,
+    "Failed to narrow the target of a pointer event to an HTML button element.",
   );
 
   const selectedTab = currentTarget.dataset["tab"];
   assertDefined(
     selectedTab,
-    "Failed to find the tab corresponding to an anchor element.",
+    "Failed to find the tab corresponding to a sidebar item.",
   );
   if (!includes(TABS, selectedTab)) {
     throw new Error(`The selected tab was not valid: ${selectedTab}`);

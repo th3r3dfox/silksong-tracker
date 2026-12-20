@@ -86,9 +86,15 @@
   display: flex;
   align-items: center;
   gap: 8px;
+  box-sizing: border-box;
+  width: 100%;
+  margin: 0;
+  border: none;
+  background: none;
   color: var(--ink-2);
-  text-decoration: none;
+  font: inherit;
   font-size: 0.87rem;
+  text-align: left;
   padding: 8px 10px;
   border-radius: 8px;
   transition:
@@ -100,6 +106,7 @@
 .sidebar-item:hover {
   background: var(--bg-3);
   color: var(--ink-1);
+  text-shadow: 0 0 8px color-mix(in srgb, var(--accent) 40%, transparent);
   transform: translateX(2px);
 }
 
