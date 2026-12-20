@@ -1,6 +1,8 @@
 // Helpers for the JSON files that scripts write.
 
 import { isArray, isObject } from "complete-common";
+import { writeFile } from "complete-node";
+import * as prettier from "prettier";
 
 /** The "json/sort-keys" lint rule requires sorted keys. */
 export function sortKeys(value: unknown): unknown {
@@ -17,4 +19,19 @@ export function sortKeys(value: unknown): unknown {
   }
 
   return value;
+}
+
+/**
+ * Writes a file formatted by Prettier, so that it passes the lint check without "npm run format".
+ */
+export async function writeFormattedFile(
+  filePath: string,
+  content: string,
+): Promise<void> {
+  const options = await prettier.resolveConfig(filePath);
+  const formatted = await prettier.format(content, {
+    ...options,
+    filepath: filePath,
+  });
+  await writeFile(filePath, formatted);
 }

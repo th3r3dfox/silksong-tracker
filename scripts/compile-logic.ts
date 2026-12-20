@@ -9,14 +9,14 @@
  * only counts as reachable if it can be reached with plain movement.
  */
 
-import { readFile, writeFile } from "complete-node";
+import { readFile } from "complete-node";
 import path from "node:path";
 import { parseArgs } from "node:util";
 import { getItemScene, UNIQUE_ITEMS } from "../src/analysis/items.ts";
 import { locationMapSchema } from "../src/analysis/logic-schema.ts";
 import { runScript } from "./cli.ts";
 import { REPO_ROOT } from "./constants.ts";
-import { sortKeys } from "./generated-files.ts";
+import { sortKeys, writeFormattedFile } from "./generated-files.ts";
 import { compileLogic } from "./logic-compiler.ts";
 import { sourceSchema } from "./logic-source.ts";
 
@@ -69,7 +69,7 @@ async function main() {
   );
 
   const json = JSON.stringify(sortKeys(logic));
-  await writeFile(OUTPUT_PATH, `${escapeNonASCII(json)}\n`);
+  await writeFormattedFile(OUTPUT_PATH, escapeNonASCII(json));
   console.log(
     `Wrote ${OUTPUT_PATH}: ${logic.leaves.length} leaves, ${logic.rules.length} nodes, ${Object.keys(logic.locations).length} locations, ${Object.keys(logic.rooms).length} rooms.`,
   );

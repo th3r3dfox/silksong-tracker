@@ -35,6 +35,7 @@
     "complete-node": "18.1.2",
     "globby": "17.0.0",
     "monaco-editor": "0.55.1",
+    "prettier": "3.10.2",
     "purgecss": "9.1.0",
     "stylelint": "18.2.0",
     "tsx": "4.23.16",

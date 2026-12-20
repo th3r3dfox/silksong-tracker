@@ -1,4 +1,4 @@
-import { writeFile } from "complete-node";
 import { getGeneratedSchema, SCHEMA_PATH } from "./data-schema.ts";
+import { writeFormattedFile } from "./generated-files.ts";
 
-await writeFile(SCHEMA_PATH, getGeneratedSchema());
+await writeFormattedFile(SCHEMA_PATH, getGeneratedSchema());

@@ -9,11 +9,10 @@ const config = {
     config: ["eslint.config.mjs", "eslint.config.json.mjs"],
   },
   ignore: [
-    "prettier.config.mjs", // Prettier is provided by "complete-lint".
+    "prettier.config.mjs", // The Prettier plugins are provided by "complete-lint".
   ],
   ignoreBinaries: [
     "eslint", // This is provided by "complete-lint".
-    "prettier", // This is provided by "complete-lint".
   ],
   ignoreDependencies: [
     "eslint", // This is provided by "complete-lint".
