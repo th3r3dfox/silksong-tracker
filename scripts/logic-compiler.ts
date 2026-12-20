@@ -20,6 +20,12 @@ const CREST_LEAVES = [
   "Crest: Witch",
 ] as const;
 
+const SILKSPEAR_LEAF = "Silkspear";
+
+/** The crest that Silkspear cannot be used with. */
+const SILKSPEAR_EXCLUDED_CREST: (typeof CREST_LEAVES)[number] =
+  "Crest: Architect";
+
 /** Skills that the randomizer only counts as usable while a crest is equipped. */
 const CREST_REQUIRED_LEAVES = [
   "Silk Soar",
@@ -187,7 +193,7 @@ function getLeaves(
   folded: FoldedLogic,
   { locations, usedSymbols }: UsedLogic,
 ): readonly string[] {
-  const leafNames = new Set<string>([...CREST_LEAVES, "Silkspear"]);
+  const leafNames = new Set<string>([...CREST_LEAVES, SILKSPEAR_LEAF]);
   for (const name of usedSymbols) {
     if (!folded.isNode(name) && folded.getConstant(name) === undefined) {
       leafNames.add(name);
@@ -260,9 +266,9 @@ function compileUsedLogic(folded: FoldedLogic, used: UsedLogic): CompiledLogic {
     ),
     rules: nodes.map((name) => compile(folded.getNode(name) ?? [])),
     silkspearCrestLeaves: CREST_LEAVES.filter(
-      (name) => name !== "Crest: Architect",
+      (name) => name !== SILKSPEAR_EXCLUDED_CREST,
     ).map((name) => getIndex(leafIndexes, name)),
-    silkspearLeaf: getIndex(leafIndexes, "Silkspear"),
+    silkspearLeaf: getIndex(leafIndexes, SILKSPEAR_LEAF),
     source:
       "Silksong Archipelago Randomizer (MIT license): https://github.com/Batatvideogames/silksong-archipelago-randomizer",
   };
