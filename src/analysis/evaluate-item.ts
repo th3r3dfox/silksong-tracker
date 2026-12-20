@@ -52,6 +52,12 @@ function doneIf(condition: boolean): ItemStatusResult {
   return condition ? DONE : MISSING;
 }
 
+/** For items that are carried as collectables until they are deposited or turned in. */
+function collectedIf(collectable: string, save: SaveContext | undefined) {
+  const amount = getCollectableAmount(save, collectable) ?? 0;
+  return amount > 0 ? COLLECTED : MISSING;
+}
+
 type MateriumItem = Extract<Item, { type: "materium" }>;
 type PlayerDataTest = NonNullable<
   MateriumItem["playerDataTests"]
@@ -220,20 +226,16 @@ function evaluateStatus(
     }
 
     case "reelbug": {
-      if (save?.reelbugsDeposited.get(item.flag)?.["IsDeposited"] === true) {
-        return DONE;
-      }
-      const amount = getCollectableAmount(save, item.flag) ?? 0;
-      return amount > 0 ? COLLECTED : MISSING;
+      return save?.reelbugsDeposited.get(item.flag)?.["IsDeposited"] === true
+        ? DONE
+        : collectedIf(item.flag, save);
     }
 
     case "materium": {
-      if (isMateriumCollected(item, save)) {
-        return DONE;
-      }
       // The souls of the Soul Snare wish are carried as collectables until the wish is completed.
-      const amount = getCollectableAmount(save, item.flag) ?? 0;
-      return amount > 0 ? COLLECTED : MISSING;
+      return isMateriumCollected(item, save)
+        ? DONE
+        : collectedIf(item.flag, save);
     }
 
     case "device": {
