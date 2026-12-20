@@ -283,22 +283,27 @@ function removeUnreachableWithEverything(logic: CompiledLogic): CompileResult {
     indexLogic(logic),
     logic.leaves.map(() => Infinity),
   );
-  const locations = Object.entries(logic.locations);
-  const rooms = Object.entries(logic.rooms);
-
-  const unreachable = [
-    ...locations.filter(([name]) => !solver.isLocationReachable(name)),
-    ...rooms.filter(([scene]) => solver.isRoomReachable(scene) === false),
-  ].map(([name]) => name);
+  const unreachable: string[] = [];
+  const keepReachable = <T>(
+    entries: Readonly<Record<string, T>>,
+    isReachable: (name: string) => boolean | undefined,
+  ): Record<string, T> =>
+    Object.fromEntries(
+      Object.entries(entries).filter(([name]) => {
+        const reachable = isReachable(name) === true;
+        if (!reachable) {
+          unreachable.push(name);
+        }
+        return reachable;
+      }),
+    );
 
   const reachableLogic = {
     ...logic,
-    locations: Object.fromEntries(
-      locations.filter(([name]) => solver.isLocationReachable(name)),
+    locations: keepReachable(logic.locations, (name) =>
+      solver.isLocationReachable(name),
     ),
-    rooms: Object.fromEntries(
-      rooms.filter(([scene]) => solver.isRoomReachable(scene) === true),
-    ),
+    rooms: keepReachable(logic.rooms, (scene) => solver.isRoomReachable(scene)),
   };
   return {
     logic: reachableLogic,
