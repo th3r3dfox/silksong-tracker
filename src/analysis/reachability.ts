@@ -1,11 +1,21 @@
+// Works out which items cannot be reached yet with what the save has, using the logic of the
+// Silksong Archipelago Randomizer (compiled by "scripts/compile-logic.ts").
+
 import { z } from "zod";
 import logicJSON from "../data/logic/compiled.json" with { type: "json" };
 import leavesJSON from "../data/logic/leaves.json" with { type: "json" };
 import locationsJSON from "../data/logic/locations.json" with { type: "json" };
+import type { Item } from "../types/Item.ts";
 import type { SaveAnalysis } from "./analyze-save.ts";
 import { getItemKey, getItemScene, UNIQUE_ITEMS } from "./items.ts";
-import type { BaseLeaf, CompiledLogic, Leaf } from "./logic-schema.ts";
+import type {
+  BaseLeaf,
+  CompiledLogic,
+  Leaf,
+  LocationMap,
+} from "./logic-schema.ts";
 import { leafSchema, locationMapSchema } from "./logic-schema.ts";
+import type { IndexedLogic } from "./logic-solver.ts";
 import { indexLogic, LogicSolver } from "./logic-solver.ts";
 import type { SaveContext } from "./save-context.ts";
 import {
@@ -15,16 +25,43 @@ import {
   isToolUnlocked,
 } from "./save-context.ts";
 
-/**
- * Works out which items cannot be reached yet with what the save has, using the logic of the
- * Silksong Archipelago Randomizer (compiled by "scripts/compile-logic.ts").
- */
+/** Everything that reachability is worked out from. */
+interface ReachabilityData {
+  readonly logic: IndexedLogic;
+  /** How to read each leaf of the logic from a save, in the order of the leaves of the logic. */
+  readonly leaves: readonly Leaf[];
+  readonly locations: LocationMap;
+  readonly items: readonly Item[];
+}
+
+/** Returns the leaves that the logic names, in its order. Throws if one has no entry. */
+export function getLogicLeaves(
+  logic: CompiledLogic,
+  leaves: Readonly<Partial<Record<string, Leaf>>>,
+): readonly Leaf[] {
+  return logic.leaves.map((name) => {
+    const leaf = leaves[name];
+    if (leaf === undefined) {
+      throw new Error(
+        `The logic leaf "${name}" has no entry in "src/data/logic/leaves.json".`,
+      );
+    }
+    return leaf;
+  });
+}
 
 // Checked by a test instead of here, since validating this much data is slow.
 const LOGIC = logicJSON as unknown as CompiledLogic;
-const INDEXED_LOGIC = indexLogic(LOGIC);
-const LEAVES = z.record(z.string(), leafSchema).parse(leavesJSON);
-const LOCATIONS = locationMapSchema.parse(locationsJSON);
+
+const DATA = {
+  items: UNIQUE_ITEMS,
+  leaves: getLogicLeaves(
+    LOGIC,
+    z.record(z.string(), leafSchema).parse(leavesJSON),
+  ),
+  locations: locationMapSchema.parse(locationsJSON),
+  logic: indexLogic(LOGIC),
+} as const;
 
 /** Everything the logic needs to know about a save. */
 interface ReachabilityInput extends Pick<SaveAnalysis, "items" | "mode"> {
@@ -142,41 +179,34 @@ function getLeafCount(leaf: Leaf, input: ReachabilityInput): number {
   return getBaseLeafCount(leaf, input);
 }
 
-function getLeafCounts(input: ReachabilityInput): readonly number[] {
-  return LOGIC.leaves.map((name) => {
-    const leaf = LEAVES[name];
-    if (leaf === undefined) {
-      throw new Error(
-        `The logic leaf "${name}" has no entry in "src/data/logic/leaves.json".`,
-      );
-    }
-    return getLeafCount(leaf, input);
-  });
-}
-
 /**
  * Returns the keys of the items that are not obtained and that the logic says cannot be reached
  * with what the save has. Items that the logic knows nothing about are never included.
  */
-export function getOutOfReachItemKeys(
+export function findOutOfReachKeys(
+  data: ReachabilityData,
   { mode, items }: SaveAnalysis,
   save: SaveContext | undefined,
 ): ReadonlySet<string> {
-  const counts = getLeafCounts({
-    save,
-    mode,
+  const input = {
     items,
-  });
-  const solver = new LogicSolver(INDEXED_LOGIC, counts);
+    mode,
+    save,
+  };
+  const counts = data.leaves.map((leaf) => getLeafCount(leaf, input));
+  const solver = new LogicSolver(data.logic, counts);
+  const { logic } = data.logic;
   const outOfReach = new Set<string>();
 
-  for (const item of UNIQUE_ITEMS) {
+  for (const item of data.items) {
     const key = getItemKey(item);
     if (items[key]?.countsAsObtained === true) {
       continue;
     }
 
-    const locations = LOCATIONS[key]?.filter((name) => name in LOGIC.locations);
+    const locations = data.locations[key]?.filter(
+      (name) => name in logic.locations,
+    );
     if (locations !== undefined && locations.length > 0) {
       if (locations.every((name) => !solver.isLocationReachable(name))) {
         outOfReach.add(key);
@@ -191,4 +221,12 @@ export function getOutOfReachItemKeys(
   }
 
   return outOfReach;
+}
+
+/** `findOutOfReachKeys` with the logic of the game. */
+export function getOutOfReachItemKeys(
+  analysis: SaveAnalysis,
+  save: SaveContext | undefined,
+): ReadonlySet<string> {
+  return findOutOfReachKeys(DATA, analysis, save);
 }
