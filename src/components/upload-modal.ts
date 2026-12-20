@@ -32,7 +32,12 @@ const STEAM_CLOUD_URL =
 export function initUploadModal(): void {
   closeUploadModal.addEventListener("click", hideUploadOverlay);
   initUploadOverlay();
+  initDropzone();
+  initFileInput();
+  initPlatformButtons();
+}
 
+function initDropzone() {
   dropzone.addEventListener("click", openFilePicker);
   dropzone.addEventListener("keydown", (e) => {
     if (!(e.key === "Enter" || e.key === " ")) {
@@ -72,7 +77,9 @@ export function initUploadModal(): void {
       "[save] Failed to load the dropped file",
     );
   });
+}
 
+function initFileInput() {
   fileInput.addEventListener("change", () => {
     const file = fileInput.files?.[0];
 
@@ -91,7 +98,10 @@ export function initUploadModal(): void {
     fileInput.addEventListener(type, refreshCursor);
   }
   window.addEventListener("focus", refreshCursor);
+}
 
+/** Each button copies the path of the saves on a platform, or opens the Steam Cloud page. */
+function initPlatformButtons() {
   const pills = getHTMLElementsOfType(
     document,
     ".pill[data-platform]",
