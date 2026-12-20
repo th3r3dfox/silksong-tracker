@@ -1,7 +1,6 @@
 .rawsave-container {
   padding: 20px 25px;
   color: var(--ink-2);
-  font-family: "Inter", monospace;
   background: var(--bg-2);
   border: 1px solid var(--stroke);
   border-radius: var(--radius-lg);
@@ -13,15 +12,10 @@
 }
 
 #raw-save-data-output {
-  white-space: pre-wrap;
-  overflow-wrap: break-word;
+  margin: 0.9rem 0;
   flex: 1;
   overflow-y: auto;
   background: var(--bg-1);
-  color: var(--ink-1);
-  font-family: monospace;
-  line-height: 1.4;
-  font-size: 0.9rem;
   border-radius: 0 0 var(--radius-lg) var(--radius-lg);
   position: relative;
 }
