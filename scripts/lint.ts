@@ -13,12 +13,11 @@ import { REPO_ROOT } from "./constants.ts";
 
 /**
  * In general, we want to keep non-standard characters out of the codebase. Only certain files are
- * allowed to have non-ASCII characters.
+ * allowed to have non-ASCII characters. The keys are paths from the root of the repository.
  */
 const ALLOWED_UNICODE_MAP = new ReadonlyMap<string, readonly string[]>([
   ["index.html", ["\u{2715}"]],
-  ["overview.md", ["\u{2502}", "\u{251C}", "\u{2514}", "\u{2500}"]],
-  ["WhatDidIPickUp.cs", ["\u{2019}"]],
+  ["docs/overview.md", ["\u{2502}", "\u{251C}", "\u{2514}", "\u{2500}"]],
 ]);
 
 async function checkForIllegalCharacters() {
@@ -35,7 +34,6 @@ async function checkForIllegalCharacters() {
     (extension) => `**/*.${extension}`,
   );
   const filePaths = await globby("**", {
-    absolute: true,
     cwd: REPO_ROOT,
     gitignore: true,
     ignore: ignoredExtensionsGlob,
@@ -43,7 +41,7 @@ async function checkForIllegalCharacters() {
 
   const fileInfos = await Promise.all(
     filePaths.map(async (filePath) => ({
-      fileContents: await readFile(filePath),
+      fileContents: await readFile(path.join(REPO_ROOT, filePath)),
       filePath,
     })),
   );
@@ -55,10 +53,9 @@ async function checkForIllegalCharacters() {
       continue;
     }
 
-    const fileName = path.basename(filePath);
-    const allowedEmoji = ALLOWED_UNICODE_MAP.get(fileName) ?? [];
+    const allowedCharacters = ALLOWED_UNICODE_MAP.get(filePath) ?? [];
     for (const character of fileContents) {
-      if (!isASCII(character) && !includes(allowedEmoji, character)) {
+      if (!isASCII(character) && !includes(allowedCharacters, character)) {
         throw new Error(
           `The character of "${character}" is not allowed in file "${filePath}". Please remove it. Alternatively, if this character is needed, add it to the unicode whitelist in the "lint.ts" file.`,
         );

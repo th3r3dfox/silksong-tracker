@@ -72,9 +72,9 @@ public class WhatDidIPickUp : BaseUnityPlugin
             logger.LogInfo($"" +
                 $"\n{{" +
                 $"\n  \"act\": 1," +
-                $"\n  \"description\": \"{allEnemy.Description.ToString().Replace("’", "\'")}\"," +
+                $"\n  \"description\": \"{allEnemy.Description.ToString().Replace("\u2019", "'")}\"," +
                 $"\n  \"flag\": \"{allEnemy.name}\"," +
-                $"\n  \"hornetDescription\": \"{allEnemy.Notes.ToString().Replace("’", "\'")}\"," +
+                $"\n  \"hornetDescription\": \"{allEnemy.Notes.ToString().Replace("\u2019", "'")}\"," +
                 $"\n  \"icon\": \"journal/{allEnemy.DisplayName.ToString().Replace(" ", "_")}.png\"," +
                 $"\n  \"id\": \"{allEnemy.DisplayName.ToString().ToLower().Replace(" ", "-")}\"," +
                 $"\n  \"label\": \"{allEnemy.DisplayName}\"," +
