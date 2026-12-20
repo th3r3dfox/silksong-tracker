@@ -57,8 +57,13 @@ function onClick(pointerEvent: PointerEvent) {
     throw new Error(`The selected tab was not valid: ${selectedTab}`);
   }
 
-  showTab(selectedTab);
-  localStorage.setItem(LOCAL_STORAGE_KEY, selectedTab);
+  openTab(selectedTab);
+}
+
+/** Switches to a tab and remembers it for the next visit. */
+export function openTab(tab: Tab): void {
+  showTab(tab);
+  localStorage.setItem(LOCAL_STORAGE_KEY, tab);
 
   renderActiveTab();
 }
