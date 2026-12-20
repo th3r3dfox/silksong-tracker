@@ -33,11 +33,20 @@ export function getItemResultIn(
   return analysis?.items[getItemKey(item)] ?? evaluateItem(item, undefined);
 }
 
+export function isKeyObtained(
+  items: SaveAnalysis["items"],
+  key: string,
+): boolean {
+  return items[key]?.countsAsObtained === true;
+}
+
 export function isObtainedIn(
   analysis: SaveAnalysis | undefined,
   item: Item,
 ): boolean {
-  return analysis?.items[getItemKey(item)]?.countsAsObtained ?? false;
+  return (
+    analysis !== undefined && isKeyObtained(analysis.items, getItemKey(item))
+  );
 }
 
 /** Items for one game mode are only shown when a save of that mode is loaded, or no save is. */

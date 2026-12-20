@@ -7,6 +7,7 @@ import leavesJSON from "../data/logic/leaves.json" with { type: "json" };
 import locationsJSON from "../data/logic/locations.json" with { type: "json" };
 import type { Item } from "../types/Item.ts";
 import type { SaveAnalysis } from "./analyze-save.ts";
+import { isKeyObtained } from "./analyze-save.ts";
 import { getItemKey, getItemScene, UNIQUE_ITEMS } from "./items.ts";
 import type {
   BaseLeaf,
@@ -23,6 +24,7 @@ import {
   getPlayerValue,
   isSceneBoolSet,
   isToolUnlocked,
+  toNumber,
 } from "./save-context.ts";
 
 /** Everything that reachability is worked out from. */
@@ -87,9 +89,7 @@ function getCrestSlots(
 function getBaseLeafCount(leaf: BaseLeaf, input: ReachabilityInput): number {
   switch (leaf.kind) {
     case "items": {
-      return leaf.items.filter(
-        (key) => input.items[key]?.countsAsObtained === true,
-      ).length;
+      return leaf.items.filter((key) => isKeyObtained(input.items, key)).length;
     }
 
     case "mode": {
@@ -120,10 +120,8 @@ function getSaveLeafCount(
     }
 
     case "playerDataInt": {
-      const value = getPlayerValue(save, leaf.playerDataInt);
-      return typeof value === "number"
-        ? Math.max(0, value + (leaf.offset ?? 0))
-        : 0;
+      const value = toNumber(getPlayerValue(save, leaf.playerDataInt));
+      return Math.max(0, value + (leaf.offset ?? 0));
     }
 
     case "playerDataNotIn": {
@@ -200,7 +198,7 @@ export function findOutOfReachKeys(
 
   for (const item of data.items) {
     const key = getItemKey(item);
-    if (items[key]?.countsAsObtained === true) {
+    if (isKeyObtained(items, key)) {
       continue;
     }
 
