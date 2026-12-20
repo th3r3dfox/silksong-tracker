@@ -5,6 +5,7 @@ import {
   getPlayerValue,
   getSceneValue,
   hasVisited,
+  isCarried,
   isSceneBoolSet,
   isToolUnlocked,
   toNumber,
@@ -53,9 +54,11 @@ function doneIf(condition: boolean): ItemStatusResult {
 }
 
 /** For items that are carried as collectables until they are deposited or turned in. */
-function collectedIf(collectable: string, save: SaveContext | undefined) {
-  const amount = getCollectableAmount(save, collectable) ?? 0;
-  return amount > 0 ? COLLECTED : MISSING;
+function carriedStatus(
+  save: SaveContext | undefined,
+  collectable: string,
+): ItemStatusResult {
+  return isCarried(save, collectable) ? COLLECTED : MISSING;
 }
 
 type MateriumItem = Extract<Item, { type: "materium" }>;
@@ -181,10 +184,9 @@ function evaluateStatus(
     }
 
     case "collectable": {
-      const amount = getCollectableAmount(save, item.flag);
       return {
-        ...doneIf(amount !== undefined && amount > 0),
-        value: amount,
+        ...doneIf(isCarried(save, item.flag)),
+        value: getCollectableAmount(save, item.flag),
       };
     }
 
@@ -228,14 +230,14 @@ function evaluateStatus(
     case "reelbug": {
       return save?.reelbugsDeposited.get(item.flag)?.["IsDeposited"] === true
         ? DONE
-        : collectedIf(item.flag, save);
+        : carriedStatus(save, item.flag);
     }
 
     case "materium": {
       // The souls of the Soul Snare wish are carried as collectables until the wish is completed.
       return isMateriumCollected(item, save)
         ? DONE
-        : collectedIf(item.flag, save);
+        : carriedStatus(save, item.flag);
     }
 
     case "device": {

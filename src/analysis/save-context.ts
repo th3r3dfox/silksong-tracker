@@ -102,6 +102,13 @@ export function getCollectableAmount(
   return data === undefined ? undefined : toNumber(data["Amount"]);
 }
 
+export function isCarried(
+  save: SaveContext | undefined,
+  collectable: string,
+): boolean {
+  return (getCollectableAmount(save, collectable) ?? 0) > 0;
+}
+
 export function getSceneValue<T>(
   values: SceneValues<T> | undefined,
   scene: string,
