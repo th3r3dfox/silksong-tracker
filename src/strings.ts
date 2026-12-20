@@ -56,10 +56,11 @@ export function formatPercent(value: number): string {
 
 /**
  * Matches a substring, or for patterns of 3 or more characters, the characters of the pattern in
- * order within a short span of the text. `pattern` must already be in lower case.
+ * order within a short span of the text. Case is ignored.
  */
-export function fuzzyMatch(text: string, pattern: string): boolean {
+export function fuzzyMatch(text: string, searchPattern: string): boolean {
   const t = text.toLowerCase();
+  const pattern = searchPattern.toLowerCase();
 
   // Always prefer substring match first.
   if (t.includes(pattern)) {

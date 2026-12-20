@@ -47,6 +47,7 @@ describe("formatSlug", () => {
 describe("fuzzyMatch", () => {
   test("matches a substring in any case", () => {
     expect(fuzzyMatch("Silk Spear", "spea")).toBe(true);
+    expect(fuzzyMatch("silk spear", "SPEA")).toBe(true);
   });
 
   test("does not match short patterns that are not a substring", () => {

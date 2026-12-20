@@ -47,7 +47,7 @@ export function updateWorldMapPins(): void {
 function renderWorldMapPins() {
   mapPinsOverlay.replaceChildren();
 
-  const searchTerm = mapSearch.value.trim().toLowerCase();
+  const searchTerm = mapSearch.value.trim();
 
   const activeFilters = new Set(
     categoryFilters
