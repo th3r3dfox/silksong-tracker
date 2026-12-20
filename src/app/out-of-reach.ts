@@ -1,7 +1,7 @@
 import type { SaveAnalysis } from "../analysis/analyze-save.ts";
 import type { getOutOfReachItemKeys } from "../analysis/reachability.ts";
+import { getActiveAnalysis } from "./active-analysis.ts";
 import { notifyReachabilityLoaded } from "./events.ts";
-import { getActiveAnalysis } from "./manual-marks.ts";
 import { getLoadedSave } from "./save-store.ts";
 import { runInBackground } from "./utils.ts";
 

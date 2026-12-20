@@ -3,8 +3,9 @@ import {
   getCategoryView,
 } from "../analysis/category.ts";
 import { formatPercent } from "../analysis/completion.ts";
+import { getActiveAnalysis } from "../app/active-analysis.ts";
 import { createElement } from "../app/elements.ts";
-import { getActiveAnalysis, isManualMode } from "../app/manual-marks.ts";
+import { isManualMode } from "../app/manual-marks.ts";
 import { getActiveOutOfReachKeys } from "../app/out-of-reach.ts";
 import { createItemCard } from "../components/item-card.ts";
 import type { Act } from "../types/Act.ts";

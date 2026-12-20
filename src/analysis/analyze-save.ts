@@ -24,9 +24,30 @@ export interface SaveAnalysis {
 
 const STEEL_SOUL_MODES = [1, 2, 3, "On", "Dead"] as const;
 
-/** The result shown for an item before any save is loaded. */
-export function getResultWithoutSave(item: Item): ItemResult {
-  return evaluateItem(item, undefined);
+/** The result of an item in an analysis, or its result before any save is loaded. */
+export function getItemResultIn(
+  analysis: SaveAnalysis | undefined,
+  item: Item,
+): ItemResult {
+  return analysis?.items[getItemKey(item)] ?? evaluateItem(item, undefined);
+}
+
+export function isObtainedIn(
+  analysis: SaveAnalysis | undefined,
+  item: Item,
+): boolean {
+  return analysis?.items[getItemKey(item)]?.countsAsObtained ?? false;
+}
+
+/** Items for one game mode are only shown when a save of that mode is loaded, or no save is. */
+export function matchesMode(
+  analysis: SaveAnalysis | undefined,
+  item: Item,
+): boolean {
+  const saveMode = analysis?.mode;
+  return (
+    item.mode === undefined || saveMode === undefined || item.mode === saveMode
+  );
 }
 
 export function analyzeSave(save: SaveContext): SaveAnalysis {
@@ -73,7 +94,7 @@ export function analyzeManualMarks(
     const key = getItemKey(item);
     items[key] ??= getManualResult(
       markedKeys.has(key),
-      saveAnalysis?.items[key] ?? getResultWithoutSave(item),
+      getItemResultIn(saveAnalysis, item),
     );
   }
 

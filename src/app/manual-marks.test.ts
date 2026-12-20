@@ -14,8 +14,12 @@ async function openPage(loadedSave?: LoadedSave) {
   vi.resetModules();
   const marks = await import("./manual-marks.ts");
   const { setLoadedSave } = await import("./save-store.ts");
+  const { getActiveAnalysis } = await import("./active-analysis.ts");
   setLoadedSave(loadedSave);
-  return marks;
+  return {
+    ...marks,
+    getActiveAnalysis,
+  };
 }
 
 function getStoredKeys(): unknown {

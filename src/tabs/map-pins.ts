@@ -1,12 +1,12 @@
 import type { SaveAnalysis } from "../analysis/analyze-save.ts";
-import { isObtainedIn, matchesMode } from "../analysis/category.ts";
+import { isObtainedIn, matchesMode } from "../analysis/analyze-save.ts";
 import { ALL_ITEMS } from "../analysis/items.ts";
+import { getActiveAnalysis } from "../app/active-analysis.ts";
 import {
   createElement,
   getHTMLElement,
   getHTMLElementOfType,
 } from "../app/elements.ts";
-import { getActiveAnalysis } from "../app/manual-marks.ts";
 import { worldMap } from "../app/page-elements.ts";
 import type { WorldMap } from "../asset-paths.ts";
 import { getAssetSrc, getItemMap } from "../asset-paths.ts";

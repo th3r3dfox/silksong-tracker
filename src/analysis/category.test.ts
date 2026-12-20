@@ -1,7 +1,8 @@
 import { describe, expect, test } from "vitest";
 import type { Item } from "../types/Item.ts";
 import type { SaveAnalysis } from "./analyze-save.ts";
-import { getCategoryView, matchesMode } from "./category.ts";
+import { matchesMode } from "./analyze-save.ts";
+import { getCategoryView } from "./category.ts";
 import type { ItemResult } from "./evaluate-item.ts";
 import { getItemKey } from "./items.ts";
 

@@ -1,6 +1,6 @@
-import { getItemResultIn } from "../analysis/category.ts";
+import { getItemResultIn } from "../analysis/analyze-save.ts";
+import { getActiveAnalysis } from "../app/active-analysis.ts";
 import { createElement, createImage, getHTMLElement } from "../app/elements.ts";
-import { getActiveAnalysis } from "../app/manual-marks.ts";
 import { getAssetSrc, getItemMap, getWorldMapSrc } from "../asset-paths.ts";
 import type { Item, MapPosition } from "../types/Item.ts";
 import { createMapPin } from "./map-pin.ts";

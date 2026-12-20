@@ -2,7 +2,7 @@ import type { Act } from "../types/Act.ts";
 import type { Category } from "../types/Category.ts";
 import type { Item } from "../types/Item.ts";
 import type { SaveAnalysis } from "./analyze-save.ts";
-import { getResultWithoutSave } from "./analyze-save.ts";
+import { getItemResultIn, isObtainedIn, matchesMode } from "./analyze-save.ts";
 import { getItemArea } from "./areas.ts";
 import { getCategoryCompletion } from "./completion.ts";
 import type { ItemResult } from "./evaluate-item.ts";
@@ -32,32 +32,6 @@ interface CategoryView {
   readonly cards: readonly CategoryCard[];
   readonly obtained: number;
   readonly total: number;
-}
-
-/** The result of an item in an analysis, or its result before any save is loaded. */
-export function getItemResultIn(
-  analysis: SaveAnalysis | undefined,
-  item: Item,
-): ItemResult {
-  return analysis?.items[getItemKey(item)] ?? getResultWithoutSave(item);
-}
-
-export function isObtainedIn(
-  analysis: SaveAnalysis | undefined,
-  item: Item,
-): boolean {
-  return analysis?.items[getItemKey(item)]?.countsAsObtained ?? false;
-}
-
-/** Items for one game mode are only shown when a save of that mode is loaded, or no save is. */
-export function matchesMode(
-  analysis: SaveAnalysis | undefined,
-  item: Item,
-): boolean {
-  const saveMode = analysis?.mode;
-  return (
-    item.mode === undefined || saveMode === undefined || item.mode === saveMode
-  );
 }
 
 /**

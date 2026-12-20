@@ -27,15 +27,8 @@ export function setManualMode(enabled: boolean): void {
   manualMode = enabled;
 }
 
-/**
- * The analysis to render: the manual marks in manual mode, otherwise the loaded save. Undefined
- * when there is no progress to show.
- */
-export function getActiveAnalysis(): SaveAnalysis | undefined {
-  return manualMode ? getManualAnalysis() : getLoadedSave()?.analysis;
-}
-
-function getManualAnalysis(): SaveAnalysis {
+/** The analysis of the marks, on top of the loaded save if there is one. */
+export function getManualAnalysis(): SaveAnalysis {
   const saveAnalysis = getLoadedSave()?.analysis;
   if (
     manualAnalysis !== undefined
