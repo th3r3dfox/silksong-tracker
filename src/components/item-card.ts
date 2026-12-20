@@ -75,16 +75,16 @@ function createInfoButton(item: Item): HTMLButtonElement {
   return button;
 }
 
-export function createItemCard(
-  card: CategoryCard,
-  options: CardOptions,
-): HTMLDivElement {
-  const { item, result, excludedByGroup, outOfReach } = card;
-  const state = getCardState(card, options);
-  const div = createElement("div", `item-card ${state}`);
+/** The icons in the corners of a card, and how much the item adds to the completion percentage. */
+function createBadges({
+  item,
+  excludedByGroup,
+  outOfReach,
+}: CategoryCard): readonly HTMLSpanElement[] {
+  const badges: HTMLSpanElement[] = [];
 
   if (isToolUpgrade(item)) {
-    div.append(
+    badges.push(
       createBadge(
         "upgrade-icon",
         createIcon("fa-arrow-up"),
@@ -93,16 +93,8 @@ export function createItemCard(
     );
   }
 
-  div.append(
-    createElement(
-      "span",
-      `act-label act-${item.act}`,
-      `ACT ${ACT_ROMAN_NUMERALS[item.act]}`,
-    ),
-  );
-
   if (item.group !== undefined) {
-    div.append(
+    badges.push(
       createBadge(
         "missable-icon unobtainable-icon",
         createIcon("fa-code-branch"),
@@ -112,7 +104,7 @@ export function createItemCard(
   }
 
   if (item.missable === true) {
-    div.append(
+    badges.push(
       createBadge(
         "missable-icon",
         "!",
@@ -122,8 +114,7 @@ export function createItemCard(
   }
 
   if (outOfReach && !excludedByGroup) {
-    div.classList.add("out-of-reach");
-    div.append(
+    badges.push(
       createBadge(
         "out-of-reach-icon",
         createIcon("fa-lock"),
@@ -132,18 +123,9 @@ export function createItemCard(
     );
   }
 
-  const iconPath = getAssetSrc(item.icon);
-  const img = createElement("img", "");
-  img.alt = item.label;
-  img.loading = "lazy";
-  img.decoding = "async";
-  img.src = state === "locked" ? LOCKED_ICON_SRC : iconPath;
-
-  div.append(img, createElement("div", "title", item.label));
-
   const completion = COMPLETION_PERCENTS.get(item);
   if (completion !== undefined) {
-    div.append(
+    badges.push(
       createBadge(
         "completion-percent",
         `+${formatPercent(completion.percent)}`,
@@ -151,6 +133,36 @@ export function createItemCard(
       ),
     );
   }
+
+  return badges;
+}
+
+export function createItemCard(
+  card: CategoryCard,
+  options: CardOptions,
+): HTMLDivElement {
+  const { item, result, excludedByGroup, outOfReach } = card;
+  const state = getCardState(card, options);
+  const div = createElement("div", `item-card ${state}`);
+  div.classList.toggle("out-of-reach", outOfReach && !excludedByGroup);
+
+  const iconPath = getAssetSrc(item.icon);
+  const img = createElement("img", "");
+  img.alt = item.label;
+  img.loading = "lazy";
+  img.decoding = "async";
+  img.src = state === "locked" ? LOCKED_ICON_SRC : iconPath;
+
+  div.append(
+    createElement(
+      "span",
+      `act-label act-${item.act}`,
+      `ACT ${ACT_ROMAN_NUMERALS[item.act]}`,
+    ),
+    img,
+    createElement("div", "title", item.label),
+    ...createBadges(card),
+  );
 
   if (!options.manual && item.type === "journal") {
     const value = result.value ?? 0;
