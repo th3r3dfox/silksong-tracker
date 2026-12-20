@@ -3,11 +3,10 @@
 // [--flags] [--json]
 
 import { parseArgs } from "node:util";
-import { analyzeSave } from "../src/analysis/analyze-save.ts";
+import { analyzeSaveData } from "../src/analysis/analyze-save.ts";
 import { diffAnalyses, diffRawFlags } from "../src/analysis/diff.ts";
 import type { ItemResult } from "../src/analysis/evaluate-item.ts";
 import { ALL_ITEMS, getItemKey } from "../src/analysis/items.ts";
-import { createSaveContext } from "../src/analysis/save-context.ts";
 import { loadSave } from "./load-save.ts";
 
 const USAGE = "Usage: npm run diff -- <before> <after> [--flags] [--json]";
@@ -40,8 +39,8 @@ const beforeFile = loadSave(beforePath);
 const afterFile = loadSave(afterPath);
 
 const itemChanges = diffAnalyses(
-  analyzeSave(createSaveContext(beforeFile.save)),
-  analyzeSave(createSaveContext(afterFile.save)),
+  analyzeSaveData(beforeFile.save).analysis,
+  analyzeSaveData(afterFile.save).analysis,
 );
 const flagChanges = values.flags
   ? diffRawFlags(beforeFile.rawSave, afterFile.rawSave)

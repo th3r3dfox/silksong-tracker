@@ -1,8 +1,7 @@
 import { describe, expect, test } from "vitest";
-import { analyzeSave } from "./analyze-save.ts";
+import { analyzeSaveData } from "./analyze-save.ts";
 import { diffAnalyses, diffRawFlags } from "./diff.ts";
 import { ALL_ITEMS, getItemKey } from "./items.ts";
-import { createSaveContext } from "./save-context.ts";
 import { createSyntheticSave } from "./test-fixtures.ts";
 
 interface MutableSave {
@@ -45,15 +44,15 @@ function createChangedSave() {
 
 describe("diffAnalyses", () => {
   test("finds nothing between a save and itself", () => {
-    const analysis = analyzeSave(createSaveContext(createSyntheticSave(2)));
+    const { analysis } = analyzeSaveData(createSyntheticSave(2));
     expect(diffAnalyses(analysis, analysis)).toStrictEqual([]);
   });
 
   test("finds the journal entries whose kills changed", () => {
     const { after, before, journalName } = createChangedSave();
     const changedKeys = diffAnalyses(
-      analyzeSave(createSaveContext(before)),
-      analyzeSave(createSaveContext(after)),
+      analyzeSaveData(before).analysis,
+      analyzeSaveData(after).analysis,
     ).map((change) => change.key);
 
     const expectedKeys = ALL_ITEMS.filter(

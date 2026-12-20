@@ -1,11 +1,13 @@
 import type { ReadonlyRecord } from "complete-common";
 import { includes } from "complete-common";
+import type { SilksongSave } from "../save-parser.ts";
 import type { Item } from "../types/Item.ts";
 import type { Mode } from "../types/Mode.ts";
 import type { ItemResult } from "./evaluate-item.ts";
 import { evaluateItem } from "./evaluate-item.ts";
 import { getItemKey, UNIQUE_ITEMS } from "./items.ts";
 import type { SaveContext } from "./save-context.ts";
+import { createSaveContext } from "./save-context.ts";
 
 interface SaveStats {
   readonly completionPercent: number;
@@ -50,7 +52,7 @@ export function matchesMode(
   );
 }
 
-export function analyzeSave(save: SaveContext): SaveAnalysis {
+function analyzeSave(save: SaveContext): SaveAnalysis {
   const { playerData } = save.saveData;
 
   const items: Record<string, ItemResult> = {};
@@ -69,6 +71,18 @@ export function analyzeSave(save: SaveContext): SaveAnalysis {
       shellShards: playerData.ShellShards,
     },
     items,
+  };
+}
+
+/** Indexes a save, then analyzes it. */
+export function analyzeSaveData(saveData: SilksongSave): {
+  readonly context: SaveContext;
+  readonly analysis: SaveAnalysis;
+} {
+  const context = createSaveContext(saveData);
+  return {
+    context,
+    analysis: analyzeSave(context),
   };
 }
 

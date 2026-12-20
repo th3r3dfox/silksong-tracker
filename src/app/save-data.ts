@@ -1,6 +1,5 @@
 import { z } from "zod";
-import { analyzeSave } from "../analysis/analyze-save.ts";
-import { createSaveContext } from "../analysis/save-context.ts";
+import { analyzeSaveData } from "../analysis/analyze-save.ts";
 import { readSilksongSave } from "../save-parser.ts";
 import { refreshProgress } from "./events.ts";
 import { mainElement } from "./page-elements.ts";
@@ -23,12 +22,10 @@ async function analyzeSaveFile(file: File): Promise<SaveFileResult> {
     return { error: "Invalid or corrupted save file" };
   }
 
-  const context = createSaveContext(save);
   return {
     save: {
       rawSave,
-      context,
-      analysis: analyzeSave(context),
+      ...analyzeSaveData(save),
     },
   };
 }

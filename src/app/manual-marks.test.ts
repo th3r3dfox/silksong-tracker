@@ -1,6 +1,8 @@
 import { beforeEach, describe, expect, test, vi } from "vitest";
-import { analyzeSave, getObtainedItemKeys } from "../analysis/analyze-save.ts";
-import { createSaveContext } from "../analysis/save-context.ts";
+import {
+  analyzeSaveData,
+  getObtainedItemKeys,
+} from "../analysis/analyze-save.ts";
 import { createSyntheticSave } from "../analysis/test-fixtures.ts";
 import type { LoadedSave } from "./save-store.ts";
 import { STORAGE_KEYS } from "./storage.ts";
@@ -89,11 +91,9 @@ describe("stored marks", () => {
 });
 
 describe("copySaveProgressToMarks", () => {
-  const context = createSaveContext(createSyntheticSave(1));
   const loadedSave = {
     rawSave: {},
-    context,
-    analysis: analyzeSave(context),
+    ...analyzeSaveData(createSyntheticSave(1)),
   } as const satisfies LoadedSave;
 
   test("marks every item obtained in the save", async () => {
