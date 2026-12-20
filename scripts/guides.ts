@@ -1,8 +1,8 @@
 // Decides which guide pages exist, and which items each one lists.
 
-import { ReadonlySet } from "complete-common";
+import { assertDefined, ReadonlySet } from "complete-common";
 import { getCategoryCompletion } from "../src/analysis/completion.ts";
-import { DATA_FILES } from "../src/analysis/items.ts";
+import { CATEGORY_GROUPS, DATA_FILES } from "../src/analysis/items.ts";
 import { slugify } from "../src/strings.ts";
 import type { Category } from "../src/types/Category.ts";
 import type { Item } from "../src/types/Item.ts";
@@ -39,6 +39,15 @@ function getCompletionTotal(category: Category): number | undefined {
   return category.completionPercent === undefined
     ? undefined
     : getCategoryCompletion(category, category.items, () => false).total;
+}
+
+/** Returns the title of a data file in the Progress tab. */
+function getGroupTitle(fileName: DataFileName): string {
+  const group = CATEGORY_GROUPS.find(
+    ({ categories }) => categories === DATA_FILES[fileName],
+  );
+  assertDefined(group, `The data file is not in a category group: ${fileName}`);
+  return group.title;
 }
 
 function singleCategoryGuides(
@@ -90,8 +99,8 @@ export function countItems(guide: Guide): number {
 
 export function getGuides(): readonly Guide[] {
   const guides = [
-    ...singleCategoryGuides("main", "Main Progress"),
-    ...singleCategoryGuides("essentials", "Essential Items"),
+    ...singleCategoryGuides("main", getGroupTitle("main")),
+    ...singleCategoryGuides("essentials", getGroupTitle("essentials")),
     mergedGuide(
       "bosses",
       "Bosses",
