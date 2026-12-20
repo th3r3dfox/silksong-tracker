@@ -5,12 +5,9 @@ import { globby } from "globby";
 import path from "node:path";
 import { z } from "zod";
 import { checkForUnusedCSS } from "./check-css.ts";
-import {
-  checkDataSchemaIsUpToDate,
-  checkItemImages,
-  checkJSONFiles,
-} from "./check-item-data.ts";
+import { checkItemImages, checkJSONFiles } from "./check-item-data.ts";
 import { REPO_ROOT } from "./constants.ts";
+import { checkDataSchemaIsUpToDate } from "./data-schema.ts";
 
 /**
  * In general, we want to keep non-standard characters out of the codebase. Only certain files are

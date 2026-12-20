@@ -18,7 +18,6 @@ import { WORLD_MAPS } from "../src/asset-paths.ts";
 import { dataFileSchema } from "../src/types/Category.ts";
 import type { Item } from "../src/types/Item.ts";
 import { REPO_ROOT } from "./constants.ts";
-import { getGeneratedSchema, SCHEMA_PATH } from "./data-schema.ts";
 
 /**
  * Item properties that only change how an item is shown or counted, not which save state it reads.
@@ -54,16 +53,6 @@ async function getDataJSONFilePaths(): Promise<readonly string[]> {
     (filePath) =>
       filePath.endsWith(".json") && !filePath.endsWith(".schema.json"),
   );
-}
-
-export async function checkDataSchemaIsUpToDate(): Promise<void> {
-  const current: unknown = JSON.parse(await readFile(SCHEMA_PATH));
-  const generated: unknown = JSON.parse(getGeneratedSchema());
-  if (JSON.stringify(current) !== JSON.stringify(generated)) {
-    throw new Error(
-      'The data schema is out of date. Run "npm run generate-schema".',
-    );
-  }
 }
 
 /** The browser shows a placeholder for a missing icon, so it would not be noticed otherwise. */
@@ -120,31 +109,37 @@ function checkItemReferences(items: readonly Item[], filePath: string) {
   }
 }
 
+/** Throws if the contents of a data file are not valid, and otherwise returns its items. */
+export function checkDataFile(
+  json: unknown,
+  filePath: string,
+): readonly Item[] {
+  assertObject(json, `A JSON file was not an object: ${filePath}`);
+  checkJSONStyle(json, filePath, []);
+
+  const result = dataFileSchema.safeParse(json);
+  if (!result.success) {
+    throw new Error(
+      `File "${filePath}" does not match the data schema:\n${z.prettifyError(result.error)}`,
+    );
+  }
+
+  const items = result.data.categories.flatMap((category) => category.items);
+  checkUniqueItemIDs(items, filePath);
+  checkItemReferences(items, filePath);
+
+  return items;
+}
+
 export async function checkJSONFiles(): Promise<void> {
   const jsonFilePaths = await getDataJSONFilePaths();
 
   const dataFiles = await Promise.all(
-    jsonFilePaths.map(async (jsonFilePath) => {
-      const json: unknown = JSON.parse(await readFile(jsonFilePath));
-      assertObject(json, `A JSON file was not an object: ${jsonFilePath}`);
-      checkRecursive(json, jsonFilePath, []);
-
-      const result = dataFileSchema.safeParse(json);
-      if (!result.success) {
-        throw new Error(
-          `File "${jsonFilePath}" does not match the data schema:\n${z.prettifyError(result.error)}`,
-        );
-      }
-
-      const items = result.data.categories.flatMap(
-        (category) => category.items,
-      );
-      checkUniqueItemIDs(items, jsonFilePath);
-      checkItemReferences(items, jsonFilePath);
-
+    jsonFilePaths.map(async (filePath) => {
+      const json: unknown = JSON.parse(await readFile(filePath));
       return {
-        filePath: jsonFilePath,
-        items,
+        filePath,
+        items: checkDataFile(json, filePath),
       };
     }),
   );
@@ -204,7 +199,8 @@ function checkUniqueItemIDs(items: readonly Item[], filePath: string) {
   }
 }
 
-function checkRecursive(
+/** Checks the whitespace, the keys and the descriptions of a JSON value and its children. */
+function checkJSONStyle(
   value: unknown,
   filePath: string,
   propertyPath: ReadonlyArray<string | number>,
@@ -226,7 +222,7 @@ function checkRecursive(
     }
   } else if (isArray(value)) {
     for (const [i, element] of value.entries()) {
-      checkRecursive(element, filePath, [...propertyPath, i]);
+      checkJSONStyle(element, filePath, [...propertyPath, i]);
     }
   } else if (isObject(value)) {
     for (const [key, val] of Object.entries(value)) {
@@ -251,7 +247,7 @@ function checkRecursive(
       if (key === "description") {
         assertString(
           val,
-          `A "description" property is not a string in file: ${filePath}`,
+          `Property "${pathString}.description" is not a string in file: ${filePath}`,
         );
         if (!val.endsWith(".") && !val.endsWith(".)") && !val.endsWith("?")) {
           throw new Error(
@@ -260,7 +256,7 @@ function checkRecursive(
         }
       }
 
-      checkRecursive(val, filePath, [...propertyPath, key]);
+      checkJSONStyle(val, filePath, [...propertyPath, key]);
     }
   }
 }
