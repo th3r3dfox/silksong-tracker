@@ -16,6 +16,7 @@ import { getItemScene, UNIQUE_ITEMS } from "../src/analysis/items.ts";
 import { locationMapSchema } from "../src/analysis/logic-schema.ts";
 import { runScript } from "./cli.ts";
 import { REPO_ROOT } from "./constants.ts";
+import { sortKeys } from "./generated-files.ts";
 import { compileLogic } from "./logic-compiler.ts";
 import { sourceSchema } from "./logic-source.ts";
 
@@ -67,7 +68,8 @@ async function main() {
     `Left out because the logic cannot reach them with every item: ${unreachable.join(", ")}`,
   );
 
-  await writeFile(OUTPUT_PATH, `${escapeNonASCII(JSON.stringify(logic))}\n`);
+  const json = JSON.stringify(sortKeys(logic));
+  await writeFile(OUTPUT_PATH, `${escapeNonASCII(json)}\n`);
   console.log(
     `Wrote ${OUTPUT_PATH}: ${logic.leaves.length} leaves, ${logic.rules.length} nodes, ${Object.keys(logic.locations).length} locations, ${Object.keys(logic.rooms).length} rooms.`,
   );
