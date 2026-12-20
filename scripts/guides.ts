@@ -122,12 +122,13 @@ export function getGuides(): readonly Guide[] {
     ...singleCategoryGuides("completion", "Collectibles and World"),
   ];
 
-  const seen = new Set<string>();
-  return guides.filter((guide) => {
-    if (seen.has(guide.slug)) {
-      return false;
+  const slugs = new Set<string>();
+  for (const { slug } of guides) {
+    if (slugs.has(slug)) {
+      throw new Error(`More than one guide has the slug: ${slug}`);
     }
-    seen.add(guide.slug);
-    return true;
-  });
+    slugs.add(slug);
+  }
+
+  return guides;
 }
