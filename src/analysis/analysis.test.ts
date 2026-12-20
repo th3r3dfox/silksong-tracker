@@ -134,7 +134,6 @@ describe("journal entry", () => {
           {
             Name: flag,
             Record: {
-              HasBeenSeen: true,
               Kills: kills,
             },
           },

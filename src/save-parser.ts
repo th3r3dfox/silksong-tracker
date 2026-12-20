@@ -18,12 +18,7 @@ const objectWithSavedData = z
 
 export type ObjectWithSavedData = z.infer<typeof objectWithSavedData>;
 
-const journalRecord = z
-  .looseObject({
-    HasBeenSeen: z.boolean(),
-    Kills: z.int(),
-  })
-  .readonly();
+const journalRecord = z.looseObject({ Kills: z.int() }).readonly();
 
 const journalEntry = z
   .looseObject({

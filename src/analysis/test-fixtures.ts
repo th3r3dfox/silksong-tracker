@@ -24,7 +24,7 @@ interface SaveBuilder {
   savedData: (key: string) => SavedDataEntry[];
   journal: Array<{
     Name: string;
-    Record: { Kills: number; HasBeenSeen: boolean };
+    Record: { Kills: number };
   }>;
   scenesVisited: string[];
   persistentBools: SceneEntry[];
@@ -173,7 +173,6 @@ function setItemState(save: SaveBuilder, item: Item, random: () => number) {
           Name: item.flag,
           Record: {
             Kills: Math.floor(random() * (item.required + 2)),
-            HasBeenSeen: true,
           },
         });
       }
