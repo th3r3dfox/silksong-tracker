@@ -1,11 +1,8 @@
-import type { ReadonlyRecord } from "complete-common";
 import { z } from "zod";
 import logicJSON from "../data/logic/compiled.json" with { type: "json" };
 import leavesJSON from "../data/logic/leaves.json" with { type: "json" };
 import locationsJSON from "../data/logic/locations.json" with { type: "json" };
-import type { Item } from "../types/Item.ts";
 import type { SaveAnalysis } from "./analyze-save.ts";
-import type { ItemResult } from "./evaluate-item.ts";
 import { ALL_ITEMS, getItemKey, getItemScene } from "./items.ts";
 import type { BaseLeaf, CompiledLogic, Leaf } from "./logic-schema.ts";
 import { leafSchema, stringsSchema } from "./logic-schema.ts";
@@ -29,36 +26,10 @@ const INDEXED_LOGIC = indexLogic(LOGIC);
 const LEAVES = z.record(z.string(), leafSchema).parse(leavesJSON);
 const LOCATIONS = z.record(z.string(), stringsSchema).parse(locationsJSON);
 
-/**
- * Items are found by item key, or by ID when no other item has the same ID. An ID used by more than
- * one item maps to undefined.
- */
-const ITEMS_BY_ID: ReadonlyMap<string, Item | undefined> = (() => {
-  const map = new Map<string, Item | undefined>();
-  for (const item of ALL_ITEMS) {
-    map.set(getItemKey(item), item);
-    map.set(item.id, map.has(item.id) ? undefined : item);
-  }
-  return map;
-})();
-
 /** Everything the logic needs to know about a save. */
 interface ReachabilityInput extends Pick<SaveAnalysis, "items" | "mode"> {
   /** Undefined when the analysis comes from manual marks without a loaded save. */
   readonly save: SaveContext | undefined;
-}
-
-function isDone(
-  items: ReadonlyRecord<string, ItemResult>,
-  id: string,
-): boolean {
-  const item = ITEMS_BY_ID.get(id);
-  if (item === undefined) {
-    throw new Error(
-      `Unknown item in the logic leaves, or an ID used by more than one item: ${id}`,
-    );
-  }
-  return items[getItemKey(item)]?.countsAsObtained === true;
 }
 
 const slotsSchema = z.array(z.looseObject({ IsUnlocked: z.boolean() }));
@@ -79,7 +50,9 @@ function getCrestSlots(
 function getBaseLeafCount(leaf: BaseLeaf, input: ReachabilityInput): number {
   switch (leaf.kind) {
     case "items": {
-      return leaf.items.filter((id) => isDone(input.items, id)).length;
+      return leaf.items.filter(
+        (key) => input.items[key]?.countsAsObtained === true,
+      ).length;
     }
 
     case "mode": {
@@ -203,9 +176,7 @@ export function getOutOfReachItemKeys(
       continue;
     }
 
-    const locations = (LOCATIONS[key] ?? LOCATIONS[item.id])?.filter(
-      (name) => name in LOGIC.locations,
-    );
+    const locations = LOCATIONS[key]?.filter((name) => name in LOGIC.locations);
     if (locations !== undefined && locations.length > 0) {
       if (locations.every((name) => !solver.isLocationReachable(name))) {
         outOfReach.add(key);

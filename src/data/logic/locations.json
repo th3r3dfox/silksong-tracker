@@ -1,1735 +1,1791 @@
 {
-  "QuillState_1": ["Item: Quill"],
-  "Rhinogrund-1": ["Pilgrim's Rest - Beast Shard"],
-  "Rhinogrund-2": ["Memorium - Beast Shard"],
-  "Silkeater-1": ["Greymoor - Silkeater"],
-  "Silkeater-2": ["Deep Docks - Silkeater"],
-  "Silkeater-3": [
-    "Exhaust Organ - Silk Grub Listening To Mozart In the Cocoon"
-  ],
-  "Silkeater-4": ["Whiteward - Silkeater"],
-  "Silkeater-5": ["Choral Chambers - Silk eater left to Grand Bellway"],
-  "Silkeater-6": ["Choral Chambers - Great Gourmand's Silk eater"],
-  "Silkeater-7": ["Whispering Vaults - Silkeater"],
-  "Silkeater-8": ["The Cradle - Silkeater"],
-  "Silkeater-9": ["Blasted Steps - Silkeater"],
-  "a-lifesaving-bridge": ["Wish: A Lifesaving Bridge"],
-  "a_vassal_lost_2": ["Wish: A Vassal Lost"],
-  "ability-clawline": ["Clawline"],
-  "ability-cling-grip": ["Cling Grip"],
-  "ability-drifters-cloak": ["Drifter's Cloak"],
-  "ability-faydown-cloak": ["Faydown Cloak"],
-  "ability-needle-strike": ["Needle Strike"],
-  "ability-needolin": ["Needolin"],
-  "ability-silk-soar": ["Silk Soar"],
-  "ability-swift-step": ["Swift Step"],
-  "advanced-alchemy": ["Wish: Advanced Alchemy"],
-  "aknid": ["Journal Completion: Aknid"],
-  "alita": ["Journal Completion: Alita"],
-  "an-icon-of-hope": ["Wish: An Icon of Hope"],
-  "arcane-egg": ["Relic: Arcane Egg"],
-  "balm-for-the-wounded": [
-    "Wish: Balm for the Wounded",
-    "Balm for the Wounded - Spool Fragment"
-  ],
-  "barnak": ["Journal Completion: Barnak"],
-  "beastfly": ["Journal Completion: Beastfly"],
-  "bell-beast": ["Journal: Bell Beast"],
-  "bell-eater": ["Journal: Bell Eater"],
-  "bell_beast": ["Boss: Bell Beast"],
-  "bell_eater": ["Boss: Bell Eater"],
-  "bellharts-glory": ["Wish: Bellhart's Glory"],
-  "bench-bellshrine-02-1": ["Greymoor - Bellshrine"],
-  "bench-bellshrine-03-1": ["Shellwood - Bellshrine"],
-  "bench-bellshrine-05-1": ["Deep Docks - Bellshrine"],
-  "bench-bellshrine-1": ["The Marrow - Bellshrine"],
-  "bench-belltown-shrine-1": ["Bellhart - Bellshrine"],
-  "bind-eva": ["Sylphsong"],
-  "bloatroach": ["Journal Completion: Bloatroach"],
-  "blue-claw-mirror": ["Claw Mirror"],
-  "blue-claw-mirrors": ["Dark Mirror"],
-  "blue-druids-eye": ["Druid's Eye"],
-  "blue-druids-eyes": ["Druid's Eyes"],
-  "blue-egg-of-flealia": ["Egg of Flealia"],
-  "blue-fractured-mask": ["Fractured Mask"],
-  "blue-injector-band": ["Injector Band"],
-  "blue-longclaw": ["Longclaw"],
-  "blue-magma-bell": ["Magma Bell"],
-  "blue-memory-crystal": ["Memory Crystal"],
-  "blue-multibinder": ["Multibinder"],
-  "blue-pin-badge": ["Pin Badge"],
-  "blue-pollip-pouch": ["Pollip Pouch"],
-  "blue-quick-sling": ["Quick Sling"],
-  "blue-reserve-bind": ["Reserve Bind"],
-  "blue-sawtooth-circlet": ["Sawtooth Circlet"],
-  "blue-snitch-pick": ["Snitch Pick"],
-  "blue-spool-extender": ["Songclave Shop - Spool Extender"],
-  "blue-volt-filament": ["Volt Filament"],
-  "blue-warding-bell": ["Warding Bell"],
-  "blue-weavelight": ["Weavelight"],
-  "blue-wispfire-lantern": ["Wispfire Lantern"],
-  "blue-wreath-of-purity": ["Wreath of Purity"],
-  "bone-bottom-repairs": ["Wish: Bone Bottom Repairs"],
-  "bone-scroll-1": [
-    "Relic: Bone Scroll (Greymoor) at bugs lonely resting place"
-  ],
-  "bone-scroll-2": ["Far Fields - Skull Room - Relic Bone Scroll"],
-  "bone-scroll-3": ["Relic: Bone Scroll (Underworks)"],
-  "bone-scroll-4": ["Relic: Bone Scroll (Wisp Thicket)"],
-  "brushflit": ["Journal Completion: Brushflit"],
-  "bugs-of-pharloom": [
-    "Wish: Bugs of Pharloom",
-    "Bugs of Pharloom - Tool Pouch"
-  ],
-  "building-up-songclave": ["Wish: Building Up Songclave"],
-  "burning-bug": ["Journal Completion: Burning Bug"],
-  "caranid": ["Journal Completion: Caranid"],
-  "chest-bone-19-bone-chest": ["The Marrow (Upper Pogo) - Rosary Chest"],
-  "chest-bone-east-17-ant-chest": [
-    "Far Fields - Fort Upper Passage - Skarr Rosaries Hoard Chest"
-  ],
-  "chest-dock-03-city-shard-chest": ["Deep Docks - Craftmetal"],
-  "chest-dock-06-church-city-shard-chest": [
-    "Deep Docks - Church's protected chest"
-  ],
-  "chest-dust-05-pilgrim-chest": [
-    "Sinner's Road - That Rosary Chest in the Halls of the Spike Swingers that's RIGHT THERE"
-  ],
-  "chest-hang-06-bank-chest": ["Rosary Bank - Ballador's chest"],
-  "chest-hang-06-bank-chest-1": ["Rosary Bank - Mizello's chest"],
-  "chest-hang-06-bank-chest-2": ["Rosary Bank - Romino's chest"],
-  "chest-hang-08-chest": ["High Halls - Minister's shaft chest"],
-  "chest-slab-19b-city-shard-chest": ["The Slab - Rosary Chest"],
-  "chest-song-03-chest": ["Choral Chambers - Ventrica Attic hidden chest"],
-  "chest-song-17-chest": ["Corridor to High Halls - Reed's personal chest"],
-  "chest-tut-01-bone-chest": ["Moss Grotto - Rosary Chest"],
-  "choir-bellbearer": ["Journal Completion: Choir Bellbearer"],
-  "choir-clapper": ["Journal Completion: Choir Clapper"],
-  "choir-elder": ["Journal Completion: Choir Elder"],
-  "choir-flyer": ["Journal Completion: Choir Flyer"],
-  "choir-hornhead": ["Journal Completion: Choir Hornhead"],
-  "choir-pouncer": ["Journal Completion: Choir Pouncer"],
-  "choral-commandment-1": ["Relic: Choral Commandment (Moss Grotto)"],
-  "choral-commandment-2": ["Relic: Choral Commandment (Western Whiteward)"],
-  "choral-commandment-3": ["Relic: Choral Commandment (Eastern Whiteward)"],
-  "choral-commandment-4": ["Songclave Shop - Choral Commandment"],
-  "choristor": ["Journal Completion: Choristor"],
-  "clawmaiden": ["Journal Completion: Clawmaiden"],
-  "cloaks-of-the-choir": ["Wish: Cloaks of the Choir"],
-  "clover-dancers": ["Journal: Clover Dancers"],
-  "clover-heart": ["Conjoined Heart"],
-  "clover_dancers": ["Boss: Clover Dancers"],
-  "cloverstag": ["Journal Completion: Cloverstag"],
-  "cogwork-choirbug": ["Journal Completion: Cogwork Choirbug"],
-  "cogwork-clapper": ["Journal: Cogwork Clapper"],
-  "cogwork-cleanser": ["Journal Completion: Cogwork Cleanser"],
-  "cogwork-crawler": ["Journal Completion: Cogwork Crawler"],
-  "cogwork-dancers": ["Journal: Cogwork Dancers"],
-  "cogwork-defender": ["Journal Completion: Cogwork Defender"],
-  "cogwork-hauler": ["Journal Completion: Cogwork Hauler"],
-  "cogwork-spine": ["Journal Completion: Cogwork Spine"],
-  "cogwork-underfly": ["Journal Completion: Cogwork Underfly"],
-  "cogwork_dancers": ["Boss: Cogwork Dancers"],
-  "cogworker": ["Journal Completion: Cogworker"],
-  "conchfly": ["Journal Completion: Conchfly"],
-  "coral-furm": ["Journal Completion: Coral Furm"],
-  "coral-heart": ["Encrusted Heart"],
-  "corrcrust-karaka": ["Journal Completion: Corrcrust Karaka"],
-  "covetous-pilgrim": ["Journal Completion: Covetous Pilgrim"],
-  "crafting-kit-1": ["Forge Daughter - Crafting Kit"],
-  "crafting-kit-2": ["Crawbug Clearing (Creige) - Crafting Kit"],
-  "crafting-kit-3": ["Twelfth Architect - Crafting Kit"],
-  "crafting-kit-4": ["Grindle - Crafting Kit"],
-  "craftmetal-aqueduct-05": ["Putrified Ducts - Craftmetal"],
-  "craftmetal-bone-07": ["The Marrow - Craftmetal"],
-  "craftmetal-bonebottom": ["Bone Bottom Shop - Craftmetal (Grindle in Act 3)"],
-  "craftmetal-coral-32": ["Blasted Steps - Craftmetal"],
-  "craftmetal-dock-03": ["Deep Docks - Craftmetal"],
-  "craftmetal-merchant-enclave": ["Songclave Shop - Craftmetal"],
-  "craftmetal-under-19b": ["Underworks - Craftmetal"],
-  "craftmetal-wisp-05": ["Wisp Thicket - Craftmetal"],
-  "craggler": ["Journal: Craggler"],
-  "cragglite": ["Journal Completion: Cragglite"],
-  "craw": ["Journal Completion: Craw"],
-  "craw-juror": ["Journal Completion: Craw Juror"],
-  "crawbug-clearing-pre": ["Crawbug Clearing (Creige) - Crafting Kit"],
-  "crest-architect": ["Crest: Architect"],
-  "crest-beast": ["Crest: Beast"],
-  "crest-hunter": ["Crest: Hunter"],
-  "crest-reaper": ["Crest: Reaper"],
-  "crest-shaman": ["Crest: Shaman"],
-  "crest-wanderer": ["Crest: Wanderer"],
-  "crest-witch": ["Crest: Witch"],
-  "cross-stitch": ["Cross Stitch"],
-  "crust-king-khann": ["Journal: Crust King Khann"],
-  "crustcrag": ["Journal Completion: Crustcrag"],
-  "crustcrawler": ["Journal Completion: Crustcrawler"],
-  "dark-hearts": ["Dark Hearts - Mask Shard"],
-  "deep-diver": ["Journal Completion: Deep Diver"],
-  "delivery-bonebottom": ["Wish: Bone Bottom Supplies"],
-  "delivery-fleatopia-supplies": ["Wish: Fleatopia Supplies"],
-  "delivery-pilgrim-rest": ["Wish: Pilgrim's Rest Supplies"],
-  "delivery-songclave-supplies": ["Wish: Songclave Supplies"],
-  "disgraced-chef-lugoli": ["Journal: Disgraced Chef Lugoli"],
-  "drapefly": ["Journal Completion: Drapefly"],
-  "drapelord": ["Journal Completion: Drapelord"],
-  "drapemite": ["Journal Completion: Drapemite"],
-  "dreg-catcher": ["Journal Completion: Dreg Catcher"],
-  "dreg-husk": ["Journal Completion: Dreg Husk"],
-  "dregwheel": ["Journal Completion: Dregwheel"],
-  "driftlin": ["Journal Completion: Driftlin"],
-  "driznarga": ["Journal Completion: Driznarga"],
-  "driznit": ["Journal Completion: Driznit"],
-  "ductsucker": ["Journal Completion: Ductsucker"],
-  "elder-pilgrim": ["Journal Completion: Elder Pilgrim"],
-  "envoy": ["Journal Completion: Envoy"],
-  "escalion": ["Journal Completion: Escalion"],
-  "everbloom": ["Everbloom"],
-  "fastest-in-pharloom-2": [
-    "Far Fields - Swift Race 3 - Fastest in Pharloom - Mask Shard"
-  ],
-  "fatal-resolve-2": ["Wish: Fatal Resolve", "Boss: Pinstress"],
-  "father-of-the-flame": ["Journal: Father of the Flame"],
-  "father_flame": ["Boss: Father of the Flame"],
-  "fertid": ["Journal Completion: Fertid"],
-  "final-audience": ["Wish: Final Audience"],
-  "fine-pins": ["Wish: Fine Pins"],
-  "first-sinner": ["Journal: First Sinner"],
-  "first_sinner": ["Boss: First Sinner"],
+  "anyOf:key-white": ["White Key"],
+  "anyOf:silk-heart-1": ["Bell Beast - Silk Heart"],
+  "anyOf:silk-heart-2": ["The Unravelled - Silk Heart"],
+  "anyOf:silk-heart-3": ["Lace (Cradle) - Silk Heart"],
+  "anyOf:tool-pouch-2": ["Loddie - Tool Pouch"],
+  "collectable:everbloom": ["Everbloom"],
+  "collectable:hornet-statuette": ["Hornet Statuette"],
+  "device:misc-farsight": ["Farsight"],
+  "device:misc-materium": ["Materium"],
+  "flag:Rhinogrund-1": ["Pilgrim's Rest - Beast Shard"],
+  "flag:ability-clawline": ["Clawline"],
+  "flag:ability-cling-grip": ["Cling Grip"],
+  "flag:ability-drifters-cloak": ["Drifter's Cloak"],
+  "flag:ability-faydown-cloak": ["Faydown Cloak"],
+  "flag:ability-needle-strike": ["Needle Strike"],
+  "flag:ability-needolin": ["Needolin"],
+  "flag:ability-silk-soar": ["Silk Soar"],
+  "flag:ability-swift-step": ["Swift Step"],
+  "flag:bell_beast": ["Boss: Bell Beast"],
+  "flag:bell_eater": ["Boss: Bell Eater"],
+  "flag:bench-bellshrine-02-1": ["Greymoor - Bellshrine"],
+  "flag:bench-bellshrine-03-1": ["Shellwood - Bellshrine"],
+  "flag:bench-bellshrine-05-1": ["Deep Docks - Bellshrine"],
+  "flag:bench-bellshrine-1": ["The Marrow - Bellshrine"],
+  "flag:bench-belltown-shrine-1": ["Bellhart - Bellshrine"],
+  "flag:bind-eva": ["Sylphsong"],
   "flag:broodmother": ["Boss: Broodmother"],
+  "flag:clover_dancers": ["Boss: Clover Dancers"],
+  "flag:cogwork_dancers": ["Boss: Cogwork Dancers"],
+  "flag:crafting-kit-1": ["Forge Daughter - Crafting Kit"],
+  "flag:crafting-kit-3": ["Twelfth Architect - Crafting Kit"],
+  "flag:crafting-kit-4": ["Grindle - Crafting Kit"],
+  "flag:craftmetal-bonebottom": [
+    "Bone Bottom Shop - Craftmetal (Grindle in Act 3)"
+  ],
+  "flag:craftmetal-merchant-enclave": ["Songclave Shop - Craftmetal"],
   "flag:crawfather": ["Boss: Crawfather"],
+  "flag:father_flame": ["Boss: Father of the Flame"],
+  "flag:first_sinner": ["Boss: First Sinner"],
+  "flag:forebrothers": ["Boss: Forebrothers Signis & Gron"],
+  "flag:fourth_chorus": ["Boss: Fourth Chorus"],
+  "flag:great_conchflies": ["Boss: Great Conchflies"],
+  "flag:groal_the_great": ["Boss: Groal the Great"],
+  "flag:gurr_outcast": ["Boss: Gurr the Outcast"],
+  "flag:karmelita": ["Boss: Skarrsinger Karmelita"],
+  "flag:key-apostate": ["Key of Apostate"],
+  "flag:key-architect": ["Architect's Key"],
+  "flag:key-heretic": ["Key of Heretic"],
+  "flag:key-indolent": ["Key of Indolent"],
+  "flag:key-simple-1": ["Bone Bottom Shop - Simple Key (Grindle in Act 3)"],
+  "flag:key-simple-2": [
+    "Sinner's Road - Key Hoarding Roachkeeper In the Attic"
+  ],
+  "flag:key-simple-3": ["Songclave Shop - Simple Key"],
+  "flag:key-surgeon": ["Surgeon's Key"],
+  "flag:khann": ["Boss: Crust King Khann"],
   "flag:lace": ["Boss: Lace (Deep Docks)"],
+  "flag:last_judge": ["Boss: Last Judge"],
+  "flag:lost-flea-1": ["Flea: The Marrow"],
+  "flag:lost-flea-10": ["Flea: Blasted Steps"],
+  "flag:lost-flea-11": ["Sinner's Road - Sinner's Flea"],
+  "flag:lost-flea-12": ["Exhaust Organ - Flea Is Tired Of Organ Music"],
+  "flag:lost-flea-13": ["Flea: Bellhart"],
+  "flag:lost-flea-14": ["Flea: Wormways"],
+  "flag:lost-flea-15": ["Flea: The Slab - Cell"],
+  "flag:lost-flea-16": ["Bilewater - The Flea That Bilewater Thieves Stole"],
+  "flag:lost-flea-17": ["Flea: Deep Docks - Mines"],
+  "flag:lost-flea-18": ["Underworks Flea Crying In The Crushers"],
+  "flag:lost-flea-19": ["Flea: Songclave"],
+  "flag:lost-flea-2": ["Flea: Deep Docks - Bellway"],
+  "flag:lost-flea-20": ["Choral Chambers - Caged Flea"],
+  "flag:lost-flea-21": ["Flea: Sands of Karak"],
+  "flag:lost-flea-22": ["Flea: Mount Fay"],
+  "flag:lost-flea-23": ["Flea: The Slab - Bellway"],
+  "flag:lost-flea-24": ["Choral Chambers - Flea professional saws dodger"],
+  "flag:lost-flea-25": ["Flea: Whispering Vaults"],
+  "flag:lost-flea-26": ["Flea: Underworks"],
+  "flag:lost-flea-27": [
+    "Bilewater - The Flea That Couldn't Make It Past All The Bilewater Traps"
+  ],
+  "flag:lost-flea-28": ["Flea: Memorium - Huge Flea"],
+  "flag:lost-flea-29": ["Flea: Greymoor - Kratt"],
+  "flag:lost-flea-3": ["Flea: Deep Docks - Weaver Burial Spire"],
+  "flag:lost-flea-30": ["Flea: Putrified Ducts - Vog"],
+  "flag:lost-flea-4": ["Far Fields - Fort Flea Rescue - Flea"],
+  "flag:lost-flea-5": ["Flea: Hunter's March"],
+  "flag:lost-flea-6": ["Flea: Greymoor - Craw Lake"],
+  "flag:lost-flea-7": ["Flea: Greymoor - Tower"],
+  "flag:lost-flea-8": ["Flea: Shellwood"],
+  "flag:lost-flea-9": ["Far Fields - Pilgrim's Rest Church - Flea"],
+  "flag:lost_garmond": ["Boss: Lost Garmond"],
+  "flag:lugoli": ["Boss: Disgraced Chef Lugoli"],
+  "flag:map-abyss": ["The Abyss - Map Pickup"],
+  "flag:map-aqueduct": ["Putrified Ducts - Map Pickup"],
+  "flag:map-arborium": ["Memorium - Map Purchase"],
+  "flag:map-bellhart": ["Bellhart - Map Purchase"],
+  "flag:map-boneforest": ["The Marrow - Map Purchase"],
+  "flag:map-citadelunderstore": ["Underworks - Map Pickup"],
+  "flag:map-clover": ["Verdania - Map Pickup"],
+  "flag:map-cog": ["Cogwork Core - Map Pickup"],
+  "flag:map-coral": ["Sands of Karak - Map Purchase"],
+  "flag:map-cradle": ["The Cradle - Map Purchase"],
+  "flag:map-crawl": ["Wormways - Map Purchase"],
+  "flag:map-docks": ["Deep Docks - Map Purchase"],
+  "flag:map-dustpens": ["Sinner's Road - Map Purchase"],
+  "flag:map-greymoor": ["Greymoor - Map Purchase"],
+  "flag:map-halls-1": ["Choral Chambers - Map Purchase"],
+  "flag:map-halls-2": ["Choral Chambers - Map Purchase"],
+  "flag:map-hang": ["High Halls - Map Purchase"],
+  "flag:map-huntersnest": ["Hunter's March - Map Purchase"],
+  "flag:map-judgesteps": ["Blasted Steps - Map Purchase"],
+  "flag:map-library": ["Whispering Vaults - Map Purchase"],
+  "flag:map-mossgrotto": ["Mosslands - Map Purchase"],
+  "flag:map-peak": ["Mount Fay - Map Purchase"],
+  "flag:map-shellwood": ["Shellwood - Map Purchase"],
+  "flag:map-slab": ["The Slab - Map Pickup"],
+  "flag:map-songgate": ["Grand Gate - Map Purchase"],
+  "flag:map-swamp": ["Bilewater - Map Purchase"],
+  "flag:map-ward": ["Whiteward - Map Purchase"],
+  "flag:map-weavehome": ["Weavenest Atla - Map Pickup"],
+  "flag:map-wilds": ["Far Fields - Map Purchase"],
+  "flag:mask-shard-1": ["Bone Bottom Shop - Mask Shard (Grindle in Act 3)"],
+  "flag:mask-shard-7": ["Songclave Shop - Mask Shard"],
+  "flag:memory-locket-3": [
+    "Far Fields - Pilgrim's Rest Shop - Mort's Sin Memory Locket"
+  ],
+  "flag:memory-locket-6": ["Bellhart Shop - Memory Locket"],
   "flag:moorwing": ["Boss: Moorwing"],
+  "flag:moss_mother": ["Boss: Moss Mother"],
+  "flag:mossberry-3": ["Bone Bottom - Mossberry"],
+  "flag:mossberry-4": ["Mosshome - Mossberry"],
+  "flag:mossberry-5": ["Bonegrave - Mossberry"],
   "flag:nyleth": ["Boss: Nyleth"],
   "flag:palestag": ["Boss: Palestag"],
   "flag:phantom": ["Boss: Phantom"],
+  "flag:pin-bench": ["Pin Purchase: Bench Pins"],
+  "flag:pin-shop": ["Pin Purchase: Vendor Pins"],
+  "flag:pin-stag": ["Pin Purchase: Bellway Pins"],
+  "flag:pin-tube": ["Pin Purchase: Ventrica Pins"],
   "flag:pinstress": ["Boss: Pinstress"],
+  "flag:raging_conchfly": ["Boss: Raging Conchfly"],
+  "flag:second_sentinel": ["Boss: Second Sentinel"],
+  "flag:seth": ["Boss: Shrine Guardian Seth"],
+  "flag:sister_splinter": ["Boss: Sister Splinter"],
+  "flag:skull_tyrant": ["Boss: Skull Tyrant (The Marrow)"],
+  "flag:spool-fragment-14": ["Songclave Shop - Spool Fragment"],
+  "flag:spool-fragment-18": ["Grindle (Blasted Steps) - Spool Fragment"],
+  "flag:spool-fragment-4": ["Frey (Bellhart) - Spool Fragment"],
+  "flag:spool-fragment-9": ["Flea Caravan - Spool Fragment"],
+  "flag:station-aqueduct": ["Putrified Ducts - Bellway"],
+  "flag:station-bellbeast": ["Boss: Bell Beast"],
+  "flag:station-belltown": ["Bellhart - Bellway"],
+  "flag:station-boneforest-east": ["Far Fields - Bellway"],
+  "flag:station-city": ["Grand Bellway - Bellway"],
+  "flag:station-coraltower": ["Blasted Steps - Bellway"],
+  "flag:station-docks": ["Deep Docks - Bellway"],
+  "flag:station-greymoor": ["Greymoor - Bellway"],
+  "flag:station-marrow": ["Boss: Bell Beast"],
+  "flag:station-peak": ["The Slab - Bellway"],
+  "flag:station-shadow": ["Bilewater - Bellway"],
+  "flag:station-shellwood": ["Shellwood - Bellway"],
+  "flag:the_unravelled": ["Boss: The Unravelled"],
+  "flag:tool-pouch-1": [
+    "Far Fields - Pilgrim's Rest Shop - Mort's Door Tools Pouch"
+  ],
+  "flag:tormented_trobbio": ["Boss: Tormented Trobbio"],
   "flag:trobbio": ["Boss: Trobbio"],
+  "flag:tube-arborium": ["Memorium - Ventrica"],
+  "flag:tube-citybellway": ["Grand Bellway - Ventrica"],
+  "flag:tube-enclave": ["Songclave - Ventrica"],
+  "flag:tube-hang": ["High Halls - Ventrica"],
+  "flag:tube-song": ["Choral Chambers - Ventrica"],
+  "flag:tube-under": ["Underworks - Ventrica"],
   "flag:voltvyrm": ["Boss: Voltvyrm"],
+  "flag:watcher_edge": ["Boss: Watcher at the Edge"],
   "flag:widow": ["Boss: Widow"],
-  "flapping-fertid": ["Journal Completion: Flapping Fertid"],
-  "flexile-spines": ["Drifter's Cloak"],
-  "flintbeetle": ["Journal Completion: Flintbeetle"],
-  "flintflame-flyer": ["Journal Completion: Flintflame Flyer"],
-  "flintstone-flyer": ["Journal Completion: Flintstone Flyer"],
-  "flower-heart": ["Pollen Heart"],
-  "fluttermite": ["Journal Completion: Fluttermite"],
-  "forebrothers": ["Boss: Forebrothers Signis & Gron"],
-  "forebrothers-signis-&-gron": ["Journal: Forebrothers Signis & Gron"],
-  "fourth-chorus": ["Journal: Fourth Chorus"],
-  "fourth_chorus": ["Boss: Fourth Chorus"],
-  "freshfly": ["Journal Completion: Freshfly"],
-  "furm": ["Journal Completion: Furm"],
-  "gahlia": ["Journal Completion: Gahlia"],
-  "garb-of-the-pilgrims": ["Wish: Garb of the Pilgrims"],
-  "gargant-gloom": ["Journal Completion: Gargant Gloom"],
-  "garmond-&-zaza": ["Journal: Garmond and Zaza"],
-  "garmond_zaza": ["Journal: Garmond and Zaza", "Boss: Garmond and Zaza"],
-  "garpid": ["Journal Completion: Garpid"],
-  "giant-drapemite": ["Journal Completion: Giant Drapemite"],
-  "gloomsac": ["Journal Completion: Gloomsac"],
-  "grand-mother-silk": ["Journal: Grand Mother Silk"],
-  "grand-reed": ["Journal Completion: Grand Reed"],
-  "grand_mother_silk": [
+  "geoRock:rock-aqueduct-08-geo-rock-1": ["Putrified Ducts - Rosary Cache #1"],
+  "geoRock:rock-aqueduct-08-geo-rock-1-1": [
+    "Putrified Ducts - Rosary Cache #3"
+  ],
+  "geoRock:rock-aqueduct-08-geo-rock-3": ["Putrified Ducts - Rosary Cache #2"],
+  "geoRock:rock-aspid-01-geo-rock-2": ["Moss Grotto - Rosary Cache"],
+  "geoRock:rock-bone-01c-geo-rock-1-1": ["The Marrow - Rosary Cache #5"],
+  "geoRock:rock-bone-01c-geo-rock-3": ["The Marrow - Rosary Cache #6"],
+  "geoRock:rock-bone-04-geo-rock-3": ["The Marrow - Rosary Cache #7"],
+  "geoRock:rock-bone-08-geo-rock-1": ["The Marrow - Rosary Cache #9"],
+  "geoRock:rock-bone-08-geo-rock-2": ["The Marrow - Rosary Cache #8"],
+  "geoRock:rock-bone-14-geo-rock-1": ["The Marrow - Rosary Cache #10"],
+  "geoRock:rock-bone-16-geo-rock-1": ["The Marrow - Rosary Cache #11"],
+  "geoRock:rock-bone-16-geo-rock-2": ["The Marrow - Rosary Cache #12"],
+  "geoRock:rock-bone-16-geo-rock-2-1": ["The Marrow - Rosary Cache #13"],
+  "geoRock:rock-bone-east-08-geo-rock-2": [
+    "Far Fields Chorus - Choir's Final Rites Beads"
+  ],
+  "geoRock:rock-bone-east-15-geo-rock-1": ["Far Fields - Rosary Cache #9"],
+  "geoRock:rock-bone-east-15-geo-rock-2": ["Far Fields - Rosary Cache #10"],
+  "geoRock:rock-coral-12-geo-rock-deepnest": ["Blasted Steps - Rosary Cache"],
+  "geoRock:rock-dust-02-geo-rock-deepnest": [
+    "Sinner's Road - Gross Rosaries In the Sinner's Basement"
+  ],
+  "geoRock:rock-dust-10-geo-rock-deepnest": [
+    "Sinner's Road - Rosaries Looking Over The Sinner's Bench"
+  ],
+  "geoRock:rock-greymoor-01-geo-rock-deepnest": [
+    "Greymoor - Rosary Cache above rosary machine"
+  ],
+  "geoRock:rock-greymoor-04-geo-rock-deepnest": [
+    "Greymoor - Rosary Cache next to the lowest airstream"
+  ],
+  "geoRock:rock-greymoor-05-geo-rock-deepnest": [
+    "Greymoor - someones mortage at the top of the room"
+  ],
+  "geoRock:rock-greymoor-06-geo-rock-deepnest": [
+    "Greymoor - Rosary cache below a spike wheel"
+  ],
+  "geoRock:rock-greymoor-07-geo-rock-deepnest": [
+    "Greymoor - that one rosary i hate in tiny platform to the right"
+  ],
+  "geoRock:rock-greymoor-11-geo-rock-deepnest-1": [
+    "Greymoor - Someones rosary pocket change above the airstream"
+  ],
+  "geoRock:rock-greymoor-15-geo-rock-1": ["Greymoor - Rosary Cache #18"],
+  "geoRock:rock-shadow-05-geo-rock-deepnest": [
+    "Bilewater - Box Of Rosaries Right Inside Bilewater"
+  ],
+  "geoRock:rock-shadow-14-geo-rock-1": [
+    "Bilewater - Rosaries Above The Moths And Thorns"
+  ],
+  "geoRock:rock-shadow-19-geo-rock-1": [
+    "Bilewater - More Venue Fee Rosaries For the Waterfall"
+  ],
+  "geoRock:rock-shadow-19-geo-rock-3": [
+    "Bilewater - Some Venue Fee Rosaries For the Waterfall"
+  ],
+  "geoRock:rock-shadow-20-geo-rock-1": [
+    "Bilewater - First Quick Rosaries In The Western Bilewater Rooms"
+  ],
+  "geoRock:rock-shadow-20-geo-rock-3": [
+    "Bilewater - Other Quick Rosaries In The Western Bilewater Rooms"
+  ],
+  "geoRock:rock-shellwood-26-geo-rock-3": ["Rosary cache: Shellwood Top Room"],
+  "journal:aknid": ["Journal Completion: Aknid"],
+  "journal:alita": ["Journal Completion: Alita"],
+  "journal:barnak": ["Journal Completion: Barnak"],
+  "journal:beastfly": ["Journal Completion: Beastfly"],
+  "journal:bell-beast": ["Journal: Bell Beast"],
+  "journal:bell-eater": ["Journal: Bell Eater"],
+  "journal:bloatroach": ["Journal Completion: Bloatroach"],
+  "journal:broodmother": ["Journal: Broodmother"],
+  "journal:brushflit": ["Journal Completion: Brushflit"],
+  "journal:burning-bug": ["Journal Completion: Burning Bug"],
+  "journal:caranid": ["Journal Completion: Caranid"],
+  "journal:choir-bellbearer": ["Journal Completion: Choir Bellbearer"],
+  "journal:choir-clapper": ["Journal Completion: Choir Clapper"],
+  "journal:choir-elder": ["Journal Completion: Choir Elder"],
+  "journal:choir-flyer": ["Journal Completion: Choir Flyer"],
+  "journal:choir-hornhead": ["Journal Completion: Choir Hornhead"],
+  "journal:choir-pouncer": ["Journal Completion: Choir Pouncer"],
+  "journal:choristor": ["Journal Completion: Choristor"],
+  "journal:clawmaiden": ["Journal Completion: Clawmaiden"],
+  "journal:clover-dancers": ["Journal: Clover Dancers"],
+  "journal:cloverstag": ["Journal Completion: Cloverstag"],
+  "journal:cogwork-choirbug": ["Journal Completion: Cogwork Choirbug"],
+  "journal:cogwork-clapper": ["Journal: Cogwork Clapper"],
+  "journal:cogwork-cleanser": ["Journal Completion: Cogwork Cleanser"],
+  "journal:cogwork-crawler": ["Journal Completion: Cogwork Crawler"],
+  "journal:cogwork-dancers": ["Journal: Cogwork Dancers"],
+  "journal:cogwork-defender": ["Journal Completion: Cogwork Defender"],
+  "journal:cogwork-hauler": ["Journal Completion: Cogwork Hauler"],
+  "journal:cogwork-spine": ["Journal Completion: Cogwork Spine"],
+  "journal:cogwork-underfly": ["Journal Completion: Cogwork Underfly"],
+  "journal:cogworker": ["Journal Completion: Cogworker"],
+  "journal:conchfly": ["Journal Completion: Conchfly"],
+  "journal:coral-furm": ["Journal Completion: Coral Furm"],
+  "journal:corrcrust-karaka": ["Journal Completion: Corrcrust Karaka"],
+  "journal:covetous-pilgrim": ["Journal Completion: Covetous Pilgrim"],
+  "journal:craggler": ["Journal: Craggler"],
+  "journal:cragglite": ["Journal Completion: Cragglite"],
+  "journal:craw": ["Journal Completion: Craw"],
+  "journal:craw-juror": ["Journal Completion: Craw Juror"],
+  "journal:crawfather": ["Journal: Crawfather"],
+  "journal:crust-king-khann": ["Journal: Crust King Khann"],
+  "journal:crustcrag": ["Journal Completion: Crustcrag"],
+  "journal:crustcrawler": ["Journal Completion: Crustcrawler"],
+  "journal:deep-diver": ["Journal Completion: Deep Diver"],
+  "journal:disgraced-chef-lugoli": ["Journal: Disgraced Chef Lugoli"],
+  "journal:drapefly": ["Journal Completion: Drapefly"],
+  "journal:drapelord": ["Journal Completion: Drapelord"],
+  "journal:drapemite": ["Journal Completion: Drapemite"],
+  "journal:dreg-catcher": ["Journal Completion: Dreg Catcher"],
+  "journal:dreg-husk": ["Journal Completion: Dreg Husk"],
+  "journal:dregwheel": ["Journal Completion: Dregwheel"],
+  "journal:driftlin": ["Journal Completion: Driftlin"],
+  "journal:driznarga": ["Journal Completion: Driznarga"],
+  "journal:driznit": ["Journal Completion: Driznit"],
+  "journal:ductsucker": ["Journal Completion: Ductsucker"],
+  "journal:elder-pilgrim": ["Journal Completion: Elder Pilgrim"],
+  "journal:envoy": ["Journal Completion: Envoy"],
+  "journal:escalion": ["Journal Completion: Escalion"],
+  "journal:father-of-the-flame": ["Journal: Father of the Flame"],
+  "journal:fertid": ["Journal Completion: Fertid"],
+  "journal:first-sinner": ["Journal: First Sinner"],
+  "journal:flapping-fertid": ["Journal Completion: Flapping Fertid"],
+  "journal:flintbeetle": ["Journal Completion: Flintbeetle"],
+  "journal:flintflame-flyer": ["Journal Completion: Flintflame Flyer"],
+  "journal:flintstone-flyer": ["Journal Completion: Flintstone Flyer"],
+  "journal:fluttermite": ["Journal Completion: Fluttermite"],
+  "journal:forebrothers-signis-&-gron": ["Journal: Forebrothers Signis & Gron"],
+  "journal:fourth-chorus": ["Journal: Fourth Chorus"],
+  "journal:freshfly": ["Journal Completion: Freshfly"],
+  "journal:furm": ["Journal Completion: Furm"],
+  "journal:gahlia": ["Journal Completion: Gahlia"],
+  "journal:gargant-gloom": ["Journal Completion: Gargant Gloom"],
+  "journal:garmond-&-zaza": ["Journal: Garmond and Zaza"],
+  "journal:garmond_zaza": [
+    "Journal: Garmond and Zaza",
+    "Boss: Garmond and Zaza"
+  ],
+  "journal:garpid": ["Journal Completion: Garpid"],
+  "journal:giant-drapemite": ["Journal Completion: Giant Drapemite"],
+  "journal:gloomsac": ["Journal Completion: Gloomsac"],
+  "journal:grand-mother-silk": ["Journal: Grand Mother Silk"],
+  "journal:grand-reed": ["Journal Completion: Grand Reed"],
+  "journal:grand_mother_silk": [
     "Journal: Grand Mother Silk",
     "Boss: Grand Mother Silk"
   ],
-  "great-conchfly": ["Journal Completion: Great Conchflies"],
-  "great-taste-of-pharloom": [
+  "journal:great-conchfly": ["Journal Completion: Great Conchflies"],
+  "journal:groal-the-great": ["Journal: Groal the Great"],
+  "journal:grom": ["Journal Completion: Grom"],
+  "journal:gromling": ["Journal Completion: Gromling"],
+  "journal:guardfly": ["Journal Completion: Guardfly"],
+  "journal:gurr-the-outcast": ["Journal: Gurr the Outcast"],
+  "journal:hardbone-elder": ["Journal Completion: Hardbone Elder"],
+  "journal:hardbone-hopper": ["Journal Completion: Hardbone Hopper"],
+  "journal:hoker": ["Journal Completion: Hoker"],
+  "journal:huge-flea": ["Journal: Huge Flea"],
+  "journal:imoba": ["Journal Completion: Imoba"],
+  "journal:judge": ["Journal Completion: Judge"],
+  "journal:kai": ["Journal Completion: Kai"],
+  "journal:kakri": ["Journal Completion: Kakri"],
+  "journal:karak-gor": ["Journal Completion: Karak Gor"],
+  "journal:karaka": ["Journal Completion: Karaka"],
+  "journal:kilik": ["Journal Completion: Kilik"],
+  "journal:kindanir": ["Journal Completion: Kindanir"],
+  "journal:lace": ["Journal Completion: Lace"],
+  "journal:lampbearer": ["Journal Completion: Lampbearer"],
+  "journal:last-claw": ["Journal Completion: Last Claw"],
+  "journal:last-dive": ["Journal: Lost Lace"],
+  "journal:last-judge": ["Journal: Last Judge"],
+  "journal:lavalarga": ["Journal Completion: Lavalarga"],
+  "journal:lavalug": ["Journal Completion: Lavalug"],
+  "journal:leaf-glider": ["Journal Completion: Leaf Glider"],
+  "journal:leaf-roller": ["Journal Completion: Leaf Roller"],
+  "journal:lost-garmond": ["Journal: Lost Garmond"],
+  "journal:lost-lace": ["Journal: Lost Lace"],
+  "journal:lost_lace": ["Journal: Lost Lace"],
+  "journal:maestro": ["Journal Completion: Maestro"],
+  "journal:marrowmaw": ["Journal Completion: Marrowmaw"],
+  "journal:massive-mossgrub": ["Journal Completion: Massive Mossgrub"],
+  "journal:mawling": ["Journal Completion: Mawling"],
+  "journal:memoria": ["Journal Completion: Memoria"],
+  "journal:minister": ["Journal Completion: Minister"],
+  "journal:miremite": ["Journal Completion: Miremite"],
+  "journal:mite": ["Journal Completion: Mite"],
+  "journal:mitemother": ["Journal Completion: Mitemother"],
+  "journal:mnemonid": ["Journal Completion: Mnemonid"],
+  "journal:mnemonord": ["Journal Completion: Mnemonord"],
+  "journal:moorwing": ["Journal: Moorwing"],
+  "journal:mortician": ["Journal Completion: Mortician"],
+  "journal:moss-mother": ["Journal Completion: Moss Mother"],
+  "journal:mossgrub": ["Journal Completion: Mossgrub"],
+  "journal:mossmir": ["Journal Completion: Mossmir"],
+  "journal:mothleaf-lagnia": ["Journal Completion: Mothleaf Lagnia"],
+  "journal:muckroach": ["Journal Completion: Muckroach"],
+  "journal:nuphar": ["Journal Completion: Nuphar"],
+  "journal:nyleth": ["Journal: Nyleth"],
+  "journal:overgrown-pilgrim": ["Journal Completion: Overgrown Pilgrim"],
+  "journal:pale-monarch": [
+    "Journal: Grand Mother Silk",
+    "Boss: Grand Mother Silk"
+  ],
+  "journal:palestag": ["Journal: Palestag"],
+  "journal:pendra": ["Journal Completion: Pendra"],
+  "journal:pendragor": ["Journal Completion: Pendragor"],
+  "journal:penitent": ["Journal Completion: Penitent"],
+  "journal:phacia": ["Journal Completion: Phacia"],
+  "journal:phantom": ["Journal: Phantom"],
+  "journal:pharlid": ["Journal Completion: Pharlid"],
+  "journal:pharlid-diver": ["Journal Completion: Pharlid Diver"],
+  "journal:pilgrim-bellbearer": ["Journal Completion: Pilgrim Bellbearer"],
+  "journal:pilgrim-groveller": ["Journal Completion: Pilgrim Groveller"],
+  "journal:pilgrim-guide": ["Journal Completion: Pilgrim Guide"],
+  "journal:pilgrim-hiker": ["Journal Completion: Pilgrim Hiker"],
+  "journal:pilgrim-hornfly": ["Journal Completion: Pilgrim Hornfly"],
+  "journal:pilgrim-hulk": ["Journal Completion: Pilgrim Hulk"],
+  "journal:pilgrim-pouncer": ["Journal Completion: Pilgrim Pouncer"],
+  "journal:pinstress": ["Journal: Pinstress"],
+  "journal:plasmid": ["Journal Completion: Plasmid"],
+  "journal:plasmidas": ["Journal Completion: Plasmidas"],
+  "journal:plasmified-zango": ["Journal: Plasmified Zango"],
+  "journal:plasmified_zango": [
+    "Journal: Plasmified Zango",
+    "Boss: Plasmified Zango"
+  ],
+  "journal:pokenabbin": ["Journal Completion: Pokenabbin"],
+  "journal:pollenica": ["Journal Completion: Pollenica"],
+  "journal:pond-skipper": ["Journal Completion: Pond Skipper"],
+  "journal:pondcatcher": ["Journal Completion: Pondcatcher"],
+  "journal:puny-penitent": ["Journal Completion: Puny Penitent"],
+  "journal:reed": ["Journal Completion: Reed"],
+  "journal:rhinogrund": ["Journal Completion: Rhinogrund"],
+  "journal:roachcatcher": ["Journal Completion: Roachcatcher"],
+  "journal:roachfeeder": ["Journal Completion: Roachfeeder"],
+  "journal:roachkeeper": ["Journal Completion: Roachkeeper"],
+  "journal:roachserver": ["Journal Completion: Roachserver"],
+  "journal:savage-beastfly": ["Journal Completion: Savage Beastfly"],
+  "journal:scabfly": ["Journal Completion: Scabfly"],
+  "journal:scrollreader": ["Journal Completion: Scrollreader"],
+  "journal:second-sentinel": ["Journal: Second Sentinel"],
+  "journal:servitor-boran": ["Journal Completion: Servitor Boran"],
+  "journal:servitor-ignim": ["Journal Completion: Servitor Ignim"],
+  "journal:shadow-charger": ["Journal Completion: Shadow Charger"],
+  "journal:shadow-creeper": ["Journal Completion: Shadow Creeper"],
+  "journal:shakra": ["Journal: Shakra", "Boss: Shakra"],
+  "journal:shardillard": ["Journal Completion: Shardillard"],
+  "journal:shellwood-gnat": ["Journal Completion: Shellwood Gnat"],
+  "journal:shrine-guardian-seth": ["Journal: Shrine Guardian Seth"],
+  "journal:silk-snipper": ["Journal Completion: Silk Snipper"],
+  "journal:sister-splinter": ["Journal: Sister Splinter"],
+  "journal:skarr-scout": ["Journal Completion: Skarr Scout"],
+  "journal:skarr-stalker": ["Journal Completion: Skarr Stalker"],
+  "journal:skarrgard": ["Journal Completion: Skarrgard"],
+  "journal:skarrlid": ["Journal Completion: Skarrlid"],
+  "journal:skarrsinger-karmelita": ["Journal: Skarrsinger Karmelita"],
+  "journal:skarrwing": ["Journal Completion: Skarrwing"],
+  "journal:skrill": ["Journal Completion: Skrill"],
+  "journal:skull-brute": ["Journal Completion: Skull Brute"],
+  "journal:skull-scuttler": ["Journal Completion: Skull Scuttler"],
+  "journal:skull-tyrant": ["Journal: Skull Tyrant"],
+  "journal:skullwing": ["Journal Completion: Skullwing"],
+  "journal:slubberlug": ["Journal Completion: Slubberlug"],
+  "journal:smelt-shoveller": ["Journal Completion: Smelt Shoveller"],
+  "journal:smokerock-sifter": ["Journal Completion: Smokerock Sifter"],
+  "journal:snitchfly": ["Journal Completion: Snitchfly"],
+  "journal:spear-skarr": ["Journal Completion: Spear Skarr"],
+  "journal:spinebeak-kai": ["Journal Completion: Spinebeak Kai"],
+  "journal:spit-squit": ["Journal Completion: Spit Squit"],
+  "journal:splinter": ["Journal Completion: Splinter"],
+  "journal:splinterbark": ["Journal Completion: Splinterbark"],
+  "journal:splinterhorn": ["Journal Completion: Splinterhorn"],
+  "journal:squatcraw": ["Journal Completion: Squatcraw"],
+  "journal:squatcraw-juror": ["Journal Completion: Squatcraw Juror"],
+  "journal:squirrm": ["Journal Completion: Squirrm"],
+  "journal:steelspine-kai": ["Journal Completion: Steelspine Kai"],
+  "journal:stilkin": ["Journal Completion: Stilkin"],
+  "journal:stilkin-trapper": ["Journal Completion: Stilkin Trapper"],
+  "journal:summoned-saviour": ["Journal: Summoned Saviour"],
+  "journal:summoned_saviour": [
+    "Journal: Summoned Saviour",
+    "Boss: Summoned Saviour"
+  ],
+  "journal:surgeon": ["Journal Completion: Surgeon"],
+  "journal:swamp-squit": ["Journal Completion: Swamp Squit"],
+  "journal:tallcraw": ["Journal Completion: Tallcraw"],
+  "journal:tallcraw-juror": ["Journal Completion: Tallcraw Juror"],
+  "journal:tarmite": ["Journal Completion: Tarmite"],
+  "journal:the-unravelled": ["Journal: The Unravelled"],
+  "journal:thread-raker": ["Journal Completion: Thread Raker"],
+  "journal:tormented-trobbio": ["Journal: Tormented Trobbio"],
+  "journal:trobbio": ["Journal: Trobbio"],
+  "journal:undercrank": ["Journal Completion: Undercrank"],
+  "journal:underloft": ["Journal Completion: Underloft"],
+  "journal:underpoke": ["Journal Completion: Underpoke"],
+  "journal:underscrub": ["Journal Completion: Underscrub"],
+  "journal:undersweep": ["Journal Completion: Undersweep"],
+  "journal:underworker": ["Journal Completion: Underworker"],
+  "journal:vaultborn": ["Journal Completion: Vaultborn"],
+  "journal:vaultkeeper": ["Journal Completion: Vaultkeeper"],
+  "journal:verdanir": ["Journal Completion: Verdanir"],
+  "journal:vicious-caranid": ["Journal Completion: Vicious Caranid"],
+  "journal:void-mass": ["Journal Completion: Void Mass"],
+  "journal:void-tendrils": ["Journal: Void Tendrils"],
+  "journal:voltvyrm": ["Journal: Voltvyrm"],
+  "journal:wardenfly": ["Journal Completion: Wardenfly"],
+  "journal:watcher-at-the-edge": ["Journal: Watcher at the Edge"],
+  "journal:widow": ["Journal: Widow"],
+  "journal:winged-furm": ["Journal Completion: Winged Furm"],
+  "journal:winged-pilgrim": ["Journal Completion: Winged Pilgrim"],
+  "journal:winged-pilgrim-bellbearer": [
+    "Journal Completion: Winged Pilgrim Bellbearer"
+  ],
+  "journal:wisp": ["Journal Completion: Wisp"],
+  "journal:wood-wasp": ["Journal Completion: Wood Wasp"],
+  "journal:yago": ["Journal Completion: Yago"],
+  "journal:yuma": ["Journal Completion: Yuma"],
+  "journal:yumama": ["Journal Completion: Yumama"],
+  "level:nail1": ["Pinmaster Plinney: Sharpened Needle"],
+  "level:nail2": ["Pinmaster Plinney: Shining Needle"],
+  "level:nail3": ["Pinmaster Plinney: Hivesteel Needle"],
+  "level:nail4": ["Pinmaster Plinney: Pale Steel Needle"],
+  "materium:materium-magnetite": ["Magnetite Outcrop"],
+  "materium:materium-smeltstone": ["Flintstone"],
+  "materium:materium-voltstone": ["Voltridian"],
+  "quest:a-lifesaving-bridge": ["Wish: A Lifesaving Bridge"],
+  "quest:a_vassal_lost_2": ["Wish: A Vassal Lost"],
+  "quest:advanced-alchemy": ["Wish: Advanced Alchemy"],
+  "quest:an-icon-of-hope": ["Wish: An Icon of Hope"],
+  "quest:balm-for-the-wounded": [
+    "Wish: Balm for the Wounded",
+    "Balm for the Wounded - Spool Fragment"
+  ],
+  "quest:bellharts-glory": ["Wish: Bellhart's Glory"],
+  "quest:bone-bottom-repairs": ["Wish: Bone Bottom Repairs"],
+  "quest:bugs-of-pharloom": [
+    "Wish: Bugs of Pharloom",
+    "Bugs of Pharloom - Tool Pouch"
+  ],
+  "quest:building-up-songclave": ["Wish: Building Up Songclave"],
+  "quest:cloaks-of-the-choir": ["Wish: Cloaks of the Choir"],
+  "quest:crafting-kit-2": ["Crawbug Clearing (Creige) - Crafting Kit"],
+  "quest:crawbug-clearing-pre": ["Crawbug Clearing (Creige) - Crafting Kit"],
+  "quest:dark-hearts": ["Dark Hearts - Mask Shard"],
+  "quest:delivery-bonebottom": ["Wish: Bone Bottom Supplies"],
+  "quest:delivery-fleatopia-supplies": ["Wish: Fleatopia Supplies"],
+  "quest:delivery-pilgrim-rest": ["Wish: Pilgrim's Rest Supplies"],
+  "quest:delivery-songclave-supplies": ["Wish: Songclave Supplies"],
+  "quest:fastest-in-pharloom-2": [
+    "Far Fields - Swift Race 3 - Fastest in Pharloom - Mask Shard"
+  ],
+  "quest:fatal-resolve-2": ["Wish: Fatal Resolve", "Boss: Pinstress"],
+  "quest:final-audience": ["Wish: Final Audience"],
+  "quest:fine-pins": ["Wish: Fine Pins"],
+  "quest:flexile-spines": ["Drifter's Cloak"],
+  "quest:garb-of-the-pilgrims": ["Wish: Garb of the Pilgrims"],
+  "quest:great-taste-of-pharloom": [
     "Wish: Great Taste of Pharloom",
     "Great Taste of Pharloom - Pale Oil"
   ],
-  "great_conchflies": ["Boss: Great Conchflies"],
-  "groal-the-great": ["Journal: Groal the Great"],
-  "groal_the_great": ["Boss: Groal the Great"],
-  "grom": ["Journal Completion: Grom"],
-  "gromling": ["Journal Completion: Gromling"],
-  "guardfly": ["Journal Completion: Guardfly"],
-  "gurr-the-outcast": ["Journal: Gurr the Outcast"],
-  "gurr_outcast": ["Boss: Gurr the Outcast"],
-  "hanging-string-ant-04-left-ant-rosary-string": [
-    "Hunter's March - Rosary Cache #1"
-  ],
-  "hanging-string-ant-04-left-ant-rosary-string-1": [
-    "Hunter's March - Rosary Cache #2"
-  ],
-  "hanging-string-ant-21-ant-rosary-string": [
-    "Hunter's March - Rosary Cache #8"
-  ],
-  "hanging-string-ant-21-ant-rosary-string-3": [
-    "Hunter's March - Rosary Cache #5"
-  ],
-  "hanging-string-ant-21-ant-rosary-string-large": [
-    "Hunter's March - Rosary Cache #4"
-  ],
-  "hanging-string-ant-21-ant-rosary-string-large-1": [
-    "Hunter's March - Rosary Cache #9"
-  ],
-  "hanging-string-ant-21-ant-rosary-string-medium-1": [
-    "Hunter's March - Rosary Cache #6"
-  ],
-  "hanging-string-ant-21-ant-rosary-string-medium-3": [
-    "Hunter's March - Rosary Cache #7"
-  ],
-  "hanging-string-ant-21-ant-rosary-string-medium-variant": [
-    "Hunter's March - Rosary Cache #10"
-  ],
-  "hanging-string-belltown-04-rosary-string-medium": [
-    "Bellhart - Rosary Cache #1"
-  ],
-  "hanging-string-belltown-04-rosary-string-small": [
-    "Bellhart - Rosary Cache #2"
-  ],
-  "hanging-string-bellway-peak-rosary-string-medium": [
-    "Mount Fay - Rosary Cache #2"
-  ],
-  "hanging-string-bellway-peak-rosary-string-medium-1": [
-    "Mount Fay - Rosary Cache #1"
-  ],
-  "hanging-string-bellway-peak-rosary-string-small-mixed": [
-    "Mount Fay - Rosary Cache #3"
-  ],
-  "hanging-string-bone-01-rosary-string-small": [
-    "The Marrow - Rosary Cache #2"
-  ],
-  "hanging-string-bone-01-rosary-string-small-half-2": [
-    "The Marrow - Rosary Cache #1"
-  ],
-  "hanging-string-bone-01b-rosary-string-small": [
-    "The Marrow (Mosslands Passage) - Rosary Cache #1"
-  ],
-  "hanging-string-bone-01b-rosary-string-small-half": [
-    "The Marrow (Mosslands Passage) - Rosary Cache #2"
-  ],
-  "hanging-string-bone-01c-rosary-string-medium": [
-    "The Marrow - Rosary Cache #4"
-  ],
-  "hanging-string-bone-01c-rosary-string-small-half-1": [
-    "The Marrow - Rosary Cache #3"
-  ],
-  "hanging-string-bone-11-rosary-string-small": [
-    "Bone Bottom - Rosary Cache #4"
-  ],
-  "hanging-string-bone-11-rosary-string-small-mixed": [
-    "Bone Bottom - Rosary Cache #5"
-  ],
-  "hanging-string-bone-19-rosary-string-small": [
-    "The Marrow - Rosary Cache #15"
-  ],
-  "hanging-string-bone-19-rosary-string-small-half": [
-    "The Marrow - Rosary Cache #14"
-  ],
-  "hanging-string-bone-19-rosary-string-small-half-1": [
-    "The Marrow - Rosary Cache #16"
-  ],
-  "hanging-string-bone-east-07-rosary-string-small-half": [
-    "Far Fields Wind Shaft - Rosary Stowaway"
-  ],
-  "hanging-string-bone-east-09b-ant-rosary-string": [
-    "Far Fields - Rosary Cache #4"
-  ],
-  "hanging-string-bone-east-09b-ant-rosary-string-1": [
-    "Far Fields - Rosary Cache #3"
-  ],
-  "hanging-string-bone-east-14-rosary-string-medium": [
-    "Far Fields - Skull Room - Pilgrim Alcove Rosary 1"
-  ],
-  "hanging-string-bone-east-14-rosary-string-small": [
-    "Far Fields - Skull Room - Pilgrim Alcove Rosary 2"
-  ],
-  "hanging-string-bone-east-14b-rosary-string-small": [
-    "Far Fields - Skull Room East - Hoker Grave Beads"
-  ],
-  "hanging-string-bone-east-14b-rosary-string-small-half": [
-    "Far Fields - Skull Room East - Hoker Grave Beads 2"
-  ],
-  "hanging-string-bone-east-16-ant-rosary-string": [
-    "Far Fields - Lower Fort Sentry's Personal Rosaries"
-  ],
-  "hanging-string-bone-east-16-ant-rosary-string-1": [
-    "Far Fields - Lower Fort - Last Rosaries Stipend"
-  ],
-  "hanging-string-bone-east-16-ant-rosary-string-2": [
-    "Far Fields - Lower Fort Sentry's Rosaries Bonds"
-  ],
-  "hanging-string-bone-east-17-ant-rosary-string": [
-    "Far Fields - Fort Upper Passage - Rosaries Niche Stash 2"
-  ],
-  "hanging-string-bone-east-17-ant-rosary-string-1": [
-    "Far Fields - Fort Upper Passage - Rosaries Niche Stash 1"
-  ],
-  "hanging-string-bone-east-17b-ant-rosary-string": [
-    "Far Fields - Fort Flea Rescue - Queen's Last Rosaries Stipend"
-  ],
-  "hanging-string-bone-east-17b-ant-rosary-string-1": [
-    "Far Fields - Fort Flea Rescue - Fort Barracks Ration Rosaries"
-  ],
-  "hanging-string-bone-east-18-ant-rosary-string": [
-    "Far Fields - Rosary Cache #18"
-  ],
-  "hanging-string-bone-east-24-ant-rosary-string-1": [
-    "Far Fields - Deep Entrance -Queen's Gate Sentry Funds"
-  ],
-  "hanging-string-bone-east-24-ant-rosary-string-large": [
-    "Far Fields - Deep Entrance - Rosary Bounty on Gurr"
-  ],
-  "hanging-string-bonegrave-rosary-string-small": [
-    "Bone Bottom - Rosary Cache #7"
-  ],
-  "hanging-string-bonegrave-rosary-string-small-half": [
-    "Bone Bottom - Rosary Cache #6"
-  ],
-  "hanging-string-bonetown-rosary-string-medium": [
-    "Bone Bottom - Rosary Cache #9"
-  ],
-  "hanging-string-bonetown-rosary-string-small-half": [
-    "Bone Bottom - Rosary Cache #8"
-  ],
-  "hanging-string-chapel-wanderer-rosary-string-medium": [
-    "Bonegrave - Rosary Cache #4"
-  ],
-  "hanging-string-chapel-wanderer-rosary-string-small-half-1": [
-    "Bonegrave - Rosary Cache #1"
-  ],
-  "hanging-string-chapel-wanderer-rosary-string-small-half-4": [
-    "Bonegrave - Rosary Cache #2"
-  ],
-  "hanging-string-chapel-wanderer-rosary-string-small-half-5": [
-    "Bonegrave - Rosary Cache #3"
-  ],
-  "hanging-string-dock-01-rosary-string-medium": [
-    "Deep Docks - Rosary Cache #8"
-  ],
-  "hanging-string-dock-01-rosary-string-small-half": [
-    "Deep Docks - Rosary Cache #7"
-  ],
-  "hanging-string-dock-02-rosary-string-small-half-1": [
-    "Deep Docks - That bomb thrower's rosary stash"
-  ],
-  "hanging-string-dock-02-rosary-string-small-half-2": [
-    "Deep Docks - That bomb thrower's bombs budget"
-  ],
-  "hanging-string-dock-06-church-rosary-string-small": [
-    "Deep Docks - Church jewelry"
-  ],
-  "hanging-string-dock-06-church-rosary-string-small-1": [
-    "Deep Docks - Church donations"
-  ],
-  "hanging-string-dock-06-church-rosary-string-small-half": [
-    "Deep Docks - Priest's wage"
-  ],
-  "hanging-string-dock-06-church-rosary-string-small-half-1": [
-    "Deep Docks - Priest's rosaries"
-  ],
-  "hanging-string-dust-02-rosary-string-small-half": [
-    "Sinner's Road - First Half of the Rosaries They Took From the Gay Frog When They Put Him In Prison"
-  ],
-  "hanging-string-dust-02-rosary-string-small-half-1": [
-    "Sinner's Road - Second Half of the Rosaries They Took From the Gay Frog When They Put Him In Prison"
-  ],
-  "hanging-string-dust-03-rosary-string-small-half": [
-    "Sinner's Road - Rosary Cache: Sinner\u2019s Road #4"
-  ],
-  "hanging-string-dust-06-rosary-string-medium": [
-    "Sinner's Road - Eastern Sinner's Cage Rosary Primus"
-  ],
-  "hanging-string-dust-06-rosary-string-small": [
-    "Sinner's Road - Eastern Sinner's Cage Rosary Secundus"
-  ],
-  "hanging-string-dust-06-rosary-string-small-half": [
-    "Sinner's Road - Eastern Sinner's Cage Rosary Tertius"
-  ],
-  "hanging-string-greymoor-02-rosary-string-small": [
-    "Greymoor - Craw gang lunch money"
-  ],
-  "hanging-string-greymoor-02-rosary-string-small-half": [
-    "Greymoor - Craw gang savings"
-  ],
-  "hanging-string-greymoor-03-rosary-string-small": [
-    "Greymoor - Rosary Cache bellow sinners road entrance"
-  ],
-  "hanging-string-greymoor-03-rosary-string-small-half": [
-    "Greymoor - sinner road entrance guards lunch money"
-  ],
-  "hanging-string-greymoor-05-rosary-string-small-half": [
-    "Greymoor - flying rat stolen rosaries above the west tower entrance"
-  ],
-  "hanging-string-greymoor-05-rosary-string-small-half-1": [
-    "Greymoor - poor soul rosaries that were stolen by flying rats above the west tower entrance"
-  ],
-  "hanging-string-greymoor-07-rosary-string-small": [
-    "Greymoor - hanging rosaries below scissor fucker"
-  ],
-  "hanging-string-greymoor-07-rosary-string-small-half-1": [
-    "Greymoor - the other hanging rosaries below scissor fucker"
-  ],
-  "hanging-string-greymoor-08-rosary-string-small-half": [
-    "Greymoor - Secret dead bug rosaries near rat tunnel"
-  ],
-  "hanging-string-greymoor-11-rosary-string-small": [
-    "Greymoor - another smaller hanging rosary string at the left side of the room"
-  ],
-  "hanging-string-greymoor-11-rosary-string-small-half": [
-    "Greymoor - Rosary Cache hanging at the left side of the room"
-  ],
-  "hanging-string-greymoor-15b-rosary-string-small": [
-    "Greymoor - flea segment rosaries"
-  ],
-  "hanging-string-greymoor-15b-rosary-string-small-half-1": [
-    "Greymoor - the other flea segment rosaries"
-  ],
-  "hanging-string-greymoor-15b-rosary-string-small-half-2": [
-    "Greymoor - Rosary Cache under the flea below the hatch"
-  ],
-  "hanging-string-greymoor-15b-rosary-string-small-half-3": [
-    "Greymoor - mathematician nest rosaries if you know you know"
-  ],
-  "hanging-string-greymoor-16-rosary-string-medium": [
-    "Greymoor - Rosary Cache behind the big rat above the pit"
-  ],
-  "hanging-string-greymoor-16-rosary-string-small": [
-    "Greymoor - the other Rosary Cache behind the big rat above the pit with the other big rat"
-  ],
-  "hanging-string-greymoor-16-rosary-string-small-half": [
-    "Greymoor - Another rosary cache behind the big rat above the pit"
-  ],
-  "hanging-string-greymoor-22-rosary-string-small": [
-    "Greymoor - some craw rosaries i guess and he will hit you"
-  ],
-  "hanging-string-greymoor-22-rosary-string-small-half": [
-    "Greymoor - rosaries hanging left of the weaver shrine"
-  ],
-  "hanging-string-hang-06-bank-rosary-string-large-full-variant": [
-    "Rosary Bank - Vault repair funds"
-  ],
-  "hanging-string-hang-06-bank-rosary-string-large-mixed-variant": [
-    "High Halls - Rosary Cache #2"
-  ],
-  "hanging-string-hang-06-bank-rosary-string-medium": [
-    "High Halls - Rosary Cache #4"
-  ],
-  "hanging-string-hang-06-bank-rosary-string-small": [
-    "High Halls - Rosary Cache #1"
-  ],
-  "hanging-string-hang-06-bank-rosary-string-small-half": [
-    "High Halls - Rosary Cache #3"
-  ],
-  "hanging-string-hang-06-bank-rosary-string-small-half-1": [
-    "Rosary Bank - Conductors' instruments budget"
-  ],
-  "hanging-string-library-06-rosary-string-small": [
-    "Whispering Vaults - Rosary Cache #2"
-  ],
-  "hanging-string-library-06-rosary-string-small-half": [
-    "Whispering Vaults - Rosary Cache #3"
-  ],
-  "hanging-string-library-08-rosary-string-small": [
-    "Whispering Vaults - Rosary Cache #7"
-  ],
-  "hanging-string-library-08-rosary-string-small-half": [
-    "Whispering Vaults - Rosary Cache #6"
-  ],
-  "hanging-string-mosstown-01-rosary-string-small-1": [
-    "Mosshome - Rosary Cache #1"
-  ],
-  "hanging-string-mosstown-01-rosary-string-small-2": [
-    "Mosshome - Rosary Cache #2"
-  ],
-  "hanging-string-mosstown-02-rosary-string-small": [
-    "Mosshome - Rosary Cache #4"
-  ],
-  "hanging-string-mosstown-02-rosary-string-small-half": [
-    "Mosshome - Rosary Cache #3"
-  ],
-  "hanging-string-room-crowcourt-02-rosary-string-small": [
-    "Greymoor - the final craw court rosary vault stash"
-  ],
-  "hanging-string-room-crowcourt-02-rosary-string-small-half-2": [
-    "Greymoor - craw court rosary vault stash"
-  ],
-  "hanging-string-room-crowcourt-02-rosary-string-small-half-3": [
-    "Greymoor - the other craw court rosary vault stash"
-  ],
-  "hanging-string-room-crowcourt-rosary-string-medium": [
-    "Greymoor - nest mortage at the inner left"
-  ],
-  "hanging-string-room-crowcourt-rosary-string-small": [
-    "Greymoor - nest savings at the extreme right"
-  ],
-  "hanging-string-room-crowcourt-rosary-string-small-half": [
-    "Greymoor - nest savings at the extreme left"
-  ],
-  "hanging-string-room-crowcourt-rosary-string-small-half-1": [
-    "Greymoor - nest mortage at the inner right"
-  ],
-  "hanging-string-room-crowcourt-rosary-string-small-half-6": [
-    "Greymoor - some dumb bird life savings left outside in the nest"
-  ],
-  "hanging-string-room-crowcourt-rosary-string-small-half-7": [
-    "Greymoor - entrance rosary stash"
-  ],
-  "hanging-string-room-crowcourt-rosary-string-small-half-8": [
-    "Greymoor - entrance food savings"
-  ],
-  "hanging-string-shadow-05-rosary-string-small-half": [
-    "Bilewater - A Few Remaining Rosaries Next To A Dead Guy In Bilewater"
-  ],
-  "hanging-string-slab-18-rosary-string-small-half": [
-    "The Slab - Rosary Cache #1"
-  ],
-  "hanging-string-slab-19b-rosary-string-medium": [
-    "The Slab - Rosary Cache #2"
-  ],
-  "hanging-string-slab-19b-rosary-string-small": ["The Slab - Rosary Cache #3"],
-  "hanging-string-slab-19b-rosary-string-small-1": [
-    "The Slab - Rosary Cache #4"
-  ],
-  "hanging-string-slab-19b-rosary-string-small-half": [
-    "The Slab - Rosary Cache #5"
-  ],
-  "hanging-string-song-01-rosary-string-medium": [
-    "Below Ventrica - Window's cleaning fees"
-  ],
-  "hanging-string-song-01-rosary-string-small": [
-    "Below Ventrica - worker's stolen funds"
-  ],
-  "hanging-string-song-01-rosary-string-small-1": [
-    "Below Ventrica - Window's repairing fees"
-  ],
-  "hanging-string-song-01-rosary-string-small-half": [
-    "Below Ventrica - worker's wage"
-  ],
-  "hanging-string-song-01b-rosary-string-medium": [
-    "Choral Chambers - closed Ventrica door budget"
-  ],
-  "hanging-string-song-01b-rosary-string-small": [
-    "Choral Chambers - Ventrica maintenance fees"
-  ],
-  "hanging-string-song-01b-rosary-string-small-mixed": [
-    "Choral Chambers - stored Ventrica funds"
-  ],
-  "hanging-string-song-03-rosary-string-small": [
-    "Choral Chambers - Ventrica Attic treasury"
-  ],
-  "hanging-string-song-03-rosary-string-small-half-1": [
-    "Choral Chambers - Ventrica Attic old gains"
-  ],
-  "hanging-string-song-07-rosary-string-medium": [
-    "Choral Chambers - Merchant's funds"
-  ],
-  "hanging-string-song-09-rosary-string-small": [
-    "Over dining - Mergwin's hidden stash"
-  ],
-  "hanging-string-song-09-rosary-string-small-half": [
-    "Over dining - food budget"
-  ],
-  "hanging-string-song-09-rosary-string-small-half-1": [
-    "Over dining - Great Gourmand's treasury"
-  ],
-  "hanging-string-song-11-rosary-string-small": [
-    "Choral Chambers - Saw Flea's bounty"
-  ],
-  "hanging-string-song-11-rosary-string-small-half": [
-    "Choral Chambers - Saw Flea's stolen rosaries"
-  ],
-  "hanging-string-song-11-rosary-string-small-half-1": [
-    "Choral Chambers - Saw Flea's kidnappers bonus"
-  ],
-  "hanging-string-song-15-rosary-string-medium": [
-    "Choral Chambers - Maintenance Worker's Wage cache"
-  ],
-  "hanging-string-song-15-rosary-string-small": [
-    "Choral Chambers - Maintenance tunnel's leftover budget"
-  ],
-  "hanging-string-song-15-rosary-string-small-half": [
-    "Choral Chambers - Maintenance Head chief's embezzled rosaries"
-  ],
-  "hanging-string-under-07-rosary-string-small-half": [
-    "Underworks Arena Station Payroll"
-  ],
-  "hanging-string-under-07c-rosary-string-small-half": [
-    "Underworks The Other No-Fly-Zone Rosary String"
-  ],
-  "hanging-string-under-07c-rosary-string-small-half-1": [
-    "Underworks No-Fly-Zone Rosary String"
-  ],
-  "hanging-string-under-23-rosary-string-small-half": [
-    "Underworks Rosary Hidden Behind The Crushers"
-  ],
-  "hanging-string-ward-06-rosary-string-medium": [
-    "Whiteward - Rosary Cache #1"
-  ],
-  "hanging-string-ward-06-rosary-string-small-half": [
-    "Whiteward - Rosary Cache #2"
-  ],
-  "hardbone-elder": ["Journal Completion: Hardbone Elder"],
-  "hardbone-hopper": ["Journal Completion: Hardbone Hopper"],
-  "heros-call": ["Wish: Hero's Call"],
-  "hoker": ["Journal Completion: Hoker"],
-  "hornet-statuette": ["Hornet Statuette"],
-  "huge-flea": ["Journal: Huge Flea"],
-  "hunter-heart": ["Hunter's Heart"],
-  "imoba": ["Journal Completion: Imoba"],
-  "journal:broodmother": ["Journal: Broodmother"],
-  "journal:crawfather": ["Journal: Crawfather"],
-  "journal:lace": ["Journal Completion: Lace"],
-  "journal:moorwing": ["Journal: Moorwing"],
-  "journal:nyleth": ["Journal: Nyleth"],
-  "journal:palestag": ["Journal: Palestag"],
-  "journal:phantom": ["Journal: Phantom"],
-  "journal:pinstress": ["Journal: Pinstress"],
-  "journal:savage-beastfly": ["Journal Completion: Savage Beastfly"],
-  "journal:shakra": ["Journal: Shakra", "Boss: Shakra"],
-  "journal:trobbio": ["Journal: Trobbio"],
-  "journal:voltvyrm": ["Journal: Voltvyrm"],
-  "journal:widow": ["Journal: Widow"],
-  "judge": ["Journal Completion: Judge"],
-  "kai": ["Journal Completion: Kai"],
-  "kakri": ["Journal Completion: Kakri"],
-  "karak-gor": ["Journal Completion: Karak Gor"],
-  "karaka": ["Journal Completion: Karaka"],
-  "karmelita": ["Boss: Skarrsinger Karmelita"],
-  "key-apostate": ["Key of Apostate"],
-  "key-architect": ["Architect's Key"],
-  "key-heretic": ["Key of Heretic"],
-  "key-indolent": ["Key of Indolent"],
-  "key-simple-1": ["Bone Bottom Shop - Simple Key (Grindle in Act 3)"],
-  "key-simple-2": ["Sinner's Road - Key Hoarding Roachkeeper In the Attic"],
-  "key-simple-3": ["Songclave Shop - Simple Key"],
-  "key-simple-4": ["Sands of Karak East Bench - Simple Key"],
-  "key-surgeon": ["Surgeon's Key"],
-  "key-white": ["White Key"],
-  "khann": ["Boss: Crust King Khann"],
-  "kilik": ["Journal Completion: Kilik"],
-  "kindanir": ["Journal Completion: Kindanir"],
-  "lampbearer": ["Journal Completion: Lampbearer"],
-  "last-claw": ["Journal Completion: Last Claw"],
-  "last-dive": ["Journal: Lost Lace"],
-  "last-judge": ["Journal: Last Judge"],
-  "last_judge": ["Boss: Last Judge"],
-  "lavalarga": ["Journal Completion: Lavalarga"],
-  "lavalug": ["Journal Completion: Lavalug"],
-  "leaf-glider": ["Journal Completion: Leaf Glider"],
-  "leaf-roller": ["Journal Completion: Leaf Roller"],
-  "liquid-lacquer": ["Wish: Liquid Lacquer"],
-  "lost-flea-1": ["Flea: The Marrow"],
-  "lost-flea-10": ["Flea: Blasted Steps"],
-  "lost-flea-11": ["Sinner's Road - Sinner's Flea"],
-  "lost-flea-12": ["Exhaust Organ - Flea Is Tired Of Organ Music"],
-  "lost-flea-13": ["Flea: Bellhart"],
-  "lost-flea-14": ["Flea: Wormways"],
-  "lost-flea-15": ["Flea: The Slab - Cell"],
-  "lost-flea-16": ["Bilewater - The Flea That Bilewater Thieves Stole"],
-  "lost-flea-17": ["Flea: Deep Docks - Mines"],
-  "lost-flea-18": ["Underworks Flea Crying In The Crushers"],
-  "lost-flea-19": ["Flea: Songclave"],
-  "lost-flea-2": ["Flea: Deep Docks - Bellway"],
-  "lost-flea-20": ["Choral Chambers - Caged Flea"],
-  "lost-flea-21": ["Flea: Sands of Karak"],
-  "lost-flea-22": ["Flea: Mount Fay"],
-  "lost-flea-23": ["Flea: The Slab - Bellway"],
-  "lost-flea-24": ["Choral Chambers - Flea professional saws dodger"],
-  "lost-flea-25": ["Flea: Whispering Vaults"],
-  "lost-flea-26": ["Flea: Underworks"],
-  "lost-flea-27": [
-    "Bilewater - The Flea That Couldn't Make It Past All The Bilewater Traps"
-  ],
-  "lost-flea-28": ["Flea: Memorium - Huge Flea"],
-  "lost-flea-29": ["Flea: Greymoor - Kratt"],
-  "lost-flea-3": ["Flea: Deep Docks - Weaver Burial Spire"],
-  "lost-flea-30": ["Flea: Putrified Ducts - Vog"],
-  "lost-flea-4": ["Far Fields - Fort Flea Rescue - Flea"],
-  "lost-flea-5": ["Flea: Hunter's March"],
-  "lost-flea-6": ["Flea: Greymoor - Craw Lake"],
-  "lost-flea-7": ["Flea: Greymoor - Tower"],
-  "lost-flea-8": ["Flea: Shellwood"],
-  "lost-flea-9": ["Far Fields - Pilgrim's Rest Church - Flea"],
-  "lost-garmond": ["Journal: Lost Garmond"],
-  "lost-lace": ["Journal: Lost Lace"],
-  "lost_garmond": ["Boss: Lost Garmond"],
-  "lost_lace": ["Journal: Lost Lace"],
-  "lugoli": ["Boss: Disgraced Chef Lugoli"],
-  "maestro": ["Journal Completion: Maestro"],
-  "map-abyss": ["The Abyss - Map Pickup"],
-  "map-aqueduct": ["Putrified Ducts - Map Pickup"],
-  "map-arborium": ["Memorium - Map Purchase"],
-  "map-bellhart": ["Bellhart - Map Purchase"],
-  "map-boneforest": ["The Marrow - Map Purchase"],
-  "map-citadelunderstore": ["Underworks - Map Pickup"],
-  "map-clover": ["Verdania - Map Pickup"],
-  "map-cog": ["Cogwork Core - Map Pickup"],
-  "map-coral": ["Sands of Karak - Map Purchase"],
-  "map-cradle": ["The Cradle - Map Purchase"],
-  "map-crawl": ["Wormways - Map Purchase"],
-  "map-docks": ["Deep Docks - Map Purchase"],
-  "map-dustpens": ["Sinner's Road - Map Purchase"],
-  "map-greymoor": ["Greymoor - Map Purchase"],
-  "map-halls-1": ["Choral Chambers - Map Purchase"],
-  "map-halls-2": ["Choral Chambers - Map Purchase"],
-  "map-hang": ["High Halls - Map Purchase"],
-  "map-huntersnest": ["Hunter's March - Map Purchase"],
-  "map-judgesteps": ["Blasted Steps - Map Purchase"],
-  "map-library": ["Whispering Vaults - Map Purchase"],
-  "map-mossgrotto": ["Mosslands - Map Purchase"],
-  "map-peak": ["Mount Fay - Map Purchase"],
-  "map-shellwood": ["Shellwood - Map Purchase"],
-  "map-slab": ["The Slab - Map Pickup"],
-  "map-songgate": ["Grand Gate - Map Purchase"],
-  "map-swamp": ["Bilewater - Map Purchase"],
-  "map-ward": ["Whiteward - Map Purchase"],
-  "map-weavehome": ["Weavenest Atla - Map Pickup"],
-  "map-wilds": ["Far Fields - Map Purchase"],
-  "marrowmaw": ["Journal Completion: Marrowmaw"],
-  "mask-shard-1": ["Bone Bottom Shop - Mask Shard (Grindle in Act 3)"],
-  "mask-shard-10": ["Savage Beastfly - Mask Shard"],
-  "mask-shard-11": ["Far Fields - Skull Arena - Mask Shard"],
-  "mask-shard-12": ["Mount Fay - Mask Shard"],
-  "mask-shard-13": ["The Slab (Key of the Apostate) - Mask Shard"],
-  "mask-shard-14": ["Bilewater - Mask Shard"],
-  "mask-shard-15": ["Wisp Thicket - Mask Shard"],
-  "mask-shard-16": ["Blasted Steps - Mask Shard"],
-  "mask-shard-17": ["Brightvein - Mask Shard"],
-  "mask-shard-18": [
+  "quest:heros-call": ["Wish: Hero's Call"],
+  "quest:liquid-lacquer": ["Wish: Liquid Lacquer"],
+  "quest:mask-shard-10": ["Savage Beastfly - Mask Shard"],
+  "quest:mask-shard-18": [
     "Far Fields - Swift Race 3 - Fastest in Pharloom - Mask Shard"
   ],
-  "mask-shard-19": ["Dark Hearts - Mask Shard"],
-  "mask-shard-2": ["Wormways Shaft - Mask Shard"],
-  "mask-shard-20": ["The Hidden Hunter - Mask Shard"],
-  "mask-shard-3": ["The Marrow - Deep Docks Passage - Mask Shard"],
-  "mask-shard-4": ["Far Fields (Above the Seamstress) - Mask Shard"],
-  "mask-shard-5": ["Mask Shard: Shellwood"],
-  "mask-shard-6": ["Weavenest Atla - Mask Shard"],
-  "mask-shard-7": ["Songclave Shop - Mask Shard"],
-  "mask-shard-8": ["Cogwork Core - Mask Shard"],
-  "mask-shard-9": ["Whispering Vaults - Mask Shard"],
-  "massive-mossgrub": ["Journal Completion: Massive Mossgrub"],
-  "materium-magnetite": ["Magnetite Outcrop"],
-  "materium-smeltstone": ["Flintstone"],
-  "materium-voltstone": ["Voltridian"],
-  "mawling": ["Journal Completion: Mawling"],
-  "memento-craw": ["Craw Memento"],
-  "memento-grey": ["Grey Memento"],
-  "memento-guardian": ["Guardian's Memento"],
-  "memento-heros": ["Hero's Memento"],
-  "memento-sprintmaster": ["Sprintmaster's Memento"],
-  "memento-surface": ["Surface Memento"],
-  "memoria": ["Journal Completion: Memoria"],
-  "memory-locket-1": ["The Marrow - Memory Locket"],
-  "memory-locket-10": ["Choral Chambers - Memory Locket"],
-  "memory-locket-11": ["Underworks Lamp-lit Memory Locket"],
-  "memory-locket-12": ["Deep Docks - Memory Locket"],
-  "memory-locket-13": ["Whispering Vaults - Memory Locket"],
-  "memory-locket-14": ["Sands of Karak - Memory Locket"],
-  "memory-locket-15": ["Halfway Home - Memory Locket"],
-  "memory-locket-16": ["Memorium - Memory Locket"],
-  "memory-locket-17": ["The Slab - Memory Locket"],
-  "memory-locket-18": [
-    "Bilewater - Locket At The End of A LONG Hallway of Moths"
-  ],
-  "memory-locket-19": ["Bellhart Roof - Memory Locket"],
-  "memory-locket-2": ["Hunter's March - Memory Locket"],
-  "memory-locket-20": [
-    "Far Fields - Deep Fort - Last Skarr Records - Memory Locket"
-  ],
-  "memory-locket-3": [
-    "Far Fields - Pilgrim's Rest Shop - Mort's Sin Memory Locket"
-  ],
-  "memory-locket-4": ["Greymoor - Memory Locket"],
-  "memory-locket-5": ["Volatile Flintbeetles - Memory Locket"],
-  "memory-locket-6": ["Bellhart Shop - Memory Locket"],
-  "memory-locket-7": ["Blasted Steps - Memory Locket"],
-  "memory-locket-8": ["Wormways - Memory Locket"],
-  "memory-locket-9": [
-    "Bilewater - Memory Locket Annoyingly Nearby the Twisted Chud"
-  ],
-  "minister": ["Journal Completion: Minister"],
-  "miremite": ["Journal Completion: Miremite"],
-  "misc-farsight": ["Farsight"],
-  "misc-materium": ["Materium"],
-  "mite": ["Journal Completion: Mite"],
-  "mitemother": ["Journal Completion: Mitemother"],
-  "mnemonid": ["Journal Completion: Mnemonid"],
-  "mnemonord": ["Journal Completion: Mnemonord"],
-  "mortician": ["Journal Completion: Mortician"],
-  "moss-mother": ["Journal Completion: Moss Mother"],
-  "moss_mother": ["Boss: Moss Mother"],
-  "mossberry-1": ["Moss Grotto - Mossberry #2"],
-  "mossberry-2": ["Moss Grotto - Mossberry #1"],
-  "mossberry-3": ["Bone Bottom - Mossberry"],
-  "mossberry-4": ["Mosshome - Mossberry"],
-  "mossberry-5": ["Bonegrave - Mossberry"],
-  "mossberry-6": ["Weavenest Atla - Mossberry"],
-  "mossberry-7": ["Memorium - Mossberry"],
-  "mossgrub": ["Journal Completion: Mossgrub"],
-  "mossmir": ["Journal Completion: Mossmir"],
-  "mothleaf-lagnia": ["Journal Completion: Mothleaf Lagnia"],
-  "muckroach": ["Journal Completion: Muckroach"],
-  "my-missing-brother": ["Wish: My Missing Brother"],
-  "my-missing-courier": ["Wish: My Missing Courier"],
-  "nail1": ["Pinmaster Plinney: Sharpened Needle"],
-  "nail2": ["Pinmaster Plinney: Shining Needle"],
-  "nail3": ["Pinmaster Plinney: Hivesteel Needle"],
-  "nail4": ["Pinmaster Plinney: Pale Steel Needle"],
-  "nuphar": ["Journal Completion: Nuphar"],
-  "overgrown-pilgrim": ["Journal Completion: Overgrown Pilgrim"],
-  "pain-anguish-and-misery": ["Wish: Pain, Anguish and Misery"],
-  "pale-monarch": ["Journal: Grand Mother Silk", "Boss: Grand Mother Silk"],
-  "pale-nails": ["Pale Nails"],
-  "pale-oil-citadel": ["Great Taste of Pharloom - Pale Oil"],
-  "pale-oil-flea-games": ["Ecstasy of the End - Pale Oil"],
-  "pale-oil-vaults": ["Whispering Vaults - Pale Oil"],
-  "passing-of-the-age": ["Wish: Passing of the Age"],
-  "pendra": ["Journal Completion: Pendra"],
-  "pendragor": ["Journal Completion: Pendragor"],
-  "penitent": ["Journal Completion: Penitent"],
-  "phacia": ["Journal Completion: Phacia"],
-  "pharlid": ["Journal Completion: Pharlid"],
-  "pharlid-diver": ["Journal Completion: Pharlid Diver"],
-  "pilgrim-bellbearer": ["Journal Completion: Pilgrim Bellbearer"],
-  "pilgrim-groveller": ["Journal Completion: Pilgrim Groveller"],
-  "pilgrim-guide": ["Journal Completion: Pilgrim Guide"],
-  "pilgrim-hiker": ["Journal Completion: Pilgrim Hiker"],
-  "pilgrim-hornfly": ["Journal Completion: Pilgrim Hornfly"],
-  "pilgrim-hulk": ["Journal Completion: Pilgrim Hulk"],
-  "pilgrim-pouncer": ["Journal Completion: Pilgrim Pouncer"],
-  "pin-bench": ["Pin Purchase: Bench Pins"],
-  "pin-shop": ["Pin Purchase: Vendor Pins"],
-  "pin-stag": ["Pin Purchase: Bellway Pins"],
-  "pin-tube": ["Pin Purchase: Ventrica Pins"],
-  "pinmasters-oil": ["Wish: Pinmaster's Oil"],
-  "plasmid": ["Journal Completion: Plasmid"],
-  "plasmidas": ["Journal Completion: Plasmidas"],
-  "plasmified-zango": ["Journal: Plasmified Zango"],
-  "plasmified_zango": ["Journal: Plasmified Zango", "Boss: Plasmified Zango"],
-  "pokenabbin": ["Journal Completion: Pokenabbin"],
-  "pollenica": ["Journal Completion: Pollenica"],
-  "pond-skipper": ["Journal Completion: Pond Skipper"],
-  "pondcatcher": ["Journal Completion: Pondcatcher"],
-  "psalm-cylinder-grindle": ["Relic: Psalm Cylinder (Grindle)"],
-  "psalm-cylinder-high-halls": ["High Halls - flooded relic psalm cylinder"],
-  "psalm-cylinder-underworks": ["Underworks Sealed Away Psalm Cylinder"],
-  "psalm-cylinder-vaultkeeper": [
-    "Relic: Psalm Cylinder (Vaultkeeper Cardinius)"
-  ],
-  "psalm-cylinder-vaults": ["Relic: Psalm Cylinder (East Whispering Vaults)"],
-  "puny-penitent": ["Journal Completion: Puny Penitent"],
-  "queens-egg": ["Wish: Queen's Egg"],
+  "quest:mask-shard-19": ["Dark Hearts - Mask Shard"],
+  "quest:mask-shard-20": ["The Hidden Hunter - Mask Shard"],
+  "quest:memory-locket-5": ["Volatile Flintbeetles - Memory Locket"],
+  "quest:my-missing-brother": ["Wish: My Missing Brother"],
+  "quest:my-missing-courier": ["Wish: My Missing Courier"],
+  "quest:pain-anguish-and-misery": ["Wish: Pain, Anguish and Misery"],
+  "quest:pale-oil-citadel": ["Great Taste of Pharloom - Pale Oil"],
+  "quest:pale-oil-flea-games": ["Ecstasy of the End - Pale Oil"],
+  "quest:passing-of-the-age": ["Wish: Passing of the Age"],
+  "quest:pinmasters-oil": ["Wish: Pinmaster's Oil"],
+  "quest:queens-egg": ["Wish: Queen's Egg"],
+  "quest:restoration-of-bellhart": ["Wish: Restoration of Bellhart"],
   "quest:savage-beastfly": ["Savage Beastfly - Mask Shard"],
-  "raging_conchfly": ["Boss: Raging Conchfly"],
-  "red-cogfly": ["Cogfly"],
-  "red-cogwork-wheel": ["Cogwork Wheel"],
-  "red-conchcutter": ["Conchcutter"],
-  "red-curveclaw": ["Curveclaw"],
-  "red-curveclaw-upgrade": ["Curvesickle"],
-  "red-delvers-drill": ["Delver's Drill"],
-  "red-flea-brew": ["Flea Brew"],
-  "red-flintslate": ["Flintslate"],
-  "red-longpin": ["Longpin"],
-  "red-pimpillo": ["Pimpillo"],
-  "red-plasmium-phial": ["Plasmium Phial"],
-  "red-rosary-cannon": ["Rosary Cannon"],
-  "red-silkshot-architect": ["Silkshot (Twelfth Architect)"],
-  "red-silkshot-forge": ["Silkshot (Forge Daughter)"],
-  "red-silkshot-weaver": ["Silkshot (Original)"],
-  "red-sting-shard": ["Sting Shard"],
-  "red-straight-pin": ["Straight Pin"],
-  "red-tacks": ["Tacks"],
-  "red-threefold-pin": ["Threefold Pin"],
-  "red-throwing-ring": ["Throwing Ring"],
-  "red-voltvessels": ["Voltvessels"],
-  "reed": ["Journal Completion: Reed"],
-  "restoration-of-bellhart": ["Wish: Restoration of Bellhart"],
-  "rhinogrund": ["Journal Completion: Rhinogrund"],
-  "roachcatcher": ["Journal Completion: Roachcatcher"],
-  "roachfeeder": ["Journal Completion: Roachfeeder"],
-  "roachkeeper": ["Journal Completion: Roachkeeper"],
-  "roachserver": ["Journal Completion: Roachserver"],
-  "rock-aqueduct-08-geo-rock-1": ["Putrified Ducts - Rosary Cache #1"],
-  "rock-aqueduct-08-geo-rock-1-1": ["Putrified Ducts - Rosary Cache #3"],
-  "rock-aqueduct-08-geo-rock-3": ["Putrified Ducts - Rosary Cache #2"],
-  "rock-aspid-01-geo-rock-2": ["Moss Grotto - Rosary Cache"],
-  "rock-bone-01c-geo-rock-1-1": ["The Marrow - Rosary Cache #5"],
-  "rock-bone-01c-geo-rock-3": ["The Marrow - Rosary Cache #6"],
-  "rock-bone-04-geo-rock-3": ["The Marrow - Rosary Cache #7"],
-  "rock-bone-08-geo-rock-1": ["The Marrow - Rosary Cache #9"],
-  "rock-bone-08-geo-rock-2": ["The Marrow - Rosary Cache #8"],
-  "rock-bone-14-geo-rock-1": ["The Marrow - Rosary Cache #10"],
-  "rock-bone-16-geo-rock-1": ["The Marrow - Rosary Cache #11"],
-  "rock-bone-16-geo-rock-2": ["The Marrow - Rosary Cache #12"],
-  "rock-bone-16-geo-rock-2-1": ["The Marrow - Rosary Cache #13"],
-  "rock-bone-east-08-geo-rock-2": [
-    "Far Fields Chorus - Choir's Final Rites Beads"
-  ],
-  "rock-bone-east-15-geo-rock-1": ["Far Fields - Rosary Cache #9"],
-  "rock-bone-east-15-geo-rock-2": ["Far Fields - Rosary Cache #10"],
-  "rock-coral-12-geo-rock-deepnest": ["Blasted Steps - Rosary Cache"],
-  "rock-dust-02-geo-rock-deepnest": [
-    "Sinner's Road - Gross Rosaries In the Sinner's Basement"
-  ],
-  "rock-dust-10-geo-rock-deepnest": [
-    "Sinner's Road - Rosaries Looking Over The Sinner's Bench"
-  ],
-  "rock-greymoor-01-geo-rock-deepnest": [
-    "Greymoor - Rosary Cache above rosary machine"
-  ],
-  "rock-greymoor-04-geo-rock-deepnest": [
-    "Greymoor - Rosary Cache next to the lowest airstream"
-  ],
-  "rock-greymoor-05-geo-rock-deepnest": [
-    "Greymoor - someones mortage at the top of the room"
-  ],
-  "rock-greymoor-06-geo-rock-deepnest": [
-    "Greymoor - Rosary cache below a spike wheel"
-  ],
-  "rock-greymoor-07-geo-rock-deepnest": [
-    "Greymoor - that one rosary i hate in tiny platform to the right"
-  ],
-  "rock-greymoor-11-geo-rock-deepnest-1": [
-    "Greymoor - Someones rosary pocket change above the airstream"
-  ],
-  "rock-greymoor-15-geo-rock-1": ["Greymoor - Rosary Cache #18"],
-  "rock-shadow-05-geo-rock-deepnest": [
-    "Bilewater - Box Of Rosaries Right Inside Bilewater"
-  ],
-  "rock-shadow-14-geo-rock-1": [
-    "Bilewater - Rosaries Above The Moths And Thorns"
-  ],
-  "rock-shadow-19-geo-rock-1": [
-    "Bilewater - More Venue Fee Rosaries For the Waterfall"
-  ],
-  "rock-shadow-19-geo-rock-3": [
-    "Bilewater - Some Venue Fee Rosaries For the Waterfall"
-  ],
-  "rock-shadow-20-geo-rock-1": [
-    "Bilewater - First Quick Rosaries In The Western Bilewater Rooms"
-  ],
-  "rock-shadow-20-geo-rock-3": [
-    "Bilewater - Other Quick Rosaries In The Western Bilewater Rooms"
-  ],
-  "rock-shellwood-26-geo-rock-3": ["Rosary cache: Shellwood Top Room"],
-  "rosary-cache-belltown-04-rosary-cache-bell-ground": [
-    "Bellhart - Rosary Cache #3"
-  ],
-  "rosary-cache-belltown-07-rosary-cache-hang-bell": [
-    "Bellhart - Rosary Cache #4"
-  ],
-  "rosary-cache-belltown-basement-03-rosary-cache-bell-ground": [
-    "Bellhart - Rosary Cache #6"
-  ],
-  "rosary-cache-belltown-basement-03-rosary-cache-bell-ground-1": [
-    "Bellhart - Rosary Cache #5"
-  ],
-  "rosary-cache-belltown-basement-03-rosary-cache-hang-bell": [
-    "Bellhart - Rosary Cache #7"
-  ],
-  "rosary-cache-bellway-peak-02-rosary-cache-hang": [
-    "Mount Fay - Rosary Cache #4"
-  ],
-  "rosary-cache-bone-01b-rosary-shrine-small": [
-    "The Marrow (Mosshome Basement) - Rosary Dish"
-  ],
-  "rosary-cache-bone-10-rosary-shrine-small": [
-    "The Marrow (Flea Caravan) - Rosary Dish"
-  ],
-  "rosary-cache-bonetown-rosary-shrine-small": ["Bone Bottom - Rosary Dish"],
-  "rosary-cache-greymoor-07-rosary-shrine-small": ["Greymoor - Rosary Dish"],
-  "rosary-cache-library-04-rosary-bucket-library": [
-    "Whispering Vaults - Rosary Cache #1"
-  ],
-  "rosary-cache-library-06-rosary-bucket-library": [
-    "Whispering Vaults - Rosary Cache #4"
-  ],
-  "rosary-cache-library-07-rosary-cache-bell-ground": [
-    "Whispering Vaults - Rosary Cache #5"
-  ],
-  "rosary-cache-tut-04-churchkeeper-rosary": ["Ruined Chapel - Rosary Cache"],
-  "rosary-item-ant-04-left-collectable-item-pickup": [
-    "Hunter's March - Rosary Necklace"
-  ],
-  "rosary-item-aqueduct-01-collectable-item-pickup": [
-    "Putrified Ducts - Frayed Rosary String"
-  ],
-  "rosary-item-bone-10-collectable-item-pickup": [
-    "The Marrow (Flea Caravan Passage) - Frayed Rosary String"
-  ],
-  "rosary-item-bone-east-04b-collectable-item-pickup": [
-    "Deep Docks - Frayed Rosary String"
-  ],
-  "rosary-item-bone-east-14-collectable-item-pickup": [
-    "Far Fields - Skull Room - Fallen Rosary String"
-  ],
-  "rosary-item-coral-03-collectable-item-pickup": [
-    "Blasted Steps - Frayed Rosary String"
-  ],
-  "rosary-item-crawl-02-collectable-item-pickup": [
-    "Wormways Shaft - Unheard Prayer's Rosary String"
-  ],
-  "rosary-item-greymoor-15-collectable-item-pickup": [
-    "Greymoor - Frayed Rosary String from dead bug guarded by rat"
-  ],
-  "rosary-item-greymoor-15b-collectable-item-pickup": [
-    "Greymoor - Frayed Rosary String in tiny ass hole above left lower entrance"
-  ],
-  "rosary-item-mosstown-02-collectable-item-pickup": [
-    "Bone Bottom (Silkspear Passage) - Frayed Rosary String"
-  ],
-  "rosary-item-shellwood-01-collectable-item-pickup": [
-    "Shellwood - Frayed Rosary String"
-  ],
-  "rosary-item-shellwood-01b-collectable-item-pickup": [
-    "Shellwood - Rosary String #1"
-  ],
-  "rosary-item-slab-02-collectable-item-pickup": [
-    "The Slab - Frayed Rosary String #1"
-  ],
-  "rosary-item-slab-18-collectable-item-pickup": [
-    "The Slab - Frayed Rosary String #2"
-  ],
-  "rosary-item-slab-22-collectable-item-pickup": [
-    "The Slab - Frayed Rosary String #3"
-  ],
-  "rosary-item-song-04-collectable-item-pickup": [
-    "Choral Chambers - Citadel Visitor's lost necklace outside spa"
-  ],
-  "rosary-item-song-07-collectable-item-pickup": [
-    "Choral Chambers - Merchant's prized necklace"
-  ],
-  "rosary-item-song-09-collectable-item-pickup": [
-    "Over dining - Great Gourmand's necklace"
-  ],
-  "rosary-item-tut-01-collectable-item-pickup": [
-    "Moss Grotto - Frayed Rosary String"
-  ],
-  "rosary-item-under-07c-collectable-item-pickup": [
-    "Underworks Fan Insured Rosary String"
-  ],
-  "rosary-item-under-12-collectable-item-pickup": [
-    "Underworks - Frayed Rosary String #2"
-  ],
-  "rosary-item-wisp-02-breakable-hang-sack-3-1": [
-    "Wisp Thicket - Rosary Necklace"
-  ],
-  "rune-harp-1": ["Relic: Rune Harp (Weavenest Atla)"],
-  "rune-harp-2": ["Relic: Rune Harp (Weavenest Cindril)"],
-  "rune-harp-3": ["Relic: Rune Harp (High Halls)"],
-  "rune-rage": ["Rune Rage"],
-  "sacred-cylinder": ["Relic: Sacred Cylinder"],
-  "scabfly": ["Journal Completion: Scabfly"],
-  "scrollreader": ["Journal Completion: Scrollreader"],
-  "second-sentinel": ["Journal: Second Sentinel"],
-  "second_sentinel": ["Boss: Second Sentinel"],
-  "servitor-boran": ["Journal Completion: Servitor Boran"],
-  "servitor-ignim": ["Journal Completion: Servitor Ignim"],
-  "seth": ["Boss: Shrine Guardian Seth"],
-  "shadow-charger": ["Journal Completion: Shadow Charger"],
-  "shadow-creeper": ["Journal Completion: Shadow Creeper"],
-  "shardillard": ["Journal Completion: Shardillard"],
-  "sharpdart": ["Sharpdart"],
-  "shell-fossil-abyss-03-shell-shard-fossil-tiny-bumpy": [
-    "The Abyss - Shell Shard Cache #3"
-  ],
-  "shell-fossil-abyss-03-shell-shard-fossil-tiny-egg": [
-    "The Abyss - Shell Shard Cache #1"
-  ],
-  "shell-fossil-abyss-03-shell-shard-fossil-tiny-front": [
-    "The Abyss - Shell Shard Cache #2"
-  ],
-  "shell-fossil-abyss-03-shell-shard-fossil-tiny-front-1": [
-    "The Abyss - Shell Shard Cache #4"
-  ],
-  "shell-fossil-abyss-05-shell-shard-fossil-mid-variant": [
-    "The Abyss - Shell Shard Cache #5"
-  ],
-  "shell-fossil-abyss-05-shell-shard-fossil-tiny-bumpy": [
-    "The Abyss - Shell Shard Cache #8"
-  ],
-  "shell-fossil-abyss-05-shell-shard-fossil-tiny-egg": [
-    "The Abyss - Shell Shard Cache #7"
-  ],
-  "shell-fossil-abyss-05-shell-shard-fossil-tiny-egg-1": [
-    "The Abyss - Shell Shard Cache #6"
-  ],
-  "shell-fossil-abyss-05-shell-shard-fossil-tiny-front": [
-    "The Abyss - Shell Shard Cache #9"
-  ],
-  "shell-fossil-ant-02-shell-shard-fossil-tiny-egg": [
-    "Hunter's March - Shell Shard Cache #2"
-  ],
-  "shell-fossil-ant-02-shell-shard-fossil-tiny-front": [
-    "Hunter's March - Shell Shard Cache #1"
-  ],
-  "shell-fossil-ant-04-ant-shell-shard-string-1": [
-    "Hunter's March - Shell Shard Cache #4"
-  ],
-  "shell-fossil-ant-04-ant-shell-shard-string-2": [
-    "Hunter's March - Shell Shard Cache #3"
-  ],
-  "shell-fossil-ant-merchant-ant-shell-shard-string": [
-    "Hunter's March - Shell Shard Cache #5"
-  ],
-  "shell-fossil-ant-merchant-ant-shell-shard-string-1": [
-    "Hunter's March - Shell Shard Cache #7"
-  ],
-  "shell-fossil-ant-merchant-ant-shell-shard-string-2": [
-    "Hunter's March - Shell Shard Cache #6"
-  ],
-  "shell-fossil-ant-merchant-ant-shell-shard-string-3": [
-    "Hunter's March - Shell Shard Cache #8"
-  ],
-  "shell-fossil-aqueduct-01-shell-shard-fossil-tiny-egg": [
-    "Putrified Ducts - Shell Shard Cache #1"
-  ],
-  "shell-fossil-aqueduct-01-shell-shard-fossil-tiny-front": [
-    "Putrified Ducts - Shell Shard Cache #2"
-  ],
-  "shell-fossil-aqueduct-04-shell-shard-fossil-tiny-egg": [
-    "Putrified Ducts - Shell Shard Cache #7"
-  ],
-  "shell-fossil-aqueduct-04-shell-shard-fossil-tiny-egg-1": [
-    "Putrified Ducts - Shell Shard Cache #4"
-  ],
-  "shell-fossil-aqueduct-04-shell-shard-fossil-tiny-egg-2": [
-    "Putrified Ducts - Shell Shard Cache #3"
-  ],
-  "shell-fossil-aqueduct-04-shell-shard-fossil-tiny-front": [
-    "Putrified Ducts - Shell Shard Cache #6"
-  ],
-  "shell-fossil-aqueduct-04-shell-shard-fossil-tiny-front-1": [
-    "Putrified Ducts - Shell Shard Cache #5"
-  ],
-  "shell-fossil-aqueduct-05-shell-shard-fossil-dustpen-short": [
-    "Putrified Ducts - Shell Shard Cache #10"
-  ],
-  "shell-fossil-aqueduct-05-shell-shard-fossil-dustpen-tall": [
-    "Putrified Ducts - Shell Shard Cache #11"
-  ],
-  "shell-fossil-aqueduct-05-shell-shard-fossil-dustpen-tall-1": [
-    "Putrified Ducts - Shell Shard Cache #9"
-  ],
-  "shell-fossil-aqueduct-05-shell-shard-fossil-dustpen-tall-2": [
-    "Putrified Ducts - Shell Shard Cache #8"
-  ],
-  "shell-fossil-arborium-06-shell-shard-fossil-coral-conch": [
-    "Memorium - Shell Shard Cache #1"
-  ],
-  "shell-fossil-arborium-06-shell-shard-fossil-coral-conch-1": [
-    "Memorium - Shell Shard Cache #2"
-  ],
-  "shell-fossil-bone-01-shell-shard-fossil-tiny-egg": [
-    "The Marrow - Shell Shard Cache #1"
-  ],
-  "shell-fossil-bone-04-shell-shard-fossil-tiny-front-2": [
-    "The Marrow - Shell Shard Cache #2"
-  ],
-  "shell-fossil-bone-04-shell-shard-fossil-tiny-front-3": [
-    "The Marrow - Shell Shard Cache #3"
-  ],
-  "shell-fossil-bone-07-shell-shard-fossil-large-uni": [
-    "The Marrow - Shell Shard Cache #4"
-  ],
-  "shell-fossil-bone-14-shell-shard-fossil-tiny-bumpy": [
-    "The Marrow - Shell Shard Cache #5"
-  ],
-  "shell-fossil-bone-14-shell-shard-fossil-tiny-front": [
-    "The Marrow - Shell Shard Cache #6"
-  ],
-  "shell-fossil-bone-east-02b-shell-shard-fossil-mid": [
-    "Far Fields - Entrance - Memorial Shard Statue"
-  ],
-  "shell-fossil-bone-east-13-shell-shard-fossil-dock-1": [
-    "Deep Docks - ever heard of Firewalking? shell shard"
-  ],
-  "shell-fossil-bone-east-13-shell-shard-fossil-dock-2": [
-    "Deep Docks - ouch my feet shell shard"
-  ],
-  "shell-fossil-bone-east-13-shell-shard-fossil-dock-3": [
-    "Deep Docks - floor is lava shell shard"
-  ],
-  "shell-fossil-bone-east-18-ant-shell-shard-string": [
-    "Far Fields - Shell Shard Cache #3"
-  ],
-  "shell-fossil-bone-east-18-ant-shell-shard-string-1": [
-    "Far Fields - Shell Shard Cache #2"
-  ],
-  "shell-fossil-bone-east-24-shell-shard-fossil-mid-variant": [
-    "Far Fields - Deep Entrance - Curveclaw Reserve"
-  ],
-  "shell-fossil-bone-east-24-shell-shard-fossil-tiny-bumpy": [
-    "Far Fields - Deep Entrance -Cage Materials"
-  ],
-  "shell-fossil-bone-east-24-shell-shard-fossil-tiny-egg": [
-    "Far Fields - Deep Entrance Skarr Sentinel's Trap Shards"
-  ],
-  "shell-fossil-bone-east-24-shell-shard-fossil-tiny-front": [
-    "Far Fields - Deep Entrance Skarr Gate Watch Spears"
-  ],
-  "shell-fossil-bonetown-shell-shard-fossil-big": [
-    "Bone Bottom Icon of Hope Statue"
-  ],
-  "shell-fossil-coral-02-shell-shard-fossil-tiny-bumpy": [
-    "Blasted Steps - Shell Shard Cache #2"
-  ],
-  "shell-fossil-coral-02-shell-shard-fossil-tiny-egg": [
-    "Blasted Steps - Shell Shard Cache #3"
-  ],
-  "shell-fossil-coral-02-shell-shard-fossil-tiny-front": [
-    "Blasted Steps - Shell Shard Cache #1"
-  ],
-  "shell-fossil-coral-24-shell-shard-fossil-tiny-bumpy": [
-    "Sands of Karak - Shell Shard Cache #1"
-  ],
-  "shell-fossil-coral-24-shell-shard-fossil-tiny-egg": [
-    "Sands of Karak - Shell Shard Cache #2"
-  ],
-  "shell-fossil-coral-27-shell-shard-fossil-tiny-egg": [
-    "Sands of Karak - Shell Shard Cache #4"
-  ],
-  "shell-fossil-coral-27-shell-shard-fossil-tiny-front": [
-    "Sands of Karak - Shell Shard Cache #3"
-  ],
-  "shell-fossil-coral-36-shell-shard-fossil-beast": [
-    "Blasted Steps - Shell Shard Cache #4"
-  ],
-  "shell-fossil-coral-36-shell-shard-fossil-tiny-egg": [
-    "Blasted Steps - Shell Shard Cache #5"
-  ],
-  "shell-fossil-coral-38-shell-shard-fossil-tiny-egg": [
-    "Sands of Karak - Shell Shard Cache #6"
-  ],
-  "shell-fossil-coral-38-shell-shard-fossil-tiny-front": [
-    "Sands of Karak - Shell Shard Cache #8"
-  ],
-  "shell-fossil-coral-38-shell-shard-fossil-tiny-front-1": [
-    "Sands of Karak - Shell Shard Cache #7"
-  ],
-  "shell-fossil-coral-38-shell-shard-fossil-tiny-front-2": [
-    "Sands of Karak - Shell Shard Cache #5"
-  ],
-  "shell-fossil-coral-40-shell-shard-fossil-coral-conch": [
-    "Sands of Karak - Shell Shard Cache #9"
-  ],
-  "shell-fossil-coral-40-shell-shard-fossil-coral-conch-1": [
-    "Sands of Karak - Shell Shard Cache #10"
-  ],
-  "shell-fossil-coral-41-shell-shard-fossil-coral-conch": [
-    "Sands of Karak - Shell Shard Cache #11"
-  ],
-  "shell-fossil-cradle-03-shell-shard-fossil-mid-variant": [
-    "The Cradle - Shell Shard Cache"
-  ],
-  "shell-fossil-dock-01-song-shard-barrel": [
-    "Deep Docks - Shell Shard Cache #4"
-  ],
-  "shell-fossil-dock-02-song-shard-barrel": [
-    "Deep Docks - Smokerock Sifter's beloved shell shard"
-  ],
-  "shell-fossil-dock-02b-shell-shard-fossil-tiny-bumpy": [
-    "Deep Docks - Shell Shard Cache #6"
-  ],
-  "shell-fossil-dock-02b-shell-shard-fossil-tiny-egg": [
-    "Deep Docks - Shell Shard Cache #9"
-  ],
-  "shell-fossil-dock-02b-shell-shard-fossil-tiny-front": [
-    "Deep Docks - Shell Shard Cache #7"
-  ],
-  "shell-fossil-dock-02b-song-shard-barrel": [
-    "Deep Docks - Shell Shard Cache #8"
-  ],
-  "shell-fossil-dust-03-shell-shard-fossil-tiny-bumpy": [
-    "Sinner's Road - A Few More Spare Shards In The Muckroach Kennel Attic"
-  ],
-  "shell-fossil-dust-03-shell-shard-fossil-tiny-egg": [
-    "Sinner's Road - Last Few Spare Shards In The Muckroach Kennel Attic"
-  ],
-  "shell-fossil-dust-03-shell-shard-fossil-tiny-front": [
-    "Sinner's Road - A Few Spare Shards In The Muckroach Kennel Attic"
-  ],
-  "shell-fossil-dust-04-shell-shard-fossil-tiny-bumpy-1": [
-    "Sinner's Road - Shell Shards Lugoli Probably Threw Out: The Second"
-  ],
-  "shell-fossil-dust-04-shell-shard-fossil-tiny-front": [
-    "Sinner's Road - Shell Shards Lugoli Probably Threw Out: The First"
-  ],
-  "shell-fossil-dust-05-shell-shard-fossil-tiny-egg": [
-    "Sinner's Road - Right Shards Below Mist Entrance"
-  ],
-  "shell-fossil-dust-05-shell-shard-fossil-tiny-front": [
-    "Sinner's Road - Left Shards Below Mist Entrance"
-  ],
-  "shell-fossil-greymoor-16-shell-shard-fossil-tiny-bumpy": [
-    "Greymoor - The other Shell Shard Cache in the pit with the fat fuck"
-  ],
-  "shell-fossil-greymoor-16-shell-shard-fossil-tiny-egg-1": [
-    "Greymoor - Shell Shard Cache next to the pit with with fat fuck"
-  ],
-  "shell-fossil-greymoor-17-shell-shard-fossil-tiny-egg-1": [
-    "Greymoor - the other other other Shell Shard Cache of the silver room"
-  ],
-  "shell-fossil-greymoor-17-shell-shard-fossil-tiny-egg-3": [
-    "Greymoor - the other Shell Shard Cache of the silver room"
-  ],
-  "shell-fossil-greymoor-17-shell-shard-fossil-tiny-front": [
-    "Greymoor - Shell Shard Cache of the silver room"
-  ],
-  "shell-fossil-greymoor-17-shell-shard-fossil-tiny-front-1": [
-    "Greymoor - the other other Shell Shard Cache of the silver room"
-  ],
-  "shell-fossil-greymoor-17-shell-shard-fossil-tiny-front-2": [
-    "Greymoor - the other other other other Shell Shard Cache of the silver room idk why so many"
-  ],
-  "shell-fossil-hang-09-song-shard-under-chest": ["Cogfly Room - cogfly bones"],
-  "shell-fossil-hang-15-song-shard-under-chest": [
-    "High Halls - a small room's Maestro remains"
-  ],
-  "shell-fossil-library-07-song-shard-under-chest": [
-    "Whispering Vaults - Shell Shard Cache #1"
-  ],
-  "shell-fossil-library-11b-shell-shard-fossil-tiny-bumpy": [
-    "Underworks - Shell Shard Cache #6"
-  ],
-  "shell-fossil-library-11b-shell-shard-fossil-tiny-egg": [
-    "Underworks - Shell Shard Cache #3"
-  ],
-  "shell-fossil-library-11b-shell-shard-fossil-tiny-egg-2": [
-    "Underworks - Shell Shard Cache #5"
-  ],
-  "shell-fossil-library-11b-shell-shard-fossil-tiny-front": [
-    "Underworks - Shell Shard Cache #4"
-  ],
-  "shell-fossil-library-11b-song-shard-barrel": [
-    "Underworks - Shell Shard Cache #2"
-  ],
-  "shell-fossil-library-11b-song-shard-barrel-1": [
-    "Underworks - Shell Shard Cache #1"
-  ],
-  "shell-fossil-library-12-shell-shard-fossil-dustpen-short": [
-    "Underworks - Shell Shard Cache #7"
-  ],
-  "shell-fossil-library-12-shell-shard-fossil-dustpen-tall": [
-    "Underworks - Shell Shard Cache #8"
-  ],
-  "shell-fossil-library-12-shell-shard-fossil-tiny-egg": [
-    "Underworks - Shell Shard Cache #9"
-  ],
-  "shell-fossil-library-12-shell-shard-fossil-tiny-front": [
-    "Underworks - Shell Shard Cache #10"
-  ],
-  "shell-fossil-library-12b-song-shard-under-chest": [
-    "Underworks - Shell Shard Cache #11"
-  ],
-  "shell-fossil-library-13-song-shard-barrel": [
-    "Whispering Vaults - Trobio's bone pile"
-  ],
-  "shell-fossil-mosstown-03-shell-shard-fossil-tiny-bumpy": [
-    "Shell Shard Cache: Greyroots Diddy Basement 1"
-  ],
-  "shell-fossil-mosstown-03-shell-shard-fossil-tiny-egg": [
-    "Shell Shard Cache: Greyroots Diddy Basement 3"
-  ],
-  "shell-fossil-mosstown-03-shell-shard-fossil-tiny-front": [
-    "Shell Shard Cache: Greyroots Diddy Basement 2"
-  ],
-  "shell-fossil-peak-01-shell-shard-fossil-tiny-bumpy-1": [
-    "Mount Fay - Shell Shard Cache #1"
-  ],
-  "shell-fossil-peak-01-shell-shard-fossil-tiny-egg": [
-    "Mount Fay - Shell Shard Cache #2"
-  ],
-  "shell-fossil-peak-06-shell-shard-fossil-tiny-egg": [
-    "Mount Fay - Shell Shard Cache #3"
-  ],
-  "shell-fossil-peak-06-shell-shard-fossil-tiny-front": [
-    "Mount Fay - Shell Shard Cache #4"
-  ],
-  "shell-fossil-peak-07-shell-shard-fossil-tiny-bumpy": [
-    "Mount Fay - Shell Shard Cache #7"
-  ],
-  "shell-fossil-peak-07-shell-shard-fossil-tiny-egg": [
-    "Mount Fay - Shell Shard Cache #6"
-  ],
-  "shell-fossil-peak-07-shell-shard-fossil-tiny-front": [
-    "Mount Fay - Shell Shard Cache #5"
-  ],
-  "shell-fossil-room-forge-song-shard-barrel": [
-    "Deep Docks - Forge daughter's bone scraps"
-  ],
-  "shell-fossil-shadow-10-shell-shard-fossil-tiny-egg": [
-    "Bilewater - Shell Shard Cache #1"
-  ],
-  "shell-fossil-shadow-10-shell-shard-fossil-tiny-front": [
-    "Bilewater - Shell Shard Cache #2"
-  ],
-  "shell-fossil-shadow-11-shell-shard-fossil-tiny-bumpy": [
-    "Bilewater - Shell Shard Cache #3"
-  ],
-  "shell-fossil-shadow-11-shell-shard-fossil-tiny-egg": [
-    "Bilewater - Shell Shard Cache #4"
-  ],
-  "shell-fossil-shadow-25-shell-shard-fossil-mid-variant": [
-    "Bilewater - First Third Of The Shards In A Mothed Up Bilewater Closet"
-  ],
-  "shell-fossil-shadow-25-shell-shard-fossil-tiny-egg": [
-    "Bilewater - Second Third Of The Shards In A Mothed Up Bilewater Closet"
-  ],
-  "shell-fossil-shadow-25-shell-shard-fossil-tiny-front": [
-    "Bilewater - Third Third Of The Shards In A Mothed Up Bilewater Closet"
-  ],
-  "shell-fossil-shellwood-01-shell-shard-fossil-tiny-bumpy": [
-    "Shell shard Cache: Outside Longpin 1"
-  ],
-  "shell-fossil-shellwood-01-shell-shard-fossil-tiny-bumpy-1": [
-    "Shell shard Cache: Outside Longpin 3"
-  ],
-  "shell-fossil-shellwood-01-shell-shard-fossil-tiny-front": [
-    "Shell shard Cache: Outside Longpin 2"
-  ],
-  "shell-fossil-shellwood-25-shell-shard-fossil-tiny-egg-1": [
-    "Shellwood - Shell Shard Cache #12"
-  ],
-  "shell-fossil-slab-05-shell-shard-fossil-tiny-egg": [
-    "The Slab - Shell Shard Cache #1"
-  ],
-  "shell-fossil-slab-05-shell-shard-fossil-tiny-front": [
-    "The Slab - Shell Shard Cache #2"
-  ],
-  "shell-fossil-slab-05-shell-shard-fossil-tiny-front-1": [
-    "The Slab - Shell Shard Cache #3"
-  ],
-  "shell-fossil-slab-12-shell-shard-fossil-tiny-bumpy": [
-    "The Slab - Shell Shard Cache #5"
-  ],
-  "shell-fossil-slab-12-shell-shard-fossil-tiny-egg": [
-    "The Slab - Shell Shard Cache #4"
-  ],
-  "shell-fossil-slab-18-shell-shard-fossil-tiny-bumpy": [
-    "The Slab - Shell Shard Cache #6"
-  ],
-  "shell-fossil-slab-18-shell-shard-fossil-tiny-front": [
-    "The Slab - Shell Shard Cache #7"
-  ],
-  "shell-fossil-song-01-song-shard-barrel": [
-    "Below Ventrica - worker's remains"
-  ],
-  "shell-fossil-tut-01-shell-shard-fossil-large-uni": [
-    "Moss Grotto - Shell Shard Cache #1"
-  ],
-  "shell-fossil-tut-01b-shell-shard-fossil-mid-1": [
-    "Moss Grotto - Shell Shard Cache #2"
-  ],
-  "shell-fossil-tut-01b-shell-shard-fossil-tiny-egg": [
-    "Moss Grotto - Shell Shard Cache #3"
-  ],
-  "shell-fossil-tut-01b-shell-shard-fossil-tiny-front": [
-    "Moss Grotto - Shell Shard Cache #4"
-  ],
-  "shell-fossil-tut-02-shell-shard-fossil-tiny-bumpy": [
-    "Moss Grotto - Shell Shard Cache #7"
-  ],
-  "shell-fossil-tut-02-shell-shard-fossil-tiny-egg": [
-    "Moss Grotto - Shell Shard Cache #6"
-  ],
-  "shell-fossil-tut-02-shell-shard-fossil-tiny-front": [
-    "Moss Grotto - Shell Shard Cache #5"
-  ],
-  "shell-fossil-under-03b-song-shard-under-chest": [
-    "Underworks Sawblade Scraps Pile"
-  ],
-  "shell-fossil-under-04-song-shard-under-chest": [
-    "Underworks Funny Snappy Platform Shards"
-  ],
-  "shell-fossil-under-07c-song-shard-under-chest-1": [
-    "Underworks Sawblade's Hard Earned Shell Shards"
-  ],
-  "shell-fossil-under-08-song-shard-under-chest": [
-    "Underworks - Shell Shard Cache #15"
-  ],
-  "shell-fossil-under-17-song-shard-under-chest": [
-    "Underworks - Shell Shard Cache #16"
-  ],
-  "shell-fossil-under-27-song-shard-barrel": ["Grand Gate - Shell Shard Cache"],
-  "shell-fossil-wisp-09-shell-shard-fossil-mid-variant": [
-    "Wisp Thicket - Shell Shard Cache #4"
-  ],
-  "shell-fossil-wisp-09-shell-shard-fossil-tiny-bumpy": [
-    "Wisp Thicket - Shell Shard Cache #7"
-  ],
-  "shell-fossil-wisp-09-shell-shard-fossil-tiny-bumpy-1": [
-    "Wisp Thicket - Shell Shard Cache #3"
-  ],
-  "shell-fossil-wisp-09-shell-shard-fossil-tiny-egg": [
-    "Wisp Thicket - Shell Shard Cache #6"
-  ],
-  "shell-fossil-wisp-09-shell-shard-fossil-tiny-egg-1": [
-    "Wisp Thicket - Shell Shard Cache #5"
-  ],
-  "shell-fossil-wisp-09-shell-shard-fossil-tiny-egg-2": [
-    "Wisp Thicket - Shell Shard Cache #1"
-  ],
-  "shell-fossil-wisp-09-shell-shard-fossil-tiny-egg-3": [
-    "Wisp Thicket - Shell Shard Cache #2"
-  ],
-  "shellwood-gnat": ["Journal Completion: Shellwood Gnat"],
-  "shrine-guardian-seth": ["Journal: Shrine Guardian Seth"],
-  "silk-cocoon-coral-37-silk-grub-large-cocoon": ["Blasted Steps - Silkeater"],
-  "silk-cocoon-dock-14-silk-grub-large-cocoon": ["Deep Docks - Silkeater"],
-  "silk-cocoon-greymoor-04-silk-grub-large-cocoon": ["Greymoor - Silkeater"],
-  "silk-cocoon-library-14-silk-grub-large-cocoon": [
-    "Whispering Vaults - Silkeater"
-  ],
-  "silk-cocoon-organ-01-silk-grub-large-cocoon": [
-    "Exhaust Organ - Silk Grub Listening To Mozart In the Cocoon"
-  ],
-  "silk-cocoon-song-09b-silk-grub-large-cocoon": [
-    "Choral Chambers - Great Gourmand's Silk eater"
-  ],
-  "silk-cocoon-song-24-silk-grub-large-cocoon": [
-    "Choral Chambers - Silk eater left to Grand Bellway"
-  ],
-  "silk-cocoon-tube-hub-silk-grub-large-cocoon": ["The Cradle - Silkeater"],
-  "silk-cocoon-ward-04-silk-grub-large-cocoon": ["Whiteward - Silkeater"],
-  "silk-heart-1": ["Bell Beast - Silk Heart"],
-  "silk-heart-2": ["The Unravelled - Silk Heart"],
-  "silk-heart-3": ["Lace (Cradle) - Silk Heart"],
-  "silk-snipper": ["Journal Completion: Silk Snipper"],
-  "silkspear": ["Silkspear"],
-  "silver-bells": ["Wish: Silver Bells"],
-  "sister-splinter": ["Journal: Sister Splinter"],
-  "sister_splinter": ["Boss: Sister Splinter"],
-  "skarr-scout": ["Journal Completion: Skarr Scout"],
-  "skarr-stalker": ["Journal Completion: Skarr Stalker"],
-  "skarrgard": ["Journal Completion: Skarrgard"],
-  "skarrlid": ["Journal Completion: Skarrlid"],
-  "skarrsinger-karmelita": ["Journal: Skarrsinger Karmelita"],
-  "skarrwing": ["Journal Completion: Skarrwing"],
-  "skrill": ["Journal Completion: Skrill"],
-  "skull-brute": ["Journal Completion: Skull Brute"],
-  "skull-scuttler": ["Journal Completion: Skull Scuttler"],
-  "skull-tyrant": ["Journal: Skull Tyrant"],
-  "skull_tyrant": ["Boss: Skull Tyrant (The Marrow)"],
-  "skullwing": ["Journal Completion: Skullwing"],
-  "slubberlug": ["Journal Completion: Slubberlug"],
-  "smelt-shoveller": ["Journal Completion: Smelt Shoveller"],
-  "smokerock-sifter": ["Journal Completion: Smokerock Sifter"],
-  "snitchfly": ["Journal Completion: Snitchfly"],
-  "spear-skarr": ["Journal Completion: Spear Skarr"],
-  "spinebeak-kai": ["Journal Completion: Spinebeak Kai"],
-  "spit-squit": ["Journal Completion: Spit Squit"],
-  "splinter": ["Journal Completion: Splinter"],
-  "splinterbark": ["Journal Completion: Splinterbark"],
-  "splinterhorn": ["Journal Completion: Splinterhorn"],
-  "spool-fragment-1": ["Bone Bottom - Spool Fragment"],
-  "spool-fragment-10": ["Whiteward - Spool Fragment"],
-  "spool-fragment-11": ["Cogwork Core - Spool Fragment"],
-  "spool-fragment-12": ["Underworks (East) - Spool Fragment"],
-  "spool-fragment-13": ["Balm for the Wounded - Spool Fragment"],
-  "spool-fragment-14": ["Songclave Shop - Spool Fragment"],
-  "spool-fragment-15": ["Deep Docks (Southeast) - Spool Fragment"],
-  "spool-fragment-16": ["High Halls - Spool Fragment"],
-  "spool-fragment-17": ["Memorium - Spool Fragment"],
-  "spool-fragment-18": ["Grindle (Blasted Steps) - Spool Fragment"],
-  "spool-fragment-2": ["Deep Docks (Central) - Spool Fragment"],
-  "spool-fragment-3": ["Greymoor - Spool Fragment"],
-  "spool-fragment-4": ["Frey (Bellhart) - Spool Fragment"],
-  "spool-fragment-5": ["Weavenest Atla - Spool Fragment"],
-  "spool-fragment-6": ["The Slab - Spool Fragment"],
-  "spool-fragment-7": ["Grand Gate - Spool Fragment"],
-  "spool-fragment-8": ["Underworks (Gauntlet) - Spool Fragment"],
-  "spool-fragment-9": ["Flea Caravan - Spool Fragment"],
-  "squatcraw": ["Journal Completion: Squatcraw"],
-  "squatcraw-juror": ["Journal Completion: Squatcraw Juror"],
-  "squirrm": ["Journal Completion: Squirrm"],
-  "station-aqueduct": ["Putrified Ducts - Bellway"],
-  "station-bellbeast": ["Boss: Bell Beast"],
-  "station-belltown": ["Bellhart - Bellway"],
-  "station-boneforest-east": ["Far Fields - Bellway"],
-  "station-city": ["Grand Bellway - Bellway"],
-  "station-coraltower": ["Blasted Steps - Bellway"],
-  "station-docks": ["Deep Docks - Bellway"],
-  "station-greymoor": ["Greymoor - Bellway"],
-  "station-marrow": ["Boss: Bell Beast"],
-  "station-peak": ["The Slab - Bellway"],
-  "station-shadow": ["Bilewater - Bellway"],
-  "station-shellwood": ["Shellwood - Bellway"],
-  "steelspine-kai": ["Journal Completion: Steelspine Kai"],
-  "stilkin": ["Journal Completion: Stilkin"],
-  "stilkin-trapper": ["Journal Completion: Stilkin Trapper"],
-  "strengthening-songclave": ["Wish: Strengthening Songclave"],
-  "summoned-saviour": ["Journal: Summoned Saviour"],
-  "summoned_saviour": ["Journal: Summoned Saviour", "Boss: Summoned Saviour"],
-  "surgeon": ["Journal Completion: Surgeon"],
-  "survivor-supplies": ["Wish: Survivor's Camp Supplies"],
-  "swamp-squit": ["Journal Completion: Swamp Squit"],
-  "tallcraw": ["Journal Completion: Tallcraw"],
-  "tallcraw-juror": ["Journal Completion: Tallcraw Juror"],
-  "tarmite": ["Journal Completion: Tarmite"],
-  "the-hidden-hunter": ["The Hidden Hunter - Mask Shard"],
-  "the-lost-merchant": ["Wish: The Lost Merchant"],
-  "the-terrible-tyrant": ["Wish: The Terrible Tyrant"],
-  "the-unravelled": ["Journal: The Unravelled"],
-  "the-wailing-mother": ["Wish: The Wailing Mother"],
-  "the-wandering-merchant": ["Wish: The Wandering Merchant"],
-  "the_unravelled": ["Boss: The Unravelled"],
-  "thread-raker": ["Journal Completion: Thread Raker"],
-  "thread-storm": ["Thread Storm"],
-  "tool-pouch-1": [
-    "Far Fields - Pilgrim's Rest Shop - Mort's Door Tools Pouch"
-  ],
-  "tool-pouch-2": ["Loddie - Tool Pouch"],
-  "tool-pouch-3": ["Bugs of Pharloom - Tool Pouch"],
-  "tool-pouch-4": ["Fleatopia - Tool Pouch"],
-  "tormented-trobbio": ["Journal: Tormented Trobbio"],
-  "tormented_trobbio": ["Boss: Tormented Trobbio"],
-  "tube-arborium": ["Memorium - Ventrica"],
-  "tube-citybellway": ["Grand Bellway - Ventrica"],
-  "tube-enclave": ["Songclave - Ventrica"],
-  "tube-hang": ["High Halls - Ventrica"],
-  "tube-song": ["Choral Chambers - Ventrica"],
-  "tube-under": ["Underworks - Ventrica"],
-  "undercrank": ["Journal Completion: Undercrank"],
-  "underloft": ["Journal Completion: Underloft"],
-  "underpoke": ["Journal Completion: Underpoke"],
-  "underscrub": ["Journal Completion: Underscrub"],
-  "undersweep": ["Journal Completion: Undersweep"],
-  "underworker": ["Journal Completion: Underworker"],
-  "vaultborn": ["Journal Completion: Vaultborn"],
-  "vaultkeeper": ["Journal Completion: Vaultkeeper"],
-  "verdanir": ["Journal Completion: Verdanir"],
-  "vicious-caranid": ["Journal Completion: Vicious Caranid"],
-  "void-mass": ["Journal Completion: Void Mass"],
-  "void-tendrils": ["Journal: Void Tendrils"],
-  "volatile-flintbeetles": [
+  "quest:silver-bells": ["Wish: Silver Bells"],
+  "quest:spool-fragment-13": ["Balm for the Wounded - Spool Fragment"],
+  "quest:strengthening-songclave": ["Wish: Strengthening Songclave"],
+  "quest:survivor-supplies": ["Wish: Survivor's Camp Supplies"],
+  "quest:the-hidden-hunter": ["The Hidden Hunter - Mask Shard"],
+  "quest:the-lost-merchant": ["Wish: The Lost Merchant"],
+  "quest:the-terrible-tyrant": ["Wish: The Terrible Tyrant"],
+  "quest:the-wailing-mother": ["Wish: The Wailing Mother"],
+  "quest:the-wandering-merchant": ["Wish: The Wandering Merchant"],
+  "quest:tool-pouch-3": ["Bugs of Pharloom - Tool Pouch"],
+  "quest:volatile-flintbeetles": [
     "Wish: Volatile Flintbeetles",
     "Volatile Flintbeetles - Memory Locket"
   ],
-  "wardenfly": ["Journal Completion: Wardenfly"],
-  "watcher-at-the-edge": ["Journal: Watcher at the Edge"],
-  "watcher_edge": ["Boss: Watcher at the Edge"],
-  "weaver-effigy-1": ["Relic: Weaver Effigy (Camora, Moss Grotto)"],
-  "weaver-effigy-2": ["Relic: Weaver Effigy (Keelal, Shellwood)"],
-  "weaver-effigy-3": ["Relic: Weaver Effigy (Atla, The Slab)"],
-  "winged-furm": ["Journal Completion: Winged Furm"],
-  "winged-pilgrim": ["Journal Completion: Winged Pilgrim"],
-  "winged-pilgrim-bellbearer": [
-    "Journal Completion: Winged Pilgrim Bellbearer"
+  "quill:QuillState_1": ["Item: Quill"],
+  "relic:arcane-egg": ["Relic: Arcane Egg"],
+  "relic:bone-scroll-1": [
+    "Relic: Bone Scroll (Greymoor) at bugs lonely resting place"
   ],
-  "wisp": ["Journal Completion: Wisp"],
-  "wood-wasp": ["Journal Completion: Wood Wasp"],
-  "yago": ["Journal Completion: Yago"],
-  "yellow-ascendants-grip": ["Songclave Shop - Ascendant's Grip"],
-  "yellow-barbed-bracelet": ["Barbed Bracelet"],
-  "yellow-compass": ["Compass"],
-  "yellow-dead-bugs-purse": ["Dead Bug's Purse"],
-  "yellow-magnetite-brooch": [
+  "relic:bone-scroll-2": ["Far Fields - Skull Room - Relic Bone Scroll"],
+  "relic:bone-scroll-3": ["Relic: Bone Scroll (Underworks)"],
+  "relic:bone-scroll-4": ["Relic: Bone Scroll (Wisp Thicket)"],
+  "relic:choral-commandment-1": ["Relic: Choral Commandment (Moss Grotto)"],
+  "relic:choral-commandment-2": [
+    "Relic: Choral Commandment (Western Whiteward)"
+  ],
+  "relic:choral-commandment-3": [
+    "Relic: Choral Commandment (Eastern Whiteward)"
+  ],
+  "relic:choral-commandment-4": ["Songclave Shop - Choral Commandment"],
+  "relic:clover-heart": ["Conjoined Heart"],
+  "relic:coral-heart": ["Encrusted Heart"],
+  "relic:flower-heart": ["Pollen Heart"],
+  "relic:hunter-heart": ["Hunter's Heart"],
+  "relic:memento-craw": ["Craw Memento"],
+  "relic:memento-grey": ["Grey Memento"],
+  "relic:memento-guardian": ["Guardian's Memento"],
+  "relic:memento-heros": ["Hero's Memento"],
+  "relic:memento-sprintmaster": ["Sprintmaster's Memento"],
+  "relic:memento-surface": ["Surface Memento"],
+  "relic:psalm-cylinder-grindle": ["Relic: Psalm Cylinder (Grindle)"],
+  "relic:psalm-cylinder-high-halls": [
+    "High Halls - flooded relic psalm cylinder"
+  ],
+  "relic:psalm-cylinder-underworks": ["Underworks Sealed Away Psalm Cylinder"],
+  "relic:psalm-cylinder-vaultkeeper": [
+    "Relic: Psalm Cylinder (Vaultkeeper Cardinius)"
+  ],
+  "relic:psalm-cylinder-vaults": [
+    "Relic: Psalm Cylinder (East Whispering Vaults)"
+  ],
+  "relic:rune-harp-1": ["Relic: Rune Harp (Weavenest Atla)"],
+  "relic:rune-harp-2": ["Relic: Rune Harp (Weavenest Cindril)"],
+  "relic:rune-harp-3": ["Relic: Rune Harp (High Halls)"],
+  "relic:sacred-cylinder": ["Relic: Sacred Cylinder"],
+  "relic:weaver-effigy-1": ["Relic: Weaver Effigy (Camora, Moss Grotto)"],
+  "relic:weaver-effigy-2": ["Relic: Weaver Effigy (Keelal, Shellwood)"],
+  "relic:weaver-effigy-3": ["Relic: Weaver Effigy (Atla, The Slab)"],
+  "sceneBool:Rhinogrund-2": ["Memorium - Beast Shard"],
+  "sceneBool:Silkeater-1": ["Greymoor - Silkeater"],
+  "sceneBool:Silkeater-2": ["Deep Docks - Silkeater"],
+  "sceneBool:Silkeater-3": [
+    "Exhaust Organ - Silk Grub Listening To Mozart In the Cocoon"
+  ],
+  "sceneBool:Silkeater-4": ["Whiteward - Silkeater"],
+  "sceneBool:Silkeater-5": [
+    "Choral Chambers - Silk eater left to Grand Bellway"
+  ],
+  "sceneBool:Silkeater-6": ["Choral Chambers - Great Gourmand's Silk eater"],
+  "sceneBool:Silkeater-7": ["Whispering Vaults - Silkeater"],
+  "sceneBool:Silkeater-8": ["The Cradle - Silkeater"],
+  "sceneBool:Silkeater-9": ["Blasted Steps - Silkeater"],
+  "sceneBool:chest-bone-19-bone-chest": [
+    "The Marrow (Upper Pogo) - Rosary Chest"
+  ],
+  "sceneBool:chest-bone-east-17-ant-chest": [
+    "Far Fields - Fort Upper Passage - Skarr Rosaries Hoard Chest"
+  ],
+  "sceneBool:chest-dock-03-city-shard-chest": ["Deep Docks - Craftmetal"],
+  "sceneBool:chest-dock-06-church-city-shard-chest": [
+    "Deep Docks - Church's protected chest"
+  ],
+  "sceneBool:chest-dust-05-pilgrim-chest": [
+    "Sinner's Road - That Rosary Chest in the Halls of the Spike Swingers that's RIGHT THERE"
+  ],
+  "sceneBool:chest-hang-06-bank-chest": ["Rosary Bank - Ballador's chest"],
+  "sceneBool:chest-hang-06-bank-chest-1": ["Rosary Bank - Mizello's chest"],
+  "sceneBool:chest-hang-06-bank-chest-2": ["Rosary Bank - Romino's chest"],
+  "sceneBool:chest-hang-08-chest": ["High Halls - Minister's shaft chest"],
+  "sceneBool:chest-slab-19b-city-shard-chest": ["The Slab - Rosary Chest"],
+  "sceneBool:chest-song-03-chest": [
+    "Choral Chambers - Ventrica Attic hidden chest"
+  ],
+  "sceneBool:chest-song-17-chest": [
+    "Corridor to High Halls - Reed's personal chest"
+  ],
+  "sceneBool:chest-tut-01-bone-chest": ["Moss Grotto - Rosary Chest"],
+  "sceneBool:craftmetal-aqueduct-05": ["Putrified Ducts - Craftmetal"],
+  "sceneBool:craftmetal-bone-07": ["The Marrow - Craftmetal"],
+  "sceneBool:craftmetal-coral-32": ["Blasted Steps - Craftmetal"],
+  "sceneBool:craftmetal-dock-03": ["Deep Docks - Craftmetal"],
+  "sceneBool:craftmetal-under-19b": ["Underworks - Craftmetal"],
+  "sceneBool:craftmetal-wisp-05": ["Wisp Thicket - Craftmetal"],
+  "sceneBool:key-simple-4": ["Sands of Karak East Bench - Simple Key"],
+  "sceneBool:mask-shard-11": ["Far Fields - Skull Arena - Mask Shard"],
+  "sceneBool:mask-shard-12": ["Mount Fay - Mask Shard"],
+  "sceneBool:mask-shard-13": ["The Slab (Key of the Apostate) - Mask Shard"],
+  "sceneBool:mask-shard-14": ["Bilewater - Mask Shard"],
+  "sceneBool:mask-shard-15": ["Wisp Thicket - Mask Shard"],
+  "sceneBool:mask-shard-16": ["Blasted Steps - Mask Shard"],
+  "sceneBool:mask-shard-17": ["Brightvein - Mask Shard"],
+  "sceneBool:mask-shard-2": ["Wormways Shaft - Mask Shard"],
+  "sceneBool:mask-shard-3": ["The Marrow - Deep Docks Passage - Mask Shard"],
+  "sceneBool:mask-shard-4": ["Far Fields (Above the Seamstress) - Mask Shard"],
+  "sceneBool:mask-shard-5": ["Mask Shard: Shellwood"],
+  "sceneBool:mask-shard-6": ["Weavenest Atla - Mask Shard"],
+  "sceneBool:mask-shard-8": ["Cogwork Core - Mask Shard"],
+  "sceneBool:mask-shard-9": ["Whispering Vaults - Mask Shard"],
+  "sceneBool:memory-locket-1": ["The Marrow - Memory Locket"],
+  "sceneBool:memory-locket-10": ["Choral Chambers - Memory Locket"],
+  "sceneBool:memory-locket-11": ["Underworks Lamp-lit Memory Locket"],
+  "sceneBool:memory-locket-12": ["Deep Docks - Memory Locket"],
+  "sceneBool:memory-locket-13": ["Whispering Vaults - Memory Locket"],
+  "sceneBool:memory-locket-14": ["Sands of Karak - Memory Locket"],
+  "sceneBool:memory-locket-15": ["Halfway Home - Memory Locket"],
+  "sceneBool:memory-locket-16": ["Memorium - Memory Locket"],
+  "sceneBool:memory-locket-17": ["The Slab - Memory Locket"],
+  "sceneBool:memory-locket-18": [
+    "Bilewater - Locket At The End of A LONG Hallway of Moths"
+  ],
+  "sceneBool:memory-locket-19": ["Bellhart Roof - Memory Locket"],
+  "sceneBool:memory-locket-2": ["Hunter's March - Memory Locket"],
+  "sceneBool:memory-locket-20": [
+    "Far Fields - Deep Fort - Last Skarr Records - Memory Locket"
+  ],
+  "sceneBool:memory-locket-4": ["Greymoor - Memory Locket"],
+  "sceneBool:memory-locket-7": ["Blasted Steps - Memory Locket"],
+  "sceneBool:memory-locket-8": ["Wormways - Memory Locket"],
+  "sceneBool:memory-locket-9": [
+    "Bilewater - Memory Locket Annoyingly Nearby the Twisted Chud"
+  ],
+  "sceneBool:mossberry-1": ["Moss Grotto - Mossberry #2"],
+  "sceneBool:mossberry-2": ["Moss Grotto - Mossberry #1"],
+  "sceneBool:mossberry-6": ["Weavenest Atla - Mossberry"],
+  "sceneBool:mossberry-7": ["Memorium - Mossberry"],
+  "sceneBool:pale-oil-vaults": ["Whispering Vaults - Pale Oil"],
+  "sceneBool:rosary-cache-tut-04-churchkeeper-rosary": [
+    "Ruined Chapel - Rosary Cache"
+  ],
+  "sceneBool:rosary-item-ant-04-left-collectable-item-pickup": [
+    "Hunter's March - Rosary Necklace"
+  ],
+  "sceneBool:rosary-item-aqueduct-01-collectable-item-pickup": [
+    "Putrified Ducts - Frayed Rosary String"
+  ],
+  "sceneBool:rosary-item-bone-10-collectable-item-pickup": [
+    "The Marrow (Flea Caravan Passage) - Frayed Rosary String"
+  ],
+  "sceneBool:rosary-item-bone-east-04b-collectable-item-pickup": [
+    "Deep Docks - Frayed Rosary String"
+  ],
+  "sceneBool:rosary-item-bone-east-14-collectable-item-pickup": [
+    "Far Fields - Skull Room - Fallen Rosary String"
+  ],
+  "sceneBool:rosary-item-coral-03-collectable-item-pickup": [
+    "Blasted Steps - Frayed Rosary String"
+  ],
+  "sceneBool:rosary-item-crawl-02-collectable-item-pickup": [
+    "Wormways Shaft - Unheard Prayer's Rosary String"
+  ],
+  "sceneBool:rosary-item-greymoor-15-collectable-item-pickup": [
+    "Greymoor - Frayed Rosary String from dead bug guarded by rat"
+  ],
+  "sceneBool:rosary-item-greymoor-15b-collectable-item-pickup": [
+    "Greymoor - Frayed Rosary String in tiny ass hole above left lower entrance"
+  ],
+  "sceneBool:rosary-item-mosstown-02-collectable-item-pickup": [
+    "Bone Bottom (Silkspear Passage) - Frayed Rosary String"
+  ],
+  "sceneBool:rosary-item-shellwood-01-collectable-item-pickup": [
+    "Shellwood - Frayed Rosary String"
+  ],
+  "sceneBool:rosary-item-shellwood-01b-collectable-item-pickup": [
+    "Shellwood - Rosary String #1"
+  ],
+  "sceneBool:rosary-item-slab-02-collectable-item-pickup": [
+    "The Slab - Frayed Rosary String #1"
+  ],
+  "sceneBool:rosary-item-slab-18-collectable-item-pickup": [
+    "The Slab - Frayed Rosary String #2"
+  ],
+  "sceneBool:rosary-item-slab-22-collectable-item-pickup": [
+    "The Slab - Frayed Rosary String #3"
+  ],
+  "sceneBool:rosary-item-song-04-collectable-item-pickup": [
+    "Choral Chambers - Citadel Visitor's lost necklace outside spa"
+  ],
+  "sceneBool:rosary-item-song-07-collectable-item-pickup": [
+    "Choral Chambers - Merchant's prized necklace"
+  ],
+  "sceneBool:rosary-item-song-09-collectable-item-pickup": [
+    "Over dining - Great Gourmand's necklace"
+  ],
+  "sceneBool:rosary-item-tut-01-collectable-item-pickup": [
+    "Moss Grotto - Frayed Rosary String"
+  ],
+  "sceneBool:rosary-item-under-07c-collectable-item-pickup": [
+    "Underworks Fan Insured Rosary String"
+  ],
+  "sceneBool:rosary-item-under-12-collectable-item-pickup": [
+    "Underworks - Frayed Rosary String #2"
+  ],
+  "sceneBool:rosary-item-wisp-02-breakable-hang-sack-3-1": [
+    "Wisp Thicket - Rosary Necklace"
+  ],
+  "sceneBool:silk-cocoon-coral-37-silk-grub-large-cocoon": [
+    "Blasted Steps - Silkeater"
+  ],
+  "sceneBool:silk-cocoon-dock-14-silk-grub-large-cocoon": [
+    "Deep Docks - Silkeater"
+  ],
+  "sceneBool:silk-cocoon-greymoor-04-silk-grub-large-cocoon": [
+    "Greymoor - Silkeater"
+  ],
+  "sceneBool:silk-cocoon-library-14-silk-grub-large-cocoon": [
+    "Whispering Vaults - Silkeater"
+  ],
+  "sceneBool:silk-cocoon-organ-01-silk-grub-large-cocoon": [
+    "Exhaust Organ - Silk Grub Listening To Mozart In the Cocoon"
+  ],
+  "sceneBool:silk-cocoon-song-09b-silk-grub-large-cocoon": [
+    "Choral Chambers - Great Gourmand's Silk eater"
+  ],
+  "sceneBool:silk-cocoon-song-24-silk-grub-large-cocoon": [
+    "Choral Chambers - Silk eater left to Grand Bellway"
+  ],
+  "sceneBool:silk-cocoon-tube-hub-silk-grub-large-cocoon": [
+    "The Cradle - Silkeater"
+  ],
+  "sceneBool:silk-cocoon-ward-04-silk-grub-large-cocoon": [
+    "Whiteward - Silkeater"
+  ],
+  "sceneBool:spool-fragment-1": ["Bone Bottom - Spool Fragment"],
+  "sceneBool:spool-fragment-10": ["Whiteward - Spool Fragment"],
+  "sceneBool:spool-fragment-11": ["Cogwork Core - Spool Fragment"],
+  "sceneBool:spool-fragment-12": ["Underworks (East) - Spool Fragment"],
+  "sceneBool:spool-fragment-15": ["Deep Docks (Southeast) - Spool Fragment"],
+  "sceneBool:spool-fragment-16": ["High Halls - Spool Fragment"],
+  "sceneBool:spool-fragment-17": ["Memorium - Spool Fragment"],
+  "sceneBool:spool-fragment-2": ["Deep Docks (Central) - Spool Fragment"],
+  "sceneBool:spool-fragment-3": ["Greymoor - Spool Fragment"],
+  "sceneBool:spool-fragment-5": ["Weavenest Atla - Spool Fragment"],
+  "sceneBool:spool-fragment-6": ["The Slab - Spool Fragment"],
+  "sceneBool:spool-fragment-7": ["Grand Gate - Spool Fragment"],
+  "sceneBool:spool-fragment-8": ["Underworks (Gauntlet) - Spool Fragment"],
+  "sceneBool:tool-pouch-4": ["Fleatopia - Tool Pouch"],
+  "sceneInt:hanging-string-ant-04-left-ant-rosary-string": [
+    "Hunter's March - Rosary Cache #1"
+  ],
+  "sceneInt:hanging-string-ant-04-left-ant-rosary-string-1": [
+    "Hunter's March - Rosary Cache #2"
+  ],
+  "sceneInt:hanging-string-ant-21-ant-rosary-string": [
+    "Hunter's March - Rosary Cache #8"
+  ],
+  "sceneInt:hanging-string-ant-21-ant-rosary-string-3": [
+    "Hunter's March - Rosary Cache #5"
+  ],
+  "sceneInt:hanging-string-ant-21-ant-rosary-string-large": [
+    "Hunter's March - Rosary Cache #4"
+  ],
+  "sceneInt:hanging-string-ant-21-ant-rosary-string-large-1": [
+    "Hunter's March - Rosary Cache #9"
+  ],
+  "sceneInt:hanging-string-ant-21-ant-rosary-string-medium-1": [
+    "Hunter's March - Rosary Cache #6"
+  ],
+  "sceneInt:hanging-string-ant-21-ant-rosary-string-medium-3": [
+    "Hunter's March - Rosary Cache #7"
+  ],
+  "sceneInt:hanging-string-ant-21-ant-rosary-string-medium-variant": [
+    "Hunter's March - Rosary Cache #10"
+  ],
+  "sceneInt:hanging-string-belltown-04-rosary-string-medium": [
+    "Bellhart - Rosary Cache #1"
+  ],
+  "sceneInt:hanging-string-belltown-04-rosary-string-small": [
+    "Bellhart - Rosary Cache #2"
+  ],
+  "sceneInt:hanging-string-bellway-peak-rosary-string-medium": [
+    "Mount Fay - Rosary Cache #2"
+  ],
+  "sceneInt:hanging-string-bellway-peak-rosary-string-medium-1": [
+    "Mount Fay - Rosary Cache #1"
+  ],
+  "sceneInt:hanging-string-bellway-peak-rosary-string-small-mixed": [
+    "Mount Fay - Rosary Cache #3"
+  ],
+  "sceneInt:hanging-string-bone-01-rosary-string-small": [
+    "The Marrow - Rosary Cache #2"
+  ],
+  "sceneInt:hanging-string-bone-01-rosary-string-small-half-2": [
+    "The Marrow - Rosary Cache #1"
+  ],
+  "sceneInt:hanging-string-bone-01b-rosary-string-small": [
+    "The Marrow (Mosslands Passage) - Rosary Cache #1"
+  ],
+  "sceneInt:hanging-string-bone-01b-rosary-string-small-half": [
+    "The Marrow (Mosslands Passage) - Rosary Cache #2"
+  ],
+  "sceneInt:hanging-string-bone-01c-rosary-string-medium": [
+    "The Marrow - Rosary Cache #4"
+  ],
+  "sceneInt:hanging-string-bone-01c-rosary-string-small-half-1": [
+    "The Marrow - Rosary Cache #3"
+  ],
+  "sceneInt:hanging-string-bone-11-rosary-string-small": [
+    "Bone Bottom - Rosary Cache #4"
+  ],
+  "sceneInt:hanging-string-bone-11-rosary-string-small-mixed": [
+    "Bone Bottom - Rosary Cache #5"
+  ],
+  "sceneInt:hanging-string-bone-19-rosary-string-small": [
+    "The Marrow - Rosary Cache #15"
+  ],
+  "sceneInt:hanging-string-bone-19-rosary-string-small-half": [
+    "The Marrow - Rosary Cache #14"
+  ],
+  "sceneInt:hanging-string-bone-19-rosary-string-small-half-1": [
+    "The Marrow - Rosary Cache #16"
+  ],
+  "sceneInt:hanging-string-bone-east-07-rosary-string-small-half": [
+    "Far Fields Wind Shaft - Rosary Stowaway"
+  ],
+  "sceneInt:hanging-string-bone-east-09b-ant-rosary-string": [
+    "Far Fields - Rosary Cache #4"
+  ],
+  "sceneInt:hanging-string-bone-east-09b-ant-rosary-string-1": [
+    "Far Fields - Rosary Cache #3"
+  ],
+  "sceneInt:hanging-string-bone-east-14-rosary-string-medium": [
+    "Far Fields - Skull Room - Pilgrim Alcove Rosary 1"
+  ],
+  "sceneInt:hanging-string-bone-east-14-rosary-string-small": [
+    "Far Fields - Skull Room - Pilgrim Alcove Rosary 2"
+  ],
+  "sceneInt:hanging-string-bone-east-14b-rosary-string-small": [
+    "Far Fields - Skull Room East - Hoker Grave Beads"
+  ],
+  "sceneInt:hanging-string-bone-east-14b-rosary-string-small-half": [
+    "Far Fields - Skull Room East - Hoker Grave Beads 2"
+  ],
+  "sceneInt:hanging-string-bone-east-16-ant-rosary-string": [
+    "Far Fields - Lower Fort Sentry's Personal Rosaries"
+  ],
+  "sceneInt:hanging-string-bone-east-16-ant-rosary-string-1": [
+    "Far Fields - Lower Fort - Last Rosaries Stipend"
+  ],
+  "sceneInt:hanging-string-bone-east-16-ant-rosary-string-2": [
+    "Far Fields - Lower Fort Sentry's Rosaries Bonds"
+  ],
+  "sceneInt:hanging-string-bone-east-17-ant-rosary-string": [
+    "Far Fields - Fort Upper Passage - Rosaries Niche Stash 2"
+  ],
+  "sceneInt:hanging-string-bone-east-17-ant-rosary-string-1": [
+    "Far Fields - Fort Upper Passage - Rosaries Niche Stash 1"
+  ],
+  "sceneInt:hanging-string-bone-east-17b-ant-rosary-string": [
+    "Far Fields - Fort Flea Rescue - Queen's Last Rosaries Stipend"
+  ],
+  "sceneInt:hanging-string-bone-east-17b-ant-rosary-string-1": [
+    "Far Fields - Fort Flea Rescue - Fort Barracks Ration Rosaries"
+  ],
+  "sceneInt:hanging-string-bone-east-18-ant-rosary-string": [
+    "Far Fields - Rosary Cache #18"
+  ],
+  "sceneInt:hanging-string-bone-east-24-ant-rosary-string-1": [
+    "Far Fields - Deep Entrance -Queen's Gate Sentry Funds"
+  ],
+  "sceneInt:hanging-string-bone-east-24-ant-rosary-string-large": [
+    "Far Fields - Deep Entrance - Rosary Bounty on Gurr"
+  ],
+  "sceneInt:hanging-string-bonegrave-rosary-string-small": [
+    "Bone Bottom - Rosary Cache #7"
+  ],
+  "sceneInt:hanging-string-bonegrave-rosary-string-small-half": [
+    "Bone Bottom - Rosary Cache #6"
+  ],
+  "sceneInt:hanging-string-bonetown-rosary-string-medium": [
+    "Bone Bottom - Rosary Cache #9"
+  ],
+  "sceneInt:hanging-string-bonetown-rosary-string-small-half": [
+    "Bone Bottom - Rosary Cache #8"
+  ],
+  "sceneInt:hanging-string-chapel-wanderer-rosary-string-medium": [
+    "Bonegrave - Rosary Cache #4"
+  ],
+  "sceneInt:hanging-string-chapel-wanderer-rosary-string-small-half-1": [
+    "Bonegrave - Rosary Cache #1"
+  ],
+  "sceneInt:hanging-string-chapel-wanderer-rosary-string-small-half-4": [
+    "Bonegrave - Rosary Cache #2"
+  ],
+  "sceneInt:hanging-string-chapel-wanderer-rosary-string-small-half-5": [
+    "Bonegrave - Rosary Cache #3"
+  ],
+  "sceneInt:hanging-string-dock-01-rosary-string-medium": [
+    "Deep Docks - Rosary Cache #8"
+  ],
+  "sceneInt:hanging-string-dock-01-rosary-string-small-half": [
+    "Deep Docks - Rosary Cache #7"
+  ],
+  "sceneInt:hanging-string-dock-02-rosary-string-small-half-1": [
+    "Deep Docks - That bomb thrower's rosary stash"
+  ],
+  "sceneInt:hanging-string-dock-02-rosary-string-small-half-2": [
+    "Deep Docks - That bomb thrower's bombs budget"
+  ],
+  "sceneInt:hanging-string-dock-06-church-rosary-string-small": [
+    "Deep Docks - Church jewelry"
+  ],
+  "sceneInt:hanging-string-dock-06-church-rosary-string-small-1": [
+    "Deep Docks - Church donations"
+  ],
+  "sceneInt:hanging-string-dock-06-church-rosary-string-small-half": [
+    "Deep Docks - Priest's wage"
+  ],
+  "sceneInt:hanging-string-dock-06-church-rosary-string-small-half-1": [
+    "Deep Docks - Priest's rosaries"
+  ],
+  "sceneInt:hanging-string-dust-02-rosary-string-small-half": [
+    "Sinner's Road - First Half of the Rosaries They Took From the Gay Frog When They Put Him In Prison"
+  ],
+  "sceneInt:hanging-string-dust-02-rosary-string-small-half-1": [
+    "Sinner's Road - Second Half of the Rosaries They Took From the Gay Frog When They Put Him In Prison"
+  ],
+  "sceneInt:hanging-string-dust-03-rosary-string-small-half": [
+    "Sinner's Road - Rosary Cache: Sinner\u2019s Road #4"
+  ],
+  "sceneInt:hanging-string-dust-06-rosary-string-medium": [
+    "Sinner's Road - Eastern Sinner's Cage Rosary Primus"
+  ],
+  "sceneInt:hanging-string-dust-06-rosary-string-small": [
+    "Sinner's Road - Eastern Sinner's Cage Rosary Secundus"
+  ],
+  "sceneInt:hanging-string-dust-06-rosary-string-small-half": [
+    "Sinner's Road - Eastern Sinner's Cage Rosary Tertius"
+  ],
+  "sceneInt:hanging-string-greymoor-02-rosary-string-small": [
+    "Greymoor - Craw gang lunch money"
+  ],
+  "sceneInt:hanging-string-greymoor-02-rosary-string-small-half": [
+    "Greymoor - Craw gang savings"
+  ],
+  "sceneInt:hanging-string-greymoor-03-rosary-string-small": [
+    "Greymoor - Rosary Cache bellow sinners road entrance"
+  ],
+  "sceneInt:hanging-string-greymoor-03-rosary-string-small-half": [
+    "Greymoor - sinner road entrance guards lunch money"
+  ],
+  "sceneInt:hanging-string-greymoor-05-rosary-string-small-half": [
+    "Greymoor - flying rat stolen rosaries above the west tower entrance"
+  ],
+  "sceneInt:hanging-string-greymoor-05-rosary-string-small-half-1": [
+    "Greymoor - poor soul rosaries that were stolen by flying rats above the west tower entrance"
+  ],
+  "sceneInt:hanging-string-greymoor-07-rosary-string-small": [
+    "Greymoor - hanging rosaries below scissor fucker"
+  ],
+  "sceneInt:hanging-string-greymoor-07-rosary-string-small-half-1": [
+    "Greymoor - the other hanging rosaries below scissor fucker"
+  ],
+  "sceneInt:hanging-string-greymoor-08-rosary-string-small-half": [
+    "Greymoor - Secret dead bug rosaries near rat tunnel"
+  ],
+  "sceneInt:hanging-string-greymoor-11-rosary-string-small": [
+    "Greymoor - another smaller hanging rosary string at the left side of the room"
+  ],
+  "sceneInt:hanging-string-greymoor-11-rosary-string-small-half": [
+    "Greymoor - Rosary Cache hanging at the left side of the room"
+  ],
+  "sceneInt:hanging-string-greymoor-15b-rosary-string-small": [
+    "Greymoor - flea segment rosaries"
+  ],
+  "sceneInt:hanging-string-greymoor-15b-rosary-string-small-half-1": [
+    "Greymoor - the other flea segment rosaries"
+  ],
+  "sceneInt:hanging-string-greymoor-15b-rosary-string-small-half-2": [
+    "Greymoor - Rosary Cache under the flea below the hatch"
+  ],
+  "sceneInt:hanging-string-greymoor-15b-rosary-string-small-half-3": [
+    "Greymoor - mathematician nest rosaries if you know you know"
+  ],
+  "sceneInt:hanging-string-greymoor-16-rosary-string-medium": [
+    "Greymoor - Rosary Cache behind the big rat above the pit"
+  ],
+  "sceneInt:hanging-string-greymoor-16-rosary-string-small": [
+    "Greymoor - the other Rosary Cache behind the big rat above the pit with the other big rat"
+  ],
+  "sceneInt:hanging-string-greymoor-16-rosary-string-small-half": [
+    "Greymoor - Another rosary cache behind the big rat above the pit"
+  ],
+  "sceneInt:hanging-string-greymoor-22-rosary-string-small": [
+    "Greymoor - some craw rosaries i guess and he will hit you"
+  ],
+  "sceneInt:hanging-string-greymoor-22-rosary-string-small-half": [
+    "Greymoor - rosaries hanging left of the weaver shrine"
+  ],
+  "sceneInt:hanging-string-hang-06-bank-rosary-string-large-full-variant": [
+    "Rosary Bank - Vault repair funds"
+  ],
+  "sceneInt:hanging-string-hang-06-bank-rosary-string-large-mixed-variant": [
+    "High Halls - Rosary Cache #2"
+  ],
+  "sceneInt:hanging-string-hang-06-bank-rosary-string-medium": [
+    "High Halls - Rosary Cache #4"
+  ],
+  "sceneInt:hanging-string-hang-06-bank-rosary-string-small": [
+    "High Halls - Rosary Cache #1"
+  ],
+  "sceneInt:hanging-string-hang-06-bank-rosary-string-small-half": [
+    "High Halls - Rosary Cache #3"
+  ],
+  "sceneInt:hanging-string-hang-06-bank-rosary-string-small-half-1": [
+    "Rosary Bank - Conductors' instruments budget"
+  ],
+  "sceneInt:hanging-string-library-06-rosary-string-small": [
+    "Whispering Vaults - Rosary Cache #2"
+  ],
+  "sceneInt:hanging-string-library-06-rosary-string-small-half": [
+    "Whispering Vaults - Rosary Cache #3"
+  ],
+  "sceneInt:hanging-string-library-08-rosary-string-small": [
+    "Whispering Vaults - Rosary Cache #7"
+  ],
+  "sceneInt:hanging-string-library-08-rosary-string-small-half": [
+    "Whispering Vaults - Rosary Cache #6"
+  ],
+  "sceneInt:hanging-string-mosstown-01-rosary-string-small-1": [
+    "Mosshome - Rosary Cache #1"
+  ],
+  "sceneInt:hanging-string-mosstown-01-rosary-string-small-2": [
+    "Mosshome - Rosary Cache #2"
+  ],
+  "sceneInt:hanging-string-mosstown-02-rosary-string-small": [
+    "Mosshome - Rosary Cache #4"
+  ],
+  "sceneInt:hanging-string-mosstown-02-rosary-string-small-half": [
+    "Mosshome - Rosary Cache #3"
+  ],
+  "sceneInt:hanging-string-room-crowcourt-02-rosary-string-small": [
+    "Greymoor - the final craw court rosary vault stash"
+  ],
+  "sceneInt:hanging-string-room-crowcourt-02-rosary-string-small-half-2": [
+    "Greymoor - craw court rosary vault stash"
+  ],
+  "sceneInt:hanging-string-room-crowcourt-02-rosary-string-small-half-3": [
+    "Greymoor - the other craw court rosary vault stash"
+  ],
+  "sceneInt:hanging-string-room-crowcourt-rosary-string-medium": [
+    "Greymoor - nest mortage at the inner left"
+  ],
+  "sceneInt:hanging-string-room-crowcourt-rosary-string-small": [
+    "Greymoor - nest savings at the extreme right"
+  ],
+  "sceneInt:hanging-string-room-crowcourt-rosary-string-small-half": [
+    "Greymoor - nest savings at the extreme left"
+  ],
+  "sceneInt:hanging-string-room-crowcourt-rosary-string-small-half-1": [
+    "Greymoor - nest mortage at the inner right"
+  ],
+  "sceneInt:hanging-string-room-crowcourt-rosary-string-small-half-6": [
+    "Greymoor - some dumb bird life savings left outside in the nest"
+  ],
+  "sceneInt:hanging-string-room-crowcourt-rosary-string-small-half-7": [
+    "Greymoor - entrance rosary stash"
+  ],
+  "sceneInt:hanging-string-room-crowcourt-rosary-string-small-half-8": [
+    "Greymoor - entrance food savings"
+  ],
+  "sceneInt:hanging-string-shadow-05-rosary-string-small-half": [
+    "Bilewater - A Few Remaining Rosaries Next To A Dead Guy In Bilewater"
+  ],
+  "sceneInt:hanging-string-slab-18-rosary-string-small-half": [
+    "The Slab - Rosary Cache #1"
+  ],
+  "sceneInt:hanging-string-slab-19b-rosary-string-medium": [
+    "The Slab - Rosary Cache #2"
+  ],
+  "sceneInt:hanging-string-slab-19b-rosary-string-small": [
+    "The Slab - Rosary Cache #3"
+  ],
+  "sceneInt:hanging-string-slab-19b-rosary-string-small-1": [
+    "The Slab - Rosary Cache #4"
+  ],
+  "sceneInt:hanging-string-slab-19b-rosary-string-small-half": [
+    "The Slab - Rosary Cache #5"
+  ],
+  "sceneInt:hanging-string-song-01-rosary-string-medium": [
+    "Below Ventrica - Window's cleaning fees"
+  ],
+  "sceneInt:hanging-string-song-01-rosary-string-small": [
+    "Below Ventrica - worker's stolen funds"
+  ],
+  "sceneInt:hanging-string-song-01-rosary-string-small-1": [
+    "Below Ventrica - Window's repairing fees"
+  ],
+  "sceneInt:hanging-string-song-01-rosary-string-small-half": [
+    "Below Ventrica - worker's wage"
+  ],
+  "sceneInt:hanging-string-song-01b-rosary-string-medium": [
+    "Choral Chambers - closed Ventrica door budget"
+  ],
+  "sceneInt:hanging-string-song-01b-rosary-string-small": [
+    "Choral Chambers - Ventrica maintenance fees"
+  ],
+  "sceneInt:hanging-string-song-01b-rosary-string-small-mixed": [
+    "Choral Chambers - stored Ventrica funds"
+  ],
+  "sceneInt:hanging-string-song-03-rosary-string-small": [
+    "Choral Chambers - Ventrica Attic treasury"
+  ],
+  "sceneInt:hanging-string-song-03-rosary-string-small-half-1": [
+    "Choral Chambers - Ventrica Attic old gains"
+  ],
+  "sceneInt:hanging-string-song-07-rosary-string-medium": [
+    "Choral Chambers - Merchant's funds"
+  ],
+  "sceneInt:hanging-string-song-09-rosary-string-small": [
+    "Over dining - Mergwin's hidden stash"
+  ],
+  "sceneInt:hanging-string-song-09-rosary-string-small-half": [
+    "Over dining - food budget"
+  ],
+  "sceneInt:hanging-string-song-09-rosary-string-small-half-1": [
+    "Over dining - Great Gourmand's treasury"
+  ],
+  "sceneInt:hanging-string-song-11-rosary-string-small": [
+    "Choral Chambers - Saw Flea's bounty"
+  ],
+  "sceneInt:hanging-string-song-11-rosary-string-small-half": [
+    "Choral Chambers - Saw Flea's stolen rosaries"
+  ],
+  "sceneInt:hanging-string-song-11-rosary-string-small-half-1": [
+    "Choral Chambers - Saw Flea's kidnappers bonus"
+  ],
+  "sceneInt:hanging-string-song-15-rosary-string-medium": [
+    "Choral Chambers - Maintenance Worker's Wage cache"
+  ],
+  "sceneInt:hanging-string-song-15-rosary-string-small": [
+    "Choral Chambers - Maintenance tunnel's leftover budget"
+  ],
+  "sceneInt:hanging-string-song-15-rosary-string-small-half": [
+    "Choral Chambers - Maintenance Head chief's embezzled rosaries"
+  ],
+  "sceneInt:hanging-string-under-07-rosary-string-small-half": [
+    "Underworks Arena Station Payroll"
+  ],
+  "sceneInt:hanging-string-under-07c-rosary-string-small-half": [
+    "Underworks The Other No-Fly-Zone Rosary String"
+  ],
+  "sceneInt:hanging-string-under-07c-rosary-string-small-half-1": [
+    "Underworks No-Fly-Zone Rosary String"
+  ],
+  "sceneInt:hanging-string-under-23-rosary-string-small-half": [
+    "Underworks Rosary Hidden Behind The Crushers"
+  ],
+  "sceneInt:hanging-string-ward-06-rosary-string-medium": [
+    "Whiteward - Rosary Cache #1"
+  ],
+  "sceneInt:hanging-string-ward-06-rosary-string-small-half": [
+    "Whiteward - Rosary Cache #2"
+  ],
+  "sceneInt:rosary-cache-belltown-04-rosary-cache-bell-ground": [
+    "Bellhart - Rosary Cache #3"
+  ],
+  "sceneInt:rosary-cache-belltown-07-rosary-cache-hang-bell": [
+    "Bellhart - Rosary Cache #4"
+  ],
+  "sceneInt:rosary-cache-belltown-basement-03-rosary-cache-bell-ground": [
+    "Bellhart - Rosary Cache #6"
+  ],
+  "sceneInt:rosary-cache-belltown-basement-03-rosary-cache-bell-ground-1": [
+    "Bellhart - Rosary Cache #5"
+  ],
+  "sceneInt:rosary-cache-belltown-basement-03-rosary-cache-hang-bell": [
+    "Bellhart - Rosary Cache #7"
+  ],
+  "sceneInt:rosary-cache-bellway-peak-02-rosary-cache-hang": [
+    "Mount Fay - Rosary Cache #4"
+  ],
+  "sceneInt:rosary-cache-bone-01b-rosary-shrine-small": [
+    "The Marrow (Mosshome Basement) - Rosary Dish"
+  ],
+  "sceneInt:rosary-cache-bone-10-rosary-shrine-small": [
+    "The Marrow (Flea Caravan) - Rosary Dish"
+  ],
+  "sceneInt:rosary-cache-bonetown-rosary-shrine-small": [
+    "Bone Bottom - Rosary Dish"
+  ],
+  "sceneInt:rosary-cache-greymoor-07-rosary-shrine-small": [
+    "Greymoor - Rosary Dish"
+  ],
+  "sceneInt:rosary-cache-library-04-rosary-bucket-library": [
+    "Whispering Vaults - Rosary Cache #1"
+  ],
+  "sceneInt:rosary-cache-library-06-rosary-bucket-library": [
+    "Whispering Vaults - Rosary Cache #4"
+  ],
+  "sceneInt:rosary-cache-library-07-rosary-cache-bell-ground": [
+    "Whispering Vaults - Rosary Cache #5"
+  ],
+  "sceneInt:shell-fossil-abyss-03-shell-shard-fossil-tiny-bumpy": [
+    "The Abyss - Shell Shard Cache #3"
+  ],
+  "sceneInt:shell-fossil-abyss-03-shell-shard-fossil-tiny-egg": [
+    "The Abyss - Shell Shard Cache #1"
+  ],
+  "sceneInt:shell-fossil-abyss-03-shell-shard-fossil-tiny-front": [
+    "The Abyss - Shell Shard Cache #2"
+  ],
+  "sceneInt:shell-fossil-abyss-03-shell-shard-fossil-tiny-front-1": [
+    "The Abyss - Shell Shard Cache #4"
+  ],
+  "sceneInt:shell-fossil-abyss-05-shell-shard-fossil-mid-variant": [
+    "The Abyss - Shell Shard Cache #5"
+  ],
+  "sceneInt:shell-fossil-abyss-05-shell-shard-fossil-tiny-bumpy": [
+    "The Abyss - Shell Shard Cache #8"
+  ],
+  "sceneInt:shell-fossil-abyss-05-shell-shard-fossil-tiny-egg": [
+    "The Abyss - Shell Shard Cache #7"
+  ],
+  "sceneInt:shell-fossil-abyss-05-shell-shard-fossil-tiny-egg-1": [
+    "The Abyss - Shell Shard Cache #6"
+  ],
+  "sceneInt:shell-fossil-abyss-05-shell-shard-fossil-tiny-front": [
+    "The Abyss - Shell Shard Cache #9"
+  ],
+  "sceneInt:shell-fossil-ant-02-shell-shard-fossil-tiny-egg": [
+    "Hunter's March - Shell Shard Cache #2"
+  ],
+  "sceneInt:shell-fossil-ant-02-shell-shard-fossil-tiny-front": [
+    "Hunter's March - Shell Shard Cache #1"
+  ],
+  "sceneInt:shell-fossil-ant-04-ant-shell-shard-string-1": [
+    "Hunter's March - Shell Shard Cache #4"
+  ],
+  "sceneInt:shell-fossil-ant-04-ant-shell-shard-string-2": [
+    "Hunter's March - Shell Shard Cache #3"
+  ],
+  "sceneInt:shell-fossil-ant-merchant-ant-shell-shard-string": [
+    "Hunter's March - Shell Shard Cache #5"
+  ],
+  "sceneInt:shell-fossil-ant-merchant-ant-shell-shard-string-1": [
+    "Hunter's March - Shell Shard Cache #7"
+  ],
+  "sceneInt:shell-fossil-ant-merchant-ant-shell-shard-string-2": [
+    "Hunter's March - Shell Shard Cache #6"
+  ],
+  "sceneInt:shell-fossil-ant-merchant-ant-shell-shard-string-3": [
+    "Hunter's March - Shell Shard Cache #8"
+  ],
+  "sceneInt:shell-fossil-aqueduct-01-shell-shard-fossil-tiny-egg": [
+    "Putrified Ducts - Shell Shard Cache #1"
+  ],
+  "sceneInt:shell-fossil-aqueduct-01-shell-shard-fossil-tiny-front": [
+    "Putrified Ducts - Shell Shard Cache #2"
+  ],
+  "sceneInt:shell-fossil-aqueduct-04-shell-shard-fossil-tiny-egg": [
+    "Putrified Ducts - Shell Shard Cache #7"
+  ],
+  "sceneInt:shell-fossil-aqueduct-04-shell-shard-fossil-tiny-egg-1": [
+    "Putrified Ducts - Shell Shard Cache #4"
+  ],
+  "sceneInt:shell-fossil-aqueduct-04-shell-shard-fossil-tiny-egg-2": [
+    "Putrified Ducts - Shell Shard Cache #3"
+  ],
+  "sceneInt:shell-fossil-aqueduct-04-shell-shard-fossil-tiny-front": [
+    "Putrified Ducts - Shell Shard Cache #6"
+  ],
+  "sceneInt:shell-fossil-aqueduct-04-shell-shard-fossil-tiny-front-1": [
+    "Putrified Ducts - Shell Shard Cache #5"
+  ],
+  "sceneInt:shell-fossil-aqueduct-05-shell-shard-fossil-dustpen-short": [
+    "Putrified Ducts - Shell Shard Cache #10"
+  ],
+  "sceneInt:shell-fossil-aqueduct-05-shell-shard-fossil-dustpen-tall": [
+    "Putrified Ducts - Shell Shard Cache #11"
+  ],
+  "sceneInt:shell-fossil-aqueduct-05-shell-shard-fossil-dustpen-tall-1": [
+    "Putrified Ducts - Shell Shard Cache #9"
+  ],
+  "sceneInt:shell-fossil-aqueduct-05-shell-shard-fossil-dustpen-tall-2": [
+    "Putrified Ducts - Shell Shard Cache #8"
+  ],
+  "sceneInt:shell-fossil-arborium-06-shell-shard-fossil-coral-conch": [
+    "Memorium - Shell Shard Cache #1"
+  ],
+  "sceneInt:shell-fossil-arborium-06-shell-shard-fossil-coral-conch-1": [
+    "Memorium - Shell Shard Cache #2"
+  ],
+  "sceneInt:shell-fossil-bone-01-shell-shard-fossil-tiny-egg": [
+    "The Marrow - Shell Shard Cache #1"
+  ],
+  "sceneInt:shell-fossil-bone-04-shell-shard-fossil-tiny-front-2": [
+    "The Marrow - Shell Shard Cache #2"
+  ],
+  "sceneInt:shell-fossil-bone-04-shell-shard-fossil-tiny-front-3": [
+    "The Marrow - Shell Shard Cache #3"
+  ],
+  "sceneInt:shell-fossil-bone-07-shell-shard-fossil-large-uni": [
+    "The Marrow - Shell Shard Cache #4"
+  ],
+  "sceneInt:shell-fossil-bone-14-shell-shard-fossil-tiny-bumpy": [
+    "The Marrow - Shell Shard Cache #5"
+  ],
+  "sceneInt:shell-fossil-bone-14-shell-shard-fossil-tiny-front": [
+    "The Marrow - Shell Shard Cache #6"
+  ],
+  "sceneInt:shell-fossil-bone-east-02b-shell-shard-fossil-mid": [
+    "Far Fields - Entrance - Memorial Shard Statue"
+  ],
+  "sceneInt:shell-fossil-bone-east-13-shell-shard-fossil-dock-1": [
+    "Deep Docks - ever heard of Firewalking? shell shard"
+  ],
+  "sceneInt:shell-fossil-bone-east-13-shell-shard-fossil-dock-2": [
+    "Deep Docks - ouch my feet shell shard"
+  ],
+  "sceneInt:shell-fossil-bone-east-13-shell-shard-fossil-dock-3": [
+    "Deep Docks - floor is lava shell shard"
+  ],
+  "sceneInt:shell-fossil-bone-east-18-ant-shell-shard-string": [
+    "Far Fields - Shell Shard Cache #3"
+  ],
+  "sceneInt:shell-fossil-bone-east-18-ant-shell-shard-string-1": [
+    "Far Fields - Shell Shard Cache #2"
+  ],
+  "sceneInt:shell-fossil-bone-east-24-shell-shard-fossil-mid-variant": [
+    "Far Fields - Deep Entrance - Curveclaw Reserve"
+  ],
+  "sceneInt:shell-fossil-bone-east-24-shell-shard-fossil-tiny-bumpy": [
+    "Far Fields - Deep Entrance -Cage Materials"
+  ],
+  "sceneInt:shell-fossil-bone-east-24-shell-shard-fossil-tiny-egg": [
+    "Far Fields - Deep Entrance Skarr Sentinel's Trap Shards"
+  ],
+  "sceneInt:shell-fossil-bone-east-24-shell-shard-fossil-tiny-front": [
+    "Far Fields - Deep Entrance Skarr Gate Watch Spears"
+  ],
+  "sceneInt:shell-fossil-bonetown-shell-shard-fossil-big": [
+    "Bone Bottom Icon of Hope Statue"
+  ],
+  "sceneInt:shell-fossil-coral-02-shell-shard-fossil-tiny-bumpy": [
+    "Blasted Steps - Shell Shard Cache #2"
+  ],
+  "sceneInt:shell-fossil-coral-02-shell-shard-fossil-tiny-egg": [
+    "Blasted Steps - Shell Shard Cache #3"
+  ],
+  "sceneInt:shell-fossil-coral-02-shell-shard-fossil-tiny-front": [
+    "Blasted Steps - Shell Shard Cache #1"
+  ],
+  "sceneInt:shell-fossil-coral-24-shell-shard-fossil-tiny-bumpy": [
+    "Sands of Karak - Shell Shard Cache #1"
+  ],
+  "sceneInt:shell-fossil-coral-24-shell-shard-fossil-tiny-egg": [
+    "Sands of Karak - Shell Shard Cache #2"
+  ],
+  "sceneInt:shell-fossil-coral-27-shell-shard-fossil-tiny-egg": [
+    "Sands of Karak - Shell Shard Cache #4"
+  ],
+  "sceneInt:shell-fossil-coral-27-shell-shard-fossil-tiny-front": [
+    "Sands of Karak - Shell Shard Cache #3"
+  ],
+  "sceneInt:shell-fossil-coral-36-shell-shard-fossil-beast": [
+    "Blasted Steps - Shell Shard Cache #4"
+  ],
+  "sceneInt:shell-fossil-coral-36-shell-shard-fossil-tiny-egg": [
+    "Blasted Steps - Shell Shard Cache #5"
+  ],
+  "sceneInt:shell-fossil-coral-38-shell-shard-fossil-tiny-egg": [
+    "Sands of Karak - Shell Shard Cache #6"
+  ],
+  "sceneInt:shell-fossil-coral-38-shell-shard-fossil-tiny-front": [
+    "Sands of Karak - Shell Shard Cache #8"
+  ],
+  "sceneInt:shell-fossil-coral-38-shell-shard-fossil-tiny-front-1": [
+    "Sands of Karak - Shell Shard Cache #7"
+  ],
+  "sceneInt:shell-fossil-coral-38-shell-shard-fossil-tiny-front-2": [
+    "Sands of Karak - Shell Shard Cache #5"
+  ],
+  "sceneInt:shell-fossil-coral-40-shell-shard-fossil-coral-conch": [
+    "Sands of Karak - Shell Shard Cache #9"
+  ],
+  "sceneInt:shell-fossil-coral-40-shell-shard-fossil-coral-conch-1": [
+    "Sands of Karak - Shell Shard Cache #10"
+  ],
+  "sceneInt:shell-fossil-coral-41-shell-shard-fossil-coral-conch": [
+    "Sands of Karak - Shell Shard Cache #11"
+  ],
+  "sceneInt:shell-fossil-cradle-03-shell-shard-fossil-mid-variant": [
+    "The Cradle - Shell Shard Cache"
+  ],
+  "sceneInt:shell-fossil-dock-01-song-shard-barrel": [
+    "Deep Docks - Shell Shard Cache #4"
+  ],
+  "sceneInt:shell-fossil-dock-02-song-shard-barrel": [
+    "Deep Docks - Smokerock Sifter's beloved shell shard"
+  ],
+  "sceneInt:shell-fossil-dock-02b-shell-shard-fossil-tiny-bumpy": [
+    "Deep Docks - Shell Shard Cache #6"
+  ],
+  "sceneInt:shell-fossil-dock-02b-shell-shard-fossil-tiny-egg": [
+    "Deep Docks - Shell Shard Cache #9"
+  ],
+  "sceneInt:shell-fossil-dock-02b-shell-shard-fossil-tiny-front": [
+    "Deep Docks - Shell Shard Cache #7"
+  ],
+  "sceneInt:shell-fossil-dock-02b-song-shard-barrel": [
+    "Deep Docks - Shell Shard Cache #8"
+  ],
+  "sceneInt:shell-fossil-dust-03-shell-shard-fossil-tiny-bumpy": [
+    "Sinner's Road - A Few More Spare Shards In The Muckroach Kennel Attic"
+  ],
+  "sceneInt:shell-fossil-dust-03-shell-shard-fossil-tiny-egg": [
+    "Sinner's Road - Last Few Spare Shards In The Muckroach Kennel Attic"
+  ],
+  "sceneInt:shell-fossil-dust-03-shell-shard-fossil-tiny-front": [
+    "Sinner's Road - A Few Spare Shards In The Muckroach Kennel Attic"
+  ],
+  "sceneInt:shell-fossil-dust-04-shell-shard-fossil-tiny-bumpy-1": [
+    "Sinner's Road - Shell Shards Lugoli Probably Threw Out: The Second"
+  ],
+  "sceneInt:shell-fossil-dust-04-shell-shard-fossil-tiny-front": [
+    "Sinner's Road - Shell Shards Lugoli Probably Threw Out: The First"
+  ],
+  "sceneInt:shell-fossil-dust-05-shell-shard-fossil-tiny-egg": [
+    "Sinner's Road - Right Shards Below Mist Entrance"
+  ],
+  "sceneInt:shell-fossil-dust-05-shell-shard-fossil-tiny-front": [
+    "Sinner's Road - Left Shards Below Mist Entrance"
+  ],
+  "sceneInt:shell-fossil-greymoor-16-shell-shard-fossil-tiny-bumpy": [
+    "Greymoor - The other Shell Shard Cache in the pit with the fat fuck"
+  ],
+  "sceneInt:shell-fossil-greymoor-16-shell-shard-fossil-tiny-egg-1": [
+    "Greymoor - Shell Shard Cache next to the pit with with fat fuck"
+  ],
+  "sceneInt:shell-fossil-greymoor-17-shell-shard-fossil-tiny-egg-1": [
+    "Greymoor - the other other other Shell Shard Cache of the silver room"
+  ],
+  "sceneInt:shell-fossil-greymoor-17-shell-shard-fossil-tiny-egg-3": [
+    "Greymoor - the other Shell Shard Cache of the silver room"
+  ],
+  "sceneInt:shell-fossil-greymoor-17-shell-shard-fossil-tiny-front": [
+    "Greymoor - Shell Shard Cache of the silver room"
+  ],
+  "sceneInt:shell-fossil-greymoor-17-shell-shard-fossil-tiny-front-1": [
+    "Greymoor - the other other Shell Shard Cache of the silver room"
+  ],
+  "sceneInt:shell-fossil-greymoor-17-shell-shard-fossil-tiny-front-2": [
+    "Greymoor - the other other other other Shell Shard Cache of the silver room idk why so many"
+  ],
+  "sceneInt:shell-fossil-hang-09-song-shard-under-chest": [
+    "Cogfly Room - cogfly bones"
+  ],
+  "sceneInt:shell-fossil-hang-15-song-shard-under-chest": [
+    "High Halls - a small room's Maestro remains"
+  ],
+  "sceneInt:shell-fossil-library-07-song-shard-under-chest": [
+    "Whispering Vaults - Shell Shard Cache #1"
+  ],
+  "sceneInt:shell-fossil-library-11b-shell-shard-fossil-tiny-bumpy": [
+    "Underworks - Shell Shard Cache #6"
+  ],
+  "sceneInt:shell-fossil-library-11b-shell-shard-fossil-tiny-egg": [
+    "Underworks - Shell Shard Cache #3"
+  ],
+  "sceneInt:shell-fossil-library-11b-shell-shard-fossil-tiny-egg-2": [
+    "Underworks - Shell Shard Cache #5"
+  ],
+  "sceneInt:shell-fossil-library-11b-shell-shard-fossil-tiny-front": [
+    "Underworks - Shell Shard Cache #4"
+  ],
+  "sceneInt:shell-fossil-library-11b-song-shard-barrel": [
+    "Underworks - Shell Shard Cache #2"
+  ],
+  "sceneInt:shell-fossil-library-11b-song-shard-barrel-1": [
+    "Underworks - Shell Shard Cache #1"
+  ],
+  "sceneInt:shell-fossil-library-12-shell-shard-fossil-dustpen-short": [
+    "Underworks - Shell Shard Cache #7"
+  ],
+  "sceneInt:shell-fossil-library-12-shell-shard-fossil-dustpen-tall": [
+    "Underworks - Shell Shard Cache #8"
+  ],
+  "sceneInt:shell-fossil-library-12-shell-shard-fossil-tiny-egg": [
+    "Underworks - Shell Shard Cache #9"
+  ],
+  "sceneInt:shell-fossil-library-12-shell-shard-fossil-tiny-front": [
+    "Underworks - Shell Shard Cache #10"
+  ],
+  "sceneInt:shell-fossil-library-12b-song-shard-under-chest": [
+    "Underworks - Shell Shard Cache #11"
+  ],
+  "sceneInt:shell-fossil-library-13-song-shard-barrel": [
+    "Whispering Vaults - Trobio's bone pile"
+  ],
+  "sceneInt:shell-fossil-mosstown-03-shell-shard-fossil-tiny-bumpy": [
+    "Shell Shard Cache: Greyroots Diddy Basement 1"
+  ],
+  "sceneInt:shell-fossil-mosstown-03-shell-shard-fossil-tiny-egg": [
+    "Shell Shard Cache: Greyroots Diddy Basement 3"
+  ],
+  "sceneInt:shell-fossil-mosstown-03-shell-shard-fossil-tiny-front": [
+    "Shell Shard Cache: Greyroots Diddy Basement 2"
+  ],
+  "sceneInt:shell-fossil-peak-01-shell-shard-fossil-tiny-bumpy-1": [
+    "Mount Fay - Shell Shard Cache #1"
+  ],
+  "sceneInt:shell-fossil-peak-01-shell-shard-fossil-tiny-egg": [
+    "Mount Fay - Shell Shard Cache #2"
+  ],
+  "sceneInt:shell-fossil-peak-06-shell-shard-fossil-tiny-egg": [
+    "Mount Fay - Shell Shard Cache #3"
+  ],
+  "sceneInt:shell-fossil-peak-06-shell-shard-fossil-tiny-front": [
+    "Mount Fay - Shell Shard Cache #4"
+  ],
+  "sceneInt:shell-fossil-peak-07-shell-shard-fossil-tiny-bumpy": [
+    "Mount Fay - Shell Shard Cache #7"
+  ],
+  "sceneInt:shell-fossil-peak-07-shell-shard-fossil-tiny-egg": [
+    "Mount Fay - Shell Shard Cache #6"
+  ],
+  "sceneInt:shell-fossil-peak-07-shell-shard-fossil-tiny-front": [
+    "Mount Fay - Shell Shard Cache #5"
+  ],
+  "sceneInt:shell-fossil-room-forge-song-shard-barrel": [
+    "Deep Docks - Forge daughter's bone scraps"
+  ],
+  "sceneInt:shell-fossil-shadow-10-shell-shard-fossil-tiny-egg": [
+    "Bilewater - Shell Shard Cache #1"
+  ],
+  "sceneInt:shell-fossil-shadow-10-shell-shard-fossil-tiny-front": [
+    "Bilewater - Shell Shard Cache #2"
+  ],
+  "sceneInt:shell-fossil-shadow-11-shell-shard-fossil-tiny-bumpy": [
+    "Bilewater - Shell Shard Cache #3"
+  ],
+  "sceneInt:shell-fossil-shadow-11-shell-shard-fossil-tiny-egg": [
+    "Bilewater - Shell Shard Cache #4"
+  ],
+  "sceneInt:shell-fossil-shadow-25-shell-shard-fossil-mid-variant": [
+    "Bilewater - First Third Of The Shards In A Mothed Up Bilewater Closet"
+  ],
+  "sceneInt:shell-fossil-shadow-25-shell-shard-fossil-tiny-egg": [
+    "Bilewater - Second Third Of The Shards In A Mothed Up Bilewater Closet"
+  ],
+  "sceneInt:shell-fossil-shadow-25-shell-shard-fossil-tiny-front": [
+    "Bilewater - Third Third Of The Shards In A Mothed Up Bilewater Closet"
+  ],
+  "sceneInt:shell-fossil-shellwood-01-shell-shard-fossil-tiny-bumpy": [
+    "Shell shard Cache: Outside Longpin 1"
+  ],
+  "sceneInt:shell-fossil-shellwood-01-shell-shard-fossil-tiny-bumpy-1": [
+    "Shell shard Cache: Outside Longpin 3"
+  ],
+  "sceneInt:shell-fossil-shellwood-01-shell-shard-fossil-tiny-front": [
+    "Shell shard Cache: Outside Longpin 2"
+  ],
+  "sceneInt:shell-fossil-shellwood-25-shell-shard-fossil-tiny-egg-1": [
+    "Shellwood - Shell Shard Cache #12"
+  ],
+  "sceneInt:shell-fossil-slab-05-shell-shard-fossil-tiny-egg": [
+    "The Slab - Shell Shard Cache #1"
+  ],
+  "sceneInt:shell-fossil-slab-05-shell-shard-fossil-tiny-front": [
+    "The Slab - Shell Shard Cache #2"
+  ],
+  "sceneInt:shell-fossil-slab-05-shell-shard-fossil-tiny-front-1": [
+    "The Slab - Shell Shard Cache #3"
+  ],
+  "sceneInt:shell-fossil-slab-12-shell-shard-fossil-tiny-bumpy": [
+    "The Slab - Shell Shard Cache #5"
+  ],
+  "sceneInt:shell-fossil-slab-12-shell-shard-fossil-tiny-egg": [
+    "The Slab - Shell Shard Cache #4"
+  ],
+  "sceneInt:shell-fossil-slab-18-shell-shard-fossil-tiny-bumpy": [
+    "The Slab - Shell Shard Cache #6"
+  ],
+  "sceneInt:shell-fossil-slab-18-shell-shard-fossil-tiny-front": [
+    "The Slab - Shell Shard Cache #7"
+  ],
+  "sceneInt:shell-fossil-song-01-song-shard-barrel": [
+    "Below Ventrica - worker's remains"
+  ],
+  "sceneInt:shell-fossil-tut-01-shell-shard-fossil-large-uni": [
+    "Moss Grotto - Shell Shard Cache #1"
+  ],
+  "sceneInt:shell-fossil-tut-01b-shell-shard-fossil-mid-1": [
+    "Moss Grotto - Shell Shard Cache #2"
+  ],
+  "sceneInt:shell-fossil-tut-01b-shell-shard-fossil-tiny-egg": [
+    "Moss Grotto - Shell Shard Cache #3"
+  ],
+  "sceneInt:shell-fossil-tut-01b-shell-shard-fossil-tiny-front": [
+    "Moss Grotto - Shell Shard Cache #4"
+  ],
+  "sceneInt:shell-fossil-tut-02-shell-shard-fossil-tiny-bumpy": [
+    "Moss Grotto - Shell Shard Cache #7"
+  ],
+  "sceneInt:shell-fossil-tut-02-shell-shard-fossil-tiny-egg": [
+    "Moss Grotto - Shell Shard Cache #6"
+  ],
+  "sceneInt:shell-fossil-tut-02-shell-shard-fossil-tiny-front": [
+    "Moss Grotto - Shell Shard Cache #5"
+  ],
+  "sceneInt:shell-fossil-under-03b-song-shard-under-chest": [
+    "Underworks Sawblade Scraps Pile"
+  ],
+  "sceneInt:shell-fossil-under-04-song-shard-under-chest": [
+    "Underworks Funny Snappy Platform Shards"
+  ],
+  "sceneInt:shell-fossil-under-07c-song-shard-under-chest-1": [
+    "Underworks Sawblade's Hard Earned Shell Shards"
+  ],
+  "sceneInt:shell-fossil-under-08-song-shard-under-chest": [
+    "Underworks - Shell Shard Cache #15"
+  ],
+  "sceneInt:shell-fossil-under-17-song-shard-under-chest": [
+    "Underworks - Shell Shard Cache #16"
+  ],
+  "sceneInt:shell-fossil-under-27-song-shard-barrel": [
+    "Grand Gate - Shell Shard Cache"
+  ],
+  "sceneInt:shell-fossil-wisp-09-shell-shard-fossil-mid-variant": [
+    "Wisp Thicket - Shell Shard Cache #4"
+  ],
+  "sceneInt:shell-fossil-wisp-09-shell-shard-fossil-tiny-bumpy": [
+    "Wisp Thicket - Shell Shard Cache #7"
+  ],
+  "sceneInt:shell-fossil-wisp-09-shell-shard-fossil-tiny-bumpy-1": [
+    "Wisp Thicket - Shell Shard Cache #3"
+  ],
+  "sceneInt:shell-fossil-wisp-09-shell-shard-fossil-tiny-egg": [
+    "Wisp Thicket - Shell Shard Cache #6"
+  ],
+  "sceneInt:shell-fossil-wisp-09-shell-shard-fossil-tiny-egg-1": [
+    "Wisp Thicket - Shell Shard Cache #5"
+  ],
+  "sceneInt:shell-fossil-wisp-09-shell-shard-fossil-tiny-egg-2": [
+    "Wisp Thicket - Shell Shard Cache #1"
+  ],
+  "sceneInt:shell-fossil-wisp-09-shell-shard-fossil-tiny-egg-3": [
+    "Wisp Thicket - Shell Shard Cache #2"
+  ],
+  "tool:blue-claw-mirror": ["Claw Mirror"],
+  "tool:blue-claw-mirrors": ["Dark Mirror"],
+  "tool:blue-druids-eye": ["Druid's Eye"],
+  "tool:blue-druids-eyes": ["Druid's Eyes"],
+  "tool:blue-egg-of-flealia": ["Egg of Flealia"],
+  "tool:blue-fractured-mask": ["Fractured Mask"],
+  "tool:blue-injector-band": ["Injector Band"],
+  "tool:blue-longclaw": ["Longclaw"],
+  "tool:blue-magma-bell": ["Magma Bell"],
+  "tool:blue-memory-crystal": ["Memory Crystal"],
+  "tool:blue-multibinder": ["Multibinder"],
+  "tool:blue-pin-badge": ["Pin Badge"],
+  "tool:blue-pollip-pouch": ["Pollip Pouch"],
+  "tool:blue-quick-sling": ["Quick Sling"],
+  "tool:blue-reserve-bind": ["Reserve Bind"],
+  "tool:blue-sawtooth-circlet": ["Sawtooth Circlet"],
+  "tool:blue-snitch-pick": ["Snitch Pick"],
+  "tool:blue-spool-extender": ["Songclave Shop - Spool Extender"],
+  "tool:blue-volt-filament": ["Volt Filament"],
+  "tool:blue-warding-bell": ["Warding Bell"],
+  "tool:blue-weavelight": ["Weavelight"],
+  "tool:blue-wispfire-lantern": ["Wispfire Lantern"],
+  "tool:blue-wreath-of-purity": ["Wreath of Purity"],
+  "tool:crest-architect": ["Crest: Architect"],
+  "tool:crest-beast": ["Crest: Beast"],
+  "tool:crest-hunter": ["Crest: Hunter"],
+  "tool:crest-reaper": ["Crest: Reaper"],
+  "tool:crest-shaman": ["Crest: Shaman"],
+  "tool:crest-wanderer": ["Crest: Wanderer"],
+  "tool:crest-witch": ["Crest: Witch"],
+  "tool:cross-stitch": ["Cross Stitch"],
+  "tool:pale-nails": ["Pale Nails"],
+  "tool:red-cogfly": ["Cogfly"],
+  "tool:red-cogwork-wheel": ["Cogwork Wheel"],
+  "tool:red-conchcutter": ["Conchcutter"],
+  "tool:red-curveclaw": ["Curveclaw"],
+  "tool:red-curveclaw-upgrade": ["Curvesickle"],
+  "tool:red-delvers-drill": ["Delver's Drill"],
+  "tool:red-flea-brew": ["Flea Brew"],
+  "tool:red-flintslate": ["Flintslate"],
+  "tool:red-longpin": ["Longpin"],
+  "tool:red-pimpillo": ["Pimpillo"],
+  "tool:red-plasmium-phial": ["Plasmium Phial"],
+  "tool:red-rosary-cannon": ["Rosary Cannon"],
+  "tool:red-silkshot-architect": ["Silkshot (Twelfth Architect)"],
+  "tool:red-silkshot-forge": ["Silkshot (Forge Daughter)"],
+  "tool:red-silkshot-weaver": ["Silkshot (Original)"],
+  "tool:red-sting-shard": ["Sting Shard"],
+  "tool:red-straight-pin": ["Straight Pin"],
+  "tool:red-tacks": ["Tacks"],
+  "tool:red-threefold-pin": ["Threefold Pin"],
+  "tool:red-throwing-ring": ["Throwing Ring"],
+  "tool:red-voltvessels": ["Voltvessels"],
+  "tool:rune-rage": ["Rune Rage"],
+  "tool:sharpdart": ["Sharpdart"],
+  "tool:silkspear": ["Silkspear"],
+  "tool:thread-storm": ["Thread Storm"],
+  "tool:yellow-ascendants-grip": ["Songclave Shop - Ascendant's Grip"],
+  "tool:yellow-barbed-bracelet": ["Barbed Bracelet"],
+  "tool:yellow-compass": ["Compass"],
+  "tool:yellow-dead-bugs-purse": ["Dead Bug's Purse"],
+  "tool:yellow-magnetite-brooch": [
     "Bone Bottom Shop - Magnetite Brooch (Grindle in Act 3)"
   ],
-  "yellow-magnetite-dice": ["Magnetite Dice"],
-  "yellow-scuttlebrace": ["Scuttlebrace"],
-  "yellow-shard-pendant": ["Shard Pendant"],
-  "yellow-shell-satchel": ["Shell Satchel"],
-  "yellow-silkspeed-anklets": ["Silkspeed Anklets"],
-  "yellow-spider-strings": ["Songclave Shop - Spider Strings"],
-  "yellow-thiefs-mark": ["Thief's Mark"],
-  "yellow-weighted-belt": ["Weighted Belt"],
-  "yuma": ["Journal Completion: Yuma"],
-  "yumama": ["Journal Completion: Yumama"]
+  "tool:yellow-magnetite-dice": ["Magnetite Dice"],
+  "tool:yellow-scuttlebrace": ["Scuttlebrace"],
+  "tool:yellow-shard-pendant": ["Shard Pendant"],
+  "tool:yellow-shell-satchel": ["Shell Satchel"],
+  "tool:yellow-silkspeed-anklets": ["Silkspeed Anklets"],
+  "tool:yellow-spider-strings": ["Songclave Shop - Spider Strings"],
+  "tool:yellow-thiefs-mark": ["Thief's Mark"],
+  "tool:yellow-weighted-belt": ["Weighted Belt"]
 }

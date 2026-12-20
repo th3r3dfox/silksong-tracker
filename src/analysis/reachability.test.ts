@@ -8,8 +8,8 @@ import { ALL_ITEMS, getItemKey } from "./items.ts";
 import { logicSchema } from "./logic-schema.ts";
 import { getOutOfReachItemKeys } from "./reachability.ts";
 
-const ITEM_IDS: ReadonlySet<string> = new Set(
-  ALL_ITEMS.flatMap((item) => [item.id, getItemKey(item)]),
+const ITEM_KEYS: ReadonlySet<string> = new Set(
+  ALL_ITEMS.map((item) => getItemKey(item)),
 );
 
 function getKey(id: string): string {
@@ -25,9 +25,9 @@ describe("logic data", () => {
     expect(logicSchema.parse(logicJSON)).toStrictEqual(logicJSON);
   });
 
-  test("location map keys are tracker items", () => {
+  test("location map keys are tracker item keys", () => {
     const unknown = Object.keys(locationsJSON).filter(
-      (id) => !ITEM_IDS.has(id),
+      (key) => !ITEM_KEYS.has(key),
     );
     expect(unknown).toStrictEqual([]);
   });
@@ -36,8 +36,8 @@ describe("logic data", () => {
     expect(Object.keys(evidenceJSON)).toStrictEqual(Object.keys(leavesJSON));
   });
 
-  test("leaf items are tracker items", () => {
-    const ids = Object.values(leavesJSON).flatMap((leaf) => [
+  test("leaf items are tracker item keys", () => {
+    const keys = Object.values(leavesJSON).flatMap((leaf) => [
       ...("items" in leaf ? leaf.items : []),
       ...("anyOf" in leaf
         ? leaf.anyOf.flatMap((member) =>
@@ -45,7 +45,9 @@ describe("logic data", () => {
           )
         : []),
     ]);
-    const unknown = ids.filter((id) => id === undefined || !ITEM_IDS.has(id));
+    const unknown = keys.filter(
+      (key) => key === undefined || !ITEM_KEYS.has(key),
+    );
     expect(unknown).toStrictEqual([]);
   });
 });

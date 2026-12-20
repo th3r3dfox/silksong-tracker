@@ -1,81 +1,81 @@
 {
   "Architect's Key": {
-    "items": ["key-architect"]
+    "items": ["flag:key-architect"]
   },
   "Architect's Melody": {
     "playerDataBool": "HasMelodyArchitect"
   },
   "Bell: Bellhart": {
-    "items": ["bench-belltown-shrine-1"]
+    "items": ["flag:bench-belltown-shrine-1"]
   },
   "Bell: Deep Docks": {
-    "items": ["bench-bellshrine-05-1"]
+    "items": ["flag:bench-bellshrine-05-1"]
   },
   "Bell: Greymoor": {
-    "items": ["bench-bellshrine-02-1"]
+    "items": ["flag:bench-bellshrine-02-1"]
   },
   "Bell: Shellwood": {
-    "items": ["bench-bellshrine-03-1"]
+    "items": ["flag:bench-bellshrine-03-1"]
   },
   "Bell: The Marrow": {
-    "items": ["bench-bellshrine-1"]
+    "items": ["flag:bench-bellshrine-1"]
   },
   "Bellway: Bellhart": {
-    "items": ["station-belltown"]
+    "items": ["flag:station-belltown"]
   },
   "Bellway: Bilewater": {
-    "items": ["station-shadow"]
+    "items": ["flag:station-shadow"]
   },
   "Bellway: Blasted Steps": {
-    "items": ["station-coraltower"]
+    "items": ["flag:station-coraltower"]
   },
   "Bellway: Deep Docks": {
-    "items": ["station-docks"]
+    "items": ["flag:station-docks"]
   },
   "Bellway: Far Fields": {
-    "items": ["station-boneforest-east"]
+    "items": ["flag:station-boneforest-east"]
   },
   "Bellway: Grand Bellway": {
-    "items": ["station-city"]
+    "items": ["flag:station-city"]
   },
   "Bellway: Greymoor": {
-    "items": ["station-greymoor"]
+    "items": ["flag:station-greymoor"]
   },
   "Bellway: Putrified Ducts": {
-    "items": ["station-aqueduct"]
+    "items": ["flag:station-aqueduct"]
   },
   "Bellway: Shellwood": {
-    "items": ["station-shellwood"]
+    "items": ["flag:station-shellwood"]
   },
   "Bellway: The Slab": {
-    "items": ["station-peak"]
+    "items": ["flag:station-peak"]
   },
   "Blue Vesticrest": {
     "playerDataBool": "UnlockedExtraBlueSlot"
   },
   "Broodmother's Eye": {
-    "items": ["materium-broodmother-remains"]
+    "items": ["materium:materium-broodmother-remains"]
   },
   "Clawline": {
-    "items": ["ability-clawline"]
+    "items": ["flag:ability-clawline"]
   },
   "Clawline (Left)": {
-    "items": ["ability-clawline"]
+    "items": ["flag:ability-clawline"]
   },
   "Clawline (Right)": {
-    "items": ["ability-clawline"]
+    "items": ["flag:ability-clawline"]
   },
   "Cling Grip": {
-    "items": ["ability-cling-grip"]
+    "items": ["flag:ability-cling-grip"]
   },
   "Cling Grip (Left)": {
-    "items": ["ability-cling-grip"]
+    "items": ["flag:ability-cling-grip"]
   },
   "Cling Grip (Right)": {
-    "items": ["ability-cling-grip"]
+    "items": ["flag:ability-cling-grip"]
   },
   "Cogfly": {
-    "items": ["red-cogfly"]
+    "items": ["tool:red-cogfly"]
   },
   "Cogheart Piece": {
     "anyOf": [
@@ -83,33 +83,33 @@
         "collectable": "Cog Heart Pieces"
       },
       {
-        "items": ["second_sentinel"],
+        "items": ["flag:second_sentinel"],
         "scale": 3
       }
     ]
   },
   "Cogwork Wheel": {
-    "items": ["red-cogwork-wheel"]
+    "items": ["tool:red-cogwork-wheel"]
   },
   "Conchcutter": {
-    "items": ["red-conchcutter"]
+    "items": ["tool:red-conchcutter"]
   },
   "Conductor's Melody": {
     "playerDataBool": "HasMelodyConductor"
   },
   "Conjoined Heart": {
-    "items": ["clover-heart", "materium-clover-heart"]
+    "items": ["relic:clover-heart", "materium:materium-clover-heart"]
   },
   "Craftmetal": {
     "items": [
-      "craftmetal-bonebottom",
-      "craftmetal-bone-07",
-      "craftmetal-dock-03",
-      "craftmetal-coral-32",
-      "craftmetal-merchant-enclave",
-      "craftmetal-wisp-05",
-      "craftmetal-under-19b",
-      "craftmetal-aqueduct-05"
+      "flag:craftmetal-bonebottom",
+      "sceneBool:craftmetal-bone-07",
+      "sceneBool:craftmetal-dock-03",
+      "sceneBool:craftmetal-coral-32",
+      "flag:craftmetal-merchant-enclave",
+      "sceneBool:craftmetal-wisp-05",
+      "sceneBool:craftmetal-under-19b",
+      "sceneBool:craftmetal-aqueduct-05"
     ]
   },
   "Craw Summons": {
@@ -183,49 +183,49 @@
     }
   },
   "Crest: Architect": {
-    "items": ["crest-architect"]
+    "items": ["tool:crest-architect"]
   },
   "Crest: Beast": {
-    "items": ["crest-beast"]
+    "items": ["tool:crest-beast"]
   },
   "Crest: Hunter": {
-    "items": ["crest-hunter"]
+    "items": ["tool:crest-hunter"]
   },
   "Crest: Reaper": {
-    "items": ["crest-reaper"]
+    "items": ["tool:crest-reaper"]
   },
   "Crest: Shaman": {
-    "items": ["crest-shaman"]
+    "items": ["tool:crest-shaman"]
   },
   "Crest: Wanderer": {
-    "items": ["crest-wanderer"]
+    "items": ["tool:crest-wanderer"]
   },
   "Crest: Witch": {
-    "items": ["crest-witch"]
+    "items": ["tool:crest-witch"]
   },
   "Cross Stitch": {
-    "items": ["cross-stitch"]
+    "items": ["tool:cross-stitch"]
   },
   "Crown Fragment": {
-    "items": ["materium-skull-king-fragment"]
+    "items": ["materium:materium-skull-king-fragment"]
   },
   "Delver's Drill": {
-    "items": ["red-delvers-drill"]
+    "items": ["tool:red-delvers-drill"]
   },
   "Diving Bell Key": {
-    "items": ["key-gate"]
+    "items": ["flag:key-gate"]
   },
   "Drifter's Cloak": {
-    "items": ["ability-drifters-cloak"]
+    "items": ["flag:ability-drifters-cloak"]
   },
   "Egg of Flealia": {
-    "items": ["blue-egg-of-flealia"]
+    "items": ["tool:blue-egg-of-flealia"]
   },
   "Elegy of the Deep": {
     "playerDataBool": "hasNeedolinMemoryPowerup"
   },
   "Encrusted Heart": {
-    "items": ["coral-heart", "materium-coral-heart"]
+    "items": ["relic:coral-heart", "materium:materium-coral-heart"]
   },
   "Eva Crest Point": {
     "crestSlotCount": [
@@ -241,56 +241,56 @@
     "items": ["flag:widow"]
   },
   "Everbloom": {
-    "items": ["everbloom"]
+    "items": ["collectable:everbloom"]
   },
   "Faydown Cloak": {
-    "items": ["ability-faydown-cloak"]
+    "items": ["flag:ability-faydown-cloak"]
   },
   "Flea": {
     "items": [
-      "lost-flea-1",
-      "lost-flea-2",
-      "lost-flea-3",
-      "lost-flea-4",
-      "lost-flea-5",
-      "lost-flea-6",
-      "lost-flea-7",
-      "lost-flea-8",
-      "lost-flea-9",
-      "lost-flea-10",
-      "lost-flea-11",
-      "lost-flea-12",
-      "lost-flea-13",
-      "lost-flea-14",
-      "lost-flea-15",
-      "lost-flea-16",
-      "lost-flea-17",
-      "lost-flea-18",
-      "lost-flea-19",
-      "lost-flea-20",
-      "lost-flea-21",
-      "lost-flea-22",
-      "lost-flea-23",
-      "lost-flea-24",
-      "lost-flea-25",
-      "lost-flea-26",
-      "lost-flea-27"
+      "flag:lost-flea-1",
+      "flag:lost-flea-2",
+      "flag:lost-flea-3",
+      "flag:lost-flea-4",
+      "flag:lost-flea-5",
+      "flag:lost-flea-6",
+      "flag:lost-flea-7",
+      "flag:lost-flea-8",
+      "flag:lost-flea-9",
+      "flag:lost-flea-10",
+      "flag:lost-flea-11",
+      "flag:lost-flea-12",
+      "flag:lost-flea-13",
+      "flag:lost-flea-14",
+      "flag:lost-flea-15",
+      "flag:lost-flea-16",
+      "flag:lost-flea-17",
+      "flag:lost-flea-18",
+      "flag:lost-flea-19",
+      "flag:lost-flea-20",
+      "flag:lost-flea-21",
+      "flag:lost-flea-22",
+      "flag:lost-flea-23",
+      "flag:lost-flea-24",
+      "flag:lost-flea-25",
+      "flag:lost-flea-26",
+      "flag:lost-flea-27"
     ]
   },
   "Flea (Huge Flea)": {
-    "items": ["lost-flea-28"]
+    "items": ["flag:lost-flea-28"]
   },
   "Flea (Kratt)": {
-    "items": ["lost-flea-29"]
+    "items": ["flag:lost-flea-29"]
   },
   "Flea (Vog)": {
-    "items": ["lost-flea-30"]
+    "items": ["flag:lost-flea-30"]
   },
   "Flea Brew": {
-    "items": ["red-flea-brew"]
+    "items": ["tool:red-flea-brew"]
   },
   "Flintslate": {
-    "items": ["red-flintslate"]
+    "items": ["tool:red-flintslate"]
   },
   "Grass Doll": {
     "anyOf": [
@@ -298,80 +298,80 @@
         "collectable": "Ant Trapper Item"
       },
       {
-        "items": ["the-hidden-hunter"]
+        "items": ["quest:the-hidden-hunter"]
       }
     ]
   },
   "Hermit Soul": {
-    "items": ["materium-snare-soul-bell-hermit"]
+    "items": ["materium:materium-snare-soul-bell-hermit"]
   },
   "Horn Fragment": {
-    "items": ["materium-beastfly-remains"]
+    "items": ["materium:materium-beastfly-remains"]
   },
   "Hunter's Heart": {
-    "items": ["hunter-heart", "materium-hunter-heart"]
+    "items": ["relic:hunter-heart", "materium:materium-hunter-heart"]
   },
   "Key of Apostate": {
-    "items": ["key-apostate"]
+    "items": ["flag:key-apostate"]
   },
   "Key of Heretic": {
-    "items": ["key-heretic"]
+    "items": ["flag:key-heretic"]
   },
   "Key of Indolent": {
-    "items": ["key-indolent"]
+    "items": ["flag:key-indolent"]
   },
   "Longpin": {
-    "items": ["red-longpin"]
+    "items": ["tool:red-longpin"]
   },
   "Magma Bell": {
-    "items": ["blue-magma-bell"]
+    "items": ["tool:blue-magma-bell"]
   },
   "Maiden Soul": {
-    "items": ["materium-snare-soul-churchkeeper"]
+    "items": ["materium:materium-snare-soul-churchkeeper"]
   },
   "Mask Shard": {
     "items": [
-      "mask-shard-1",
-      "mask-shard-2",
-      "mask-shard-3",
-      "mask-shard-4",
-      "mask-shard-5",
-      "mask-shard-6",
-      "mask-shard-7",
-      "mask-shard-8",
-      "mask-shard-9",
-      "mask-shard-10",
-      "mask-shard-11",
-      "mask-shard-12",
-      "mask-shard-13",
-      "mask-shard-14",
-      "mask-shard-15",
-      "mask-shard-16",
-      "mask-shard-17",
-      "mask-shard-18",
-      "mask-shard-19",
-      "mask-shard-20"
+      "flag:mask-shard-1",
+      "sceneBool:mask-shard-2",
+      "sceneBool:mask-shard-3",
+      "sceneBool:mask-shard-4",
+      "sceneBool:mask-shard-5",
+      "sceneBool:mask-shard-6",
+      "flag:mask-shard-7",
+      "sceneBool:mask-shard-8",
+      "sceneBool:mask-shard-9",
+      "quest:mask-shard-10",
+      "sceneBool:mask-shard-11",
+      "sceneBool:mask-shard-12",
+      "sceneBool:mask-shard-13",
+      "sceneBool:mask-shard-14",
+      "sceneBool:mask-shard-15",
+      "sceneBool:mask-shard-16",
+      "sceneBool:mask-shard-17",
+      "quest:mask-shard-18",
+      "quest:mask-shard-19",
+      "quest:mask-shard-20"
     ]
   },
   "Mossberry": {
     "items": [
-      "mossberry-1",
-      "mossberry-2",
-      "mossberry-3",
-      "mossberry-4",
-      "mossberry-5",
-      "mossberry-6",
-      "mossberry-7"
+      "sceneBool:mossberry-1",
+      "sceneBool:mossberry-2",
+      "flag:mossberry-3",
+      "flag:mossberry-4",
+      "flag:mossberry-5",
+      "sceneBool:mossberry-6",
+      "sceneBool:mossberry-7"
     ]
   },
   "Needle Phial": {
     "tool": "Extractor"
   },
   "Needle Strike": {
-    "items": ["ability-needle-strike"]
+    "items": ["flag:ability-needle-strike"]
   },
   "Needolin": {
-    "items": ["ability-needolin"]
+    "items": ["flag:ability-needolin"]
   },
   "Option: Steel Soul Off": {
     "mode": "normal"
@@ -380,16 +380,20 @@
     "mode": "steel"
   },
   "Pale Nails": {
-    "items": ["pale-nails"]
+    "items": ["tool:pale-nails"]
   },
   "Pale Oil": {
-    "items": ["pale-oil-vaults", "pale-oil-citadel", "pale-oil-flea-games"]
+    "items": [
+      "sceneBool:pale-oil-vaults",
+      "quest:pale-oil-citadel",
+      "quest:pale-oil-flea-games"
+    ]
   },
   "Pimpillo": {
-    "items": ["red-pimpillo"]
+    "items": ["tool:red-pimpillo"]
   },
   "Pollen Heart": {
-    "items": ["flower-heart", "materium-flower-heart"]
+    "items": ["relic:flower-heart", "materium:materium-flower-heart"]
   },
   "Pollip Heart": {
     "anyOf": [
@@ -397,19 +401,19 @@
         "collectable": "Shell Flower"
       },
       {
-        "items": ["rite-of-the-pollip"],
+        "items": ["quest:rite-of-the-pollip"],
         "scale": 6
       }
     ]
   },
   "Progressive Claw Mirror": {
-    "items": ["blue-claw-mirror", "blue-claw-mirrors"]
+    "items": ["tool:blue-claw-mirror", "tool:blue-claw-mirrors"]
   },
   "Progressive Crafting Kit": {
     "playerDataInt": "ToolKitUpgrades"
   },
   "Progressive Curveclaw": {
-    "items": ["red-curveclaw", "red-curveclaw-upgrade"]
+    "items": ["tool:red-curveclaw", "tool:red-curveclaw-upgrade"]
   },
   "Progressive Needle Upgrade": {
     "playerDataInt": "nailUpgrades"
@@ -418,73 +422,73 @@
     "playerDataInt": "silkRegenMax"
   },
   "Progressive Swift Step": {
-    "items": ["ability-swift-step"]
+    "items": ["flag:ability-swift-step"]
   },
   "Progressive Tool Pouch": {
     "playerDataInt": "ToolPouchUpgrades"
   },
   "Relic: Arcane Egg": {
-    "items": ["arcane-egg"]
+    "items": ["relic:arcane-egg"]
   },
   "Relic: Bone Scroll (Far Fields)": {
-    "items": ["bone-scroll-2"]
+    "items": ["relic:bone-scroll-2"]
   },
   "Relic: Bone Scroll (Greymoor)": {
-    "items": ["bone-scroll-1"]
+    "items": ["relic:bone-scroll-1"]
   },
   "Relic: Bone Scroll (Underworks)": {
-    "items": ["bone-scroll-3"]
+    "items": ["relic:bone-scroll-3"]
   },
   "Relic: Bone Scroll (Wisp Thicket)": {
-    "items": ["bone-scroll-4"]
+    "items": ["relic:bone-scroll-4"]
   },
   "Relic: Choral Commandment (Eastern Whiteward)": {
-    "items": ["choral-commandment-3"]
+    "items": ["relic:choral-commandment-3"]
   },
   "Relic: Choral Commandment (Jubilana)": {
-    "items": ["choral-commandment-4"]
+    "items": ["relic:choral-commandment-4"]
   },
   "Relic: Choral Commandment (Moss Grotto)": {
-    "items": ["choral-commandment-1"]
+    "items": ["relic:choral-commandment-1"]
   },
   "Relic: Choral Commandment (Western Whiteward)": {
-    "items": ["choral-commandment-2"]
+    "items": ["relic:choral-commandment-2"]
   },
   "Relic: Psalm Cylinder (East Whispering Vaults)": {
-    "items": ["psalm-cylinder-vaults"]
+    "items": ["relic:psalm-cylinder-vaults"]
   },
   "Relic: Psalm Cylinder (Grindle)": {
-    "items": ["psalm-cylinder-grindle"]
+    "items": ["relic:psalm-cylinder-grindle"]
   },
   "Relic: Psalm Cylinder (High Halls)": {
-    "items": ["psalm-cylinder-high-halls"]
+    "items": ["relic:psalm-cylinder-high-halls"]
   },
   "Relic: Psalm Cylinder (Underworks)": {
-    "items": ["psalm-cylinder-underworks"]
+    "items": ["relic:psalm-cylinder-underworks"]
   },
   "Relic: Psalm Cylinder (Vaultkeeper Cardinius)": {
-    "items": ["psalm-cylinder-vaultkeeper"]
+    "items": ["relic:psalm-cylinder-vaultkeeper"]
   },
   "Relic: Rune Harp (High Halls)": {
-    "items": ["rune-harp-3"]
+    "items": ["relic:rune-harp-3"]
   },
   "Relic: Rune Harp (Weavenest Atla)": {
-    "items": ["rune-harp-1"]
+    "items": ["relic:rune-harp-1"]
   },
   "Relic: Rune Harp (Weavenest Cindril)": {
-    "items": ["rune-harp-2"]
+    "items": ["relic:rune-harp-2"]
   },
   "Relic: Sacred Cylinder": {
-    "items": ["sacred-cylinder"]
+    "items": ["relic:sacred-cylinder"]
   },
   "Relic: Weaver Effigy (Atla, The Slab)": {
-    "items": ["weaver-effigy-3"]
+    "items": ["relic:weaver-effigy-3"]
   },
   "Relic: Weaver Effigy (Camora, Moss Grotto)": {
-    "items": ["weaver-effigy-1"]
+    "items": ["relic:weaver-effigy-1"]
   },
   "Relic: Weaver Effigy (Keelal, Shellwood)": {
-    "items": ["weaver-effigy-2"]
+    "items": ["relic:weaver-effigy-2"]
   },
   "Ruined Tool": {
     "anyOf": [
@@ -493,87 +497,87 @@
       },
       {
         "items": [
-          "red-silkshot-architect",
-          "red-silkshot-forge",
-          "red-silkshot-weaver"
+          "tool:red-silkshot-architect",
+          "tool:red-silkshot-forge",
+          "tool:red-silkshot-weaver"
         ]
       }
     ]
   },
   "Rune Rage": {
-    "items": ["rune-rage"]
+    "items": ["tool:rune-rage"]
   },
   "Sawtooth Circlet": {
-    "items": ["blue-sawtooth-circlet"]
+    "items": ["tool:blue-sawtooth-circlet"]
   },
   "Seeker Soul": {
-    "items": ["materium-snare-soul-swamp-bug"]
+    "items": ["materium:materium-snare-soul-swamp-bug"]
   },
   "Sharpdart": {
-    "items": ["sharpdart"]
+    "items": ["tool:sharpdart"]
   },
   "Silk Soar": {
-    "items": ["ability-silk-soar"]
+    "items": ["flag:ability-silk-soar"]
   },
   "Silk and Soul Mandatory Wish Completion": {
     "items": [
-      "flexile-spines",
-      "bone-bottom-repairs",
-      "a-lifesaving-bridge",
-      "crawbug-clearing",
-      "building-up-songclave",
-      "strengthening-songclave",
-      "restoration-of-bellhart",
-      "bellharts-glory",
-      "balm-for-the-wounded"
+      "quest:flexile-spines",
+      "quest:bone-bottom-repairs",
+      "quest:a-lifesaving-bridge",
+      "quest:crawbug-clearing",
+      "quest:building-up-songclave",
+      "quest:strengthening-songclave",
+      "quest:restoration-of-bellhart",
+      "quest:bellharts-glory",
+      "quest:balm-for-the-wounded"
     ]
   },
   "Silk and Soul Wish Half-Point": {
     "items": [
-      "delivery-bonebottom",
-      "delivery-pilgrim-rest",
-      "delivery-songclave-supplies",
-      "delivery-fleatopia-supplies",
-      "queens-egg",
-      "liquid-lacquer"
+      "quest:delivery-bonebottom",
+      "quest:delivery-pilgrim-rest",
+      "quest:delivery-songclave-supplies",
+      "quest:delivery-fleatopia-supplies",
+      "quest:queens-egg",
+      "quest:liquid-lacquer"
     ]
   },
   "Silk and Soul Wish Point": {
     "items": [
-      "final-audience",
-      "an-icon-of-hope",
-      "my-missing-courier",
-      "my-missing-brother",
-      "fine-pins",
-      "roach-guts",
-      "great-taste-of-pharloom",
-      "alchemists-assistant",
+      "quest:final-audience",
+      "quest:an-icon-of-hope",
+      "quest:my-missing-courier",
+      "quest:my-missing-brother",
+      "quest:fine-pins",
+      "quest:roach-guts",
+      "quest:great-taste-of-pharloom",
+      "quest:alchemists-assistant",
       "quest:savage-beastfly",
-      "broodfeast",
-      "garb-of-the-pilgrims",
-      "the-wandering-merchant",
-      "the-lost-merchant",
-      "cloaks-of-the-choir",
-      "berry-picking-2",
-      "rite-of-the-pollip",
-      "volatile-flintbeetles",
-      "pinmasters-oil",
-      "silver-bells",
-      "the-terrible-tyrant",
-      "the-wailing-mother"
+      "quest:broodfeast",
+      "quest:garb-of-the-pilgrims",
+      "quest:the-wandering-merchant",
+      "quest:the-lost-merchant",
+      "quest:cloaks-of-the-choir",
+      "quest:berry-picking-2",
+      "quest:rite-of-the-pollip",
+      "quest:volatile-flintbeetles",
+      "quest:pinmasters-oil",
+      "quest:silver-bells",
+      "quest:the-terrible-tyrant",
+      "quest:the-wailing-mother"
     ]
   },
   "Silk and Soul: Lace Defeated": {
     "playerDataBool": "defeatedLaceTower"
   },
   "Silkshot (Original)": {
-    "items": ["red-silkshot-weaver"]
+    "items": ["tool:red-silkshot-weaver"]
   },
   "Silkspear": {
-    "items": ["silkspear"]
+    "items": ["tool:silkspear"]
   },
   "Silkspeed Anklets": {
-    "items": ["yellow-silkspeed-anklets"]
+    "items": ["tool:yellow-silkspeed-anklets"]
   },
   "Simple Key (Deep Docks)": {
     "anyOf": [
@@ -626,49 +630,49 @@
   },
   "Spool Fragment": {
     "items": [
-      "spool-fragment-1",
-      "spool-fragment-2",
-      "spool-fragment-3",
-      "spool-fragment-4",
-      "spool-fragment-5",
-      "spool-fragment-6",
-      "spool-fragment-7",
-      "spool-fragment-8",
-      "spool-fragment-9",
-      "spool-fragment-10",
-      "spool-fragment-11",
-      "spool-fragment-12",
-      "spool-fragment-13",
-      "spool-fragment-14",
-      "spool-fragment-15",
-      "spool-fragment-16",
-      "spool-fragment-17",
-      "spool-fragment-18"
+      "sceneBool:spool-fragment-1",
+      "sceneBool:spool-fragment-2",
+      "sceneBool:spool-fragment-3",
+      "flag:spool-fragment-4",
+      "sceneBool:spool-fragment-5",
+      "sceneBool:spool-fragment-6",
+      "sceneBool:spool-fragment-7",
+      "sceneBool:spool-fragment-8",
+      "flag:spool-fragment-9",
+      "sceneBool:spool-fragment-10",
+      "sceneBool:spool-fragment-11",
+      "sceneBool:spool-fragment-12",
+      "quest:spool-fragment-13",
+      "flag:spool-fragment-14",
+      "sceneBool:spool-fragment-15",
+      "sceneBool:spool-fragment-16",
+      "sceneBool:spool-fragment-17",
+      "flag:spool-fragment-18"
     ]
   },
   "Sting Shard": {
-    "items": ["red-sting-shard"]
+    "items": ["tool:red-sting-shard"]
   },
   "Straight Pin": {
-    "items": ["red-straight-pin"]
+    "items": ["tool:red-straight-pin"]
   },
   "Surgeon's Key": {
-    "items": ["key-surgeon"]
+    "items": ["flag:key-surgeon"]
   },
   "Swift Step": {
-    "items": ["ability-swift-step"]
+    "items": ["flag:ability-swift-step"]
   },
   "Tacks": {
-    "items": ["red-tacks"]
+    "items": ["tool:red-tacks"]
   },
   "Thread Storm": {
-    "items": ["thread-storm"]
+    "items": ["tool:thread-storm"]
   },
   "Threefold Pin": {
-    "items": ["red-threefold-pin"]
+    "items": ["tool:red-threefold-pin"]
   },
   "Throwing Ring": {
-    "items": ["red-throwing-ring"]
+    "items": ["tool:red-throwing-ring"]
   },
   "Twisted Bud": {
     "anyOf": [
@@ -676,7 +680,7 @@
         "collectable": "Wood Witch Item"
       },
       {
-        "items": ["rite-of-rebirth"]
+        "items": ["quest:rite-of-rebirth"]
       }
     ]
   },
@@ -684,37 +688,37 @@
     "playerDataBool": "HasMelodyLibrarian"
   },
   "Ventrica: Choral Chambers": {
-    "items": ["tube-song"]
+    "items": ["flag:tube-song"]
   },
   "Ventrica: Grand Bellway": {
-    "items": ["tube-citybellway"]
+    "items": ["flag:tube-citybellway"]
   },
   "Ventrica: High Halls": {
-    "items": ["tube-hang"]
+    "items": ["flag:tube-hang"]
   },
   "Ventrica: Memorium": {
-    "items": ["tube-arborium"]
+    "items": ["flag:tube-arborium"]
   },
   "Ventrica: Songclave": {
-    "items": ["tube-enclave"]
+    "items": ["flag:tube-enclave"]
   },
   "Ventrica: Underworks": {
-    "items": ["tube-under"]
+    "items": ["flag:tube-under"]
   },
   "Volt Filament": {
-    "items": ["blue-volt-filament"]
+    "items": ["tool:blue-volt-filament"]
   },
   "Voltvessels": {
-    "items": ["red-voltvessels"]
+    "items": ["tool:red-voltvessels"]
   },
   "Weavelight": {
-    "items": ["blue-weavelight"]
+    "items": ["tool:blue-weavelight"]
   },
   "White Key": {
-    "items": ["key-white"]
+    "items": ["anyOf:key-white"]
   },
   "Wispfire Lantern": {
-    "items": ["blue-wispfire-lantern"]
+    "items": ["tool:blue-wispfire-lantern"]
   },
   "Yellow Vesticrest": {
     "playerDataBool": "UnlockedExtraYellowSlot"

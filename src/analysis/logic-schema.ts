@@ -74,7 +74,7 @@ function leafKind<const K extends string, S extends z.ZodRawShape>(
 }
 
 const baseLeafSchema = z.union([
-  /** The number of these tracker items that count as obtained. */
+  /** The number of these tracker items, by item key, that count as obtained. */
   leafKind("items", { items: stringsSchema }),
   leafKind("playerDataBool", { playerDataBool: z.string() }),
   leafKind("playerDataInt", {

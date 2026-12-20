@@ -93,11 +93,11 @@ function getTrackerLocations(
   locationMap: Readonly<Record<string, readonly string[]>>,
 ): readonly string[] {
   const locationNames: string[] = [];
-  for (const [itemID, names] of Object.entries(locationMap)) {
+  for (const [itemKey, names] of Object.entries(locationMap)) {
     for (const name of names) {
       if (!folded.hasLocation(name)) {
         throw new Error(
-          `Tracker item "${itemID}" is mapped to an unknown location: ${name}`,
+          `Tracker item "${itemKey}" is mapped to an unknown location: ${name}`,
         );
       }
       locationNames.push(name);
@@ -285,7 +285,7 @@ function removeUnreachableWithEverything(logic: CompiledLogic): CompileResult {
 
 /**
  * @param source The logic of the randomizer.
- * @param locationMap The randomizer locations of each tracker item.
+ * @param locationMap The randomizer locations of each tracker item, by item key.
  * @param scenes The scenes of the tracker items.
  */
 export function compileLogic(
