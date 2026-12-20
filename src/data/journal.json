@@ -3087,7 +3087,7 @@
           "type": "journal"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Stout explosives specialist responsible for the loading and maintaining of cannons and armaments.",
           "flag": "Pirate Cannonball",
           "hornetDescription": "They give all for their crew, leaping in delight towards a fiery end.",
@@ -3099,7 +3099,7 @@
           "type": "journal"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Broad bug with uniquely powerful forelimbs useful for cutting and crushing.",
           "flag": "Pirate Crab",
           "hornetDescription": "Their heavy claws would limit their dexterity, but as jailers and enforcers few could prove as effective.",
@@ -3111,7 +3111,7 @@
           "type": "journal"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Bloated mollusc that discharges stored salt from within itself at any who come close.",
           "flag": "Saltspore",
           "hornetDescription": "Its thick, rubbery hide is able to resist my strongest strikes. Even from damage self-inflicted by salt they regenerate in mere moments. So simple, yet so strong...",
@@ -3123,7 +3123,7 @@
           "type": "journal"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Large, thick-coated gelatinous creature. Forcefully expels accumulated salt to prevent dehydration, which also acts as a deterrent to predators.",
           "flag": "Jelly Giant",
           "hornetDescription": "My own kingdom once birthed creatures of a similar sort, though there they lacked the space to grow to such significant scale.",
@@ -3135,7 +3135,7 @@
           "type": "journal"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Pale climber found only on Gamorga. Its body has been deformed by a foreign substance, but it remains docile.",
           "flag": "Woodtock Small",
           "hornetDescription": "Though they pose no threat, their mutated shell still disturbs me. There is a wrongness to their form, and that substance, I cannot deny.",
@@ -3147,7 +3147,7 @@
           "type": "journal"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Salt-born bug found all across the Undersea. Flails its short tentacles to attack.",
           "flag": "Prawn",
           "hornetDescription": "More dangerous for its unique adaptation to the ocean's brine. They survive submerged for long periods before leaping to ambush.",
@@ -3159,7 +3159,7 @@
           "type": "journal"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Many-legged clam, more aggressive than its less mobile cousins but also more likely to hold pearls within its shell.",
           "flag": "Clam Goomba",
           "hornetDescription": "To protect its pearls, its aggressive manner would be necessary. I'm certain many baybugs met their end seeking wealth inside these crusted maws.",
@@ -3171,7 +3171,7 @@
           "type": "journal"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Reeler of Pharloom Bay hiding within a thick-crusted seashell. Uses their barbed hook to assail opponents.",
           "flag": "Catcher",
           "hornetDescription": "Whatever timidity they once possessed is gone. They launch now with shell and hook and rage.",
@@ -3183,7 +3183,7 @@
           "type": "journal"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Huge crewmaster of a rough and rowdy band. Their formidable strength is a necessity when keeping their underlings in line.",
           "flag": "Pirate Huge",
           "hornetDescription": "It is hard to imagine so large a bug surviving in the cramped confines of their sea vessels. Then again, these scourers do not seem overly concerned for comfort. They may be content as long as their chaos continues.",
@@ -3195,7 +3195,7 @@
           "type": "journal"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Simple, crusted creature of limited mind or care. When agitated, the clam emits a powerful expulsion of air from within its shell.",
           "flag": "Clam Air",
           "hornetDescription": "A not uncommon crusted form, though their powerful breath is entirely their own, and unique to these seas. That breath may be intended as defence, but the lift it provides proves welcome around their tall rocks.",
@@ -3207,7 +3207,7 @@
           "type": "journal"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Tentacled seabug that defends itself by spraying blinding ink. Hunts prey both above and beneath the water.",
           "flag": "Squid",
           "hornetDescription": "In a land less beset, these seabugs would no doubt be hunted for their ink as much as their meat.",
@@ -3219,7 +3219,7 @@
           "type": "journal"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Former master alchemist of Gamorga, reformed into enormous, furious form.",
           "flag": "Blueblood Whale",
           "hornetDescription": "The amount of Plasmium this once basic bug must have consumed... Only addiction or obsession could have driven them to such lengths.",
@@ -3231,7 +3231,7 @@
           "type": "journal"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "A once mortal bug cursed to eternal unlife by Plasmium.",
           "flag": "Blueblood Angel",
           "hornetDescription": "This one I could not kill. I managed only to cut away the last remnant of its mortal shell. The true bulk of the beast has fled into the ocean's deepest depths.",
@@ -3243,7 +3243,7 @@
           "type": "journal"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Airborne reeler within a fine-point seashell. Uses their wings to keep at range, hoping to avoid harm to their exposed underbody.",
           "flag": "Catcher Fly",
           "hornetDescription": "Impressively able to maintain lift despite their shell's obvious weight. These seabugs may often seem small and weak, but they are built strong.",
@@ -3255,7 +3255,7 @@
           "type": "journal"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Tentacled seabug transformed by consumption of the Plasmium growths overtaking Gamorga. Attacks by spitting sizzling liquid orbs from within its belly.",
           "flag": "Squid Blueblood",
           "hornetDescription": "Able to survive within the salt waters, and fly above them, yet they remain residents of only Gamorga. Is there something within that substance drawing its hosts together, and keeping them close?",
@@ -3267,7 +3267,7 @@
           "type": "journal"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Winged brigand wielding dual hooks. Hangs on high before descending upon their chosen target.",
           "flag": "Pirate Hookfly",
           "hornetDescription": "To these smallest of scourers would have fallen the horde's hardest tasks.",
@@ -3279,7 +3279,7 @@
           "type": "journal"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Large reeler of Pharloom Bay bearing a heavy seashell upon their back.",
           "flag": "Catcher Long",
           "hornetDescription": "The largest of the bay's catchers, yet they wake and charge into unexpected action. Facing only one, I may win unthinking, but grouped together they would soon prove serious opponents.",
@@ -3291,7 +3291,7 @@
           "type": "journal"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Flighted scavenger that nests in sea cliffs and other high places. Searches for food in large, noisy flocks.",
           "flag": "Gull Small",
           "hornetDescription": "I should be repulsed by their constant crude croaking, but heard distant on the ocean's winds I find it calming company.",
@@ -3303,7 +3303,7 @@
           "type": "journal"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Massive flighted scavenger. Legendary amongst the bugs of Pharloom Bay for its boldness, ferocity, and apparently endless hunger.",
           "flag": "Gull Boss",
           "hornetDescription": "This feared king savaged baybugs for an uncontested age. Having faced his fury that dominance is obvious. Who within these waters could have possibly stood against him?",
@@ -3315,7 +3315,7 @@
           "type": "journal"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Fabled captain of an earlier age, long ago sunk to the depths of the Undersea. Laolas now make their home inside his kelp covered shell.",
           "flag": "Pirate Boss Kelp",
           "hornetDescription": "The bug I faced had descended far from their former fame. Their emptied shell became as much a part of the deep domain as any born within it.",
@@ -3327,7 +3327,7 @@
           "type": "journal"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Flighted seabug, grown obese from many scavenged meals. Excretes excess to lighten its load and deter predators.",
           "flag": "Gull Mid",
           "hornetDescription": "Their excretion is revolting in smell and style, but in a fight for survival we must use all the tools that nature grants us.",
@@ -3339,7 +3339,7 @@
           "type": "journal"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Flighted munitions expert from a hardened band of outlaw bugs. Uses their cannon both as offence and to propel themself to new positions.",
           "flag": "Pirate Fly",
           "hornetDescription": "An effective combination of flight and fire. Their cannons would have sunk many a vessel before ever a hook was raised.",
@@ -3351,7 +3351,7 @@
           "type": "journal"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Pale climber swollen large by ingestion of a cursed substance. Uses its hardened beak to feed on liquid deposits buried deep within Gamorga's rocks.",
           "flag": "Woodtock Large",
           "hornetDescription": "No evidence of the bug's previous form remains upon their rock. All here has been long distorted by that liquid life.",
@@ -3363,7 +3363,7 @@
           "type": "journal"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Lightweight water-dwellers capable of short flights above the sea's surface.",
           "flag": "Flying Reelbug",
           "hornetDescription": "Together in flight they seem majestic bugs. Had I a moment to spare, I would stop to appreciate the spectacle.",
@@ -3375,7 +3375,7 @@
           "type": "journal"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Thick-coated gelatinous creature found drifting in kelp-coated caverns. Attacks by detonating its own body in order to protect the greater pack.",
           "flag": "Jelly Tiny",
           "hornetDescription": "Elegant in form and flight until its explosive end.",
@@ -3387,7 +3387,7 @@
           "type": "journal"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Cousin of the common Squib, found in the deepest caverns of the Undersea. Camouflages itself as kelp in order to ambush prey.",
           "flag": "Prawn Kelp",
           "hornetDescription": "Their slick-kelp shell has the remarkable ability to squeeze through cracks in crust and kelp. Besting these creatures requires I remain watchful of all angles.",
@@ -3399,7 +3399,7 @@
           "type": "journal"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Charismatic captain seeking plunder and prizes across the Undersea. Through sheer might, he united the ocean's many scourers beneath his banner.",
           "flag": "Pirate Boss",
           "hornetDescription": "Long lived and empowered through sheer strength of will. At heart, his goal was admirable, though his methods were cruel and chaotic. To his end, he proved an impressive opponent.",
@@ -3411,7 +3411,7 @@
           "type": "journal"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Aggressive ruffian of the Undersea. Their rope-strung hook allows them to rapidly reposition before leaping to attack.",
           "flag": "Pirate Hookshot",
           "hornetDescription": "They appear vast in number and united loyal beneath their flag. A fair opponent, agile and accurate.",

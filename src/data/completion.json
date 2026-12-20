@@ -257,7 +257,7 @@
           "type": "relic"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Found in the basement of Saltbreak Manor (Bay_Mansion_Basement).",
           "flag": "Seal Chit Bay Mansion Basement",
           "icon": "completion/Choral_Commandment.png",
@@ -269,7 +269,7 @@
           "type": "relic"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Found in Scourer's Fort (Bay_Fort_07).",
           "flag": "Bone Record Bay Fort",
           "icon": "completion/Bone_Scroll.png",
@@ -370,7 +370,7 @@
           "type": "relic"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Found in the Drowned Depths (Bay_Cave_07). Old seafarer's song played to recall companions lost to the waves.",
           "flag": "Psalm Cylinder Bay Kelp Caves",
           "icon": "completion/Psalm_Cylinder.png",
@@ -975,7 +975,7 @@
           "type": "materium"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Entry unlocked by collecting a Pearl, found in Clambite Cove.",
           "flag": "Rosary Pearl",
           "icon": "completion/Pearl.png",
@@ -993,7 +993,7 @@
           "type": "materium"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Natural crystalline mineral harvested from the ocean of Pharloom Bay, corrosive to the shells of most bugs.",
           "flag": "Salt",
           "icon": "completion/Salt.png",
@@ -1004,7 +1004,7 @@
           "type": "materium"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Entry unlocked by collecting a Groll Egg from the cliffs above Pharloom Bay.",
           "flag": "Bay Gull Egg",
           "icon": "completion/Groll_Egg.png",
@@ -1015,7 +1015,7 @@
           "type": "materium"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Entry unlocked by defeating Abersham the Insatiable and claiming its Groll Plume.",
           "flag": "Groll Plume",
           "icon": "completion/Groll_Plume.png",
@@ -1501,7 +1501,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Scourer's Fort, in the room with the silk grub cocoons (Bay_Fort_04).",
           "flag": "Silk Grub Large Cocoon",
           "icon": "completion/Silkeater.png",
@@ -1924,7 +1924,7 @@
           "type": "flag"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Sold by the shopkeeper of Pharloom Bay for 80 Rosaries. Shows the town and the caves beside.",
           "flag": "HasBayTownMap",
           "icon": "completion/Generic_Map.png",
@@ -1934,7 +1934,7 @@
           "type": "flag"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Sold by the shopkeeper of Pharloom Bay for 120 Rosaries. Shows the islands of the Undersea.",
           "flag": "HasBaySeaMap",
           "icon": "completion/Generic_Map.png",
@@ -1944,7 +1944,7 @@
           "type": "flag"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Obtained from a rough map in the Drowned Depths (Bay_Cave_08).",
           "flag": "HasBayKelpForestMap",
           "icon": "completion/Generic_Map.png",
@@ -1954,7 +1954,7 @@
           "type": "flag"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Obtained from a ragged cloth in Scourer's Fort (Bay_Fort_11).",
           "flag": "HasBayFortMap",
           "icon": "completion/Generic_Map.png",
@@ -1964,7 +1964,7 @@
           "type": "flag"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Obtained from a thick cloth in the laboratory of Gamorga (Bay_Island_Lab).",
           "flag": "HasBlueIslandMap",
           "icon": "completion/Generic_Map.png",
@@ -1974,7 +1974,7 @@
           "type": "flag"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Obtained from a technical map inside the Dauntilus.",
           "flag": "HasBayGalleonMap",
           "icon": "completion/Generic_Map.png",
@@ -2967,7 +2967,7 @@
           "type": "flag"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Wave arena in Drowned Depths (Bay_Cave_11). The exit closes until every wave is cleared.",
           "flag": "Battle Scene",
           "icon": "completion/Generic_Map.png",
@@ -2979,7 +2979,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 3,
+          "act": 2,
           "anyOf": [
             {
               "flag": "Battle Scene",
@@ -3000,7 +3000,7 @@
           "type": "anyOf"
         },
         {
-          "act": 3,
+          "act": 2,
           "anyOf": [
             {
               "flag": "Battle Scene",
@@ -3021,7 +3021,7 @@
           "type": "anyOf"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Wave arena in Undersea (Bay_Island_Test). The exit closes until every wave is cleared.",
           "flag": "Battle Scene",
           "icon": "completion/Generic_Map.png",
@@ -3033,7 +3033,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Wave arena in Undersea (Bay_Raft). The exit closes until every wave is cleared.",
           "flag": "Battle Scene",
           "icon": "completion/Generic_Map.png",
@@ -3045,7 +3045,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Wave arena in Undersea (Bay_Ship_06). The exit closes until every wave is cleared.",
           "flag": "Battle Scene",
           "icon": "completion/Generic_Map.png",
@@ -3057,7 +3057,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Wave arena in Undersea (Bay_Ship_08). The exit closes until every wave is cleared.",
           "flag": "Battle Scene",
           "icon": "completion/Generic_Map.png",
@@ -3069,7 +3069,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Defend Pharloom Bay from the scourers' assault on the town.",
           "flag": "defeatedBayTownAssault",
           "icon": "completion/Generic_Map.png",
@@ -3080,7 +3080,7 @@
           "type": "flag"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Scourer gauntlet at the wreck on Sharpshoal Reef (Bay_Island_Test). Clearing it gives the Brig Key.",
           "flag": "bayCrashedAirshipBattleCompleted",
           "icon": "completion/Generic_Map.png",
@@ -3449,7 +3449,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Bench in Drowned Depths (Bay_Cave_07). Hit the shell to flip it over into a bench.",
           "flag": "kelp_camp_pirate_shell_bench",
           "icon": "completion/Bench.png",
@@ -3820,7 +3820,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Rosary Necklace lying in Pharloom Bay (Bay_02).",
           "flag": "Collectable Item Pickup",
           "icon": "completion/Rosary_Necklace.png",
@@ -3832,7 +3832,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Pearl Cluster lying in Drowned Depths (Bay_Cave_05).",
           "flag": "Collectable Item Pickup",
           "icon": "completion/Rosary_Necklace.png",
@@ -3844,7 +3844,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Rosary String lying in Undersea (Bay_Island).",
           "flag": "Collectable Item Pickup",
           "icon": "completion/Rosary_Necklace.png",
@@ -3856,7 +3856,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Heavy Rosary Necklace lying in Undersea (Bay_Mansion).",
           "flag": "Collectable Item Pickup",
           "icon": "completion/Rosary_Necklace.png",
@@ -6261,7 +6261,7 @@
           "type": "sceneInt"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Hanging rosary string in Pharloom Bay (Bay_01). Hit it until all its beads have dropped.",
           "flag": "barnacle_shell_net_break Small Rosary Variant",
           "icon": "completion/Hanging_Rosary_String.png",
@@ -6274,7 +6274,7 @@
           "type": "sceneInt"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Hanging rosary string in Pharloom Bay (Bay_01). Hit it until all its beads have dropped.",
           "flag": "barnacle_shell_net_break Small Rosary Variant (1)",
           "icon": "completion/Hanging_Rosary_String.png",
@@ -6287,7 +6287,7 @@
           "type": "sceneInt"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Hanging rosary string in Pharloom Bay (Bay_01). Hit it until all its beads have dropped.",
           "flag": "barnacle_shell_net_break Small Rosary Variant (2)",
           "icon": "completion/Hanging_Rosary_String.png",
@@ -6300,7 +6300,7 @@
           "type": "sceneInt"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Hanging rosary string in Pharloom Bay (Bay_02). Hit it until all its beads have dropped.",
           "flag": "ant_rosary_string",
           "icon": "completion/Hanging_Rosary_String.png",
@@ -6313,7 +6313,7 @@
           "type": "sceneInt"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Hanging rosary string in Pharloom Bay (Bay_02). Hit it until all its beads have dropped.",
           "flag": "ant_rosary_string (1)",
           "icon": "completion/Hanging_Rosary_String.png",
@@ -6326,7 +6326,7 @@
           "type": "sceneInt"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Hanging rosary string in Pharloom Bay (Bay_02). Hit it until all its beads have dropped.",
           "flag": "ant_rosary_string (2)",
           "icon": "completion/Hanging_Rosary_String.png",
@@ -6339,7 +6339,7 @@
           "type": "sceneInt"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Hanging rosary string in Pharloom Bay (Bay_02). Hit it until all its beads have dropped.",
           "flag": "ant_rosary_string (3)",
           "icon": "completion/Hanging_Rosary_String.png",
@@ -6352,7 +6352,7 @@
           "type": "sceneInt"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Hanging rosary string in Scourer's Fort (Bay_Fort_10). Hit it until all its beads have dropped.",
           "flag": "barnacle_shell_net_break Small Rosary Variant",
           "icon": "completion/Hanging_Rosary_String.png",
@@ -6365,7 +6365,7 @@
           "type": "sceneInt"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Hanging rosary string in Scourer's Fort (Bay_Fort_10). Hit it until all its beads have dropped.",
           "flag": "barnacle_shell_net_break Small Rosary Variant (1)",
           "icon": "completion/Hanging_Rosary_String.png",
@@ -6378,7 +6378,7 @@
           "type": "sceneInt"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Hanging rosary string in Undersea (Bay_Island_Twins). Hit it until all its beads have dropped.",
           "flag": "barnacle_shell_net_break Large Rosary Variant",
           "icon": "completion/Hanging_Rosary_String.png",
@@ -6391,7 +6391,7 @@
           "type": "sceneInt"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Hanging rosary string in Undersea (Bay_Island_Twins). Hit it until all its beads have dropped.",
           "flag": "barnacle_shell_net_break Small Rosary Variant (3)",
           "icon": "completion/Hanging_Rosary_String.png",
@@ -6404,7 +6404,7 @@
           "type": "sceneInt"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Hanging rosary string in Undersea (Bay_Ship_04). Hit it until all its beads have dropped.",
           "flag": "barnacle_shell_net_break Small Rosary Variant",
           "icon": "completion/Hanging_Rosary_String.png",
@@ -9466,7 +9466,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Breakable wall. Hit it until it breaks. Room: Pharloom Bay (Bay_02).",
           "flag": "Breakable Wall",
           "icon": "completion/Breakable_Wall.png",
@@ -9478,7 +9478,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 3,
+          "act": 2,
           "anyOf": [
             {
               "flag": "BayReturnOnewayWall",
@@ -9499,7 +9499,7 @@
           "type": "anyOf"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Breakable wall. Hit it until it breaks. Room: Pharloom Bay (Bay_05).",
           "flag": "Breakable Wall",
           "icon": "completion/Breakable_Wall.png",
@@ -9511,7 +9511,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Breakable wall. Hit it until it breaks. Room: Pharloom Bay (Bay_05).",
           "flag": "Breakable Wall (1)",
           "icon": "completion/Breakable_Wall.png",
@@ -9523,7 +9523,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Breakable wall. Hit it until it breaks. Room: Pharloom Bay (Bay_05).",
           "flag": "Breakable Wall (2)",
           "icon": "completion/Breakable_Wall.png",
@@ -9535,7 +9535,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Breakable wall. Hit it until it breaks. Room: Drowned Depths (Bay_Cave_05).",
           "flag": "BayCave05BreakWall",
           "icon": "completion/Breakable_Wall.png",
@@ -9547,7 +9547,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Breakable wall. Hit it until it breaks. Room: Drowned Depths (Bay_Cave_05).",
           "flag": "Breakable Wall",
           "icon": "completion/Breakable_Wall.png",
@@ -9559,7 +9559,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Breakable wall. Hit it until it breaks. Room: Drowned Depths (Bay_Cave_11).",
           "flag": "Breakable Wall",
           "icon": "completion/Breakable_Wall.png",
@@ -9571,7 +9571,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Breakable wall. Hit it until it breaks. Room: Drowned Depths (Bay_Cave_12).",
           "flag": "Breakable Wall",
           "icon": "completion/Breakable_Wall.png",
@@ -9583,7 +9583,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "One-way wall. It can only be opened from one side, usually as a shortcut back. Room: Drowned Depths (Bay_Cave_Sub).",
           "flag": "BayCaveSubOneWayWall",
           "icon": "completion/Breakable_Wall.png",
@@ -9595,7 +9595,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Wall of wooden planks. Hit it until it breaks. Room: Scourer's Fort (Bay_Fort_01).",
           "flag": "FortEntranceBreakWall",
           "icon": "completion/Breakable_Wall.png",
@@ -9607,7 +9607,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Breakable wall. Hit it until it breaks. Room: Scourer's Fort (Bay_Fort_06).",
           "flag": "Breakable Wall",
           "icon": "completion/Breakable_Wall.png",
@@ -9619,7 +9619,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Breakable wall. Hit it until it breaks. Room: Scourer's Fort (Bay_Fort_07).",
           "flag": "Breakable Wall",
           "icon": "completion/Breakable_Wall.png",
@@ -9631,7 +9631,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "One-way wall. It can only be opened from one side, usually as a shortcut back. Room: Scourer's Fort (Bay_Fort_08).",
           "flag": "One Way Wall",
           "icon": "completion/Breakable_Wall.png",
@@ -9643,7 +9643,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Wall of wooden planks. Hit it until it breaks. Room: Scourer's Fort (Bay_Fort_08).",
           "flag": "plank_wall_cluster_swamp (1)",
           "icon": "completion/Breakable_Wall.png",
@@ -9655,7 +9655,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Wall of wooden planks. Hit it until it breaks. Room: Scourer's Fort (Bay_Fort_11).",
           "flag": "FortStoreroomBreakWall",
           "icon": "completion/Breakable_Wall.png",
@@ -9667,7 +9667,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Wall of wooden planks. Hit it until it breaks. Room: Scourer's Fort (Bay_Fort_13).",
           "flag": "FortRoofBreakWall",
           "icon": "completion/Breakable_Wall.png",
@@ -9679,7 +9679,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Breakable wall. Hit it until it breaks. Room: Undersea (Bay_Island_Basement).",
           "flag": "Breakable Wall",
           "icon": "completion/Breakable_Wall.png",
@@ -9691,7 +9691,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Breakable wall. Hit it until it breaks. Room: Undersea (Bay_Island_Twins).",
           "flag": "Breakable Wall",
           "icon": "completion/Breakable_Wall.png",
@@ -9703,7 +9703,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "One-way wall. It can only be opened from one side, usually as a shortcut back. Room: Undersea (Bay_Mansion).",
           "flag": "One Way Wall",
           "icon": "completion/Breakable_Wall.png",
@@ -9715,7 +9715,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Wall of wooden planks. Hit it until it breaks. Room: Undersea (Bay_Mansion_Basement).",
           "flag": "plank_wall_cluster_swamp",
           "icon": "completion/Breakable_Wall.png",
@@ -9727,7 +9727,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Breakable wall. Hit it until it breaks. Room: Undersea (Bay_Mansion_Interior).",
           "flag": "Breakable Wall",
           "icon": "completion/Breakable_Wall.png",
@@ -9739,7 +9739,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "One-way wall. It can only be opened from one side, usually as a shortcut back. Room: Undersea (Bay_Mansion_Interior).",
           "flag": "ReelbugRoomOneWay",
           "icon": "completion/Breakable_Wall.png",
@@ -9751,7 +9751,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "One-way wall. It can only be opened from one side, usually as a shortcut back. Room: Undersea (Bay_Ship_01).",
           "flag": "One Way Wall (3)",
           "icon": "completion/Breakable_Wall.png",
@@ -9763,7 +9763,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Wall of wooden planks. Hit it until it breaks. Room: Undersea (Bay_Ship_01).",
           "flag": "plank_wall_cluster_ship_pipes (1)",
           "icon": "completion/Breakable_Wall.png",
@@ -9775,7 +9775,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "One-way wall. It can only be opened from one side, usually as a shortcut back. Room: Undersea (Bay_Ship_02).",
           "flag": "One Way Wall (1)",
           "icon": "completion/Breakable_Wall.png",
@@ -9787,7 +9787,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Wall of wooden planks. Hit it until it breaks. Room: Undersea (Bay_Ship_02).",
           "flag": "plank_wall_cluster_ship_pipes (1)",
           "icon": "completion/Breakable_Wall.png",
@@ -9799,7 +9799,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Wall of wooden planks. Hit it until it breaks. Room: Undersea (Bay_Ship_02).",
           "flag": "plank_wall_cluster_ship_pipes (2)",
           "icon": "completion/Breakable_Wall.png",
@@ -9811,7 +9811,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Wall of wooden planks. Hit it until it breaks. Room: Undersea (Bay_Ship_02).",
           "flag": "plank_wall_cluster_ship_pipes (3)",
           "icon": "completion/Breakable_Wall.png",
@@ -9823,7 +9823,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Wall of wooden planks. Hit it until it breaks. Room: Undersea (Bay_Ship_03).",
           "flag": "plank_wall_cluster_ship_pipes (4)",
           "icon": "completion/Breakable_Wall.png",
@@ -9835,7 +9835,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Wall of wooden planks. Hit it until it breaks. Room: Undersea (Bay_Ship_04).",
           "flag": "plank_wall_cluster_ship_pipes",
           "icon": "completion/Breakable_Wall.png",
@@ -9847,7 +9847,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Wall of wooden planks. Hit it until it breaks. Room: Undersea (Bay_Ship_04).",
           "flag": "plank_wall_cluster_ship_pipes (3)",
           "icon": "completion/Breakable_Wall.png",
@@ -9859,7 +9859,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "One-way wall. It can only be opened from one side, usually as a shortcut back. Room: Undersea (Bay_Ship_05).",
           "flag": "One Way Wall (2)",
           "icon": "completion/Breakable_Wall.png",
@@ -9871,7 +9871,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Breakable wall. Hit it until it breaks. Room: Undersea (Bay_Ship_08).",
           "flag": "Breakable Wall A",
           "icon": "completion/Breakable_Wall.png",
@@ -9883,7 +9883,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Breakable wall. Hit it until it breaks. Room: Undersea (Bay_Ship_08).",
           "flag": "Breakable Wall B",
           "icon": "completion/Breakable_Wall.png",
@@ -9895,7 +9895,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "One-way wall. It can only be opened from one side, usually as a shortcut back. Room: Undersea (Bay_Ship_08).",
           "flag": "One Way Wall (1)",
           "icon": "completion/Breakable_Wall.png",
@@ -9907,7 +9907,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "One-way wall. It can only be opened from one side, usually as a shortcut back. Room: Undersea (Bay_Ship_08).",
           "flag": "One Way Wall (4)",
           "icon": "completion/Breakable_Wall.png",
@@ -9919,7 +9919,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Wall of wooden planks. Hit it until it breaks. Room: Undersea (Bay_Ship_08).",
           "flag": "plank_wall_cluster_ship_pipes (5)",
           "icon": "completion/Breakable_Wall.png",
@@ -9931,7 +9931,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Breakable wall on the left side of the lower part of Pharloom Bay (Bay_05). Hit it until it breaks.",
           "flag": "bay_05_lowerBreakWall_L",
           "icon": "completion/Breakable_Wall.png",
@@ -9942,7 +9942,7 @@
           "type": "flag"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Breakable wall on the right side of the lower part of Pharloom Bay (Bay_05). Hit it until it breaks.",
           "flag": "bay_05_lowerBreakWall_R",
           "icon": "completion/Breakable_Wall.png",
@@ -11237,7 +11237,7 @@
           "type": "sceneInt"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Rosary Cache in Pharloom Bay (Bay_05): a container full of rosaries. Hit it until it is empty.",
           "flag": "rosary_cache_hang",
           "icon": "completion/Rosary_Cache.png",
@@ -13421,7 +13421,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Loose rosary lying in Scourer's Fort (Bay_Fort_12). Walk over it to pick it up.",
           "flag": "Geo Small Persistent",
           "icon": "completion/Rosaries_large.png",
@@ -13433,7 +13433,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Loose rosary lying in Scourer's Fort (Bay_Fort_12). Walk over it to pick it up.",
           "flag": "Geo Small Persistent (1)",
           "icon": "completion/Rosaries_large.png",
@@ -13445,7 +13445,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Loose rosary lying in Scourer's Fort (Bay_Fort_12). Walk over it to pick it up.",
           "flag": "Geo Small Persistent (2)",
           "icon": "completion/Rosaries_large.png",
@@ -13457,7 +13457,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Loose rosary lying in Scourer's Fort (Bay_Fort_12). Walk over it to pick it up.",
           "flag": "Geo Small Persistent (3)",
           "icon": "completion/Rosaries_large.png",
@@ -13469,7 +13469,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Loose rosary lying in Undersea (Bay_Island_Twins). Walk over it to pick it up.",
           "flag": "Geo Small Persistent",
           "icon": "completion/Rosaries_large.png",
@@ -13481,7 +13481,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Loose rosary lying in Undersea (Bay_Island_Twins). Walk over it to pick it up.",
           "flag": "Geo Small Persistent (1)",
           "icon": "completion/Rosaries_large.png",
@@ -13493,7 +13493,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Loose rosary lying in Undersea (Bay_Island_Twins). Walk over it to pick it up.",
           "flag": "Geo Small Persistent (2)",
           "icon": "completion/Rosaries_large.png",
@@ -16198,7 +16198,7 @@
           "type": "sceneInt"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Shell shard deposit in Pharloom Bay (Bay_03). Hit it until it stops dropping shell shards.",
           "flag": "Shell Shard Fossil Barnacle",
           "icon": "completion/Shards_large.png",
@@ -16211,7 +16211,7 @@
           "type": "sceneInt"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Shell shard deposit in Pharloom Bay (Bay_03). Hit it until it stops dropping shell shards.",
           "flag": "Shell Shard Fossil Barnacle (1)",
           "icon": "completion/Shards_large.png",
@@ -16224,7 +16224,7 @@
           "type": "sceneInt"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Shell shard deposit in Pharloom Bay (Bay_05). Hit it until it stops dropping shell shards.",
           "flag": "Shell Shard Fossil Dustpen Tall (3)",
           "icon": "completion/Shards_large.png",
@@ -16237,7 +16237,7 @@
           "type": "sceneInt"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Shell shard deposit in Drowned Depths (Bay_Cave_01). Hit it until it stops dropping shell shards.",
           "flag": "Shell Shard Fossil Barnacle Variant",
           "icon": "completion/Shards_large.png",
@@ -16250,7 +16250,7 @@
           "type": "sceneInt"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Shell shard deposit in Drowned Depths (Bay_Cave_01). Hit it until it stops dropping shell shards.",
           "flag": "Shell Shard Fossil Barnacle large Variant",
           "icon": "completion/Shards_large.png",
@@ -16263,7 +16263,7 @@
           "type": "sceneInt"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Shell shard deposit in Drowned Depths (Bay_Cave_04). Hit it until it stops dropping shell shards.",
           "flag": "Shell Shard Fossil Barnacle Variant",
           "icon": "completion/Shards_large.png",
@@ -16276,7 +16276,7 @@
           "type": "sceneInt"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Shell shard deposit in Drowned Depths (Bay_Cave_04). Hit it until it stops dropping shell shards.",
           "flag": "Shell Shard Fossil Barnacle large Variant",
           "icon": "completion/Shards_large.png",
@@ -16289,7 +16289,7 @@
           "type": "sceneInt"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Shell shard deposit in Scourer's Fort (Bay_Fort_06). Hit it until it stops dropping shell shards.",
           "flag": "Shell Shard Fossil Barnacle Variant",
           "icon": "completion/Shards_large.png",
@@ -16302,7 +16302,7 @@
           "type": "sceneInt"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Shell shard deposit in Scourer's Fort (Bay_Fort_06). Hit it until it stops dropping shell shards.",
           "flag": "Shell Shard Fossil Mid Variant",
           "icon": "completion/Shards_large.png",
@@ -16315,7 +16315,7 @@
           "type": "sceneInt"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Shell shard deposit in Scourer's Fort (Bay_Fort_06). Hit it until it stops dropping shell shards.",
           "flag": "Shell Shard Fossil Tiny Egg",
           "icon": "completion/Shards_large.png",
@@ -16328,7 +16328,7 @@
           "type": "sceneInt"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Shell shard deposit in Scourer's Fort (Bay_Fort_07), a barrel. Hit it until it stops dropping shell shards.",
           "flag": "Bay Shard Barrel",
           "icon": "completion/Shards_large.png",
@@ -16341,7 +16341,7 @@
           "type": "sceneInt"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Shell shard deposit in Scourer's Fort (Bay_Fort_13). Hit it until it stops dropping shell shards.",
           "flag": "Shell Shard Fossil Barnacle large Variant",
           "icon": "completion/Shards_large.png",
@@ -16354,7 +16354,7 @@
           "type": "sceneInt"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Shell shard deposit in Undersea (Bay_Island). Hit it until it stops dropping shell shards.",
           "flag": "Shell Shard Fossil Tiny Egg",
           "icon": "completion/Shards_large.png",
@@ -16367,7 +16367,7 @@
           "type": "sceneInt"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Shell shard deposit in Undersea (Bay_Island). Hit it until it stops dropping shell shards.",
           "flag": "Shell Shard Fossil Tiny Egg (1)",
           "icon": "completion/Shards_large.png",
@@ -16380,7 +16380,7 @@
           "type": "sceneInt"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Shell shard deposit in Undersea (Bay_Island). Hit it until it stops dropping shell shards.",
           "flag": "Shell Shard Fossil Tiny Front",
           "icon": "completion/Shards_large.png",
@@ -16393,7 +16393,7 @@
           "type": "sceneInt"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Shell shard deposit in Undersea (Bay_Island_Clam). Hit it until it stops dropping shell shards.",
           "flag": "Shell Shard Fossil Clam Large Variant",
           "icon": "completion/Shards_large.png",
@@ -16406,7 +16406,7 @@
           "type": "sceneInt"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Shell shard deposit in Undersea (Bay_Island_Clam). Hit it until it stops dropping shell shards.",
           "flag": "Shell Shard Fossil Clam Small Front Variant",
           "icon": "completion/Shards_large.png",
@@ -16419,7 +16419,7 @@
           "type": "sceneInt"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Shell shard deposit in Undersea (Bay_Island_Clam). Hit it until it stops dropping shell shards.",
           "flag": "Shell Shard Fossil Clam Small Variant",
           "icon": "completion/Shards_large.png",
@@ -16432,7 +16432,7 @@
           "type": "sceneInt"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Shell shard deposit in Undersea (Bay_Ship_02), a barrel. Hit it until it stops dropping shell shards.",
           "flag": "Bay Shard Barrel Variant",
           "icon": "completion/Shards_large.png",
@@ -16445,7 +16445,7 @@
           "type": "sceneInt"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Shell shard deposit in Undersea (Bay_Ship_05), a barrel. Hit it until it stops dropping shell shards.",
           "flag": "Bay Shard Barrel Variant (2)",
           "icon": "completion/Shards_large.png",
@@ -16458,7 +16458,7 @@
           "type": "sceneInt"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Shell shard deposit in Undersea (Bay_Ship_08), a barrel. Hit it until it stops dropping shell shards.",
           "flag": "Bay Shard Barrel Variant",
           "icon": "completion/Shards_large.png",
@@ -18176,7 +18176,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Lever in Drowned Depths (Bay_Cave_Sub). Hit it to open a gate, lift or shortcut.",
           "flag": "Bay Pirate Lever",
           "icon": "completion/Lever.png",
@@ -18188,7 +18188,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Lever in Drowned Depths (Bay_Cave_Sub). Hit it to open a gate, lift or shortcut.",
           "flag": "Bay Pirate Lever (1)",
           "icon": "completion/Lever.png",
@@ -18200,7 +18200,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Lever in Scourer's Fort (Bay_Fort_06). Hit it to open a gate, lift or shortcut.",
           "flag": "Bay Pirate Lever",
           "icon": "completion/Lever.png",
@@ -18212,7 +18212,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Lever in Scourer's Fort (Bay_Fort_10). Hit it to open a gate, lift or shortcut.",
           "flag": "Bay Pirate Lever",
           "icon": "completion/Lever.png",
@@ -18224,7 +18224,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Lever in Undersea (Bay_Island). Hit it to open a gate, lift or shortcut.",
           "flag": "cog_lever_1",
           "icon": "completion/Lever.png",
@@ -18236,7 +18236,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Lever in Undersea (Bay_Island). Hit it to open a gate, lift or shortcut.",
           "flag": "cog_lever_2",
           "icon": "completion/Lever.png",
@@ -18248,7 +18248,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Lever in Undersea (Bay_Island). Hit it to open a gate, lift or shortcut.",
           "flag": "cog_lever_3",
           "icon": "completion/Lever.png",
@@ -19674,7 +19674,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Crust wall blocking the way in Drowned Depths (Bay_Cave_05). Hit it until it crumbles.",
           "flag": "Crust Wall Clam Mid",
           "icon": "completion/Coral_Wall.png",
@@ -19686,7 +19686,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Crust wall blocking the way in Drowned Depths (Bay_Cave_05). Hit it until it crumbles.",
           "flag": "Crust Wall Clam Mid (1)",
           "icon": "completion/Coral_Wall.png",
@@ -19698,7 +19698,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Crust wall blocking the way in Drowned Depths (Bay_Cave_05). Hit it until it crumbles.",
           "flag": "Crust Wall Clam Mid (2)",
           "icon": "completion/Coral_Wall.png",
@@ -19710,7 +19710,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Crust wall blocking the way in Drowned Depths (Bay_Cave_05). Hit it until it crumbles.",
           "flag": "Crust Wall Clam Mid (3)",
           "icon": "completion/Coral_Wall.png",
@@ -19722,7 +19722,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Crust wall blocking the way in Drowned Depths (Bay_Cave_05). Hit it until it crumbles.",
           "flag": "Crust Wall Clam Tall",
           "icon": "completion/Coral_Wall.png",
@@ -19734,7 +19734,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Crust wall blocking the way in Drowned Depths (Bay_Cave_05). Hit it until it crumbles.",
           "flag": "Crust Wall Clam Tall (1)",
           "icon": "completion/Coral_Wall.png",
@@ -19746,7 +19746,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Crust wall blocking the way in Drowned Depths (Bay_Cave_05). Hit it until it crumbles.",
           "flag": "Crust Wall Clam Tall (2)",
           "icon": "completion/Coral_Wall.png",
@@ -19758,7 +19758,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Crust wall blocking the way in Undersea (Bay_Island_Clam). Hit it until it crumbles.",
           "flag": "Crust Wall Clam Mid",
           "icon": "completion/Coral_Wall.png",
@@ -19770,7 +19770,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Crust wall blocking the way in Undersea (Bay_Island_Clam). Hit it until it crumbles.",
           "flag": "Crust Wall Clam Mid (1)",
           "icon": "completion/Coral_Wall.png",
@@ -19782,7 +19782,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Crust wall blocking the way in Undersea (Bay_Island_Clam). Hit it until it crumbles.",
           "flag": "Crust Wall Clam Tall",
           "icon": "completion/Coral_Wall.png",
@@ -19794,7 +19794,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Crust wall blocking the way in Undersea (Bay_Island_Clam). Hit it until it crumbles.",
           "flag": "Crust Wall Clam Tall (1)",
           "icon": "completion/Coral_Wall.png",
@@ -19806,7 +19806,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Crust wall blocking the way in Undersea (Bay_Island_Clam). Hit it until it crumbles.",
           "flag": "Crust Wall Clam Tall (2)",
           "icon": "completion/Coral_Wall.png",
@@ -19818,7 +19818,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Crust wall blocking the way in Undersea (Bay_Island_Clam). Hit it until it crumbles.",
           "flag": "Crust Wall Clam Tall (3)",
           "icon": "completion/Coral_Wall.png",
@@ -19830,7 +19830,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Crust wall blocking the way in Undersea (Bay_Island_Clam). Hit it until it crumbles.",
           "flag": "Crust Wall Clam Tall (4)",
           "icon": "completion/Coral_Wall.png",
@@ -19842,7 +19842,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Crust wall blocking the way in Undersea (Bay_Island_Clam). Hit it until it crumbles.",
           "flag": "Crust Wall Clam Tall (5)",
           "icon": "completion/Coral_Wall.png",
@@ -20308,7 +20308,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Large silk grub cocoon in Scourer's Fort (Bay_Fort_04). Break it open.",
           "flag": "Silk Grub Large Cocoon",
           "icon": "completion/Silk_Cocoon.png",
@@ -20320,7 +20320,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Small silk grub cocoon in Scourer's Fort (Bay_Fort_04). Break it open.",
           "flag": "Silk Grub Small Cocoon 1",
           "icon": "completion/Silk_Cocoon.png",
@@ -20332,7 +20332,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Small silk grub cocoon in Scourer's Fort (Bay_Fort_04). Break it open.",
           "flag": "Silk Grub Small Cocoon 1 (1)",
           "icon": "completion/Silk_Cocoon.png",
@@ -20562,7 +20562,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Chest in Scourer's Fort (Bay_Fort_14). Open it to get what is inside.",
           "flag": "Bay Chest",
           "icon": "completion/Chest.png",
@@ -20574,7 +20574,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Chest in Undersea (Bay_Ship_02). Open it to get what is inside.",
           "flag": "Bay Chest Variant",
           "icon": "completion/Chest.png",

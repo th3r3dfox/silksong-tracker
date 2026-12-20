@@ -621,7 +621,7 @@
           "type": "flag"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Plasmalax is the former master alchemist of Gamorga, fought underwater beneath the Gamorga laboratory. Defeating it gives the Seaswimmer.",
           "flag": "Blueblood Whale",
           "icon": "boss/Plasmalax.png",
@@ -633,7 +633,7 @@
           "type": "journal"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Plasmidia is an optional boss summoned in the Drowned Depths by casting the Linecaster with the Lifeblood Lure. Defeating her gives the Deep Pearl.",
           "flag": "Blueblood Angel",
           "icon": "boss/Plasmidia.png",
@@ -645,7 +645,7 @@
           "type": "journal"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Abersham the Insatiable is found atop the Pillars of the Undersea. It is the target of the Abersham the Insatiable wish.",
           "flag": "Gull Boss",
           "icon": "boss/Abersham_the_Insatiable.png",
@@ -657,7 +657,7 @@
           "type": "journal"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Dreadclaw is a fabled captain of an earlier age, long ago sunk to the depths of the Undersea, and is fought in the Drowned Depths.",
           "flag": "Pirate Boss Kelp",
           "icon": "boss/Dreadclaw.png",
@@ -669,7 +669,7 @@
           "type": "journal"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Captain Blueblood is a charismatic captain seeking plunder and prizes across the Undersea, and is fought again at Hatchery Rock.",
           "flag": "Pirate Boss",
           "icon": "boss/Captain_Blueblood.png",

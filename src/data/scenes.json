@@ -8212,7 +8212,7 @@
     {
       "items": [
         {
-          "act": 3,
+          "act": 2,
           "description": "Area: Pharloom Bay.",
           "icon": "completion/Generic_Map.png",
           "id": "scene-pharloom-bay-bay01",
@@ -8223,7 +8223,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Area: Pharloom Bay.",
           "icon": "completion/Generic_Map.png",
           "id": "scene-pharloom-bay-bay02",
@@ -8234,7 +8234,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Area: Pharloom Bay.",
           "icon": "completion/Generic_Map.png",
           "id": "scene-pharloom-bay-bay03",
@@ -8244,7 +8244,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Area: Pharloom Bay.",
           "icon": "completion/Generic_Map.png",
           "id": "scene-pharloom-bay-bay04",
@@ -8254,7 +8254,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Area: Pharloom Bay.",
           "icon": "completion/Generic_Map.png",
           "id": "scene-pharloom-bay-bay05",
@@ -8265,7 +8265,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Area: Pharloom Bay.",
           "icon": "completion/Generic_Map.png",
           "id": "scene-pharloom-bay-bay06",
@@ -8275,7 +8275,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Area: Pharloom Bay.",
           "icon": "completion/Generic_Map.png",
           "id": "scene-pharloom-bay-bayhouse",
@@ -8285,7 +8285,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Area: Pharloom Bay.",
           "icon": "completion/Generic_Map.png",
           "id": "scene-pharloom-bay-bayshop",
@@ -8300,7 +8300,7 @@
     {
       "items": [
         {
-          "act": 3,
+          "act": 2,
           "description": "Area: Drowned Depths.",
           "icon": "completion/Generic_Map.png",
           "id": "scene-drowned-depths-baycave01",
@@ -8310,7 +8310,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Area: Drowned Depths.",
           "icon": "completion/Generic_Map.png",
           "id": "scene-drowned-depths-baycave02",
@@ -8320,7 +8320,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Area: Drowned Depths.",
           "icon": "completion/Generic_Map.png",
           "id": "scene-drowned-depths-baycave03",
@@ -8330,7 +8330,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Area: Drowned Depths.",
           "icon": "completion/Generic_Map.png",
           "id": "scene-drowned-depths-baycave04",
@@ -8340,7 +8340,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Area: Drowned Depths.",
           "icon": "completion/Generic_Map.png",
           "id": "scene-drowned-depths-baycave05",
@@ -8356,7 +8356,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Area: Drowned Depths.",
           "icon": "completion/Generic_Map.png",
           "id": "scene-drowned-depths-baycave06",
@@ -8366,7 +8366,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Area: Drowned Depths.",
           "icon": "completion/Generic_Map.png",
           "id": "scene-drowned-depths-baycave07",
@@ -8376,7 +8376,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Area: Drowned Depths.",
           "icon": "completion/Generic_Map.png",
           "id": "scene-drowned-depths-baycave08",
@@ -8386,7 +8386,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Area: Drowned Depths.",
           "icon": "completion/Generic_Map.png",
           "id": "scene-drowned-depths-baycave09",
@@ -8396,7 +8396,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Area: Drowned Depths.",
           "icon": "completion/Generic_Map.png",
           "id": "scene-drowned-depths-baycave10",
@@ -8406,7 +8406,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Area: Drowned Depths.",
           "icon": "completion/Generic_Map.png",
           "id": "scene-drowned-depths-baycave11",
@@ -8417,7 +8417,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Area: Drowned Depths.",
           "icon": "completion/Generic_Map.png",
           "id": "scene-drowned-depths-baycave12",
@@ -8428,7 +8428,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Area: Drowned Depths.",
           "icon": "completion/Generic_Map.png",
           "id": "scene-drowned-depths-baycavesub",
@@ -8443,7 +8443,7 @@
     {
       "items": [
         {
-          "act": 3,
+          "act": 2,
           "description": "Area: Scourer's Fort.",
           "icon": "completion/Generic_Map.png",
           "id": "scene-scourers-fort-bayfort01",
@@ -8453,7 +8453,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Area: Scourer's Fort.",
           "icon": "completion/Generic_Map.png",
           "id": "scene-scourers-fort-bayfort01b",
@@ -8463,7 +8463,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Area: Scourer's Fort.",
           "icon": "completion/Generic_Map.png",
           "id": "scene-scourers-fort-bayfort02",
@@ -8473,7 +8473,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Area: Scourer's Fort.",
           "icon": "completion/Generic_Map.png",
           "id": "scene-scourers-fort-bayfort03",
@@ -8483,7 +8483,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Area: Scourer's Fort.",
           "icon": "completion/Generic_Map.png",
           "id": "scene-scourers-fort-bayfort04",
@@ -8494,7 +8494,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Area: Scourer's Fort.",
           "icon": "completion/Generic_Map.png",
           "id": "scene-scourers-fort-bayfort05",
@@ -8504,7 +8504,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Area: Scourer's Fort.",
           "icon": "completion/Generic_Map.png",
           "id": "scene-scourers-fort-bayfort06",
@@ -8515,7 +8515,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Area: Scourer's Fort.",
           "icon": "completion/Generic_Map.png",
           "id": "scene-scourers-fort-bayfort07",
@@ -8525,7 +8525,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Area: Scourer's Fort.",
           "icon": "completion/Generic_Map.png",
           "id": "scene-scourers-fort-bayfort08",
@@ -8535,7 +8535,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Area: Scourer's Fort.",
           "icon": "completion/Generic_Map.png",
           "id": "scene-scourers-fort-bayfort09",
@@ -8545,7 +8545,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Area: Scourer's Fort.",
           "icon": "completion/Generic_Map.png",
           "id": "scene-scourers-fort-bayfort10",
@@ -8556,7 +8556,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Area: Scourer's Fort.",
           "icon": "completion/Generic_Map.png",
           "id": "scene-scourers-fort-bayfort11",
@@ -8566,7 +8566,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Area: Scourer's Fort.",
           "icon": "completion/Generic_Map.png",
           "id": "scene-scourers-fort-bayfort12",
@@ -8576,7 +8576,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Area: Scourer's Fort.",
           "icon": "completion/Generic_Map.png",
           "id": "scene-scourers-fort-bayfort13",
@@ -8586,7 +8586,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Area: Scourer's Fort.",
           "icon": "completion/Generic_Map.png",
           "id": "scene-scourers-fort-bayfort14",
@@ -8596,7 +8596,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Area: Scourer's Fort.",
           "icon": "completion/Generic_Map.png",
           "id": "scene-scourers-fort-bayfort15",
@@ -8606,7 +8606,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Area: Scourer's Fort.",
           "icon": "completion/Generic_Map.png",
           "id": "scene-scourers-fort-bayfortsub",
@@ -8621,7 +8621,7 @@
     {
       "items": [
         {
-          "act": 3,
+          "act": 2,
           "description": "Area: Undersea.",
           "icon": "completion/Generic_Map.png",
           "id": "scene-undersea-bayarmada",
@@ -8631,7 +8631,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Area: Undersea.",
           "icon": "completion/Generic_Map.png",
           "id": "scene-undersea-bayisland",
@@ -8649,7 +8649,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Area: Undersea.",
           "icon": "completion/Generic_Map.png",
           "id": "scene-undersea-bayislandbasement",
@@ -8659,7 +8659,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Area: Undersea.",
           "icon": "completion/Generic_Map.png",
           "id": "scene-undersea-bayislandbasement03",
@@ -8670,7 +8670,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Area: Undersea.",
           "icon": "completion/Generic_Map.png",
           "id": "scene-undersea-bayislandbasementboss",
@@ -8680,7 +8680,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Area: Undersea.",
           "icon": "completion/Generic_Map.png",
           "id": "scene-undersea-bayislandclam",
@@ -8696,7 +8696,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Area: Undersea.",
           "icon": "completion/Generic_Map.png",
           "id": "scene-undersea-bayislandlab",
@@ -8706,7 +8706,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Area: Undersea.",
           "icon": "completion/Generic_Map.png",
           "id": "scene-undersea-bayislandpillars",
@@ -8716,7 +8716,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Area: Undersea.",
           "icon": "completion/Generic_Map.png",
           "id": "scene-undersea-bayislandtavern",
@@ -8726,7 +8726,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Area: Undersea.",
           "icon": "completion/Generic_Map.png",
           "id": "scene-undersea-bayislandtaverninterior",
@@ -8736,7 +8736,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Area: Undersea.",
           "icon": "completion/Generic_Map.png",
           "id": "scene-undersea-bayislandtest",
@@ -8747,7 +8747,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Area: Undersea.",
           "icon": "completion/Generic_Map.png",
           "id": "scene-undersea-bayislandtwins",
@@ -8758,7 +8758,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Area: Undersea.",
           "icon": "completion/Generic_Map.png",
           "id": "scene-undersea-baymansion",
@@ -8769,7 +8769,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Area: Undersea.",
           "icon": "completion/Generic_Map.png",
           "id": "scene-undersea-baymansionbasement",
@@ -8779,7 +8779,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Area: Undersea.",
           "icon": "completion/Generic_Map.png",
           "id": "scene-undersea-baymansioninterior",
@@ -8794,7 +8794,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Area: Undersea.",
           "icon": "completion/Generic_Map.png",
           "id": "scene-undersea-baymansioninteriortop",
@@ -8808,7 +8808,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Area: Undersea.",
           "icon": "completion/Generic_Map.png",
           "id": "scene-undersea-bayraft",
@@ -8818,7 +8818,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Area: Undersea.",
           "icon": "completion/Generic_Map.png",
           "id": "scene-undersea-bayship01",
@@ -8833,7 +8833,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Area: Undersea.",
           "icon": "completion/Generic_Map.png",
           "id": "scene-undersea-bayship02",
@@ -8850,7 +8850,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Area: Undersea.",
           "icon": "completion/Generic_Map.png",
           "id": "scene-undersea-bayship03",
@@ -8860,7 +8860,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Area: Undersea.",
           "icon": "completion/Generic_Map.png",
           "id": "scene-undersea-bayship04",
@@ -8871,7 +8871,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Area: Undersea.",
           "icon": "completion/Generic_Map.png",
           "id": "scene-undersea-bayship05",
@@ -8886,7 +8886,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Area: Undersea.",
           "icon": "completion/Generic_Map.png",
           "id": "scene-undersea-bayship06",
@@ -8896,7 +8896,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Area: Undersea.",
           "icon": "completion/Generic_Map.png",
           "id": "scene-undersea-bayship07",
@@ -8907,7 +8907,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Area: Undersea.",
           "icon": "completion/Generic_Map.png",
           "id": "scene-undersea-bayship08",
@@ -8926,7 +8926,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Area: Undersea.",
           "icon": "completion/Generic_Map.png",
           "id": "scene-undersea-bayship09",
@@ -8936,7 +8936,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Area: Undersea.",
           "icon": "completion/Generic_Map.png",
           "id": "scene-undersea-baytreasureisland",

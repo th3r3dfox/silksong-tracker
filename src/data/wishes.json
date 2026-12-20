@@ -208,7 +208,7 @@
           "type": "journal"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Reclaim the shell stolen by the scourers in Scourer's Fort.",
           "flag": "Bay Crest",
           "icon": "quest/Seek_Quest_Icon.png",
@@ -455,7 +455,7 @@
           "type": "quest"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Aid the reelers lost on the seas near Gamorga. Travel to their raft via the Boatbug of Pharloom Bay.",
           "flag": "Obtain Lightning Shield",
           "icon": "quest/wayfarer.png",
@@ -465,7 +465,7 @@
           "type": "quest"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Speak to Meego, atop the Scourer's Fort.",
           "flag": "Bay Final Treasure Pre",
           "icon": "quest/wayfarer.png",
@@ -475,7 +475,7 @@
           "type": "quest"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Find the Lodestone lost in the Undersea's Drowned Depths.",
           "flag": "Bay Final Treasure",
           "icon": "quest/wayfarer.png",
@@ -485,7 +485,7 @@
           "type": "quest"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Speak to Meego, atop the Scourer's Fort.",
           "flag": "Bay Final Treasure 2",
           "icon": "quest/wayfarer.png",
@@ -495,7 +495,7 @@
           "type": "quest"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Travel to Hatchery Rock and claim the island's treasure before the Bluebloods.",
           "flag": "Bay Final Treasure Final",
           "icon": "quest/wayfarer.png",
@@ -581,7 +581,7 @@
           "type": "quest"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Collect 6 Groll Eggs from the cliffs above Pharloom Bay.",
           "flag": "Bay Gull Eggs",
           "icon": "quest/Gather.png",
@@ -591,7 +591,7 @@
           "type": "quest"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Collect 4 Squib Jigs from Pharloom Bay and the nearby islands.",
           "flag": "Retrieve Fishing Hooks",
           "icon": "quest/Gather.png",
@@ -769,7 +769,7 @@
           "type": "quest"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Speak to Gurly at the Salty Shell.",
           "flag": "Giant Gull Hunt Pre",
           "icon": "quest/Grand_Hunt_Quest_Icon.png",
@@ -779,7 +779,7 @@
           "type": "quest"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Hunt Abersham the Insatiable atop the Pillars near Pharloom Bay.",
           "flag": "Giant Gull Hunt",
           "icon": "quest/Grand_Hunt_Quest_Icon.png",
@@ -868,7 +868,7 @@
           "type": "quest"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Donate 360 Rosaries to the starving bugs of Pharloom Bay.",
           "flag": "Bay Donation 1",
           "icon": "quest/donate.png",
@@ -878,7 +878,7 @@
           "type": "quest"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Donate 580 Rosaries to rebuild Pharloom Bay after the scourer attack.",
           "flag": "Bay Donation 2",
           "icon": "quest/donate.png",
@@ -967,7 +967,7 @@
           "type": "quest"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Deliver supplies to Brack in Pharloom Bay.",
           "flag": "Courier Delivery Bay",
           "icon": "quest/Delivery.png",
@@ -1045,7 +1045,7 @@
           "type": "quest"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Use the Linecaster to catch 12 species of reelbug from Pharloom's waters.",
           "flag": "Bay Linecaster",
           "icon": "quest/Learn_Quest_Icon.png",
