@@ -22,7 +22,10 @@ interface PanZoomOptions {
 const WHEEL_ZOOM_FACTOR = 1.1;
 const MAX_SCALE = 6;
 
-/** Lets the user zoom `content` with the wheel and pan it by dragging inside `viewport`. */
+/**
+ * Lets the user zoom `content` with the wheel and pan it by dragging inside `viewport`. The
+ * elements are styled by the "pan-zoom-viewport" and "pan-zoom-stage" classes.
+ */
 export function attachPanZoom(
   viewport: HTMLElement,
   content: HTMLElement,
@@ -37,9 +40,6 @@ export function attachPanZoom(
       content.style.transform = `translate(-50%, -50%) translate3d(${view.x}px, ${view.y}px, 0) scale(${view.scale})`;
     },
   };
-
-  viewport.style.userSelect = "none";
-  viewport.style.touchAction = "none";
 
   viewport.addEventListener(
     "wheel",

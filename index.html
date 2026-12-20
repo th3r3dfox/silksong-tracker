@@ -419,11 +419,12 @@
             <select id="map-act-select" aria-label="Select map act"></select>
           </div>
 
-          <div id="map-wrapper" class="map-wrapper">
-            <div id="world-map-stage">
+          <div id="map-wrapper" class="map-wrapper pan-zoom-viewport">
+            <div id="world-map-stage" class="pan-zoom-stage">
               <div id="world-map-inner" class="world-map-inner">
                 <img
                   id="world-map"
+                  class="pan-zoom-image"
                   alt="Map of Pharloom"
                   loading="lazy"
                   draggable="false"

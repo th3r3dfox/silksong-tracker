@@ -169,13 +169,8 @@
 }
 
 .map-wrapper {
-  position: relative;
-  overflow: hidden;
   width: 100%;
   height: calc(100vh - 205px);
-  background: #000;
-  cursor: grab;
-  touch-action: none;
 }
 
 #world-map-inner {
@@ -183,30 +178,6 @@
   left: auto;
   top: auto;
   transform: none;
-}
-
-#world-map-stage {
-  position: absolute;
-  left: 50%;
-  top: 50%;
-  transform-origin: center center;
-  will-change: transform;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.map-wrapper:active {
-  cursor: grabbing;
-}
-
-#world-map {
-  display: block;
-  flex-shrink: 0;
-
-  user-select: none;
-  -webkit-user-drag: none;
-  pointer-events: none;
 }
 
 .map-controls {

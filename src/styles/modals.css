@@ -219,42 +219,9 @@
 }
 
 .custom-map-viewer {
-  position: relative;
   width: 100%;
   height: 380px;
-  overflow: hidden;
   border-radius: 8px;
-  background: #000;
-  touch-action: none;
-  cursor: grab;
-  user-select: none;
-}
-
-.custom-map-viewer img {
-  -webkit-user-drag: none;
-}
-
-.custom-map-viewer:active {
-  cursor: grabbing;
-}
-
-.custom-map-inner {
-  position: absolute;
-  left: 50%;
-  top: 50%;
-  transform-origin: center center;
-  will-change: transform;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.custom-map-image {
-  display: block;
-  max-width: none;
-  user-select: none;
-  -webkit-user-drag: none;
-  pointer-events: none;
 }
 
 .custom-map-pin {

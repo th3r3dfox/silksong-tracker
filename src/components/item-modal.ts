@@ -57,16 +57,20 @@ function createMapViewer(
 ): HTMLElement {
   const img = createImage(
     getWorldMapSrc(getItemMap(mapViewer)),
-    "custom-map-image",
+    "pan-zoom-image",
   );
   img.loading = "lazy";
 
-  const inner = createElement("div", "custom-map-inner", img);
+  const inner = createElement("div", "pan-zoom-stage", img);
   if (showPin) {
     inner.append(createMapPin(mapViewer, pinIconSrc, "custom-map-pin"));
   }
 
-  const viewer = createElement("div", "custom-map-viewer", inner);
+  const viewer = createElement(
+    "div",
+    "custom-map-viewer pan-zoom-viewport",
+    inner,
+  );
 
   const view = attachPanZoom(viewer, inner, {
     getMinScale: () => 0.2,
