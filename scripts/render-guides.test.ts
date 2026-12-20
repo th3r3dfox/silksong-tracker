@@ -3,7 +3,12 @@ import { SITE_URL } from "../src/constants.ts";
 import type { Item } from "../src/types/Item.ts";
 import type { Guide } from "./guides.ts";
 import type { RenderOptions } from "./render-guides.ts";
-import { renderGuide, renderIndex, renderSitemap } from "./render-guides.ts";
+import {
+  getGuideStructuredData,
+  renderGuide,
+  renderIndex,
+  renderSitemap,
+} from "./render-guides.ts";
 
 const ITEM = {
   act: 2,
@@ -63,13 +68,6 @@ function renderWithItem(item: Item): string {
   );
 }
 
-function getStructuredData(html: string): readonly unknown[] {
-  return html
-    .matchAll(/<script type="application\/ld\+json">(?<json>.*?)<\/script>/gv)
-    .map((match): unknown => JSON.parse(match.groups?.["json"] ?? ""))
-    .toArray();
-}
-
 describe("renderGuide", () => {
   test("shows the details of an item", () => {
     const html = renderWithItem({
@@ -113,13 +111,16 @@ describe("renderGuide", () => {
     });
     expect(html).not.toContain("<b>");
     expect(html).toContain("&lt;b&gt;&quot;Salt&quot; &amp; Ash&lt;/b&gt;");
-    expect(getStructuredData(html)).toContainEqual(
+  });
+
+  test("lists the items in the structured data", () => {
+    expect(getGuideStructuredData(GUIDE)).toContainEqual(
       expect.objectContaining({
         "@type": "ItemList",
         itemListElement: [
           {
             "@type": "ListItem",
-            name: label,
+            name: ITEM.label,
             position: 1,
           },
         ],

@@ -205,21 +205,11 @@ function renderItem(item: Item): string {
           </li>`;
 }
 
-export function renderGuide(
-  guide: Guide,
-  allGuides: readonly Guide[],
-  options: RenderOptions,
-): string {
-  const url = guideURL(guide.slug);
-  const title = pageTitle(guide);
-  const description = metaDescription(guide);
+/** Returns the schema.org data of a guide page, for search engines. */
+export function getGuideStructuredData(guide: Guide): readonly unknown[] {
   const allItems = guide.groups.flatMap((group) => group.items);
-  const completionSentence =
-    guide.completionTotal === undefined || guide.completionTotal === 0
-      ? ""
-      : ` Together they are worth ${formatPercent(guide.completionTotal)} of the in-game completion.`;
 
-  const jsonLD = [
+  return [
     {
       "@context": "https://schema.org",
       "@type": "BreadcrumbList",
@@ -238,7 +228,7 @@ export function renderGuide(
         },
         {
           "@type": "ListItem",
-          item: url,
+          item: guideURL(guide.slug),
           name: guide.label,
           position: 3,
         },
@@ -256,8 +246,11 @@ export function renderGuide(
       numberOfItems: allItems.length,
     },
   ];
+}
 
-  const groups = guide.groups
+/** Renders the list of items of each group, with a heading if there is more than one group. */
+function renderGroups(guide: Guide): string {
+  return guide.groups
     .filter((group) => group.items.length > 0)
     .map((group) => {
       const heading =
@@ -272,6 +265,18 @@ export function renderGuide(
         </ol>`;
     })
     .join("\n        ");
+}
+
+export function renderGuide(
+  guide: Guide,
+  allGuides: readonly Guide[],
+  options: RenderOptions,
+): string {
+  const itemCount = countItems(guide);
+  const completionSentence =
+    guide.completionTotal === undefined || guide.completionTotal === 0
+      ? ""
+      : ` Together they are worth ${formatPercent(guide.completionTotal)} of the in-game completion.`;
 
   const related = allGuides.filter(
     (other) => other.section === guide.section && other.slug !== guide.slug,
@@ -282,10 +287,10 @@ export function renderGuide(
       : renderGuideLinks(`More ${guide.section} guides`, related, false);
 
   return renderPage(
-    title,
-    description,
-    url,
-    jsonLD,
+    pageTitle(guide),
+    metaDescription(guide),
+    guideURL(guide.slug),
+    getGuideStructuredData(guide),
     `<nav class="breadcrumb" aria-label="Breadcrumb">
         <a href="${BASE_PATH}/">Silksong Tracker</a> /
         <a href="${BASE_PATH}${guidePath()}">Guides</a> /
@@ -293,7 +298,7 @@ export function renderGuide(
       </nav>
       <h1>All ${escapeHTML(guide.label)} in Hollow Knight: Silksong</h1>
       <p class="guide-intro">
-        ${escapeHTML(guide.description)} The list below has ${allItems.length} entries, in the same order the tracker uses.${completionSentence}
+        ${escapeHTML(guide.description)} The list below has ${itemCount} entries, in the same order the tracker uses.${completionSentence}
       </p>
       <div class="guide-cta">
         <p>
@@ -304,7 +309,7 @@ export function renderGuide(
       </div>
       <p class="spoiler-note">This page contains spoilers for item names and locations.</p>
       <section>
-        ${groups}
+        ${renderGroups(guide)}
       </section>
       ${relatedBlock}`,
     options,
