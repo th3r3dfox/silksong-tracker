@@ -48,14 +48,15 @@ let renderedGroups: readonly RenderedGroup[] = [];
 /** The table of contents link of each group and category heading. */
 let tocLinks: ReadonlyMap<HTMLElement, HTMLAnchorElement> = new Map();
 
-function updateTocLink(heading: HTMLElement, text: string, isHidden: boolean) {
-  const tocLink = tocLinks.get(heading);
-  if (tocLink === undefined) {
-    return;
-  }
+function setTocLinkHidden(heading: HTMLElement, isHidden: boolean) {
+  tocLinks.get(heading)?.parentElement?.classList.toggle("hidden", isHidden);
+}
 
-  tocLink.textContent = text;
-  tocLink.parentElement?.classList.toggle("hidden", isHidden);
+function setTocLinkText(heading: HTMLElement, text: string) {
+  const tocLink = tocLinks.get(heading);
+  if (tocLink !== undefined) {
+    tocLink.textContent = text;
+  }
 }
 
 /** Hides the groups with nothing to show, and shows a message if that is all of them. */
@@ -64,7 +65,7 @@ function updateGroupVisibility() {
   for (const { heading, sections } of renderedGroups) {
     const isHidden = sections.every(({ block }) => block.cardCount === 0);
     heading.classList.toggle("hidden", isHidden);
-    tocLinks.get(heading)?.parentElement?.classList.toggle("hidden", isHidden);
+    setTocLinkHidden(heading, isHidden);
     isEmpty &&= isHidden;
   }
   allProgressEmpty.classList.toggle("hidden", !isEmpty);
@@ -85,13 +86,14 @@ function addCategorySection(
   // Blocks start unmounted; the observer mounts the ones near the viewport.
   let tocText = category.label;
   const block = createVirtualBlock(section, subgrid, (mounted) => {
-    const { cardCount, countText, isHidden } = updateCategorySection(
+    const { cardCount, countText } = updateCategorySection(
       categorySection,
       viewOptions,
       mounted,
     );
     tocText = `${category.label} ${countText}`;
-    updateTocLink(heading, tocText, isHidden);
+    setTocLinkText(heading, tocText);
+    setTocLinkHidden(heading, cardCount === 0);
     return cardCount;
   });
   if (block.cardCount === 0) {

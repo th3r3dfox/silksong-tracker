@@ -30,12 +30,10 @@ interface CategorySection {
 }
 
 interface CategorySectionUpdate {
-  /** The number of cards, even if they are not shown. */
+  /** The number of cards, even if they are not shown. The section is hidden if there are none. */
   readonly cardCount: number;
   /** The obtained and total items, such as "3/10". */
   readonly countText: string;
-  /** Whether the section is hidden because nothing in it is missing. */
-  readonly isHidden: boolean;
 }
 
 /** Creates the elements of a category, without its progress and its cards. */
@@ -92,8 +90,7 @@ export function updateCategorySection(
         : `${formatPercent(completion.obtained)} / ${formatPercent(completion.total)}`;
   }
 
-  const isHidden = cards.length === 0 && viewOptions.showMissingOnly;
-  section.style.display = isHidden ? "none" : "";
+  section.classList.toggle("hidden", cards.length === 0);
 
   // A manual toggle updates every section containing the item, including off-screen ones, which
   // only need their count updated.
@@ -110,6 +107,5 @@ export function updateCategorySection(
   return {
     cardCount: cards.length,
     countText,
-    isHidden,
   };
 }
