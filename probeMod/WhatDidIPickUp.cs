@@ -123,66 +123,51 @@ public class WhatDidIPickUp : BaseUnityPlugin
         if (Input.GetKeyDown(_saveRestorePoint.Value)) { StartCoroutine("SaveRestorePoint"); }
     }
 
-    // Track persistent bools
-    private static void savePersistentBools(ref PersistentItemData<bool> newItemData)
+    private static string GetKey<T>(PersistentItemData<T> itemData)
     {
-        var key = newItemData.SceneName + "_" + newItemData.ID;
-        if (persistentBools.ContainsKey(key))
-        {
-            persistentBools[key] = newItemData.Value;
-        }
-        else
-        {
-            persistentBools.Add(key, newItemData.Value);
-        }
+        return itemData.SceneName + "_" + itemData.ID;
+    }
+
+    // Track persistent values
+    private static void Track<T>(Dictionary<string, T> values, PersistentItemData<T> itemData)
+    {
+        values[GetKey(itemData)] = itemData.Value;
+    }
+
+    // Print persistent values that changed
+    private static void TrackChange<T>(Dictionary<string, T> values, PersistentItemData<T> itemData, string typeName)
+    {
+        if (values.TryGetValue(GetKey(itemData), out T oldValue) && EqualityComparer<T>.Default.Equals(oldValue, itemData.Value)) { return; }
+        logger.LogInfo($"\nPersistent {typeName} changed: [{itemData.SceneName}][{itemData.ID}] = {itemData.Value}");
+        Track(values, itemData);
     }
 
     [HarmonyPostfix]
     [HarmonyPatch(typeof(PersistentBoolItem), "TryGetValue")]
-    private static void PostTryGetBool(PersistentBoolItem __instance, ref PersistentItemData<bool> newItemData)
+    private static void PostTryGetBool(ref PersistentItemData<bool> newItemData)
     {
-        savePersistentBools(ref newItemData);
+        Track(persistentBools, newItemData);
     }
 
     [HarmonyPostfix]
     [HarmonyPatch(typeof(PersistentBoolItem), "SaveValue")]
-    private static void PostSaveBool(PersistentBoolItem __instance, PersistentItemData<bool> newItemData)
+    private static void PostSaveBool(PersistentItemData<bool> newItemData)
     {
-        var key = newItemData.SceneName + "_" + newItemData.ID;
-        if (persistentBools.ContainsKey(key) && persistentBools[key] == newItemData.Value) { return; }
-        logger.LogInfo($"\nPersistent Bool changed: [{newItemData.SceneName}][{newItemData.ID}] = {newItemData.Value}");
-        savePersistentBools(ref newItemData);
-    }
-
-    // Track persistent ints
-    private static void savePersistentInts(ref PersistentItemData<int> newItemData)
-    {
-        var key = newItemData.SceneName + "_" + newItemData.ID;
-        if (persistentInts.ContainsKey(key))
-        {
-            persistentInts[key] = newItemData.Value;
-        }
-        else
-        {
-            persistentInts.Add(key, newItemData.Value);
-        }
+        TrackChange(persistentBools, newItemData, "Bool");
     }
 
     [HarmonyPostfix]
     [HarmonyPatch(typeof(PersistentIntItem), "TryGetValue")]
-    private static void PostTryGetInt(PersistentIntItem __instance, ref PersistentItemData<int> newItemData)
+    private static void PostTryGetInt(ref PersistentItemData<int> newItemData)
     {
-        savePersistentInts(ref newItemData);
+        Track(persistentInts, newItemData);
     }
 
     [HarmonyPostfix]
     [HarmonyPatch(typeof(PersistentIntItem), "SaveValue")]
-    private static void PostSaveInt(PersistentIntItem __instance, PersistentItemData<int> newItemData)
+    private static void PostSaveInt(PersistentItemData<int> newItemData)
     {
-        var key = newItemData.SceneName + "_" + newItemData.ID;
-        if (persistentInts.ContainsKey(key) && persistentInts[key] == newItemData.Value) { return; }
-        logger.LogInfo($"\nPersistent Int changed: [{newItemData.SceneName}][{newItemData.ID}] = {newItemData.Value}");
-        savePersistentInts(ref newItemData);
+        TrackChange(persistentInts, newItemData, "Int");
     }
 
     // Print player data changes
