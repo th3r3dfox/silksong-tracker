@@ -57,59 +57,95 @@ export const logicSchema = z
 export type CompiledLogic = z.infer<typeof logicSchema>;
 
 const fieldValueSchema = z.union([z.string(), z.number()]);
-const fieldValuesSchema = z.object({
+const fieldValuesSchema = z.strictObject({
   field: z.string(),
   values: z.array(fieldValueSchema).readonly(),
 });
-const sceneFlagSchema = z.object({
+const sceneFlagSchema = z.strictObject({
   id: z.string(),
   scene: z.string(),
 });
-const crestSlotSchema = z.object({
+const crestSlotSchema = z.strictObject({
   crest: z.string(),
   slotIndex: z.int(),
 });
 
-/** Adds the kind of a leaf, which the JSON leaves out, so that a leaf can be read with a switch. */
+/**
+ * Adds the kind of a leaf, which the JSON leaves out, so that a leaf can be read with a switch. The
+ * leaves are written by hand, so an unknown key is an error instead of being dropped.
+ */
 function leafKind<const K extends string, S extends z.ZodRawShape>(
   kind: K,
   shape: S,
 ) {
-  return z.object(shape).transform((leaf) => ({
+  return z.strictObject(shape).transform((leaf) => ({
     ...leaf,
     kind,
   }));
 }
 
-const baseLeafSchema = z.union([
-  /** The number of these tracker items, by item key, that count as obtained. */
-  leafKind("items", { items: stringsSchema }),
-  leafKind("playerDataBool", { playerDataBool: z.string() }),
-  leafKind("playerDataInt", {
-    offset: z.int().optional(),
-    playerDataInt: z.string(),
-  }),
-  /** 1 unless the player data field has one of these values. */
-  leafKind("playerDataNotIn", { playerDataNotIn: fieldValuesSchema }),
-  /** The amount of a collectable held. */
-  leafKind("collectable", { collectable: z.string() }),
-  leafKind("tool", { tool: z.string() }),
-  leafKind("sceneBool", { sceneBool: sceneFlagSchema }),
-  /** Whether a slot of an unlocked crest is unlocked. */
-  leafKind("crestSlot", { crestSlot: crestSlotSchema }),
-  /** The number of unlocked slots of these crests (the unlocked ones). */
-  leafKind("crestSlotCount", { crestSlotCount: stringsSchema }),
-  leafKind("mode", { mode: z.enum(MODES) }),
-  leafKind("value", { value: z.boolean() }),
-]);
+/** Every kind of leaf other than "anyOf", each with the keys of `extra` too. */
+function baseLeafUnion<E extends z.ZodRawShape>(extra: E) {
+  return z.union([
+    /** The number of these tracker items, by item key, that count as obtained. */
+    leafKind("items", {
+      ...extra,
+      items: stringsSchema,
+    }),
+    leafKind("playerDataBool", {
+      ...extra,
+      playerDataBool: z.string(),
+    }),
+    leafKind("playerDataInt", {
+      ...extra,
+      offset: z.int().optional(),
+      playerDataInt: z.string(),
+    }),
+    /** 1 unless the player data field has one of these values. */
+    leafKind("playerDataNotIn", {
+      ...extra,
+      playerDataNotIn: fieldValuesSchema,
+    }),
+    /** The amount of a collectable held. */
+    leafKind("collectable", {
+      ...extra,
+      collectable: z.string(),
+    }),
+    leafKind("tool", {
+      ...extra,
+      tool: z.string(),
+    }),
+    leafKind("sceneBool", {
+      ...extra,
+      sceneBool: sceneFlagSchema,
+    }),
+    /** Whether a slot of an unlocked crest is unlocked. */
+    leafKind("crestSlot", {
+      ...extra,
+      crestSlot: crestSlotSchema,
+    }),
+    /** The number of unlocked slots of these crests (the unlocked ones). */
+    leafKind("crestSlotCount", {
+      ...extra,
+      crestSlotCount: stringsSchema,
+    }),
+    leafKind("mode", {
+      ...extra,
+      mode: z.enum(MODES),
+    }),
+    leafKind("value", {
+      ...extra,
+      value: z.boolean(),
+    }),
+  ]);
+}
+
+const baseLeafSchema = baseLeafUnion({});
 
 export type BaseLeaf = z.infer<typeof baseLeafSchema>;
 
 /** "scale" is the count that a met member stands for, instead of its own count. */
-const anyOfMemberSchema = z.intersection(
-  baseLeafSchema,
-  z.object({ scale: z.int().optional() }),
-);
+const anyOfMemberSchema = baseLeafUnion({ scale: z.int().optional() });
 
 export const leafSchema = z.union([
   baseLeafSchema,

@@ -25,12 +25,25 @@ export interface SaveAnalysis {
   readonly items: ReadonlyRecord<string, ItemResult>;
 }
 
+/** The result of every item before any save is loaded, which never changes. */
+const resultsWithoutSave = new Map<Item, ItemResult>();
+
 /** The result of an item in an analysis, or its result before any save is loaded. */
 export function getItemResultIn(
   analysis: SaveAnalysis | undefined,
   item: Item,
 ): ItemResult {
-  return analysis?.items[getItemKey(item)] ?? evaluateItem(item, undefined);
+  const result = analysis?.items[getItemKey(item)];
+  if (result !== undefined) {
+    return result;
+  }
+
+  let resultWithoutSave = resultsWithoutSave.get(item);
+  if (resultWithoutSave === undefined) {
+    resultWithoutSave = evaluateItem(item, undefined);
+    resultsWithoutSave.set(item, resultWithoutSave);
+  }
+  return resultWithoutSave;
 }
 
 export function isKeyObtained(
@@ -60,13 +73,21 @@ export function matchesMode(
   );
 }
 
-function analyzeSave(save: SaveContext): SaveAnalysis {
-  const { playerData } = save.saveData;
-
+/** The result of every item, keyed by `getItemKey`. */
+function getItemResults(
+  getResult: (item: Item, key: string) => ItemResult,
+): SaveAnalysis["items"] {
   const items: Record<string, ItemResult> = {};
   for (const item of UNIQUE_ITEMS) {
-    items[getItemKey(item)] = evaluateItem(item, save);
+    const key = getItemKey(item);
+    items[key] = getResult(item, key);
   }
+
+  return items;
+}
+
+function analyzeSave(save: SaveContext): SaveAnalysis {
+  const { playerData } = save.saveData;
 
   return {
     mode: includes(STEEL_SOUL_PERMADEATH_MODES, playerData.permadeathMode)
@@ -78,7 +99,7 @@ function analyzeSave(save: SaveContext): SaveAnalysis {
       rosaries: playerData.geo,
       shellShards: playerData.ShellShards,
     },
-    items,
+    items: getItemResults((item) => evaluateItem(item, save)),
   };
 }
 
@@ -111,19 +132,15 @@ export function analyzeManualMarks(
   markedKeys: ReadonlySet<string>,
   saveAnalysis: SaveAnalysis | undefined,
 ): SaveAnalysis {
-  const items: Record<string, ItemResult> = {};
-  for (const item of UNIQUE_ITEMS) {
-    const key = getItemKey(item);
-    items[key] = getManualResult(
-      markedKeys.has(key),
-      getItemResultIn(saveAnalysis, item).secrets,
-    );
-  }
-
   return {
     mode: saveAnalysis?.mode,
     stats: saveAnalysis?.stats,
-    items,
+    items: getItemResults((item, key) =>
+      getManualResult(
+        markedKeys.has(key),
+        getItemResultIn(saveAnalysis, item).secrets,
+      ),
+    ),
   };
 }
 

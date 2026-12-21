@@ -33,26 +33,6 @@ function getItemCompletionPercent(
 }
 
 /**
- * The items of a category that add to the in-game completion percentage, with how much each adds.
- */
-function getCompletionItems(
-  category: CompletionCategory & Pick<Category, "items">,
-): ReadonlyArray<{ readonly item: Item; readonly percent: number }> {
-  const completionItems: Array<{ item: Item; percent: number }> = [];
-  for (const item of category.items) {
-    const percent = getItemCompletionPercent(category, item);
-    if (percent !== undefined && percent > 0) {
-      completionItems.push({
-        item,
-        percent,
-      });
-    }
-  }
-
-  return completionItems;
-}
-
-/**
  * How much each item adds to the in-game completion percentage, with its category, for the items
  * that count.
  */
@@ -66,11 +46,14 @@ export const COMPLETION_PERCENTS: ReadonlyMap<
   >();
   for (const { categories } of CATEGORY_GROUPS) {
     for (const category of categories) {
-      for (const { item, percent } of getCompletionItems(category)) {
-        completionPercents.set(item, {
-          percent,
-          category,
-        });
+      for (const item of category.items) {
+        const percent = getItemCompletionPercent(category, item);
+        if (percent !== undefined && percent > 0) {
+          completionPercents.set(item, {
+            percent,
+            category,
+          });
+        }
       }
     }
   }

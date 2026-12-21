@@ -51,20 +51,6 @@ export function getCategoryCompletionIn(
       );
 }
 
-function getObtainedGroups(
-  analysis: SaveAnalysis | undefined,
-  items: readonly Item[],
-): ReadonlySet<string> {
-  const groups = new Set<string>();
-  for (const item of items) {
-    if (item.group !== undefined && isObtainedIn(analysis, item)) {
-      groups.add(item.group);
-    }
-  }
-
-  return groups;
-}
-
 /**
  * Applies the filters to a category and counts its progress. `analysis` is undefined when there is
  * no progress to show (no save and not in manual mode).
@@ -74,9 +60,17 @@ export function getCategoryView(
   categoryItems: readonly Item[],
   options: CategoryViewOptions,
 ): CategoryView {
+  const obtainedItems = new Set(
+    categoryItems.filter((item) => isObtainedIn(analysis, item)),
+  );
+
   // Groups are taken from the whole category, so that an item hidden by the act filter still
   // excludes the other items of its group.
-  const obtainedGroups = getObtainedGroups(analysis, categoryItems);
+  const obtainedGroups = new Set(
+    [...obtainedItems]
+      .map((item) => item.group)
+      .filter((group) => group !== undefined),
+  );
 
   const shown = categoryItems
     .filter(
@@ -86,7 +80,7 @@ export function getCategoryView(
         && matchesMode(analysis, item),
     )
     .map((item) => {
-      const obtained = isObtainedIn(analysis, item);
+      const obtained = obtainedItems.has(item);
       return {
         // Only one item of a group can be obtained, so the others are left out once one is.
         excludedByGroup:
@@ -109,7 +103,7 @@ export function getCategoryView(
       )
       .map(({ item }) => item),
     (item) => item.group,
-    (item) => isObtainedIn(analysis, item),
+    (item) => obtainedItems.has(item),
     () => 1,
   );
 
