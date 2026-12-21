@@ -5,18 +5,16 @@ import { updateTabMap } from "./map.ts";
 import { updateTabProgress } from "./progress.ts";
 import { updateTabRawSaveData } from "./raw-save.ts";
 
+export const TABS = ["allprogress", "credits", "map", "rawsave"] as const;
+export type Tab = (typeof TABS)[number];
+
 const TAB_TO_UPDATE_FUNCTION = {
   allprogress: updateTabProgress,
   // The credits do not depend on the save, so they are only rendered at startup.
   credits: undefined,
   map: updateTabMap,
   rawsave: updateTabRawSaveData,
-} as const;
-
-export const TABS = Object.keys(TAB_TO_UPDATE_FUNCTION) as ReadonlyArray<
-  keyof typeof TAB_TO_UPDATE_FUNCTION
->;
-export type Tab = (typeof TABS)[number];
+} as const satisfies Record<Tab, (() => Promise<void> | void) | undefined>;
 
 /** The tab that is shown on the first visit. */
 export const DEFAULT_TAB: Tab = "allprogress";

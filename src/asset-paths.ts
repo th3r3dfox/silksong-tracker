@@ -1,10 +1,19 @@
 import { BASE_PATH } from "./constants.ts";
 import type { MapPosition } from "./types/Item.ts";
 
+interface WorldMapInfo {
+  readonly label: string;
+  readonly path: string;
+}
+
 /** The map that is shown first, and that a map position is on unless it names another one. */
 const DEFAULT_WORLD_MAP = "act3" as const satisfies WorldMap;
 
 /** The maps of the Interactive Map tab, starting with the one that is shown first. */
+export const WORLD_MAP_NAMES = ["act3", "rooms"] as const;
+
+export type WorldMap = (typeof WORLD_MAP_NAMES)[number];
+
 export const WORLD_MAPS = {
   act3: {
     label: "Act 3",
@@ -14,11 +23,7 @@ export const WORLD_MAPS = {
     label: "Room Names",
     path: "ui/scene's_name_map.webp",
   },
-} as const;
-
-export type WorldMap = keyof typeof WORLD_MAPS;
-
-export const WORLD_MAP_NAMES = Object.keys(WORLD_MAPS) as readonly WorldMap[];
+} as const satisfies Record<WorldMap, WorldMapInfo>;
 
 type OtherWorldMap = Exclude<WorldMap, typeof DEFAULT_WORLD_MAP>;
 
