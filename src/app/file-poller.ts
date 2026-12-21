@@ -1,6 +1,6 @@
 import { runInBackground } from "./utils.ts";
 
-const POLL_INTERVAL_MS = 2000;
+export const POLL_INTERVAL_MS = 2000;
 
 /** Checks a file for changes every few seconds, once started. */
 export class FilePoller {
@@ -27,16 +27,20 @@ export class FilePoller {
     this.checking = true;
     try {
       await this.readIfChanged();
-    } catch (error) {
-      // The game may be replacing the file, so it is checked again on the next tick.
-      console.warn("[save] Failed to read the watched save file:", error);
     } finally {
       this.checking = false;
     }
   }
 
   private async readIfChanged() {
-    const file = await this.handle.getFile();
+    let file: File;
+    try {
+      file = await this.handle.getFile();
+    } catch (error) {
+      // The game may be replacing the file, so it is checked again on the next tick.
+      console.warn("[save] Failed to read the watched save file:", error);
+      return;
+    }
 
     // The poller may have been stopped while the file was being read.
     if (this.timer === undefined || file.lastModified === this.lastModified) {

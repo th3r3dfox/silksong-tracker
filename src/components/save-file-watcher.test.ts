@@ -1,6 +1,5 @@
 import { afterEach, beforeEach, describe, expect, test, vi } from "vitest";
-
-const POLL_INTERVAL_MS = 2000;
+import { POLL_INTERVAL_MS } from "../app/file-poller.ts";
 
 const mocks = vi.hoisted(() => ({
   button: {
