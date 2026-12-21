@@ -22,8 +22,8 @@ public class WhatDidIPickUp : BaseUnityPlugin
     internal static Dictionary<string, int> persistentInts;
 
     // Control vars
-    internal static List<string> ignoredBools;
-    internal static List<string> ignoredInts;
+    private static readonly HashSet<string> ignoredBools = new HashSet<string> { "hasKilled", "disablePause", "disableInventory", "atBench", "isInvincible" };
+    private static readonly HashSet<string> ignoredInts = new HashSet<string> { "previousDarkness", "currentInvPane" };
     internal static bool isManualRestore;
 
     private void Awake()
@@ -36,8 +36,6 @@ public class WhatDidIPickUp : BaseUnityPlugin
         persistentBools = new Dictionary<string, bool>();
         persistentInts = new Dictionary<string, int>();
 
-        ignoredBools = new List<string>() { "hasKilled", "disablePause", "disableInventory", "atBench", "isInvincible", };
-        ignoredInts = new List<string>() { "previousDarkness", "currentInvPane", };
         isManualRestore = false;
 
         Harmony.CreateAndPatchAll(typeof(WhatDidIPickUp), null);
@@ -55,7 +53,7 @@ public class WhatDidIPickUp : BaseUnityPlugin
 
 
     // Dump all journal enemies to console
-    private void GetAllEnemies()
+    private void PrintJournalEntries()
     {
         foreach (EnemyJournalRecord allEnemy in EnemyJournalManager.GetAllEnemies())
         {
@@ -113,7 +111,7 @@ public class WhatDidIPickUp : BaseUnityPlugin
 
     private void Update()
     {
-        if (Input.GetKeyDown(_printJournalEntries.Value)) { GetAllEnemies(); }
+        if (Input.GetKeyDown(_printJournalEntries.Value)) { PrintJournalEntries(); }
         if (Input.GetKeyDown(_saveRestorePoint.Value)) { SaveRestorePoint(); }
     }
 
@@ -206,7 +204,7 @@ public class WhatDidIPickUp : BaseUnityPlugin
     // Saves manual restore points as ones that the game does not trim
     [HarmonyPrefix]
     [HarmonyPatch(typeof(GameManager), "DoSaveRestorePoint")]
-    private static bool DoSaveRestorePoint(GameManager __instance, int saveSlot, AutoSaveName autoSaveName, SaveGameData saveData, Action<bool> callback)
+    private static bool PreDoSaveRestorePoint(GameManager __instance, int saveSlot, AutoSaveName autoSaveName, SaveGameData saveData, Action<bool> callback)
     {
         if (!isManualRestore)
         {
