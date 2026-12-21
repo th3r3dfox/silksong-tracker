@@ -17,5 +17,5 @@
     "rootDir": "..",
   },
 
-  "include": ["./**/*.ts"],
+  "include": ["./**/*.ts", "../vite.config.ts"],
 }
