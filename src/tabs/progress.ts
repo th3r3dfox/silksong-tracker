@@ -65,7 +65,7 @@ let renderedGroups: readonly RenderedGroup[] = [];
  * Updates the table of contents to match the sections, hides the groups with nothing to show, and
  * shows a message if that is all of them.
  */
-function updateOverview() {
+function syncGroupVisibilityAndToc() {
   let isEmpty = true;
   for (const { heading, sections } of renderedGroups) {
     for (const { block, categorySection } of sections) {
@@ -135,7 +135,7 @@ export function updateTabProgress(): void {
 
   const groups: RenderedGroup[] = [];
   for (const { categories, title } of CATEGORY_GROUPS) {
-    const heading = createElement("h2", "category-header", title);
+    const heading = createElement("h2", "group-header", title);
     allProgressGrid.append(heading);
 
     const sections: RenderedSection[] = [];
@@ -157,7 +157,7 @@ export function updateTabProgress(): void {
 
   renderedGroups = groups;
   buildTOC(groups.map((group) => getTocGroup(group)));
-  updateOverview();
+  syncGroupVisibilityAndToc();
 }
 
 function getTocGroup({ title, heading, sections }: RenderedGroup): TocGroup {
@@ -193,7 +193,7 @@ function updateSections(shouldUpdate: (section: RenderedSection) => boolean) {
       }
     }
   }
-  updateOverview();
+  syncGroupVisibilityAndToc();
 }
 
 export function initProgressTab(): void {
