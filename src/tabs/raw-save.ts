@@ -62,48 +62,52 @@ export function initRawSaveData(): void {
 }
 
 async function createEditor(): Promise<monaco.editor.IStandaloneCodeEditor> {
+  const monacoInstance = await loader.init();
+  return monacoInstance.editor.create(rawSaveDataOutput, {
+    bracketPairColorization: {
+      enabled: true,
+    },
+    contextmenu: true,
+    find: {
+      seedSearchStringFromSelection: "always",
+      autoFindInSelection: "never",
+      addExtraSpaceOnTop: false,
+    },
+    folding: true,
+    foldingHighlight: true,
+    fontSize: 14,
+    formatOnPaste: true,
+    formatOnType: false,
+    // We use JavaScript for JSON syntax highlighting, since folding does not work with JSON.
+    language: "javascript",
+    lineNumbers: "on",
+    matchBrackets: "always",
+    minimap: {
+      enabled: false,
+    },
+    readOnly: true,
+    renderWhitespace: "selection",
+    showFoldingControls: "always",
+    theme: "vs-dark",
+    value: "",
+    wordWrap: "on",
+  });
+}
+
+/** The error is logged by the caller of the render, so it is not logged here. */
+async function createEditorOrAllowRetry(): Promise<monaco.editor.IStandaloneCodeEditor> {
   try {
-    const monacoInstance = await loader.init();
-    return monacoInstance.editor.create(rawSaveDataOutput, {
-      bracketPairColorization: {
-        enabled: true,
-      },
-      contextmenu: true,
-      find: {
-        seedSearchStringFromSelection: "always",
-        autoFindInSelection: "never",
-        addExtraSpaceOnTop: false,
-      },
-      folding: true,
-      foldingHighlight: true,
-      fontSize: 14,
-      formatOnPaste: true,
-      formatOnType: false,
-      // We use JavaScript for JSON syntax highlighting, since folding does not work with JSON.
-      language: "javascript",
-      lineNumbers: "on",
-      matchBrackets: "always",
-      minimap: {
-        enabled: false,
-      },
-      readOnly: true,
-      renderWhitespace: "selection",
-      showFoldingControls: "always",
-      theme: "vs-dark",
-      value: "",
-      wordWrap: "on",
-    });
+    return await createEditor();
   } catch (error) {
     // Allow the next render to try again.
     editorPromise = undefined;
-    console.error("Failed to initialize Monaco editor:", error);
     showToast("Failed to initialize the code editor.");
     throw error;
   }
 }
 
 export async function updateTabRawSaveData(): Promise<void> {
-  editorPromise ??= createEditor();
+  editorPromise ??= createEditorOrAllowRetry();
   const editor = await editorPromise;
 
   const saveData = getLoadedSave()?.rawSave;
