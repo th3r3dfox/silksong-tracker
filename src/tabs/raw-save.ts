@@ -53,7 +53,11 @@ export function initRawSaveData(): void {
     a.href = url;
     a.download = "silksong-save.json";
     a.click();
-    URL.revokeObjectURL(url);
+
+    // Revoking the URL in the same task can cancel the download in some browsers.
+    setTimeout(() => {
+      URL.revokeObjectURL(url);
+    }, 0);
   });
 }
 
