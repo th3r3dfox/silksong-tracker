@@ -9,7 +9,7 @@ import {
 } from "../app/elements.ts";
 import { worldMap } from "../app/page-elements.ts";
 import type { WorldMap } from "../asset-paths.ts";
-import { getAssetSrc, getItemMap } from "../asset-paths.ts";
+import { getAssetSrc, getPositionMap } from "../asset-paths.ts";
 import { showItemModal } from "../components/item-modal.ts";
 import { createMapPin } from "../components/map-pin.ts";
 import { formatSlug, fuzzyMatch } from "../strings.ts";
@@ -78,7 +78,7 @@ function renderWorldMapPins() {
 
     if (
       item.mapViewer === undefined
-      || getItemMap(item.mapViewer) !== selectedMap
+      || getPositionMap(item.mapViewer) !== selectedMap
     ) {
       continue;
     }

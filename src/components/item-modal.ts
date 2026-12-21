@@ -1,7 +1,7 @@
 import { getItemResultIn } from "../analysis/analyze-save.ts";
 import { getActiveAnalysis } from "../app/active-analysis.ts";
 import { createElement, createImage, getHTMLElement } from "../app/elements.ts";
-import { getAssetSrc, getItemMap, getWorldMapSrc } from "../asset-paths.ts";
+import { getAssetSrc, getPositionMap, getWorldMapSrc } from "../asset-paths.ts";
 import type { Item, MapPosition } from "../types/Item.ts";
 import { createMapPin } from "./map-pin.ts";
 import { initModalClose } from "./modal.ts";
@@ -56,7 +56,7 @@ function createMapViewer(
   showPin: boolean,
 ): HTMLElement {
   const img = createImage(
-    getWorldMapSrc(getItemMap(mapViewer)),
+    getWorldMapSrc(getPositionMap(mapViewer)),
     "pan-zoom-image",
   );
   img.loading = "lazy";

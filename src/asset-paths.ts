@@ -1,6 +1,9 @@
 import { BASE_PATH } from "./constants.ts";
 import type { MapPosition } from "./types/Item.ts";
 
+/** The map that is shown first, and that a map position is on unless it names another one. */
+const DEFAULT_WORLD_MAP = "act3" as const satisfies WorldMap;
+
 /** The maps of the Interactive Map tab, starting with the one that is shown first. */
 export const WORLD_MAPS = {
   act3: {
@@ -17,6 +20,14 @@ export type WorldMap = keyof typeof WORLD_MAPS;
 
 export const WORLD_MAP_NAMES = Object.keys(WORLD_MAPS) as readonly WorldMap[];
 
+type OtherWorldMap = Exclude<WorldMap, typeof DEFAULT_WORLD_MAP>;
+
+/** The maps that a map position can name. */
+export const OTHER_WORLD_MAPS: readonly OtherWorldMap[] =
+  WORLD_MAP_NAMES.filter(
+    (name): name is OtherWorldMap => name !== DEFAULT_WORLD_MAP,
+  );
+
 /** Returns the URL of a file in the "assets" folder, such as "icons/locked.png". */
 export function getAssetSrc(assetPath: string): string {
   return `${BASE_PATH}/assets/${assetPath}`;
@@ -26,7 +37,6 @@ export function getWorldMapSrc(worldMap: WorldMap): string {
   return getAssetSrc(WORLD_MAPS[worldMap].path);
 }
 
-/** Returns the map that the position of an item is on. */
-export function getItemMap(mapViewer: MapPosition): WorldMap {
-  return mapViewer.map ?? "act3";
+export function getPositionMap(position: MapPosition): WorldMap {
+  return position.map ?? DEFAULT_WORLD_MAP;
 }

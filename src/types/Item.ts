@@ -2,6 +2,7 @@
 // from it (the latter by "scripts/generate-schema.ts").
 
 import { z } from "zod";
+import { OTHER_WORLD_MAPS } from "../asset-paths.ts";
 import { ACTS } from "./Act.ts";
 import { MODES } from "./Mode.ts";
 
@@ -10,7 +11,7 @@ const url = z.string().regex(/^https?:\/\/[^\s%]+$/v);
 const mapViewer = z
   .strictObject({
     /** The map that the position is on. Defaults to the Act 3 map. */
-    map: z.literal("rooms").optional(),
+    map: z.literal(OTHER_WORLD_MAPS).optional(),
     x: z.number(),
     y: z.number(),
   })
