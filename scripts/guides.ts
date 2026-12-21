@@ -44,9 +44,7 @@ function getCompletionTotal(category: Category): number | undefined {
 
 /** Returns the title of a data file in the Progress tab. */
 function getGroupTitle(fileName: DataFileName): string {
-  const group = CATEGORY_GROUPS.find(
-    ({ categories }) => categories === DATA_FILES[fileName],
-  );
+  const group = CATEGORY_GROUPS.find(({ name }) => name === fileName);
   assertDefined(group, `The data file is not in a category group: ${fileName}`);
   return group.title;
 }

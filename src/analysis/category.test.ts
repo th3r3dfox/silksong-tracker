@@ -1,31 +1,8 @@
 import { describe, expect, test } from "vitest";
 import type { Item } from "../types/Item.ts";
-import type { SaveAnalysis } from "./analyze-save.ts";
 import { matchesMode } from "./analyze-save.ts";
 import { getCategoryView } from "./category.ts";
-import type { ItemResult } from "./evaluate-item.ts";
-import { getItemKey } from "./items.ts";
-import { flagItem } from "./test-fixtures.ts";
-
-function analysisWith(
-  results: ReadonlyArray<[Item, ItemResult["status"], boolean?]>,
-  mode: SaveAnalysis["mode"] = "normal",
-): SaveAnalysis {
-  const items: Record<string, ItemResult> = {};
-  for (const [item, status, countsAsObtained] of results) {
-    items[getItemKey(item)] = {
-      value: undefined,
-      secrets: [],
-      status,
-      countsAsObtained: countsAsObtained ?? status === "done",
-    };
-  }
-  return {
-    mode,
-    stats: undefined,
-    items,
-  };
-}
+import { analysisWith, flagItem } from "./test-fixtures.ts";
 
 const ALL_ACTS = {
   acts: [1, 2, 3],

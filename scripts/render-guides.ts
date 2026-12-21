@@ -43,11 +43,18 @@ function metaDescription(guide: Guide): string {
   return `Where to find ${amount} ${guide.label} in Hollow Knight: Silksong, sorted by act with locations and requirements. Upload your save to see which ones you are still missing.`;
 }
 
+interface PageInfo {
+  readonly title: string;
+  readonly description: string;
+  readonly url: string;
+  /** The structured data of the page, for search engines. */
+  readonly jsonLD: readonly unknown[];
+  /** The HTML of the main element. */
+  readonly main: string;
+}
+
 function renderHead(
-  title: string,
-  description: string,
-  url: string,
-  jsonLD: readonly unknown[],
+  { title, description, url, jsonLD }: PageInfo,
   options: RenderOptions,
 ): string {
   const scripts = jsonLD
@@ -106,19 +113,12 @@ function renderFooter(): string {
 }
 
 /** Renders a whole page. `main` is the HTML inside of the main element. */
-function renderPage(
-  title: string,
-  description: string,
-  url: string,
-  jsonLD: readonly unknown[],
-  main: string,
-  options: RenderOptions,
-): string {
-  return `${renderHead(title, description, url, jsonLD, options)}
+function renderPage(page: PageInfo, options: RenderOptions): string {
+  return `${renderHead(page, options)}
   <body>
     ${renderHeader()}
     <main class="guide-main">
-      ${main}
+      ${page.main}
     </main>
     ${renderFooter()}
   </body>
@@ -287,11 +287,12 @@ export function renderGuide(
       : renderGuideLinks(`More ${guide.section} guides`, related, false);
 
   return renderPage(
-    pageTitle(guide),
-    metaDescription(guide),
-    guideURL(guide.slug),
-    getGuideStructuredData(guide),
-    `<nav class="breadcrumb" aria-label="Breadcrumb">
+    {
+      title: pageTitle(guide),
+      description: metaDescription(guide),
+      url: guideURL(guide.slug),
+      jsonLD: getGuideStructuredData(guide),
+      main: `<nav class="breadcrumb" aria-label="Breadcrumb">
         <a href="${BASE_PATH}/">Silksong Tracker</a> /
         <a href="${BASE_PATH}${guidePath()}">Guides</a> /
         <span>${escapeHTML(guide.label)}</span>
@@ -312,6 +313,7 @@ export function renderGuide(
         ${renderGroups(guide)}
       </section>
       ${relatedBlock}`,
+    },
     options,
   );
 }
@@ -350,11 +352,12 @@ export function renderIndex(
   ];
 
   return renderPage(
-    title,
-    description,
-    url,
-    jsonLD,
-    `<h1>Hollow Knight: Silksong guides</h1>
+    {
+      title,
+      description,
+      url,
+      jsonLD,
+      main: `<h1>Hollow Knight: Silksong guides</h1>
       <p class="guide-intro">
         Full lists of everything you can collect, beat or unlock in Silksong, with where to find
         it and what you need to reach it. Each list comes from the same data the tracker uses to
@@ -365,6 +368,7 @@ export function renderIndex(
         <a class="guide-btn" href="${BASE_PATH}/">Open the tracker</a>
       </div>
       ${sections}`,
+    },
     options,
   );
 }

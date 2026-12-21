@@ -3,8 +3,6 @@ import logicJSON from "../data/logic/compiled.json" with { type: "json" };
 import evidenceJSON from "../data/logic/leaves-evidence.json" with { type: "json" };
 import leavesJSON from "../data/logic/leaves.json" with { type: "json" };
 import locationsJSON from "../data/logic/locations.json" with { type: "json" };
-import type { Item } from "../types/Item.ts";
-import type { SaveAnalysis } from "./analyze-save.ts";
 import { analyzeManualMarks } from "./analyze-save.ts";
 import { ALL_ITEMS, getItemKey, ITEMS_BY_KEY } from "./items.ts";
 import type { CompiledLogic } from "./logic-schema.ts";
@@ -15,7 +13,7 @@ import {
   getLogicLeaves,
   getOutOfReachItemKeys,
 } from "./reachability.ts";
-import { flagItem } from "./test-fixtures.ts";
+import { analysisWith, flagItem, sceneItem } from "./test-fixtures.ts";
 
 function getKey(id: string): string {
   const item = ALL_ITEMS.find((element) => element.id === id);
@@ -116,43 +114,14 @@ const FIXTURE_LOGIC = {
   source: "test",
 } as const satisfies CompiledLogic;
 
-function sceneItem(id: string, scene: string): Item {
-  return {
-    act: 1,
-    description: "",
-    icon: "icon.png",
-    id,
-    label: id,
-    link: "https://example.com",
-    scene,
-    type: "sceneVisited",
-  };
-}
-
-function analysisWith(obtainedKeys: readonly string[]): SaveAnalysis {
-  return {
-    mode: undefined,
-    stats: undefined,
-    items: Object.fromEntries(
-      obtainedKeys.map((key) => [
-        key,
-        {
-          countsAsObtained: true,
-          secrets: [],
-          status: "done",
-          value: undefined,
-        },
-      ]),
-    ),
-  };
-}
-
 describe("findOutOfReachKeys", () => {
+  const dash = flagItem("dash");
+  const far = sceneItem("far", "Room_Far");
   const data = {
     items: [
-      flagItem("dash"),
+      dash,
       sceneItem("start", "Room_Start"),
-      sceneItem("far", "Room_Far"),
+      far,
       sceneItem("chest", "Room_Start"),
       sceneItem("unknown", "Room_Unknown"),
     ],
@@ -170,13 +139,17 @@ describe("findOutOfReachKeys", () => {
 
   test("marks the rooms and locations that need a missing item", () => {
     expect([
-      ...findOutOfReachKeys(data, analysisWith([]), undefined),
+      ...findOutOfReachKeys(data, analysisWith([], undefined), undefined),
     ]).toStrictEqual(["sceneVisited:far", "sceneVisited:chest"]);
   });
 
   test("marks nothing once the item is obtained", () => {
     expect([
-      ...findOutOfReachKeys(data, analysisWith(["flag:dash"]), undefined),
+      ...findOutOfReachKeys(
+        data,
+        analysisWith([[dash, "done"]], undefined),
+        undefined,
+      ),
     ]).toStrictEqual([]);
   });
 
@@ -184,7 +157,7 @@ describe("findOutOfReachKeys", () => {
     expect([
       ...findOutOfReachKeys(
         data,
-        analysisWith(["sceneVisited:far"]),
+        analysisWith([[far, "done"]], undefined),
         undefined,
       ),
     ]).toStrictEqual(["sceneVisited:chest"]);

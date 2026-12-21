@@ -1,6 +1,6 @@
-import { getAssetSrc } from "../asset-paths.ts";
+import { getAssetSrc, PLACEHOLDER_ICON_PATH } from "../asset-paths.ts";
 
-const PLACEHOLDER_ICON_PATH = getAssetSrc("icons/placeholder.png");
+const PLACEHOLDER_ICON_SRC = getAssetSrc(PLACEHOLDER_ICON_PATH);
 
 function handleIconLoadError(event: Event) {
   const img = event.target;
@@ -9,11 +9,11 @@ function handleIconLoadError(event: Event) {
   }
 
   const isItemIcon = img.dataset["itemIcon"] !== undefined;
-  if (!isItemIcon || img.getAttribute("src") === PLACEHOLDER_ICON_PATH) {
+  if (!isItemIcon || img.getAttribute("src") === PLACEHOLDER_ICON_SRC) {
     return;
   }
 
-  img.src = PLACEHOLDER_ICON_PATH;
+  img.src = PLACEHOLDER_ICON_SRC;
 }
 
 /** Makes the image show a placeholder if it fails to load. */

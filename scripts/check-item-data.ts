@@ -14,7 +14,7 @@ import path from "node:path";
 import { z } from "zod";
 import { AREAS } from "../src/analysis/areas.ts";
 import { ALL_ITEMS, getItemKey } from "../src/analysis/items.ts";
-import { WORLD_MAPS } from "../src/asset-paths.ts";
+import { PLACEHOLDER_ICON_PATH, WORLD_MAPS } from "../src/asset-paths.ts";
 import { dataFileSchema } from "../src/types/Category.ts";
 import type { Item } from "../src/types/Item.ts";
 import { REPO_ROOT } from "./constants.ts";
@@ -43,8 +43,6 @@ const DISPLAY_PROPERTIES = new ReadonlySet<string>([
   "use",
 ]);
 
-const PLACEHOLDER_ICON = "icons/placeholder.png";
-
 async function getDataJSONFilePaths(): Promise<readonly string[]> {
   const dataPath = path.join(REPO_ROOT, "src", "data");
   const filePaths = await getFilePathsInDirectory(dataPath);
@@ -66,7 +64,7 @@ export async function checkItemImages(): Promise<void> {
   );
   for (const item of ALL_ITEMS) {
     const { icon } = item;
-    if (icon === PLACEHOLDER_ICON) {
+    if (icon === PLACEHOLDER_ICON_PATH) {
       throw new Error(
         `Item "${getItemKey(item)}" uses the placeholder icon, which is only for icons that fail to load. Please add a real icon for it.`,
       );

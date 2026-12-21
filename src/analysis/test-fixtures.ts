@@ -4,6 +4,8 @@ import {
   REQUIRED_SAVED_DATA_LISTS,
 } from "../save-parser.ts";
 import type { Item } from "../types/Item.ts";
+import type { SaveAnalysis } from "./analyze-save.ts";
+import type { ItemResult } from "./evaluate-item.ts";
 import { ALL_ITEMS, getItemKey } from "./items.ts";
 
 /**
@@ -26,6 +28,50 @@ export function flagItem(id: string, extra: Partial<Item> = {}): Item {
     type: "flag",
     ...extra,
   } as Item;
+}
+
+/** A room item that is not in the data files. */
+export function sceneItem(id: string, scene: string): Item {
+  return {
+    act: 1,
+    description: "",
+    icon: "icon.png",
+    id,
+    label: id,
+    link: "https://example.com",
+    scene,
+    type: "sceneVisited",
+  };
+}
+
+/**
+ * An analysis with only these items and statuses. An item counts as obtained if it is done, unless
+ * the third element says otherwise.
+ */
+export function analysisWith(
+  results: ReadonlyArray<
+    readonly [
+      item: Item,
+      status: ItemResult["status"],
+      countsAsObtained?: boolean,
+    ]
+  >,
+  mode: SaveAnalysis["mode"] = "normal",
+): SaveAnalysis {
+  const items: Record<string, ItemResult> = {};
+  for (const [item, status, countsAsObtained] of results) {
+    items[getItemKey(item)] = {
+      value: undefined,
+      secrets: [],
+      status,
+      countsAsObtained: countsAsObtained ?? status === "done",
+    };
+  }
+  return {
+    mode,
+    stats: undefined,
+    items,
+  };
 }
 
 function isItemOfType<Type extends Item["type"]>(

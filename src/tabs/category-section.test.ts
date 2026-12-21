@@ -1,10 +1,6 @@
 import { describe, expect, test, vi } from "vitest";
-import type { SaveAnalysis } from "../analysis/analyze-save.ts";
-import type { ItemResult } from "../analysis/evaluate-item.ts";
-import { getItemKey } from "../analysis/items.ts";
-import { flagItem } from "../analysis/test-fixtures.ts";
+import { analysisWith, flagItem } from "../analysis/test-fixtures.ts";
 import type { Category } from "../types/Category.ts";
-import type { Item } from "../types/Item.ts";
 import type { CategorySection } from "./category-section.ts";
 import { updateCategorySection } from "./category-section.ts";
 
@@ -53,25 +49,6 @@ function fakeSection(category: Category) {
   return {
     categorySection,
     elements,
-  };
-}
-
-function analysisWith(
-  results: ReadonlyArray<[Item, ItemResult["status"]]>,
-): SaveAnalysis {
-  const items: Record<string, ItemResult> = {};
-  for (const [item, status] of results) {
-    items[getItemKey(item)] = {
-      value: undefined,
-      secrets: [],
-      status,
-      countsAsObtained: status === "done",
-    };
-  }
-  return {
-    mode: "normal",
-    stats: undefined,
-    items,
   };
 }
 

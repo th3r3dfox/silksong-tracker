@@ -33,6 +33,9 @@ export const OTHER_WORLD_MAPS: readonly OtherWorldMap[] =
     (name): name is OtherWorldMap => name !== DEFAULT_WORLD_MAP,
   );
 
+/** The icon shown for an image that fails to load. */
+export const PLACEHOLDER_ICON_PATH = "icons/placeholder.png";
+
 /** Returns the URL of a file in the "assets" folder, such as "icons/locked.png". */
 export function getAssetSrc(assetPath: string): string {
   return `${BASE_PATH}/assets/${assetPath}`;
