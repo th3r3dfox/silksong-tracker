@@ -13,7 +13,7 @@ import { globby } from "globby";
 import path from "node:path";
 import { z } from "zod";
 import { AREAS } from "../src/analysis/areas.ts";
-import { ALL_ITEMS, getItemKey } from "../src/analysis/items.ts";
+import { ALL_ITEMS, DATA_FILES, getItemKey } from "../src/analysis/items.ts";
 import { PLACEHOLDER_ICON_PATH, WORLD_MAPS } from "../src/asset-paths.ts";
 import { dataFileSchema } from "../src/types/Category.ts";
 import type { Item } from "../src/types/Item.ts";
@@ -53,6 +53,39 @@ async function getDataJSONFilePaths(): Promise<readonly string[]> {
   );
 }
 
+const GENERIC_MAP_ICON_PATH = "completion/Generic_Map.png";
+
+/** The game itself shows the generic map icon for The Marrow Map, so it is not a placeholder. */
+const GENERIC_MAP_ICON_ITEM_IDS = new ReadonlySet<string>(["map-boneforest"]);
+
+/**
+ * Rooms and arenas must show the map image of their room, and the generic map icon must not stand
+ * in for an icon that has not been made yet.
+ */
+function checkForPlaceholderIcons() {
+  const roomItems = DATA_FILES.scenes.flatMap((category) => category.items);
+  const arenaItems = ALL_ITEMS.filter((item) => item.mapCategory === "arenas");
+
+  for (const item of [...roomItems, ...arenaItems]) {
+    if (!item.icon.startsWith("scenes/")) {
+      throw new Error(
+        `Item "${getItemKey(item)}" is a room or an arena, but its icon is not a room image from "public/assets/scenes": ${item.icon}`,
+      );
+    }
+  }
+
+  for (const item of ALL_ITEMS) {
+    if (
+      item.icon === GENERIC_MAP_ICON_PATH
+      && !GENERIC_MAP_ICON_ITEM_IDS.has(item.id)
+    ) {
+      throw new Error(
+        `Item "${getItemKey(item)}" uses the generic map icon as a placeholder. Please add its real icon from the game.`,
+      );
+    }
+  }
+}
+
 /** The browser shows a placeholder for a missing icon, so it would not be noticed otherwise. */
 export async function checkItemImages(): Promise<void> {
   const assetsPath = path.join(REPO_ROOT, "public", "assets");
@@ -72,6 +105,8 @@ export async function checkItemImages(): Promise<void> {
 
     paths.add(icon);
   }
+
+  checkForPlaceholderIcons();
 
   const missing = [...paths].filter((assetPath) => !assetFiles.has(assetPath));
 

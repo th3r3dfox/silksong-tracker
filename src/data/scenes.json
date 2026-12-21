@@ -8214,7 +8214,7 @@
         {
           "act": 2,
           "description": "Area: Pharloom Bay.",
-          "icon": "completion/Generic_Map.png",
+          "icon": "scenes/pharloombay/Bay_01.png",
           "id": "scene-pharloom-bay-bay01",
           "label": "Bay_01",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -8225,7 +8225,7 @@
         {
           "act": 2,
           "description": "Area: Pharloom Bay.",
-          "icon": "completion/Generic_Map.png",
+          "icon": "scenes/pharloombay/Bay_02.png",
           "id": "scene-pharloom-bay-bay02",
           "label": "Bay_02",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -8236,7 +8236,7 @@
         {
           "act": 2,
           "description": "Area: Pharloom Bay.",
-          "icon": "completion/Generic_Map.png",
+          "icon": "scenes/pharloombay/Bay_03.png",
           "id": "scene-pharloom-bay-bay03",
           "label": "Bay_03",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -8246,7 +8246,7 @@
         {
           "act": 2,
           "description": "Area: Pharloom Bay.",
-          "icon": "completion/Generic_Map.png",
+          "icon": "scenes/pharloombay/Bay_04.png",
           "id": "scene-pharloom-bay-bay04",
           "label": "Bay_04",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -8256,7 +8256,7 @@
         {
           "act": 2,
           "description": "Area: Pharloom Bay.",
-          "icon": "completion/Generic_Map.png",
+          "icon": "scenes/pharloombay/Bay_05.png",
           "id": "scene-pharloom-bay-bay05",
           "label": "Bay_05",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -8267,7 +8267,7 @@
         {
           "act": 2,
           "description": "Area: Pharloom Bay.",
-          "icon": "completion/Generic_Map.png",
+          "icon": "scenes/pharloombay/Bay_06.png",
           "id": "scene-pharloom-bay-bay06",
           "label": "Bay_06",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -8277,7 +8277,7 @@
         {
           "act": 2,
           "description": "Area: Pharloom Bay.",
-          "icon": "completion/Generic_Map.png",
+          "icon": "scenes/pharloombay/Bay_01.png",
           "id": "scene-pharloom-bay-bayhouse",
           "label": "Bay_House",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -8287,7 +8287,7 @@
         {
           "act": 2,
           "description": "Area: Pharloom Bay.",
-          "icon": "completion/Generic_Map.png",
+          "icon": "scenes/pharloombay/Bay_01.png",
           "id": "scene-pharloom-bay-bayshop",
           "label": "Bay_Shop",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -8302,7 +8302,7 @@
         {
           "act": 2,
           "description": "Area: Drowned Depths.",
-          "icon": "completion/Generic_Map.png",
+          "icon": "scenes/drowneddepths/Bay_Cave_01.png",
           "id": "scene-drowned-depths-baycave01",
           "label": "Bay_Cave_01",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -8312,7 +8312,7 @@
         {
           "act": 2,
           "description": "Area: Drowned Depths.",
-          "icon": "completion/Generic_Map.png",
+          "icon": "scenes/drowneddepths/Bay_Cave_02.png",
           "id": "scene-drowned-depths-baycave02",
           "label": "Bay_Cave_02",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -8322,7 +8322,7 @@
         {
           "act": 2,
           "description": "Area: Drowned Depths.",
-          "icon": "completion/Generic_Map.png",
+          "icon": "scenes/drowneddepths/Bay_Cave_03.png",
           "id": "scene-drowned-depths-baycave03",
           "label": "Bay_Cave_03",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -8332,7 +8332,7 @@
         {
           "act": 2,
           "description": "Area: Drowned Depths.",
-          "icon": "completion/Generic_Map.png",
+          "icon": "scenes/drowneddepths/Bay_Cave_04.png",
           "id": "scene-drowned-depths-baycave04",
           "label": "Bay_Cave_04",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -8342,7 +8342,7 @@
         {
           "act": 2,
           "description": "Area: Drowned Depths.",
-          "icon": "completion/Generic_Map.png",
+          "icon": "scenes/drowneddepths/Bay_Cave_05.png",
           "id": "scene-drowned-depths-baycave05",
           "label": "Bay_Cave_05",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -8358,7 +8358,7 @@
         {
           "act": 2,
           "description": "Area: Drowned Depths.",
-          "icon": "completion/Generic_Map.png",
+          "icon": "scenes/drowneddepths/Bay_Cave_06.png",
           "id": "scene-drowned-depths-baycave06",
           "label": "Bay_Cave_06",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -8368,7 +8368,7 @@
         {
           "act": 2,
           "description": "Area: Drowned Depths.",
-          "icon": "completion/Generic_Map.png",
+          "icon": "scenes/drowneddepths/Bay_Cave_07.png",
           "id": "scene-drowned-depths-baycave07",
           "label": "Bay_Cave_07",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -8378,7 +8378,7 @@
         {
           "act": 2,
           "description": "Area: Drowned Depths.",
-          "icon": "completion/Generic_Map.png",
+          "icon": "scenes/drowneddepths/Bay_Cave_08.png",
           "id": "scene-drowned-depths-baycave08",
           "label": "Bay_Cave_08",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -8388,7 +8388,7 @@
         {
           "act": 2,
           "description": "Area: Drowned Depths.",
-          "icon": "completion/Generic_Map.png",
+          "icon": "scenes/drowneddepths/Bay_Cave_09.png",
           "id": "scene-drowned-depths-baycave09",
           "label": "Bay_Cave_09",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -8398,7 +8398,7 @@
         {
           "act": 2,
           "description": "Area: Drowned Depths.",
-          "icon": "completion/Generic_Map.png",
+          "icon": "scenes/drowneddepths/Bay_Cave_10.png",
           "id": "scene-drowned-depths-baycave10",
           "label": "Bay_Cave_10",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -8408,7 +8408,7 @@
         {
           "act": 2,
           "description": "Area: Drowned Depths.",
-          "icon": "completion/Generic_Map.png",
+          "icon": "scenes/drowneddepths/Bay_Cave_11.png",
           "id": "scene-drowned-depths-baycave11",
           "label": "Bay_Cave_11",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -8419,7 +8419,7 @@
         {
           "act": 2,
           "description": "Area: Drowned Depths.",
-          "icon": "completion/Generic_Map.png",
+          "icon": "scenes/drowneddepths/Bay_Cave_12.png",
           "id": "scene-drowned-depths-baycave12",
           "label": "Bay_Cave_12",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -8430,7 +8430,7 @@
         {
           "act": 2,
           "description": "Area: Drowned Depths.",
-          "icon": "completion/Generic_Map.png",
+          "icon": "scenes/drowneddepths/Bay_Cave_Sub.png",
           "id": "scene-drowned-depths-baycavesub",
           "label": "Bay_Cave_Sub",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -8445,7 +8445,7 @@
         {
           "act": 2,
           "description": "Area: Scourer's Fort.",
-          "icon": "completion/Generic_Map.png",
+          "icon": "scenes/scourersfort/Bay_Fort_01.png",
           "id": "scene-scourers-fort-bayfort01",
           "label": "Bay_Fort_01",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -8455,7 +8455,7 @@
         {
           "act": 2,
           "description": "Area: Scourer's Fort.",
-          "icon": "completion/Generic_Map.png",
+          "icon": "scenes/scourersfort/Bay_Fort_01.png",
           "id": "scene-scourers-fort-bayfort01b",
           "label": "Bay_Fort_01b",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -8465,7 +8465,7 @@
         {
           "act": 2,
           "description": "Area: Scourer's Fort.",
-          "icon": "completion/Generic_Map.png",
+          "icon": "scenes/scourersfort/Bay_Fort_02.png",
           "id": "scene-scourers-fort-bayfort02",
           "label": "Bay_Fort_02",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -8475,7 +8475,7 @@
         {
           "act": 2,
           "description": "Area: Scourer's Fort.",
-          "icon": "completion/Generic_Map.png",
+          "icon": "scenes/scourersfort/Bay_Fort_03.png",
           "id": "scene-scourers-fort-bayfort03",
           "label": "Bay_Fort_03",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -8485,7 +8485,7 @@
         {
           "act": 2,
           "description": "Area: Scourer's Fort.",
-          "icon": "completion/Generic_Map.png",
+          "icon": "scenes/scourersfort/Bay_Fort_04.png",
           "id": "scene-scourers-fort-bayfort04",
           "label": "Bay_Fort_04",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -8496,7 +8496,7 @@
         {
           "act": 2,
           "description": "Area: Scourer's Fort.",
-          "icon": "completion/Generic_Map.png",
+          "icon": "scenes/scourersfort/Bay_Fort_05.png",
           "id": "scene-scourers-fort-bayfort05",
           "label": "Bay_Fort_05",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -8506,7 +8506,7 @@
         {
           "act": 2,
           "description": "Area: Scourer's Fort.",
-          "icon": "completion/Generic_Map.png",
+          "icon": "scenes/scourersfort/Bay_Fort_06.png",
           "id": "scene-scourers-fort-bayfort06",
           "label": "Bay_Fort_06",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -8517,7 +8517,7 @@
         {
           "act": 2,
           "description": "Area: Scourer's Fort.",
-          "icon": "completion/Generic_Map.png",
+          "icon": "scenes/scourersfort/Bay_Fort_07.png",
           "id": "scene-scourers-fort-bayfort07",
           "label": "Bay_Fort_07",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -8527,7 +8527,7 @@
         {
           "act": 2,
           "description": "Area: Scourer's Fort.",
-          "icon": "completion/Generic_Map.png",
+          "icon": "scenes/scourersfort/Bay_Fort_08.png",
           "id": "scene-scourers-fort-bayfort08",
           "label": "Bay_Fort_08",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -8537,7 +8537,7 @@
         {
           "act": 2,
           "description": "Area: Scourer's Fort.",
-          "icon": "completion/Generic_Map.png",
+          "icon": "scenes/scourersfort/Bay_Fort_09.png",
           "id": "scene-scourers-fort-bayfort09",
           "label": "Bay_Fort_09",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -8547,7 +8547,7 @@
         {
           "act": 2,
           "description": "Area: Scourer's Fort.",
-          "icon": "completion/Generic_Map.png",
+          "icon": "scenes/scourersfort/Bay_Fort_10.png",
           "id": "scene-scourers-fort-bayfort10",
           "label": "Bay_Fort_10",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -8558,7 +8558,7 @@
         {
           "act": 2,
           "description": "Area: Scourer's Fort.",
-          "icon": "completion/Generic_Map.png",
+          "icon": "scenes/scourersfort/Bay_Fort_11.png",
           "id": "scene-scourers-fort-bayfort11",
           "label": "Bay_Fort_11",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -8568,7 +8568,7 @@
         {
           "act": 2,
           "description": "Area: Scourer's Fort.",
-          "icon": "completion/Generic_Map.png",
+          "icon": "scenes/scourersfort/Bay_Fort_12.png",
           "id": "scene-scourers-fort-bayfort12",
           "label": "Bay_Fort_12",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -8578,7 +8578,7 @@
         {
           "act": 2,
           "description": "Area: Scourer's Fort.",
-          "icon": "completion/Generic_Map.png",
+          "icon": "scenes/scourersfort/Bay_Fort_13.png",
           "id": "scene-scourers-fort-bayfort13",
           "label": "Bay_Fort_13",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -8588,7 +8588,7 @@
         {
           "act": 2,
           "description": "Area: Scourer's Fort.",
-          "icon": "completion/Generic_Map.png",
+          "icon": "scenes/scourersfort/Bay_Fort_14.png",
           "id": "scene-scourers-fort-bayfort14",
           "label": "Bay_Fort_14",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -8598,7 +8598,7 @@
         {
           "act": 2,
           "description": "Area: Scourer's Fort.",
-          "icon": "completion/Generic_Map.png",
+          "icon": "scenes/scourersfort/Bay_Fort_15.png",
           "id": "scene-scourers-fort-bayfort15",
           "label": "Bay_Fort_15",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -8608,7 +8608,7 @@
         {
           "act": 2,
           "description": "Area: Scourer's Fort.",
-          "icon": "completion/Generic_Map.png",
+          "icon": "scenes/scourersfort/Bay_Fort_07.png",
           "id": "scene-scourers-fort-bayfortsub",
           "label": "Bay_Fort_Sub",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -8623,7 +8623,7 @@
         {
           "act": 2,
           "description": "Area: Undersea.",
-          "icon": "completion/Generic_Map.png",
+          "icon": "scenes/undersea/Bay_Ship_01.png",
           "id": "scene-undersea-bayarmada",
           "label": "Bay_Armada",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -8633,7 +8633,7 @@
         {
           "act": 2,
           "description": "Area: Undersea.",
-          "icon": "completion/Generic_Map.png",
+          "icon": "scenes/undersea/Bay_Island.png",
           "id": "scene-undersea-bayisland",
           "label": "Bay_Island",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -8651,7 +8651,7 @@
         {
           "act": 2,
           "description": "Area: Undersea.",
-          "icon": "completion/Generic_Map.png",
+          "icon": "scenes/undersea/Bay_Island_Basement.png",
           "id": "scene-undersea-bayislandbasement",
           "label": "Bay_Island_Basement",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -8661,7 +8661,7 @@
         {
           "act": 2,
           "description": "Area: Undersea.",
-          "icon": "completion/Generic_Map.png",
+          "icon": "scenes/undersea/Bay_Island_Basement_03.png",
           "id": "scene-undersea-bayislandbasement03",
           "label": "Bay_Island_Basement_03",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -8672,7 +8672,7 @@
         {
           "act": 2,
           "description": "Area: Undersea.",
-          "icon": "completion/Generic_Map.png",
+          "icon": "scenes/undersea/Bay_Island_Basement.png",
           "id": "scene-undersea-bayislandbasementboss",
           "label": "Bay_Island_Basement_boss",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -8682,7 +8682,7 @@
         {
           "act": 2,
           "description": "Area: Undersea.",
-          "icon": "completion/Generic_Map.png",
+          "icon": "scenes/undersea/Bay_Island_Clam.png",
           "id": "scene-undersea-bayislandclam",
           "label": "Bay_Island_Clam",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -8698,7 +8698,7 @@
         {
           "act": 2,
           "description": "Area: Undersea.",
-          "icon": "completion/Generic_Map.png",
+          "icon": "scenes/undersea/Bay_Island.png",
           "id": "scene-undersea-bayislandlab",
           "label": "Bay_Island_Lab",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -8708,7 +8708,7 @@
         {
           "act": 2,
           "description": "Area: Undersea.",
-          "icon": "completion/Generic_Map.png",
+          "icon": "scenes/undersea/Bay_Island_Pillars.png",
           "id": "scene-undersea-bayislandpillars",
           "label": "Bay_Island_Pillars",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -8718,7 +8718,7 @@
         {
           "act": 2,
           "description": "Area: Undersea.",
-          "icon": "completion/Generic_Map.png",
+          "icon": "scenes/undersea/Bay_Island_Tavern.png",
           "id": "scene-undersea-bayislandtavern",
           "label": "Bay_Island_Tavern",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -8728,7 +8728,7 @@
         {
           "act": 2,
           "description": "Area: Undersea.",
-          "icon": "completion/Generic_Map.png",
+          "icon": "scenes/undersea/Bay_Island_Tavern.png",
           "id": "scene-undersea-bayislandtaverninterior",
           "label": "Bay_Island_Tavern_Interior",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -8738,7 +8738,7 @@
         {
           "act": 2,
           "description": "Area: Undersea.",
-          "icon": "completion/Generic_Map.png",
+          "icon": "scenes/undersea/Bay_Island_Test.png",
           "id": "scene-undersea-bayislandtest",
           "label": "Bay_Island_Test",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -8749,7 +8749,7 @@
         {
           "act": 2,
           "description": "Area: Undersea.",
-          "icon": "completion/Generic_Map.png",
+          "icon": "scenes/undersea/Bay_Island_Twins.png",
           "id": "scene-undersea-bayislandtwins",
           "label": "Bay_Island_Twins",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -8760,7 +8760,7 @@
         {
           "act": 2,
           "description": "Area: Undersea.",
-          "icon": "completion/Generic_Map.png",
+          "icon": "scenes/undersea/Bay_Mansion.png",
           "id": "scene-undersea-baymansion",
           "label": "Bay_Mansion",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -8771,7 +8771,7 @@
         {
           "act": 2,
           "description": "Area: Undersea.",
-          "icon": "completion/Generic_Map.png",
+          "icon": "scenes/undersea/Bay_Mansion_Basement.png",
           "id": "scene-undersea-baymansionbasement",
           "label": "Bay_Mansion_Basement",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -8781,7 +8781,7 @@
         {
           "act": 2,
           "description": "Area: Undersea.",
-          "icon": "completion/Generic_Map.png",
+          "icon": "scenes/undersea/Bay_Mansion_Interior.png",
           "id": "scene-undersea-baymansioninterior",
           "label": "Bay_Mansion_Interior",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -8796,7 +8796,7 @@
         {
           "act": 2,
           "description": "Area: Undersea.",
-          "icon": "completion/Generic_Map.png",
+          "icon": "scenes/undersea/Bay_Mansion_Interior_top.png",
           "id": "scene-undersea-baymansioninteriortop",
           "label": "Bay_Mansion_Interior_top",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -8810,7 +8810,7 @@
         {
           "act": 2,
           "description": "Area: Undersea.",
-          "icon": "completion/Generic_Map.png",
+          "icon": "scenes/undersea/Bay_Raft.png",
           "id": "scene-undersea-bayraft",
           "label": "Bay_Raft",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -8820,7 +8820,7 @@
         {
           "act": 2,
           "description": "Area: Undersea.",
-          "icon": "completion/Generic_Map.png",
+          "icon": "scenes/undersea/Bay_Ship_01.png",
           "id": "scene-undersea-bayship01",
           "label": "Bay_Ship_01",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -8835,7 +8835,7 @@
         {
           "act": 2,
           "description": "Area: Undersea.",
-          "icon": "completion/Generic_Map.png",
+          "icon": "scenes/undersea/Bay_Ship_02.png",
           "id": "scene-undersea-bayship02",
           "label": "Bay_Ship_02",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -8852,7 +8852,7 @@
         {
           "act": 2,
           "description": "Area: Undersea.",
-          "icon": "completion/Generic_Map.png",
+          "icon": "scenes/undersea/Bay_Ship_03.png",
           "id": "scene-undersea-bayship03",
           "label": "Bay_Ship_03",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -8862,7 +8862,7 @@
         {
           "act": 2,
           "description": "Area: Undersea.",
-          "icon": "completion/Generic_Map.png",
+          "icon": "scenes/undersea/Bay_Ship_04.png",
           "id": "scene-undersea-bayship04",
           "label": "Bay_Ship_04",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -8873,7 +8873,7 @@
         {
           "act": 2,
           "description": "Area: Undersea.",
-          "icon": "completion/Generic_Map.png",
+          "icon": "scenes/undersea/Bay_Ship_05.png",
           "id": "scene-undersea-bayship05",
           "label": "Bay_Ship_05",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -8888,7 +8888,7 @@
         {
           "act": 2,
           "description": "Area: Undersea.",
-          "icon": "completion/Generic_Map.png",
+          "icon": "scenes/undersea/Bay_Ship_06.png",
           "id": "scene-undersea-bayship06",
           "label": "Bay_Ship_06",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -8898,7 +8898,7 @@
         {
           "act": 2,
           "description": "Area: Undersea.",
-          "icon": "completion/Generic_Map.png",
+          "icon": "scenes/undersea/Bay_Ship_07.png",
           "id": "scene-undersea-bayship07",
           "label": "Bay_Ship_07",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -8909,7 +8909,7 @@
         {
           "act": 2,
           "description": "Area: Undersea.",
-          "icon": "completion/Generic_Map.png",
+          "icon": "scenes/undersea/Bay_Ship_08.png",
           "id": "scene-undersea-bayship08",
           "label": "Bay_Ship_08",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -8928,7 +8928,7 @@
         {
           "act": 2,
           "description": "Area: Undersea.",
-          "icon": "completion/Generic_Map.png",
+          "icon": "scenes/undersea/Bay_Ship_09.png",
           "id": "scene-undersea-bayship09",
           "label": "Bay_Ship_09",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -8938,7 +8938,7 @@
         {
           "act": 2,
           "description": "Area: Undersea.",
-          "icon": "completion/Generic_Map.png",
+          "icon": "scenes/undersea/Bay_Treasure_Island.png",
           "id": "scene-undersea-baytreasureisland",
           "label": "Bay_Treasure_Island",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
