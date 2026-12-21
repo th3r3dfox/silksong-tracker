@@ -6,12 +6,15 @@ import { isManualMode, toggleManualItem } from "../app/manual-marks.ts";
 import { getActiveOutOfReachKeys } from "../app/out-of-reach.ts";
 import { getActFilter } from "../components/acts-dropdown.ts";
 import { getAreaFilter } from "../components/area-filter.ts";
+import {
+  isShowOnlyMissing,
+  isShowSpoilers,
+} from "../components/filter-checkboxes.ts";
 import { initItemCardEvents } from "../components/item-card.ts";
-import { isShowOnlyMissing } from "../components/show-only-missing.ts";
-import { isShowSpoilers } from "../components/show-spoilers.ts";
 import type { TocGroup } from "../components/toc.ts";
 import {
   buildTOC,
+  initToc,
   setTocEntryHidden,
   setTocEntryText,
 } from "../components/toc.ts";
@@ -201,6 +204,7 @@ function updateSections(shouldUpdate: (section: RenderedSection) => boolean) {
 }
 
 export function initProgressTab(): void {
+  initToc();
   onReachabilityLoaded(() => {
     updateSections(({ block }) => block.mounted);
   });

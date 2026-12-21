@@ -18,6 +18,8 @@ export interface TocGroup extends TocSection {
 interface TocEntry {
   readonly link: HTMLAnchorElement;
   readonly listItem: HTMLLIElement;
+  /** The ID of the heading of the group that the entry is in. */
+  readonly categoryId: string;
 }
 
 // eslint-disable-next-line complete/type-declaration-immutability
@@ -35,6 +37,7 @@ const TOC_CLICK_SCROLL_MS = 800;
 
 /** The entry of each group and category heading. */
 let tocEntries: ReadonlyMap<HTMLElement, TocEntry> = new Map();
+const linkHeadings = new WeakMap<Element, HTMLElement>();
 let tocCategories: readonly TocCategory[] = [];
 
 let tocObserver: IntersectionObserver | undefined;
@@ -70,7 +73,12 @@ export function buildTOC(groups: readonly TocGroup[]): void {
   const entries = new Map<HTMLElement, TocEntry>();
   const categories: TocCategory[] = [];
   const usedIds = new Set<string>();
-  const addEntry = (section: TocSection, className: string) => {
+  /** `categoryId` is the ID of the group heading, which is left out for the group itself. */
+  const addEntry = (
+    section: TocSection,
+    className: string,
+    categoryId?: string,
+  ) => {
     const { heading, label } = section;
     heading.id = createHeadingId(label, usedIds);
     usedIds.add(heading.id);
@@ -81,21 +89,26 @@ export function buildTOC(groups: readonly TocGroup[]): void {
     entries.set(heading, {
       link,
       listItem,
+      categoryId: categoryId ?? heading.id,
     });
+    linkHeadings.set(link, heading);
     return listItem;
   };
 
   for (const group of groups) {
     const category = addEntry(group, "toc-category");
+    const groupId = group.heading.id;
     const sublist = createElement(
       "ul",
       "toc-sublist hidden",
-      ...group.sections.map((section) => addEntry(section, "toc-item")),
+      ...group.sections.map((section) =>
+        addEntry(section, "toc-item", groupId),
+      ),
     );
     category.append(sublist);
     categories.push({
       category,
-      id: group.heading.id,
+      id: groupId,
       sublist,
     });
   }
@@ -122,25 +135,21 @@ function openTocCategory(id: string | undefined) {
 
 /** Highlights the link of a heading and opens its category. */
 function highlightTocEntry(heading: HTMLElement) {
-  const activeLink = tocEntries.get(heading)?.link;
-  if (activeLink === undefined) {
+  const activeEntry = tocEntries.get(heading);
+  if (activeEntry === undefined) {
     return;
   }
 
   for (const { link } of tocEntries.values()) {
-    link.classList.toggle("active", link === activeLink);
+    link.classList.toggle("active", link === activeEntry.link);
   }
 
-  const parentCategory = tocCategories.find(({ category }) =>
-    category.contains(activeLink),
-  );
-
   // A collapsed category stays collapsed until the user leaves it.
-  if (parentCategory?.id !== collapsedTocCategoryId) {
+  if (activeEntry.categoryId !== collapsedTocCategoryId) {
     collapsedTocCategoryId = undefined;
   }
   openTocCategory(
-    collapsedTocCategoryId === undefined ? parentCategory?.id : undefined,
+    collapsedTocCategoryId === undefined ? activeEntry.categoryId : undefined,
   );
 }
 
@@ -164,14 +173,26 @@ function initScrollSpy() {
     },
   );
 
-  for (const [heading, { link }] of tocEntries) {
-    link.addEventListener("click", (event) => {
-      event.preventDefault();
-      onTocLinkClick(heading);
-    });
-
+  for (const heading of tocEntries.keys()) {
     tocObserver.observe(heading);
   }
+}
+
+/** Handles the clicks on the links of every table of contents that is built. */
+export function initToc(): void {
+  getTocList().addEventListener("click", (event) => {
+    const link =
+      event.target instanceof Element
+        ? (event.target.closest("a") ?? undefined)
+        : undefined;
+    const heading = link === undefined ? undefined : linkHeadings.get(link);
+    if (heading === undefined) {
+      return;
+    }
+
+    event.preventDefault();
+    onTocLinkClick(heading);
+  });
 }
 
 function onTocLinkClick(heading: HTMLElement) {

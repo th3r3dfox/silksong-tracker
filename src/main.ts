@@ -1,14 +1,13 @@
 import { initActsDropdown } from "./components/acts-dropdown.ts";
 import { initAreaFilter } from "./components/area-filter.ts";
 import { initBackToTop } from "./components/back-to-top.ts";
+import { initFilterCheckboxes } from "./components/filter-checkboxes.ts";
 import { initIconFallback } from "./components/icon-fallback.ts";
 import { initItemModal } from "./components/item-modal.ts";
 import { initManualMode } from "./components/manual-mode.ts";
 import { initResetButton } from "./components/reset-button.ts";
 import { initSaveFileWatcher } from "./components/save-file-watcher.ts";
 import { initSaveHeader } from "./components/save-header.ts";
-import { initShowOnlyMissing } from "./components/show-only-missing.ts";
-import { initShowSpoilers } from "./components/show-spoilers.ts";
 import { initTopbar } from "./components/topbar.ts";
 import { initUploadModal } from "./components/upload-modal.ts";
 import { initUploadOverlay } from "./components/upload-overlay.ts";
@@ -34,8 +33,7 @@ function initComponents() {
   initSaveHeader();
   initActsDropdown();
   initAreaFilter();
-  initShowOnlyMissing();
-  initShowSpoilers();
+  initFilterCheckboxes();
   initManualMode();
   initResetButton();
   initUploadOverlay();

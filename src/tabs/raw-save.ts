@@ -16,11 +16,10 @@ const getRawSaveDataOutput = lazyHTMLElement("raw-save-data-output");
 let editorPromise: Promise<monaco.editor.IStandaloneCodeEditor> | undefined;
 
 /**
- * The save that the editor shows, so that rendering the same save again keeps the scroll position,
- * folds and selection.
+ * The save that the editor shows (undefined for none), so that rendering the same save again keeps
+ * the scroll position, folds and selection. Undefined until the editor shows anything.
  */
-let shownSaveData: LoadedSave["rawSave"] | undefined;
-let isSaveDataShown = false;
+let shown: { readonly saveData: LoadedSave["rawSave"] | undefined } | undefined;
 
 function formatSaveData(saveData: unknown): string {
   return JSON.stringify(saveData, undefined, 2);
@@ -119,11 +118,10 @@ export async function updateTabRawSaveData(): Promise<void> {
   const editor = await editorPromise;
 
   const saveData = getLoadedSave()?.rawSave;
-  if (isSaveDataShown && saveData === shownSaveData) {
+  if (shown !== undefined && shown.saveData === saveData) {
     return;
   }
-  shownSaveData = saveData;
-  isSaveDataShown = true;
+  shown = { saveData };
 
   editor.setValue(
     saveData === undefined ? "No save file loaded." : formatSaveData(saveData),

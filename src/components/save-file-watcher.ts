@@ -56,11 +56,13 @@ function setWatchedFile(poller: FilePoller | undefined) {
       : `Reload ${poller.handle.name}. It also updates by itself when the game saves, while this page is open.`;
 }
 
-function createPoller(handle: FileSystemFileHandle): FilePoller {
+/** Replaces the watched file with this handle, without starting to check it for changes. */
+function watchHandle(handle: FileSystemFileHandle): FilePoller {
   const poller = new FilePoller(handle, async (file) => {
     // An invalid save is ignored, since the game may still be writing the file.
     await showWatchedSave(poller, file, "Save file updated.");
   });
+  setWatchedFile(poller);
   return poller;
 }
 
@@ -160,9 +162,7 @@ async function loadFromHandle(
     return;
   }
 
-  const poller = createPoller(handle);
-  setWatchedFile(poller);
-  poller.start(file);
+  watchHandle(handle).start(file);
   runInBackground(
     storeSaveFileHandle(handle),
     "[save] Failed to store the save file handle",
@@ -320,8 +320,7 @@ async function restoreStoredHandle(isCurrent: IsCurrentLoad) {
     return;
   }
 
-  const poller = createPoller(handle);
-  setWatchedFile(poller);
+  const poller = watchHandle(handle);
   try {
     await loadStoredSave(poller);
   } catch (error) {
@@ -338,6 +337,8 @@ async function loadStoredSave(poller: FilePoller) {
     return;
   }
 
-  const file = await poller.handle.getFile();
-  await showWatchedSave(poller, file, "Loaded your last save file.");
+  const file = await getFile(poller.handle);
+  if (file !== undefined) {
+    await showWatchedSave(poller, file, "Loaded your last save file.");
+  }
 }

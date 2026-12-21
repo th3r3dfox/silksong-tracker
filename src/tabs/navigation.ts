@@ -1,9 +1,4 @@
-import {
-  assertDefined,
-  assertIs,
-  assertNotNull,
-  includes,
-} from "complete-common";
+import { assertDefined, includes } from "complete-common";
 import {
   getHTMLElements,
   getHTMLElementsOfType,
@@ -36,32 +31,18 @@ export function getActiveTab(): Tab {
 
 export function initTabNavigation(): void {
   for (const sidebarItem of getSidebarItems()) {
-    sidebarItem.addEventListener("click", onSidebarItemClick);
+    const { tab } = sidebarItem.dataset;
+    if (!includes(TABS, tab)) {
+      throw new Error(`A sidebar item has a tab that is not valid: ${tab}`);
+    }
+
+    sidebarItem.addEventListener("click", () => {
+      openTab(tab);
+    });
   }
 
   // Restore the previous active tab from `localStorage`.
   showTab(getStoredActiveTab());
-}
-
-function onSidebarItemClick(mouseEvent: MouseEvent) {
-  const { currentTarget } = mouseEvent;
-  assertNotNull(currentTarget, "Failed to get the target of a mouse event.");
-  assertIs(
-    currentTarget,
-    HTMLButtonElement,
-    "Failed to narrow the target of a mouse event to an HTML button element.",
-  );
-
-  const selectedTab = currentTarget.dataset["tab"];
-  assertDefined(
-    selectedTab,
-    "Failed to find the tab corresponding to a sidebar item.",
-  );
-  if (!includes(TABS, selectedTab)) {
-    throw new Error(`The selected tab was not valid: ${selectedTab}`);
-  }
-
-  openTab(selectedTab);
 }
 
 /** Switches to a tab, renders it and remembers it for the next visit. */

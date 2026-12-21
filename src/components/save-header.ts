@@ -14,30 +14,28 @@ export function initSaveHeader(): void {
   onProgressChanged(renderSaveHeader);
 }
 
+const EMPTY_STATS = {
+  completionPercent: 0,
+  playTimeSeconds: 0,
+  rosaries: 0,
+  shellShards: 0,
+} as const;
+
 /** Shows the stats and mode of the loaded save in the header, or resets them. */
 function renderSaveHeader() {
-  const shardsValue = getShardsValue();
-  const rosariesValue = getRosariesValue();
-  const playtimeValue = getPlaytimeValue();
-  const modeBanner = getModeBanner();
-  const completionValue = getCompletionValue();
-
   const analysis = getLoadedSave()?.analysis;
-  const stats = analysis?.stats;
-  if (analysis === undefined || stats === undefined) {
-    modeBanner.classList.add("hidden");
+  const stats = analysis?.stats ?? EMPTY_STATS;
+  getCompletionValue().textContent = `${stats.completionPercent}%`;
+  getPlaytimeValue().textContent = formatPlayTime(stats.playTimeSeconds);
+  getRosariesValue().textContent = stats.rosaries.toString();
+  getShardsValue().textContent = stats.shellShards.toString();
+
+  // A manual analysis without a save has no stats, and no mode to show.
+  const modeBanner = getModeBanner();
+  if (analysis?.stats === undefined) {
     modeBanner.replaceChildren();
-    completionValue.textContent = "0%";
-    playtimeValue.textContent = formatPlayTime(0);
-    rosariesValue.textContent = "0";
-    shardsValue.textContent = "0";
     return;
   }
-
-  completionValue.textContent = `${stats.completionPercent}%`;
-  playtimeValue.textContent = formatPlayTime(stats.playTimeSeconds);
-  rosariesValue.textContent = stats.rosaries.toString();
-  shardsValue.textContent = stats.shellShards.toString();
 
   const isSteelSoul = analysis.mode === "steel";
   if (isSteelSoul) {
@@ -50,6 +48,5 @@ function renderSaveHeader() {
   } else {
     modeBanner.replaceChildren("NORMAL SAVE LOADED");
   }
-  modeBanner.classList.remove("hidden");
   modeBanner.classList.toggle("steel", isSteelSoul);
 }

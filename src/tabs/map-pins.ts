@@ -41,8 +41,6 @@ export function updateWorldMapPins(): void {
 }
 
 function renderWorldMapPins() {
-  getMapPinsOverlay().replaceChildren();
-
   const searchTerm = getMapSearch().value.trim();
 
   const activeFilters = new Set(
@@ -57,39 +55,28 @@ function renderWorldMapPins() {
     analysis,
     map: selectedMap,
   };
-  let matchCount = 0;
+  const pins: HTMLImageElement[] = [];
 
   for (const item of UNIQUE_ITEMS) {
     if (
-      item.mapCategory === undefined
-      || !activeFilters.has(item.mapCategory)
-      || !matchesMode(analysis, item)
-    ) {
-      continue;
-    }
-
-    if (searchTerm !== "" && !fuzzyMatch(item.label, searchTerm)) {
-      continue;
-    }
-
-    if (
       item.mapViewer === undefined
       || getPositionMap(item.mapViewer) !== selectedMap
+      || item.mapCategory === undefined
+      || !activeFilters.has(item.mapCategory)
+      || !matchesMode(analysis, item)
+      || (searchTerm !== "" && !fuzzyMatch(item.label, searchTerm))
     ) {
       continue;
     }
 
-    matchCount++;
-
     const pin = createMapPin(item.mapViewer, getAssetSrc(item.icon), "map-pin");
-
-    if (isObtainedIn(analysis, item)) {
-      pin.classList.add("obtained");
-    }
-
+    pin.classList.toggle("obtained", isObtainedIn(analysis, item));
     pinItems.set(pin, item);
-    getMapPinsOverlay().append(pin);
+    pins.push(pin);
   }
+
+  getMapPinsOverlay().replaceChildren(...pins);
+  const matchCount = pins.length;
 
   getMapSearchCount().textContent =
     searchTerm === ""

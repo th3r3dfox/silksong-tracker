@@ -2,6 +2,7 @@ import { getItemResultIn } from "../analysis/analyze-save.ts";
 import { getActiveAnalysis } from "../app/active-analysis.ts";
 import {
   createElement,
+  createExternalLink,
   createImage,
   lazyHTMLElement,
   whenImageLoaded,
@@ -85,12 +86,8 @@ function createMapViewer(
   view.apply();
 
   const centerOnPin = () => {
-    view.x =
-      (img.naturalWidth * view.scale) / 2
-      - img.naturalWidth * mapViewer.x * view.scale;
-    view.y =
-      (img.naturalHeight * view.scale) / 2
-      - img.naturalHeight * mapViewer.y * view.scale;
+    view.x = img.naturalWidth * view.scale * (0.5 - mapViewer.x);
+    view.y = img.naturalHeight * view.scale * (0.5 - mapViewer.y);
     view.apply();
   };
 
@@ -172,11 +169,13 @@ export function showItemModal(item: Item): void {
     children.push(createMapEmbed(item.map));
   }
 
-  const link = createElement("a", "info-link", "More info");
-  link.href = item.link;
-  link.target = "_blank";
-  link.rel = "noopener";
-  children.push(createElement("div", "info-link-wrapper", link));
+  children.push(
+    createElement(
+      "div",
+      "info-link-wrapper",
+      createExternalLink(item.link, "info-link", "More info"),
+    ),
+  );
 
   getInfoContent().replaceChildren(getCloseInfoModalButton(), ...children);
   showModal(getInfoOverlay());

@@ -1,5 +1,6 @@
 import {
   createElement,
+  createExternalLink,
   createImage,
   lazyHTMLElement,
 } from "../app/elements.ts";
@@ -83,15 +84,15 @@ function createAvatar(credit: Credit): HTMLElement {
 function createDetails(credit: Credit): HTMLElement {
   const details = createElement("span", "credit-details");
 
-  if (credit.github === undefined) {
-    details.append(credit.name);
-  } else {
-    const link = createElement("a", "", credit.name);
-    link.href = `https://github.com/${credit.github}`;
-    link.target = "_blank";
-    link.rel = "noopener";
-    details.append(link);
-  }
+  details.append(
+    credit.github === undefined
+      ? credit.name
+      : createExternalLink(
+          `https://github.com/${credit.github}`,
+          "",
+          credit.name,
+        ),
+  );
 
   if (credit.handle !== undefined) {
     details.append(

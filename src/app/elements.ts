@@ -83,6 +83,19 @@ export function createElement<K extends keyof HTMLElementTagNameMap>(
   return element;
 }
 
+/** Creates a link that opens in a new tab. */
+export function createExternalLink(
+  href: string,
+  className: string,
+  text: string,
+): HTMLAnchorElement {
+  const link = createElement("a", className, text);
+  link.href = href;
+  link.target = "_blank";
+  link.rel = "noopener";
+  return link;
+}
+
 /** Creates a Font Awesome icon, such as "fa-arrow-up". */
 export function createIcon(name: string): HTMLElement {
   return createElement("i", `fa-solid ${name}`);
