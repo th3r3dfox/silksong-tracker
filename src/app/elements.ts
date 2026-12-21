@@ -2,7 +2,7 @@ import { assertIs, assertNotNull } from "complete-common";
 
 /** Helper function to get an HTML element and throw an error if it does not exist. */
 export function getHTMLElement(id: string): HTMLElement {
-  const element = document.querySelector(`#${id}`);
+  const element = document.querySelector(`#${CSS.escape(id)}`);
   assertNotNull(element, `Failed to get HTML element with id: ${id}`);
   assertIs(
     element,
