@@ -12,7 +12,7 @@ import { showItemModal } from "./item-modal.ts";
 
 const LOCKED_ICON_SRC = getAssetSrc("icons/locked.png");
 
-export interface CardOptions {
+interface CardOptions {
   readonly manual: boolean;
   readonly spoilerOn: boolean;
 }
@@ -196,14 +196,16 @@ export function createItemCard(
   return div;
 }
 
+/** Also returns the target of the event, which is an element inside the card. */
 function getCardFromEvent(
   event: Event,
-): { card: Element; data: CardData } | undefined {
-  if (!(event.target instanceof Element)) {
+): { card: Element; data: CardData; target: Element } | undefined {
+  const { target } = event;
+  if (!(target instanceof Element)) {
     return undefined;
   }
 
-  const card = event.target.closest(".item-card");
+  const card = target.closest(".item-card");
   if (card === null) {
     return undefined;
   }
@@ -214,6 +216,7 @@ function getCardFromEvent(
     : {
         card,
         data,
+        target,
       };
 }
 
@@ -267,13 +270,13 @@ export function initItemCardEvents(
 ): void {
   container.addEventListener("click", (event) => {
     const found = getCardFromEvent(event);
-    if (found === undefined || !(event.target instanceof Element)) {
+    if (found === undefined) {
       return;
     }
 
-    const { card, data } = found;
+    const { card, data, target } = found;
     if (
-      event.target.closest(".manual-info-btn") !== null
+      target.closest(".manual-info-btn") !== null
       || !card.classList.contains("manual-toggle")
     ) {
       showItemModal(data.item);
