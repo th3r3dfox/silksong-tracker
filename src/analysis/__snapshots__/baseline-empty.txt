@@ -1991,6 +1991,9 @@ journal:laola unlocked=false done=false accepted=false
 journal:greensquib unlocked=false done=false accepted=false
 journal:captain-blueblood unlocked=false done=false accepted=false
 journal:scourer-hookswain unlocked=false done=false accepted=false
+tool:lure-linecaster unlocked=false done=false accepted=false
+flag:lure-lava unlocked=false done=false accepted=false
+flag:lure-lifeblood unlocked=false done=false accepted=false
 reelbug:reelbug-salt-urchin unlocked=false done=false accepted=false
 reelbug:reelbug-shell-hermit unlocked=false done=false accepted=false
 reelbug:reelbug-slig unlocked=false done=false accepted=false

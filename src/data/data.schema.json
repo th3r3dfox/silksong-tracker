@@ -89,6 +89,15 @@
                       "enum": ["normal", "steel"],
                       "type": "string"
                     },
+                    "requires": {
+                      "items": {
+                        "minLength": 1,
+                        "type": "string"
+                      },
+                      "minItems": 1,
+                      "readOnly": true,
+                      "type": "array"
+                    },
                     "type": {
                       "const": "flag",
                       "type": "string"
@@ -171,6 +180,15 @@
                     "mode": {
                       "enum": ["normal", "steel"],
                       "type": "string"
+                    },
+                    "requires": {
+                      "items": {
+                        "minLength": 1,
+                        "type": "string"
+                      },
+                      "minItems": 1,
+                      "readOnly": true,
+                      "type": "array"
                     },
                     "type": {
                       "const": "flagInt",
@@ -266,6 +284,15 @@
                       "minimum": -9007199254740991,
                       "type": "integer"
                     },
+                    "requires": {
+                      "items": {
+                        "minLength": 1,
+                        "type": "string"
+                      },
+                      "minItems": 1,
+                      "readOnly": true,
+                      "type": "array"
+                    },
                     "type": {
                       "const": "level",
                       "type": "string"
@@ -349,6 +376,15 @@
                     "mode": {
                       "enum": ["normal", "steel"],
                       "type": "string"
+                    },
+                    "requires": {
+                      "items": {
+                        "minLength": 1,
+                        "type": "string"
+                      },
+                      "minItems": 1,
+                      "readOnly": true,
+                      "type": "array"
                     },
                     "scene": {
                       "type": "string"
@@ -455,6 +491,15 @@
                     "mode": {
                       "enum": ["normal", "steel"],
                       "type": "string"
+                    },
+                    "requires": {
+                      "items": {
+                        "minLength": 1,
+                        "type": "string"
+                      },
+                      "minItems": 1,
+                      "readOnly": true,
+                      "type": "array"
                     },
                     "scene": {
                       "type": "string"
@@ -664,6 +709,15 @@
                       "enum": ["normal", "steel"],
                       "type": "string"
                     },
+                    "requires": {
+                      "items": {
+                        "minLength": 1,
+                        "type": "string"
+                      },
+                      "minItems": 1,
+                      "readOnly": true,
+                      "type": "array"
+                    },
                     "type": {
                       "const": "anyOf",
                       "type": "string"
@@ -746,6 +800,15 @@
                     "mode": {
                       "enum": ["normal", "steel"],
                       "type": "string"
+                    },
+                    "requires": {
+                      "items": {
+                        "minLength": 1,
+                        "type": "string"
+                      },
+                      "minItems": 1,
+                      "readOnly": true,
+                      "type": "array"
                     },
                     "scene": {
                       "type": "string"
@@ -849,6 +912,15 @@
                       "minimum": -9007199254740991,
                       "type": "integer"
                     },
+                    "requires": {
+                      "items": {
+                        "minLength": 1,
+                        "type": "string"
+                      },
+                      "minItems": 1,
+                      "readOnly": true,
+                      "type": "array"
+                    },
                     "scene": {
                       "type": "string"
                     },
@@ -936,6 +1008,15 @@
                       "enum": ["normal", "steel"],
                       "type": "string"
                     },
+                    "requires": {
+                      "items": {
+                        "minLength": 1,
+                        "type": "string"
+                      },
+                      "minItems": 1,
+                      "readOnly": true,
+                      "type": "array"
+                    },
                     "type": {
                       "const": "tool",
                       "type": "string"
@@ -1021,6 +1102,15 @@
                     "mode": {
                       "enum": ["normal", "steel"],
                       "type": "string"
+                    },
+                    "requires": {
+                      "items": {
+                        "minLength": 1,
+                        "type": "string"
+                      },
+                      "minItems": 1,
+                      "readOnly": true,
+                      "type": "array"
                     },
                     "type": {
                       "const": "collectable",
@@ -1119,6 +1209,15 @@
                       "minimum": -9007199254740991,
                       "type": "integer"
                     },
+                    "requires": {
+                      "items": {
+                        "minLength": 1,
+                        "type": "string"
+                      },
+                      "minItems": 1,
+                      "readOnly": true,
+                      "type": "array"
+                    },
                     "type": {
                       "const": "quill",
                       "type": "string"
@@ -1202,6 +1301,15 @@
                     "mode": {
                       "enum": ["normal", "steel"],
                       "type": "string"
+                    },
+                    "requires": {
+                      "items": {
+                        "minLength": 1,
+                        "type": "string"
+                      },
+                      "minItems": 1,
+                      "readOnly": true,
+                      "type": "array"
                     },
                     "type": {
                       "const": "quest",
@@ -1299,6 +1407,15 @@
                       "minimum": 1,
                       "type": "integer"
                     },
+                    "requires": {
+                      "items": {
+                        "minLength": 1,
+                        "type": "string"
+                      },
+                      "minItems": 1,
+                      "readOnly": true,
+                      "type": "array"
+                    },
                     "type": {
                       "const": "journal",
                       "type": "string"
@@ -1382,6 +1499,15 @@
                     "mode": {
                       "enum": ["normal", "steel"],
                       "type": "string"
+                    },
+                    "requires": {
+                      "items": {
+                        "minLength": 1,
+                        "type": "string"
+                      },
+                      "minItems": 1,
+                      "readOnly": true,
+                      "type": "array"
                     },
                     "scene": {
                       "type": "string"
@@ -1468,6 +1594,15 @@
                     "mode": {
                       "enum": ["normal", "steel"],
                       "type": "string"
+                    },
+                    "requires": {
+                      "items": {
+                        "minLength": 1,
+                        "type": "string"
+                      },
+                      "minItems": 1,
+                      "readOnly": true,
+                      "type": "array"
                     },
                     "type": {
                       "const": "reelbug",
@@ -1604,6 +1739,15 @@
                       "minItems": 1,
                       "type": "array"
                     },
+                    "requires": {
+                      "items": {
+                        "minLength": 1,
+                        "type": "string"
+                      },
+                      "minItems": 1,
+                      "readOnly": true,
+                      "type": "array"
+                    },
                     "tools": {
                       "items": {
                         "type": "string"
@@ -1696,6 +1840,15 @@
                     },
                     "relatedFlag": {
                       "type": "string"
+                    },
+                    "requires": {
+                      "items": {
+                        "minLength": 1,
+                        "type": "string"
+                      },
+                      "minItems": 1,
+                      "readOnly": true,
+                      "type": "array"
                     },
                     "scene": {
                       "type": "string"

@@ -642,6 +642,7 @@
           "link": "https://hollowknight.wiki/w/Plasmidia",
           "mapCategory": "boss",
           "required": 1,
+          "requires": ["flag:lure-lifeblood"],
           "type": "journal"
         },
         {

@@ -46,6 +46,12 @@ const itemBase = {
   mapViewer: mapViewer.optional(),
   missable: z.boolean().optional(),
   mode: z.literal(MODES).optional(),
+
+  /**
+   * The keys of the items that are needed to get this one, such as the lure that a reelbug bites
+   * (e.g. "flag:lure-lava"). The item is out of reach while any of them is missing.
+   */
+  requires: z.array(z.string().min(1)).min(1).readonly().optional(),
 };
 
 /** Where an item is bought, for upgrades and quills. */

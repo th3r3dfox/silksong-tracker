@@ -80,6 +80,19 @@ describe("reachability", () => {
     ]).toStrictEqual([]);
   });
 
+  test("a reelbug is out of reach without its lure", () => {
+    const lavaslig = getItemKeyOfId("reelbug-lavaslig");
+    expect(nothing.has(lavaslig)).toBe(true);
+    const lures = new Set([
+      getItemKeyOfId("lure-lava"),
+      getItemKeyOfId("lure-linecaster"),
+    ]);
+    const withLures = analyzeManualMarks(lures, undefined);
+    expect(getOutOfReachItemKeys(withLures, undefined).has(lavaslig)).toBe(
+      false,
+    );
+  });
+
   test("obtained items are never out of reach", () => {
     const silkSoar = analyzeManualMarks(
       new Set([getItemKeyOfId("ability-silk-soar")]),
@@ -145,6 +158,35 @@ describe("findOutOfReachKeys", () => {
       ...findOutOfReachKeys(
         data,
         analysisWith([[dash, "done"]], undefined),
+        undefined,
+      ),
+    ]).toStrictEqual([]);
+  });
+
+  test("marks the items whose required item is missing", () => {
+    const lure = flagItem("lure");
+    const fish = flagItem("fish", { requires: ["flag:lure"] });
+    const withRequirement = {
+      ...data,
+      items: [dash, lure, fish],
+    };
+    expect([
+      ...findOutOfReachKeys(
+        withRequirement,
+        analysisWith([[dash, "done"]], undefined),
+        undefined,
+      ),
+    ]).toStrictEqual(["flag:fish"]);
+    expect([
+      ...findOutOfReachKeys(
+        withRequirement,
+        analysisWith(
+          [
+            [dash, "done"],
+            [lure, "done"],
+          ],
+          undefined,
+        ),
         undefined,
       ),
     ]).toStrictEqual([]);

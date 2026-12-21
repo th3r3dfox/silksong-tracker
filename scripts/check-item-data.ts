@@ -178,6 +178,28 @@ export async function checkJSONFiles(): Promise<void> {
   );
 
   checkSharedItemKeys(dataFiles);
+  checkRequiredItemKeys(dataFiles.flatMap(({ items }) => items));
+}
+
+/** The schema accepts any text for these, and a typo would otherwise make an item never locked. */
+function checkRequiredItemKeys(items: readonly Item[]) {
+  const keys = new ReadonlySet(items.map((item) => getItemKey(item)));
+
+  for (const item of items) {
+    if (item.requires !== undefined) {
+      for (const required of item.requires) {
+        if (!keys.has(required)) {
+          throw new Error(
+            `Item "${getItemKey(item)}" requires an item that does not exist: ${required}`,
+          );
+        }
+
+        if (required === getItemKey(item)) {
+          throw new Error(`Item "${required}" requires itself.`);
+        }
+      }
+    }
+  }
 }
 
 /**

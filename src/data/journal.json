@@ -3240,6 +3240,7 @@
           "label": "Plasmidia",
           "link": "https://hollowknight.wiki/w/Plasmidia",
           "required": 1,
+          "requires": ["flag:lure-lifeblood"],
           "type": "journal"
         },
         {

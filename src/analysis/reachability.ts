@@ -1,5 +1,6 @@
-// Works out which items cannot be reached yet with what the save has, using the logic of the
-// Silksong Archipelago Randomizer (compiled by "scripts/compile-logic.ts").
+// Works out which items cannot be reached yet with what the save has, using the items that each
+// item requires and the logic of the Silksong Archipelago Randomizer (compiled by
+// "scripts/compile-logic.ts").
 
 import { z } from "zod";
 import logicJSON from "../data/logic/compiled.json" with { type: "json" };
@@ -178,8 +179,9 @@ function getLeafCount(leaf: Leaf, input: ReachabilityInput): number {
 }
 
 /**
- * Returns the keys of the items that are not obtained and that the logic says cannot be reached
- * with what the save has. Items that the logic knows nothing about are never included.
+ * Returns the keys of the items that are not obtained and that cannot be reached with what the save
+ * has: because an item that they require is missing, or because the logic says so. Items that
+ * neither require anything nor are known to the logic are never included.
  */
 export function findOutOfReachKeys(
   data: ReachabilityData,
@@ -199,6 +201,14 @@ export function findOutOfReachKeys(
   for (const item of data.items) {
     const key = getItemKey(item);
     if (isKeyObtained(items, key)) {
+      continue;
+    }
+
+    if (
+      item.requires?.some((required) => !isKeyObtained(items, required))
+      === true
+    ) {
+      outOfReach.add(key);
       continue;
     }
 

@@ -2,6 +2,47 @@
   "$schema": "./data.schema.json",
   "categories": [
     {
+      "description": "The lures of the Linecaster. Each one attracts different reelbugs.",
+      "items": [
+        {
+          "act": 2,
+          "area": "Undersea",
+          "description": "Given by Saltservant Scratch in Saltbreak Manor together with the Linecaster. It attracts the reelbugs of water, but does not work in lava.",
+          "flag": "Linecaster",
+          "icon": "lures/Linecaster_Lure.png",
+          "id": "lure-linecaster",
+          "label": "Linecaster Lure",
+          "link": "https://hollowknight.wiki/w/Linecaster",
+          "type": "tool"
+        },
+        {
+          "act": 2,
+          "area": "Undersea",
+          "description": "Given by Saltservant Scratch in Saltbreak Manor after depositing 22 species of reelbug. It rests atop lava lakes to attract the reelbugs that live in them, but does not work in water.",
+          "flag": "hasLavaLure",
+          "icon": "lures/Lava_Lure.png",
+          "id": "lure-lava",
+          "label": "Lava Lure",
+          "link": "https://hollowknight.wiki/w/Linecaster",
+          "requires": ["tool:lure-linecaster"],
+          "type": "flag"
+        },
+        {
+          "act": 2,
+          "area": "Undersea",
+          "description": "Found in the bedchamber of Saltbreak Manor, which Saltservant Scratch opens after depositing 36 species of reelbug. It attracts the reelbugs infused with Plasmium, and summons Plasmidia.",
+          "flag": "HasLocketLure",
+          "icon": "lures/Lifeblood_Lure.png",
+          "id": "lure-lifeblood",
+          "label": "Lifeblood Lure",
+          "link": "https://hollowknight.wiki/w/Linecaster",
+          "requires": ["tool:lure-linecaster"],
+          "type": "flag"
+        }
+      ],
+      "label": "Linecaster Lures"
+    },
+    {
       "description": "Reelbugs caught with the Linecaster in the seas and caves of the Undersea.",
       "items": [
         {
@@ -12,6 +53,7 @@
           "id": "reelbug-salt-urchin",
           "label": "Salt Urchin",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "requires": ["tool:lure-linecaster"],
           "type": "reelbug"
         },
         {
@@ -22,6 +64,7 @@
           "id": "reelbug-shell-hermit",
           "label": "Shell Hermit",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "requires": ["tool:lure-linecaster"],
           "type": "reelbug"
         },
         {
@@ -32,6 +75,7 @@
           "id": "reelbug-slig",
           "label": "Slig",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "requires": ["tool:lure-linecaster"],
           "type": "reelbug"
         },
         {
@@ -42,6 +86,7 @@
           "id": "reelbug-red-grendis",
           "label": "Red Grendis",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "requires": ["tool:lure-linecaster"],
           "type": "reelbug"
         },
         {
@@ -52,6 +97,7 @@
           "id": "reelbug-cuegong",
           "label": "Cuegong",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "requires": ["tool:lure-linecaster"],
           "type": "reelbug"
         },
         {
@@ -62,6 +108,7 @@
           "id": "reelbug-spindlefin",
           "label": "Spindlefin",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "requires": ["tool:lure-linecaster"],
           "type": "reelbug"
         },
         {
@@ -72,6 +119,7 @@
           "id": "reelbug-squibble",
           "label": "Squibble",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "requires": ["tool:lure-linecaster"],
           "type": "reelbug"
         },
         {
@@ -82,6 +130,7 @@
           "id": "reelbug-cone-hermit",
           "label": "Cone Hermit",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "requires": ["tool:lure-linecaster"],
           "type": "reelbug"
         },
         {
@@ -92,6 +141,7 @@
           "id": "reelbug-sea-criggle",
           "label": "Sea Criggle",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "requires": ["tool:lure-linecaster"],
           "type": "reelbug"
         },
         {
@@ -102,6 +152,7 @@
           "id": "reelbug-flinnlin",
           "label": "Flinnlin",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "requires": ["tool:lure-linecaster"],
           "type": "reelbug"
         },
         {
@@ -112,6 +163,7 @@
           "id": "reelbug-pod-hermit",
           "label": "Pod Hermit",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "requires": ["tool:lure-linecaster"],
           "type": "reelbug"
         },
         {
@@ -122,6 +174,7 @@
           "id": "reelbug-lydra",
           "label": "Lydra",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "requires": ["tool:lure-linecaster"],
           "type": "reelbug"
         },
         {
@@ -132,6 +185,7 @@
           "id": "reelbug-sea-gel",
           "label": "Sea Gel",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "requires": ["tool:lure-linecaster"],
           "type": "reelbug"
         },
         {
@@ -142,6 +196,7 @@
           "id": "reelbug-sorsha",
           "label": "Sorsha",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "requires": ["tool:lure-linecaster"],
           "type": "reelbug"
         },
         {
@@ -152,6 +207,7 @@
           "id": "reelbug-laoma",
           "label": "Laoma",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "requires": ["tool:lure-linecaster"],
           "type": "reelbug"
         },
         {
@@ -162,6 +218,7 @@
           "id": "reelbug-plasmified-gel",
           "label": "Plasmified Gel",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "requires": ["flag:lure-lifeblood"],
           "type": "reelbug"
         },
         {
@@ -172,6 +229,7 @@
           "id": "reelbug-plasmamor",
           "label": "Plasmamor",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "requires": ["flag:lure-lifeblood"],
           "type": "reelbug"
         },
         {
@@ -182,6 +240,7 @@
           "id": "reelbug-ladys-veil",
           "label": "Lady's Veil",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "requires": ["tool:lure-linecaster"],
           "type": "reelbug"
         },
         {
@@ -192,6 +251,7 @@
           "id": "reelbug-grand-sea-gel",
           "label": "Grand Sea Gel",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "requires": ["tool:lure-linecaster"],
           "type": "reelbug"
         },
         {
@@ -202,6 +262,7 @@
           "id": "reelbug-plasmified-squibble",
           "label": "Plasmified Squibble",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "requires": ["flag:lure-lifeblood"],
           "type": "reelbug"
         },
         {
@@ -212,6 +273,7 @@
           "id": "reelbug-watertokk",
           "label": "Watertokk",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "requires": ["flag:lure-lifeblood"],
           "type": "reelbug"
         },
         {
@@ -222,6 +284,7 @@
           "id": "reelbug-plasmella",
           "label": "Plasmella",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "requires": ["flag:lure-lifeblood"],
           "type": "reelbug"
         }
       ],
@@ -238,6 +301,7 @@
           "id": "reelbug-pendralin",
           "label": "Pendralin",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "requires": ["tool:lure-linecaster"],
           "type": "reelbug"
         },
         {
@@ -248,36 +312,40 @@
           "id": "reelbug-mosspuggle",
           "label": "Mosspuggle",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "requires": ["tool:lure-linecaster"],
           "type": "reelbug"
         },
         {
           "act": 2,
-          "description": "Beneath the bone, in lava lakes. Caught in The Abyss, Far Fields, Deep Docks, Weavenest Atla and The Marrow.",
+          "description": "Beneath the bone, in lava lakes. Caught in The Abyss, Far Fields, Deep Docks, Weavenest Atla and The Marrow. Requires the Lava Lure.",
           "flag": "Reelbug Bone Worm",
           "icon": "reelbugs/Borne.png",
           "id": "reelbug-borne",
           "label": "Borne",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "requires": ["flag:lure-lava"],
           "type": "reelbug"
         },
         {
           "act": 2,
-          "description": "Beneath the bone, in lava lakes. Caught in The Abyss, Far Fields, Deep Docks, Weavenest Atla and The Marrow.",
+          "description": "Beneath the bone, in lava lakes. Caught in The Abyss, Far Fields, Deep Docks, Weavenest Atla and The Marrow. Requires the Lava Lure.",
           "flag": "Reelbug Bone Basic",
           "icon": "reelbugs/Marrowmunda.png",
           "id": "reelbug-marrowmunda",
           "label": "Marrowmunda",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "requires": ["flag:lure-lava"],
           "type": "reelbug"
         },
         {
           "act": 2,
-          "description": "Beneath the bone, in lava lakes. Caught in Far Fields, The Abyss, Deep Docks, Weavenest Atla and The Marrow.",
+          "description": "Beneath the bone, in lava lakes. Caught in Far Fields, The Abyss, Deep Docks, Weavenest Atla and The Marrow. Requires the Lava Lure.",
           "flag": "Reelbug Rock",
           "icon": "reelbugs/Chuttle.png",
           "id": "reelbug-chuttle",
           "label": "Chuttle",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "requires": ["flag:lure-lava"],
           "type": "reelbug"
         },
         {
@@ -288,36 +356,40 @@
           "id": "reelbug-chask",
           "label": "Chask",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "requires": ["tool:lure-linecaster"],
           "type": "reelbug"
         },
         {
           "act": 2,
-          "description": "Near steel structures, built to mine blazing stone. Caught in The Abyss, Far Fields, Deep Docks, Weavenest Atla and The Marrow.",
+          "description": "Near steel structures, built to mine blazing stone. Caught in The Abyss, Far Fields, Deep Docks, Weavenest Atla and The Marrow. Requires the Lava Lure.",
           "flag": "Reelbug Rock Glow",
           "icon": "reelbugs/Gem_Chuttle.png",
           "id": "reelbug-gem-chuttle",
           "label": "Gem Chuttle",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "requires": ["flag:lure-lava"],
           "type": "reelbug"
         },
         {
           "act": 2,
-          "description": "Near steel structures, built to mine blazing stone. Caught in Far Fields, The Abyss, Deep Docks and Weavenest Atla.",
+          "description": "Near steel structures, built to mine blazing stone. Caught in Far Fields, The Abyss, Deep Docks and Weavenest Atla. Requires the Lava Lure.",
           "flag": "Reelbug Tar Slug",
           "icon": "reelbugs/Lavaslig.png",
           "id": "reelbug-lavaslig",
           "label": "Lavaslig",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "requires": ["flag:lure-lava"],
           "type": "reelbug"
         },
         {
           "act": 2,
-          "description": "Across cindered fields at Pharloom's base. Caught in Far Fields, The Abyss, Deep Docks and Weavenest Atla.",
+          "description": "Across cindered fields at Pharloom's base. Caught in Far Fields, The Abyss, Deep Docks and Weavenest Atla. Requires the Lava Lure.",
           "flag": "Reelbug Bone Urchin",
           "icon": "reelbugs/Skurklin.png",
           "id": "reelbug-skurklin",
           "label": "Skurklin",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "requires": ["flag:lure-lava"],
           "type": "reelbug"
         },
         {
@@ -328,6 +400,7 @@
           "id": "reelbug-squarb",
           "label": "Squarb",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "requires": ["tool:lure-linecaster"],
           "type": "reelbug"
         },
         {
@@ -338,6 +411,7 @@
           "id": "reelbug-greyleaf",
           "label": "Greyleaf",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "requires": ["tool:lure-linecaster"],
           "type": "reelbug"
         },
         {
@@ -348,6 +422,7 @@
           "id": "reelbug-raggle",
           "label": "Raggle",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "requires": ["tool:lure-linecaster"],
           "type": "reelbug"
         },
         {
@@ -358,6 +433,7 @@
           "id": "reelbug-ooglig",
           "label": "Ooglig",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "requires": ["tool:lure-linecaster"],
           "type": "reelbug"
         },
         {
@@ -368,6 +444,7 @@
           "id": "reelbug-pondpollo",
           "label": "Pondpollo",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "requires": ["tool:lure-linecaster"],
           "type": "reelbug"
         },
         {
@@ -378,6 +455,7 @@
           "id": "reelbug-mandara",
           "label": "Mandara",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "requires": ["tool:lure-linecaster"],
           "type": "reelbug"
         },
         {
@@ -388,6 +466,7 @@
           "id": "reelbug-splinterswim",
           "label": "Splinterswim",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "requires": ["tool:lure-linecaster"],
           "type": "reelbug"
         },
         {
@@ -398,6 +477,7 @@
           "id": "reelbug-servitor-lis",
           "label": "Servitor Lis",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "requires": ["tool:lure-linecaster"],
           "type": "reelbug"
         },
         {
@@ -408,6 +488,7 @@
           "id": "reelbug-squittle",
           "label": "Squittle",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "requires": ["tool:lure-linecaster"],
           "type": "reelbug"
         },
         {
@@ -418,6 +499,7 @@
           "id": "reelbug-scradlug",
           "label": "Scradlug",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "requires": ["tool:lure-linecaster"],
           "type": "reelbug"
         },
         {
@@ -428,6 +510,7 @@
           "id": "reelbug-golsac",
           "label": "Golsac",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "requires": ["tool:lure-linecaster"],
           "type": "reelbug"
         },
         {
@@ -438,6 +521,7 @@
           "id": "reelbug-morg",
           "label": "Morg",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "requires": ["tool:lure-linecaster"],
           "type": "reelbug"
         },
         {
@@ -448,6 +532,7 @@
           "id": "reelbug-scutter",
           "label": "Scutter",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "requires": ["tool:lure-linecaster"],
           "type": "reelbug"
         },
         {
@@ -458,6 +543,7 @@
           "id": "reelbug-mucklip",
           "label": "Mucklip",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "requires": ["tool:lure-linecaster"],
           "type": "reelbug"
         },
         {
@@ -468,6 +554,7 @@
           "id": "reelbug-crust-urchin",
           "label": "Crust Urchin",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "requires": ["tool:lure-linecaster"],
           "type": "reelbug"
         },
         {
@@ -478,6 +565,7 @@
           "id": "reelbug-gorrag",
           "label": "Gorrag",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "requires": ["tool:lure-linecaster"],
           "type": "reelbug"
         },
         {
@@ -488,6 +576,7 @@
           "id": "reelbug-spit-squittle",
           "label": "Spit Squittle",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "requires": ["tool:lure-linecaster"],
           "type": "reelbug"
         },
         {
@@ -498,6 +587,7 @@
           "id": "reelbug-whitewing",
           "label": "Whitewing",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "requires": ["tool:lure-linecaster"],
           "type": "reelbug"
         },
         {
@@ -508,6 +598,7 @@
           "id": "reelbug-fleur",
           "label": "Fleur",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "requires": ["tool:lure-linecaster"],
           "type": "reelbug"
         },
         {
@@ -518,6 +609,7 @@
           "id": "reelbug-floonid",
           "label": "Floonid",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "requires": ["tool:lure-linecaster"],
           "type": "reelbug"
         },
         {
@@ -528,6 +620,7 @@
           "id": "reelbug-gildspindle",
           "label": "Gildspindle",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "requires": ["tool:lure-linecaster"],
           "type": "reelbug"
         },
         {
@@ -538,26 +631,29 @@
           "id": "reelbug-engel",
           "label": "Engel",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "requires": ["tool:lure-linecaster"],
           "type": "reelbug"
         },
         {
           "act": 2,
-          "description": "In smelting pools buried below the gilded capital. Caught in Underworks and Far Fields.",
+          "description": "In smelting pools buried below the gilded capital. Caught in Underworks and Far Fields. Requires the Lava Lure.",
           "flag": "Reelbug Shardswimmer",
           "icon": "reelbugs/Shardfin.png",
           "id": "reelbug-shardfin",
           "label": "Shardfin",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "requires": ["flag:lure-lava"],
           "type": "reelbug"
         },
         {
           "act": 2,
-          "description": "In smelting pools buried below the gilded capital. Caught in Underworks.",
+          "description": "In smelting pools buried below the gilded capital. Caught in Underworks. Requires the Lava Lure.",
           "flag": "Reelbug Cauldron Bug",
           "icon": "reelbugs/Smelg.png",
           "id": "reelbug-smelg",
           "label": "Smelg",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "requires": ["flag:lure-lava"],
           "type": "reelbug"
         },
         {
@@ -568,6 +664,7 @@
           "id": "reelbug-okara-kara",
           "label": "Okara-kara",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "requires": ["tool:lure-linecaster"],
           "type": "reelbug"
         },
         {
@@ -578,6 +675,7 @@
           "id": "reelbug-mneminite",
           "label": "Mneminite",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "requires": ["tool:lure-linecaster"],
           "type": "reelbug"
         },
         {
@@ -588,6 +686,7 @@
           "id": "reelbug-mnemonodite",
           "label": "Mnemonodite",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "requires": ["tool:lure-linecaster"],
           "type": "reelbug"
         },
         {
@@ -598,6 +697,7 @@
           "id": "reelbug-greenleaf",
           "label": "Greenleaf",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "requires": ["tool:lure-linecaster"],
           "type": "reelbug"
         },
         {
@@ -608,6 +708,7 @@
           "id": "reelbug-salornia",
           "label": "Salornia",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "requires": ["tool:lure-linecaster"],
           "type": "reelbug"
         }
       ],
