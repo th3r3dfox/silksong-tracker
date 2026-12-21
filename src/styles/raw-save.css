@@ -44,18 +44,17 @@
   border: none;
   border-radius: var(--radius-sm);
   padding: 6px 10px;
-  font-family: "Inter", sans-serif;
+  font-family: var(--font-body);
   font-size: 0.85rem;
-  cursor: var(--cursor-image), pointer;
   transition: background 0.2s ease;
 }
 
 .rawsave-btn:hover {
-  background: #e38b48;
+  background: var(--accent-hover);
 }
 
 .rawsave-header h2 {
-  font-family: "TrajanPro", serif;
+  font-family: var(--font-display);
   color: var(--accent);
   text-transform: uppercase;
   letter-spacing: 0.05em;

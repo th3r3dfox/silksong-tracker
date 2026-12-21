@@ -47,7 +47,6 @@ main::-webkit-scrollbar-thumb:hover {
   display: none;
   border: none;
   background: transparent;
-  cursor: var(--cursor-image), pointer;
   transition:
     opacity 0.3s,
     transform 0.3s;
@@ -65,7 +64,6 @@ main::-webkit-scrollbar-thumb:hover {
 }
 
 #back-to-top span {
-  font-family: inherit;
   font-size: 0.9rem;
   color: var(--ink-2);
 }

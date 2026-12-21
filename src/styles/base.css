@@ -3,8 +3,8 @@
   bottom: 20px;
   left: 50%;
   transform: translateX(-50%);
-  background: #333;
-  color: white;
+  background: var(--grey-3);
+  color: var(--ink-1);
   padding: 10px 18px;
   border-radius: 6px;
   font-size: 0.9rem;
@@ -17,6 +17,7 @@
 
   --radius-lg: 12px;
   --radius-sm: 10px;
+  --radius-xs: 8px;
 
   --sidebar-width: 220px;
   --toc-width: 310px;
@@ -33,6 +34,12 @@
   --z-toc: 2;
   --z-back-to-top: 3;
   --z-overlay: 4;
+
+  /* The layers inside of a component, such as a card or the map, from back to front. */
+  --z-raised: 1;
+  --z-floating: 2;
+  --z-badge: 3;
+  --z-label: 4;
 }
 
 html,
@@ -40,7 +47,7 @@ body {
   margin: 0;
   padding: 0;
   height: 100%;
-  font-family: "TrajanPro", serif;
+  font-family: var(--font-display);
   background: var(--bg-1);
   color: var(--ink-2);
   overflow: hidden;
@@ -53,8 +60,15 @@ body {
 }
 
 a,
-button {
+button,
+select {
   cursor: var(--cursor-image), pointer;
+}
+
+button,
+input,
+select {
+  font-family: inherit;
 }
 
 a,
@@ -79,10 +93,11 @@ a:hover,
 
 .btn-primary {
   background: var(--accent);
-  color: #fff;
+  color: var(--ink-1);
   border: none;
   padding: 8px 14px;
-  border-radius: 8px;
+  border-radius: var(--radius-xs);
+  font-family: var(--font-body);
   font-weight: 600;
   transition:
     background 0.25s ease,

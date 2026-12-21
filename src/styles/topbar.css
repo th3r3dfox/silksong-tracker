@@ -27,7 +27,7 @@
   font-size: 0.85rem;
   padding: 6px 12px;
   height: 32px;
-  border-radius: 8px;
+  border-radius: var(--radius-xs);
 }
 
 .topbar-toggle {
@@ -69,13 +69,11 @@
   background: var(--bg-3);
   color: var(--ink-1);
   border: 1px solid var(--stroke);
-  border-radius: 8px;
+  border-radius: var(--radius-xs);
   padding: 6px 12px;
-  font-family: "TrajanPro", serif;
   font-size: 0.9rem;
   text-transform: uppercase;
   letter-spacing: 0.05em;
-  cursor: var(--cursor-image), pointer;
   display: flex;
   align-items: center;
   gap: 6px;
@@ -93,10 +91,10 @@
   min-width: 160px;
   background: var(--bg-2);
   border: 1px solid var(--stroke);
-  border-radius: 8px;
+  border-radius: var(--radius-xs);
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
   padding: 8px 0;
-  z-index: 1;
+  z-index: var(--z-raised);
   display: flex;
   flex-direction: column;
 }
@@ -110,7 +108,7 @@
   background: var(--gold-bg);
   border: 2px solid var(--gold-border);
   color: var(--gold);
-  font-family: "TrajanPro", serif;
+  font-family: var(--font-display);
   font-size: 14px;
   font-weight: bold;
   letter-spacing: 1px;
@@ -173,10 +171,9 @@
 }
 
 .btn-reset {
-  background: rgba(255, 77, 77, 0.1);
+  background: color-mix(in srgb, var(--red) 10%, transparent);
   color: var(--red);
-  border: 1px solid rgba(255, 77, 77, 0.3);
-  font-family: "TrajanPro", serif;
+  border: 1px solid color-mix(in srgb, var(--red) 30%, transparent);
   font-weight: 600;
   transition: all 0.2s ease;
   display: flex;
@@ -191,8 +188,8 @@
 
 .btn-reset:hover:not(:disabled) {
   background: var(--red);
-  color: #fff;
-  box-shadow: 0 0 10px rgba(255, 77, 77, 0.4);
+  color: var(--ink-1);
+  box-shadow: 0 0 10px color-mix(in srgb, var(--red) 40%, transparent);
 }
 
 .manual-mode .manual-mode-toggle {

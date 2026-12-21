@@ -19,6 +19,9 @@
 }
 
 :root {
+  --font-display: "TrajanPro", serif;
+  --font-body: "Inter", sans-serif;
+
   --bg-1: #0f0f10;
   --bg-2: #171819;
   --bg-3: #1f2022;
@@ -40,4 +43,15 @@
   --green: #2ecc71;
   --yellow: #f1c40f;
   --red: #ff4d4d;
+  --red-soft: #ff6b6b;
+  --red-dark: #d22;
+  --orange: #e07b31;
+  --orange-light: #f93;
+  --orange-pale: #e3b47b;
+
+  /* The greys of the modals and the toast, from dark to light. */
+  --grey-1: #1a1a1a;
+  --grey-2: #242424;
+  --grey-3: #333;
+  --grey-4: #444;
 }

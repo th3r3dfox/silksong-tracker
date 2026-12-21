@@ -8,7 +8,7 @@ body {
   margin: 0;
   background: var(--bg-1);
   color: var(--ink-2);
-  font-family: "Inter", sans-serif;
+  font-family: var(--font-body);
   line-height: 1.6;
 }
 
@@ -25,7 +25,7 @@ h1,
 h2,
 h3 {
   color: var(--ink-1);
-  font-family: "TrajanPro", serif;
+  font-family: var(--font-display);
   font-weight: normal;
   letter-spacing: 0.04em;
 }
@@ -46,7 +46,7 @@ h3 {
   align-items: center;
   gap: 10px;
   color: var(--ink-1);
-  font-family: "TrajanPro", serif;
+  font-family: var(--font-display);
   font-size: 1.1rem;
   text-transform: uppercase;
   letter-spacing: 0.05em;
@@ -137,7 +137,7 @@ h3 {
 
 .count {
   color: var(--ink-3);
-  font-family: "Inter", sans-serif;
+  font-family: var(--font-body);
   font-size: 0.85rem;
 }
 
