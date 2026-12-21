@@ -1,3 +1,4 @@
+import { assertDefined } from "complete-common";
 import { getMainElement } from "../app/page-elements.ts";
 
 /**
@@ -93,7 +94,6 @@ function mount(block: VirtualBlock) {
   block.mounted = true;
   estimatedBlocks.delete(block);
   block.subgrid.style.height = "";
-  delete block.section.dataset["unmounted"];
   renderVirtualBlock(block);
   calibrateRowPitch(block.subgrid);
 }
@@ -113,7 +113,6 @@ function unmount(block: VirtualBlock) {
 
   block.subgrid.style.height = `${height}px`;
   block.subgrid.replaceChildren();
-  block.section.dataset["unmounted"] = "";
   block.mounted = false;
 }
 
@@ -158,13 +157,16 @@ export function createVirtualBlock(
     cardCount: render(false),
     render,
   };
-  section.dataset["unmounted"] = "";
   virtualBlocks.set(section, block);
   return block;
 }
 
 /** Starts mounting the block once it is in the document. */
 export function observeVirtualBlock(block: VirtualBlock): void {
+  assertDefined(
+    blockObserver,
+    "The virtual blocks must be reset before a block is observed.",
+  );
   estimatedBlocks.add(block);
-  blockObserver?.observe(block.section);
+  blockObserver.observe(block.section);
 }
