@@ -16,8 +16,16 @@ export const STORAGE_KEYS = {
 
 export type StoredValue = keyof typeof STORAGE_KEYS;
 
+/** Returns undefined if the value is missing or the browser does not allow reading it. */
 export function readStoredString(value: StoredValue): string | undefined {
-  return localStorage.getItem(STORAGE_KEYS[value]) ?? undefined;
+  let stored: string | null;
+  try {
+    stored = localStorage.getItem(STORAGE_KEYS[value]);
+  } catch (error) {
+    console.warn(`Failed to read "${value}" from localStorage:`, error);
+    return undefined;
+  }
+  return stored ?? undefined;
 }
 
 /** Returns undefined if the value is missing, is not valid JSON or is not an array. */
@@ -39,8 +47,13 @@ export function readStoredArray(
   return isArray(parsed) ? parsed : undefined;
 }
 
+/** Logs a warning if the browser does not allow storing it, such as when its storage is full. */
 export function writeStoredString(value: StoredValue, text: string): void {
-  localStorage.setItem(STORAGE_KEYS[value], text);
+  try {
+    localStorage.setItem(STORAGE_KEYS[value], text);
+  } catch (error) {
+    console.warn(`Failed to write "${value}" to localStorage:`, error);
+  }
 }
 
 export function writeStoredArray(

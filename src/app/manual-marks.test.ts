@@ -1,4 +1,4 @@
-import { beforeEach, describe, expect, test, vi } from "vitest";
+import { afterEach, beforeEach, describe, expect, test, vi } from "vitest";
 import {
   analyzeSaveData,
   getObtainedItemKeys,
@@ -41,6 +41,10 @@ beforeEach(() => {
   });
 });
 
+afterEach(() => {
+  vi.restoreAllMocks();
+});
+
 describe("toggleManualItem", () => {
   test("keeps a mark after the page is opened again", async () => {
     const marks = await openPage();
@@ -65,6 +69,19 @@ describe("toggleManualItem", () => {
     expect(marks.getActiveAnalysis()?.items[DASH]?.status).toBe("missing");
     expect(getStoredKeys()).toStrictEqual([]);
   });
+
+  test("updates the analysis when the marks cannot be stored", async () => {
+    vi.spyOn(console, "warn").mockReturnValue();
+    vi.spyOn(localStorage, "setItem").mockImplementation(() => {
+      throw new DOMException("The quota has been exceeded.");
+    });
+    const marks = await openPage();
+    marks.setManualMode(true);
+    marks.getActiveAnalysis();
+
+    marks.toggleManualItem(DASH);
+    expect(marks.getActiveAnalysis()?.items[DASH]?.status).toBe("done");
+  });
 });
 
 describe("stored marks", () => {
@@ -77,6 +94,15 @@ describe("stored marks", () => {
 
   test("are ignored when they are not valid", async () => {
     storage.set(STORAGE_KEY, "{not json");
+    const marks = await openPage();
+    expect(marks.hasManualMarks()).toBe(false);
+  });
+
+  test("are ignored when they cannot be read", async () => {
+    vi.spyOn(console, "warn").mockReturnValue();
+    vi.spyOn(localStorage, "getItem").mockImplementation(() => {
+      throw new DOMException("Access is denied.", "SecurityError");
+    });
     const marks = await openPage();
     expect(marks.hasManualMarks()).toBe(false);
   });

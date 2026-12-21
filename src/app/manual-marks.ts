@@ -10,7 +10,8 @@ import { readStoredArray, writeStoredArray } from "./storage.ts";
 
 let manualMode = false;
 
-const markedItems = new Set<string>(loadMarkedItems());
+/** Loaded from `localStorage` on first use. */
+let markedItems: ReadonlySet<string> | undefined;
 
 /** Built from the marks on first use, then updated one entry at a time. */
 let manualAnalysis:
@@ -35,7 +36,7 @@ export function getManualAnalysis(): SaveAnalysis {
     return manualAnalysis.analysis;
   }
 
-  const analysis = analyzeManualMarks(markedItems, saveAnalysis);
+  const analysis = analyzeManualMarks(getMarkedItems(), saveAnalysis);
   manualAnalysis = {
     analysis,
     saveAnalysis,
@@ -44,17 +45,17 @@ export function getManualAnalysis(): SaveAnalysis {
 }
 
 export function hasManualMarks(): boolean {
-  return markedItems.size > 0;
+  return getMarkedItems().size > 0;
 }
 
 export function toggleManualItem(itemKey: string): void {
-  const marked = !markedItems.has(itemKey);
+  const items = new Set(getMarkedItems());
+  const marked = !items.has(itemKey);
   if (marked) {
-    markedItems.add(itemKey);
+    items.add(itemKey);
   } else {
-    markedItems.delete(itemKey);
+    items.delete(itemKey);
   }
-  saveMarkedItems();
 
   if (manualAnalysis !== undefined) {
     manualAnalysis = {
@@ -62,12 +63,13 @@ export function toggleManualItem(itemKey: string): void {
       analysis: setManualMark(manualAnalysis.analysis, itemKey, marked),
     };
   }
+
+  setMarkedItems(items);
 }
 
 export function clearManualItems(): void {
-  markedItems.clear();
-  saveMarkedItems();
   manualAnalysis = undefined;
+  setMarkedItems(new Set());
 }
 
 /**
@@ -79,25 +81,30 @@ export function copySaveProgressToMarks(): boolean {
   const saveAnalysis = getLoadedSave()?.analysis;
   const saveItemKeys =
     saveAnalysis === undefined ? [] : getObtainedItemKeys(saveAnalysis);
-  if (markedItems.size > 0 || saveItemKeys.length === 0) {
+  if (hasManualMarks() || saveItemKeys.length === 0) {
     return false;
   }
 
-  for (const itemKey of saveItemKeys) {
-    markedItems.add(itemKey);
-  }
-  saveMarkedItems();
   manualAnalysis = undefined;
+  setMarkedItems(new Set(saveItemKeys));
   return true;
 }
 
-function loadMarkedItems(): readonly string[] {
-  const stored = readStoredArray("manualMarks") ?? [];
-  return stored
-    .filter((value) => typeof value === "string")
-    .map((key) => migrateManualKey(key));
+function getMarkedItems(): ReadonlySet<string> {
+  markedItems ??= loadMarkedItems();
+  return markedItems;
 }
 
-function saveMarkedItems() {
-  writeStoredArray("manualMarks", [...markedItems]);
+function loadMarkedItems(): ReadonlySet<string> {
+  const stored = readStoredArray("manualMarks") ?? [];
+  return new Set(
+    stored
+      .filter((value) => typeof value === "string")
+      .map((key) => migrateManualKey(key)),
+  );
+}
+
+function setMarkedItems(items: ReadonlySet<string>) {
+  markedItems = items;
+  writeStoredArray("manualMarks", [...items]);
 }
