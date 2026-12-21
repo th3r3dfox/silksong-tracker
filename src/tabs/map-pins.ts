@@ -7,7 +7,7 @@ import {
   getHTMLElement,
   getHTMLElementOfType,
 } from "../app/elements.ts";
-import { worldMap } from "../app/page-elements.ts";
+import { getWorldMap } from "../app/page-elements.ts";
 import type { WorldMap } from "../asset-paths.ts";
 import { getAssetSrc, getPositionMap } from "../asset-paths.ts";
 import { showItemModal } from "../components/item-modal.ts";
@@ -16,6 +16,7 @@ import { formatSlug, fuzzyMatch } from "../strings.ts";
 import type { Item } from "../types/Item.ts";
 import { getSelectedMap } from "./map-selector.ts";
 
+const worldMap = getWorldMap();
 const showAllMapFilters = getHTMLElement("show-all-filters");
 const hideAllMapFilters = getHTMLElement("hide-all-filters");
 const mapFilters = getHTMLElement("map-filters");

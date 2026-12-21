@@ -1,16 +1,16 @@
-import { getHTMLElement } from "../app/elements.ts";
+import { lazyHTMLElement } from "../app/elements.ts";
 import { initModalClose } from "./modal.ts";
 
-const uploadOverlay = getHTMLElement("upload-overlay");
+const getUploadOverlay = lazyHTMLElement("upload-overlay");
 
 export function showUploadOverlay(): void {
-  uploadOverlay.classList.remove("hidden");
+  getUploadOverlay().classList.remove("hidden");
 }
 
 export function hideUploadOverlay(): void {
-  uploadOverlay.classList.add("hidden");
+  getUploadOverlay().classList.add("hidden");
 }
 
 export function initUploadOverlay(): void {
-  initModalClose(uploadOverlay, hideUploadOverlay);
+  initModalClose(getUploadOverlay(), hideUploadOverlay);
 }

@@ -10,7 +10,7 @@ import {
   getHTMLElementsOfType,
 } from "../app/elements.ts";
 import { requestRender } from "../app/events.ts";
-import { mainElement } from "../app/page-elements.ts";
+import { getMainElement } from "../app/page-elements.ts";
 import { readStoredString, writeStoredString } from "../app/storage.ts";
 
 const TABS = ["allprogress", "credits", "map", "rawsave"] as const;
@@ -19,6 +19,7 @@ export type Tab = (typeof TABS)[number];
 /** The tab that is shown on the first visit. */
 export const DEFAULT_TAB: Tab = "allprogress";
 
+const mainElement = getMainElement();
 const sidebarItems = getHTMLElementsOfType(
   document,
   ".sidebar-item",

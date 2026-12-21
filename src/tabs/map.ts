@@ -1,11 +1,12 @@
 import { clamp } from "complete-common";
 import { getHTMLElement } from "../app/elements.ts";
-import { worldMap } from "../app/page-elements.ts";
+import { getWorldMap } from "../app/page-elements.ts";
 import type { PanZoomView } from "../components/pan-zoom.ts";
 import { attachPanZoom } from "../components/pan-zoom.ts";
 import { initWorldMapPins, updateWorldMapPins } from "./map-pins.ts";
 import { initMapSelector } from "./map-selector.ts";
 
+const worldMap = getWorldMap();
 const showMapFiltersButton = getHTMLElement("toggle-map-filters-collapsed");
 const hideMapFiltersButton = getHTMLElement("toggle-map-filters");
 const mapSidebar = getHTMLElement("map-sidebar");

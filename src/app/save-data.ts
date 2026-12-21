@@ -2,7 +2,7 @@ import { z } from "zod";
 import { analyzeSaveData } from "../analysis/analyze-save.ts";
 import { readSilksongSave } from "../save-parser.ts";
 import { refreshProgress } from "./events.ts";
-import { mainElement } from "./page-elements.ts";
+import { getMainElement } from "./page-elements.ts";
 import type { LoadedSave } from "./save-store.ts";
 import { setLoadedSave } from "./save-store.ts";
 import { showToast } from "./utils.ts";
@@ -42,6 +42,7 @@ export async function readSaveFile(file: File): Promise<SaveFileResult> {
 
 /** Shows the progress of a save, keeping the scroll position. */
 export function showSave(save: LoadedSave, message: string): void {
+  const mainElement = getMainElement();
   const currentScroll = mainElement.scrollTop;
 
   setLoadedSave(save);

@@ -1,4 +1,4 @@
-import { createElement, getHTMLElement } from "../app/elements.ts";
+import { createElement, lazyHTMLElement } from "../app/elements.ts";
 import { createHeadingId } from "../strings.ts";
 
 // DOM elements are mutable.
@@ -28,7 +28,7 @@ interface TocCategory {
   readonly sublist: HTMLElement;
 }
 
-const tocList = getHTMLElement("toc-list");
+const getTocList = lazyHTMLElement("toc-list");
 
 /** How long the scroll spy waits after a click before following the scroll again. */
 const MANUAL_SCROLL_MS = 800;
@@ -100,7 +100,7 @@ export function buildTOC(groups: readonly TocGroup[]): void {
     });
   }
 
-  tocList.replaceChildren(...categories.map(({ category }) => category));
+  getTocList().replaceChildren(...categories.map(({ category }) => category));
   tocEntries = entries;
   tocCategories = categories;
   openTocCategoryId = undefined;

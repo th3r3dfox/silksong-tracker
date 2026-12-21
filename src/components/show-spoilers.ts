@@ -1,11 +1,14 @@
-import { getHTMLElementOfType } from "../app/elements.ts";
+import { lazyHTMLElement } from "../app/elements.ts";
 import { requestRender } from "../app/events.ts";
 import { initStoredCheckbox } from "./stored-checkbox.ts";
 
-const showSpoilers = getHTMLElementOfType("show-spoilers", HTMLInputElement);
+const getShowSpoilersCheckbox = lazyHTMLElement(
+  "show-spoilers",
+  HTMLInputElement,
+);
 
 export function initShowSpoilers(): void {
-  initStoredCheckbox(showSpoilers, "showSpoilers", () => {
+  initStoredCheckbox(getShowSpoilersCheckbox(), "showSpoilers", () => {
     updateBodyClass();
     requestRender();
   });
@@ -13,9 +16,9 @@ export function initShowSpoilers(): void {
 }
 
 function updateBodyClass() {
-  document.body.classList.toggle("spoilers-hidden", !showSpoilers.checked);
+  document.body.classList.toggle("spoilers-hidden", !isShowSpoilers());
 }
 
 export function isShowSpoilers(): boolean {
-  return showSpoilers.checked;
+  return getShowSpoilersCheckbox().checked;
 }

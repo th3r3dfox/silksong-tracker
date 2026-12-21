@@ -20,11 +20,10 @@ import { initProgressTab } from "./tabs/progress.ts";
 import { initRawSaveData } from "./tabs/raw-save.ts";
 import { initRenderTab, renderActiveTab } from "./tabs/render-tab.ts";
 
+// Module scripts run once the document has been parsed, so the elements of the page exist.
 function main() {
-  document.addEventListener("DOMContentLoaded", () => {
-    initComponents();
-    renderActiveTab();
-  });
+  initComponents();
+  renderActiveTab();
 }
 
 function initComponents() {

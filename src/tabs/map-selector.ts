@@ -1,9 +1,10 @@
 import { includes } from "complete-common";
 import { createElement, getHTMLElementOfType } from "../app/elements.ts";
-import { worldMap } from "../app/page-elements.ts";
+import { getWorldMap } from "../app/page-elements.ts";
 import type { WorldMap } from "../asset-paths.ts";
 import { getWorldMapSrc, WORLD_MAP_NAMES, WORLD_MAPS } from "../asset-paths.ts";
 
+const worldMap = getWorldMap();
 const mapActSelector = getHTMLElementOfType(
   "map-act-select",
   HTMLSelectElement,

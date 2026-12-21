@@ -1,12 +1,13 @@
 import { includes } from "complete-common";
 import { AREAS } from "../analysis/areas.ts";
-import { createElement, getHTMLElementOfType } from "../app/elements.ts";
+import { createElement, lazyHTMLElement } from "../app/elements.ts";
 import { requestRender } from "../app/events.ts";
 import { readStoredString, writeStoredString } from "../app/storage.ts";
 
-const areaFilter = getHTMLElementOfType("area-filter", HTMLSelectElement);
+const getAreaFilterSelect = lazyHTMLElement("area-filter", HTMLSelectElement);
 
 export function initAreaFilter(): void {
+  const areaFilter = getAreaFilterSelect();
   for (const area of AREAS) {
     const option = createElement("option", "", area);
     option.value = area;
@@ -23,7 +24,8 @@ export function initAreaFilter(): void {
 
 /** Returns undefined when every area is shown. */
 export function getAreaFilter(): string | undefined {
-  return areaFilter.value === "" ? undefined : areaFilter.value;
+  const { value } = getAreaFilterSelect();
+  return value === "" ? undefined : value;
 }
 
 function getStoredArea(): string | undefined {

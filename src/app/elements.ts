@@ -28,6 +28,27 @@ export function getHTMLElementOfType<T extends HTMLElement>(
   return element;
 }
 
+/**
+ * Returns a function that looks up an element when it is first called and then returns the same
+ * one, so that modules can be imported before the page is ready (such as in tests).
+ */
+export function lazyHTMLElement(id: string): () => HTMLElement;
+export function lazyHTMLElement<T extends HTMLElement>(
+  id: string,
+  type: new () => T,
+): () => T;
+export function lazyHTMLElement(
+  id: string,
+  type?: new () => HTMLElement,
+): () => HTMLElement {
+  let element: HTMLElement | undefined;
+  return () => {
+    element ??=
+      type === undefined ? getHTMLElement(id) : getHTMLElementOfType(id, type);
+    return element;
+  };
+}
+
 export function getHTMLElements(
   parentElement: Document | Element,
   selector: string,

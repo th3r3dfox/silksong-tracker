@@ -1,14 +1,14 @@
-import { createImage, getHTMLElement } from "../app/elements.ts";
+import { createImage, lazyHTMLElement } from "../app/elements.ts";
 import { onProgressChanged } from "../app/events.ts";
 import { getLoadedSave } from "../app/save-store.ts";
 import { getAssetSrc } from "../asset-paths.ts";
 import { formatPlayTime } from "../strings.ts";
 
-const shardsValue = getHTMLElement("shards-value");
-const rosariesValue = getHTMLElement("rosaries-value");
-const playtimeValue = getHTMLElement("playtime-value");
-const modeBanner = getHTMLElement("mode-banner");
-const completionValue = getHTMLElement("completion-value");
+const getShardsValue = lazyHTMLElement("shards-value");
+const getRosariesValue = lazyHTMLElement("rosaries-value");
+const getPlaytimeValue = lazyHTMLElement("playtime-value");
+const getModeBanner = lazyHTMLElement("mode-banner");
+const getCompletionValue = lazyHTMLElement("completion-value");
 
 export function initSaveHeader(): void {
   onProgressChanged(renderSaveHeader);
@@ -16,6 +16,12 @@ export function initSaveHeader(): void {
 
 /** Shows the stats and mode of the loaded save in the header, or resets them. */
 function renderSaveHeader() {
+  const shardsValue = getShardsValue();
+  const rosariesValue = getRosariesValue();
+  const playtimeValue = getPlaytimeValue();
+  const modeBanner = getModeBanner();
+  const completionValue = getCompletionValue();
+
   const analysis = getLoadedSave()?.analysis;
   const stats = analysis?.stats;
   if (stats === undefined) {

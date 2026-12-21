@@ -1,8 +1,8 @@
 // The elements of the page that more than one module uses. They are kept out of "elements.ts" so
 // that its helpers can be imported without the page.
 
-import { getHTMLElement, getHTMLElementOfType } from "./elements.ts";
+import { lazyHTMLElement } from "./elements.ts";
 
-export const dropzone = getHTMLElement("dropzone");
-export const worldMap = getHTMLElementOfType("world-map", HTMLImageElement);
-export const mainElement = getHTMLElement("main");
+export const getDropzone = lazyHTMLElement("dropzone");
+export const getWorldMap = lazyHTMLElement("world-map", HTMLImageElement);
+export const getMainElement = lazyHTMLElement("main");

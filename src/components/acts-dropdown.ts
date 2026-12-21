@@ -1,22 +1,20 @@
 import { assertDefined, includes } from "complete-common";
-import { createElement, getHTMLElement } from "../app/elements.ts";
+import { createElement, lazyHTMLElement } from "../app/elements.ts";
 import { requestRender } from "../app/events.ts";
 import { readStoredArray, writeStoredArray } from "../app/storage.ts";
 import type { Act } from "../types/Act.ts";
 import { ACT_ROMAN_NUMERALS, ACTS } from "../types/Act.ts";
 
-const actsDropdownButton = getHTMLElement("acts-dropdown-button");
-const actsDropdownMenu = getHTMLElement("acts-dropdown-menu");
+const getActsDropdownButton = lazyHTMLElement("acts-dropdown-button");
+const getActsDropdownMenu = lazyHTMLElement("acts-dropdown-menu");
 
-const checkboxes: ReadonlyMap<Act, HTMLInputElement> = new Map(
-  ACTS.map((act) => {
-    const checkbox = createElement("input", "");
-    checkbox.type = "checkbox";
-    return [act, checkbox];
-  }),
-);
+/** Created when the dropdown is initialized. */
+const checkboxes = new Map<Act, HTMLInputElement>();
 
 export function initActsDropdown(): void {
+  const actsDropdownButton = getActsDropdownButton();
+  const actsDropdownMenu = getActsDropdownMenu();
+
   // Toggle the menu when the top nav button is clicked.
   actsDropdownButton.addEventListener("click", () => {
     actsDropdownMenu.classList.toggle("hidden");
@@ -35,9 +33,12 @@ export function initActsDropdown(): void {
   });
 
   const storedActs = getStoredActs();
-  for (const [act, checkbox] of checkboxes) {
+  for (const act of ACTS) {
+    const checkbox = createElement("input", "");
+    checkbox.type = "checkbox";
     checkbox.checked = storedActs.includes(act);
     checkbox.addEventListener("change", onChange);
+    checkboxes.set(act, checkbox);
     actsDropdownMenu.append(
       createElement("label", "", checkbox, ` Act ${ACT_ROMAN_NUMERALS[act]}`),
     );
@@ -45,14 +46,17 @@ export function initActsDropdown(): void {
 }
 
 function onChange() {
+  let actFilter = getActFilter();
+
   // Keep Act 1 selected instead of showing an empty page.
-  if (getActFilter().length === 0) {
+  if (actFilter.length === 0) {
     const act1Checkbox = checkboxes.get(1);
     assertDefined(act1Checkbox, "Failed to find the Act 1 checkbox.");
     act1Checkbox.checked = true;
+    actFilter = [1];
   }
 
-  writeStoredArray("actFilter", getActFilter());
+  writeStoredArray("actFilter", actFilter);
 
   requestRender();
 }

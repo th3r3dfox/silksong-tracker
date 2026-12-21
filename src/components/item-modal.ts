@@ -1,14 +1,18 @@
 import { getItemResultIn } from "../analysis/analyze-save.ts";
 import { getActiveAnalysis } from "../app/active-analysis.ts";
-import { createElement, createImage, getHTMLElement } from "../app/elements.ts";
+import {
+  createElement,
+  createImage,
+  lazyHTMLElement,
+} from "../app/elements.ts";
 import { getAssetSrc, getPositionMap, getWorldMapSrc } from "../asset-paths.ts";
 import type { Item, MapPosition } from "../types/Item.ts";
 import { createMapPin } from "./map-pin.ts";
 import { initModalClose } from "./modal.ts";
 import { attachPanZoom } from "./pan-zoom.ts";
 
-const infoContent = getHTMLElement("info-content");
-const infoOverlay = getHTMLElement("info-overlay");
+const getInfoContent = lazyHTMLElement("info-content");
+const getInfoOverlay = lazyHTMLElement("info-overlay");
 
 const MAP_VIEWER_ZOOM = 2;
 
@@ -177,14 +181,14 @@ export function showItemModal(item: Item): void {
   link.rel = "noopener";
   children.push(createElement("div", "info-link-wrapper", link));
 
-  infoContent.replaceChildren(...children);
-  infoOverlay.classList.remove("hidden");
+  getInfoContent().replaceChildren(...children);
+  getInfoOverlay().classList.remove("hidden");
 }
 
 export function initItemModal(): void {
-  initModalClose(infoOverlay, closeItemModal);
+  initModalClose(getInfoOverlay(), closeItemModal);
 }
 
 function closeItemModal() {
-  infoOverlay.classList.add("hidden");
+  getInfoOverlay().classList.add("hidden");
 }

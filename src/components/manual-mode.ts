@@ -1,28 +1,26 @@
-import { getHTMLElementOfType } from "../app/elements.ts";
+import { lazyHTMLElement } from "../app/elements.ts";
 import { refreshProgress } from "../app/events.ts";
 import { copySaveProgressToMarks, setManualMode } from "../app/manual-marks.ts";
 import { showToast } from "../app/utils.ts";
 import { initStoredCheckbox } from "./stored-checkbox.ts";
 
-const manualModeCheckbox = getHTMLElementOfType(
-  "manual-mode",
-  HTMLInputElement,
-);
+const getManualModeCheckbox = lazyHTMLElement("manual-mode", HTMLInputElement);
 
 export function initManualMode(): void {
-  initStoredCheckbox(manualModeCheckbox, "manualMode", onChange);
+  initStoredCheckbox(getManualModeCheckbox(), "manualMode", onChange);
   applyManualMode();
 }
 
 function applyManualMode() {
-  setManualMode(manualModeCheckbox.checked);
-  document.body.classList.toggle("manual-mode", manualModeCheckbox.checked);
+  const { checked } = getManualModeCheckbox();
+  setManualMode(checked);
+  document.body.classList.toggle("manual-mode", checked);
 }
 
 function onChange() {
   applyManualMode();
 
-  if (manualModeCheckbox.checked) {
+  if (getManualModeCheckbox().checked) {
     showToast(
       copySaveProgressToMarks()
         ? "Manual tracking on. Your save progress was copied over."

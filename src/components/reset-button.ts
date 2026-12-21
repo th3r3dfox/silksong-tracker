@@ -1,4 +1,4 @@
-import { getHTMLElementOfType } from "../app/elements.ts";
+import { lazyHTMLElement } from "../app/elements.ts";
 import { onProgressChanged, refreshProgress } from "../app/events.ts";
 import {
   clearManualItems,
@@ -9,14 +9,14 @@ import { getLoadedSave } from "../app/save-store.ts";
 import { showToast } from "../app/utils.ts";
 import { clearSaveFile } from "./save-file-watcher.ts";
 
-const clearDataBtn = getHTMLElementOfType("clear-data-btn", HTMLButtonElement);
+const getResetButton = lazyHTMLElement("clear-data-btn", HTMLButtonElement);
 
 const ENABLED_TITLE = "Reset all data";
 const DISABLED_TITLE = "Nothing to reset";
 
 /** Must be called after the manual mode is initialized, so that the first state is correct. */
 export function initResetButton(): void {
-  clearDataBtn.addEventListener("click", onClick);
+  getResetButton().addEventListener("click", onClick);
   onProgressChanged(updateResetButton);
   updateResetButton();
 }
@@ -27,8 +27,9 @@ function hasSomethingToReset(): boolean {
 
 function updateResetButton() {
   const enabled = hasSomethingToReset();
-  clearDataBtn.disabled = !enabled;
-  clearDataBtn.title = enabled ? ENABLED_TITLE : DISABLED_TITLE;
+  const resetButton = getResetButton();
+  resetButton.disabled = !enabled;
+  resetButton.title = enabled ? ENABLED_TITLE : DISABLED_TITLE;
 }
 
 function onClick(event: MouseEvent) {

@@ -2,7 +2,7 @@
 // again later. This is used to reload the save with one click (even after the page is reopened) and
 // to update the progress automatically whenever the game writes the save.
 
-import { getHTMLElementOfType } from "../app/elements.ts";
+import { lazyHTMLElement } from "../app/elements.ts";
 import {
   deleteStoredSaveFileHandle,
   getStoredSaveFileHandle,
@@ -19,7 +19,7 @@ import { clearLoadedSave, readSaveFile, showSave } from "../app/save-data.ts";
 import { runInBackground, showToast } from "../app/utils.ts";
 import { uploadSaveFile } from "./upload-save-file.ts";
 
-const reloadSaveButton = getHTMLElementOfType("reload-save", HTMLButtonElement);
+const getReloadSaveButton = lazyHTMLElement("reload-save", HTMLButtonElement);
 
 /** The poller of the watched file. It is only started once the file can be read. */
 let watchedFile: FilePoller | undefined;
@@ -34,6 +34,7 @@ type ShowResult = "shown" | "superseded" | { readonly error: string };
 function setWatchedFile(poller: FilePoller | undefined) {
   watchedFile?.stop();
   watchedFile = poller;
+  const reloadSaveButton = getReloadSaveButton();
   reloadSaveButton.classList.toggle("hidden", poller === undefined);
   reloadSaveButton.title =
     poller === undefined
@@ -211,7 +212,7 @@ export function clearSaveFile(): void {
 }
 
 export function initSaveFileWatcher(): void {
-  reloadSaveButton.addEventListener("click", () => {
+  getReloadSaveButton().addEventListener("click", () => {
     runInBackground(reloadSaveFile(), "[save] Failed to reload the save file");
   });
 

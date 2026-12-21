@@ -23,7 +23,7 @@ const mocks = vi.hoisted(() => ({
 }));
 
 vi.mock("../app/elements.ts", () => ({
-  getHTMLElementOfType: () => mocks.button,
+  lazyHTMLElement: () => () => mocks.button,
 }));
 vi.mock("../app/file-handle-store.ts", () => ({
   deleteStoredSaveFileHandle: mocks.deleteStoredSaveFileHandle,

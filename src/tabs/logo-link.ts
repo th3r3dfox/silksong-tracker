@@ -1,7 +1,8 @@
 import { getHTMLElement } from "../app/elements.ts";
-import { mainElement } from "../app/page-elements.ts";
+import { getMainElement } from "../app/page-elements.ts";
 import { DEFAULT_TAB, openTab } from "./navigation.ts";
 
+const mainElement = getMainElement();
 const logoLink = getHTMLElement("logo-link");
 
 export function initLogoLink(): void {

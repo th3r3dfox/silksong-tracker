@@ -1,10 +1,6 @@
-import {
-  getHTMLElement,
-  getHTMLElementOfType,
-  getHTMLElementsOfType,
-} from "../app/elements.ts";
+import { getHTMLElementsOfType, lazyHTMLElement } from "../app/elements.ts";
 import { getDroppedFileHandle } from "../app/file-system-access.ts";
-import { dropzone } from "../app/page-elements.ts";
+import { getDropzone } from "../app/page-elements.ts";
 import { copyToClipboard, runInBackground, showToast } from "../app/utils.ts";
 import {
   loadDroppedFile,
@@ -13,8 +9,8 @@ import {
 } from "./save-file-watcher.ts";
 import { hideUploadOverlay, initUploadOverlay } from "./upload-overlay.ts";
 
-const fileInput = getHTMLElementOfType("file-input", HTMLInputElement);
-const closeUploadModal = getHTMLElement("close-upload-modal");
+const getFileInput = lazyHTMLElement("file-input", HTMLInputElement);
+const getCloseUploadModalButton = lazyHTMLElement("close-upload-modal");
 
 /** Keyed by the `data-platform` attribute of the buttons. */
 const SAVE_PATHS: ReadonlyMap<string, string> = new Map([
@@ -30,7 +26,7 @@ const STEAM_CLOUD_URL =
   "https://store.steampowered.com/account/remotestorageapp/?appid=1030300";
 
 export function initUploadModal(): void {
-  closeUploadModal.addEventListener("click", hideUploadOverlay);
+  getCloseUploadModalButton().addEventListener("click", hideUploadOverlay);
   initUploadOverlay();
   initDropzone();
   initFileInput();
@@ -38,6 +34,7 @@ export function initUploadModal(): void {
 }
 
 function initDropzone() {
+  const dropzone = getDropzone();
   dropzone.addEventListener("click", openFilePicker);
   dropzone.addEventListener("keydown", (e) => {
     if (!(e.key === "Enter" || e.key === " ")) {
@@ -80,6 +77,7 @@ function initDropzone() {
 }
 
 function initFileInput() {
+  const fileInput = getFileInput();
   fileInput.addEventListener("change", () => {
     const file = fileInput.files?.[0];
 
@@ -131,7 +129,7 @@ function initPlatformButtons() {
 
 function openFilePicker() {
   if (!pickSaveFile()) {
-    fileInput.click();
+    getFileInput().click();
   }
 }
 

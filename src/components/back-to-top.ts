@@ -1,9 +1,12 @@
-import { getHTMLElement } from "../app/elements.ts";
-import { mainElement } from "../app/page-elements.ts";
+import { lazyHTMLElement } from "../app/elements.ts";
+import { getMainElement } from "../app/page-elements.ts";
 
-const backToTop = getHTMLElement("back-to-top");
+const getBackToTop = lazyHTMLElement("back-to-top");
 
 export function initBackToTop(): void {
+  const backToTop = getBackToTop();
+  const mainElement = getMainElement();
+
   backToTop.addEventListener("click", () => {
     mainElement.scrollTo({
       top: 0,
