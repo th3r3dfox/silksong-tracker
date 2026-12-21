@@ -55,7 +55,11 @@ interface RenderedSection {
 interface RenderedGroup {
   readonly title: string;
   readonly heading: HTMLElement;
-  /** Only the categories that had something to show when the tab was rendered. */
+  /**
+   * Only the categories that had cards when the tab was rendered. Until the next render, the
+   * filters stay the same and a manual toggle can only remove cards (with "show only missing", only
+   * the cards of missing items can be clicked), so the other categories cannot get any.
+   */
   readonly sections: readonly RenderedSection[];
 }
 
