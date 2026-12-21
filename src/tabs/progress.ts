@@ -53,6 +53,7 @@ interface RenderedSection {
 
 // eslint-disable-next-line complete/type-declaration-immutability
 interface RenderedGroup {
+  readonly title: string;
   readonly heading: HTMLElement;
   /** Only the categories that had something to show when the tab was rendered. */
   readonly sections: readonly RenderedSection[];
@@ -133,11 +134,9 @@ export function updateTabProgress(): void {
   resetVirtualBlocks();
 
   const groups: RenderedGroup[] = [];
-  const tocGroups: TocGroup[] = [];
-
   for (const { categories, title } of CATEGORY_GROUPS) {
-    const categoryHeader = createElement("h2", "category-header", title);
-    allProgressGrid.append(categoryHeader);
+    const heading = createElement("h2", "category-header", title);
+    allProgressGrid.append(heading);
 
     const sections: RenderedSection[] = [];
     for (const category of categories) {
@@ -148,24 +147,28 @@ export function updateTabProgress(): void {
     }
 
     groups.push({
-      heading: categoryHeader,
+      title,
+      heading,
       sections,
-    });
-    tocGroups.push({
-      sections: sections.map(({ categorySection }) => ({
-        heading: categorySection.heading,
-        label: categorySection.category.label,
-      })),
-      heading: categoryHeader,
-      label: title,
     });
   }
 
   estimateVirtualBlockHeights();
 
   renderedGroups = groups;
-  buildTOC(tocGroups);
+  buildTOC(groups.map((group) => getTocGroup(group)));
   updateOverview();
+}
+
+function getTocGroup({ title, heading, sections }: RenderedGroup): TocGroup {
+  return {
+    sections: sections.map(({ categorySection }) => ({
+      heading: categorySection.heading,
+      label: categorySection.category.label,
+    })),
+    heading,
+    label: title,
+  };
 }
 
 function onManualToggle(item: Item) {
