@@ -19,7 +19,7 @@ const ALLOWED_UNICODE_MAP = new ReadonlyMap<string, readonly string[]>([
 ]);
 
 async function checkForIllegalCharacters() {
-  const ignoredExtensions = ["dll", "png", "webp", "woff2"];
+  const ignoredExtensions = ["png", "webp", "woff2"];
   const ignoredExtensionsGlob = ignoredExtensions.map(
     (extension) => `**/*.${extension}`,
   );
