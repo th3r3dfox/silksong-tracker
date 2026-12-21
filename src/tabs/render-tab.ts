@@ -1,14 +1,14 @@
 import { assertDefined } from "complete-common";
 import { onRenderRequested } from "../app/events.ts";
 import { runInBackground } from "../app/utils.ts";
-import { updateTabCredits } from "./credits.ts";
 import { updateTabMap } from "./map.ts";
 import { updateTabProgress } from "./progress.ts";
 import { updateTabRawSaveData } from "./raw-save.ts";
 
 const TAB_TO_UPDATE_FUNCTION = {
   allprogress: updateTabProgress,
-  credits: updateTabCredits,
+  // The credits do not depend on the save, so they are only rendered at startup.
+  credits: undefined,
   map: updateTabMap,
   rawsave: updateTabRawSaveData,
 } as const;
@@ -38,5 +38,5 @@ export function renderActiveTab(): void {
 }
 
 async function updateTab(tab: Tab) {
-  await TAB_TO_UPDATE_FUNCTION[tab]();
+  await TAB_TO_UPDATE_FUNCTION[tab]?.();
 }

@@ -12,6 +12,7 @@ import { initShowSpoilers } from "./components/show-spoilers.ts";
 import { initTopbar } from "./components/topbar.ts";
 import { initUploadModal } from "./components/upload-modal.ts";
 import { initUploadSave } from "./components/upload-save.ts";
+import { initCredits } from "./tabs/credits.ts";
 import { initLogoLink } from "./tabs/logo-link.ts";
 import { initMapTab } from "./tabs/map.ts";
 import { initProgressTab } from "./tabs/progress.ts";
@@ -49,6 +50,7 @@ function initComponents() {
   initProgressTab();
   initMapTab();
   initRawSaveData();
+  initCredits();
 
   // Other
   initUploadModal();

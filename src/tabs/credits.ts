@@ -40,14 +40,7 @@ const COMMUNITY = [
 const contributorsList = getHTMLElement("credits-contributors");
 const communityList = getHTMLElement("credits-community");
 
-let rendered = false;
-
-export function updateTabCredits(): void {
-  if (rendered) {
-    return;
-  }
-  rendered = true;
-
+export function initCredits(): void {
   fillList(
     contributorsList,
     CONTRIBUTORS.map((github) => ({
@@ -59,15 +52,11 @@ export function updateTabCredits(): void {
 }
 
 function fillList(list: HTMLElement, credits: readonly Credit[]) {
-  list.replaceChildren();
-
-  for (const credit of credits) {
-    list.append(
+  list.replaceChildren(
+    ...credits.map((credit) =>
       createElement("li", "", createAvatar(credit), createDetails(credit)),
-    );
-  }
-
-  list.hidden = credits.length === 0;
+    ),
+  );
 }
 
 function createAvatar(credit: Credit): HTMLElement {
