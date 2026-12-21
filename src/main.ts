@@ -15,10 +15,10 @@ import { initUploadSave } from "./components/upload-save.ts";
 import { initCredits } from "./tabs/credits.ts";
 import { initLogoLink } from "./tabs/logo-link.ts";
 import { initMapTab } from "./tabs/map.ts";
+import { initTabNavigation } from "./tabs/navigation.ts";
 import { initProgressTab } from "./tabs/progress.ts";
 import { initRawSaveData } from "./tabs/raw-save.ts";
 import { initRenderTab, renderActiveTab } from "./tabs/render-tab.ts";
-import { initSidebarItems } from "./tabs/sidebar-items.ts";
 
 function main() {
   document.addEventListener("DOMContentLoaded", () => {
@@ -44,7 +44,7 @@ function initComponents() {
   initLogoLink();
 
   // Left-nav
-  initSidebarItems();
+  initTabNavigation();
 
   // Tabs
   initProgressTab();

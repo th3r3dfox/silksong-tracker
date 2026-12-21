@@ -9,40 +9,48 @@ import {
   getHTMLElements,
   getHTMLElementsOfType,
 } from "../app/elements.ts";
+import { requestRender } from "../app/events.ts";
 import { mainElement } from "../app/page-elements.ts";
 import { readStoredString, writeStoredString } from "../app/storage.ts";
-import type { Tab } from "./render-tab.ts";
-import {
-  DEFAULT_TAB,
-  renderActiveTab,
-  setActiveTab,
-  TABS,
-} from "./render-tab.ts";
+
+const TABS = ["allprogress", "credits", "map", "rawsave"] as const;
+export type Tab = (typeof TABS)[number];
+
+/** The tab that is shown on the first visit. */
+export const DEFAULT_TAB: Tab = "allprogress";
 
 const sidebarItems = getHTMLElementsOfType(
   document,
   ".sidebar-item",
   HTMLButtonElement,
 );
-
+const tabSections = getHTMLElements(document, ".tab");
 const tocContainer = getHTMLElement("toc");
 
-export function initSidebarItems(): void {
+/** Set by `initTabNavigation` before the first render. */
+let activeTab: Tab | undefined;
+
+export function getActiveTab(): Tab {
+  assertDefined(activeTab, "The active tab was not set.");
+  return activeTab;
+}
+
+export function initTabNavigation(): void {
   for (const sidebarItem of sidebarItems) {
-    sidebarItem.addEventListener("click", onClick);
+    sidebarItem.addEventListener("click", onSidebarItemClick);
   }
 
   // Restore the previous active tab from `localStorage`.
   showTab(getStoredActiveTab());
 }
 
-function onClick(pointerEvent: PointerEvent) {
-  const { currentTarget } = pointerEvent;
-  assertNotNull(currentTarget, "Failed to get the target of a pointer event.");
+function onSidebarItemClick(mouseEvent: MouseEvent) {
+  const { currentTarget } = mouseEvent;
+  assertNotNull(currentTarget, "Failed to get the target of a mouse event.");
   assertIs(
     currentTarget,
     HTMLButtonElement,
-    "Failed to narrow the target of a pointer event to an HTML button element.",
+    "Failed to narrow the target of a mouse event to an HTML button element.",
   );
 
   const selectedTab = currentTarget.dataset["tab"];
@@ -57,17 +65,17 @@ function onClick(pointerEvent: PointerEvent) {
   openTab(selectedTab);
 }
 
-/** Switches to a tab and remembers it for the next visit. */
+/** Switches to a tab, renders it and remembers it for the next visit. */
 export function openTab(tab: Tab): void {
   showTab(tab);
   writeStoredString("activeTab", tab);
 
-  renderActiveTab();
+  requestRender();
 }
 
 /** Marks the sidebar item of a tab as active and shows only that tab's section. */
 function showTab(tab: Tab) {
-  setActiveTab(tab);
+  activeTab = tab;
 
   for (const sidebarItem of sidebarItems) {
     sidebarItem.classList.toggle(
@@ -76,8 +84,7 @@ function showTab(tab: Tab) {
     );
   }
 
-  const sections = getHTMLElements(document, ".tab");
-  for (const section of sections) {
+  for (const section of tabSections) {
     section.classList.toggle("hidden", section.id !== `${tab}-section`);
   }
 
