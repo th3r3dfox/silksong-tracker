@@ -24,7 +24,7 @@ function renderSaveHeader() {
 
   const analysis = getLoadedSave()?.analysis;
   const stats = analysis?.stats;
-  if (stats === undefined) {
+  if (analysis === undefined || stats === undefined) {
     modeBanner.classList.add("hidden");
     modeBanner.replaceChildren();
     completionValue.textContent = "0%";
@@ -39,7 +39,7 @@ function renderSaveHeader() {
   rosariesValue.textContent = stats.rosaries.toString();
   shardsValue.textContent = stats.shellShards.toString();
 
-  const isSteelSoul = analysis?.mode === "steel";
+  const isSteelSoul = analysis.mode === "steel";
   if (isSteelSoul) {
     const icon = createImage(
       getAssetSrc("icons/Steel_Soul_Icon.png"),
