@@ -10,11 +10,21 @@ async function openDatabase(): Promise<IDBDatabase> {
     request.addEventListener("upgradeneeded", () => {
       request.result.createObjectStore(STORE_NAME);
     });
+    let blocked = false;
     request.addEventListener("success", () => {
+      // The database opens once the other tab closes it, after this request has already failed.
+      if (blocked) {
+        request.result.close();
+        return;
+      }
       resolve(request.result);
     });
     request.addEventListener("error", () => {
       reject(request.error ?? new Error("Failed to open the database."));
+    });
+    request.addEventListener("blocked", () => {
+      blocked = true;
+      reject(new Error("The database is blocked by another tab."));
     });
   });
 }
@@ -25,16 +35,18 @@ async function runStoreRequest<T>(
 ): Promise<T> {
   const database = await openDatabase();
   try {
+    // A write is only saved once its transaction completes, which can still fail after the request
+    // succeeded.
     return await new Promise((resolve, reject) => {
-      const store = database
-        .transaction(STORE_NAME, mode)
-        .objectStore(STORE_NAME);
-      const request = createRequest(store);
-      request.addEventListener("success", () => {
+      const transaction = database.transaction(STORE_NAME, mode);
+      const request = createRequest(transaction.objectStore(STORE_NAME));
+      transaction.addEventListener("complete", () => {
         resolve(request.result);
       });
-      request.addEventListener("error", () => {
-        reject(request.error ?? new Error("The database request failed."));
+      transaction.addEventListener("abort", () => {
+        reject(
+          transaction.error ?? new Error("The database transaction failed."),
+        );
       });
     });
   } finally {
