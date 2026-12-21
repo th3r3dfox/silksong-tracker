@@ -2150,7 +2150,7 @@ sceneVisited:scene-farfields-church10 unlocked=true done=true accepted=false
 sceneVisited:scene-farfields-10 unlocked=false done=false accepted=false
 sceneVisited:scene-farfields-10room unlocked=true done=true accepted=false
 sceneVisited:scene-farfields-18c unlocked=false done=false accepted=false
-sceneVisited:scene-farfields-18 unlocked=true done=true accepted=false
+sceneVisited:scene-farfields-18 unlocked=false done=false accepted=true
 sceneVisited:scene-farfields-18b unlocked=false done=false accepted=false
 sceneVisited:scene-farfields-sprintmaster unlocked=true done=true accepted=false
 sceneVisited:scene-farfields-26 unlocked=false done=false accepted=false
@@ -2321,7 +2321,7 @@ sceneVisited:scene-verdania-18 unlocked=true done=true accepted=false
 sceneVisited:scene-sandkarak-coral-25 unlocked=false done=false accepted=false
 sceneVisited:scene-sandkarak-coral-23 unlocked=false done=false accepted=false
 sceneVisited:scene-sandkarak-coral-39 unlocked=false done=false accepted=false
-sceneVisited:scene-sandkarak-coral-35b unlocked=true done=true accepted=false
+sceneVisited:scene-sandkarak-coral-35b unlocked=false done=false accepted=true
 sceneVisited:scene-sandkarak-coral-29 unlocked=true done=true accepted=false
 sceneVisited:scene-sandkarak-coral-40 unlocked=true done=true accepted=false
 sceneVisited:scene-sandkarak-coral-41 unlocked=true done=true accepted=false
@@ -2458,7 +2458,7 @@ sceneVisited:scene-whiteward-03 unlocked=false done=false accepted=false
 sceneVisited:scene-whiteward-09 unlocked=false done=false accepted=false
 sceneVisited:scene-whiteward-07 unlocked=false done=false accepted=false
 sceneVisited:scene-whiteward-06 unlocked=false done=false accepted=false
-sceneVisited:scene-bilewater-organ01 unlocked=true done=true accepted=false
+sceneVisited:scene-bilewater-organ01 unlocked=false done=false accepted=true
 sceneVisited:scene-bilewater-dust09 unlocked=true done=true accepted=false
 sceneVisited:scene-bilewater-Shadow_04 unlocked=true done=true accepted=false
 sceneVisited:scene-bilewater-Bellway_Shadow unlocked=true done=true accepted=false
@@ -2482,8 +2482,8 @@ sceneVisited:scene-bilewater-Shadow_27 unlocked=true done=true accepted=false
 sceneVisited:scene-bilewater-Shadow_08 unlocked=true done=true accepted=false
 sceneVisited:scene-bilewater-Shadow_15 unlocked=true done=true accepted=false
 sceneVisited:scene-bilewater-Shadow_16 unlocked=true done=true accepted=false
-sceneVisited:scene-bilewater-Shadow_10 unlocked=true done=true accepted=false
-sceneVisited:scene-bilewater-Shadow_18 unlocked=true done=true accepted=false
+sceneVisited:scene-bilewater-Shadow_10 unlocked=false done=false accepted=true
+sceneVisited:scene-bilewater-Shadow_18 unlocked=false done=false accepted=true
 sceneVisited:scene-bilewater-Shadow_Bilehaven_Room unlocked=false done=false accepted=false
 sceneVisited:scene-bilewater-Shadow_12 unlocked=true done=true accepted=false
 sceneVisited:scene-bilewater-Shadow_19 unlocked=true done=true accepted=false
@@ -2541,7 +2541,7 @@ sceneVisited:scene-whispering-14 unlocked=false done=false accepted=false
 sceneVisited:scene-whispering-08 unlocked=true done=true accepted=false
 sceneVisited:scene-whispering-05 unlocked=false done=false accepted=false
 sceneVisited:scene-whispering-10 unlocked=false done=false accepted=false
-sceneVisited:scene-whispering-06 unlocked=true done=true accepted=false
+sceneVisited:scene-whispering-06 unlocked=false done=false accepted=true
 sceneVisited:scene-whispering-07 unlocked=true done=true accepted=false
 sceneVisited:scene-putrified-01 unlocked=true done=true accepted=false
 sceneVisited:scene-putrified-02 unlocked=true done=true accepted=false

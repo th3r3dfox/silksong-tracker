@@ -2070,7 +2070,7 @@ sceneVisited:scene-bone-11b unlocked=false done=false accepted=false
 sceneVisited:scene-bone-11 unlocked=true done=true accepted=false
 sceneVisited:scene-mosstown-01 unlocked=false done=false accepted=false
 sceneVisited:scene-mosstown-02 unlocked=false done=false accepted=false
-sceneVisited:scene-bone-05b unlocked=true done=true accepted=false
+sceneVisited:scene-bone-05b unlocked=false done=false accepted=true
 sceneVisited:scene-mosstown-02c unlocked=true done=true accepted=false
 sceneVisited:scene-aspid-01 unlocked=true done=true accepted=false
 sceneVisited:scene-bone-steel-servant unlocked=true done=true accepted=false
@@ -2157,7 +2157,7 @@ sceneVisited:scene-farfields-26 unlocked=true done=true accepted=false
 sceneVisited:scene-farfields-27 unlocked=false done=false accepted=false
 sceneVisited:scene-farfields-memoryantqueen unlocked=true done=true accepted=false
 sceneVisited:scene-farfields-antqueen unlocked=true done=true accepted=false
-sceneVisited:scene-farfields-25 unlocked=true done=true accepted=false
+sceneVisited:scene-farfields-25 unlocked=false done=false accepted=true
 sceneVisited:scene-farfields-24 unlocked=true done=true accepted=false
 sceneVisited:scene-farfields-11 unlocked=false done=false accepted=false
 sceneVisited:scene-huntersmarch-02 unlocked=true done=true accepted=false
@@ -2303,7 +2303,7 @@ sceneVisited:scene-sinnersroad-05 unlocked=false done=false accepted=false
 sceneVisited:scene-sinnersroad-Dust_Maze_08_completed unlocked=true done=true accepted=false
 sceneVisited:scene-sinnersroad-06 unlocked=false done=false accepted=false
 sceneVisited:scene-sinnersroad-12 unlocked=false done=false accepted=false
-sceneVisited:scene-sinnersroad-11 unlocked=true done=true accepted=false
+sceneVisited:scene-sinnersroad-11 unlocked=false done=false accepted=true
 sceneVisited:scene-verdania-01 unlocked=false done=false accepted=false
 sceneVisited:scene-verdania-01b unlocked=false done=false accepted=false
 sceneVisited:scene-verdania-20 unlocked=true done=true accepted=false
@@ -2321,7 +2321,7 @@ sceneVisited:scene-verdania-18 unlocked=true done=true accepted=false
 sceneVisited:scene-sandkarak-coral-25 unlocked=true done=true accepted=false
 sceneVisited:scene-sandkarak-coral-23 unlocked=true done=true accepted=false
 sceneVisited:scene-sandkarak-coral-39 unlocked=true done=true accepted=false
-sceneVisited:scene-sandkarak-coral-35b unlocked=true done=true accepted=false
+sceneVisited:scene-sandkarak-coral-35b unlocked=false done=false accepted=true
 sceneVisited:scene-sandkarak-coral-29 unlocked=false done=false accepted=false
 sceneVisited:scene-sandkarak-coral-40 unlocked=false done=false accepted=false
 sceneVisited:scene-sandkarak-coral-41 unlocked=false done=false accepted=false
@@ -2350,7 +2350,7 @@ sceneVisited:scene-choralchamb-song11 unlocked=true done=true accepted=false
 sceneVisited:scene-choralchamb-song10 unlocked=false done=false accepted=true
 sceneVisited:scene-choralchamb-song05 unlocked=true done=true accepted=false
 sceneVisited:scene-choralchamb-song02 unlocked=true done=true accepted=false
-sceneVisited:scene-choralchamb-song07 unlocked=true done=true accepted=false
+sceneVisited:scene-choralchamb-song07 unlocked=false done=false accepted=true
 sceneVisited:scene-choralchamb-song28 unlocked=true done=true accepted=false
 sceneVisited:scene-choralchamb-song14 unlocked=true done=true accepted=false
 sceneVisited:scene-choralchamb-song26 unlocked=true done=true accepted=false
@@ -2382,7 +2382,7 @@ sceneVisited:scene-slab-10b unlocked=true done=true accepted=false
 sceneVisited:scene-slab-Memory_First_Sinner unlocked=false done=false accepted=false
 sceneVisited:scene-slab-06 unlocked=true done=true accepted=false
 sceneVisited:scene-slab-05 unlocked=true done=true accepted=false
-sceneVisited:scene-slab-08 unlocked=true done=true accepted=false
+sceneVisited:scene-slab-08 unlocked=false done=false accepted=true
 sceneVisited:scene-slab-Slab_Cell_Quiet unlocked=false done=false accepted=false
 sceneVisited:scene-slab-04 unlocked=true done=true accepted=false
 sceneVisited:scene-slab-Cell unlocked=true done=true accepted=false
@@ -2549,10 +2549,10 @@ sceneVisited:scene-putrified-07 unlocked=true done=true accepted=false
 sceneVisited:scene-putrified-04 unlocked=true done=true accepted=false
 sceneVisited:scene-putrified-huntress unlocked=true done=true accepted=false
 sceneVisited:scene-putrified-bellway unlocked=true done=true accepted=false
-sceneVisited:scene-putrified-06 unlocked=true done=true accepted=false
+sceneVisited:scene-putrified-06 unlocked=false done=false accepted=true
 sceneVisited:scene-putrified-08 unlocked=true done=true accepted=false
 sceneVisited:scene-putrified-03 unlocked=true done=true accepted=false
-sceneVisited:scene-putrified-05 unlocked=true done=true accepted=false
+sceneVisited:scene-putrified-05 unlocked=false done=false accepted=true
 sceneVisited:scene-cradle-silk-heart-lace unlocked=true done=true accepted=false
 sceneVisited:scene-cradle-silk-tower-destroyed unlocked=false done=false accepted=false
 sceneVisited:scene-cradle-silk-tower-01 unlocked=true done=true accepted=false
@@ -2562,7 +2562,7 @@ sceneVisited:scene-cradle-Cradle_01_Destroyed unlocked=false done=false accepted
 sceneVisited:scene-cradle-Cradle_02 unlocked=false done=false accepted=false
 sceneVisited:scene-cradle-Cradle_02b unlocked=true done=true accepted=false
 sceneVisited:scene-cradle-Cradle_03 unlocked=false done=false accepted=false
-sceneVisited:scene-cradle-Cradle_03_Destroyed unlocked=true done=true accepted=false
+sceneVisited:scene-cradle-Cradle_03_Destroyed unlocked=false done=false accepted=true
 sceneVisited:scene-cradle-Cradle_Destroyed_Challenge_01 unlocked=true done=true accepted=false
 sceneVisited:scene-cradle-Cradle_Destroyed_Challenge_02 unlocked=true done=true accepted=false
 sceneVisited:scene-cradle-Cradle_Destroyed_Challenge_Bench unlocked=true done=true accepted=false

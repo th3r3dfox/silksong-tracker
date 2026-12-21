@@ -34,6 +34,15 @@
                   "y": 0.903
                 }
               ]
+            },
+            {
+              "id": "Remasker New thumper",
+              "positions": [
+                {
+                  "x": 0.812,
+                  "y": 0.832
+                }
+              ]
             }
           ],
           "type": "sceneVisited"
@@ -64,6 +73,15 @@
                 {
                   "x": 0.143,
                   "y": 0.698
+                }
+              ]
+            },
+            {
+              "id": "Remasker",
+              "positions": [
+                {
+                  "x": 0.028,
+                  "y": 0.774
                 }
               ]
             }
@@ -113,6 +131,17 @@
             "y": 0.73
           },
           "scene": "Tut_04",
+          "secrets": [
+            {
+              "id": "Remasker New Sharp Ultra",
+              "positions": [
+                {
+                  "x": 0.903,
+                  "y": 0.146
+                }
+              ]
+            }
+          ],
           "type": "sceneVisited"
         },
         {
@@ -368,6 +397,17 @@
             "y": 0.664
           },
           "scene": "Bone_05b",
+          "secrets": [
+            {
+              "id": "Secret Sound Region",
+              "positions": [
+                {
+                  "x": 0.525,
+                  "y": 0.462
+                }
+              ]
+            }
+          ],
           "type": "sceneVisited"
         },
         {
@@ -1515,6 +1555,17 @@
             "y": 0.75
           },
           "scene": "Bone_East_08",
+          "secrets": [
+            {
+              "id": "Remasker New",
+              "positions": [
+                {
+                  "x": 0.829,
+                  "y": 0.227
+                }
+              ]
+            }
+          ],
           "type": "sceneVisited"
         },
         {
@@ -1530,6 +1581,17 @@
             "y": 0.741
           },
           "scene": "Bone_East_09",
+          "secrets": [
+            {
+              "id": "Secret Mask New",
+              "positions": [
+                {
+                  "x": 1,
+                  "y": 0.904
+                }
+              ]
+            }
+          ],
           "type": "sceneVisited"
         },
         {
@@ -1661,6 +1723,17 @@
             "y": 0.719
           },
           "scene": "Bellway_03",
+          "secrets": [
+            {
+              "id": "Secret Mask New",
+              "positions": [
+                {
+                  "x": 0.727,
+                  "y": 0.527
+                }
+              ]
+            }
+          ],
           "type": "sceneVisited"
         },
         {
@@ -1751,6 +1824,17 @@
             "y": 0.668
           },
           "scene": "Bone_East_18",
+          "secrets": [
+            {
+              "id": "Remasker New Sharp",
+              "positions": [
+                {
+                  "x": 0.86,
+                  "y": 0.349
+                }
+              ]
+            }
+          ],
           "type": "sceneVisited"
         },
         {
@@ -1856,6 +1940,17 @@
             "y": 0.633
           },
           "scene": "Bone_East_25",
+          "secrets": [
+            {
+              "id": "Remasker New Sharp Ultra",
+              "positions": [
+                {
+                  "x": 0.782,
+                  "y": 0.45
+                }
+              ]
+            }
+          ],
           "type": "sceneVisited"
         },
         {
@@ -2052,6 +2147,17 @@
             "y": 0.648
           },
           "scene": "Ant_17",
+          "secrets": [
+            {
+              "id": "Remasker New Sharp Ultra",
+              "positions": [
+                {
+                  "x": 0.143,
+                  "y": 0.617
+                }
+              ]
+            }
+          ],
           "type": "sceneVisited"
         },
         {
@@ -2067,6 +2173,17 @@
             "y": 0.638
           },
           "scene": "Ant_Merchant",
+          "secrets": [
+            {
+              "id": "Remasker New Sharp Ultra",
+              "positions": [
+                {
+                  "x": 0.194,
+                  "y": 0.313
+                }
+              ]
+            }
+          ],
           "type": "sceneVisited"
         },
         {
@@ -2097,6 +2214,17 @@
             "y": 0.649
           },
           "scene": "Ant_05c",
+          "secrets": [
+            {
+              "id": "Remasker New Sharp",
+              "positions": [
+                {
+                  "x": 0.808,
+                  "y": 0.207
+                }
+              ]
+            }
+          ],
           "type": "sceneVisited"
         },
         {
@@ -2222,6 +2350,17 @@
             "y": 0.778
           },
           "scene": "Weave_07",
+          "secrets": [
+            {
+              "id": "Remasker New Sharp Ultra",
+              "positions": [
+                {
+                  "x": 0,
+                  "y": 0.111
+                }
+              ]
+            }
+          ],
           "type": "sceneVisited"
         },
         {
@@ -2252,6 +2391,17 @@
             "y": 0.769
           },
           "scene": "Weave_11",
+          "secrets": [
+            {
+              "id": "Remasker New Sharp Ultra",
+              "positions": [
+                {
+                  "x": 0.755,
+                  "y": 0.052
+                }
+              ]
+            }
+          ],
           "type": "sceneVisited"
         },
         {
@@ -3049,6 +3199,17 @@
             "y": 0.6
           },
           "scene": "Belltown_basement",
+          "secrets": [
+            {
+              "id": "Remasker New",
+              "positions": [
+                {
+                  "x": 0.83,
+                  "y": 0.263
+                }
+              ]
+            }
+          ],
           "type": "sceneVisited"
         },
         {
@@ -3403,6 +3564,17 @@
             "y": 0.57
           },
           "scene": "Halfway_01",
+          "secrets": [
+            {
+              "id": "Secret Mask New",
+              "positions": [
+                {
+                  "x": 0.136,
+                  "y": 0.493
+                }
+              ]
+            }
+          ],
           "type": "sceneVisited"
         },
         {
@@ -3538,6 +3710,17 @@
             "y": 0.53
           },
           "scene": "Greymoor_17",
+          "secrets": [
+            {
+              "id": "Remasker New Sharp Ultra",
+              "positions": [
+                {
+                  "x": 0.616,
+                  "y": 0.433
+                }
+              ]
+            }
+          ],
           "type": "sceneVisited"
         },
         {
@@ -3765,6 +3948,17 @@
             "y": 0.508
           },
           "scene": "Coral_37",
+          "secrets": [
+            {
+              "id": "Remasker New",
+              "positions": [
+                {
+                  "x": 0.716,
+                  "y": 0.538
+                }
+              ]
+            }
+          ],
           "type": "sceneVisited"
         },
         {
@@ -4180,6 +4374,17 @@
             "y": 0.507
           },
           "scene": "Dust_Chef",
+          "secrets": [
+            {
+              "id": "Remasker New",
+              "positions": [
+                {
+                  "x": 0.579,
+                  "y": 0.166
+                }
+              ]
+            }
+          ],
           "type": "sceneVisited"
         },
         {
@@ -4309,6 +4514,15 @@
                   "y": 0.823
                 }
               ]
+            },
+            {
+              "id": "Remasker New (2)",
+              "positions": [
+                {
+                  "x": 0.757,
+                  "y": 0.184
+                }
+              ]
             }
           ],
           "type": "sceneVisited"
@@ -4421,6 +4635,17 @@
             "y": 0.522
           },
           "scene": "Clover_16",
+          "secrets": [
+            {
+              "id": "Remasker New Sharp Ultra",
+              "positions": [
+                {
+                  "x": 0.132,
+                  "y": 0.565
+                }
+              ]
+            }
+          ],
           "type": "sceneVisited"
         },
         {
@@ -4526,6 +4751,17 @@
             "y": 0.537
           },
           "scene": "Clover_18",
+          "secrets": [
+            {
+              "id": "Remasker New Sharp Ultra",
+              "positions": [
+                {
+                  "x": 0.968,
+                  "y": 0.865
+                }
+              ]
+            }
+          ],
           "type": "sceneVisited"
         }
       ],
@@ -4561,6 +4797,17 @@
             "y": 0.427
           },
           "scene": "Coral_23",
+          "secrets": [
+            {
+              "id": "Remasker New (1)",
+              "positions": [
+                {
+                  "x": 0.28,
+                  "y": 0.181
+                }
+              ]
+            }
+          ],
           "type": "sceneVisited"
         },
         {
@@ -4591,6 +4838,17 @@
             "y": 0.384
           },
           "scene": "Coral_35b",
+          "secrets": [
+            {
+              "id": "Remasker New Sharp Ultra 1",
+              "positions": [
+                {
+                  "x": 0.496,
+                  "y": 0.082
+                }
+              ]
+            }
+          ],
           "type": "sceneVisited"
         },
         {
@@ -4702,6 +4960,17 @@
             "y": 0.352
           },
           "scene": "Coral_Tower_01",
+          "secrets": [
+            {
+              "id": "Remasker New Sharp Ultra",
+              "positions": [
+                {
+                  "x": 0.928,
+                  "y": 0.47
+                }
+              ]
+            }
+          ],
           "type": "sceneVisited"
         },
         {
@@ -4747,6 +5016,17 @@
             "y": 0.376
           },
           "scene": "Coral_44",
+          "secrets": [
+            {
+              "id": "Remasker New Sharp Ultra",
+              "positions": [
+                {
+                  "x": 0.953,
+                  "y": 0.061
+                }
+              ]
+            }
+          ],
           "type": "sceneVisited"
         },
         {
@@ -5138,6 +5418,17 @@
             "y": 0.326
           },
           "scene": "Song_07",
+          "secrets": [
+            {
+              "id": "Remasker New",
+              "positions": [
+                {
+                  "x": 0.208,
+                  "y": 0.442
+                }
+              ]
+            }
+          ],
           "type": "sceneVisited"
         },
         {
@@ -5331,6 +5622,15 @@
                 {
                   "x": 0.893,
                   "y": 0.475
+                }
+              ]
+            },
+            {
+              "id": "Remasker New Sharp Ultra (2)",
+              "positions": [
+                {
+                  "x": 0.109,
+                  "y": 0.086
                 }
               ]
             }
@@ -5652,6 +5952,17 @@
             "y": 0.328
           },
           "scene": "Slab_19b",
+          "secrets": [
+            {
+              "id": "Remasker New Sharp Ultra",
+              "positions": [
+                {
+                  "x": 0.44,
+                  "y": 0.155
+                }
+              ]
+            }
+          ],
           "type": "sceneVisited"
         },
         {
@@ -5712,6 +6023,17 @@
             "y": 0.327
           },
           "scene": "Slab_06",
+          "secrets": [
+            {
+              "id": "Remasker New Sharp",
+              "positions": [
+                {
+                  "x": 0.898,
+                  "y": 0
+                }
+              ]
+            }
+          ],
           "type": "sceneVisited"
         },
         {
@@ -5742,6 +6064,17 @@
             "y": 0.314
           },
           "scene": "Slab_08",
+          "secrets": [
+            {
+              "id": "Remasker New Sharp Ultra",
+              "positions": [
+                {
+                  "x": 0.442,
+                  "y": 0.142
+                }
+              ]
+            }
+          ],
           "type": "sceneVisited"
         },
         {
@@ -5864,6 +6197,17 @@
             "y": 0.274
           },
           "scene": "Slab_20",
+          "secrets": [
+            {
+              "id": "Remasker New Sharp Ultra",
+              "positions": [
+                {
+                  "x": 0.816,
+                  "y": 0.41
+                }
+              ]
+            }
+          ],
           "type": "sceneVisited"
         },
         {
@@ -6172,6 +6516,17 @@
             "y": 0.265
           },
           "scene": "Peak_05c",
+          "secrets": [
+            {
+              "id": "Remasker New Sharp Ultra",
+              "positions": [
+                {
+                  "x": 0.908,
+                  "y": 0.148
+                }
+              ]
+            }
+          ],
           "type": "sceneVisited"
         },
         {
@@ -6187,6 +6542,17 @@
             "y": 0.251
           },
           "scene": "Peak_05e",
+          "secrets": [
+            {
+              "id": "Remasker New Sharp",
+              "positions": [
+                {
+                  "x": 0.585,
+                  "y": 0.243
+                }
+              ]
+            }
+          ],
           "type": "sceneVisited"
         },
         {
@@ -6509,6 +6875,15 @@
                 {
                   "x": 0.606,
                   "y": 0.668
+                }
+              ]
+            },
+            {
+              "id": "Secret Sound Region",
+              "positions": [
+                {
+                  "x": 0.72,
+                  "y": 0.342
                 }
               ]
             }
@@ -7032,6 +7407,17 @@
             "y": 0.37
           },
           "scene": "Ward_03",
+          "secrets": [
+            {
+              "id": "Remasker New Sharp Ultra",
+              "positions": [
+                {
+                  "x": 0.752,
+                  "y": 0
+                }
+              ]
+            }
+          ],
           "type": "sceneVisited"
         },
         {
@@ -7114,6 +7500,17 @@
             "y": 0.424
           },
           "scene": "Organ_01",
+          "secrets": [
+            {
+              "id": "Remasker New Sharp Ultra",
+              "positions": [
+                {
+                  "x": 0.254,
+                  "y": 0.646
+                }
+              ]
+            }
+          ],
           "type": "sceneVisited"
         },
         {
@@ -7196,6 +7593,15 @@
                 {
                   "x": 0.046,
                   "y": 0.719
+                }
+              ]
+            },
+            {
+              "id": "Secret Sound Region_right_Bot",
+              "positions": [
+                {
+                  "x": 0.652,
+                  "y": 0.935
                 }
               ]
             }
@@ -7290,6 +7696,17 @@
             "y": 0.453
           },
           "scene": "Shadow_09",
+          "secrets": [
+            {
+              "id": "Remasker New Sharp Ultra",
+              "positions": [
+                {
+                  "x": 0.794,
+                  "y": 0.587
+                }
+              ]
+            }
+          ],
           "type": "sceneVisited"
         },
         {
@@ -7335,6 +7752,17 @@
             "y": 0.468
           },
           "scene": "Shadow_Weavehome",
+          "secrets": [
+            {
+              "id": "Remasker New",
+              "positions": [
+                {
+                  "x": 0.911,
+                  "y": 0.147
+                }
+              ]
+            }
+          ],
           "type": "sceneVisited"
         },
         {
@@ -7525,6 +7953,15 @@
                   "y": 1
                 }
               ]
+            },
+            {
+              "id": "Remasker New Sharp Ultra",
+              "positions": [
+                {
+                  "x": 0.471,
+                  "y": 0.34
+                }
+              ]
             }
           ],
           "type": "sceneVisited"
@@ -7542,6 +7979,26 @@
             "y": 0.296
           },
           "scene": "Shadow_18",
+          "secrets": [
+            {
+              "id": "Grouped Remasker_Large",
+              "positions": [
+                {
+                  "x": 0.804,
+                  "y": 0.032
+                }
+              ]
+            },
+            {
+              "id": "Remasker",
+              "positions": [
+                {
+                  "x": 0.65,
+                  "y": 0.118
+                }
+              ]
+            }
+          ],
           "type": "sceneVisited"
         },
         {
@@ -7800,6 +8257,17 @@
             "y": 0.228
           },
           "scene": "Hang_16",
+          "secrets": [
+            {
+              "id": "Remasker New Sharp",
+              "positions": [
+                {
+                  "x": 0.858,
+                  "y": 0.18
+                }
+              ]
+            }
+          ],
           "type": "sceneVisited"
         },
         {
@@ -8546,6 +9014,17 @@
             "y": 0.318
           },
           "scene": "Library_05",
+          "secrets": [
+            {
+              "id": "Remasker New",
+              "positions": [
+                {
+                  "x": 0.5,
+                  "y": 0.603
+                }
+              ]
+            }
+          ],
           "type": "sceneVisited"
         },
         {
@@ -8596,6 +9075,17 @@
             "y": 0.32
           },
           "scene": "Library_06",
+          "secrets": [
+            {
+              "id": "Remasker New",
+              "positions": [
+                {
+                  "x": 1,
+                  "y": 0.077
+                }
+              ]
+            }
+          ],
           "type": "sceneVisited"
         },
         {
@@ -8721,6 +9211,26 @@
             "y": 0.251
           },
           "scene": "Aqueduct_06",
+          "secrets": [
+            {
+              "id": "Secret Sound Region (1)",
+              "positions": [
+                {
+                  "x": 0.015,
+                  "y": 0.926
+                }
+              ]
+            },
+            {
+              "id": "Secret Sound Region",
+              "positions": [
+                {
+                  "x": 0.262,
+                  "y": 0.825
+                }
+              ]
+            }
+          ],
           "type": "sceneVisited"
         },
         {
@@ -8777,6 +9287,17 @@
             "y": 0.266
           },
           "scene": "Aqueduct_05",
+          "secrets": [
+            {
+              "id": "Remasker New Sharp Ultra",
+              "positions": [
+                {
+                  "x": 0.772,
+                  "y": 0.218
+                }
+              ]
+            }
+          ],
           "type": "sceneVisited"
         }
       ],
@@ -8954,6 +9475,17 @@
             "y": 0.074
           },
           "scene": "Cradle_03_Destroyed",
+          "secrets": [
+            {
+              "id": "Remasker New Sharp",
+              "positions": [
+                {
+                  "x": 0.579,
+                  "y": 0.062
+                }
+              ]
+            }
+          ],
           "type": "sceneVisited"
         },
         {
@@ -9229,6 +9761,17 @@
             "y": 0.932
           },
           "scene": "Abyss_05",
+          "secrets": [
+            {
+              "id": "Remasker New Sharp Ultra",
+              "positions": [
+                {
+                  "x": 0.12,
+                  "y": 0.551
+                }
+              ]
+            }
+          ],
           "type": "sceneVisited"
         },
         {
