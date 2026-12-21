@@ -1,8 +1,9 @@
 import { runInBackground } from "../app/async.ts";
+import { copyToClipboard } from "../app/clipboard.ts";
 import { getHTMLElementsOfType, lazyHTMLElement } from "../app/elements.ts";
 import { getDroppedFileHandle } from "../app/file-system-access.ts";
 import { getDropzone } from "../app/page-elements.ts";
-import { copyToClipboard, showToast } from "../app/toast.ts";
+import { showToast } from "../app/toast.ts";
 import {
   loadDroppedFile,
   loadUnwatchedFile,

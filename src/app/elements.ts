@@ -1,25 +1,12 @@
 import { assertIs, assertNotNull } from "complete-common";
 
-/** Helper function to get an HTML element and throw an error if it does not exist. */
-function getHTMLElement(id: string): HTMLElement {
-  const element = document.querySelector(`#${CSS.escape(id)}`);
-  assertNotNull(element, `Failed to get HTML element with id: ${id}`);
-  assertIs(
-    element,
-    HTMLElement,
-    `The element with an id of "${id}" is not an HTML element.`,
-  );
-  return element;
-}
-
-/**
- * Helper function to get an HTML element of a specific type and throw an error if it is not one.
- */
+/** Helper function to get an HTML element of a type and throw an error if it is not one. */
 function getHTMLElementOfType<T extends HTMLElement>(
   id: string,
   type: new () => T,
 ): T {
-  const element = getHTMLElement(id);
+  const element = document.querySelector(`#${CSS.escape(id)}`);
+  assertNotNull(element, `Failed to get HTML element with id: ${id}`);
   assertIs(
     element,
     type,
@@ -41,9 +28,9 @@ export function lazyHTMLElement(
   id: string,
   type?: new () => HTMLElement,
 ): () => HTMLElement {
-  return lazy(() =>
-    type === undefined ? getHTMLElement(id) : getHTMLElementOfType(id, type),
-  );
+  // `HTMLElement` is read inside the function, since it does not exist in tests that import a
+  // module without calling it.
+  return lazy(() => getHTMLElementOfType(id, type ?? HTMLElement));
 }
 
 /** Returns a function that calls `get` on its first call and then returns the same value. */

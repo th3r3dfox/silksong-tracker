@@ -1,7 +1,7 @@
-import { assertDefined, includes } from "complete-common";
+import { assertDefined } from "complete-common";
 import { createElement, lazyHTMLElement } from "../app/elements.ts";
 import { requestRender } from "../app/events.ts";
-import { readStoredArray, writeStoredArray } from "../app/storage.ts";
+import { readStoredChoices, writeStoredArray } from "../app/storage.ts";
 import type { Act } from "../types/Act.ts";
 import { ACT_ROMAN_NUMERALS, ACTS } from "../types/Act.ts";
 
@@ -68,10 +68,6 @@ export function getActFilter(): readonly Act[] {
 
 /** If there is not a valid stored value, this function will return the default value. */
 function getStoredActs(): readonly Act[] {
-  const actFilter = readStoredArray("actFilter");
-  return actFilter !== undefined
-    && actFilter.length > 0
-    && actFilter.every((act) => includes(ACTS, act))
-    ? actFilter
-    : ACTS;
+  const actFilter = readStoredChoices("actFilter", ACTS);
+  return actFilter !== undefined && actFilter.length > 0 ? actFilter : ACTS;
 }

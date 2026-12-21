@@ -1,8 +1,7 @@
-import { includes } from "complete-common";
 import { AREAS } from "../analysis/areas.ts";
 import { createElement, lazyHTMLElement } from "../app/elements.ts";
 import { requestRender } from "../app/events.ts";
-import { readStoredString, writeStoredString } from "../app/storage.ts";
+import { readStoredChoice, writeStoredString } from "../app/storage.ts";
 
 const getAreaFilterSelect = lazyHTMLElement("area-filter", HTMLSelectElement);
 
@@ -14,7 +13,7 @@ export function initAreaFilter(): void {
     areaFilter.append(option);
   }
 
-  areaFilter.value = getStoredArea() ?? "";
+  areaFilter.value = readStoredChoice("areaFilter", AREAS) ?? "";
 
   areaFilter.addEventListener("change", () => {
     writeStoredString("areaFilter", areaFilter.value);
@@ -26,9 +25,4 @@ export function initAreaFilter(): void {
 export function getAreaFilter(): string | undefined {
   const { value } = getAreaFilterSelect();
   return value === "" ? undefined : value;
-}
-
-function getStoredArea(): string | undefined {
-  const area = readStoredString("areaFilter");
-  return area !== undefined && includes(AREAS, area) ? area : undefined;
 }

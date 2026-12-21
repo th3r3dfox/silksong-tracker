@@ -2,6 +2,7 @@ import type { ReadonlyRecord } from "complete-common";
 import { isObject } from "complete-common";
 import { z } from "zod";
 import { decodeSilksongSave } from "./save-decoder.ts";
+import type { Result } from "./types/Result.ts";
 
 // Every object is loose, so that the parsed save keeps the flags that the schema does not list.
 
@@ -105,11 +106,9 @@ const silksongSaveSchema = z
 
 export type SilksongSave = z.infer<typeof silksongSaveSchema>;
 
-type ParseResult =
-  | { readonly save: SilksongSave; readonly error?: undefined }
-  | { readonly save?: undefined; readonly error: z.ZodError };
-
-export function parseSilksongSave(saveFile: unknown): ParseResult {
+export function parseSilksongSave(
+  saveFile: unknown,
+): Result<{ save: SilksongSave }, z.ZodError> {
   const result = silksongSaveSchema.safeParse(saveFile);
   return result.success ? { save: result.data } : { error: result.error };
 }
@@ -137,17 +136,10 @@ function parseJSONSave(fileContents: ArrayBuffer): unknown {
 export function readSilksongSave(
   fileContents: ArrayBuffer,
   fileName: string,
-):
-  | {
-      readonly rawSave: ReadonlyRecord<string, unknown>;
-      readonly save: SilksongSave;
-      readonly error?: undefined;
-    }
-  | {
-      readonly rawSave?: undefined;
-      readonly save?: undefined;
-      readonly error: z.ZodError;
-    } {
+): Result<
+  { rawSave: ReadonlyRecord<string, unknown>; save: SilksongSave },
+  z.ZodError
+> {
   const rawSave = isDecryptedSaveFileName(fileName)
     ? parseJSONSave(fileContents)
     : decodeSilksongSave(fileContents);

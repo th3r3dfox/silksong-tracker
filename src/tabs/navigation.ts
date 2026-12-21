@@ -12,7 +12,7 @@ import {
 } from "../app/elements.ts";
 import { requestRender } from "../app/events.ts";
 import { getMainElement } from "../app/page-elements.ts";
-import { readStoredString, writeStoredString } from "../app/storage.ts";
+import { readStoredChoice, writeStoredString } from "../app/storage.ts";
 
 const TABS = ["allprogress", "credits", "map", "rawsave"] as const;
 export type Tab = (typeof TABS)[number];
@@ -94,8 +94,5 @@ function showTab(tab: Tab) {
 }
 
 function getStoredActiveTab(): Tab {
-  const storedActiveTab = readStoredString("activeTab");
-  return storedActiveTab !== undefined && includes(TABS, storedActiveTab)
-    ? storedActiveTab
-    : DEFAULT_TAB;
+  return readStoredChoice("activeTab", TABS) ?? DEFAULT_TAB;
 }

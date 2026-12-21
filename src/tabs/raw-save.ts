@@ -1,9 +1,10 @@
 import loader from "@monaco-editor/loader";
 import type * as monaco from "monaco-editor";
+import { copyToClipboard } from "../app/clipboard.ts";
 import { createElement, lazyHTMLElement } from "../app/elements.ts";
 import type { LoadedSave } from "../app/save-store.ts";
 import { getLoadedSave } from "../app/save-store.ts";
-import { copyToClipboard, showToast } from "../app/toast.ts";
+import { showToast } from "../app/toast.ts";
 
 const getRawSaveDataCopy = lazyHTMLElement("raw-save-data-copy");
 const getRawSaveJsonDataDownload = lazyHTMLElement(

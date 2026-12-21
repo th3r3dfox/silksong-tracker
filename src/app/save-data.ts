@@ -1,15 +1,15 @@
 import { z } from "zod";
 import { analyzeSaveData } from "../analysis/analyze-save.ts";
 import { readSilksongSave } from "../save-parser.ts";
+import type { Result } from "../types/Result.ts";
 import { refreshProgress } from "./events.ts";
 import { getMainElement } from "./page-elements.ts";
 import type { LoadedSave } from "./save-store.ts";
 import { setLoadedSave } from "./save-store.ts";
 import { showToast } from "./toast.ts";
 
-type SaveFileResult =
-  | { readonly save: LoadedSave; readonly error?: undefined }
-  | { readonly save?: undefined; readonly error: string };
+/** The error is a message for the user. */
+type SaveFileResult = Result<{ save: LoadedSave }, string>;
 
 /** Throws if the file cannot be read or analyzed. */
 async function analyzeSaveFile(file: File): Promise<SaveFileResult> {
