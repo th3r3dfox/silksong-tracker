@@ -11,7 +11,7 @@ import { initShowOnlyMissing } from "./components/show-only-missing.ts";
 import { initShowSpoilers } from "./components/show-spoilers.ts";
 import { initTopbar } from "./components/topbar.ts";
 import { initUploadModal } from "./components/upload-modal.ts";
-import { initUploadSave } from "./components/upload-save.ts";
+import { initUploadOverlay } from "./components/upload-overlay.ts";
 import { initCredits } from "./tabs/credits.ts";
 import { initLogoLink } from "./tabs/logo-link.ts";
 import { initMapTab } from "./tabs/map.ts";
@@ -38,7 +38,7 @@ function initComponents() {
   initShowSpoilers();
   initManualMode();
   initResetButton();
-  initUploadSave();
+  initUploadOverlay();
   initSaveFileWatcher();
   initLogoLink();
 

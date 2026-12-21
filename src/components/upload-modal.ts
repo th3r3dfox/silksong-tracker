@@ -8,10 +8,8 @@ import {
   loadUnwatchedFile,
   pickSaveFile,
 } from "./save-file-watcher.ts";
-import { hideUploadOverlay, initUploadOverlay } from "./upload-overlay.ts";
 
 const getFileInput = lazyHTMLElement("file-input", HTMLInputElement);
-const getCloseUploadModalButton = lazyHTMLElement("close-upload-modal");
 
 /** Keyed by the `data-platform` attribute of the buttons. */
 const SAVE_PATHS: ReadonlyMap<string, string> = new Map([
@@ -27,8 +25,6 @@ const STEAM_CLOUD_URL =
   "https://store.steampowered.com/account/remotestorageapp/?appid=1030300";
 
 export function initUploadModal(): void {
-  getCloseUploadModalButton().addEventListener("click", hideUploadOverlay);
-  initUploadOverlay();
   initDropzone();
   initFileInput();
   initPlatformButtons();
@@ -53,15 +49,17 @@ function initDropzone() {
       dropzone.classList.add("dragover");
     });
   }
-  for (const type of ["dragleave", "drop"]) {
-    dropzone.addEventListener(type, (e) => {
-      e.preventDefault();
-      e.stopPropagation();
-      dropzone.classList.remove("dragover");
-    });
-  }
+  dropzone.addEventListener("dragleave", (e) => {
+    e.preventDefault();
+    e.stopPropagation();
+    dropzone.classList.remove("dragover");
+  });
 
   dropzone.addEventListener("drop", (dragEvent) => {
+    dragEvent.preventDefault();
+    dragEvent.stopPropagation();
+    dropzone.classList.remove("dragover");
+
     const { dataTransfer } = dragEvent;
     if (dataTransfer === null) {
       return;

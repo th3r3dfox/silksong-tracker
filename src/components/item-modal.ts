@@ -8,11 +8,12 @@ import {
 import { getAssetSrc, getPositionMap, getWorldMapSrc } from "../asset-paths.ts";
 import type { Item, MapPosition } from "../types/Item.ts";
 import { createMapPin } from "./map-pin.ts";
-import { initModalClose } from "./modal.ts";
+import { initModal, showModal } from "./modal.ts";
 import { attachPanZoom } from "./pan-zoom.ts";
 
 const getInfoContent = lazyHTMLElement("info-content");
 const getInfoOverlay = lazyHTMLElement("info-overlay");
+const getCloseInfoModalButton = lazyHTMLElement("close-info-modal");
 
 const MAP_VIEWER_ZOOM = 2;
 
@@ -24,13 +25,6 @@ function createExtra(label: string, text: string) {
     createElement("strong", "", `${label}:`),
     ` ${text}`,
   );
-}
-
-function createCloseButton() {
-  const button = createElement("button", "modal-close", "\u{2715}");
-  button.type = "button";
-  button.addEventListener("click", closeItemModal);
-  return button;
 }
 
 function createSecretAreas(item: Item): readonly HTMLElement[] {
@@ -127,7 +121,6 @@ function createMapEmbed(mapSrc: string): HTMLElement {
 export function showItemModal(item: Item): void {
   const pinIconSrc = getAssetSrc(item.icon);
   const children: Array<Node | string> = [
-    createCloseButton(),
     createImage(pinIconSrc, "info-image", item.label),
     createElement("h2", "info-title", item.label),
     createElement("p", "info-description", item.description),
@@ -181,14 +174,10 @@ export function showItemModal(item: Item): void {
   link.rel = "noopener";
   children.push(createElement("div", "info-link-wrapper", link));
 
-  getInfoContent().replaceChildren(...children);
-  getInfoOverlay().classList.remove("hidden");
+  getInfoContent().replaceChildren(getCloseInfoModalButton(), ...children);
+  showModal(getInfoOverlay());
 }
 
 export function initItemModal(): void {
-  initModalClose(getInfoOverlay(), closeItemModal);
-}
-
-function closeItemModal() {
-  getInfoOverlay().classList.add("hidden");
+  initModal(getInfoOverlay(), getCloseInfoModalButton());
 }
