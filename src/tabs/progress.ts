@@ -1,6 +1,6 @@
 import { CATEGORY_GROUPS, getItemKey } from "../analysis/items.ts";
 import { getActiveAnalysis } from "../app/active-analysis.ts";
-import { createElement, getHTMLElement } from "../app/elements.ts";
+import { createElement, lazyHTMLElement } from "../app/elements.ts";
 import { notifyProgressChanged, onReachabilityLoaded } from "../app/events.ts";
 import { isManualMode, toggleManualItem } from "../app/manual-marks.ts";
 import { getActiveOutOfReachKeys } from "../app/out-of-reach.ts";
@@ -34,8 +34,8 @@ import {
   updateCategorySection,
 } from "./category-section.ts";
 
-const allProgressGrid = getHTMLElement("allprogress-grid");
-const allProgressEmpty = getHTMLElement("allprogress-empty");
+const getAllProgressGrid = lazyHTMLElement("allprogress-grid");
+const getAllProgressEmpty = lazyHTMLElement("allprogress-empty");
 
 /** The options that stay the same until the tab is rendered again. */
 type ProgressFilters = Omit<
@@ -83,7 +83,7 @@ function syncGroupVisibilityAndToc() {
     setTocEntryHidden(heading, isHidden);
     isEmpty &&= isHidden;
   }
-  allProgressEmpty.classList.toggle("hidden", !isEmpty);
+  getAllProgressEmpty().classList.toggle("hidden", !isEmpty);
 }
 
 /**
@@ -117,7 +117,7 @@ function addCategorySection(
     return undefined;
   }
 
-  allProgressGrid.append(section);
+  getAllProgressGrid().append(section);
   observeVirtualBlock(block);
 
   return {
@@ -134,13 +134,13 @@ export function updateTabProgress(): void {
     area: getAreaFilter(),
     showMissingOnly: isShowOnlyMissing(),
   };
-  allProgressGrid.replaceChildren();
+  getAllProgressGrid().replaceChildren();
   resetVirtualBlocks();
 
   const groups: RenderedGroup[] = [];
   for (const { categories, title } of CATEGORY_GROUPS) {
     const heading = createElement("h2", "group-header", title);
-    allProgressGrid.append(heading);
+    getAllProgressGrid().append(heading);
 
     const sections: RenderedSection[] = [];
     for (const category of categories) {
@@ -204,5 +204,5 @@ export function initProgressTab(): void {
   onReachabilityLoaded(() => {
     updateSections(({ block }) => block.mounted);
   });
-  initItemCardEvents(allProgressGrid, onManualToggle);
+  initItemCardEvents(getAllProgressGrid(), onManualToggle);
 }

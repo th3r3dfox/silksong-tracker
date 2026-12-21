@@ -1,5 +1,4 @@
-// The elements of the page that more than one module uses. They are kept out of "elements.ts" so
-// that its helpers can be imported without the page.
+// The elements of the page that more than one module uses.
 
 import { lazyHTMLElement } from "./elements.ts";
 

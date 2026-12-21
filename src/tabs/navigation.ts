@@ -5,9 +5,10 @@ import {
   includes,
 } from "complete-common";
 import {
-  getHTMLElement,
   getHTMLElements,
   getHTMLElementsOfType,
+  lazy,
+  lazyHTMLElement,
 } from "../app/elements.ts";
 import { requestRender } from "../app/events.ts";
 import { getMainElement } from "../app/page-elements.ts";
@@ -19,14 +20,11 @@ export type Tab = (typeof TABS)[number];
 /** The tab that is shown on the first visit. */
 export const DEFAULT_TAB: Tab = "allprogress";
 
-const mainElement = getMainElement();
-const sidebarItems = getHTMLElementsOfType(
-  document,
-  ".sidebar-item",
-  HTMLButtonElement,
+const getSidebarItems = lazy(() =>
+  getHTMLElementsOfType(document, ".sidebar-item", HTMLButtonElement),
 );
-const tabSections = getHTMLElements(document, ".tab");
-const tocContainer = getHTMLElement("toc");
+const getTabSections = lazy(() => getHTMLElements(document, ".tab"));
+const getTocContainer = lazyHTMLElement("toc");
 
 /** Set by `initTabNavigation` before the first render. */
 let activeTab: Tab | undefined;
@@ -37,7 +35,7 @@ export function getActiveTab(): Tab {
 }
 
 export function initTabNavigation(): void {
-  for (const sidebarItem of sidebarItems) {
+  for (const sidebarItem of getSidebarItems()) {
     sidebarItem.addEventListener("click", onSidebarItemClick);
   }
 
@@ -78,21 +76,21 @@ export function openTab(tab: Tab): void {
 function showTab(tab: Tab) {
   activeTab = tab;
 
-  for (const sidebarItem of sidebarItems) {
+  for (const sidebarItem of getSidebarItems()) {
     sidebarItem.classList.toggle(
       "is-active",
       sidebarItem.dataset["tab"] === tab,
     );
   }
 
-  for (const section of tabSections) {
+  for (const section of getTabSections()) {
     section.classList.toggle("hidden", section.id !== `${tab}-section`);
   }
 
   // The table of contents only belongs to the Progress tab.
   const showToc = tab === "allprogress";
-  tocContainer.classList.toggle("hidden", !showToc);
-  mainElement.classList.toggle("has-toc", showToc);
+  getTocContainer().classList.toggle("hidden", !showToc);
+  getMainElement().classList.toggle("has-toc", showToc);
 }
 
 function getStoredActiveTab(): Tab {

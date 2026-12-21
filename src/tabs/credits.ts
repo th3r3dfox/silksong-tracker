@@ -1,4 +1,8 @@
-import { createElement, createImage, getHTMLElement } from "../app/elements.ts";
+import {
+  createElement,
+  createImage,
+  lazyHTMLElement,
+} from "../app/elements.ts";
 import { getAssetSrc } from "../asset-paths.ts";
 
 interface Credit {
@@ -37,18 +41,18 @@ const COMMUNITY = [
   },
 ] as const satisfies readonly Credit[];
 
-const contributorsList = getHTMLElement("credits-contributors");
-const communityList = getHTMLElement("credits-community");
+const getContributorsList = lazyHTMLElement("credits-contributors");
+const getCommunityList = lazyHTMLElement("credits-community");
 
 export function initCredits(): void {
   fillList(
-    contributorsList,
+    getContributorsList(),
     CONTRIBUTORS.map((github) => ({
       github,
       name: github,
     })),
   );
-  fillList(communityList, COMMUNITY);
+  fillList(getCommunityList(), COMMUNITY);
 }
 
 function fillList(list: HTMLElement, credits: readonly Credit[]) {

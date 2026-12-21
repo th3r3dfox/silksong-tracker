@@ -1,7 +1,7 @@
 import { assertIs, assertNotNull } from "complete-common";
 
 /** Helper function to get an HTML element and throw an error if it does not exist. */
-export function getHTMLElement(id: string): HTMLElement {
+function getHTMLElement(id: string): HTMLElement {
   const element = document.querySelector(`#${CSS.escape(id)}`);
   assertNotNull(element, `Failed to get HTML element with id: ${id}`);
   assertIs(
@@ -15,7 +15,7 @@ export function getHTMLElement(id: string): HTMLElement {
 /**
  * Helper function to get an HTML element of a specific type and throw an error if it is not one.
  */
-export function getHTMLElementOfType<T extends HTMLElement>(
+function getHTMLElementOfType<T extends HTMLElement>(
   id: string,
   type: new () => T,
 ): T {
@@ -41,11 +41,17 @@ export function lazyHTMLElement(
   id: string,
   type?: new () => HTMLElement,
 ): () => HTMLElement {
-  let element: HTMLElement | undefined;
+  return lazy(() =>
+    type === undefined ? getHTMLElement(id) : getHTMLElementOfType(id, type),
+  );
+}
+
+/** Returns a function that calls `get` on its first call and then returns the same value. */
+export function lazy<T>(get: () => T): () => T {
+  let value: { readonly current: T } | undefined;
   return () => {
-    element ??=
-      type === undefined ? getHTMLElement(id) : getHTMLElementOfType(id, type);
-    return element;
+    value ??= { current: get() };
+    return value.current;
   };
 }
 

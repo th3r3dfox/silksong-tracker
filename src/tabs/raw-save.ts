@@ -1,13 +1,15 @@
 import loader from "@monaco-editor/loader";
 import type * as monaco from "monaco-editor";
-import { createElement, getHTMLElement } from "../app/elements.ts";
+import { createElement, lazyHTMLElement } from "../app/elements.ts";
 import type { LoadedSave } from "../app/save-store.ts";
 import { getLoadedSave } from "../app/save-store.ts";
 import { copyToClipboard, showToast } from "../app/toast.ts";
 
-const rawSaveDataCopy = getHTMLElement("raw-save-data-copy");
-const rawSaveJsonDataDownload = getHTMLElement("raw-save-json-data-download");
-const rawSaveDataOutput = getHTMLElement("raw-save-data-output");
+const getRawSaveDataCopy = lazyHTMLElement("raw-save-data-copy");
+const getRawSaveJsonDataDownload = lazyHTMLElement(
+  "raw-save-json-data-download",
+);
+const getRawSaveDataOutput = lazyHTMLElement("raw-save-data-output");
 
 /** Created on first use, and shared so that renders started while Monaco loads reuse it. */
 let editorPromise: Promise<monaco.editor.IStandaloneCodeEditor> | undefined;
@@ -35,7 +37,7 @@ function getFormattedSaveOrWarn(): string | undefined {
 }
 
 export function initRawSaveData(): void {
-  rawSaveDataCopy.addEventListener("click", () => {
+  getRawSaveDataCopy().addEventListener("click", () => {
     const json = getFormattedSaveOrWarn();
     if (json === undefined) {
       return;
@@ -44,7 +46,7 @@ export function initRawSaveData(): void {
     copyToClipboard(json, "JSON copied to clipboard.");
   });
 
-  rawSaveJsonDataDownload.addEventListener("click", () => {
+  getRawSaveJsonDataDownload().addEventListener("click", () => {
     const json = getFormattedSaveOrWarn();
     if (json === undefined) {
       return;
@@ -68,7 +70,7 @@ export function initRawSaveData(): void {
 
 async function createEditor(): Promise<monaco.editor.IStandaloneCodeEditor> {
   const monacoInstance = await loader.init();
-  return monacoInstance.editor.create(rawSaveDataOutput, {
+  return monacoInstance.editor.create(getRawSaveDataOutput(), {
     bracketPairColorization: {
       enabled: true,
     },

@@ -1,17 +1,16 @@
 import { clamp } from "complete-common";
-import { getHTMLElement, whenImageLoaded } from "../app/elements.ts";
+import { lazyHTMLElement, whenImageLoaded } from "../app/elements.ts";
 import { getWorldMap } from "../app/page-elements.ts";
 import type { PanZoomView } from "../components/pan-zoom.ts";
 import { attachPanZoom } from "../components/pan-zoom.ts";
 import { initWorldMapPins, updateWorldMapPins } from "./map-pins.ts";
 import { initMapSelector } from "./map-selector.ts";
 
-const worldMap = getWorldMap();
-const showMapFiltersButton = getHTMLElement("toggle-map-filters-collapsed");
-const hideMapFiltersButton = getHTMLElement("toggle-map-filters");
-const mapSidebar = getHTMLElement("map-sidebar");
-const mapWrapper = getHTMLElement("map-wrapper");
-const worldMapStage = getHTMLElement("world-map-stage");
+const getShowMapFiltersButton = lazyHTMLElement("toggle-map-filters-collapsed");
+const getHideMapFiltersButton = lazyHTMLElement("toggle-map-filters");
+const getMapSidebar = lazyHTMLElement("map-sidebar");
+const getMapWrapper = lazyHTMLElement("map-wrapper");
+const getWorldMapStage = lazyHTMLElement("world-map-stage");
 
 /** The world map fills this much of the viewport when fitted. */
 const FIT_RATIO = 0.9;
@@ -38,7 +37,8 @@ function renderMap() {
 
 /** Undefined while the map or the tab is not laid out. */
 function getWrapperSize() {
-  return mapWrapper.clientWidth === 0 || worldMap.naturalWidth === 0
+  const mapWrapper = getMapWrapper();
+  return mapWrapper.clientWidth === 0 || getWorldMap().naturalWidth === 0
     ? undefined
     : {
         height: mapWrapper.clientHeight,
@@ -53,6 +53,7 @@ function constrainToWrapper(view: PanZoomView) {
     return;
   }
 
+  const worldMap = getWorldMap();
   const limitX = Math.max(
     0,
     (worldMap.naturalWidth * view.scale) / 2 - size.width / 2,
@@ -69,9 +70,11 @@ function constrainToWrapper(view: PanZoomView) {
  * Lets the user move the map, and fits it to the screen now and whenever the wrapper is resized.
  */
 function createMapView(): PanZoomView {
+  const mapWrapper = getMapWrapper();
+  const worldMap = getWorldMap();
   let minScale = 1;
 
-  const view = attachPanZoom(mapWrapper, worldMapStage, {
+  const view = attachPanZoom(mapWrapper, getWorldMapStage(), {
     getMinScale: () => minScale,
     constrain: constrainToWrapper,
     ignoreSelector: ".map-pin",
@@ -119,14 +122,14 @@ function createMapView(): PanZoomView {
 export function initMapTab(): void {
   initWorldMapPins();
   initMapSelector();
-  hideMapFiltersButton.addEventListener("click", closeFilters);
-  showMapFiltersButton.addEventListener("click", openFilters);
+  getHideMapFiltersButton().addEventListener("click", closeFilters);
+  getShowMapFiltersButton().addEventListener("click", openFilters);
 }
 
 function openFilters() {
-  mapSidebar.classList.remove("collapsed");
+  getMapSidebar().classList.remove("collapsed");
 }
 
 function closeFilters() {
-  mapSidebar.classList.add("collapsed");
+  getMapSidebar().classList.add("collapsed");
 }

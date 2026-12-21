@@ -2,11 +2,7 @@ import type { SaveAnalysis } from "../analysis/analyze-save.ts";
 import { isObtainedIn, matchesMode } from "../analysis/analyze-save.ts";
 import { UNIQUE_ITEMS } from "../analysis/items.ts";
 import { getActiveAnalysis } from "../app/active-analysis.ts";
-import {
-  createElement,
-  getHTMLElement,
-  getHTMLElementOfType,
-} from "../app/elements.ts";
+import { createElement, lazyHTMLElement } from "../app/elements.ts";
 import { getWorldMap } from "../app/page-elements.ts";
 import type { WorldMap } from "../asset-paths.ts";
 import { getAssetSrc, getPositionMap } from "../asset-paths.ts";
@@ -16,13 +12,12 @@ import { formatSlug, fuzzyMatch } from "../strings.ts";
 import type { Item } from "../types/Item.ts";
 import { getSelectedMap } from "./map-selector.ts";
 
-const worldMap = getWorldMap();
-const showAllMapFilters = getHTMLElement("show-all-filters");
-const hideAllMapFilters = getHTMLElement("hide-all-filters");
-const mapFilters = getHTMLElement("map-filters");
-const mapSearchCount = getHTMLElement("map-search-count");
-const mapSearch = getHTMLElementOfType("map-search", HTMLInputElement);
-const mapPinsOverlay = getHTMLElement("map-pins-overlay");
+const getShowAllMapFilters = lazyHTMLElement("show-all-filters");
+const getHideAllMapFilters = lazyHTMLElement("hide-all-filters");
+const getMapFilters = lazyHTMLElement("map-filters");
+const getMapSearchCount = lazyHTMLElement("map-search-count");
+const getMapSearch = lazyHTMLElement("map-search", HTMLInputElement);
+const getMapPinsOverlay = lazyHTMLElement("map-pins-overlay");
 
 /** The checkbox of each map category, whose value is the category. */
 let categoryFilters: readonly HTMLInputElement[] = [];
@@ -46,9 +41,9 @@ export function updateWorldMapPins(): void {
 }
 
 function renderWorldMapPins() {
-  mapPinsOverlay.replaceChildren();
+  getMapPinsOverlay().replaceChildren();
 
-  const searchTerm = mapSearch.value.trim();
+  const searchTerm = getMapSearch().value.trim();
 
   const activeFilters = new Set(
     categoryFilters
@@ -93,17 +88,17 @@ function renderWorldMapPins() {
     }
 
     pinItems.set(pin, item);
-    mapPinsOverlay.append(pin);
+    getMapPinsOverlay().append(pin);
   }
 
-  mapSearchCount.textContent =
+  getMapSearchCount().textContent =
     searchTerm === ""
       ? ""
       : `${matchCount} result${matchCount === 1 ? "" : "s"}`;
 }
 
 function generateFilterCheckboxes(): readonly HTMLInputElement[] {
-  mapFilters.replaceChildren();
+  getMapFilters().replaceChildren();
 
   const uniqueCategories = new Set<string>();
 
@@ -120,7 +115,7 @@ function generateFilterCheckboxes(): readonly HTMLInputElement[] {
     input.checked = true;
 
     const text = createElement("span", "", formatSlug(category));
-    mapFilters.append(createElement("label", "filter-item", input, text));
+    getMapFilters().append(createElement("label", "filter-item", input, text));
     return input;
   });
 }
@@ -138,10 +133,10 @@ function onPinClick(event: MouseEvent) {
 }
 
 export function initWorldMapPins(): void {
-  mapPinsOverlay.addEventListener("click", onPinClick);
+  getMapPinsOverlay().addEventListener("click", onPinClick);
   categoryFilters = generateFilterCheckboxes();
 
-  mapSearch.addEventListener("input", renderWorldMapPins);
+  getMapSearch().addEventListener("input", renderWorldMapPins);
 
   for (const input of categoryFilters) {
     input.addEventListener("change", renderWorldMapPins);
@@ -153,13 +148,13 @@ export function initWorldMapPins(): void {
     }
     renderWorldMapPins();
   };
-  hideAllMapFilters.addEventListener("click", () => {
+  getHideAllMapFilters().addEventListener("click", () => {
     setAllFilters(false);
   });
-  showAllMapFilters.addEventListener("click", () => {
+  getShowAllMapFilters().addEventListener("click", () => {
     setAllFilters(true);
   });
 
   // The pins depend on which map image is shown.
-  worldMap.addEventListener("load", updateWorldMapPins);
+  getWorldMap().addEventListener("load", updateWorldMapPins);
 }
