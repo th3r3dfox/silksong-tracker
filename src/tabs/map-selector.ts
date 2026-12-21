@@ -4,21 +4,22 @@ import { getWorldMap } from "../app/page-elements.ts";
 import type { WorldMap } from "../asset-paths.ts";
 import { getWorldMapSrc, WORLD_MAP_NAMES, WORLD_MAPS } from "../asset-paths.ts";
 
-const getMapActSelector = lazyHTMLElement("map-act-select", HTMLSelectElement);
+const getMapSelector = lazyHTMLElement("map-select", HTMLSelectElement);
 
 export function initMapSelector(): void {
+  const mapSelector = getMapSelector();
   for (const name of WORLD_MAP_NAMES) {
     const option = createElement("option", "", WORLD_MAPS[name].label);
     option.value = name;
-    getMapActSelector().append(option);
+    mapSelector.append(option);
   }
 
-  getMapActSelector().addEventListener("change", showSelectedMap);
+  mapSelector.addEventListener("change", showSelectedMap);
   showSelectedMap();
 }
 
 export function getSelectedMap(): WorldMap {
-  const { value } = getMapActSelector();
+  const { value } = getMapSelector();
   if (!includes(WORLD_MAP_NAMES, value)) {
     throw new Error(`The selected map was not valid: ${value}`);
   }

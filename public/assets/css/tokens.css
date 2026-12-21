@@ -22,6 +22,12 @@
   --font-display: "TrajanPro", serif;
   --font-body: "Inter", sans-serif;
 
+  --radius-lg: 12px;
+  --radius-sm: 10px;
+  --radius-xs: 8px;
+  --radius-2xs: 6px;
+  --radius-3xs: 4px;
+
   --bg-1: #0f0f10;
   --bg-2: #171819;
   --bg-3: #1f2022;

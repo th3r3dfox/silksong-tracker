@@ -23,7 +23,10 @@ export interface CategoryCard {
   readonly result: ItemResult;
   /** An item whose group already has another item obtained. */
   readonly excludedByGroup: boolean;
-  /** An item that the randomizer logic says cannot be reached yet. */
+  /**
+   * An item that the randomizer logic says cannot be reached yet. Never true for an item that is
+   * excluded by its group.
+   */
   readonly outOfReach: boolean;
 }
 
@@ -111,7 +114,9 @@ export function getCategoryView(
     item,
     result: getItemResultIn(analysis, item),
     excludedByGroup,
-    outOfReach: options.outOfReachKeys?.has(getItemKey(item)) === true,
+    outOfReach:
+      !excludedByGroup
+      && options.outOfReachKeys?.has(getItemKey(item)) === true,
   }));
 
   return {

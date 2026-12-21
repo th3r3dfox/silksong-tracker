@@ -1,6 +1,5 @@
 import { assertDefined, includes } from "complete-common";
 import {
-  getHTMLElements,
   getHTMLElementsOfType,
   lazy,
   lazyHTMLElement,
@@ -18,7 +17,9 @@ export const DEFAULT_TAB: Tab = "allprogress";
 const getSidebarItems = lazy(() =>
   getHTMLElementsOfType(document, ".sidebar-item", HTMLButtonElement),
 );
-const getTabSections = lazy(() => getHTMLElements(document, ".tab"));
+const getTabSections = lazy(() =>
+  getHTMLElementsOfType(document, ".tab", HTMLElement),
+);
 const getTocContainer = lazyHTMLElement("toc");
 
 /** Set by `initTabNavigation` before the first render. */

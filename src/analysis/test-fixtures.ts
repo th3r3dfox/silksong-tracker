@@ -95,6 +95,15 @@ export function findItem<Type extends Item["type"]>(
   throw new Error(`No item of type "${type}" matched.`);
 }
 
+/** Returns the key of the first item of the data files with this ID. */
+export function getItemKeyOfId(id: string): string {
+  const item = ALL_ITEMS.find((element) => element.id === id);
+  if (item === undefined) {
+    throw new Error(`No item has the ID: ${id}`);
+  }
+  return getItemKey(item);
+}
+
 interface SavedDataEntry {
   Name: string;
   Data: Record<string, unknown>;

@@ -11,10 +11,9 @@
 
 import { readFile } from "complete-node";
 import path from "node:path";
-import { parseArgs } from "node:util";
 import { getItemScene, UNIQUE_ITEMS } from "../src/analysis/items.ts";
 import { locationMapSchema } from "../src/analysis/logic-schema.ts";
-import { runScript } from "./cli.ts";
+import { parseCommandLine, runScript } from "./cli.ts";
 import { REPO_ROOT } from "./constants.ts";
 import { sortKeys, writeFormattedFile } from "./generated-files.ts";
 import { compileLogic } from "./logic-compiler.ts";
@@ -47,11 +46,7 @@ function escapeNonASCII(json: string): string {
 }
 
 async function main() {
-  const { positionals } = parseArgs({ allowPositionals: true });
-  const [sourcePath] = positionals;
-  if (sourcePath === undefined || positionals.length > 1) {
-    throw new Error(USAGE);
-  }
+  const [sourcePath] = parseCommandLine(USAGE, 1, {}).positionals;
 
   const [sourceText, locationsText] = await Promise.all([
     readFile(sourcePath),

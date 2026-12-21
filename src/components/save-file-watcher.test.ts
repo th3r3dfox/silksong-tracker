@@ -79,11 +79,15 @@ async function dropHandle(
 }
 
 /** Opens the page and drops a file on it, which is then watched. The calls so far are forgotten. */
-async function openPageWithFile(handle: FakeHandle) {
+async function openPageWithFile() {
+  const handle = new FakeHandle();
   const watcher = await openPage();
   await dropHandle(watcher, handle);
   vi.clearAllMocks();
-  return watcher;
+  return {
+    handle,
+    watcher,
+  };
 }
 
 /** Makes the next read of the file wait until the returned function is called. */
@@ -146,8 +150,7 @@ afterEach(() => {
 
 describe("watching", () => {
   test("loads the file again only when it changed", async () => {
-    const handle = new FakeHandle();
-    await openPageWithFile(handle);
+    const { handle } = await openPageWithFile();
 
     await waitForPoll();
     expect(mocks.showSave).not.toHaveBeenCalled();
@@ -162,8 +165,7 @@ describe("watching", () => {
   });
 
   test("continues after the file could not be read", async () => {
-    const handle = new FakeHandle();
-    await openPageWithFile(handle);
+    const { handle } = await openPageWithFile();
 
     handle.lastModified = 2;
     handle.getFile.mockRejectedValueOnce(new Error("The file is in use."));
@@ -175,8 +177,7 @@ describe("watching", () => {
   });
 
   test("stops when the save is cleared", async () => {
-    const handle = new FakeHandle();
-    const watcher = await openPageWithFile(handle);
+    const { handle, watcher } = await openPageWithFile();
     watcher.clearSaveFile();
 
     handle.lastModified = 2;
@@ -187,8 +188,7 @@ describe("watching", () => {
   });
 
   test("ignores a read that finishes after the save is cleared", async () => {
-    const handle = new FakeHandle();
-    const watcher = await openPageWithFile(handle);
+    const { handle, watcher } = await openPageWithFile();
     const finishRead = delayNextRead(handle);
     await waitForPoll();
 
@@ -198,8 +198,7 @@ describe("watching", () => {
   });
 
   test("ignores a read that finishes after another file is opened", async () => {
-    const handle = new FakeHandle();
-    const watcher = await openPageWithFile(handle);
+    const { handle, watcher } = await openPageWithFile();
     const finishRead = delayNextRead(handle);
     await waitForPoll();
 
@@ -212,8 +211,7 @@ describe("watching", () => {
   });
 
   test("ignores a save that is decoded after the save is cleared", async () => {
-    const handle = new FakeHandle();
-    const watcher = await openPageWithFile(handle);
+    const { handle, watcher } = await openPageWithFile();
     const finishDecode = delayNextDecode();
     handle.lastModified = 2;
     await waitForPoll();
@@ -225,8 +223,7 @@ describe("watching", () => {
   });
 
   test("keeps the progress when the changed file is not a valid save", async () => {
-    const handle = new FakeHandle();
-    await openPageWithFile(handle);
+    const { handle } = await openPageWithFile();
     mocks.readSaveFile.mockResolvedValueOnce({ error: "Invalid" });
     handle.lastModified = 2;
     await waitForPoll();
@@ -240,8 +237,7 @@ describe("watching", () => {
 
   test("does not start for a file that is not a valid save", async () => {
     mocks.readSaveFile.mockResolvedValueOnce({ error: "Invalid" });
-    const handle = new FakeHandle();
-    await openPageWithFile(handle);
+    const { handle } = await openPageWithFile();
 
     handle.lastModified = 2;
     await waitForPoll();
@@ -250,8 +246,7 @@ describe("watching", () => {
   });
 
   test("continues when another file that is opened cannot be loaded", async () => {
-    const handle = new FakeHandle();
-    const watcher = await openPageWithFile(handle);
+    const { handle, watcher } = await openPageWithFile();
     const unreadable = new FakeHandle();
     unreadable.getFile.mockRejectedValue(new Error("The file is gone."));
     await dropHandle(watcher, unreadable);
@@ -270,8 +265,7 @@ describe("watching", () => {
   });
 
   test("stops when a file without a handle is loaded", async () => {
-    const handle = new FakeHandle();
-    const watcher = await openPageWithFile(handle);
+    const { handle, watcher } = await openPageWithFile();
     await watcher.loadUnwatchedFile({ lastModified: 1 } as unknown as File);
     expect(mocks.deleteStoredSaveFileHandle).toHaveBeenCalledOnce();
     expect(mocks.showSave).toHaveBeenCalledOnce();
@@ -358,8 +352,7 @@ describe("a file that the user opens", () => {
 
 describe("Reload button", () => {
   test("keeps watching when the reload fails", async () => {
-    const handle = new FakeHandle();
-    const watcher = await openPageWithFile(handle);
+    const { handle, watcher } = await openPageWithFile();
     watcher.initSaveFileWatcher();
 
     handle.getFile.mockRejectedValueOnce(new Error("The file is in use."));
@@ -373,8 +366,7 @@ describe("Reload button", () => {
   });
 
   test("ignores a read that finishes after the save is cleared", async () => {
-    const handle = new FakeHandle();
-    const watcher = await openPageWithFile(handle);
+    const { handle, watcher } = await openPageWithFile();
     watcher.initSaveFileWatcher();
     const finishRead = delayNextRead(handle);
     await clickReload();
@@ -385,8 +377,7 @@ describe("Reload button", () => {
   });
 
   test("ignores a save that is decoded after the save is cleared", async () => {
-    const handle = new FakeHandle();
-    const watcher = await openPageWithFile(handle);
+    const { watcher } = await openPageWithFile();
     watcher.initSaveFileWatcher();
     const finishDecode = delayNextDecode();
     await clickReload();
@@ -398,8 +389,7 @@ describe("Reload button", () => {
   });
 
   test("shows a message when the file is not a valid save", async () => {
-    const handle = new FakeHandle();
-    const watcher = await openPageWithFile(handle);
+    const { watcher } = await openPageWithFile();
     watcher.initSaveFileWatcher();
     mocks.readSaveFile.mockResolvedValueOnce({ error: "Invalid" });
     await clickReload();
@@ -408,8 +398,7 @@ describe("Reload button", () => {
   });
 
   test("does not read the file without permission", async () => {
-    const handle = new FakeHandle();
-    const watcher = await openPageWithFile(handle);
+    const { watcher } = await openPageWithFile();
     watcher.initSaveFileWatcher();
 
     mocks.hasReadPermission.mockResolvedValue(false);

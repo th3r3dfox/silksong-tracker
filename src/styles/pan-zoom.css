@@ -22,6 +22,5 @@
   display: block;
   flex-shrink: 0;
   user-select: none;
-  -webkit-user-drag: none;
   pointer-events: none;
 }

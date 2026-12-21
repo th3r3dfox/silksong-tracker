@@ -31,7 +31,7 @@
   padding: 8px 8px 8px 12px;
   background-color: var(--bg-3);
   border: 1px solid var(--stroke);
-  border-radius: 4px;
+  border-radius: var(--radius-3xs);
   color: var(--ink-1);
   font-size: 0.9rem;
   transition: border-color 0.2s;
@@ -97,7 +97,7 @@
 
 .map-filter-toggle {
   background: transparent;
-  border-radius: 6px;
+  border-radius: var(--radius-2xs);
   color: var(--ink-3);
   height: 28px;
   padding: 0 10px;
@@ -133,7 +133,7 @@
 
 .map-controls select {
   font-size: 0.9rem;
-  border-radius: 4px;
+  border-radius: var(--radius-3xs);
   width: 150px;
   background: var(--accent);
   color: var(--ink-2);
@@ -155,10 +155,6 @@
 .map-wrapper {
   width: 100%;
   height: calc(100vh - 205px);
-}
-
-#world-map-inner {
-  position: relative;
 }
 
 .map-controls {
@@ -213,7 +209,7 @@
   flex: 1;
   padding: 6px 12px;
   font-size: 0.85rem;
-  border-radius: 4px;
+  border-radius: var(--radius-3xs);
   border: 1px solid var(--stroke);
   background-color: var(--bg-3);
   color: var(--ink-2);
@@ -239,8 +235,7 @@
   align-items: center;
   gap: 10px;
   padding: 6px 8px;
-  border-radius: 4px;
-  cursor: var(--cursor-image), pointer;
+  border-radius: var(--radius-3xs);
   transition: background-color 0.2s;
   user-select: none;
 }

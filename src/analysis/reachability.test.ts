@@ -13,15 +13,12 @@ import {
   getLogicLeaves,
   getOutOfReachItemKeys,
 } from "./reachability.ts";
-import { analysisWith, flagItem, sceneItem } from "./test-fixtures.ts";
-
-function getKey(id: string): string {
-  const item = ALL_ITEMS.find((element) => element.id === id);
-  if (item === undefined) {
-    throw new Error(`No item has the ID: ${id}`);
-  }
-  return getItemKey(item);
-}
+import {
+  analysisWith,
+  flagItem,
+  getItemKeyOfId,
+  sceneItem,
+} from "./test-fixtures.ts";
 
 describe("logic data", () => {
   test("the compiled logic matches its schema", () => {
@@ -62,11 +59,11 @@ describe("reachability", () => {
   );
 
   test("the first room is reachable with nothing", () => {
-    expect(nothing.has(getKey("chest-tut-01-bone-chest"))).toBe(false);
+    expect(nothing.has(getItemKeyOfId("chest-tut-01-bone-chest"))).toBe(false);
   });
 
   test("Silk Soar is needed for late items", () => {
-    expect(nothing.has(getKey("ability-silk-soar"))).toBe(true);
+    expect(nothing.has(getItemKeyOfId("ability-silk-soar"))).toBe(true);
   });
 
   test("with everything else obtained, no journal entry is out of reach", () => {
@@ -85,12 +82,12 @@ describe("reachability", () => {
 
   test("obtained items are never out of reach", () => {
     const silkSoar = analyzeManualMarks(
-      new Set([getKey("ability-silk-soar")]),
+      new Set([getItemKeyOfId("ability-silk-soar")]),
       undefined,
     );
     expect(
       getOutOfReachItemKeys(silkSoar, undefined).has(
-        getKey("ability-silk-soar"),
+        getItemKeyOfId("ability-silk-soar"),
       ),
     ).toBe(false);
   });

@@ -94,18 +94,16 @@
         </div>
       </a>
 
-      <!-- Actions: horizontal icons -->
-
       <div class="sidebar-links">
         <a
           href="https://hollowknight.wiki"
           target="_blank"
           rel="noopener"
-          class="sidebar-wiki-btn"
+          class="sidebar-link-btn"
         >
           Wiki
         </a>
-        <a href="%BASE_URL%/guides/" class="sidebar-wiki-btn"> Guides </a>
+        <a href="%BASE_URL%/guides/" class="sidebar-link-btn"> Guides </a>
       </div>
       <div class="sidebar-actions">
         <a
@@ -409,22 +407,19 @@
         <section id="map-section" class="tab hidden">
           <h2>Interactive Map</h2>
           <div class="map-controls">
-            <label for="map-act-select">Select Map:</label>
-            <select id="map-act-select" aria-label="Select map act"></select>
+            <label for="map-select">Select Map:</label>
+            <select id="map-select"></select>
           </div>
 
           <div id="map-wrapper" class="map-wrapper pan-zoom-viewport">
             <div id="world-map-stage" class="pan-zoom-stage">
-              <div id="world-map-inner">
-                <img
-                  id="world-map"
-                  class="pan-zoom-image"
-                  alt="Map of Pharloom"
-                  loading="lazy"
-                  draggable="false"
-                />
-                <div id="map-pins-overlay"></div>
-              </div>
+              <img
+                id="world-map"
+                class="pan-zoom-image"
+                alt="Map of Pharloom"
+                loading="lazy"
+              />
+              <div id="map-pins-overlay"></div>
             </div>
           </div>
 
@@ -503,18 +498,35 @@
               <h4>Need help finding your save?</h4>
               <p class="muted">What do you play on?</p>
               <div class="platforms">
-                <button type="button" class="pill" data-platform="mac">
+                <button
+                  type="button"
+                  class="pill"
+                  data-path="~/Library/Application Support/unity.Team-Cherry.Silksong"
+                >
                   Mac
                 </button>
-                <button type="button" class="pill" data-platform="windows">
+                <button
+                  type="button"
+                  class="pill"
+                  data-path="%USERPROFILE%\AppData\LocalLow\Team Cherry\Hollow Knight Silksong"
+                >
                   Windows
                 </button>
-                <button type="button" class="pill" data-platform="linux">
+                <button
+                  type="button"
+                  class="pill"
+                  data-path="~/.config/unity3d/Team Cherry/Hollow Knight Silksong"
+                >
                   Linux
                 </button>
-                <button type="button" class="pill" data-platform="steam-cloud">
+                <a
+                  class="pill"
+                  href="https://store.steampowered.com/account/remotestorageapp/?appid=1030300"
+                  target="_blank"
+                  rel="noopener"
+                >
                   Steam Cloud
-                </button>
+                </a>
               </div>
             </div>
           </div>

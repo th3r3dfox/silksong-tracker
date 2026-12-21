@@ -35,7 +35,6 @@
   align-items: center;
   gap: 6px;
   font-size: 0.9rem;
-  cursor: var(--cursor-image), pointer;
 }
 
 #act-filter {
@@ -52,7 +51,6 @@
   padding: 6px 12px;
   font-size: 0.9rem;
   font-weight: 600;
-  cursor: var(--cursor-image), pointer;
   transition: all 0.2s ease;
 }
 
@@ -113,7 +111,7 @@
   font-weight: bold;
   letter-spacing: 1px;
   padding: 4px 14px;
-  border-radius: 6px;
+  border-radius: var(--radius-2xs);
   text-transform: uppercase;
   white-space: nowrap;
   pointer-events: none;
@@ -124,12 +122,15 @@
 }
 
 #mode-banner.steel {
+  --steel: #ccd5db;
+  --steel-glow: #596066;
+
   background: #1a1b1c;
   border: 1px solid #6e7680;
-  color: #ccd5db;
+  color: var(--steel);
   text-shadow:
-    0 0 6px #ccd5db,
-    0 0 12px #596066;
+    0 0 6px var(--steel),
+    0 0 12px var(--steel-glow);
   animation: modeBannerBlinkSteel 1.2s infinite alternate;
 }
 
@@ -155,14 +156,14 @@
   0% {
     opacity: 1;
     text-shadow:
-      0 0 6px #ccd5db,
-      0 0 12px #596066;
+      0 0 6px var(--steel),
+      0 0 12px var(--steel-glow);
   }
   100% {
     opacity: 0.6;
     text-shadow:
-      0 0 12px #ccd5db,
-      0 0 24px #596066;
+      0 0 12px var(--steel),
+      0 0 24px var(--steel-glow);
   }
 }
 

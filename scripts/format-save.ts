@@ -2,7 +2,7 @@
 
 import type { SaveAnalysis } from "../src/analysis/analyze-save.ts";
 import { getCategoryView } from "../src/analysis/category.ts";
-import type { diffAnalyses, diffRawFlags } from "../src/analysis/diff.ts";
+import type { Change } from "../src/analysis/diff.ts";
 import type { ItemResult } from "../src/analysis/evaluate-item.ts";
 import {
   CATEGORY_GROUPS,
@@ -87,8 +87,8 @@ function formatValue(value: unknown): string {
 
 /** Lists the changed items, then the changed raw values if they were compared. */
 export function formatChanges(
-  itemChanges: ReturnType<typeof diffAnalyses>,
-  flagChanges: ReturnType<typeof diffRawFlags> | undefined,
+  itemChanges: ReadonlyArray<Change<ItemResult>>,
+  flagChanges: ReadonlyArray<Change<unknown>> | undefined,
 ): string {
   const lines = [`Items changed: ${itemChanges.length}`];
   for (const { key, before, after } of itemChanges) {

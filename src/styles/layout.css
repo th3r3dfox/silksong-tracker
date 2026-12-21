@@ -8,7 +8,7 @@ main {
   color: var(--ink-2);
   z-index: var(--z-main);
   scrollbar-width: thin;
-  scrollbar-color: #555 #111;
+  scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
   padding-top: var(--topbar-height);
 }
 
@@ -28,16 +28,16 @@ main::-webkit-scrollbar {
 }
 
 main::-webkit-scrollbar-track {
-  background: #111;
+  background: var(--scrollbar-track);
 }
 
 main::-webkit-scrollbar-thumb {
-  background: #555;
-  border-radius: 6px;
+  background: var(--scrollbar-thumb);
+  border-radius: var(--radius-2xs);
 }
 
 main::-webkit-scrollbar-thumb:hover {
-  background: #777;
+  background: var(--scrollbar-thumb-hover);
 }
 
 #back-to-top {

@@ -1,12 +1,11 @@
 import { lazyHTMLElement } from "../app/elements.ts";
-import { onProgressChanged, refreshProgress } from "../app/events.ts";
+import { onProgressChanged } from "../app/events.ts";
 import {
-  clearManualItems,
   hasManualMarks,
   isManualMode,
+  resetManualMarks,
 } from "../app/manual-marks.ts";
 import { getLoadedSave } from "../app/save-store.ts";
-import { showToast } from "../app/toast.ts";
 import { clearSaveFile } from "./save-file-watcher.ts";
 
 const getResetButton = lazyHTMLElement("clear-data-btn", HTMLButtonElement);
@@ -41,9 +40,7 @@ function onClick(event: MouseEvent) {
       "Unmark every item you marked by hand? This cannot be undone.",
     );
     if (confirmed) {
-      clearManualItems();
-      refreshProgress();
-      showToast("Manual progress cleared.");
+      resetManualMarks();
     }
     return;
   }

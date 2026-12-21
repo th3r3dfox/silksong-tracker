@@ -11,6 +11,11 @@ import type { Mode } from "../src/types/Mode.ts";
 import type { Guide } from "./guides.ts";
 import { countItems } from "./guides.ts";
 
+const SITE_NAME = "Silksong Tracker";
+
+/** The path of the tracker itself. */
+const HOME_PATH = `${BASE_PATH}/`;
+
 const MODE_TAGS = {
   normal: "Not in Steel Soul",
   steel: "Steel Soul only",
@@ -74,7 +79,7 @@ function renderHead(
     <link rel="canonical" href="${url}" />
     <meta name="theme-color" content="#0f0f10" />
     <link rel="icon" type="image/png" href="${getAssetSrc("misc/favicon.png")}" />
-    <meta property="og:site_name" content="Silksong Tracker" />
+    <meta property="og:site_name" content="${SITE_NAME}" />
     <meta property="og:title" content="${escapeHTML(title)}" />
     <meta property="og:description" content="${escapeHTML(description)}" />
     <meta property="og:image" content="${SITE_URL}/assets/misc/preview.png" />
@@ -88,13 +93,13 @@ function renderHead(
 
 function renderHeader(): string {
   return `<header class="guide-header">
-      <a class="guide-logo" href="${BASE_PATH}/">
+      <a class="guide-logo" href="${HOME_PATH}">
         <img src="${getAssetSrc("misc/favicon.png")}" width="40" height="40" alt="" />
-        <span>Silksong Tracker</span>
+        <span>${SITE_NAME}</span>
       </a>
       <nav class="guide-nav">
         <a class="guide-nav-link" href="${BASE_PATH}${guidePath()}">All guides</a>
-        <a class="guide-btn" href="${BASE_PATH}/">Open the tracker</a>
+        <a class="guide-btn" href="${HOME_PATH}">Open the tracker</a>
       </nav>
     </header>`;
 }
@@ -104,10 +109,10 @@ function renderFooter(): string {
       <p>
         Item descriptions are based on the
         <a href="https://hollowknight.wiki" rel="noopener">Hollow Knight Wiki</a>
-        and on testing by the Silksong Tracker community.
+        and on testing by the ${SITE_NAME} community.
       </p>
       <p>
-        Silksong Tracker is a free, non-commercial fan project and is not affiliated with Team Cherry.
+        ${SITE_NAME} is a free, non-commercial fan project and is not affiliated with Team Cherry.
       </p>
     </footer>`;
 }
@@ -217,7 +222,7 @@ export function getGuideStructuredData(guide: Guide): readonly unknown[] {
         {
           "@type": "ListItem",
           item: `${SITE_URL}/`,
-          name: "Silksong Tracker",
+          name: SITE_NAME,
           position: 1,
         },
         {
@@ -293,7 +298,7 @@ export function renderGuide(
       url: guideURL(guide.slug),
       jsonLD: getGuideStructuredData(guide),
       main: `<nav class="breadcrumb" aria-label="Breadcrumb">
-        <a href="${BASE_PATH}/">Silksong Tracker</a> /
+        <a href="${HOME_PATH}">${SITE_NAME}</a> /
         <a href="${BASE_PATH}${guidePath()}">Guides</a> /
         <span>${escapeHTML(guide.label)}</span>
       </nav>
@@ -306,7 +311,7 @@ export function renderGuide(
           Not sure which ones you already have? Upload your save file to the tracker, or tick
           them off by hand, and it will show only the ones you are missing.
         </p>
-        <a class="guide-btn" href="${BASE_PATH}/">Check my save</a>
+        <a class="guide-btn" href="${HOME_PATH}">Check my save</a>
       </div>
       <p class="spoiler-note">This page contains spoilers for item names and locations.</p>
       <section>
@@ -343,7 +348,7 @@ export function renderIndex(
       "@type": "CollectionPage",
       isPartOf: {
         "@type": "WebSite",
-        name: "Silksong Tracker",
+        name: SITE_NAME,
         url: `${SITE_URL}/`,
       },
       name: title,
@@ -365,7 +370,7 @@ export function renderIndex(
       </p>
       <div class="guide-cta">
         <p>Want to know what is left in your own game? Upload your save and see it at a glance.</p>
-        <a class="guide-btn" href="${BASE_PATH}/">Open the tracker</a>
+        <a class="guide-btn" href="${HOME_PATH}">Open the tracker</a>
       </div>
       ${sections}`,
     },

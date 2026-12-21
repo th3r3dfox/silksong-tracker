@@ -5,8 +5,10 @@ import {
   setManualMark,
 } from "../analysis/analyze-save.ts";
 import { migrateManualKey } from "../analysis/migrate-manual-key.ts";
+import { refreshProgress } from "./events.ts";
 import { getLoadedSave } from "./save-store.ts";
 import { readStoredArray, writeStoredArray } from "./storage.ts";
+import { showToast } from "./toast.ts";
 
 let manualMode = false;
 
@@ -70,6 +72,13 @@ export function toggleManualItem(itemKey: string): void {
 export function clearManualItems(): void {
   manualAnalysis = undefined;
   setMarkedItems(new Set());
+}
+
+/** Unmarks every item and shows the change. */
+export function resetManualMarks(): void {
+  clearManualItems();
+  refreshProgress();
+  showToast("Manual progress cleared.");
 }
 
 /**

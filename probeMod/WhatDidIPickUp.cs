@@ -2,22 +2,20 @@ using BepInEx;
 using BepInEx.Configuration;
 using BepInEx.Logging;
 using HarmonyLib;
+using Newtonsoft.Json;
+using Newtonsoft.Json.Linq;
 using System;
 using System.Collections.Generic;
-using System.Text;
 using UnityEngine;
 
 [BepInPlugin("com.brickoyster.whatdidipickup", "WhatDidIPickUp", "1.0.0")]
 public class WhatDidIPickUp : BaseUnityPlugin
 {
-    // Keybinds
     private ConfigEntry<KeyCode> _printJournalEntries;
     private ConfigEntry<KeyCode> _saveRestorePoint;
 
-    // Logger
     internal static ManualLogSource logger;
 
-    // Game data
     internal static Dictionary<string, bool> persistentBools;
     internal static Dictionary<string, int> persistentInts;
 
@@ -35,8 +33,6 @@ public class WhatDidIPickUp : BaseUnityPlugin
 
         persistentBools = new Dictionary<string, bool>();
         persistentInts = new Dictionary<string, int>();
-
-        isManualRestore = false;
 
         Harmony.CreateAndPatchAll(typeof(WhatDidIPickUp), null);
         logger.LogInfo("Plugin loaded and initialized.");
@@ -57,56 +53,27 @@ public class WhatDidIPickUp : BaseUnityPlugin
     {
         foreach (EnemyJournalRecord allEnemy in EnemyJournalManager.GetAllEnemies())
         {
-            string onlysteel = "";
-            if (allEnemy.name.Equals("Abyss Mass"))
-            {
-                onlysteel = "\n  \"mode\": \"steel\",";
-            }
             string displayName = allEnemy.DisplayName.ToString();
             string wikiName = displayName.Replace(" ", "_");
-            logger.LogInfo($"" +
-                $"\n{{" +
-                $"\n  \"act\": 1," +
-                $"\n  \"description\": {ToJsonString(allEnemy.Description.ToString().Replace("\u2019", "'"))}," +
-                $"\n  \"flag\": {ToJsonString(allEnemy.name)}," +
-                $"\n  \"hornetDescription\": {ToJsonString(allEnemy.Notes.ToString().Replace("\u2019", "'"))}," +
-                $"\n  \"icon\": {ToJsonString("journal/" + wikiName + ".png")}," +
-                $"\n  \"id\": {ToJsonString(displayName.ToLower().Replace(" ", "-"))}," +
-                $"\n  \"label\": {ToJsonString(displayName)}," +
-                $"\n  \"link\": {ToJsonString("https://hollowknight.wiki/w/" + wikiName)}," +
-                $"{onlysteel}" +
-                $"\n  \"required\": {allEnemy.KillsRequired}," +
-                $"\n  \"type\": \"journal\"" +
-                $"\n}},");
-        }
-    }
-
-    // Quotes a string for JSON, escaping the characters that JSON does not allow in a string
-    private static string ToJsonString(string value)
-    {
-        var builder = new StringBuilder("\"");
-        foreach (char c in value)
-        {
-            switch (c)
+            var entry = new JObject
             {
-                case '"': builder.Append("\\\""); break;
-                case '\\': builder.Append("\\\\"); break;
-                case '\n': builder.Append("\\n"); break;
-                case '\r': builder.Append("\\r"); break;
-                case '\t': builder.Append("\\t"); break;
-                default:
-                    if (c < ' ')
-                    {
-                        builder.Append($"\\u{(int)c:x4}");
-                    }
-                    else
-                    {
-                        builder.Append(c);
-                    }
-                    break;
+                ["act"] = 1,
+                ["description"] = allEnemy.Description.ToString().Replace("\u2019", "'"),
+                ["flag"] = allEnemy.name,
+                ["hornetDescription"] = allEnemy.Notes.ToString().Replace("\u2019", "'"),
+                ["icon"] = "journal/" + wikiName + ".png",
+                ["id"] = displayName.ToLower().Replace(" ", "-"),
+                ["label"] = displayName,
+                ["link"] = "https://hollowknight.wiki/w/" + wikiName,
+            };
+            if (allEnemy.name.Equals("Abyss Mass"))
+            {
+                entry["mode"] = "steel";
             }
+            entry["required"] = allEnemy.KillsRequired;
+            entry["type"] = "journal";
+            logger.LogInfo("\n" + entry.ToString(Formatting.Indented) + ",");
         }
-        return builder.Append('"').ToString();
     }
 
     private void Update()
@@ -165,7 +132,7 @@ public class WhatDidIPickUp : BaseUnityPlugin
     // Print player data changes
     [HarmonyPostfix]
     [HarmonyPatch(typeof(PlayerData), "SetBool")]
-    private static void PostSetBool(PlayerData __instance, string boolName, bool value)
+    private static void PostSetBool(string boolName, bool value)
     {
         if (ignoredBools.Contains(boolName)) { return; }
         logger.LogInfo($"\nPlayerData SetBool: {boolName} = {value}");
@@ -173,7 +140,7 @@ public class WhatDidIPickUp : BaseUnityPlugin
 
     [HarmonyPostfix]
     [HarmonyPatch(typeof(PlayerData), "SetInt")]
-    private static void PostSetInt(PlayerData __instance, string intName, int value)
+    private static void PostSetInt(string intName, int value)
     {
         if (ignoredInts.Contains(intName)) { return; }
         logger.LogInfo($"\nPlayerData SetInt: {intName} = {value}");
@@ -181,14 +148,14 @@ public class WhatDidIPickUp : BaseUnityPlugin
 
     [HarmonyPostfix]
     [HarmonyPatch(typeof(PlayerData), "SetFloat")]
-    private static void PostSetFloat(PlayerData __instance, string floatName, float value)
+    private static void PostSetFloat(string floatName, float value)
     {
         logger.LogInfo($"\nPlayerData SetFloat: {floatName} = {value}");
     }
 
     [HarmonyPostfix]
     [HarmonyPatch(typeof(PlayerData), "SetString")]
-    private static void PostSetString(PlayerData __instance, string stringName, string value)
+    private static void PostSetString(string stringName, string value)
     {
         logger.LogInfo($"\nPlayerData SetString: {stringName} = {value}");
     }

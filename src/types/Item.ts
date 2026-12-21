@@ -171,7 +171,7 @@ const questItem = z.strictObject({
 const journalItem = z.strictObject({
   ...itemBase,
   flag: z.string(),
-  hornetDescription: z.string().optional(),
+  hornetDescription: z.string().min(1).optional(),
 
   /** A link to the location on an external map. */
   map: url.optional(),

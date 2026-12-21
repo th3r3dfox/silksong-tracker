@@ -19,12 +19,12 @@ interface TocEntry {
   readonly link: HTMLAnchorElement;
   readonly listItem: HTMLLIElement;
   /** The ID of the heading of the group that the entry is in. */
-  readonly categoryId: string;
+  readonly groupId: string;
 }
 
 // eslint-disable-next-line complete/type-declaration-immutability
-interface TocCategory {
-  readonly category: HTMLLIElement;
+interface TocGroupEntry {
+  readonly listItem: HTMLLIElement;
   /** The ID of the group heading. */
   readonly id: string;
   readonly sublist: HTMLElement;
@@ -35,22 +35,20 @@ const getTocList = lazyHTMLElement("toc-list");
 /** How long the scroll spy waits after a click before following the scroll again. */
 const TOC_CLICK_SCROLL_MS = 800;
 
-/** The entry of each group and category heading. */
+/** The entry of each group and section heading. */
 let tocEntries: ReadonlyMap<HTMLElement, TocEntry> = new Map();
 const linkHeadings = new WeakMap<Element, HTMLElement>();
-let tocCategories: readonly TocCategory[] = [];
+let tocGroups: readonly TocGroupEntry[] = [];
 
 let tocObserver: IntersectionObserver | undefined;
 let isScrollingFromTocClick = false;
 let tocClickScrollTimeout: ReturnType<typeof setTimeout> | undefined;
 
-/** The header ID of the TOC category whose sections are shown. */
-let openTocCategoryId: string | undefined;
+/** The header ID of the TOC group whose sections are shown. */
+let openTocGroupId: string | undefined;
 
-/**
- * The header ID of the TOC category that the user collapsed by clicking on it while it was open.
- */
-let collapsedTocCategoryId: string | undefined;
+/** The header ID of the TOC group that the user collapsed by clicking on it while it was open. */
+let collapsedTocGroupId: string | undefined;
 
 /** Does nothing if the heading is not in the table of contents. */
 export function setTocEntryText(heading: HTMLElement, text: string): void {
@@ -71,13 +69,13 @@ export function setTocEntryHidden(
 /** Builds the table of contents of the Progress tab and highlights the section being read. */
 export function buildTOC(groups: readonly TocGroup[]): void {
   const entries = new Map<HTMLElement, TocEntry>();
-  const categories: TocCategory[] = [];
+  const groupEntries: TocGroupEntry[] = [];
   const usedIds = new Set<string>();
-  /** `categoryId` is the ID of the group heading, which is left out for the group itself. */
+  /** `groupId` is the ID of the group heading, which is left out for the group itself. */
   const addEntry = (
     section: TocSection,
     className: string,
-    categoryId?: string,
+    groupId?: string,
   ) => {
     const { heading, label } = section;
     heading.id = createHeadingId(label, usedIds);
@@ -89,14 +87,14 @@ export function buildTOC(groups: readonly TocGroup[]): void {
     entries.set(heading, {
       link,
       listItem,
-      categoryId: categoryId ?? heading.id,
+      groupId: groupId ?? heading.id,
     });
     linkHeadings.set(link, heading);
     return listItem;
   };
 
   for (const group of groups) {
-    const category = addEntry(group, "toc-category");
+    const listItem = addEntry(group, "toc-group");
     const groupId = group.heading.id;
     const sublist = createElement(
       "ul",
@@ -105,35 +103,35 @@ export function buildTOC(groups: readonly TocGroup[]): void {
         addEntry(section, "toc-item", groupId),
       ),
     );
-    category.append(sublist);
-    categories.push({
-      category,
+    listItem.append(sublist);
+    groupEntries.push({
+      listItem,
       id: groupId,
       sublist,
     });
   }
 
-  getTocList().replaceChildren(...categories.map(({ category }) => category));
+  getTocList().replaceChildren(...groupEntries.map(({ listItem }) => listItem));
   tocEntries = entries;
-  tocCategories = categories;
-  openTocCategoryId = undefined;
+  tocGroups = groupEntries;
+  openTocGroupId = undefined;
 
   initScrollSpy();
 }
 
-/** Shows the sections of one category and hides the others, or hides them all. */
-function openTocCategory(id: string | undefined) {
-  openTocCategoryId = id;
+/** Shows the sections of one group and hides the others, or hides them all. */
+function openTocGroup(id: string | undefined) {
+  openTocGroupId = id;
 
   // Toggling with an explicit state does not touch the DOM when nothing changes.
-  for (const { category, id: categoryId, sublist } of tocCategories) {
-    const isOpen = categoryId === id;
-    category.classList.toggle("open", isOpen);
+  for (const { listItem, id: groupId, sublist } of tocGroups) {
+    const isOpen = groupId === id;
+    listItem.classList.toggle("open", isOpen);
     sublist.classList.toggle("hidden", !isOpen);
   }
 }
 
-/** Highlights the link of a heading and opens its category. */
+/** Highlights the link of a heading and opens its group. */
 function highlightTocEntry(heading: HTMLElement) {
   const activeEntry = tocEntries.get(heading);
   if (activeEntry === undefined) {
@@ -144,12 +142,12 @@ function highlightTocEntry(heading: HTMLElement) {
     link.classList.toggle("active", link === activeEntry.link);
   }
 
-  // A collapsed category stays collapsed until the user leaves it.
-  if (activeEntry.categoryId !== collapsedTocCategoryId) {
-    collapsedTocCategoryId = undefined;
+  // A collapsed group stays collapsed until the user leaves it.
+  if (activeEntry.groupId !== collapsedTocGroupId) {
+    collapsedTocGroupId = undefined;
   }
-  openTocCategory(
-    collapsedTocCategoryId === undefined ? activeEntry.categoryId : undefined,
+  openTocGroup(
+    collapsedTocGroupId === undefined ? activeEntry.groupId : undefined,
   );
 }
 
@@ -196,13 +194,13 @@ export function initToc(): void {
 }
 
 function onTocLinkClick(heading: HTMLElement) {
-  if (heading.id === openTocCategoryId) {
-    collapsedTocCategoryId = heading.id;
-    openTocCategory(undefined);
+  if (heading.id === openTocGroupId) {
+    collapsedTocGroupId = heading.id;
+    openTocGroup(undefined);
     return;
   }
 
-  collapsedTocCategoryId = undefined;
+  collapsedTocGroupId = undefined;
   isScrollingFromTocClick = true;
   highlightTocEntry(heading);
 

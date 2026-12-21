@@ -74,17 +74,18 @@ function singleCategoryGuides(
     .filter((guide) => countItems(guide) >= MIN_ITEMS);
 }
 
-function mergedGuide(
-  fileName: DataFileName,
-  label: string,
-  section: string,
-  description: string,
-): Guide {
+/** The texts of a guide that merges every category of a data file. */
+interface MergedGuideInfo {
+  readonly label: string;
+  readonly section: string;
+  readonly description: string;
+  readonly title?: string;
+}
+
+function mergedGuide(fileName: DataFileName, info: MergedGuideInfo): Guide {
   return {
-    slug: slugify(label),
-    label,
-    section,
-    description,
+    ...info,
+    slug: slugify(info.label),
     groups: DATA_FILES[fileName].map((category) => ({
       items: category.items,
       label: category.label,
@@ -100,39 +101,37 @@ export function getGuides(): readonly Guide[] {
   const guides = [
     ...singleCategoryGuides("main", getGroupTitle("main")),
     ...singleCategoryGuides("essentials", getGroupTitle("essentials")),
-    mergedGuide(
-      "bosses",
-      "Bosses",
-      "Bosses and Enemies",
-      "Every boss in Hollow Knight: Silksong, including the stronger variants you can fight later on.",
-    ),
-    {
-      ...mergedGuide(
-        "mini-bosses",
-        "Mini-Bosses",
-        "Bosses and Enemies",
+    mergedGuide("bosses", {
+      label: "Bosses",
+      section: "Bosses and Enemies",
+      description:
+        "Every boss in Hollow Knight: Silksong, including the stronger variants you can fight later on.",
+    }),
+    mergedGuide("mini-bosses", {
+      label: "Mini-Bosses",
+      section: "Bosses and Enemies",
+      description:
         "Every Void Mass and every rare tough enemy you need to hunt down in Hollow Knight: Silksong.",
-      ),
       title: "Silksong Void Masses and Mini-Bosses - All Locations",
-    },
-    mergedGuide(
-      "wishes",
-      "Wishes",
-      "Wishes",
-      "Every wish (quest) in Hollow Knight: Silksong, from the main story wishes to the ones posted on the Wishwalls.",
-    ),
-    mergedGuide(
-      "journal",
-      "Hunter's Journal Entries",
-      "Hunter's Journal",
-      "Every creature you can record in the Hunter's Journal, in the order they appear in the game.",
-    ),
-    mergedGuide(
-      "reelbugs",
-      "Reelbugs",
-      "Reelbugs",
-      "Every reelbug you can catch with the Linecaster in Hollow Knight: Silksong, and where to find it.",
-    ),
+    }),
+    mergedGuide("wishes", {
+      label: "Wishes",
+      section: "Wishes",
+      description:
+        "Every wish (quest) in Hollow Knight: Silksong, from the main story wishes to the ones posted on the Wishwalls.",
+    }),
+    mergedGuide("journal", {
+      label: "Hunter's Journal Entries",
+      section: "Hunter's Journal",
+      description:
+        "Every creature you can record in the Hunter's Journal, in the order they appear in the game.",
+    }),
+    mergedGuide("reelbugs", {
+      label: "Reelbugs",
+      section: "Reelbugs",
+      description:
+        "Every reelbug you can catch with the Linecaster in Hollow Knight: Silksong, and where to find it.",
+    }),
     ...singleCategoryGuides("completion", "Collectibles and World"),
   ];
 

@@ -42,24 +42,17 @@ export function lazy<T>(get: () => T): () => T {
   };
 }
 
-export function getHTMLElements(
-  parentElement: Document | Element,
-  selector: string,
-): readonly Element[] {
-  const nodeListOfElement = parentElement.querySelectorAll(selector);
-
-  // The spread operator does not convert to an array.
-  // eslint-disable-next-line unicorn/prefer-spread
-  return Array.from(nodeListOfElement);
-}
-
 /** Helper function to get elements of a specific type and throw an error if one is not. */
 export function getHTMLElementsOfType<T extends HTMLElement>(
   parentElement: Document | Element,
   selector: string,
   type: new () => T,
 ): readonly T[] {
-  return getHTMLElements(parentElement, selector).map((element) => {
+  const elements = parentElement.querySelectorAll(selector);
+
+  // The spread operator does not convert to an array.
+
+  return Array.from(elements, (element) => {
     assertIs(
       element,
       type,

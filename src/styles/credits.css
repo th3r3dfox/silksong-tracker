@@ -108,7 +108,6 @@
   color: var(--ink-2);
   font-family: var(--font-body);
   font-size: 0.9rem;
-  cursor: var(--cursor-image), pointer;
 }
 
 .credit-faq details p {

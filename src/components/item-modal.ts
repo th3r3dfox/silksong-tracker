@@ -127,11 +127,7 @@ export function showItemModal(item: Item): void {
     createElement("p", "info-description", item.description),
   ];
 
-  if (
-    item.type === "journal"
-    && item.hornetDescription !== undefined
-    && item.hornetDescription.trim() !== ""
-  ) {
+  if (item.type === "journal" && item.hornetDescription !== undefined) {
     children.push(
       createImage(
         getAssetSrc("ui/divider_journal.png"),

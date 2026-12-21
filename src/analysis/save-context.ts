@@ -1,7 +1,16 @@
 import type { ReadonlyRecord } from "complete-common";
 import type { ObjectWithSavedData, SilksongSave } from "../save-parser.ts";
-import type { SceneValues } from "./scene-values.ts";
-import { indexSceneList } from "./scene-values.ts";
+
+interface SceneList<T> {
+  readonly serializedList: ReadonlyArray<{
+    readonly SceneName: string;
+    readonly ID: string;
+    readonly Value: T;
+  }>;
+}
+
+/** The values of a scene list, by scene and ID. */
+type SceneValues<T> = ReadonlyMap<string, ReadonlyMap<string, T>>;
 
 /** The data of each entry of one or more `savedData` lists, by name. */
 type SavedData = ReadonlyMap<string, ReadonlyRecord<string, unknown>>;
@@ -39,6 +48,21 @@ function indexByName<Entry extends { readonly Name: string }, Value>(
   }
 
   return index;
+}
+
+/** Like the game, the last entry wins when one is listed twice. */
+function indexSceneList<T>(list: SceneList<T>): SceneValues<T> {
+  const values = new Map<string, Map<string, T>>();
+  for (const { SceneName, ID, Value } of list.serializedList) {
+    let sceneValues = values.get(SceneName);
+    if (sceneValues === undefined) {
+      sceneValues = new Map();
+      values.set(SceneName, sceneValues);
+    }
+    sceneValues.set(ID, Value);
+  }
+
+  return values;
 }
 
 /** Lists that are missing from older saves are treated as empty. */

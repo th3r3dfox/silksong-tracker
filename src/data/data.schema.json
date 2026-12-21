@@ -1191,6 +1191,7 @@
                       "type": "string"
                     },
                     "hornetDescription": {
+                      "minLength": 1,
                       "type": "string"
                     },
                     "icon": {

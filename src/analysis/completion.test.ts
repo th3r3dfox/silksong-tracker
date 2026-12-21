@@ -28,7 +28,7 @@ describe("getCategoryCompletion", () => {
       completionItemsNeeded: 4,
       completionPercent: 1,
     };
-    const obtained = new Set(shards.slice(0, 5));
+    const obtained = new Set(shards);
 
     expect(
       getCategoryCompletion(category, shards, (item) => obtained.has(item)),

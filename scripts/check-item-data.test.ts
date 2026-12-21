@@ -26,65 +26,46 @@ function getDataFile(items: readonly unknown[]) {
   };
 }
 
+/** Checks a file with one item, with some of the fields of `ITEM` replaced. */
+function checkItem(overrides: Readonly<Record<string, unknown>>) {
+  return checkDataFile(
+    getDataFile([
+      {
+        ...ITEM,
+        ...overrides,
+      },
+    ]),
+    FILE_PATH,
+  );
+}
+
 describe("checkDataFile", () => {
   test("returns the items of a valid file", () => {
     expect(checkDataFile(getDataFile([ITEM]), FILE_PATH)).toStrictEqual([ITEM]);
   });
 
   test("throws for a file that does not match the schema", () => {
-    expect(() =>
-      checkDataFile(
-        getDataFile([
-          {
-            ...ITEM,
-            act: 4,
-          },
-        ]),
-        FILE_PATH,
-      ),
-    ).toThrow("does not match the data schema");
+    expect(() => checkItem({ act: 4 })).toThrow(
+      "does not match the data schema",
+    );
   });
 
   test("throws for whitespace around a value", () => {
-    expect(() =>
-      checkDataFile(
-        getDataFile([
-          {
-            ...ITEM,
-            label: "Relic ",
-          },
-        ]),
-        FILE_PATH,
-      ),
-    ).toThrow('Property "categories.0.items.0.label" has leading');
+    expect(() => checkItem({ label: "Relic " })).toThrow(
+      'Property "categories.0.items.0.label" has leading',
+    );
   });
 
   test("throws for a description that does not end with a period", () => {
-    expect(() =>
-      checkDataFile(
-        getDataFile([
-          {
-            ...ITEM,
-            description: "Found in a chest",
-          },
-        ]),
-        FILE_PATH,
-      ),
-    ).toThrow("does not end with a period");
+    expect(() => checkItem({ description: "Found in a chest" })).toThrow(
+      "does not end with a period",
+    );
   });
 
   test("throws for a description that is not a string", () => {
-    expect(() =>
-      checkDataFile(
-        getDataFile([
-          {
-            ...ITEM,
-            description: 1,
-          },
-        ]),
-        FILE_PATH,
-      ),
-    ).toThrow('Property "categories.0.items.0.description" is not a string');
+    expect(() => checkItem({ description: 1 })).toThrow(
+      'Property "categories.0.items.0.description" is not a string',
+    );
   });
 
   test("throws for an ID that is used twice", () => {

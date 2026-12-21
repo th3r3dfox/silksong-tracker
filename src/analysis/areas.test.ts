@@ -1,6 +1,7 @@
 import { describe, expect, test } from "vitest";
 import { AREAS, getItemArea } from "./areas.ts";
 import { ALL_ITEMS } from "./items.ts";
+import { findItem } from "./test-fixtures.ts";
 
 describe("getItemArea", () => {
   test("every area is one of the Rooms list areas", () => {
@@ -13,15 +14,10 @@ describe("getItemArea", () => {
   });
 
   test("uses the area of the item's room", () => {
-    const item = ALL_ITEMS.find(
-      (element) =>
-        element.type !== "sceneVisited"
-        && "scene" in element
-        && element.scene === "Bone_East_08",
+    const item = findItem(
+      "geoRock",
+      (element) => element.scene === "Bone_East_08",
     );
-    expect(item).toBeDefined();
-    if (item !== undefined) {
-      expect(getItemArea(item)).toBe("Far Fields");
-    }
+    expect(getItemArea(item)).toBe("Far Fields");
   });
 });

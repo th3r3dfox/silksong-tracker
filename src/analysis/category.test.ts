@@ -1,26 +1,25 @@
 import { describe, expect, test } from "vitest";
-import type { Item } from "../types/Item.ts";
+import { ACTS } from "../types/Act.ts";
 import { matchesMode } from "./analyze-save.ts";
 import { getCategoryView } from "./category.ts";
 import { analysisWith, flagItem } from "./test-fixtures.ts";
 
 const ALL_ACTS = {
-  acts: [1, 2, 3],
+  acts: ACTS,
   showMissingOnly: false,
 } as const;
 const MISSING_ONLY = {
-  acts: [1, 2, 3],
+  acts: ACTS,
   showMissingOnly: true,
 } as const;
 
 describe("getCategoryView", () => {
   const a = flagItem("a");
   const b = flagItem("b");
-  const upgrade = {
-    ...flagItem("upgrade"),
+  const upgrade = flagItem("upgrade", {
     type: "tool",
     upgradeOf: "a",
-  } as Item;
+  });
 
   test("counts obtained items and skips tool upgrades in the total", () => {
     const analysis = analysisWith([
@@ -64,10 +63,7 @@ describe("getCategoryView", () => {
   });
 
   test("keeps an item that counts as obtained but is not done as a card", () => {
-    const relic = {
-      ...flagItem("relic"),
-      type: "relic",
-    } as Item;
+    const relic = flagItem("relic", { type: "relic" });
     const analysis = analysisWith([[relic, "inProgress", true]]);
     const view = getCategoryView(analysis, [relic], ALL_ACTS);
     expect(view).toMatchObject({
@@ -118,10 +114,10 @@ describe("getCategoryView", () => {
     });
 
     test("hide the other items in missing-only mode, even when the act filter hides the obtained one", () => {
-      const firstInAct2 = {
-        ...first,
+      const firstInAct2 = flagItem("first", {
         act: 2,
-      } as Item;
+        group: "g",
+      });
       const view = getCategoryView(
         analysisWith([
           [firstInAct2, "done"],
@@ -137,10 +133,10 @@ describe("getCategoryView", () => {
     });
 
     test("leave the other items out of the total when the act filter hides the obtained one", () => {
-      const firstInAct2 = {
-        ...first,
+      const firstInAct2 = flagItem("first", {
         act: 2,
-      } as Item;
+        group: "g",
+      });
       const view = getCategoryView(
         analysisWith([
           [firstInAct2, "done"],

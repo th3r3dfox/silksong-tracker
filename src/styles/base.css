@@ -1,27 +1,13 @@
-.toast {
-  position: fixed;
-  bottom: 20px;
-  left: 50%;
-  transform: translateX(-50%);
-  background: var(--grey-3);
-  color: var(--ink-1);
-  padding: 10px 18px;
-  border-radius: 6px;
-  font-size: 0.9rem;
-  z-index: var(--z-toast);
-  box-shadow: 0 0 6px rgba(0, 0, 0, 0.3);
-}
-
 :root {
   --cursor-image: url("/assets/misc/Cursor_32px.png") 8 8;
-
-  --radius-lg: 12px;
-  --radius-sm: 10px;
-  --radius-xs: 8px;
 
   --sidebar-width: 220px;
   --toc-width: 310px;
   --topbar-height: 44px;
+
+  --scrollbar-track: #111;
+  --scrollbar-thumb: #555;
+  --scrollbar-thumb-hover: #777;
 
   /* The layers of the page, from back to front. */
   --z-main: 1;
@@ -61,7 +47,10 @@ body {
 
 a,
 button,
-select {
+select,
+summary,
+label:has(input),
+input[type="checkbox"] {
   cursor: var(--cursor-image), pointer;
 }
 
@@ -132,7 +121,6 @@ a:hover,
 
 input[type="checkbox"] {
   accent-color: var(--accent);
-  cursor: var(--cursor-image), pointer;
   width: 16px;
   height: 16px;
   border-radius: 3px;

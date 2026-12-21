@@ -3,7 +3,6 @@ import { copyToClipboard } from "../app/clipboard.ts";
 import { getHTMLElementsOfType, lazyHTMLElement } from "../app/elements.ts";
 import { getDroppedFileHandle } from "../app/file-system-access.ts";
 import { getDropzone } from "../app/page-elements.ts";
-import { showToast } from "../app/toast.ts";
 import {
   loadDroppedFile,
   loadUnwatchedFile,
@@ -11,19 +10,6 @@ import {
 } from "./save-file-watcher.ts";
 
 const getFileInput = lazyHTMLElement("file-input", HTMLInputElement);
-
-/** Keyed by the `data-platform` attribute of the buttons. */
-const SAVE_PATHS: ReadonlyMap<string, string> = new Map([
-  ["linux", "~/.config/unity3d/Team Cherry/Hollow Knight Silksong"],
-  ["mac", "~/Library/Application Support/unity.Team-Cherry.Silksong"],
-  [
-    "windows",
-    String.raw`%USERPROFILE%\AppData\LocalLow\Team Cherry\Hollow Knight Silksong`,
-  ],
-]);
-
-const STEAM_CLOUD_URL =
-  "https://store.steampowered.com/account/remotestorageapp/?appid=1030300";
 
 export function initUploadModal(): void {
   initDropzone();
@@ -43,23 +29,24 @@ function initDropzone() {
     openFilePicker();
   });
 
-  for (const type of ["dragenter", "dragover"]) {
-    dropzone.addEventListener(type, (e) => {
-      e.preventDefault();
-      e.stopPropagation();
-      dropzone.classList.add("dragover");
+  /** Also stops the browser from opening the file. */
+  const setDragOver = (event: DragEvent, isOver: boolean) => {
+    event.preventDefault();
+    event.stopPropagation();
+    dropzone.classList.toggle("dragover", isOver);
+  };
+
+  for (const type of ["dragenter", "dragover"] as const) {
+    dropzone.addEventListener(type, (dragEvent) => {
+      setDragOver(dragEvent, true);
     });
   }
-  dropzone.addEventListener("dragleave", (e) => {
-    e.preventDefault();
-    e.stopPropagation();
-    dropzone.classList.remove("dragover");
+  dropzone.addEventListener("dragleave", (dragEvent) => {
+    setDragOver(dragEvent, false);
   });
 
   dropzone.addEventListener("drop", (dragEvent) => {
-    dragEvent.preventDefault();
-    dragEvent.stopPropagation();
-    dropzone.classList.remove("dragover");
+    setDragOver(dragEvent, false);
 
     const { dataTransfer } = dragEvent;
     if (dataTransfer === null) {
@@ -98,28 +85,19 @@ function initFileInput() {
   globalThis.addEventListener("focus", refreshCursor);
 }
 
-/** Each button copies the path of the saves on a platform, or opens the Steam Cloud page. */
+/** Each button copies the path of the saves on a platform, from its `data-path` attribute. */
 function initPlatformButtons() {
-  const pills = getHTMLElementsOfType(
+  const buttons = getHTMLElementsOfType(
     document,
-    ".pill[data-platform]",
+    ".pill[data-path]",
     HTMLButtonElement,
   );
-  for (const btn of pills) {
-    btn.addEventListener("click", () => {
-      const platform = btn.dataset["platform"] ?? "";
-      if (platform === "steam-cloud") {
-        globalThis.open(STEAM_CLOUD_URL, "_blank", "noopener");
-        return;
-      }
-
-      const path = SAVE_PATHS.get(platform);
-      if (path === undefined) {
-        showToast(`No path available for: ${platform}`);
-        return;
-      }
-
-      copyToClipboard(path, "Path copied to clipboard!");
+  for (const button of buttons) {
+    button.addEventListener("click", () => {
+      copyToClipboard(
+        button.dataset["path"] ?? "",
+        "Path copied to clipboard!",
+      );
     });
   }
 }

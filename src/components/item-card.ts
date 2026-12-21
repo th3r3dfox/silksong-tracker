@@ -80,7 +80,6 @@ function createInfoButton(item: Item): HTMLButtonElement {
 /** The icons in the corners of a card, and how much the item adds to the completion percentage. */
 function createBadges({
   item,
-  excludedByGroup,
   outOfReach,
 }: CategoryCard): readonly HTMLSpanElement[] {
   const badges: HTMLSpanElement[] = [];
@@ -115,7 +114,7 @@ function createBadges({
     );
   }
 
-  if (outOfReach && !excludedByGroup) {
+  if (outOfReach) {
     badges.push(
       createBadge(
         "out-of-reach-icon",
@@ -143,10 +142,10 @@ export function createItemCard(
   card: CategoryCard,
   options: CardOptions,
 ): HTMLDivElement {
-  const { item, result, excludedByGroup, outOfReach } = card;
+  const { item, result, outOfReach } = card;
   const state = getCardState(card, options);
   const div = createElement("div", `item-card ${state}`);
-  div.classList.toggle("out-of-reach", outOfReach && !excludedByGroup);
+  div.classList.toggle("out-of-reach", outOfReach);
 
   const iconPath = getAssetSrc(item.icon);
   const img = createElement("img", "");

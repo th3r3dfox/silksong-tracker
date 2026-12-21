@@ -85,26 +85,31 @@ function renderWorldMapPins() {
 }
 
 function generateFilterCheckboxes(): readonly HTMLInputElement[] {
-  getMapFilters().replaceChildren();
-
   const uniqueCategories = new Set<string>();
-
   for (const item of UNIQUE_ITEMS) {
     if (item.mapCategory !== undefined) {
       uniqueCategories.add(item.mapCategory);
     }
   }
 
-  return [...uniqueCategories].map((category) => {
+  const inputs = [...uniqueCategories].map((category) => {
     const input = createElement("input", "");
     input.type = "checkbox";
     input.value = category;
     input.checked = true;
-
-    const text = createElement("span", "", formatSlug(category));
-    getMapFilters().append(createElement("label", "filter-item", input, text));
     return input;
   });
+  getMapFilters().replaceChildren(
+    ...inputs.map((input) =>
+      createElement(
+        "label",
+        "filter-item",
+        input,
+        createElement("span", "", formatSlug(input.value)),
+      ),
+    ),
+  );
+  return inputs;
 }
 
 function onPinClick(event: MouseEvent) {
