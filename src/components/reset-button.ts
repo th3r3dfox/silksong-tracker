@@ -6,7 +6,7 @@ import {
   isManualMode,
 } from "../app/manual-marks.ts";
 import { getLoadedSave } from "../app/save-store.ts";
-import { showToast } from "../app/utils.ts";
+import { showToast } from "../app/toast.ts";
 import { clearSaveFile } from "./save-file-watcher.ts";
 
 const getResetButton = lazyHTMLElement("clear-data-btn", HTMLButtonElement);

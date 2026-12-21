@@ -5,7 +5,7 @@ import { refreshProgress } from "./events.ts";
 import { getMainElement } from "./page-elements.ts";
 import type { LoadedSave } from "./save-store.ts";
 import { setLoadedSave } from "./save-store.ts";
-import { showToast } from "./utils.ts";
+import { showToast } from "./toast.ts";
 
 type SaveFileResult =
   | { readonly save: LoadedSave; readonly error?: undefined }

@@ -1,5 +1,5 @@
+import { runInBackground } from "../app/async.ts";
 import { onRenderRequested } from "../app/events.ts";
-import { runInBackground } from "../app/utils.ts";
 import { updateTabMap } from "./map.ts";
 import type { Tab } from "./navigation.ts";
 import { getActiveTab } from "./navigation.ts";

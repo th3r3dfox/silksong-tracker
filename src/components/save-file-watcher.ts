@@ -2,6 +2,7 @@
 // again later. This is used to reload the save with one click (even after the page is reopened) and
 // to update the progress automatically whenever the game writes the save.
 
+import { runInBackground } from "../app/async.ts";
 import { lazyHTMLElement } from "../app/elements.ts";
 import {
   deleteStoredSaveFileHandle,
@@ -16,7 +17,7 @@ import {
   pickSaveFileHandle,
 } from "../app/file-system-access.ts";
 import { clearLoadedSave, readSaveFile, showSave } from "../app/save-data.ts";
-import { runInBackground, showToast } from "../app/utils.ts";
+import { showToast } from "../app/toast.ts";
 import { uploadSaveFile } from "./upload-save-file.ts";
 
 const getReloadSaveButton = lazyHTMLElement("reload-save", HTMLButtonElement);

@@ -1,4 +1,4 @@
-import { runInBackground } from "./utils.ts";
+import { runInBackground } from "./async.ts";
 
 export const POLL_INTERVAL_MS = 2000;
 

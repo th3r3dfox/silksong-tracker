@@ -1,7 +1,8 @@
+import { runInBackground } from "../app/async.ts";
 import { getHTMLElementsOfType, lazyHTMLElement } from "../app/elements.ts";
 import { getDroppedFileHandle } from "../app/file-system-access.ts";
 import { getDropzone } from "../app/page-elements.ts";
-import { copyToClipboard, runInBackground, showToast } from "../app/utils.ts";
+import { copyToClipboard, showToast } from "../app/toast.ts";
 import {
   loadDroppedFile,
   loadUnwatchedFile,
@@ -95,7 +96,7 @@ function initFileInput() {
   for (const type of ["change", "cancel"]) {
     fileInput.addEventListener(type, refreshCursor);
   }
-  window.addEventListener("focus", refreshCursor);
+  globalThis.addEventListener("focus", refreshCursor);
 }
 
 /** Each button copies the path of the saves on a platform, or opens the Steam Cloud page. */
@@ -109,7 +110,7 @@ function initPlatformButtons() {
     btn.addEventListener("click", () => {
       const platform = btn.dataset["platform"] ?? "";
       if (platform === "steam-cloud") {
-        window.open(STEAM_CLOUD_URL, "_blank", "noopener");
+        globalThis.open(STEAM_CLOUD_URL, "_blank", "noopener");
         return;
       }
 
@@ -119,10 +120,7 @@ function initPlatformButtons() {
         return;
       }
 
-      runInBackground(
-        copyToClipboard(path, "Path copied to clipboard!"),
-        "Failed to copy to the clipboard",
-      );
+      copyToClipboard(path, "Path copied to clipboard!");
     });
   }
 }

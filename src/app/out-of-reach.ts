@@ -1,9 +1,9 @@
 import type { SaveAnalysis } from "../analysis/analyze-save.ts";
 import type { getOutOfReachItemKeys } from "../analysis/reachability.ts";
 import { getActiveAnalysis } from "./active-analysis.ts";
+import { runInBackground } from "./async.ts";
 import { notifyReachabilityLoaded } from "./events.ts";
 import { getLoadedSave } from "./save-store.ts";
-import { runInBackground } from "./utils.ts";
 
 /** The logic is large, so it is only downloaded once there is progress to show. */
 let getKeys: typeof getOutOfReachItemKeys | undefined;

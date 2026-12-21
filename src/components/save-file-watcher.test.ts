@@ -39,8 +39,10 @@ vi.mock("../app/save-data.ts", () => ({
   readSaveFile: mocks.readSaveFile,
   showSave: mocks.showSave,
 }));
-vi.mock("../app/utils.ts", () => ({
+vi.mock("../app/async.ts", () => ({
   runInBackground: async (promise: Promise<unknown>) => await promise,
+}));
+vi.mock("../app/toast.ts", () => ({
   showToast: mocks.showToast,
 }));
 vi.mock("./upload-save-file.ts", () => ({

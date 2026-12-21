@@ -3,7 +3,7 @@ import type * as monaco from "monaco-editor";
 import { createElement, getHTMLElement } from "../app/elements.ts";
 import type { LoadedSave } from "../app/save-store.ts";
 import { getLoadedSave } from "../app/save-store.ts";
-import { copyToClipboard, runInBackground, showToast } from "../app/utils.ts";
+import { copyToClipboard, showToast } from "../app/toast.ts";
 
 const rawSaveDataCopy = getHTMLElement("raw-save-data-copy");
 const rawSaveJsonDataDownload = getHTMLElement("raw-save-json-data-download");
@@ -41,10 +41,7 @@ export function initRawSaveData(): void {
       return;
     }
 
-    runInBackground(
-      copyToClipboard(json, "JSON copied to clipboard."),
-      "Failed to copy to the clipboard",
-    );
+    copyToClipboard(json, "JSON copied to clipboard.");
   });
 
   rawSaveJsonDataDownload.addEventListener("click", () => {

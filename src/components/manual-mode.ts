@@ -1,7 +1,7 @@
 import { lazyHTMLElement } from "../app/elements.ts";
 import { refreshProgress } from "../app/events.ts";
 import { copySaveProgressToMarks, setManualMode } from "../app/manual-marks.ts";
-import { showToast } from "../app/utils.ts";
+import { showToast } from "../app/toast.ts";
 import { initStoredCheckbox } from "./stored-checkbox.ts";
 
 const getManualModeCheckbox = lazyHTMLElement("manual-mode", HTMLInputElement);
