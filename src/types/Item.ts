@@ -93,13 +93,51 @@ const itemCheck = z
   ])
   .readonly();
 
-const secrets = z.array(z.string()).readonly();
+/** A position in a room or an image, as a fraction of its size from the top left. */
+const fraction = z.number().min(0).max(1);
+
+const roomPosition = z
+  .strictObject({
+    x: fraction,
+    y: fraction,
+  })
+  .readonly();
+
+const secretArea = z
+  .strictObject({
+    /** The ID of the "Remasker" objects of the area, which the save stores. */
+    id: z.string(),
+
+    /** Where each object with this ID is in the room. Revealing one reveals all of them. */
+    positions: z.array(roomPosition).min(1).readonly(),
+  })
+  .readonly();
+
+/** A secret area of a room. */
+export type SecretArea = z.infer<typeof secretArea>;
+
+const imageArea = z
+  .strictObject({
+    height: z.number().positive(),
+    width: z.number().positive(),
+    x: z.number(),
+    y: z.number(),
+  })
+  .readonly();
+
+/** The part of an image that a room covers, as fractions of the image's size. */
+export type ImageArea = z.infer<typeof imageArea>;
 
 const sceneVisitedItem = sceneVisitedCheck.extend({
   ...itemBase,
 
-  /** IDs of the secret areas ("Remasker" objects) inside this room. */
-  secrets: secrets.optional(),
+  /**
+   * The part of the icon that the room covers, the same way the game places its compass on the map.
+   * Only set when the icon is the room's own map piece, so that secret areas can be marked on it.
+   */
+  iconRoomArea: imageArea.optional(),
+
+  secrets: z.array(secretArea).readonly().optional(),
 });
 
 const anyOfItem = z.strictObject({

@@ -123,7 +123,7 @@ function getSecretAreas(
     return [];
   }
 
-  return item.secrets.map((id) => ({
+  return item.secrets.map(({ id }) => ({
     found: isSceneBoolSet(save, item.scene, id),
     id,
   }));

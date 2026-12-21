@@ -8,7 +8,12 @@ import {
   whenImageLoaded,
 } from "../app/elements.ts";
 import { getAssetSrc, getPositionMap, getWorldMapSrc } from "../asset-paths.ts";
-import type { Item, MapPosition } from "../types/Item.ts";
+import type {
+  ImageArea,
+  Item,
+  MapPosition,
+  SecretArea,
+} from "../types/Item.ts";
 import { markAsItemIcon } from "./icon-fallback.ts";
 import { createMapPin } from "./map-pin.ts";
 import { initModal, showModal } from "./modal.ts";
@@ -36,25 +41,95 @@ function createItemImage(src: string, label: string) {
   return img;
 }
 
-function createSecretAreas(item: Item): readonly HTMLElement[] {
+type RoomPosition = SecretArea["positions"][number];
+
+const PLACE_LIST_FORMAT = new Intl.ListFormat("en-GB", { type: "conjunction" });
+
+/** Describes a position in a room in words, such as "top left" or "centre". */
+function describeRoomPosition({ x, y }: RoomPosition): string {
+  const words: string[] = [];
+  if (y < 1 / 3) {
+    words.push("top");
+  } else if (y > 2 / 3) {
+    words.push("bottom");
+  }
+  if (x < 1 / 3) {
+    words.push("left");
+  } else if (x > 2 / 3) {
+    words.push("right");
+  }
+
+  return words.length === 0 ? "centre" : words.join(" ");
+}
+
+function describeSecretArea(secret: SecretArea): string {
+  const places = new Set(secret.positions.map(describeRoomPosition));
+  return `${PLACE_LIST_FORMAT.format(places)} of the room`;
+}
+
+function getSecretAreas(
+  item: Item,
+): ReadonlyArray<{ readonly found: boolean; readonly secret: SecretArea }> {
+  if (item.type !== "sceneVisited" || item.secrets === undefined) {
+    return [];
+  }
+
   const { secrets } = getItemResultIn(getActiveAnalysis(), item);
+  return item.secrets.map((secret, index) => ({
+    found: secrets[index]?.found ?? false,
+    secret,
+  }));
+}
+
+function createSecretAreas(item: Item): readonly HTMLElement[] {
+  const secrets = getSecretAreas(item);
   if (secrets.length === 0) {
     return [];
   }
 
   const found = secrets.filter((secret) => secret.found).length;
-  const rows = secrets.map((secret, index) =>
+  const rows = secrets.map(({ found: isFound, secret }, index) =>
     createElement(
       "li",
-      secret.found ? "secret-found" : "secret-missing",
-      `${secret.found ? "\u{2713}" : "\u{2717}"} Secret area ${index + 1}`,
+      isFound ? "secret-found" : "secret-missing",
+      `${isFound ? "\u{2713}" : "\u{2717}"} Secret area ${index + 1}: ${describeSecretArea(secret)}`,
     ),
   );
 
   return [
     createExtra("Secret areas", `${found}/${secrets.length} revealed`),
+    createElement(
+      "p",
+      "secret-hint",
+      "A secret area is a part of the room hidden behind a wall that looks solid. Walk into it to reveal it.",
+    ),
     createElement("ul", "secret-list", ...rows),
   ];
+}
+
+/** The room image with a numbered marker on each secret area. */
+function createRoomImage(
+  item: Item,
+  src: string,
+  area: ImageArea,
+): HTMLElement {
+  const img = createImage(src, "info-room-image", item.label);
+  markAsItemIcon(img);
+
+  const markers = getSecretAreas(item).flatMap(({ found, secret }, index) =>
+    secret.positions.map((position) => {
+      const marker = createElement(
+        "span",
+        found ? "secret-marker secret-found" : "secret-marker secret-missing",
+        String(index + 1),
+      );
+      marker.style.left = `${(area.x + position.x * area.width) * 100}%`;
+      marker.style.top = `${(area.y + position.y * area.height) * 100}%`;
+      return marker;
+    }),
+  );
+
+  return createElement("div", "info-room-image-wrapper", img, ...markers);
 }
 
 function createMapViewer(
@@ -122,7 +197,11 @@ function createMapEmbed(mapSrc: string): HTMLElement {
 export function showItemModal(item: Item): void {
   const pinIconSrc = getAssetSrc(item.icon);
   const children: Array<Node | string> = [
-    createItemImage(pinIconSrc, item.label),
+    item.type === "sceneVisited"
+    && item.iconRoomArea !== undefined
+    && item.secrets !== undefined
+      ? createRoomImage(item, pinIconSrc, item.iconRoomArea)
+      : createItemImage(pinIconSrc, item.label),
     createElement("h2", "info-title", item.label),
     createElement("p", "info-description", item.description),
   ];

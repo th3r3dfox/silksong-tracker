@@ -211,7 +211,7 @@ function setItemState(save: SaveBuilder, item: Item, random: () => number) {
         for (const secret of item.secrets) {
           save.persistentBools.push({
             SceneName: item.scene,
-            ID: secret,
+            ID: secret.id,
             Value: random() < 0.7,
           });
         }

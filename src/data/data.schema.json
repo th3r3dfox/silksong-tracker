@@ -395,6 +395,28 @@
                       "minLength": 1,
                       "type": "string"
                     },
+                    "iconRoomArea": {
+                      "additionalProperties": false,
+                      "properties": {
+                        "height": {
+                          "exclusiveMinimum": 0,
+                          "type": "number"
+                        },
+                        "width": {
+                          "exclusiveMinimum": 0,
+                          "type": "number"
+                        },
+                        "x": {
+                          "type": "number"
+                        },
+                        "y": {
+                          "type": "number"
+                        }
+                      },
+                      "readOnly": true,
+                      "required": ["height", "width", "x", "y"],
+                      "type": "object"
+                    },
                     "id": {
                       "type": "string"
                     },
@@ -439,7 +461,38 @@
                     },
                     "secrets": {
                       "items": {
-                        "type": "string"
+                        "additionalProperties": false,
+                        "properties": {
+                          "id": {
+                            "type": "string"
+                          },
+                          "positions": {
+                            "items": {
+                              "additionalProperties": false,
+                              "properties": {
+                                "x": {
+                                  "maximum": 1,
+                                  "minimum": 0,
+                                  "type": "number"
+                                },
+                                "y": {
+                                  "maximum": 1,
+                                  "minimum": 0,
+                                  "type": "number"
+                                }
+                              },
+                              "readOnly": true,
+                              "required": ["x", "y"],
+                              "type": "object"
+                            },
+                            "minItems": 1,
+                            "readOnly": true,
+                            "type": "array"
+                          }
+                        },
+                        "readOnly": true,
+                        "required": ["id", "positions"],
+                        "type": "object"
                       },
                       "readOnly": true,
                       "type": "array"

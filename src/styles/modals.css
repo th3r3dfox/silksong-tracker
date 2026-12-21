@@ -228,6 +228,41 @@
   object-position: bottom center;
 }
 
+.info-room-image-wrapper {
+  position: relative;
+  width: fit-content;
+  margin: 0 auto 18px;
+}
+
+.info-room-image {
+  display: block;
+  max-width: 100%;
+  max-height: 160px;
+}
+
+.secret-marker {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  min-width: 20px;
+  height: 20px;
+  padding: 0 4px;
+  border: 2px solid currentcolor;
+  border-radius: 10px;
+  background: var(--grey-1);
+  font-family: sans-serif;
+  font-size: 0.75rem;
+  font-weight: bold;
+  line-height: 16px;
+  text-align: center;
+  pointer-events: none;
+}
+
+.secret-hint {
+  color: var(--ink-2);
+  font-size: 0.85rem;
+  margin: 0 0 6px;
+}
+
 .secret-list {
   margin: 0.25rem 0 0.75rem;
   padding-left: 0;
