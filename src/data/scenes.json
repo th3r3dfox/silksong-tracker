@@ -18,15 +18,6 @@
           "scene": "Tut_01",
           "secrets": [
             {
-              "id": "Remasker New",
-              "positions": [
-                {
-                  "x": 0.186,
-                  "y": 0.424
-                }
-              ]
-            },
-            {
               "id": "Remasker New (1)",
               "positions": [
                 {
@@ -67,15 +58,6 @@
           },
           "scene": "Tut_02",
           "secrets": [
-            {
-              "id": "Remasker New",
-              "positions": [
-                {
-                  "x": 0.143,
-                  "y": 0.698
-                }
-              ]
-            },
             {
               "id": "Remasker",
               "positions": [
@@ -192,17 +174,6 @@
             "y": 0.711
           },
           "scene": "Bonetown",
-          "secrets": [
-            {
-              "id": "Remasker New (1)",
-              "positions": [
-                {
-                  "x": 0.694,
-                  "y": 0.089
-                }
-              ]
-            }
-          ],
           "type": "sceneVisited"
         },
         {
@@ -233,17 +204,6 @@
             "y": 0.718
           },
           "scene": "Bonegrave",
-          "secrets": [
-            {
-              "id": "Remasker New Sharp Ultra",
-              "positions": [
-                {
-                  "x": 0.815,
-                  "y": 0.051
-                }
-              ]
-            }
-          ],
           "type": "sceneVisited"
         },
         {
@@ -259,26 +219,6 @@
             "y": 0.728
           },
           "scene": "Chapel_Wanderer",
-          "secrets": [
-            {
-              "id": "Remasker New",
-              "positions": [
-                {
-                  "x": 0.544,
-                  "y": 0.367
-                }
-              ]
-            },
-            {
-              "id": "Remasker New Sharp",
-              "positions": [
-                {
-                  "x": 0.441,
-                  "y": 0.492
-                }
-              ]
-            }
-          ],
           "type": "sceneVisited"
         },
         {
@@ -330,12 +270,6 @@
           "act": 1,
           "description": "Area: Bone Bottom.",
           "icon": "scenes/bonetown/Mosstown_01.png",
-          "iconRoomArea": {
-            "height": 1.0,
-            "width": 1.0,
-            "x": 0.0,
-            "y": 0.0
-          },
           "id": "scene-mosstown-01",
           "label": "Mosshome Middle (Mosstown_01)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -345,17 +279,6 @@
             "y": 0.669
           },
           "scene": "Mosstown_01",
-          "secrets": [
-            {
-              "id": "Remasker New (1)",
-              "positions": [
-                {
-                  "x": 0.335,
-                  "y": 0.165
-                }
-              ]
-            }
-          ],
           "type": "sceneVisited"
         },
         {
@@ -371,17 +294,6 @@
             "y": 0.654
           },
           "scene": "Mosstown_02",
-          "secrets": [
-            {
-              "id": "Remasker New Sharp",
-              "positions": [
-                {
-                  "x": 0.184,
-                  "y": 0.137
-                }
-              ]
-            }
-          ],
           "type": "sceneVisited"
         },
         {
@@ -660,12 +572,6 @@
           "act": 1,
           "description": "Area: The Marrow.",
           "icon": "scenes/marrow/Bone_15.png",
-          "iconRoomArea": {
-            "height": 1.0,
-            "width": 1.0,
-            "x": 0.0,
-            "y": 0.0
-          },
           "id": "scene-bone-15",
           "label": "The Marrow Skull Tyrant Arena (Bone_15)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -675,26 +581,6 @@
             "y": 0.694
           },
           "scene": "Bone_15",
-          "secrets": [
-            {
-              "id": "Remasker New",
-              "positions": [
-                {
-                  "x": 0.562,
-                  "y": 1
-                }
-              ]
-            },
-            {
-              "id": "Remasker New (1)",
-              "positions": [
-                {
-                  "x": 0.625,
-                  "y": 0.405
-                }
-              ]
-            }
-          ],
           "type": "sceneVisited"
         },
         {
@@ -716,12 +602,6 @@
           "act": 1,
           "description": "Area: The Marrow.",
           "icon": "scenes/marrow/Bone_07.png",
-          "iconRoomArea": {
-            "height": 1.0,
-            "width": 0.998,
-            "x": 0.0,
-            "y": 0.0
-          },
           "id": "scene-bone-07",
           "label": "The Marrow Lower Pogo (Bone_07)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -731,17 +611,6 @@
             "y": 0.669
           },
           "scene": "Bone_07",
-          "secrets": [
-            {
-              "id": "Remasker New (2)",
-              "positions": [
-                {
-                  "x": 0.226,
-                  "y": 0.846
-                }
-              ]
-            }
-          ],
           "type": "sceneVisited"
         },
         {
@@ -905,12 +774,6 @@
           "act": 1,
           "description": "Area: Deep Docks.",
           "icon": "scenes/deepdocks/Bone_East_04b.png",
-          "iconRoomArea": {
-            "height": 1.0202,
-            "width": 1.0152,
-            "x": 0.0,
-            "y": 0.0
-          },
           "id": "scene-dock-boneeast04b",
           "label": "Is this still Deep Docks? West (Bone_East_04b)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -920,17 +783,6 @@
             "y": 0.686
           },
           "scene": "Bone_East_04b",
-          "secrets": [
-            {
-              "id": "Remasker New",
-              "positions": [
-                {
-                  "x": 0.125,
-                  "y": 0.24
-                }
-              ]
-            }
-          ],
           "type": "sceneVisited"
         },
         {
@@ -1083,15 +935,6 @@
           "scene": "Room_Forge",
           "secrets": [
             {
-              "id": "Inverse Remasker",
-              "positions": [
-                {
-                  "x": 0.209,
-                  "y": 0.73
-                }
-              ]
-            },
-            {
               "id": "Remasker New",
               "positions": [
                 {
@@ -1212,12 +1055,6 @@
           "act": 1,
           "description": "Area: Deep Docks.",
           "icon": "scenes/deepdocks/Dock_11.png",
-          "iconRoomArea": {
-            "height": 1.0,
-            "width": 1.0,
-            "x": 0.0,
-            "y": 0.0
-          },
           "id": "scene-dock-dock11",
           "label": "Deep Docks Magma Slug Tunnels (Dock_11)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -1227,17 +1064,6 @@
             "y": 0.812
           },
           "scene": "Dock_11",
-          "secrets": [
-            {
-              "id": "Remasker New (1)",
-              "positions": [
-                {
-                  "x": 0.495,
-                  "y": 0.768
-                }
-              ]
-            }
-          ],
           "type": "sceneVisited"
         },
         {
@@ -1313,26 +1139,6 @@
             "y": 0.761
           },
           "scene": "Dock_02b",
-          "secrets": [
-            {
-              "id": "Remasker New",
-              "positions": [
-                {
-                  "x": 0.576,
-                  "y": 0.797
-                }
-              ]
-            },
-            {
-              "id": "Remasker New (1)",
-              "positions": [
-                {
-                  "x": 0.651,
-                  "y": 0.104
-                }
-              ]
-            }
-          ],
           "type": "sceneVisited"
         },
         {
@@ -1378,17 +1184,6 @@
             "y": 0.775
           },
           "scene": "Dock_03c",
-          "secrets": [
-            {
-              "id": "Remasker New",
-              "positions": [
-                {
-                  "x": 0.856,
-                  "y": 0.605
-                }
-              ]
-            }
-          ],
           "type": "sceneVisited"
         }
       ],
@@ -1499,17 +1294,6 @@
             "y": 0.71
           },
           "scene": "Bone_East_07",
-          "secrets": [
-            {
-              "id": "Remasker_Left",
-              "positions": [
-                {
-                  "x": 0.381,
-                  "y": 0.413
-                }
-              ]
-            }
-          ],
           "type": "sceneVisited"
         },
         {
@@ -1652,17 +1436,6 @@
             "y": 0.75
           },
           "scene": "Bone_East_LavaChallenge",
-          "secrets": [
-            {
-              "id": "Remasker New Sharp",
-              "positions": [
-                {
-                  "x": 0.566,
-                  "y": 0.37
-                }
-              ]
-            }
-          ],
           "type": "sceneVisited"
         },
         {
@@ -2091,17 +1864,6 @@
             "y": 0.674
           },
           "scene": "Ant_05b",
-          "secrets": [
-            {
-              "id": "Remasker New (1)",
-              "positions": [
-                {
-                  "x": 1,
-                  "y": 0.504
-                }
-              ]
-            }
-          ],
           "type": "sceneVisited"
         },
         {
@@ -2853,12 +2615,6 @@
           "act": 1,
           "description": "Area: Shellwood.",
           "icon": "scenes/shellwood/Shellwood_01b.png",
-          "iconRoomArea": {
-            "height": 1.0,
-            "width": 1.0,
-            "x": 0.0,
-            "y": 0.0
-          },
           "id": "scene-shellwood-01b",
           "label": "Shellwood Sister Splinter Bench (Shellwood_01b)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -2868,17 +2624,6 @@
             "y": 0.564
           },
           "scene": "Shellwood_01b",
-          "secrets": [
-            {
-              "id": "Remasker New",
-              "positions": [
-                {
-                  "x": 0.847,
-                  "y": 0.316
-                }
-              ]
-            }
-          ],
           "type": "sceneVisited"
         },
         {
@@ -3044,17 +2789,6 @@
             "y": 0.488
           },
           "scene": "Under_27",
-          "secrets": [
-            {
-              "id": "Remasker",
-              "positions": [
-                {
-                  "x": 0.276,
-                  "y": 0.709
-                }
-              ]
-            }
-          ],
           "type": "sceneVisited"
         }
       ],
@@ -3285,25 +3019,6 @@
             "y": 0.558
           },
           "scene": "Belltown_04",
-          "secrets": [
-            {
-              "id": "Remasker New",
-              "positions": [
-                {
-                  "x": 1,
-                  "y": 0.612
-                },
-                {
-                  "x": 0.834,
-                  "y": 0.787
-                },
-                {
-                  "x": 0.979,
-                  "y": 0.583
-                }
-              ]
-            }
-          ],
           "type": "sceneVisited"
         },
         {
@@ -3760,15 +3475,6 @@
                   "y": 0.284
                 }
               ]
-            },
-            {
-              "id": "Remasker New Sharp Ultra (1)",
-              "positions": [
-                {
-                  "x": 0.836,
-                  "y": 0.284
-                }
-              ]
             }
           ],
           "type": "sceneVisited"
@@ -3801,29 +3507,12 @@
             "y": 0.575
           },
           "scene": "Room_CrowCourt_02",
-          "secrets": [
-            {
-              "id": "Remasker New Sharp Ultra",
-              "positions": [
-                {
-                  "x": 0.555,
-                  "y": 0.372
-                }
-              ]
-            }
-          ],
           "type": "sceneVisited"
         },
         {
           "act": 1,
           "description": "Area: Greymoor.",
           "icon": "scenes/Greymoor/Greymoor_22.png",
-          "iconRoomArea": {
-            "height": 1.0,
-            "width": 1.0248,
-            "x": -0.0124,
-            "y": 0.0
-          },
           "id": "scene-greymoor-22",
           "label": "Greymoor Weaver Shrine (Greymoor_22)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -3833,26 +3522,6 @@
             "y": 0.513
           },
           "scene": "Greymoor_22",
-          "secrets": [
-            {
-              "id": "Remasker New Sharp",
-              "positions": [
-                {
-                  "x": 0.858,
-                  "y": 0.361
-                }
-              ]
-            },
-            {
-              "id": "Remasker New Sharp Ultra",
-              "positions": [
-                {
-                  "x": 0.83,
-                  "y": 0.29
-                }
-              ]
-            }
-          ],
           "type": "sceneVisited"
         }
       ],
@@ -4025,12 +3694,6 @@
           "act": 1,
           "description": "Area: Blasted Steps.",
           "icon": "scenes/blastedstep/Coral_32.png",
-          "iconRoomArea": {
-            "height": 1.0055,
-            "width": 1.0,
-            "x": 0.0,
-            "y": 0.0
-          },
           "id": "scene-blastedstep-32",
           "label": "Pre Last Judge Room (Coral_32)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -4040,17 +3703,6 @@
             "y": 0.453
           },
           "scene": "Coral_32",
-          "secrets": [
-            {
-              "id": "Remasker New Sharp Ultra",
-              "positions": [
-                {
-                  "x": 0.856,
-                  "y": 0.028
-                }
-              ]
-            }
-          ],
           "type": "sceneVisited"
         },
         {
@@ -4197,12 +3849,6 @@
           "act": 1,
           "description": "Area: Wisp Thicket.",
           "icon": "scenes/wispthicket/Wisp_07.png",
-          "iconRoomArea": {
-            "height": 1.0,
-            "width": 1.0,
-            "x": 0.0,
-            "y": 0.0
-          },
           "id": "scene-wispthicket-07",
           "label": "Eastern Wisp Thicket (Wisp_07)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -4212,26 +3858,6 @@
             "y": 0.493
           },
           "scene": "Wisp_07",
-          "secrets": [
-            {
-              "id": "Remasker New",
-              "positions": [
-                {
-                  "x": 0.698,
-                  "y": 0.562
-                }
-              ]
-            },
-            {
-              "id": "Remasker New (1)",
-              "positions": [
-                {
-                  "x": 0.926,
-                  "y": 0.496
-                }
-              ]
-            }
-          ],
           "type": "sceneVisited"
         },
         {
@@ -4318,12 +3944,6 @@
           "act": 1,
           "description": "Area: Sinner's Road.",
           "icon": "scenes/sinnersroad/Dust_03.png",
-          "iconRoomArea": {
-            "height": 1.0,
-            "width": 1.0,
-            "x": 0.0,
-            "y": 0.0
-          },
           "id": "scene-sinnersroad-03",
           "label": "Sinner's Road Muckroach Cages (Dust_03)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -4333,17 +3953,6 @@
             "y": 0.526
           },
           "scene": "Dust_03",
-          "secrets": [
-            {
-              "id": "Remasker New (1)",
-              "positions": [
-                {
-                  "x": 0.297,
-                  "y": 0.584
-                }
-              ]
-            }
-          ],
           "type": "sceneVisited"
         },
         {
@@ -4885,12 +4494,6 @@
           "act": 1,
           "description": "Area: Sands of Karak.",
           "icon": "scenes/karaksand/Coral_41.png",
-          "iconRoomArea": {
-            "height": 1.0,
-            "width": 1.0082,
-            "x": -0.0082,
-            "y": 0.0
-          },
           "id": "scene-sandkarak-coral-41",
           "label": "Crustnut (Coral_41)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -4900,21 +4503,6 @@
             "y": 0.381
           },
           "scene": "Coral_41",
-          "secrets": [
-            {
-              "id": "Remasker New",
-              "positions": [
-                {
-                  "x": 0.356,
-                  "y": 0.407
-                },
-                {
-                  "x": 0.338,
-                  "y": 0.481
-                }
-              ]
-            }
-          ],
           "type": "sceneVisited"
         },
         {
@@ -5057,21 +4645,6 @@
             "y": 0.389
           },
           "scene": "Coral_38",
-          "secrets": [
-            {
-              "id": "Remasker New Sharp Ultra",
-              "positions": [
-                {
-                  "x": 0.797,
-                  "y": 0.574
-                },
-                {
-                  "x": 0.429,
-                  "y": 0.523
-                }
-              ]
-            }
-          ],
           "type": "sceneVisited"
         },
         {
@@ -5249,26 +4822,6 @@
             "y": 0.319
           },
           "scene": "Song_04",
-          "secrets": [
-            {
-              "id": "Remasker New",
-              "positions": [
-                {
-                  "x": 0.886,
-                  "y": 0.498
-                }
-              ]
-            },
-            {
-              "id": "Remasker New (1)",
-              "positions": [
-                {
-                  "x": 0.638,
-                  "y": 0.546
-                }
-              ]
-            }
-          ],
           "type": "sceneVisited"
         },
         {
@@ -5344,35 +4897,6 @@
             "y": 0.312
           },
           "scene": "Song_10",
-          "secrets": [
-            {
-              "id": "Remasker New",
-              "positions": [
-                {
-                  "x": 0.294,
-                  "y": 0.232
-                }
-              ]
-            },
-            {
-              "id": "Remasker New (1)",
-              "positions": [
-                {
-                  "x": 0.203,
-                  "y": 0.116
-                }
-              ]
-            },
-            {
-              "id": "Remasker New Sharp (1)",
-              "positions": [
-                {
-                  "x": 0.209,
-                  "y": 0.152
-                }
-              ]
-            }
-          ],
           "type": "sceneVisited"
         },
         {
@@ -5572,60 +5096,6 @@
           "scene": "Song_09",
           "secrets": [
             {
-              "id": "Remasker New",
-              "positions": [
-                {
-                  "x": 0.907,
-                  "y": 0.473
-                }
-              ]
-            },
-            {
-              "id": "Remasker New (2)",
-              "positions": [
-                {
-                  "x": 0.113,
-                  "y": 0.195
-                }
-              ]
-            },
-            {
-              "id": "Remasker New (3)",
-              "positions": [
-                {
-                  "x": 0.113,
-                  "y": 0.275
-                }
-              ]
-            },
-            {
-              "id": "Remasker New (4)",
-              "positions": [
-                {
-                  "x": 0.932,
-                  "y": 0.464
-                }
-              ]
-            },
-            {
-              "id": "Remasker New Sharp Ultra",
-              "positions": [
-                {
-                  "x": 0.873,
-                  "y": 0.895
-                }
-              ]
-            },
-            {
-              "id": "Remasker New Sharp Ultra (3)",
-              "positions": [
-                {
-                  "x": 0.893,
-                  "y": 0.475
-                }
-              ]
-            },
-            {
               "id": "Remasker New Sharp Ultra (2)",
               "positions": [
                 {
@@ -5800,38 +5270,12 @@
             "y": 0.257
           },
           "scene": "Library_09",
-          "secrets": [
-            {
-              "id": "Remasker New Sharp (1)",
-              "positions": [
-                {
-                  "x": 0.101,
-                  "y": 0.898
-                }
-              ]
-            },
-            {
-              "id": "Remasker New Sharp (3)",
-              "positions": [
-                {
-                  "x": 0.101,
-                  "y": 0.898
-                }
-              ]
-            }
-          ],
           "type": "sceneVisited"
         },
         {
           "act": 1,
           "description": "Area: Choral Chambers.",
           "icon": "scenes/choralchambers/Song_Enclave_Tube.png",
-          "iconRoomArea": {
-            "height": 1.0,
-            "width": 1.0,
-            "x": 0.0,
-            "y": 0.0
-          },
           "id": "scene-choralchamb-Song_Enclave_Tube",
           "label": "Songclave Tube (Song_Enclave_Tube)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -5841,17 +5285,6 @@
             "y": 0.257
           },
           "scene": "Song_Enclave_Tube",
-          "secrets": [
-            {
-              "id": "Remasker New (1)",
-              "positions": [
-                {
-                  "x": 0.271,
-                  "y": 0.501
-                }
-              ]
-            }
-          ],
           "type": "sceneVisited"
         }
       ],
@@ -5887,26 +5320,6 @@
             "y": 0.281
           },
           "scene": "Slab_03",
-          "secrets": [
-            {
-              "id": "Remasker New",
-              "positions": [
-                {
-                  "x": 0.423,
-                  "y": 0.966
-                }
-              ]
-            },
-            {
-              "id": "Remasker New Sharp Ultra",
-              "positions": [
-                {
-                  "x": 0.05,
-                  "y": 0.902
-                }
-              ]
-            }
-          ],
           "type": "sceneVisited"
         },
         {
@@ -6141,12 +5554,6 @@
           "act": 1,
           "description": "Area: The Slab.",
           "icon": "scenes/slab/Slab_23.png",
-          "iconRoomArea": {
-            "height": 1.0,
-            "width": 1.0204,
-            "x": 0.0,
-            "y": 0.0
-          },
           "id": "scene-slab-23",
           "label": "Slab Cavern Exit (Slab_23)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -6156,17 +5563,6 @@
             "y": 0.284
           },
           "scene": "Slab_23",
-          "secrets": [
-            {
-              "id": "Remasker New",
-              "positions": [
-                {
-                  "x": 0.151,
-                  "y": 0.823
-                }
-              ]
-            }
-          ],
           "type": "sceneVisited"
         },
         {
@@ -6333,17 +5729,6 @@
             "y": 0.31
           },
           "scene": "Peak_01",
-          "secrets": [
-            {
-              "id": "Remasker New (1)",
-              "positions": [
-                {
-                  "x": 0,
-                  "y": 0.114
-                }
-              ]
-            }
-          ],
           "type": "sceneVisited"
         },
         {
@@ -6419,29 +5804,12 @@
             "y": 0.291
           },
           "scene": "Bellway_Peak",
-          "secrets": [
-            {
-              "id": "Remasker New(Clone)",
-              "positions": [
-                {
-                  "x": 0.504,
-                  "y": 0.412
-                }
-              ]
-            }
-          ],
           "type": "sceneVisited"
         },
         {
           "act": 1,
           "description": "Area: Mount Fay.",
           "icon": "scenes/mountfay/Bellway_Peak_02.png",
-          "iconRoomArea": {
-            "height": 1.0156,
-            "width": 1.017,
-            "x": -0.0057,
-            "y": 0.0
-          },
           "id": "scene-mountfay-Bellway_Peak_02",
           "label": "Memory Crystal (Bellway_Peak_02)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -6451,26 +5819,6 @@
             "y": 0.305
           },
           "scene": "Bellway_Peak_02",
-          "secrets": [
-            {
-              "id": "Remasker New",
-              "positions": [
-                {
-                  "x": 0.921,
-                  "y": 0.787
-                }
-              ]
-            },
-            {
-              "id": "Remasker New(Clone)",
-              "positions": [
-                {
-                  "x": 0.25,
-                  "y": 0.196
-                }
-              ]
-            }
-          ],
           "type": "sceneVisited"
         },
         {
@@ -6568,17 +5916,6 @@
             "y": 0.232
           },
           "scene": "Peak_06",
-          "secrets": [
-            {
-              "id": "Remasker New Sharp Ultra",
-              "positions": [
-                {
-                  "x": 0.561,
-                  "y": 0.037
-                }
-              ]
-            }
-          ],
           "type": "sceneVisited"
         },
         {
@@ -6770,12 +6107,6 @@
           "act": 1,
           "description": "Area: Underworks.",
           "icon": "scenes/underworks/Under_07c.png",
-          "iconRoomArea": {
-            "height": 1.0,
-            "width": 1.0,
-            "x": 0.0,
-            "y": 0.0
-          },
           "id": "scene-underworks-07c",
           "label": "Underworks Outside Choral Chambers (Under_07c)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -6785,26 +6116,6 @@
             "y": 0.403
           },
           "scene": "Under_07c",
-          "secrets": [
-            {
-              "id": "Remasker New",
-              "positions": [
-                {
-                  "x": 0.907,
-                  "y": 0.386
-                }
-              ]
-            },
-            {
-              "id": "Remasker New (1)",
-              "positions": [
-                {
-                  "x": 0.137,
-                  "y": 0.393
-                }
-              ]
-            }
-          ],
           "type": "sceneVisited"
         },
         {
@@ -6851,33 +6162,6 @@
           },
           "scene": "Under_08",
           "secrets": [
-            {
-              "id": "Remasker New (1)",
-              "positions": [
-                {
-                  "x": 0.568,
-                  "y": 0.506
-                }
-              ]
-            },
-            {
-              "id": "Remasker New Sharp",
-              "positions": [
-                {
-                  "x": 0.896,
-                  "y": 0.39
-                }
-              ]
-            },
-            {
-              "id": "Remasker New Sharp Ultra (1)",
-              "positions": [
-                {
-                  "x": 0.606,
-                  "y": 0.668
-                }
-              ]
-            },
             {
               "id": "Secret Sound Region",
               "positions": [
@@ -6933,17 +6217,6 @@
             "y": 0.451
           },
           "scene": "Under_03",
-          "secrets": [
-            {
-              "id": "Remasker New (1)",
-              "positions": [
-                {
-                  "x": 0,
-                  "y": 0.463
-                }
-              ]
-            }
-          ],
           "type": "sceneVisited"
         },
         {
@@ -7109,26 +6382,6 @@
             "y": 0.413
           },
           "scene": "Under_17",
-          "secrets": [
-            {
-              "id": "Remasker New (10)",
-              "positions": [
-                {
-                  "x": 0.553,
-                  "y": 0.662
-                }
-              ]
-            },
-            {
-              "id": "Remasker New (6)",
-              "positions": [
-                {
-                  "x": 0.306,
-                  "y": 0.909
-                }
-              ]
-            }
-          ],
           "type": "sceneVisited"
         },
         {
@@ -7249,39 +6502,6 @@
             "y": 0.394
           },
           "scene": "Library_12",
-          "secrets": [
-            {
-              "id": "Remasker",
-              "positions": [
-                {
-                  "x": 0.537,
-                  "y": 0.667
-                }
-              ]
-            },
-            {
-              "id": "Remasker (1)",
-              "positions": [
-                {
-                  "x": 0.389,
-                  "y": 0
-                }
-              ]
-            },
-            {
-              "id": "Remasker New Sharp (1)",
-              "positions": [
-                {
-                  "x": 0.208,
-                  "y": 0.189
-                },
-                {
-                  "x": 0.34,
-                  "y": 0
-                }
-              ]
-            }
-          ],
           "type": "sceneVisited"
         },
         {
@@ -7454,12 +6674,6 @@
           "act": 1,
           "description": "Area: Whiteward.",
           "icon": "scenes/whiteward/Ward_06.png",
-          "iconRoomArea": {
-            "height": 0.9988,
-            "width": 1.0294,
-            "x": -0.0294,
-            "y": 0.0
-          },
           "id": "scene-whiteward-06",
           "label": "Whiteward Descent (Ward_06)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -7469,17 +6683,6 @@
             "y": 0.386
           },
           "scene": "Ward_06",
-          "secrets": [
-            {
-              "id": "Remasker New Sharp Ultra",
-              "positions": [
-                {
-                  "x": 0.656,
-                  "y": 0.187
-                }
-              ]
-            }
-          ],
           "type": "sceneVisited"
         }
       ],
@@ -7587,15 +6790,6 @@
           },
           "scene": "Shadow_20",
           "secrets": [
-            {
-              "id": "Remasker New",
-              "positions": [
-                {
-                  "x": 0.046,
-                  "y": 0.719
-                }
-              ]
-            },
             {
               "id": "Secret Sound Region_right_Bot",
               "positions": [
@@ -7838,17 +7032,6 @@
             "y": 0.344
           },
           "scene": "Shadow_01",
-          "secrets": [
-            {
-              "id": "Inverse Remasker",
-              "positions": [
-                {
-                  "x": 0.136,
-                  "y": 0.651
-                }
-              ]
-            }
-          ],
           "type": "sceneVisited"
         },
         {
@@ -7879,26 +7062,6 @@
             "y": 0.341
           },
           "scene": "Shadow_08",
-          "secrets": [
-            {
-              "id": "Remasker New Sharp Ultra",
-              "positions": [
-                {
-                  "x": 0.193,
-                  "y": 0.682
-                }
-              ]
-            },
-            {
-              "id": "Remasker New Sharp Ultra (1)",
-              "positions": [
-                {
-                  "x": 0.146,
-                  "y": 0.69
-                }
-              ]
-            }
-          ],
           "type": "sceneVisited"
         },
         {
@@ -7945,15 +7108,6 @@
           },
           "scene": "Shadow_10",
           "secrets": [
-            {
-              "id": "Remasker New",
-              "positions": [
-                {
-                  "x": 0.901,
-                  "y": 1
-                }
-              ]
-            },
             {
               "id": "Remasker New Sharp Ultra",
               "positions": [
@@ -8175,12 +7329,6 @@
           "act": 1,
           "description": "Area: High Halls.",
           "icon": "scenes/highhalls/Hang_08.png",
-          "iconRoomArea": {
-            "height": 1.0029,
-            "width": 1.0,
-            "x": 0.0,
-            "y": -0.0029
-          },
           "id": "scene-highhalls-08",
           "label": "High Halls Big Shaft (Hang_08)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -8190,17 +7338,6 @@
             "y": 0.195
           },
           "scene": "Hang_08",
-          "secrets": [
-            {
-              "id": "Remasker New",
-              "positions": [
-                {
-                  "x": 0.057,
-                  "y": 0.83
-                }
-              ]
-            }
-          ],
           "type": "sceneVisited"
         },
         {
@@ -8313,35 +7450,6 @@
             "y": 0.236
           },
           "scene": "Hang_06_bank",
-          "secrets": [
-            {
-              "id": "Inverse Remasker",
-              "positions": [
-                {
-                  "x": 0.566,
-                  "y": 0.849
-                }
-              ]
-            },
-            {
-              "id": "Remasker New Sharp Ultra",
-              "positions": [
-                {
-                  "x": 0.455,
-                  "y": 0.855
-                }
-              ]
-            },
-            {
-              "id": "Remasker New Sharp Ultra (1)",
-              "positions": [
-                {
-                  "x": 0.308,
-                  "y": 0.801
-                }
-              ]
-            }
-          ],
           "type": "sceneVisited"
         },
         {
@@ -8598,12 +7706,6 @@
           "act": 1,
           "description": "Area: Memorium.",
           "icon": "scenes/memorium/Arborium_09.png",
-          "iconRoomArea": {
-            "height": 1.0,
-            "width": 1.0267,
-            "x": -0.0267,
-            "y": 0.0
-          },
           "id": "scene-memorium-09",
           "label": "Memorium (Arborium_09)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -8613,17 +7715,6 @@
             "y": 0.215
           },
           "scene": "Arborium_09",
-          "secrets": [
-            {
-              "id": "Remasker New (3)",
-              "positions": [
-                {
-                  "x": 0.732,
-                  "y": 0.861
-                }
-              ]
-            }
-          ],
           "type": "sceneVisited"
         },
         {
@@ -8645,12 +7736,6 @@
           "act": 1,
           "description": "Area: Memorium.",
           "icon": "scenes/memorium/Arborium_04.png",
-          "iconRoomArea": {
-            "height": 1.0444,
-            "width": 1.002,
-            "x": 0.0,
-            "y": -0.0444
-          },
           "id": "scene-memorium-04",
           "label": "Memorium (Arborium_04)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -8660,17 +7745,6 @@
             "y": 0.235
           },
           "scene": "Arborium_04",
-          "secrets": [
-            {
-              "id": "Remasker New (2)",
-              "positions": [
-                {
-                  "x": 0.563,
-                  "y": 0.588
-                }
-              ]
-            }
-          ],
           "type": "sceneVisited"
         },
         {
@@ -8822,26 +7896,6 @@
             "y": 0.33
           },
           "scene": "Library_13",
-          "secrets": [
-            {
-              "id": "Grouped Remasker",
-              "positions": [
-                {
-                  "x": 0.468,
-                  "y": 0.418
-                }
-              ]
-            },
-            {
-              "id": "Inverse Remasker",
-              "positions": [
-                {
-                  "x": 0.532,
-                  "y": 0.427
-                }
-              ]
-            }
-          ],
           "type": "sceneVisited"
         },
         {
@@ -8872,17 +7926,6 @@
             "y": 0.316
           },
           "scene": "Library_04",
-          "secrets": [
-            {
-              "id": "Remasker New Sharp",
-              "positions": [
-                {
-                  "x": 0.503,
-                  "y": 0.04
-                }
-              ]
-            }
-          ],
           "type": "sceneVisited"
         },
         {
@@ -8943,17 +7986,6 @@
             "y": 0.295
           },
           "scene": "Library_03",
-          "secrets": [
-            {
-              "id": "Grouped Remasker_Large",
-              "positions": [
-                {
-                  "x": 0.096,
-                  "y": 0.344
-                }
-              ]
-            }
-          ],
           "type": "sceneVisited"
         },
         {
@@ -9040,26 +8072,6 @@
             "y": 0.348
           },
           "scene": "Library_10",
-          "secrets": [
-            {
-              "id": "Remasker New",
-              "positions": [
-                {
-                  "x": 0.757,
-                  "y": 0.21
-                }
-              ]
-            },
-            {
-              "id": "Remasker New (1)",
-              "positions": [
-                {
-                  "x": 0.446,
-                  "y": 0.747
-                }
-              ]
-            }
-          ],
           "type": "sceneVisited"
         },
         {
@@ -9246,17 +8258,6 @@
             "y": 0.25
           },
           "scene": "Aqueduct_08",
-          "secrets": [
-            {
-              "id": "Remasker New",
-              "positions": [
-                {
-                  "x": 0.366,
-                  "y": 0.476
-                }
-              ]
-            }
-          ],
           "type": "sceneVisited"
         },
         {
@@ -9363,17 +8364,6 @@
             "y": 0.125
           },
           "scene": "Tube_Hub",
-          "secrets": [
-            {
-              "id": "Remasker Pre Hub Right",
-              "positions": [
-                {
-                  "x": 0.64,
-                  "y": 0.683
-                }
-              ]
-            }
-          ],
           "type": "sceneVisited"
         },
         {
@@ -9449,17 +8439,6 @@
             "y": 0.074
           },
           "scene": "Cradle_03",
-          "secrets": [
-            {
-              "id": "Remasker New Sharp Ultra",
-              "positions": [
-                {
-                  "x": 0.911,
-                  "y": 0.469
-                }
-              ]
-            }
-          ],
           "type": "sceneVisited"
         },
         {
@@ -9843,63 +8822,20 @@
           "act": 2,
           "description": "Area: Pharloom Bay.",
           "icon": "scenes/pharloombay/Bay_01.png",
-          "iconRoomArea": {
-            "height": 1.0,
-            "width": 1.0,
-            "x": 0.0,
-            "y": 0.0
-          },
           "id": "scene-pharloom-bay-bay01",
           "label": "Pharloom Bay Town (Bay_01)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "scene": "Bay_01",
-          "secrets": [
-            {
-              "id": "Remasker New",
-              "positions": [
-                {
-                  "x": 0.363,
-                  "y": 0.072
-                }
-              ]
-            }
-          ],
           "type": "sceneVisited"
         },
         {
           "act": 2,
           "description": "Area: Pharloom Bay.",
           "icon": "scenes/pharloombay/Bay_02.png",
-          "iconRoomArea": {
-            "height": 1.0,
-            "width": 1.0,
-            "x": 0.0,
-            "y": 0.0
-          },
           "id": "scene-pharloom-bay-bay02",
           "label": "Pharloom Bay (Bay_02)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "scene": "Bay_02",
-          "secrets": [
-            {
-              "id": "Remasker New",
-              "positions": [
-                {
-                  "x": 0.053,
-                  "y": 0.724
-                }
-              ]
-            },
-            {
-              "id": "Remasker New (1)",
-              "positions": [
-                {
-                  "x": 0.057,
-                  "y": 0.703
-                }
-              ]
-            }
-          ],
           "type": "sceneVisited"
         },
         {
@@ -9926,27 +8862,10 @@
           "act": 2,
           "description": "Area: Pharloom Bay.",
           "icon": "scenes/pharloombay/Bay_05.png",
-          "iconRoomArea": {
-            "height": 0.8061,
-            "width": 1.0106,
-            "x": 0.0,
-            "y": 0.0
-          },
           "id": "scene-pharloom-bay-bay05",
           "label": "Chapel of the Seafarer (Bay_05)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "scene": "Bay_05",
-          "secrets": [
-            {
-              "id": "Remasker New",
-              "positions": [
-                {
-                  "x": 0.759,
-                  "y": 0.566
-                }
-              ]
-            }
-          ],
           "type": "sceneVisited"
         },
         {
@@ -10034,61 +8953,6 @@
           "scene": "Bay_Cave_05",
           "secrets": [
             {
-              "id": "Inverse Remasker",
-              "positions": [
-                {
-                  "x": 0.474,
-                  "y": 0.207
-                }
-              ]
-            },
-            {
-              "id": "Remasker New Sharp",
-              "positions": [
-                {
-                  "x": 0.558,
-                  "y": 0.234
-                },
-                {
-                  "x": 0.47,
-                  "y": 0.181
-                },
-                {
-                  "x": 0.393,
-                  "y": 0.142
-                },
-                {
-                  "x": 0.66,
-                  "y": 0.151
-                },
-                {
-                  "x": 0.905,
-                  "y": 0.54
-                },
-                {
-                  "x": 0.366,
-                  "y": 0.176
-                },
-                {
-                  "x": 0.444,
-                  "y": 0.17
-                }
-              ]
-            },
-            {
-              "id": "Remasker New Sharp (1)",
-              "positions": [
-                {
-                  "x": 0.552,
-                  "y": 0.368
-                },
-                {
-                  "x": 0.456,
-                  "y": 0.253
-                }
-              ]
-            },
-            {
               "id": "Remasker New Sharp Ultra",
               "positions": [
                 {
@@ -10154,54 +9018,20 @@
           "act": 2,
           "description": "Area: Drowned Depths.",
           "icon": "scenes/drowneddepths/Bay_Cave_11.png",
-          "iconRoomArea": {
-            "height": 1.0345,
-            "width": 0.7436,
-            "x": 0.1282,
-            "y": -0.0259
-          },
           "id": "scene-drowned-depths-baycave11",
           "label": "Drowned Depths Arena (Bay_Cave_11)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "scene": "Bay_Cave_11",
-          "secrets": [
-            {
-              "id": "Remasker New Sharp",
-              "positions": [
-                {
-                  "x": 0.508,
-                  "y": 0.745
-                }
-              ]
-            }
-          ],
           "type": "sceneVisited"
         },
         {
           "act": 2,
           "description": "Area: Drowned Depths.",
           "icon": "scenes/drowneddepths/Bay_Cave_12.png",
-          "iconRoomArea": {
-            "height": 1.0,
-            "width": 1.0,
-            "x": 0.0,
-            "y": 0.0
-          },
           "id": "scene-drowned-depths-baycave12",
           "label": "Drowned Depths (Bay_Cave_12)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "scene": "Bay_Cave_12",
-          "secrets": [
-            {
-              "id": "Remasker New Sharp",
-              "positions": [
-                {
-                  "x": 0,
-                  "y": 0.86
-                }
-              ]
-            }
-          ],
           "type": "sceneVisited"
         },
         {
@@ -10304,17 +9134,6 @@
           "label": "Scourer's Fort (Bay_Fort_06)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "scene": "Bay_Fort_06",
-          "secrets": [
-            {
-              "id": "Remasker New Sharp",
-              "positions": [
-                {
-                  "x": 0.762,
-                  "y": 0.985
-                }
-              ]
-            }
-          ],
           "type": "sceneVisited"
         },
         {
@@ -10351,27 +9170,10 @@
           "act": 2,
           "description": "Area: Scourer's Fort.",
           "icon": "scenes/scourersfort/Bay_Fort_10.png",
-          "iconRoomArea": {
-            "height": 1.0,
-            "width": 1.0,
-            "x": 0.0,
-            "y": 0.0
-          },
           "id": "scene-scourers-fort-bayfort10",
           "label": "Scourer's Fort (Bay_Fort_10)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "scene": "Bay_Fort_10",
-          "secrets": [
-            {
-              "id": "Remasker New",
-              "positions": [
-                {
-                  "x": 0.025,
-                  "y": 0.271
-                }
-              ]
-            }
-          ],
           "type": "sceneVisited"
         },
         {
@@ -10453,72 +9255,10 @@
           "act": 2,
           "description": "Area: Undersea.",
           "icon": "scenes/undersea/Bay_Island.png",
-          "iconRoomArea": {
-            "height": 1.0,
-            "width": 1.0,
-            "x": 0.0,
-            "y": 0.0
-          },
           "id": "scene-undersea-bayisland",
           "label": "Gamorga (Bay_Island)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "scene": "Bay_Island",
-          "secrets": [
-            {
-              "id": "Inverse Remasker",
-              "positions": [
-                {
-                  "x": 0.512,
-                  "y": 0.465
-                }
-              ]
-            },
-            {
-              "id": "Inverse Remasker (1)",
-              "positions": [
-                {
-                  "x": 0.516,
-                  "y": 0.467
-                }
-              ]
-            },
-            {
-              "id": "Remasker New",
-              "positions": [
-                {
-                  "x": 0.602,
-                  "y": 0.781
-                }
-              ]
-            },
-            {
-              "id": "Remasker New (1)",
-              "positions": [
-                {
-                  "x": 0.39,
-                  "y": 0.799
-                }
-              ]
-            },
-            {
-              "id": "Remasker New (2)",
-              "positions": [
-                {
-                  "x": 0.545,
-                  "y": 0.549
-                }
-              ]
-            },
-            {
-              "id": "Remasker New Sharp Ultra",
-              "positions": [
-                {
-                  "x": 0.505,
-                  "y": 0.677
-                }
-              ]
-            }
-          ],
           "type": "sceneVisited"
         },
         {
@@ -10539,26 +9279,6 @@
           "label": "Gamorga Basement (Bay_Island_Basement_03)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "scene": "Bay_Island_Basement_03",
-          "secrets": [
-            {
-              "id": "Remasker New",
-              "positions": [
-                {
-                  "x": 0.166,
-                  "y": 0.552
-                }
-              ]
-            },
-            {
-              "id": "Remasker New (1)",
-              "positions": [
-                {
-                  "x": 0,
-                  "y": 0.575
-                }
-              ]
-            }
-          ],
           "type": "sceneVisited"
         },
         {
@@ -10575,54 +9295,10 @@
           "act": 2,
           "description": "Area: Undersea.",
           "icon": "scenes/undersea/Bay_Island_Clam.png",
-          "iconRoomArea": {
-            "height": 1.0,
-            "width": 1.0,
-            "x": 0.0,
-            "y": 0.0
-          },
           "id": "scene-undersea-bayislandclam",
           "label": "Clambite Cove (Bay_Island_Clam)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "scene": "Bay_Island_Clam",
-          "secrets": [
-            {
-              "id": "Inverse Remasker",
-              "positions": [
-                {
-                  "x": 0.653,
-                  "y": 0.48
-                }
-              ]
-            },
-            {
-              "id": "Remasker New",
-              "positions": [
-                {
-                  "x": 0.625,
-                  "y": 0.48
-                }
-              ]
-            },
-            {
-              "id": "Remasker New (1)",
-              "positions": [
-                {
-                  "x": 0,
-                  "y": 0.512
-                }
-              ]
-            },
-            {
-              "id": "Remasker New (2)",
-              "positions": [
-                {
-                  "x": 0.545,
-                  "y": 0.782
-                }
-              ]
-            }
-          ],
           "type": "sceneVisited"
         },
         {
@@ -10669,27 +9345,10 @@
           "act": 2,
           "description": "Area: Undersea.",
           "icon": "scenes/undersea/Bay_Island_Test.png",
-          "iconRoomArea": {
-            "height": 1.0,
-            "width": 1.0,
-            "x": 0.0,
-            "y": 0.0
-          },
           "id": "scene-undersea-bayislandtest",
           "label": "Sharpshoal Reef (Bay_Island_Test)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "scene": "Bay_Island_Test",
-          "secrets": [
-            {
-              "id": "Remasker New",
-              "positions": [
-                {
-                  "x": 0.456,
-                  "y": 0.834
-                }
-              ]
-            }
-          ],
           "type": "sceneVisited"
         },
         {
@@ -10700,71 +9359,16 @@
           "label": "Twin Isles (Bay_Island_Twins)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "scene": "Bay_Island_Twins",
-          "secrets": [
-            {
-              "id": "Remasker New Sharp",
-              "positions": [
-                {
-                  "x": 0.291,
-                  "y": 0.72
-                }
-              ]
-            },
-            {
-              "id": "Remasker New Sharp (1)",
-              "positions": [
-                {
-                  "x": 0.287,
-                  "y": 0.769
-                }
-              ]
-            }
-          ],
           "type": "sceneVisited"
         },
         {
           "act": 2,
           "description": "Area: Undersea.",
           "icon": "scenes/undersea/Bay_Mansion.png",
-          "iconRoomArea": {
-            "height": 1.0,
-            "width": 1.0,
-            "x": 0.0,
-            "y": 0.0
-          },
           "id": "scene-undersea-baymansion",
           "label": "Saltbreak Manor (Bay_Mansion)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "scene": "Bay_Mansion",
-          "secrets": [
-            {
-              "id": "Remasker New",
-              "positions": [
-                {
-                  "x": 0.66,
-                  "y": 0.916
-                }
-              ]
-            },
-            {
-              "id": "Remasker New (1)",
-              "positions": [
-                {
-                  "x": 0.658,
-                  "y": 0.896
-                }
-              ]
-            },
-            {
-              "id": "Remasker New (2)",
-              "positions": [
-                {
-                  "x": 0.686,
-                  "y": 0.917
-                }
-              ]
-            }
-          ],
           "type": "sceneVisited"
         },
         {
@@ -10785,35 +9389,6 @@
           "label": "Saltbreak Manor Interior (Bay_Mansion_Interior)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "scene": "Bay_Mansion_Interior",
-          "secrets": [
-            {
-              "id": "Remasker New",
-              "positions": [
-                {
-                  "x": 0.81,
-                  "y": 0.749
-                }
-              ]
-            },
-            {
-              "id": "Remasker New (1)",
-              "positions": [
-                {
-                  "x": 0.791,
-                  "y": 0.824
-                }
-              ]
-            },
-            {
-              "id": "Remasker New Sharp Ultra",
-              "positions": [
-                {
-                  "x": 0.971,
-                  "y": 0.893
-                }
-              ]
-            }
-          ],
           "type": "sceneVisited"
         },
         {
@@ -10824,26 +9399,6 @@
           "label": "Saltbreak Manor Upper Interior (Bay_Mansion_Interior_top)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "scene": "Bay_Mansion_Interior_top",
-          "secrets": [
-            {
-              "id": "Remasker New Sharp Ultra",
-              "positions": [
-                {
-                  "x": 0.97,
-                  "y": 0.141
-                }
-              ]
-            },
-            {
-              "id": "Remasker New Sharp Ultra (1)",
-              "positions": [
-                {
-                  "x": 0.77,
-                  "y": 0.141
-                }
-              ]
-            }
-          ],
           "type": "sceneVisited"
         },
         {
@@ -10860,108 +9415,20 @@
           "act": 2,
           "description": "Area: Undersea.",
           "icon": "scenes/undersea/Bay_Ship_01.png",
-          "iconRoomArea": {
-            "height": 1.0577,
-            "width": 1.0144,
-            "x": -0.0072,
-            "y": -0.0192
-          },
           "id": "scene-undersea-bayship01",
           "label": "The Dauntilus (Bay_Ship_01)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "scene": "Bay_Ship_01",
-          "secrets": [
-            {
-              "id": "Remasker New",
-              "positions": [
-                {
-                  "x": 0.868,
-                  "y": 0.199
-                }
-              ]
-            },
-            {
-              "id": "Remasker New Sharp Ultra",
-              "positions": [
-                {
-                  "x": 0.872,
-                  "y": 0.199
-                }
-              ]
-            },
-            {
-              "id": "Remasker New Sharp Ultra (3)",
-              "positions": [
-                {
-                  "x": 0.951,
-                  "y": 0.036
-                }
-              ]
-            }
-          ],
           "type": "sceneVisited"
         },
         {
           "act": 2,
           "description": "Area: Undersea.",
           "icon": "scenes/undersea/Bay_Ship_02.png",
-          "iconRoomArea": {
-            "height": 1.0301,
-            "width": 1.0198,
-            "x": -0.0198,
-            "y": -0.012
-          },
           "id": "scene-undersea-bayship02",
           "label": "The Dauntilus (Bay_Ship_02)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "scene": "Bay_Ship_02",
-          "secrets": [
-            {
-              "id": "Remasker New Sharp",
-              "positions": [
-                {
-                  "x": 0.722,
-                  "y": 0.447
-                }
-              ]
-            },
-            {
-              "id": "Remasker New Sharp (1)",
-              "positions": [
-                {
-                  "x": 0.722,
-                  "y": 0.447
-                }
-              ]
-            },
-            {
-              "id": "Remasker New Sharp Ultra",
-              "positions": [
-                {
-                  "x": 1,
-                  "y": 0.414
-                }
-              ]
-            },
-            {
-              "id": "Remasker New Sharp Ultra (1)",
-              "positions": [
-                {
-                  "x": 0.689,
-                  "y": 0.633
-                }
-              ]
-            },
-            {
-              "id": "Remasker New Sharp Ultra (2)",
-              "positions": [
-                {
-                  "x": 0.591,
-                  "y": 0.721
-                }
-              ]
-            }
-          ],
           "type": "sceneVisited"
         },
         {
@@ -10978,76 +9445,20 @@
           "act": 2,
           "description": "Area: Undersea.",
           "icon": "scenes/undersea/Bay_Ship_04.png",
-          "iconRoomArea": {
-            "height": 1.0714,
-            "width": 1.0109,
-            "x": -0.0109,
-            "y": -0.0357
-          },
           "id": "scene-undersea-bayship04",
           "label": "The Dauntilus (Bay_Ship_04)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "scene": "Bay_Ship_04",
-          "secrets": [
-            {
-              "id": "Remasker New Sharp",
-              "positions": [
-                {
-                  "x": 0.738,
-                  "y": 0.592
-                }
-              ]
-            }
-          ],
           "type": "sceneVisited"
         },
         {
           "act": 2,
           "description": "Area: Undersea.",
           "icon": "scenes/undersea/Bay_Ship_05.png",
-          "iconRoomArea": {
-            "height": 1.0276,
-            "width": 1.0292,
-            "x": -0.0146,
-            "y": -0.0138
-          },
           "id": "scene-undersea-bayship05",
           "label": "The Dauntilus (Bay_Ship_05)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "scene": "Bay_Ship_05",
-          "secrets": [
-            {
-              "id": "Remasker New Sharp",
-              "positions": [
-                {
-                  "x": 0.92,
-                  "y": 0.259
-                }
-              ]
-            },
-            {
-              "id": "Remasker New Sharp (2)",
-              "positions": [
-                {
-                  "x": 0.899,
-                  "y": 0.713
-                }
-              ]
-            },
-            {
-              "id": "Remasker New Sharp Ultra",
-              "positions": [
-                {
-                  "x": 0.973,
-                  "y": 0.385
-                },
-                {
-                  "x": 0.933,
-                  "y": 0.441
-                }
-              ]
-            }
-          ],
           "type": "sceneVisited"
         },
         {
@@ -11068,26 +9479,6 @@
           "label": "The Dauntilus (Bay_Ship_07)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "scene": "Bay_Ship_07",
-          "secrets": [
-            {
-              "id": "Inverse Remasker",
-              "positions": [
-                {
-                  "x": 1,
-                  "y": 0.786
-                }
-              ]
-            },
-            {
-              "id": "Inverse Remasker (1)",
-              "positions": [
-                {
-                  "x": 0.633,
-                  "y": 0.615
-                }
-              ]
-            }
-          ],
           "type": "sceneVisited"
         },
         {
@@ -11098,87 +9489,6 @@
           "label": "The Dauntilus Arena (Bay_Ship_08)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "scene": "Bay_Ship_08",
-          "secrets": [
-            {
-              "id": "Remasker New",
-              "positions": [
-                {
-                  "x": 0.344,
-                  "y": 0.19
-                }
-              ]
-            },
-            {
-              "id": "Remasker New (1)",
-              "positions": [
-                {
-                  "x": 0.419,
-                  "y": 0.295
-                }
-              ]
-            },
-            {
-              "id": "Remasker New Sharp",
-              "positions": [
-                {
-                  "x": 0.547,
-                  "y": 0.232
-                }
-              ]
-            },
-            {
-              "id": "Remasker New Sharp (1)",
-              "positions": [
-                {
-                  "x": 0.547,
-                  "y": 0.232
-                }
-              ]
-            },
-            {
-              "id": "Remasker New Sharp (2)",
-              "positions": [
-                {
-                  "x": 0.547,
-                  "y": 0.232
-                }
-              ]
-            },
-            {
-              "id": "Remasker New Sharp Ultra",
-              "positions": [
-                {
-                  "x": 0.915,
-                  "y": 0.25
-                },
-                {
-                  "x": 0.905,
-                  "y": 0.25
-                },
-                {
-                  "x": 0.915,
-                  "y": 0.25
-                },
-                {
-                  "x": 0.349,
-                  "y": 0.223
-                },
-                {
-                  "x": 0.919,
-                  "y": 0.25
-                }
-              ]
-            },
-            {
-              "id": "Remasker New Sharp Ultra (1)",
-              "positions": [
-                {
-                  "x": 0.285,
-                  "y": 0.185
-                }
-              ]
-            }
-          ],
           "type": "sceneVisited"
         },
         {
