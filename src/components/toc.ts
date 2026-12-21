@@ -31,15 +31,15 @@ interface TocCategory {
 const getTocList = lazyHTMLElement("toc-list");
 
 /** How long the scroll spy waits after a click before following the scroll again. */
-const MANUAL_SCROLL_MS = 800;
+const TOC_CLICK_SCROLL_MS = 800;
 
 /** The entry of each group and category heading. */
 let tocEntries: ReadonlyMap<HTMLElement, TocEntry> = new Map();
 let tocCategories: readonly TocCategory[] = [];
 
 let tocObserver: IntersectionObserver | undefined;
-let isManualScroll = false;
-let manualScrollTimeout: ReturnType<typeof setTimeout> | undefined;
+let isScrollingFromTocClick = false;
+let tocClickScrollTimeout: ReturnType<typeof setTimeout> | undefined;
 
 /** The header ID of the TOC category whose sections are shown. */
 let openTocCategoryId: string | undefined;
@@ -149,7 +149,7 @@ function initScrollSpy() {
   tocObserver = new IntersectionObserver(
     (observerEntries: readonly IntersectionObserverEntry[]) => {
       // A click on a link has already highlighted its section.
-      if (isManualScroll) {
+      if (isScrollingFromTocClick) {
         return;
       }
 
@@ -182,13 +182,13 @@ function onTocLinkClick(heading: HTMLElement) {
   }
 
   collapsedTocCategoryId = undefined;
-  isManualScroll = true;
+  isScrollingFromTocClick = true;
   highlightTocEntry(heading);
 
   heading.scrollIntoView({ behavior: "instant" });
 
-  clearTimeout(manualScrollTimeout);
-  manualScrollTimeout = setTimeout(() => {
-    isManualScroll = false;
-  }, MANUAL_SCROLL_MS);
+  clearTimeout(tocClickScrollTimeout);
+  tocClickScrollTimeout = setTimeout(() => {
+    isScrollingFromTocClick = false;
+  }, TOC_CLICK_SCROLL_MS);
 }
