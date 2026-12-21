@@ -85,7 +85,7 @@
           "description": "Area: Moss Grotto.",
           "icon": "scenes/mossgrotto/Tut_03.png",
           "id": "scene-tut-05",
-          "label": "Tut_05",
+          "label": "Moss Grotto (Tut_05)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -100,7 +100,7 @@
           "description": "Area: Moss Grotto.",
           "icon": "scenes/mossgrotto/Tut_03.png",
           "id": "scene-memory-red",
-          "label": "Memory_Red",
+          "label": "Moss Grotto Memory (Memory_Red)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -136,7 +136,7 @@
           "description": "Area: Bone Bottom.",
           "icon": "scenes/bonetown/Bonetown.png",
           "id": "scene-bonetown-station",
-          "label": "Bellway_01",
+          "label": "Bone Bottom Bellway (Bellway_01)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -198,7 +198,7 @@
           "description": "Area: Bone Bottom.",
           "icon": "scenes/bonetown/Bone_11b.png",
           "id": "scene-bone-11b",
-          "label": "Bone_11b",
+          "label": "Bone Bottom (Bone_11b)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -260,7 +260,7 @@
           "description": "Area: Bone Bottom.",
           "icon": "scenes/bonetown/Bone_05b.png",
           "id": "scene-bone-05b",
-          "label": "Bone_05b",
+          "label": "Bone Bottom (Bone_05b)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -275,7 +275,7 @@
           "description": "Area: Bone Bottom.",
           "icon": "scenes/bonetown/Mosstown_02c.png",
           "id": "scene-mosstown-02c",
-          "label": "Mosstown_02c",
+          "label": "Bone Bottom Moss Druid Room (Mosstown_02c)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -305,7 +305,7 @@
           "description": "Area: Bone Bottom.",
           "icon": "scenes/bonetown/Bone_steel_servant.png",
           "id": "scene-bone-steel-servant",
-          "label": "Bone_Steel_Servant",
+          "label": "Bone Bottom Sula Arena (Bone_Steel_Servant)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -356,7 +356,7 @@
           "description": "Area: The Marrow.",
           "icon": "scenes/marrow/Bone_02.png",
           "id": "scene-bone-02",
-          "label": "Bone_02",
+          "label": "The Marrow (Bone_02)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -386,7 +386,7 @@
           "description": "Area: The Marrow.",
           "icon": "scenes/marrow/Bone_09.png",
           "id": "scene-bone-09",
-          "label": "Bone_09",
+          "label": "The Marrow (Bone_09)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -416,7 +416,7 @@
           "description": "Area: The Marrow.",
           "icon": "scenes/marrow/Bone_05.png",
           "id": "scene-bone-05",
-          "label": "Bone_05",
+          "label": "The Marrow (Bone_05)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -431,7 +431,7 @@
           "description": "Area: The Marrow.",
           "icon": "scenes/marrow/Bone_05.png",
           "id": "scene-memory-bellbeast",
-          "label": "Memory_Silk_Heart_BellBeast",
+          "label": "The Marrow Silk Heart Memory (Memory_Silk_Heart_BellBeast)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -476,7 +476,7 @@
           "description": "Area: The Marrow.",
           "icon": "scenes/marrow/Bone_17.png",
           "id": "scene-bone-17",
-          "label": "Bone_17",
+          "label": "The Marrow (Bone_17)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -506,7 +506,7 @@
           "description": "Area: The Marrow.",
           "icon": "scenes/marrow/Bone_10.png",
           "id": "scene-bone-caravan",
-          "label": "Room_Caravan_Spa",
+          "label": "The Marrow Flea Caravan Spa (Room_Caravan_Spa)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -521,7 +521,7 @@
           "description": "Area: The Marrow.",
           "icon": "scenes/marrow/Bone_15.png",
           "id": "scene-bone-15",
-          "label": "Bone_15",
+          "label": "The Marrow Skull Tyrant Arena (Bone_15)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -599,7 +599,7 @@
           "description": "Area: The Marrow.",
           "icon": "scenes/marrow/Bone_08.png",
           "id": "scene-bone-12",
-          "label": "Bone_12",
+          "label": "The Marrow Loddie Room (Bone_12)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -614,7 +614,7 @@
           "description": "Area: The Marrow.",
           "icon": "scenes/marrow/Bone_06.png",
           "id": "scene-bone-06",
-          "label": "Bone_06",
+          "label": "The Marrow (Bone_06)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -644,7 +644,7 @@
           "description": "Area: The Marrow.",
           "icon": "scenes/marrow/Weave_05b.png",
           "id": "scene-bone-atla",
-          "label": "Weave_05b",
+          "label": "The Marrow Mask Shard Room (Weave_05b)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -740,7 +740,7 @@
           "description": "Area: Deep Docks.",
           "icon": "scenes/deepdocks/Bone_East_04c.png",
           "id": "scene-dock-boneeast04c",
-          "label": "Bone_East_04c",
+          "label": "Deep Docks (Bone_East_04c)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -785,7 +785,7 @@
           "description": "Area: Deep Docks.",
           "icon": "scenes/deepdocks/Dock_16.png",
           "id": "scene-dock-16",
-          "label": "Dock_16",
+          "label": "Deep Docks (Dock_16)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -800,7 +800,7 @@
           "description": "Area: Deep Docks.",
           "icon": "scenes/deepdocks/Dock_05.png",
           "id": "scene-dock-05",
-          "label": "Dock_05",
+          "label": "Deep Docks (Dock_05)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -876,7 +876,7 @@
           "description": "Area: Deep Docks.",
           "icon": "scenes/deepdocks/Dock_04.png",
           "id": "scene-dock-04",
-          "label": "Dock_04",
+          "label": "Deep Docks (Dock_04)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -921,7 +921,7 @@
           "description": "Area: Deep Docks.",
           "icon": "scenes/deepdocks/Dock_10.png",
           "id": "scene-dock-dock10",
-          "label": "Dock_10",
+          "label": "Deep Docks Ballow Room (Dock_10)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -951,7 +951,7 @@
           "description": "Area: Deep Docks.",
           "icon": "scenes/deepdocks/Dock_13.png",
           "id": "scene-dock-dock13",
-          "label": "Dock_13",
+          "label": "Deep Docks (Dock_13)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -997,7 +997,7 @@
           "description": "Area: Deep Docks.",
           "icon": "scenes/deepdocks/Dock_12.png",
           "id": "scene-dock-dock12",
-          "label": "Dock_12",
+          "label": "Deep Docks Ballow Workshop (Dock_12)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -1012,7 +1012,7 @@
           "description": "Area: Deep Docks.",
           "icon": "scenes/deepdocks/Dock_12.png",
           "id": "scene-dock-divingbell",
-          "label": "Room_Diving_Bell",
+          "label": "Deep Docks Diving Bell (Room_Diving_Bell)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -1042,7 +1042,7 @@
           "description": "Area: Deep Docks.",
           "icon": "scenes/deepdocks/Dock_09.png",
           "id": "scene-dock-dock09",
-          "label": "Dock_09",
+          "label": "Deep Docks Forebrothers Arena (Dock_09)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -1088,7 +1088,7 @@
           "description": "Area: Deep Docks.",
           "icon": "scenes/deepdocks/Dock_03d.png",
           "id": "scene-dock-dock03d",
-          "label": "Dock_03d",
+          "label": "Deep Docks (Dock_03d)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -1124,7 +1124,7 @@
           "description": "Area: Far Fields.",
           "icon": "scenes/farfields/Bone_East_02.png",
           "id": "scene-farfields-02",
-          "label": "Bone_East_02",
+          "label": "Far Fields (Bone_East_02)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -1245,7 +1245,7 @@
           "description": "Area: Far Fields.",
           "icon": "scenes/farfields/Bone_East_21.png",
           "id": "scene-farfields-21",
-          "label": "Bone_East_21",
+          "label": "Far Fields (Bone_East_21)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -1275,7 +1275,7 @@
           "description": "Area: Far Fields.",
           "icon": "scenes/farfields/Bone_East_09.png",
           "id": "scene-farfields-09",
-          "label": "Bone_East_09",
+          "label": "Far Fields (Bone_East_09)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -1290,7 +1290,7 @@
           "description": "Area: Far Fields.",
           "icon": "scenes/farfields/Bone_East_09.png",
           "id": "scene-farfields-umbrella",
-          "label": "Bone_East_Umbrella",
+          "label": "Far Fields Seamstress Room (Bone_East_Umbrella)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -1351,7 +1351,7 @@
           "description": "Area: Far Fields.",
           "icon": "scenes/farfields/Bone_East_Weavehome.png",
           "id": "scene-farfields-weave",
-          "label": "Bone_East_Weavehome",
+          "label": "Weavenest Cindril (Bone_East_Weavehome)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -1411,7 +1411,7 @@
           "description": "Area: Far Fields.",
           "icon": "scenes/farfields/Bone_East_22.png",
           "id": "scene-farfields-22",
-          "label": "Bone_East_22",
+          "label": "Far Fields (Bone_East_22)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -1441,7 +1441,7 @@
           "description": "Area: Far Fields.",
           "icon": "scenes/farfields/Bone_East_10.png",
           "id": "scene-farfields-10",
-          "label": "Bone_East_10",
+          "label": "Pilgrim's Rest (Bone_East_10)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -1456,7 +1456,7 @@
           "description": "Area: Far Fields.",
           "icon": "scenes/farfields/Bone_East_10_Room.png",
           "id": "scene-farfields-10room",
-          "label": "Bone_East_10_Room",
+          "label": "Pilgrim's Rest Interior (Bone_East_10_Room)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -1501,7 +1501,7 @@
           "description": "Area: Far Fields.",
           "icon": "scenes/farfields/Bone_East_18b.png",
           "id": "scene-farfields-18b",
-          "label": "Bone_East_18b",
+          "label": "Far Fields Gurr Room (Bone_East_18b)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -1516,7 +1516,7 @@
           "description": "Area: Far Fields.",
           "icon": "scenes/farfields/Sprintmaster_Cave.png",
           "id": "scene-farfields-sprintmaster",
-          "label": "Sprintmaster_Cave",
+          "label": "Far Fields Sprintmaster Cave (Sprintmaster_Cave)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -1531,7 +1531,7 @@
           "description": "Area: Far Fields.",
           "icon": "scenes/farfields/Bone_East_26.png",
           "id": "scene-farfields-26",
-          "label": "Bone_East_26",
+          "label": "Far Fields (Bone_East_26)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -1546,7 +1546,7 @@
           "description": "Area: Far Fields.",
           "icon": "scenes/farfields/Bone_East_27.png",
           "id": "scene-farfields-27",
-          "label": "Bone_East_27",
+          "label": "Far Fields (Bone_East_27)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -1561,7 +1561,7 @@
           "description": "Area: Far Fields.",
           "icon": "scenes/farfields/Ant_Queen.png",
           "id": "scene-farfields-memoryantqueen",
-          "label": "Memory_Ant_Queen",
+          "label": "Far Fields Karmelita Memory (Memory_Ant_Queen)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -1576,7 +1576,7 @@
           "description": "Area: Far Fields.",
           "icon": "scenes/farfields/Ant_Queen.png",
           "id": "scene-farfields-antqueen",
-          "label": "Ant_Queen",
+          "label": "Far Fields Karmelita Arena (Ant_Queen)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -1656,7 +1656,7 @@
           "description": "Area: Hunter's March.",
           "icon": "scenes/huntersmarch/Ant_03.png",
           "id": "scene-huntersmarch-03",
-          "label": "Ant_03",
+          "label": "Hunter's March (Ant_03)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -1716,7 +1716,7 @@
           "description": "Area: Hunter's March.",
           "icon": "scenes/huntersmarch/Ant_14.png",
           "id": "scene-huntersmarch-14",
-          "label": "Ant_14",
+          "label": "Hunter's March (Ant_14)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -1747,7 +1747,7 @@
           "description": "Area: Hunter's March.",
           "icon": "scenes/huntersmarch/Ant_20.png",
           "id": "scene-huntersmarch-20",
-          "label": "Ant_20",
+          "label": "Hunter's March (Ant_20)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -1822,7 +1822,7 @@
           "description": "Area: Hunter's March.",
           "icon": "scenes/huntersmarch/Ant_05c.png",
           "id": "scene-huntersmarch-05c",
-          "label": "Ant_05c",
+          "label": "Hunter's March (Ant_05c)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -1837,7 +1837,7 @@
           "description": "Area: Hunter's March.",
           "icon": "scenes/huntersmarch/Ant_09.png",
           "id": "scene-huntersmarch-09",
-          "label": "Ant_09",
+          "label": "Hunter's March (Ant_09)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -1857,7 +1857,7 @@
           "description": "Area: Weavenest Atla.",
           "icon": "scenes/weavenestatla/Weave_04.png",
           "id": "scene-Weave-04",
-          "label": "Weave_04",
+          "label": "Weavenest Atla (Weave_04)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -1872,7 +1872,7 @@
           "description": "Area: Weavenest Atla.",
           "icon": "scenes/weavenestatla/Weave_02.png",
           "id": "scene-Weave-02",
-          "label": "Weave_02",
+          "label": "Weavenest Atla (Weave_02)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -1887,7 +1887,7 @@
           "description": "Area: Weavenest Atla.",
           "icon": "scenes/weavenestatla/Weave_12.png",
           "id": "scene-Weave-12",
-          "label": "Weave_12",
+          "label": "Weavenest Atla (Weave_12)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -1902,7 +1902,7 @@
           "description": "Area: Weavenest Atla.",
           "icon": "scenes/weavenestatla/Weave_13.png",
           "id": "scene-Weave-13",
-          "label": "Weave_13",
+          "label": "Weavenest Atla (Weave_13)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -1932,7 +1932,7 @@
           "description": "Area: Weavenest Atla.",
           "icon": "scenes/weavenestatla/Weave_10.png",
           "id": "scene-Weave-10",
-          "label": "Weave_10",
+          "label": "Weavenest Atla Eva Room (Weave_10)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -1947,7 +1947,7 @@
           "description": "Area: Weavenest Atla.",
           "icon": "scenes/weavenestatla/Weave_07.png",
           "id": "scene-Weave-07",
-          "label": "Weave_07",
+          "label": "Weavenest Atla (Weave_07)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -1962,7 +1962,7 @@
           "description": "Area: Weavenest Atla.",
           "icon": "scenes/weavenestatla/Weave_03.png",
           "id": "scene-Weave-03",
-          "label": "Weave_03",
+          "label": "Weavenest Atla Moss Mother Room (Weave_03)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -1977,7 +1977,7 @@
           "description": "Area: Weavenest Atla.",
           "icon": "scenes/weavenestatla/Weave_11.png",
           "id": "scene-Weave-11",
-          "label": "Weave_11",
+          "label": "Weavenest Atla (Weave_11)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -1992,7 +1992,7 @@
           "description": "Area: Weavenest Atla.",
           "icon": "scenes/weavenestatla/Weave_14.png",
           "id": "scene-Weave-14",
-          "label": "Weave_14",
+          "label": "Weavenest Atla (Weave_14)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -2012,7 +2012,7 @@
           "description": "Area: Wormways.",
           "icon": "scenes/wormways/Crawl_04.png",
           "id": "scene-wormways-04",
-          "label": "Crawl_04",
+          "label": "Wormways (Crawl_04)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -2042,7 +2042,7 @@
           "description": "Area: Wormways.",
           "icon": "scenes/wormways/Crawl_06.png",
           "id": "scene-wormways-06",
-          "label": "Crawl_06",
+          "label": "Wormways (Crawl_06)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -2057,7 +2057,7 @@
           "description": "Area: Wormways.",
           "icon": "scenes/wormways/Crawl_01.png",
           "id": "scene-wormways-01",
-          "label": "Crawl_01",
+          "label": "Wormways (Crawl_01)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -2087,7 +2087,7 @@
           "description": "Area: Wormways.",
           "icon": "scenes/wormways/Crawl_08.png",
           "id": "scene-wormways-08",
-          "label": "Crawl_08",
+          "label": "Wormways Zylotol Room (Crawl_08)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -2102,7 +2102,7 @@
           "description": "Area: Wormways.",
           "icon": "scenes/wormways/Crawl_05.png",
           "id": "scene-wormways-05",
-          "label": "Crawl_05",
+          "label": "Weavenest Karn (Crawl_05)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -2117,7 +2117,7 @@
           "description": "Area: Wormways.",
           "icon": "scenes/wormways/Crawl_03b.png",
           "id": "scene-wormways-03b",
-          "label": "Crawl_03b",
+          "label": "Wormways (Crawl_03b)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -2132,7 +2132,7 @@
           "description": "Area: Wormways.",
           "icon": "scenes/wormways/Crawl_07.png",
           "id": "scene-wormways-07",
-          "label": "Crawl_07",
+          "label": "Wormways (Crawl_07)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -2162,7 +2162,7 @@
           "description": "Area: Wormways.",
           "icon": "scenes/wormways/Crawl_10.png",
           "id": "scene-wormways-10",
-          "label": "Crawl_10",
+          "label": "Wormways Zango Room (Crawl_10)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -2212,7 +2212,7 @@
           "description": "Area: Shellwood.",
           "icon": "scenes/shellwood/shellwood_25.png",
           "id": "scene-shellwood-25b",
-          "label": "Shellwood_25b",
+          "label": "Chapel of the Witch (Shellwood_25b)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -2227,7 +2227,7 @@
           "description": "Area: Shellwood.",
           "icon": "scenes/shellwood/Shellwood_03.png",
           "id": "scene-shellwood-03",
-          "label": "Shellwood_03",
+          "label": "Shellwood (Shellwood_03)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -2257,7 +2257,7 @@
           "description": "Area: Shellwood.",
           "icon": "scenes/shellwood/Shellgrave.png",
           "id": "scene-shellwood-grave",
-          "label": "Shellgrave",
+          "label": "Shellgrave (Shellgrave)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -2287,7 +2287,7 @@
           "description": "Area: Shellwood.",
           "icon": "scenes/shellwood/Shellwood_04c.png",
           "id": "scene-shellwood-04c",
-          "label": "Shellwood_04c",
+          "label": "Shellwood (Shellwood_04c)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -2302,7 +2302,7 @@
           "description": "Area: Shellwood.",
           "icon": "scenes/shellwood/Shellwood_08.png",
           "id": "scene-shellwood-08",
-          "label": "Shellwood_08",
+          "label": "Shellwood (Shellwood_08)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -2332,7 +2332,7 @@
           "description": "Area: Shellwood.",
           "icon": "scenes/shellwood/Shellwood_19.png",
           "id": "scene-shellwood-19",
-          "label": "Shellwood_19",
+          "label": "Shellwood (Shellwood_19)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -2362,7 +2362,7 @@
           "description": "Area: Shellwood.",
           "icon": "scenes/shellwood/Shellwood_16.png",
           "id": "scene-shellwood-16",
-          "label": "Shellwood_16",
+          "label": "Shellwood (Shellwood_16)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -2377,7 +2377,7 @@
           "description": "Area: Shellwood.",
           "icon": "scenes/shellwood/Shellwood_02.png",
           "id": "scene-shellwood-02",
-          "label": "Shellwood_02",
+          "label": "Shellwood (Shellwood_02)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -2392,7 +2392,7 @@
           "description": "Area: Shellwood.",
           "icon": "scenes/shellwood/Shellwood_Witch.png",
           "id": "scene-shellwood-witch",
-          "label": "Shellwood_Witch",
+          "label": "Shellwood Greyroot Exterior (Shellwood_Witch)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -2407,7 +2407,7 @@
           "description": "Area: Shellwood.",
           "icon": "scenes/shellwood/Room_Witch.png",
           "id": "scene-shellwood-Room-Witch",
-          "label": "Room_Witch",
+          "label": "Shellwood Greyroot Room (Room_Witch)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -2468,7 +2468,7 @@
           "description": "Area: Shellwood.",
           "icon": "scenes/shellwood/Shellwood_13.png",
           "id": "scene-shellwood-13",
-          "label": "Shellwood_13",
+          "label": "Shellwood (Shellwood_13)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -2483,7 +2483,7 @@
           "description": "Area: Shellwood.",
           "icon": "scenes/shellwood/Shellwood_20.png",
           "id": "scene-shellwood-20",
-          "label": "Shellwood_20",
+          "label": "Shellwood Seth Room (Shellwood_20)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -2498,7 +2498,7 @@
           "description": "Area: Shellwood.",
           "icon": "scenes/shellwood/Shellwood_10.png",
           "id": "scene-shellwood-10",
-          "label": "Shellwood_10",
+          "label": "Shellwood (Shellwood_10)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -2528,7 +2528,7 @@
           "description": "Area: Shellwood.",
           "icon": "scenes/shellwood/Shellwood_18.png",
           "id": "scene-shellwood-18",
-          "label": "Shellwood_18",
+          "label": "Shellwood Sister Splinter Arena (Shellwood_18)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -2558,7 +2558,7 @@
           "description": "Area: Shellwood.",
           "icon": "scenes/shellwood/Shellwood_11b.png",
           "id": "scene-shellwood-11b",
-          "label": "Shellwood_11b",
+          "label": "Shellwood (Shellwood_11b)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -2573,7 +2573,7 @@
           "description": "Area: Shellwood.",
           "icon": "scenes/shellwood/Shellwood_11b_Memory.png",
           "id": "scene-shellwood-memory-11b",
-          "label": "Shellwood_11b_Memory",
+          "label": "Shellwood Nyleth Memory (Shellwood_11b_Memory)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -2588,7 +2588,7 @@
           "description": "Area: Shellwood.",
           "icon": "scenes/shellwood/Shellwood_22.png",
           "id": "scene-shellwood-22",
-          "label": "Shellwood_22",
+          "label": "Shellwood Seth Arena (Shellwood_22)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -2640,7 +2640,7 @@
           "description": "Area: Bellhart.",
           "icon": "scenes/Bellhart/Belltown_Room_shellwood.png",
           "id": "scene-bellTown-room-shellwood",
-          "label": "Belltown_Room_shellwood",
+          "label": "Bellhart Shellwood Passage (Belltown_Room_shellwood)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -2655,7 +2655,7 @@
           "description": "Area: Bellhart.",
           "icon": "scenes/Bellhart/Belltown.png",
           "id": "scene-bellhart",
-          "label": "Belltown",
+          "label": "Bellhart Town (Belltown)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -2671,7 +2671,7 @@
           "description": "Area: Bellhart.",
           "icon": "scenes/Bellhart/Belltown.png",
           "id": "scene-bellTown-room-pinsmith",
-          "label": "Belltown_Room_pinsmith",
+          "label": "Bellhart Pinmaster Plinney Room (Belltown_Room_pinsmith)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -2686,7 +2686,7 @@
           "description": "Area: Bellhart.",
           "icon": "scenes/Bellhart/Belltown.png",
           "id": "scene-bellTown-room-relic",
-          "label": "Belltown_Room_Relic",
+          "label": "Bellhart Scrounge Room (Belltown_Room_Relic)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -2701,7 +2701,7 @@
           "description": "Area: Bellhart.",
           "icon": "scenes/Bellhart/Belltown.png",
           "id": "scene-bellTown-room-spare",
-          "label": "Belltown_Room_Spare",
+          "label": "Bellhart Spare Room (Belltown_Room_Spare)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -2716,7 +2716,7 @@
           "description": "Area: Bellhart.",
           "icon": "scenes/Bellhart/Belltown_basement.png",
           "id": "scene-bellTown-basement",
-          "label": "Belltown_basement",
+          "label": "Bellhart Basement (Belltown_basement)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -2746,7 +2746,7 @@
           "description": "Area: Bellhart.",
           "icon": "scenes/Bellhart/Belltown_06.png",
           "id": "scene-bellTown-BellTown-06",
-          "label": "Belltown_06",
+          "label": "Bellhart (Belltown_06)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -2776,7 +2776,7 @@
           "description": "Area: Bellhart.",
           "icon": "scenes/Bellhart/Belltown_Shrine.png",
           "id": "scene-bellTown-BellTown-memoryneedolin",
-          "label": "Memory_Needolin",
+          "label": "Bellhart Needolin Memory (Memory_Needolin)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -2807,7 +2807,7 @@
           "description": "Area: Bellhart.",
           "icon": "scenes/Bellhart/Belltown_08.png",
           "id": "scene-bellTown-BellTown-08",
-          "label": "Belltown_08",
+          "label": "Bellhart Father of the Flame Room (Belltown_08)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -2857,7 +2857,7 @@
           "description": "Area: Greymoor.",
           "icon": "scenes/Greymoor/Greymoor_20b.png",
           "id": "scene-greymoor-20b",
-          "label": "Greymoor_20b",
+          "label": "Greymoor (Greymoor_20b)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -2887,7 +2887,7 @@
           "description": "Area: Greymoor.",
           "icon": "scenes/Greymoor/Wisp_03.png",
           "id": "scene-greymoor-wisp-03",
-          "label": "Wisp_03",
+          "label": "Greymoor (Wisp_03)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -2902,7 +2902,7 @@
           "description": "Area: Greymoor.",
           "icon": "scenes/Greymoor/Wisp_03.png",
           "id": "scene-greymoor-room-doctor",
-          "label": "Belltown_Room_doctor",
+          "label": "Greymoor Yarnaby Room (Belltown_Room_doctor)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -2917,7 +2917,7 @@
           "description": "Area: Greymoor.",
           "icon": "scenes/Greymoor/Wisp_06.png",
           "id": "scene-greymoor-wisp-06",
-          "label": "Wisp_06",
+          "label": "Greymoor (Wisp_06)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -2962,7 +2962,7 @@
           "description": "Area: Greymoor.",
           "icon": "scenes/Greymoor/Greymoor_10.png",
           "id": "scene-greymoor-greymoor-10",
-          "label": "Greymoor_10",
+          "label": "Greymoor (Greymoor_10)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -2992,7 +2992,7 @@
           "description": "Area: Greymoor.",
           "icon": "scenes/Greymoor/Bellway_04.png",
           "id": "scene-greymoor-bellway-04",
-          "label": "Bellway_04",
+          "label": "Greymoor Bellway (Bellway_04)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -3052,7 +3052,7 @@
           "description": "Area: Greymoor.",
           "icon": "scenes/Greymoor/Greymoor_03.png",
           "id": "scene-greymoor-halfway-01",
-          "label": "Halfway_01",
+          "label": "Halfway Home (Halfway_01)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -3067,7 +3067,7 @@
           "description": "Area: Greymoor.",
           "icon": "scenes/Greymoor/Greymoor_03.png",
           "id": "scene-greymoor-ant-08",
-          "label": "Ant_08",
+          "label": "Greymoor (Ant_08)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -3082,7 +3082,7 @@
           "description": "Area: Greymoor.",
           "icon": "scenes/Greymoor/Greymoor_24.png",
           "id": "scene-greymoor-24",
-          "label": "Greymoor_24",
+          "label": "Greymoor Kratt Room (Greymoor_24)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -3097,7 +3097,7 @@
           "description": "Area: Greymoor.",
           "icon": "scenes/Greymoor/Greymoor_12.png",
           "id": "scene-greymoor-12",
-          "label": "Greymoor_12",
+          "label": "Greymoor (Greymoor_12)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -3112,7 +3112,7 @@
           "description": "Area: Greymoor.",
           "icon": "scenes/Greymoor/Greymoor_13.png",
           "id": "scene-greymoor-13",
-          "label": "Greymoor_13",
+          "label": "Greymoor (Greymoor_13)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -3127,7 +3127,7 @@
           "description": "Area: Greymoor.",
           "icon": "scenes/Greymoor/Greymoor_21.png",
           "id": "scene-greymoor-21",
-          "label": "Greymoor_21",
+          "label": "Greymoor (Greymoor_21)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -3288,7 +3288,7 @@
           "description": "Area: Blasted Steps.",
           "icon": "scenes/blastedstep/Coral_19.png",
           "id": "scene-blastedstep-19",
-          "label": "Coral_19",
+          "label": "Blasted Steps (Coral_19)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -3303,7 +3303,7 @@
           "description": "Area: Blasted Steps.",
           "icon": "scenes/blastedstep/Coral_19b.png",
           "id": "scene-blastedstep-19b",
-          "label": "Coral_19b",
+          "label": "Blasted Steps (Coral_19b)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -3378,7 +3378,7 @@
           "description": "Area: Blasted Steps.",
           "icon": "scenes/blastedstep/Coral_11.png",
           "id": "scene-blastedstep-11",
-          "label": "Coral_11",
+          "label": "Blasted Steps Great Conchflies Arena (Coral_11)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -3393,7 +3393,7 @@
           "description": "Area: Blasted Steps.",
           "icon": "scenes/blastedstep/Coral_11b.png",
           "id": "scene-blastedstep-11b",
-          "label": "Coral_11b",
+          "label": "Blasted Steps (Coral_11b)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -3408,7 +3408,7 @@
           "description": "Area: Blasted Steps.",
           "icon": "scenes/blastedstep/Coral_34.png",
           "id": "scene-blastedstep-34",
-          "label": "Coral_34",
+          "label": "Blasted Steps (Coral_34)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -3423,7 +3423,7 @@
           "description": "Area: Blasted Steps.",
           "icon": "scenes/blastedstep/Coral_34.png",
           "id": "scene-blastedstep-pinstress",
-          "label": "Room_Pinstress",
+          "label": "Blasted Steps Pinstress Room (Room_Pinstress)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -3454,7 +3454,7 @@
           "description": "Area: Blasted Steps.",
           "icon": "scenes/blastedstep/Coral_Judge_Arena.png",
           "id": "scene-blastedstep-judge-arena",
-          "label": "Coral_Judge_Arena",
+          "label": "Blasted Steps Last Judge Arena (Coral_Judge_Arena)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -3499,7 +3499,7 @@
           "description": "Area: Blasted Steps.",
           "icon": "scenes/blastedstep/Coral_43.png",
           "id": "scene-blastedstep-coral-43",
-          "label": "Coral_43",
+          "label": "Blasted Steps (Coral_43)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -3514,7 +3514,7 @@
           "description": "Area: Blasted Steps.",
           "icon": "scenes/blastedstep/Coral_33.png",
           "id": "scene-blastedstep-coral-33",
-          "label": "Coral_33",
+          "label": "Blasted Steps Lumble Room (Coral_33)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -3544,7 +3544,7 @@
           "description": "Area: Blasted Steps.",
           "icon": "scenes/blastedstep/Coral_42.png",
           "id": "scene-blastedstep-coral-42",
-          "label": "Coral_42",
+          "label": "Blasted Steps (Coral_42)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -3579,7 +3579,7 @@
           "description": "Area: Wisp Thicket.",
           "icon": "scenes/wispthicket/Wisp_08.png",
           "id": "scene-wispthicket-08",
-          "label": "Wisp_08",
+          "label": "Wisp Thicket (Wisp_08)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -3610,7 +3610,7 @@
           "description": "Area: Wisp Thicket.",
           "icon": "scenes/wispthicket/Wisp_02.png",
           "id": "scene-wispthicket-02",
-          "label": "Wisp_02",
+          "label": "Wisp Thicket (Wisp_02)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -3706,7 +3706,7 @@
           "description": "Area: Sinner's Road.",
           "icon": "scenes/sinnersroad/Dust_Barb.png",
           "id": "scene-sinnersroad-barb",
-          "label": "Dust_Barb",
+          "label": "Sinner's Road (Dust_Barb)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -3751,7 +3751,7 @@
           "description": "Area: Sinner's Road.",
           "icon": "scenes/sinnersroad/Dust_04.png",
           "id": "scene-sinnersroad-Shack",
-          "label": "Dust_Shack",
+          "label": "Sinner's Road Crull and Benjin Shack (Dust_Shack)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -3796,7 +3796,7 @@
           "description": "Area: Sinner's Road.",
           "icon": "scenes/sinnersroad/Dust_Maze_08_completed.png",
           "id": "scene-sinnersroad-Dust_Maze_08_completed",
-          "label": "Dust_Maze_08_completed",
+          "label": "Sinner's Road Maze (Dust_Maze_08_completed)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -3826,7 +3826,7 @@
           "description": "Area: Sinner's Road.",
           "icon": "scenes/sinnersroad/Dust_12.png",
           "id": "scene-sinnersroad-12",
-          "label": "Dust_12",
+          "label": "Sinner's Road (Dust_12)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -3877,7 +3877,7 @@
           "description": "Area: Verdania.",
           "icon": "scenes/Verdania/Clover_01b.png",
           "id": "scene-verdania-01b",
-          "label": "Clover_01b",
+          "label": "Lost Verdania (Clover_01b)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -3892,7 +3892,7 @@
           "description": "Area: Verdania.",
           "icon": "scenes/Verdania/Clover_20.png",
           "id": "scene-verdania-20",
-          "label": "Clover_20",
+          "label": "Verdania (Clover_20)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -3907,7 +3907,7 @@
           "description": "Area: Verdania.",
           "icon": "scenes/Verdania/Clover_02c.png",
           "id": "scene-verdania-02c",
-          "label": "Clover_02c",
+          "label": "Lost Verdania (Clover_02c)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -3922,7 +3922,7 @@
           "description": "Area: Verdania.",
           "icon": "scenes/Verdania/Clover_05c.png",
           "id": "scene-verdania-05c",
-          "label": "Clover_05c",
+          "label": "Verdania (Clover_05c)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -3937,7 +3937,7 @@
           "description": "Area: Verdania.",
           "icon": "scenes/Verdania/Clover_21.png",
           "id": "scene-verdania-21",
-          "label": "Clover_21",
+          "label": "Verdania (Clover_21)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -3967,7 +3967,7 @@
           "description": "Area: Verdania.",
           "icon": "scenes/Verdania/Clover_06.png",
           "id": "scene-verdania-06",
-          "label": "Clover_06",
+          "label": "Verdania (Clover_06)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -3982,7 +3982,7 @@
           "description": "Area: Verdania.",
           "icon": "scenes/Verdania/Clover_19.png",
           "id": "scene-verdania-19",
-          "label": "Clover_19",
+          "label": "Verdania Palestag Room (Clover_19)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -3997,7 +3997,7 @@
           "description": "Area: Verdania.",
           "icon": "scenes/Verdania/Clover_04b.png",
           "id": "scene-verdania-04b",
-          "label": "Clover_04b",
+          "label": "Verdania (Clover_04b)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -4012,7 +4012,7 @@
           "description": "Area: Verdania.",
           "icon": "scenes/Verdania/Clover_11.png",
           "id": "scene-verdania-11",
-          "label": "Clover_11",
+          "label": "Verdania (Clover_11)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -4027,7 +4027,7 @@
           "description": "Area: Verdania.",
           "icon": "scenes/Verdania/Clover_10.png",
           "id": "scene-verdania-10",
-          "label": "Clover_10",
+          "label": "Verdania Clover Dancers Arena (Clover_10)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -4042,7 +4042,7 @@
           "description": "Area: Verdania.",
           "icon": "scenes/Verdania/Clover_03.png",
           "id": "scene-verdania-03",
-          "label": "Clover_03",
+          "label": "Verdania (Clover_03)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -4057,7 +4057,7 @@
           "description": "Area: Verdania.",
           "icon": "scenes/Verdania/Clover_18.png",
           "id": "scene-verdania-18",
-          "label": "Clover_18",
+          "label": "Verdania (Clover_18)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -4077,7 +4077,7 @@
           "description": "Area: Sands of Karak.",
           "icon": "scenes/karaksand/Coral_25.png",
           "id": "scene-sandkarak-coral-25",
-          "label": "Coral_25",
+          "label": "Sands of Karak (Coral_25)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -4107,7 +4107,7 @@
           "description": "Area: Sands of Karak.",
           "icon": "scenes/karaksand/Coral_39.png",
           "id": "scene-sandkarak-coral-39",
-          "label": "Coral_39",
+          "label": "Sands of Karak Watcher at the Edge Arena (Coral_39)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -4137,7 +4137,7 @@
           "description": "Area: Sands of Karak.",
           "icon": "scenes/karaksand/Coral_29.png",
           "id": "scene-sandkarak-coral-29",
-          "label": "Coral_29",
+          "label": "Sands of Karak Voltnest (Coral_29)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -4198,7 +4198,7 @@
           "description": "Area: Sands of Karak.",
           "icon": "scenes/karaksand/Coral_28.png",
           "id": "scene-sandkarak-coral-28",
-          "label": "Coral_28",
+          "label": "Sands of Karak (Coral_28)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -4213,7 +4213,7 @@
           "description": "Area: Sands of Karak.",
           "icon": "scenes/karaksand/Coral_28.png",
           "id": "scene-sandkarak-coral-tower",
-          "label": "Coral_Tower_01",
+          "label": "Coral Tower (Coral_Tower_01)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -4228,7 +4228,7 @@
           "description": "Area: Sands of Karak.",
           "icon": "scenes/karaksand/Coral_28.png",
           "id": "scene-sandkarak-coral-tower-memory",
-          "label": "Memory_Coral_Tower",
+          "label": "Coral Tower Khann Memory (Memory_Coral_Tower)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -4324,7 +4324,7 @@
           "description": "Area: Grand Gate.",
           "icon": "scenes/grandgate/Coral_10.png",
           "id": "scene-grandgate-10-coral",
-          "label": "Coral_10",
+          "label": "Grand Gate (Coral_10)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -4354,7 +4354,7 @@
           "description": "Area: Grand Gate.",
           "icon": "scenes/grandgate/Song_01c.png",
           "id": "scene-grandgate-Song_01c",
-          "label": "Song_01c",
+          "label": "Grand Gate (Song_01c)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -4404,7 +4404,7 @@
           "description": "Area: Choral Chambers.",
           "icon": "scenes/choralchambers/Under_07b.png",
           "id": "scene-choralchamb-under07",
-          "label": "Under_07b",
+          "label": "Choral Chambers (Under_07b)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -4466,7 +4466,7 @@
           "description": "Area: Choral Chambers.",
           "icon": "scenes/choralchambers/Slab_01.png",
           "id": "scene-choralchamb-slab01",
-          "label": "Slab_01",
+          "label": "Choral Chambers (Slab_01)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -4481,7 +4481,7 @@
           "description": "Area: Choral Chambers.",
           "icon": "scenes/choralchambers/Song_12.png",
           "id": "scene-choralchamb-song12",
-          "label": "Song_12",
+          "label": "Choral Chambers (Song_12)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -4496,7 +4496,7 @@
           "description": "Area: Choral Chambers.",
           "icon": "scenes/choralchambers/Song_13.png",
           "id": "scene-choralchamb-song13",
-          "label": "Song_13",
+          "label": "Choral Chambers (Song_13)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -4546,7 +4546,7 @@
           "description": "Area: Choral Chambers.",
           "icon": "scenes/choralchambers/Song_05.png",
           "id": "scene-choralchamb-song05",
-          "label": "Song_05",
+          "label": "Choral Chambers (Song_05)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -4561,7 +4561,7 @@
           "description": "Area: Choral Chambers.",
           "icon": "scenes/choralchambers/Song__02.png",
           "id": "scene-choralchamb-song02",
-          "label": "Song_02",
+          "label": "Choral Chambers (Song_02)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -4591,7 +4591,7 @@
           "description": "Area: Choral Chambers.",
           "icon": "scenes/choralchambers/Song_28.png",
           "id": "scene-choralchamb-song28",
-          "label": "Song_28",
+          "label": "Choral Chambers (Song_28)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -4606,7 +4606,7 @@
           "description": "Area: Choral Chambers.",
           "icon": "scenes/choralchambers/Song_14.png",
           "id": "scene-choralchamb-song14",
-          "label": "Song_14",
+          "label": "Choral Chambers (Song_14)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -4621,7 +4621,7 @@
           "description": "Area: Choral Chambers.",
           "icon": "scenes/choralchambers/Song_26.png",
           "id": "scene-choralchamb-song26",
-          "label": "Song_26",
+          "label": "Choral Chambers (Song_26)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -4636,7 +4636,7 @@
           "description": "Area: Choral Chambers.",
           "icon": "scenes/choralchambers/Song_08.png",
           "id": "scene-choralchamb-song08",
-          "label": "Song_08",
+          "label": "Choral Chambers (Song_08)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -4681,7 +4681,7 @@
           "description": "Area: Choral Chambers.",
           "icon": "scenes/choralchambers/Hang_01.png",
           "id": "scene-choralchamb-hang01",
-          "label": "Hang_01",
+          "label": "Choral Chambers (Hang_01)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -4696,7 +4696,7 @@
           "description": "Area: Choral Chambers.",
           "icon": "scenes/choralchambers/Hang_07.png",
           "id": "scene-choralchamb-hang07",
-          "label": "Hang_07",
+          "label": "Choral Chambers (Hang_07)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -4749,7 +4749,7 @@
           "description": "Area: Choral Chambers.",
           "icon": "scenes/choralchambers/Song_18.png",
           "id": "scene-choralchamb-song18",
-          "label": "Song_18",
+          "label": "Choral Chambers (Song_18)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -4779,7 +4779,7 @@
           "description": "Area: Choral Chambers.",
           "icon": "scenes/choralchambers/Song_20.png",
           "id": "scene-choralchamb-song20",
-          "label": "Song_20",
+          "label": "Choral Chambers (Song_20)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -4839,7 +4839,7 @@
           "description": "Area: Choral Chambers.",
           "icon": "scenes/choralchambers/Song_29.png",
           "id": "scene-choralchamb-song29",
-          "label": "Song_29",
+          "label": "Choral Chambers (Song_29)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -4854,7 +4854,7 @@
           "description": "Area: Choral Chambers.",
           "icon": "scenes/choralchambers/Song_Enclave.png",
           "id": "scene-choralchamb-songenclave",
-          "label": "Song_Enclave",
+          "label": "Songclave (Song_Enclave)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -4997,7 +4997,7 @@
           "description": "Area: The Slab.",
           "icon": "scenes/slab/Slab_10c.png",
           "id": "scene-slab-10c",
-          "label": "Slab_10c",
+          "label": "The Slab (Slab_10c)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -5012,7 +5012,7 @@
           "description": "Area: The Slab.",
           "icon": "scenes/slab/Slab_10c.png",
           "id": "scene-slab-10b",
-          "label": "Slab_10b",
+          "label": "The Slab First Sinner Arena (Slab_10b)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -5027,7 +5027,7 @@
           "description": "Area: The Slab.",
           "icon": "scenes/slab/Slab_10c.png",
           "id": "scene-slab-Memory_First_Sinner",
-          "label": "Memory_First_Sinner",
+          "label": "The Slab First Sinner Memory (Memory_First_Sinner)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -5072,7 +5072,7 @@
           "description": "Area: The Slab.",
           "icon": "scenes/slab/Slab_08.png",
           "id": "scene-slab-08",
-          "label": "Slab_08",
+          "label": "The Slab (Slab_08)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -5102,7 +5102,7 @@
           "description": "Area: The Slab.",
           "icon": "scenes/slab/Slab_04.png",
           "id": "scene-slab-04",
-          "label": "Slab_04",
+          "label": "The Slab (Slab_04)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -5117,7 +5117,7 @@
           "description": "Area: The Slab.",
           "icon": "scenes/slab/Slab_13.png",
           "id": "scene-slab-Cell",
-          "label": "Slab_Cell",
+          "label": "The Slab Cell (Slab_Cell)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -5132,7 +5132,7 @@
           "description": "Area: The Slab.",
           "icon": "scenes/slab/Slab_13.png",
           "id": "scene-slab-13",
-          "label": "Slab_13",
+          "label": "The Slab (Slab_13)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -5163,7 +5163,7 @@
           "description": "Area: The Slab.",
           "icon": "scenes/slab/Slab_23.png",
           "id": "scene-slab-Slab_Cell_Creature",
-          "label": "Slab_Cell_Creature",
+          "label": "The Slab Old Penitent Cell (Slab_Cell_Creature)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -5178,7 +5178,7 @@
           "description": "Area: The Slab.",
           "icon": "scenes/slab/Slab_20.png",
           "id": "scene-slab-20",
-          "label": "Slab_20",
+          "label": "The Slab (Slab_20)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -5193,7 +5193,7 @@
           "description": "Area: The Slab.",
           "icon": "scenes/slab/Slab_14.png",
           "id": "scene-slab-14",
-          "label": "Slab_14",
+          "label": "The Slab (Slab_14)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -5223,7 +5223,7 @@
           "description": "Area: The Slab.",
           "icon": "scenes/slab/Slab_16.png",
           "id": "scene-slab-16",
-          "label": "Slab_16",
+          "label": "The Slab Broodmother Room (Slab_16)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -5238,7 +5238,7 @@
           "description": "Area: The Slab.",
           "icon": "scenes/slab/Slab_16.png",
           "id": "scene-slab-16b",
-          "label": "Slab_16b",
+          "label": "The Slab Broodmother Arena (Slab_16b)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -5253,7 +5253,7 @@
           "description": "Area: The Slab.",
           "icon": "scenes/slab/Slab_17.png",
           "id": "scene-slab-17",
-          "label": "Slab_17",
+          "label": "The Slab (Slab_17)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -5319,7 +5319,7 @@
           "description": "Area: Mount Fay.",
           "icon": "scenes/mountfay/Peak_02.png",
           "id": "scene-mountfay-02",
-          "label": "Peak_02",
+          "label": "Mount Fay (Peak_02)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -5334,7 +5334,7 @@
           "description": "Area: Mount Fay.",
           "icon": "scenes/mountfay/Peak_10.png",
           "id": "scene-mountfay-peak10",
-          "label": "Peak_10",
+          "label": "Weavenest Askar (Peak_10)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -5349,7 +5349,7 @@
           "description": "Area: Mount Fay.",
           "icon": "scenes/mountfay/Peak_04d.png",
           "id": "scene-mountfay-04d",
-          "label": "Peak_04d",
+          "label": "Mount Fay (Peak_04d)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -5364,7 +5364,7 @@
           "description": "Area: Mount Fay.",
           "icon": "scenes/mountfay/Peak_04.png",
           "id": "scene-mountfay-04",
-          "label": "Peak_04",
+          "label": "Mount Fay (Peak_04)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -5441,7 +5441,7 @@
           "description": "Area: Mount Fay.",
           "icon": "scenes/mountfay/Peak_05c.png",
           "id": "scene-mountfay-05c",
-          "label": "Peak_05c",
+          "label": "Mount Fay (Peak_05c)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -5456,7 +5456,7 @@
           "description": "Area: Mount Fay.",
           "icon": "scenes/mountfay/Peak_05e.png",
           "id": "scene-mountfay-05e",
-          "label": "Peak_05e",
+          "label": "Mount Fay (Peak_05e)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -5487,7 +5487,7 @@
           "description": "Area: Mount Fay.",
           "icon": "scenes/mountfay/Peak_06.png",
           "id": "scene-mountfay-06b",
-          "label": "Peak_06b",
+          "label": "Mount Fay (Peak_06b)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -5502,7 +5502,7 @@
           "description": "Area: Mount Fay.",
           "icon": "scenes/mountfay/Peak_08.png",
           "id": "scene-mountfay-08",
-          "label": "Peak_08",
+          "label": "Mount Fay (Peak_08)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -5517,7 +5517,7 @@
           "description": "Area: Mount Fay.",
           "icon": "scenes/mountfay/Peak_05d.png",
           "id": "scene-mountfay-05d",
-          "label": "Peak_05d",
+          "label": "Mount Fay (Peak_05d)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -5532,7 +5532,7 @@
           "description": "Area: Mount Fay.",
           "icon": "scenes/mountfay/Peak_05d.png",
           "id": "scene-mountfay-Peak_Mask_Maker",
-          "label": "Peak_Mask_Maker",
+          "label": "Mount Fay Mask Maker Room (Peak_Mask_Maker)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -5547,7 +5547,7 @@
           "description": "Area: Mount Fay.",
           "icon": "scenes/mountfay/Peak_08b.png",
           "id": "scene-mountfay-08b",
-          "label": "Peak_08b",
+          "label": "Mount Fay (Peak_08b)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -5562,7 +5562,7 @@
           "description": "Area: Mount Fay.",
           "icon": "scenes/mountfay/Peak_12.png",
           "id": "scene-mountfay-12",
-          "label": "Peak_12",
+          "label": "Mount Fay (Peak_12)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -5612,7 +5612,7 @@
           "description": "Area: Underworks.",
           "icon": "scenes/underworks/Under_01b.png",
           "id": "scene-underworks-01b",
-          "label": "Under_01b",
+          "label": "Underworks (Under_01b)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -5703,7 +5703,7 @@
           "description": "Area: Underworks.",
           "icon": "scenes/underworks/Under_06.png",
           "id": "scene-underworks-06",
-          "label": "Under_06",
+          "label": "Underworks (Under_06)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -5753,7 +5753,7 @@
           "description": "Area: Underworks.",
           "icon": "scenes/underworks/Under_03c.png",
           "id": "scene-underworks-03c",
-          "label": "Under_03c",
+          "label": "Underworks (Under_03c)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -5799,7 +5799,7 @@
           "description": "Area: Underworks.",
           "icon": "scenes/underworks/Under_03d.png",
           "id": "scene-underworks-03d",
-          "label": "Under_03d",
+          "label": "Underworks Loam Room (Under_03d)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -5859,7 +5859,7 @@
           "description": "Area: Underworks.",
           "icon": "scenes/underworks/Under_12.png",
           "id": "scene-underworks-12",
-          "label": "Under_12",
+          "label": "Underworks (Under_12)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -5889,7 +5889,7 @@
           "description": "Area: Underworks.",
           "icon": "scenes/underworks/Under_13.png",
           "id": "scene-underworks-13",
-          "label": "Under_13",
+          "label": "Underworks (Under_13)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -5904,7 +5904,7 @@
           "description": "Area: Underworks.",
           "icon": "scenes/underworks/Under_22.png",
           "id": "scene-underworks-22",
-          "label": "Under_22",
+          "label": "Underworks (Under_22)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -5919,7 +5919,7 @@
           "description": "Area: Underworks.",
           "icon": "scenes/underworks/Under_21.png",
           "id": "scene-underworks-21",
-          "label": "Under_21",
+          "label": "Underworks (Under_21)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -5980,7 +5980,7 @@
           "description": "Area: Underworks.",
           "icon": "scenes/underworks/Under_19c.png",
           "id": "scene-underworks-19c",
-          "label": "Under_19c",
+          "label": "Underworks (Under_19c)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -5995,7 +5995,7 @@
           "description": "Area: Underworks.",
           "icon": "scenes/underworks/Under_19b.png",
           "id": "scene-underworks-19b",
-          "label": "Under_19b",
+          "label": "Underworks (Under_19b)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -6010,7 +6010,7 @@
           "description": "Area: Underworks.",
           "icon": "scenes/underworks/Under_19.png",
           "id": "scene-underworks-19",
-          "label": "Under_19",
+          "label": "Underworks (Under_19)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -6040,7 +6040,7 @@
           "description": "Area: Underworks.",
           "icon": "scenes/underworks/Library_11.png",
           "id": "scene-underworks-Library_11",
-          "label": "Library_11",
+          "label": "Underworks (Library_11)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -6106,7 +6106,7 @@
           "description": "Area: Whiteward.",
           "icon": "scenes/whiteward/Ward_02b.png",
           "id": "scene-whiteward-02b",
-          "label": "Ward_02b",
+          "label": "Whiteward (Ward_02b)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -6121,7 +6121,7 @@
           "description": "Area: Whiteward.",
           "icon": "scenes/whiteward/Ward_02.png",
           "id": "scene-whiteward-02",
-          "label": "Ward_02",
+          "label": "Whiteward (Ward_02)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -6136,7 +6136,7 @@
           "description": "Area: Whiteward.",
           "icon": "scenes/whiteward/Memory_Silk_Heart_WardBoss.png",
           "id": "scene-whiteward-Memory_Silk_Heart_WardBoss",
-          "label": "Memory_Silk_Heart_WardBoss",
+          "label": "Whiteward Silk Heart Memory (Memory_Silk_Heart_WardBoss)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -6181,7 +6181,7 @@
           "description": "Area: Whiteward.",
           "icon": "scenes/whiteward/Ward_03.png",
           "id": "scene-whiteward-03",
-          "label": "Ward_03",
+          "label": "Whiteward (Ward_03)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -6196,7 +6196,7 @@
           "description": "Area: Whiteward.",
           "icon": "scenes/whiteward/Ward_03.png",
           "id": "scene-whiteward-09",
-          "label": "Ward_09",
+          "label": "Whiteward (Ward_09)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -6211,7 +6211,7 @@
           "description": "Area: Whiteward.",
           "icon": "scenes/whiteward/Ward_07.png",
           "id": "scene-whiteward-07",
-          "label": "Ward_07",
+          "label": "Whiteward (Ward_07)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -6262,7 +6262,7 @@
           "description": "Area: Bilewater.",
           "icon": "scenes/bilewater/Dust_09.png",
           "id": "scene-bilewater-dust09",
-          "label": "Dust_09",
+          "label": "Bilewater (Dust_09)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -6307,7 +6307,7 @@
           "description": "Area: Bilewater.",
           "icon": "scenes/bilewater/Shadow_04b.png",
           "id": "scene-bilewater-Shadow_04b",
-          "label": "Shadow_04b",
+          "label": "Bilewater (Shadow_04b)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -6338,7 +6338,7 @@
           "description": "Area: Bilewater.",
           "icon": "scenes/bilewater/Shadow_22.png",
           "id": "scene-bilewater-Shadow_22",
-          "label": "Shadow_22",
+          "label": "Bilewater (Shadow_22)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -6353,7 +6353,7 @@
           "description": "Area: Bilewater.",
           "icon": "scenes/bilewater/Shadow_02.png",
           "id": "scene-bilewater-Shadow_02",
-          "label": "Shadow_02",
+          "label": "Bilewater (Shadow_02)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -6368,7 +6368,7 @@
           "description": "Area: Bilewater.",
           "icon": "scenes/bilewater/Shadow_23.png",
           "id": "scene-bilewater-Shadow_23",
-          "label": "Shadow_23",
+          "label": "Bilewater (Shadow_23)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -6383,7 +6383,7 @@
           "description": "Area: Bilewater.",
           "icon": "scenes/bilewater/Shadow_03.png",
           "id": "scene-bilewater-Shadow_03",
-          "label": "Shadow_03",
+          "label": "Bilewater (Shadow_03)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -6398,7 +6398,7 @@
           "description": "Area: Bilewater.",
           "icon": "scenes/bilewater/Shadow_21.png",
           "id": "scene-bilewater-Shadow_21",
-          "label": "Shadow_21",
+          "label": "Bilewater (Shadow_21)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -6428,7 +6428,7 @@
           "description": "Area: Bilewater.",
           "icon": "scenes/bilewater/Shadow_28.png",
           "id": "scene-bilewater-Shadow_28",
-          "label": "Shadow_28",
+          "label": "Bilewater (Shadow_28)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -6458,7 +6458,7 @@
           "description": "Area: Bilewater.",
           "icon": "scenes/bilewater/Shadow_Weavehome.png",
           "id": "scene-bilewater-Shadow_Weavehome",
-          "label": "Shadow_Weavehome",
+          "label": "Weavenest Murglin (Shadow_Weavehome)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -6473,7 +6473,7 @@
           "description": "Area: Bilewater.",
           "icon": "scenes/bilewater/Shadow_26.png",
           "id": "scene-bilewater-Shadow_26",
-          "label": "Shadow_26",
+          "label": "Bilewater (Shadow_26)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -6503,7 +6503,7 @@
           "description": "Area: Bilewater.",
           "icon": "scenes/bilewater/Shadow_13.png",
           "id": "scene-bilewater-Shadow_13",
-          "label": "Shadow_13",
+          "label": "Bilewater (Shadow_13)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -6549,7 +6549,7 @@
           "description": "Area: Bilewater.",
           "icon": "scenes/bilewater/Shadow_27.png",
           "id": "scene-bilewater-Shadow_27",
-          "label": "Shadow_27",
+          "label": "Bilewater (Shadow_27)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -6583,7 +6583,7 @@
           "description": "Area: Bilewater.",
           "icon": "scenes/bilewater/Shadow_15.png",
           "id": "scene-bilewater-Shadow_15",
-          "label": "Shadow_15",
+          "label": "Bilewater (Shadow_15)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -6598,7 +6598,7 @@
           "description": "Area: Bilewater.",
           "icon": "scenes/bilewater/Shadow_16.png",
           "id": "scene-bilewater-Shadow_16",
-          "label": "Shadow_16",
+          "label": "Bilewater (Shadow_16)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -6629,7 +6629,7 @@
           "description": "Area: Bilewater.",
           "icon": "scenes/bilewater/Shadow_18.png",
           "id": "scene-bilewater-Shadow_18",
-          "label": "Shadow_18",
+          "label": "Bilewater Groal Arena (Shadow_18)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -6644,7 +6644,7 @@
           "description": "Area: Bilewater.",
           "icon": "scenes/bilewater/Shadow_18.png",
           "id": "scene-bilewater-Shadow_Bilehaven_Room",
-          "label": "Shadow_Bilehaven_Room",
+          "label": "Bilewater Bilehaven Room (Shadow_Bilehaven_Room)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -6659,7 +6659,7 @@
           "description": "Area: Bilewater.",
           "icon": "scenes/bilewater/Shadow_12.png",
           "id": "scene-bilewater-Shadow_12",
-          "label": "Shadow_12",
+          "label": "Bilewater (Shadow_12)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -6704,7 +6704,7 @@
           "description": "Area: Bilewater.",
           "icon": "scenes/bilewater/Shadow_24.png",
           "id": "scene-bilewater-Shadow_24",
-          "label": "Shadow_24",
+          "label": "Bilewater (Shadow_24)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -6724,7 +6724,7 @@
           "description": "Area: High Halls.",
           "icon": "scenes/highhalls/Hang_02.png",
           "id": "scene-highhalls-02",
-          "label": "Hang_02",
+          "label": "High Halls (Hang_02)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -6739,7 +6739,7 @@
           "description": "Area: High Halls.",
           "icon": "scenes/highhalls/Hang_03.png",
           "id": "scene-highhalls-03",
-          "label": "Hang_03",
+          "label": "High Halls (Hang_03)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -6769,7 +6769,7 @@
           "description": "Area: High Halls.",
           "icon": "scenes/highhalls/Hang_03_top.png",
           "id": "scene-highhalls-03top",
-          "label": "Hang_03_top",
+          "label": "High Halls (Hang_03_top)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -6784,7 +6784,7 @@
           "description": "Area: High Halls.",
           "icon": "scenes/highhalls/Hang_13.png",
           "id": "scene-highhalls-13",
-          "label": "Hang_13",
+          "label": "High Halls (Hang_13)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -6861,7 +6861,7 @@
           "description": "Area: High Halls.",
           "icon": "scenes/highhalls/Hang_16.png",
           "id": "scene-highhalls-16",
-          "label": "Hang_16",
+          "label": "High Halls (Hang_16)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -6876,7 +6876,7 @@
           "description": "Area: High Halls.",
           "icon": "scenes/highhalls/Hang_17b.png",
           "id": "scene-highhalls-17b",
-          "label": "Hang_17b",
+          "label": "High Halls (Hang_17b)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -6891,7 +6891,7 @@
           "description": "Area: High Halls.",
           "icon": "scenes/highhalls/Hang_06.png",
           "id": "scene-highhalls-06",
-          "label": "Hang_06",
+          "label": "High Halls (Hang_06)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -6926,7 +6926,7 @@
           "description": "Area: High Halls.",
           "icon": "scenes/highhalls/Hang_06b.png",
           "id": "scene-highhalls-06b",
-          "label": "Hang_06b",
+          "label": "High Halls (Hang_06b)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -6956,7 +6956,7 @@
           "description": "Area: High Halls.",
           "icon": "scenes/highhalls/Hang_12.png",
           "id": "scene-highhalls-12",
-          "label": "Hang_12",
+          "label": "High Halls Conductor Ballador Room (Hang_12)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -6991,7 +6991,7 @@
           "description": "Area: Cogwork Core.",
           "icon": "scenes/cogworkcore/Cog_04.png",
           "id": "scene-cogworkcore-pass",
-          "label": "Cog_Pass",
+          "label": "Cogwork Core Pass (Cog_Pass)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -7111,7 +7111,7 @@
           "description": "Area: Cogwork Core.",
           "icon": "scenes/cogworkcore/Cog_09.png",
           "id": "scene-cogworkcore-09",
-          "label": "Cog_09",
+          "label": "Cogwork Core Twelfth Architect Room (Cog_09)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -7126,7 +7126,7 @@
           "description": "Area: Cogwork Core.",
           "icon": "scenes/cogworkcore/Cog_09_Destroyed.png",
           "id": "scene-cogworkcore-09_Destroyed",
-          "label": "Cog_09_Destroyed",
+          "label": "Cogwork Core Twelfth Architect Room (Destroyed) (Cog_09_Destroyed)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -7141,7 +7141,7 @@
           "description": "Area: Cogwork Core.",
           "icon": "scenes/cogworkcore/Cog_10_Destroyed.png",
           "id": "scene-cogworkcore-10_Destroyed",
-          "label": "Cog_10_Destroyed",
+          "label": "Cogwork Core (Destroyed) (Cog_10_Destroyed)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -7161,7 +7161,7 @@
           "description": "Area: Memorium.",
           "icon": "scenes/memorium/Arborium_01.png",
           "id": "scene-memorium-01",
-          "label": "Arborium_01",
+          "label": "Memorium (Arborium_01)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -7176,7 +7176,7 @@
           "description": "Area: Memorium.",
           "icon": "scenes/memorium/Arborium_09.png",
           "id": "scene-memorium-09",
-          "label": "Arborium_09",
+          "label": "Memorium (Arborium_09)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -7192,7 +7192,7 @@
           "description": "Area: Memorium.",
           "icon": "scenes/memorium/Arborium_tube.png",
           "id": "scene-memorium-tube",
-          "label": "Arborium_Tube",
+          "label": "Memorium Ventrica (Arborium_Tube)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -7207,7 +7207,7 @@
           "description": "Area: Memorium.",
           "icon": "scenes/memorium/Arborium_04.png",
           "id": "scene-memorium-04",
-          "label": "Arborium_04",
+          "label": "Memorium (Arborium_04)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -7223,7 +7223,7 @@
           "description": "Area: Memorium.",
           "icon": "scenes/memorium/Arborium_02.png",
           "id": "scene-memorium-02",
-          "label": "Arborium_02",
+          "label": "Memorium (Arborium_02)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -7298,7 +7298,7 @@
           "description": "Area: Memorium.",
           "icon": "scenes/memorium/Arborium_03.png",
           "id": "scene-memorium-03",
-          "label": "Arborium_03",
+          "label": "Memorium (Arborium_03)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -7313,7 +7313,7 @@
           "description": "Area: Memorium.",
           "icon": "scenes/memorium/Arborium_10.png",
           "id": "scene-memorium-10",
-          "label": "Arborium_10",
+          "label": "Memorium (Arborium_10)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -7328,7 +7328,7 @@
           "description": "Area: Memorium.",
           "icon": "scenes/memorium/Arborium_11.png",
           "id": "scene-memorium-11",
-          "label": "Arborium_11",
+          "label": "Memorium Jubilana Room (Arborium_11)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -7365,7 +7365,7 @@
           "description": "Area: Whispering Vaults.",
           "icon": "scenes/whisperingvaults/Library_13b.png",
           "id": "scene-whispering-13b",
-          "label": "Library_13b",
+          "label": "Whispering Vaults (Library_13b)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -7396,7 +7396,7 @@
           "description": "Area: Whispering Vaults.",
           "icon": "scenes/whisperingvaults/Library_16.png",
           "id": "scene-whispering-16",
-          "label": "Library_16",
+          "label": "Whispering Vaults (Library_16)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -7426,7 +7426,7 @@
           "description": "Area: Whispering Vaults.",
           "icon": "scenes/whisperingvaults/Library_02.png",
           "id": "scene-whispering-02",
-          "label": "Library_02",
+          "label": "Whispering Vaults Ruined Chapel (Library_02)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -7502,7 +7502,7 @@
           "description": "Area: Whispering Vaults.",
           "icon": "scenes/whisperingvaults/Library_05.png",
           "id": "scene-whispering-05",
-          "label": "Library_05",
+          "label": "Whispering Vaults (Library_05)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -7598,7 +7598,7 @@
           "description": "Area: Putrified Ducts.",
           "icon": "scenes/putrifiedduct/Aqueduct_07.png",
           "id": "scene-putrified-07",
-          "label": "Aqueduct_07",
+          "label": "Putrified Ducts (Aqueduct_07)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -7628,7 +7628,7 @@
           "description": "Area: Putrified Ducts.",
           "icon": "scenes/putrifiedduct/Aqueduct_04.png",
           "id": "scene-putrified-huntress",
-          "label": "Room_Huntress",
+          "label": "Putrified Ducts Huntress Room (Room_Huntress)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -7658,7 +7658,7 @@
           "description": "Area: Putrified Ducts.",
           "icon": "scenes/putrifiedduct/Aqueduct_06.png",
           "id": "scene-putrified-06",
-          "label": "Aqueduct_06",
+          "label": "Putrified Ducts (Aqueduct_06)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -7724,7 +7724,7 @@
           "description": "Area: The Cradle.",
           "icon": "scenes/cradle/Song_Tower_01.png",
           "id": "scene-cradle-silk-heart-lace",
-          "label": "Memory_Silk_Heart_LaceTower",
+          "label": "The Cradle Silk Heart Memory (Memory_Silk_Heart_LaceTower)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -7739,7 +7739,7 @@
           "description": "Area: The Cradle.",
           "icon": "scenes/cradle/Song_Tower_Destroyed.png",
           "id": "scene-cradle-silk-tower-destroyed",
-          "label": "Song_Tower_Destroyed",
+          "label": "The Cradle Tower (Destroyed) (Song_Tower_Destroyed)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -7754,7 +7754,7 @@
           "description": "Area: The Cradle.",
           "icon": "scenes/cradle/Song_Tower_01.png",
           "id": "scene-cradle-silk-tower-01",
-          "label": "Song_Tower_01",
+          "label": "The Cradle Tower (Song_Tower_01)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -7785,7 +7785,7 @@
           "description": "Area: The Cradle.",
           "icon": "scenes/cradle/Cradle_01.png",
           "id": "scene-cradle-Cradle_01",
-          "label": "Cradle_01",
+          "label": "The Cradle (Cradle_01)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -7800,7 +7800,7 @@
           "description": "Area: The Cradle.",
           "icon": "scenes/cradle/Cradle_01_Destroyed.png",
           "id": "scene-cradle-Cradle_01_Destroyed",
-          "label": "Cradle_01_Destroyed",
+          "label": "The Cradle (Destroyed) (Cradle_01_Destroyed)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -7815,7 +7815,7 @@
           "description": "Area: The Cradle.",
           "icon": "scenes/cradle/Cradle_02.png",
           "id": "scene-cradle-Cradle_02",
-          "label": "Cradle_02",
+          "label": "The Cradle (Cradle_02)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -7830,7 +7830,7 @@
           "description": "Area: The Cradle.",
           "icon": "scenes/cradle/Cradle_02b.png",
           "id": "scene-cradle-Cradle_02b",
-          "label": "Cradle_02b",
+          "label": "The Cradle (Cradle_02b)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -7861,7 +7861,7 @@
           "description": "Area: The Cradle.",
           "icon": "scenes/cradle/Cradle_03_Destroyed.png",
           "id": "scene-cradle-Cradle_03_Destroyed",
-          "label": "Cradle_03_Destroyed",
+          "label": "The Cradle (Destroyed) (Cradle_03_Destroyed)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -7876,7 +7876,7 @@
           "description": "Area: The Cradle.",
           "icon": "scenes/cradle/Cradle_03_Destroyed.png",
           "id": "scene-cradle-Cradle_Destroyed_Challenge_01",
-          "label": "Cradle_Destroyed_Challenge_01",
+          "label": "The Cradle Challenge (Cradle_Destroyed_Challenge_01)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -7891,7 +7891,7 @@
           "description": "Area: The Cradle.",
           "icon": "scenes/cradle/Cradle_03_Destroyed.png",
           "id": "scene-cradle-Cradle_Destroyed_Challenge_02",
-          "label": "Cradle_Destroyed_Challenge_02",
+          "label": "The Cradle Challenge (Cradle_Destroyed_Challenge_02)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -7906,7 +7906,7 @@
           "description": "Area: The Cradle.",
           "icon": "scenes/cradle/Cradle_03_Destroyed.png",
           "id": "scene-cradle-Cradle_Destroyed_Challenge_Bench",
-          "label": "Cradle_Destroyed_Challenge_Bench",
+          "label": "The Cradle Challenge Bench (Cradle_Destroyed_Challenge_Bench)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -7921,7 +7921,7 @@
           "description": "Area: The Cradle.",
           "icon": "scenes/cradle/Cradle_03_Destroyed.png",
           "id": "scene-cradle-Abandoned_town",
-          "label": "Abandoned_town",
+          "label": "Nameless Town (Abandoned_town)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -7941,7 +7941,7 @@
           "description": "Area: The Abyss.",
           "icon": "scenes/abyss/Abyss_03.png",
           "id": "scene-abyss-Room_Diving_Bell_Abyss",
-          "label": "Room_Diving_Bell_Abyss",
+          "label": "The Abyss Diving Bell (Room_Diving_Bell_Abyss)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -7956,7 +7956,7 @@
           "description": "Area: The Abyss.",
           "icon": "scenes/abyss/Abyss_03.png",
           "id": "scene-abyss-Room_Diving_Bell_Abyss_Fixed",
-          "label": "Room_Diving_Bell_Abyss_Fixed",
+          "label": "The Abyss Diving Bell (Repaired) (Room_Diving_Bell_Abyss_Fixed)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -7986,7 +7986,7 @@
           "description": "Area: The Abyss.",
           "icon": "scenes/abyss/Abyss_02.png",
           "id": "scene-abyss-Abyss_02",
-          "label": "Abyss_02",
+          "label": "The Abyss (Abyss_02)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -8001,7 +8001,7 @@
           "description": "Area: The Abyss.",
           "icon": "scenes/abyss/Abyss_02b.png",
           "id": "scene-abyss-Abyss_02b",
-          "label": "Abyss_02b",
+          "label": "The Abyss (Abyss_02b)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -8016,7 +8016,7 @@
           "description": "Area: The Abyss.",
           "icon": "scenes/abyss/Abyss_11.png",
           "id": "scene-abyss-Abyss_11",
-          "label": "Abyss_11",
+          "label": "The Abyss (Abyss_11)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -8031,7 +8031,7 @@
           "description": "Area: The Abyss.",
           "icon": "scenes/abyss/Abyss_13.png",
           "id": "scene-abyss-Abyss_13",
-          "label": "Abyss_13",
+          "label": "The Abyss (Abyss_13)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -8061,7 +8061,7 @@
           "description": "Area: The Abyss.",
           "icon": "scenes/abyss/Abyss_01.png",
           "id": "scene-abyss-Abyss_01",
-          "label": "Abyss_01",
+          "label": "The Abyss (Abyss_01)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -8076,7 +8076,7 @@
           "description": "Area: The Abyss.",
           "icon": "scenes/abyss/Abyss_04.png",
           "id": "scene-abyss-Abyss_04",
-          "label": "Abyss_04",
+          "label": "The Abyss (Abyss_04)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -8091,7 +8091,7 @@
           "description": "Area: The Abyss.",
           "icon": "scenes/abyss/Abyss_06.png",
           "id": "scene-abyss-Abyss_06",
-          "label": "Abyss_06",
+          "label": "The Abyss (Abyss_06)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -8106,7 +8106,7 @@
           "description": "Area: The Abyss.",
           "icon": "scenes/abyss/Abyss_07.png",
           "id": "scene-abyss-Abyss_07",
-          "label": "Abyss_07",
+          "label": "The Abyss (Abyss_07)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -8121,7 +8121,7 @@
           "description": "Area: The Abyss.",
           "icon": "scenes/abyss/Abyss_12.png",
           "id": "scene-abyss-Abyss_12",
-          "label": "Abyss_12",
+          "label": "The Abyss (Abyss_12)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -8151,7 +8151,7 @@
           "description": "Area: The Abyss.",
           "icon": "scenes/abyss/Abyss_05.png",
           "id": "scene-abyss-Last_Dive",
-          "label": "Last_Dive",
+          "label": "The Abyss Last Dive (Last_Dive)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -8166,7 +8166,7 @@
           "description": "Area: The Abyss.",
           "icon": "scenes/abyss/Abyss_05.png",
           "id": "scene-abyss-Last_Dive_Return",
-          "label": "Last_Dive_Return",
+          "label": "The Abyss Last Dive Return (Last_Dive_Return)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -8181,7 +8181,7 @@
           "description": "Area: The Abyss.",
           "icon": "scenes/abyss/Abyss_05.png",
           "id": "scene-abyss-Abyss_Cocoon",
-          "label": "Abyss_Cocoon",
+          "label": "The Abyss Cocoon (Abyss_Cocoon)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -8196,7 +8196,7 @@
           "description": "Area: The Abyss.",
           "icon": "scenes/abyss/Abyss_08.png",
           "id": "scene-abyss-Abyss_08",
-          "label": "Abyss_08",
+          "label": "Weavenest Absolom (Abyss_08)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
