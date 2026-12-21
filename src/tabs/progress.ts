@@ -1,7 +1,9 @@
 import { CATEGORY_GROUPS, getItemKey } from "../analysis/items.ts";
+import { getActiveAnalysis } from "../app/active-analysis.ts";
 import { createElement, getHTMLElement } from "../app/elements.ts";
 import { notifyProgressChanged, onReachabilityLoaded } from "../app/events.ts";
-import { toggleManualItem } from "../app/manual-marks.ts";
+import { isManualMode, toggleManualItem } from "../app/manual-marks.ts";
+import { getActiveOutOfReachKeys } from "../app/out-of-reach.ts";
 import { getActFilter } from "../components/acts-dropdown.ts";
 import { getAreaFilter } from "../components/area-filter.ts";
 import { initItemCardEvents } from "../components/item-card.ts";
@@ -23,7 +25,10 @@ import {
 } from "../components/virtual-blocks.ts";
 import type { Category } from "../types/Category.ts";
 import type { Item } from "../types/Item.ts";
-import type { CategorySection, ViewOptions } from "./category-section.ts";
+import type {
+  CategorySection,
+  CategorySectionOptions,
+} from "./category-section.ts";
 import {
   createCategorySection,
   updateCategorySection,
@@ -31,6 +36,12 @@ import {
 
 const allProgressGrid = getHTMLElement("allprogress-grid");
 const allProgressEmpty = getHTMLElement("allprogress-empty");
+
+/** The options that stay the same until the tab is rendered again. */
+type ProgressFilters = Omit<
+  CategorySectionOptions,
+  "manual" | "outOfReachKeys"
+>;
 
 // The blocks are mutable.
 // eslint-disable-next-line complete/type-declaration-immutability
@@ -77,15 +88,26 @@ function updateOverview() {
  */
 function addCategorySection(
   category: Category,
-  viewOptions: ViewOptions,
+  filters: ProgressFilters,
 ): RenderedSection | undefined {
   const categorySection = createCategorySection(category);
   const { section, subgrid } = categorySection;
 
-  // Blocks start unmounted; the observer mounts the ones near the viewport.
-  const block = createVirtualBlock(section, subgrid, (mounted) =>
-    updateCategorySection(categorySection, viewOptions, mounted),
-  );
+  // Blocks start unmounted; the observer mounts the ones near the viewport. A block can be rendered
+  // long after the tab, so the progress is read when it is.
+  const block = createVirtualBlock(section, subgrid, (mounted) => {
+    const analysis = getActiveAnalysis();
+    return updateCategorySection(
+      categorySection,
+      analysis,
+      {
+        ...filters,
+        manual: isManualMode(),
+        outOfReachKeys: getActiveOutOfReachKeys(),
+      },
+      mounted,
+    );
+  });
   if (block.cardCount === 0) {
     return undefined;
   }
@@ -101,7 +123,7 @@ function addCategorySection(
 }
 
 export function updateTabProgress(): void {
-  const viewOptions: ViewOptions = {
+  const filters: ProgressFilters = {
     spoilerOn: isShowSpoilers(),
     acts: getActFilter(),
     area: getAreaFilter(),
@@ -119,7 +141,7 @@ export function updateTabProgress(): void {
 
     const sections: RenderedSection[] = [];
     for (const category of categories) {
-      const section = addCategorySection(category, viewOptions);
+      const section = addCategorySection(category, filters);
       if (section !== undefined) {
         sections.push(section);
       }

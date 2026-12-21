@@ -1,20 +1,16 @@
+import type { SaveAnalysis } from "../analysis/analyze-save.ts";
 import type { CategoryViewOptions } from "../analysis/category.ts";
 import {
   getCategoryCompletionIn,
   getCategoryView,
 } from "../analysis/category.ts";
-import { getActiveAnalysis } from "../app/active-analysis.ts";
 import { createElement } from "../app/elements.ts";
-import { isManualMode } from "../app/manual-marks.ts";
-import { getActiveOutOfReachKeys } from "../app/out-of-reach.ts";
 import { createItemCard } from "../components/item-card.ts";
 import { formatPercent } from "../strings.ts";
 import type { Category } from "../types/Category.ts";
 
-export interface ViewOptions extends Omit<
-  CategoryViewOptions,
-  "outOfReachKeys"
-> {
+export interface CategorySectionOptions extends CategoryViewOptions {
+  readonly manual: boolean;
   readonly spoilerOn: boolean;
 }
 
@@ -72,15 +68,16 @@ export function createCategorySection(category: Category): CategorySection {
  */
 export function updateCategorySection(
   categorySection: CategorySection,
-  viewOptions: ViewOptions,
+  analysis: SaveAnalysis | undefined,
+  options: CategorySectionOptions,
   showCards: boolean,
 ): number {
   const { category, section, count, percent, subgrid } = categorySection;
-  const analysis = getActiveAnalysis();
-  const { cards, obtained, total } = getCategoryView(analysis, category.items, {
-    ...viewOptions,
-    outOfReachKeys: getActiveOutOfReachKeys(),
-  });
+  const { cards, obtained, total } = getCategoryView(
+    analysis,
+    category.items,
+    options,
+  );
   categorySection.countText = `${obtained}/${total}`;
   count.textContent = ` ${categorySection.countText}`;
 
@@ -97,12 +94,8 @@ export function updateCategorySection(
   // A manual toggle updates every section containing the item, including off-screen ones, which
   // only need their count updated.
   if (showCards) {
-    const cardOptions = {
-      manual: isManualMode(),
-      spoilerOn: viewOptions.spoilerOn,
-    };
     subgrid.replaceChildren(
-      ...cards.map((card) => createItemCard(card, cardOptions)),
+      ...cards.map((card) => createItemCard(card, options)),
     );
   }
 
