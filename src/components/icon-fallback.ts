@@ -8,15 +8,17 @@ function handleIconLoadError(event: Event) {
     return;
   }
 
-  const isItemIcon =
-    img.closest(".item-card") !== null
-    || img.classList.contains("info-image")
-    || img.classList.contains("map-pin");
+  const isItemIcon = img.dataset["itemIcon"] !== undefined;
   if (!isItemIcon || img.getAttribute("src") === PLACEHOLDER_ICON_PATH) {
     return;
   }
 
   img.src = PLACEHOLDER_ICON_PATH;
+}
+
+/** Makes the image show a placeholder if it fails to load. */
+export function markAsItemIcon(img: HTMLImageElement): void {
+  img.dataset["itemIcon"] = "";
 }
 
 /** Shows a placeholder for any item icon that fails to load. */

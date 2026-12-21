@@ -7,6 +7,7 @@ import { formatPercent } from "../strings.ts";
 import { ACT_ROMAN_NUMERALS } from "../types/Act.ts";
 import type { Category } from "../types/Category.ts";
 import type { Item } from "../types/Item.ts";
+import { markAsItemIcon } from "./icon-fallback.ts";
 import { showItemModal } from "./item-modal.ts";
 
 const LOCKED_ICON_SRC = getAssetSrc("icons/locked.png");
@@ -149,6 +150,7 @@ export function createItemCard(
 
   const iconPath = getAssetSrc(item.icon);
   const img = createElement("img", "");
+  markAsItemIcon(img);
   img.alt = item.label;
   img.loading = "lazy";
   img.decoding = "async";

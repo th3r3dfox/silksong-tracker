@@ -8,6 +8,7 @@ import {
 } from "../app/elements.ts";
 import { getAssetSrc, getPositionMap, getWorldMapSrc } from "../asset-paths.ts";
 import type { Item, MapPosition } from "../types/Item.ts";
+import { markAsItemIcon } from "./icon-fallback.ts";
 import { createMapPin } from "./map-pin.ts";
 import { initModal, showModal } from "./modal.ts";
 import { attachPanZoom } from "./pan-zoom.ts";
@@ -26,6 +27,12 @@ function createExtra(label: string, text: string) {
     createElement("strong", "", `${label}:`),
     ` ${text}`,
   );
+}
+
+function createItemImage(src: string, label: string) {
+  const img = createImage(src, "info-image", label);
+  markAsItemIcon(img);
+  return img;
 }
 
 function createSecretAreas(item: Item): readonly HTMLElement[] {
@@ -118,7 +125,7 @@ function createMapEmbed(mapSrc: string): HTMLElement {
 export function showItemModal(item: Item): void {
   const pinIconSrc = getAssetSrc(item.icon);
   const children: Array<Node | string> = [
-    createImage(pinIconSrc, "info-image", item.label),
+    createItemImage(pinIconSrc, item.label),
     createElement("h2", "info-title", item.label),
     createElement("p", "info-description", item.description),
   ];
