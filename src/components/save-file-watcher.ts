@@ -1,6 +1,7 @@
-// Chromium browsers can keep a handle to the save file that was opened, so that it can be read
-// again later. This is used to reload the save with one click (even after the page is reopened) and
-// to update the progress automatically whenever the game writes the save.
+// Loads the save files that the user chooses. Chromium browsers can also keep a handle to the save
+// file that was opened, so that it can be read again later. This is used to reload the save with
+// one click (even after the page is reopened) and to update the progress automatically whenever the
+// game writes the save.
 
 import { runInBackground } from "../app/async.ts";
 import { lazyHTMLElement } from "../app/elements.ts";
@@ -18,18 +19,30 @@ import {
 } from "../app/file-system-access.ts";
 import { clearLoadedSave, readSaveFile, showSave } from "../app/save-data.ts";
 import { showToast } from "../app/toast.ts";
-import { uploadSaveFile } from "./upload-save-file.ts";
+import { hideUploadOverlay, showUploadOverlay } from "./upload-overlay.ts";
 
 const getReloadSaveButton = lazyHTMLElement("reload-save", HTMLButtonElement);
 
 /** The poller of the watched file. It is only started once the file can be read. */
 let watchedFile: FilePoller | undefined;
 
+/** Increased by every load and every reset, so that a load that a newer one replaced is ignored. */
+let loadGeneration = 0;
+
+/** Returns false once another load or a reset has started. */
+type IsCurrentLoad = () => boolean;
+
 /**
  * "superseded" means that another file was opened, or the save cleared, while the file was being
  * read. The error is a message for the user.
  */
-type ShowResult = "shown" | "superseded" | { readonly error: string };
+type LoadResult = "shown" | "superseded" | { readonly error: string };
+
+function startLoad(): IsCurrentLoad {
+  loadGeneration++;
+  const generation = loadGeneration;
+  return () => generation === loadGeneration;
+}
 
 /** Replaces the watched file, without starting to check it for changes. */
 function setWatchedFile(poller: FilePoller | undefined) {
@@ -51,28 +64,26 @@ function createPoller(handle: FileSystemFileHandle): FilePoller {
   return poller;
 }
 
-/** Returns undefined and shows a message if the file cannot be read. */
-async function getFileOrWarn(
+/** Returns undefined and logs the error if the file cannot be read. */
+async function getFile(
   handle: FileSystemFileHandle,
-  message: string,
 ): Promise<File | undefined> {
   try {
     return await handle.getFile();
   } catch (error) {
     console.error("[save] Failed to read the save file:", error);
-    showToast(message);
     return undefined;
   }
 }
 
-/** Shows the save in the watched file and keeps watching it, unless it was superseded. */
-async function showWatchedSave(
-  poller: FilePoller,
+/** Reads a save file and shows it, unless the load is no longer current once it has been read. */
+async function loadSaveFile(
   file: File,
   message: string,
-): Promise<ShowResult> {
+  isCurrent: IsCurrentLoad,
+): Promise<LoadResult> {
   const { save, error } = await readSaveFile(file);
-  if (watchedFile !== poller) {
+  if (!isCurrent()) {
     return "superseded";
   }
   if (save === undefined) {
@@ -80,25 +91,72 @@ async function showWatchedSave(
   }
 
   showSave(save, message);
-  poller.start(file);
   return "shown";
+}
+
+/** Shows the save in the watched file and keeps watching it, unless it was superseded. */
+async function showWatchedSave(
+  poller: FilePoller,
+  file: File,
+  message: string,
+): Promise<LoadResult> {
+  const result = await loadSaveFile(
+    file,
+    message,
+    () => watchedFile === poller,
+  );
+  if (result === "shown") {
+    poller.start(file);
+  }
+  return result;
+}
+
+/**
+ * Loads a file that the user chose, and closes the upload window if it is a valid save. Otherwise,
+ * the error is shown with the upload window.
+ *
+ * @returns Whether the save was shown.
+ */
+async function loadChosenFile(
+  file: File | undefined,
+  isCurrent: IsCurrentLoad,
+): Promise<boolean> {
+  const result =
+    file === undefined
+      ? { error: "No file selected." }
+      : await loadSaveFile(file, "Save file loaded successfully!", isCurrent);
+
+  if (result === "superseded") {
+    return false;
+  }
+  if (result !== "shown") {
+    showToast(result.error);
+    showUploadOverlay();
+    return false;
+  }
+
+  hideUploadOverlay();
+  return true;
 }
 
 /**
  * Reads the save from a handle and watches it if it is a valid save. Otherwise, the previous file
  * is still watched, since its progress is still shown.
  */
-async function loadFromHandle(handle: FileSystemFileHandle) {
-  const file = await getFileOrWarn(
-    handle,
-    "The save file could not be read. Please upload it again.",
-  );
+async function loadFromHandle(
+  handle: FileSystemFileHandle,
+  isCurrent: IsCurrentLoad,
+) {
+  const file = await getFile(handle);
+  if (!isCurrent()) {
+    return;
+  }
   if (file === undefined) {
+    showToast("The save file could not be read. Please upload it again.");
     return;
   }
 
-  const loaded = await uploadSaveFile(file);
-  if (!loaded) {
+  if (!(await loadChosenFile(file, isCurrent))) {
     return;
   }
 
@@ -109,6 +167,19 @@ async function loadFromHandle(handle: FileSystemFileHandle) {
     storeSaveFileHandle(handle),
     "[save] Failed to store the save file handle",
   );
+}
+
+/**
+ * Loads a file that the browser cannot keep a handle to, and stops watching the previous one if the
+ * new one is a valid save.
+ */
+async function loadWithoutHandle(
+  file: File | undefined,
+  isCurrent: IsCurrentLoad,
+) {
+  if (await loadChosenFile(file, isCurrent)) {
+    forgetSaveFile();
+  }
 }
 
 /**
@@ -133,11 +204,9 @@ async function reloadSaveFile() {
 
   poller.start();
 
-  const file = await getFileOrWarn(
-    poller.handle,
-    "The save file could not be read. Please try again.",
-  );
+  const file = await getFile(poller.handle);
   if (file === undefined) {
+    showToast("The save file could not be read. Please try again.");
     return;
   }
 
@@ -149,6 +218,7 @@ async function reloadSaveFile() {
 
 /** Stops watching the save file and forgets it, such as when another file is loaded. */
 function forgetSaveFile() {
+  loadGeneration++;
   setWatchedFile(undefined);
   runInBackground(
     deleteStoredSaveFileHandle(),
@@ -159,7 +229,7 @@ function forgetSaveFile() {
 async function openPickedFile(showOpenFilePicker: ShowOpenFilePicker) {
   const handle = await pickSaveFileHandle(showOpenFilePicker);
   if (handle !== undefined) {
-    await loadFromHandle(handle);
+    await loadFromHandle(handle, startLoad());
   }
 }
 
@@ -187,23 +257,22 @@ export async function loadDroppedFile(
   file: File | undefined,
   handlePromise: Promise<FileSystemHandle | null> | undefined,
 ): Promise<void> {
+  const isCurrent = startLoad();
   const handle = await handlePromise;
-  if (handle instanceof FileSystemFileHandle) {
-    await loadFromHandle(handle);
+  if (!isCurrent()) {
     return;
   }
 
-  await loadUnwatchedFile(file);
+  if (handle instanceof FileSystemFileHandle) {
+    await loadFromHandle(handle, isCurrent);
+  } else {
+    await loadWithoutHandle(file, isCurrent);
+  }
 }
 
-/**
- * Loads a file that the browser cannot keep a handle to, and stops watching the previous one if the
- * new one is a valid save.
- */
+/** Loads a file from the file input, which the browser cannot keep a handle to. */
 export async function loadUnwatchedFile(file: File | undefined): Promise<void> {
-  if (await uploadSaveFile(file)) {
-    forgetSaveFile();
-  }
+  await loadWithoutHandle(file, startLoad());
 }
 
 /** Forgets the save file and clears its progress. */
@@ -229,13 +298,16 @@ export function initSaveFileWatcher(): void {
   }
 
   runInBackground(
-    restoreStoredHandle(),
+    restoreStoredHandle(startLoad()),
     "[save] Failed to restore the save file",
   );
 }
 
-/** Shows the Reload button for the save file of a previous visit, and loads it if possible. */
-async function restoreStoredHandle() {
+/**
+ * Shows the Reload button for the save file of a previous visit, and loads it if possible. Does
+ * nothing if the user loaded another file or reset the save in the meantime.
+ */
+async function restoreStoredHandle(isCurrent: IsCurrentLoad) {
   let handle: FileSystemFileHandle | undefined;
   try {
     handle = await getStoredSaveFileHandle();
@@ -244,7 +316,7 @@ async function restoreStoredHandle() {
     return;
   }
 
-  if (handle === undefined || watchedFile !== undefined) {
+  if (handle === undefined || !isCurrent()) {
     return;
   }
 
