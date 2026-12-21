@@ -4,6 +4,7 @@ import {
   createElement,
   createImage,
   lazyHTMLElement,
+  whenImageLoaded,
 } from "../app/elements.ts";
 import { getAssetSrc, getPositionMap, getWorldMapSrc } from "../asset-paths.ts";
 import type { Item, MapPosition } from "../types/Item.ts";
@@ -86,11 +87,7 @@ function createMapViewer(
     view.apply();
   };
 
-  if (img.complete && img.naturalWidth > 0) {
-    centerOnPin();
-  } else {
-    img.addEventListener("load", centerOnPin, { once: true });
-  }
+  whenImageLoaded(img, centerOnPin);
 
   return createElement("div", "info-map-wrapper", viewer);
 }

@@ -1,5 +1,5 @@
 import { clamp } from "complete-common";
-import { getHTMLElement } from "../app/elements.ts";
+import { getHTMLElement, whenImageLoaded } from "../app/elements.ts";
 import { getWorldMap } from "../app/page-elements.ts";
 import type { PanZoomView } from "../components/pan-zoom.ts";
 import { attachPanZoom } from "../components/pan-zoom.ts";
@@ -110,12 +110,8 @@ function createMapView(): PanZoomView {
   });
   observer.observe(mapWrapper);
 
-  if (worldMap.complete) {
-    fitToScreen();
-  } else {
-    // Only the first map is fitted, so that switching maps keeps the user's position.
-    worldMap.addEventListener("load", fitToScreen, { once: true });
-  }
+  // Only the first map is fitted, so that switching maps keeps the user's position.
+  whenImageLoaded(worldMap, fitToScreen);
 
   return view;
 }

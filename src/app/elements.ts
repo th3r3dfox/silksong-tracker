@@ -107,3 +107,15 @@ export function createImage(
   img.draggable = false;
   return img;
 }
+
+/**
+ * Calls the function now if the image has loaded, or once it loads. A broken image also counts as
+ * complete, but has no size, so it waits for the next image that loads.
+ */
+export function whenImageLoaded(img: HTMLImageElement, fn: () => void): void {
+  if (img.complete && img.naturalWidth > 0) {
+    fn();
+  } else {
+    img.addEventListener("load", fn, { once: true });
+  }
+}
