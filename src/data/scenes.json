@@ -8425,6 +8425,7 @@
             "x": 0.482,
             "y": 0.1
           },
+          "missable": true,
           "scene": "Cradle_02b",
           "type": "sceneVisited"
         },

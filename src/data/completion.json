@@ -10337,7 +10337,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Breakable wall. Hit it until it breaks. Room: The Cradle (Cradle_02).",
           "flag": "breakable blocker struts",
           "icon": "completion/Breakable_Wall.png",
@@ -10349,6 +10349,7 @@
             "x": 0.4844,
             "y": 0.1139
           },
+          "missable": true,
           "scene": "Cradle_02",
           "type": "sceneBool"
         },
@@ -15879,7 +15880,7 @@
           "type": "sceneInt"
         },
         {
-          "act": 3,
+          "act": 2,
           "description": "Shell shard deposit in Act 2 GMS Arena (Cradle_03). Hit it until it stops dropping shell shards.",
           "flag": "Shell Shard Fossil Mid Variant",
           "icon": "completion/Shards_large.png",
@@ -15892,6 +15893,7 @@
             "y": 0.0808
           },
           "maximum": 0,
+          "missable": true,
           "scene": "Cradle_03",
           "type": "sceneInt"
         },
