@@ -1734,7 +1734,7 @@
           "type": "flag"
         },
         {
-          "act": 3,
+          "act": 2,
           "area": "The Cradle",
           "description": "Obtained from a map machine in Act 2. Found next to a broken map machine in Act 3.",
           "flag": "HasCradleMap",
