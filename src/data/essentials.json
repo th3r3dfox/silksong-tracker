@@ -475,7 +475,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Above the Grand Bellway, accessed from Exhaust Organ.",
           "flag": "Collectable Item Pickup",
           "icon": "icons/Memory_Locket.png",
@@ -975,7 +975,7 @@
           "type": "flag"
         },
         {
-          "act": 1,
+          "act": 2,
           "area": "Far Fields",
           "description": "Far Fields. Can't be accessed through Pilgrim's Rest because of a locked gate. Instead, the player must access a secret area in the Far Fields Bellway station to reach inside. The locked gate can be opened with a lever, opening the area.",
           "flag": "SavedFlea_Bone_East_10_Church",

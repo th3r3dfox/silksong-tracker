@@ -5,7 +5,7 @@
       "description": "Long-horned beast of Pharloom's lowlands. Relies on its horn both to impale and to wrench the ground beneath it, flinging dangerous debris.",
       "items": [
         {
-          "act": 1,
+          "act": 2,
           "area": "Far Fields",
           "description": "Far Fields church (either in the shopkeeper room or before opening the gate, might be missable).",
           "flag": "churchRhinoKilled",

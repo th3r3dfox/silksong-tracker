@@ -520,7 +520,7 @@
           "type": "materium"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Found in Deep Docks.",
           "flag": "Smeltstone",
           "icon": "completion/Flintstone.png",
@@ -1466,7 +1466,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "The Cradle, below the Terminus.",
           "flag": "Silk Grub Large Cocoon",
           "icon": "completion/Silkeater.png",
@@ -1520,7 +1520,7 @@
       "description": "Small sculpture, inexpertly but painstakingly crafted as a symbol of enduring friendship.",
       "items": [
         {
-          "act": 1,
+          "act": 2,
           "area": "Bone Bottom",
           "description": "Given by Flick the Fixer after completing every wish on the Bone Bottom Wishwall.",
           "flag": "Fixer Idol",
@@ -1646,7 +1646,7 @@
           "type": "flag"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Sold by Shakra. The jagged crest looming over all of Pharloom. Its whipping winds and bitter cold would pierce the strongest shell.",
           "flag": "HasPeakMap",
           "icon": "completion/Mount_Fay_Map.png",
@@ -2068,7 +2068,7 @@
           "type": "flag"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Sold by Shakra. Marks the mysterious transport tubes of Pharloom.",
           "flag": "hasPinTube",
           "icon": "completion/Ventrica_Pins.png",
@@ -2194,7 +2194,7 @@
           "type": "flag"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Unlocked after paying Rosaries.",
           "flag": "UnlockedCityStation",
           "icon": "completion/Bellways.png",
@@ -2270,7 +2270,7 @@
           "type": "flag"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Unlocked after paying Rosaries.",
           "flag": "UnlockedCityBellwayTube",
           "icon": "completion/Tubeways(ventrica)Map.png",
@@ -2473,7 +2473,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Wave arena in Deep Docks Chains Lower East (Dock_03c). The exit closes until every wave is cleared.",
           "flag": "Battle Scene",
           "icon": "scenes/deepdocks/Dock_03c.png",
@@ -3243,7 +3243,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Bench in Wisp Thicket Bench (Wisp_04). Break the sack hanging above it to drop the bench.",
           "flag": "Breakable Hang Sack 3",
           "icon": "completion/Bench.png",
@@ -3598,7 +3598,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Wisp Thicket, at the top of the tower in the room left of the bench, inside a hanging sack: break the sack.",
           "flag": "Breakable Hang Sack 3 (1)",
           "icon": "completion/Rosary_Necklace.png",
@@ -3662,7 +3662,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "The Slab, entrance room. It can be hit down from below.",
           "flag": "Collectable Item Pickup",
           "icon": "completion/Rosary_Necklace.png",
@@ -4549,7 +4549,7 @@
           "type": "sceneInt"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Hanging rosary string in Far Fields Pinstress Attic (Bone_East_09b). Hit it until all its beads have dropped.",
           "flag": "ant_rosary_string",
           "icon": "completion/Hanging_Rosary_String.png",
@@ -4566,7 +4566,7 @@
           "type": "sceneInt"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Hanging rosary string in Far Fields Pinstress Attic (Bone_East_09b). Hit it until all its beads have dropped.",
           "flag": "ant_rosary_string (1)",
           "icon": "completion/Hanging_Rosary_String.png",
@@ -5253,7 +5253,7 @@
           "type": "sceneInt"
         },
         {
-          "act": 1,
+          "act": 3,
           "description": "Hanging rosary string in Greymoor Craw Court (Room_CrowCourt_02). Hit it until all its beads have dropped.",
           "flag": "rosary_string_small",
           "icon": "completion/Hanging_Rosary_String.png",
@@ -5270,7 +5270,7 @@
           "type": "sceneInt"
         },
         {
-          "act": 1,
+          "act": 3,
           "description": "Hanging rosary string in Greymoor Craw Court (Room_CrowCourt_02). Hit it until all its beads have dropped.",
           "flag": "rosary_string_small_half (2)",
           "icon": "completion/Hanging_Rosary_String.png",
@@ -5287,7 +5287,7 @@
           "type": "sceneInt"
         },
         {
-          "act": 1,
+          "act": 3,
           "description": "Hanging rosary string in Greymoor Craw Court (Room_CrowCourt_02). Hit it until all its beads have dropped.",
           "flag": "rosary_string_small_half (3)",
           "icon": "completion/Hanging_Rosary_String.png",
@@ -5767,7 +5767,7 @@
           "type": "sceneInt"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Hanging rosary string in Slab Prelude (Slab_19b). Hit it until all its beads have dropped.",
           "flag": "rosary_string_medium",
           "icon": "completion/Hanging_Rosary_String.png",
@@ -5784,7 +5784,7 @@
           "type": "sceneInt"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Hanging rosary string in Slab Prelude (Slab_19b). Hit it until all its beads have dropped.",
           "flag": "rosary_string_small",
           "icon": "completion/Hanging_Rosary_String.png",
@@ -5801,7 +5801,7 @@
           "type": "sceneInt"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Hanging rosary string in Slab Prelude (Slab_19b). Hit it until all its beads have dropped.",
           "flag": "rosary_string_small (1)",
           "icon": "completion/Hanging_Rosary_String.png",
@@ -5818,7 +5818,7 @@
           "type": "sceneInt"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Hanging rosary string in Slab Prelude (Slab_19b). Hit it until all its beads have dropped.",
           "flag": "rosary_string_small_half",
           "icon": "completion/Hanging_Rosary_String.png",
@@ -5852,7 +5852,7 @@
           "type": "sceneInt"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Hanging rosary string in Mount Fay Bench Toll (Bellway_Peak). Hit it until all its beads have dropped.",
           "flag": "rosary_string_medium",
           "icon": "completion/Hanging_Rosary_String.png",
@@ -5869,7 +5869,7 @@
           "type": "sceneInt"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Hanging rosary string in Mount Fay Bench Toll (Bellway_Peak). Hit it until all its beads have dropped.",
           "flag": "rosary_string_medium (1)",
           "icon": "completion/Hanging_Rosary_String.png",
@@ -5886,7 +5886,7 @@
           "type": "sceneInt"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Hanging rosary string in Mount Fay Bench Toll (Bellway_Peak). Hit it until all its beads have dropped.",
           "flag": "rosary_string_small_mixed",
           "icon": "completion/Hanging_Rosary_String.png",
@@ -6700,7 +6700,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Breakable wall, often hidden. Hit it to open the passage. Room: Deep Docks Lower East Shaft (Dock_15).",
           "flag": "Breakable Wall",
           "icon": "completion/Breakable_Wall.png",
@@ -6716,7 +6716,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Blast rock wall. Hit it and step back: it explodes after a moment. Some can only be broken from one side. Room: Deep Docks Magma Slug Tunnels (Dock_11).",
           "flag": "explode_wall",
           "icon": "completion/Breakable_Wall.png",
@@ -6732,7 +6732,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Blast rock wall. Hit it and step back: it explodes after a moment. Some can only be broken from one side. Room: Deep Docks Magma Slug Tunnels (Dock_11).",
           "flag": "explode_wall (2)",
           "icon": "completion/Breakable_Wall.png",
@@ -6748,7 +6748,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Blast rock wall. Hit it and step back: it explodes after a moment. Some can only be broken from one side. Room: Deep Docks Magma Slug Tunnels (Dock_11).",
           "flag": "explode_wall (4)",
           "icon": "completion/Breakable_Wall.png",
@@ -6764,7 +6764,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Blast rock wall. Hit it and step back: it explodes after a moment. Some can only be broken from one side. Room: Deep Docks Magma Slug Tunnels (Dock_11).",
           "flag": "explode_wall (5)",
           "icon": "completion/Breakable_Wall.png",
@@ -6828,7 +6828,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Blast rock wall. Hit it and step back: it explodes after a moment. Some can only be broken from one side. Room: Deep Docks Chains Lower East (Dock_03c).",
           "flag": "explode_wall",
           "icon": "completion/Breakable_Wall.png",
@@ -6844,7 +6844,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Blast rock wall. Hit it and step back: it explodes after a moment. Some can only be broken from one side. Room: Deep Docks Chains Lower East (Dock_03c).",
           "flag": "explode_wall (2)",
           "icon": "completion/Breakable_Wall.png",
@@ -6860,7 +6860,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Blast rock wall. Hit it and step back: it explodes after a moment. Some can only be broken from one side. Room: Deep Docks Chains Lower East (Dock_03c).",
           "flag": "explode_wall (3)",
           "icon": "completion/Breakable_Wall.png",
@@ -6876,7 +6876,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Blast rock wall. Hit it and step back: it explodes after a moment. Some can only be broken from one side. Room: Deep Docks Chains Lower East (Dock_03c).",
           "flag": "explode_wall (4)",
           "icon": "completion/Breakable_Wall.png",
@@ -6892,7 +6892,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Blast rock wall. Hit it and step back: it explodes after a moment. Some can only be broken from one side. Room: Deep Docks Chains Lower East (Dock_03c).",
           "flag": "explode_wall (5)",
           "icon": "completion/Breakable_Wall.png",
@@ -7127,7 +7127,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 1,
+          "act": 2,
           "anyOf": [
             {
               "flag": "explode_wall",
@@ -7152,7 +7152,7 @@
           "type": "anyOf"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Blast rock wall. Hit it and step back: it explodes after a moment. Some can only be broken from one side. Room: Far Fields Skull Arena (Bone_East_LavaChallenge).",
           "flag": "explode_wall (1)",
           "icon": "completion/Breakable_Wall.png",
@@ -7168,7 +7168,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Blast rock wall. Hit it and step back: it explodes after a moment. Some can only be broken from one side. Room: Far Fields Skull Arena (Bone_East_LavaChallenge).",
           "flag": "explode_wall (2)",
           "icon": "completion/Breakable_Wall.png",
@@ -7184,7 +7184,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Blast rock wall. Hit it and step back: it explodes after a moment. Some can only be broken from one side. Room: Far Fields Skull Arena (Bone_East_LavaChallenge).",
           "flag": "explode_wall (3)",
           "icon": "completion/Breakable_Wall.png",
@@ -7867,7 +7867,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 1,
+          "act": 3,
           "description": "One-way wall. It can only be opened from one side, usually as a shortcut back. Room: Greymoor Craw Court (Room_CrowCourt_02).",
           "flag": "One Way Wall",
           "icon": "completion/Breakable_Wall.png",
@@ -7931,7 +7931,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Breakable wall, often hidden. Hit it to open the passage. Room: Eastern Wisp Thicket (Wisp_07).",
           "flag": "Breakable Wall",
           "icon": "completion/Breakable_Wall.png",
@@ -7947,7 +7947,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Breakable wall, often hidden. Hit it to open the passage. Room: Wisp Thicket Secret Path (Wisp_05).",
           "flag": "Breakable Wall",
           "icon": "completion/Breakable_Wall.png",
@@ -7963,7 +7963,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Breakable wall, often hidden. Hit it to open the passage. Room: Wisp Thicket Cave (Wisp_09).",
           "flag": "Breakable Wall",
           "icon": "completion/Breakable_Wall.png",
@@ -7979,7 +7979,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Breakable wall, often hidden. Hit it to open the passage. Room: Wisp Thicket Cave (Wisp_09).",
           "flag": "Breakable Wall (1)",
           "icon": "completion/Breakable_Wall.png",
@@ -8155,7 +8155,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Breakable wall, often hidden. Hit it to open the passage. Room: Grand Gate Courtroom (Song_19_entrance).",
           "flag": "Breakable Wall Entrance Secret",
           "icon": "completion/Breakable_Wall.png",
@@ -8171,7 +8171,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Breakable wall, often hidden. Hit it to open the passage. Room: Grand Elevator (Under_01).",
           "flag": "Breakable Wall (1)",
           "icon": "completion/Breakable_Wall.png",
@@ -8187,7 +8187,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Wall of twigs. Hit it to clear the passage. Room: Grand Elevator (Under_01).",
           "flag": "Shellwood Twig Wall",
           "icon": "completion/Breakable_Wall.png",
@@ -8363,7 +8363,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Breakable wall, often hidden. Hit it to open the passage. Room: Slab Quiet Cell (Slab_Cell_Quiet).",
           "flag": "Breakable Wall",
           "icon": "completion/Breakable_Wall.png",
@@ -8459,7 +8459,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Breakable wall, often hidden. Hit it to open the passage. Room: Mount Fay Bench Toll (Bellway_Peak).",
           "flag": "Breakable Wall",
           "icon": "completion/Breakable_Wall.png",
@@ -8763,7 +8763,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Breakable wall, often hidden. Hit it to open the passage. Room: Bilewater Upper Bloatroach Tower (Shadow_01).",
           "flag": "Breakable Wall",
           "icon": "completion/Breakable_Wall.png",
@@ -8779,7 +8779,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Breakable wall, often hidden. Hit it to open the passage. Room: Bilewater East Bench (Shadow_08).",
           "flag": "Breakable Wall",
           "icon": "completion/Breakable_Wall.png",
@@ -8795,7 +8795,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Breakable wall, often hidden. Hit it to open the passage. Room: Bilewater East Bench (Shadow_08).",
           "flag": "BreakableWallSwampBenchShortcut",
           "icon": "completion/Breakable_Wall.png",
@@ -8811,7 +8811,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Breakable wall, often hidden. Hit it to open the passage. Room: Bilewater Lower Trap Gauntlet Hall (Shadow_10).",
           "flag": "Breakable Wall",
           "icon": "completion/Breakable_Wall.png",
@@ -9340,7 +9340,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Breakable wall, often hidden. Hit it to open the passage. Room: Terminus Ventrica (Tube_Hub).",
           "flag": "Breakable Wall",
           "icon": "completion/Breakable_Wall.png",
@@ -9356,7 +9356,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Breakable wall, often hidden. Hit it to open the passage. Room: Terminus Ventrica (Tube_Hub).",
           "flag": "Breakable Wall_Silhouette",
           "icon": "completion/Breakable_Wall.png",
@@ -10464,7 +10464,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Shortcut that stays open once it has been opened. Room: Bilewater Upper Bloatroach Tower (Shadow_01).",
           "flag": "drop_planks",
           "icon": "completion/Breakable_Wall.png",
@@ -10480,7 +10480,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Wall of wooden planks. Hit it until it breaks. Room: Bilewater (Shadow_11).",
           "flag": "plank_wall_cluster_swamp",
           "icon": "completion/Breakable_Wall.png",
@@ -10496,7 +10496,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Wall of wooden planks. Hit it until it breaks. Room: Bilewater (Shadow_11).",
           "flag": "plank_wall_cluster_swamp (1)",
           "icon": "completion/Breakable_Wall.png",
@@ -10512,7 +10512,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Wall of wooden planks. Hit it until it breaks. Room: Bilewater (Shadow_11).",
           "flag": "plank_wall_cluster_swamp (2)",
           "icon": "completion/Breakable_Wall.png",
@@ -10885,7 +10885,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Wall of wooden planks. Hit it until it breaks. Room: Wisp Thicket (Wisp_02).",
           "flag": "plank_wall_cluster_swamp",
           "icon": "completion/Breakable_Wall.png",
@@ -11609,7 +11609,7 @@
           "type": "geoRock"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Rosary rock in Bilewater Upper West Column (Shadow_14). Hit it several times until it breaks and drops its rosaries.",
           "flag": "Geo Rock 1",
           "icon": "completion/Rosary_Rock.png",
@@ -11625,7 +11625,7 @@
           "type": "geoRock"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Rosary rock in Bilewater Vertical Sac Pogo Room (Shadow_19). Hit it several times until it breaks and drops its rosaries.",
           "flag": "Geo Rock 1",
           "icon": "completion/Rosary_Rock.png",
@@ -11641,7 +11641,7 @@
           "type": "geoRock"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Rosary rock in Bilewater Vertical Sac Pogo Room (Shadow_19). Hit it several times until it breaks and drops its rosaries.",
           "flag": "Geo Rock 3",
           "icon": "completion/Rosary_Rock.png",
@@ -13520,7 +13520,7 @@
           "type": "sceneInt"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Shell shard deposit in Bone Bottom Town (Bonetown). Hit it until it stops dropping shell shards.",
           "flag": "Shell Shard Fossil Big",
           "icon": "completion/Shards_large.png",
@@ -13742,7 +13742,7 @@
           "type": "sceneInt"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Shell shard deposit in Deep Docks Chains Centre (Dock_02b). Hit it until it stops dropping shell shards.",
           "flag": "Shell Shard Fossil Tiny Bumpy",
           "icon": "completion/Shards_large.png",
@@ -13759,7 +13759,7 @@
           "type": "sceneInt"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Shell shard deposit in Deep Docks Chains Centre (Dock_02b). Hit it until it stops dropping shell shards.",
           "flag": "Shell Shard Fossil Tiny Egg",
           "icon": "completion/Shards_large.png",
@@ -13776,7 +13776,7 @@
           "type": "sceneInt"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Shell shard deposit in Deep Docks Chains Centre (Dock_02b). Hit it until it stops dropping shell shards.",
           "flag": "Shell Shard Fossil Tiny Front",
           "icon": "completion/Shards_large.png",
@@ -13793,7 +13793,7 @@
           "type": "sceneInt"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Shell shard deposit in Deep Docks Chains Centre (Dock_02b), a barrel. Hit it until it stops dropping shell shards.",
           "flag": "Song Shard Barrel",
           "icon": "completion/Shard_Barrel.png",
@@ -13827,7 +13827,7 @@
           "type": "sceneInt"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Shell shard deposit in Far Fields Skull Arena (Bone_East_LavaChallenge). Hit it until it stops dropping shell shards.",
           "flag": "Shell Shard Fossil Mid",
           "icon": "completion/Shards_large.png",
@@ -14473,7 +14473,7 @@
           "type": "sceneInt"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Shell shard deposit in Wisp Thicket Cave (Wisp_09). Hit it until it stops dropping shell shards.",
           "flag": "Shell Shard Fossil Mid Variant",
           "icon": "completion/Shards_large.png",
@@ -14490,7 +14490,7 @@
           "type": "sceneInt"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Shell shard deposit in Wisp Thicket Cave (Wisp_09). Hit it until it stops dropping shell shards.",
           "flag": "Shell Shard Fossil Tiny Bumpy",
           "icon": "completion/Shards_large.png",
@@ -14507,7 +14507,7 @@
           "type": "sceneInt"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Shell shard deposit in Wisp Thicket Cave (Wisp_09). Hit it until it stops dropping shell shards.",
           "flag": "Shell Shard Fossil Tiny Bumpy (1)",
           "icon": "completion/Shards_large.png",
@@ -14524,7 +14524,7 @@
           "type": "sceneInt"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Shell shard deposit in Wisp Thicket Cave (Wisp_09). Hit it until it stops dropping shell shards.",
           "flag": "Shell Shard Fossil Tiny Egg",
           "icon": "completion/Shards_large.png",
@@ -14541,7 +14541,7 @@
           "type": "sceneInt"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Shell shard deposit in Wisp Thicket Cave (Wisp_09). Hit it until it stops dropping shell shards.",
           "flag": "Shell Shard Fossil Tiny Egg (1)",
           "icon": "completion/Shards_large.png",
@@ -14558,7 +14558,7 @@
           "type": "sceneInt"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Shell shard deposit in Wisp Thicket Cave (Wisp_09). Hit it until it stops dropping shell shards.",
           "flag": "Shell Shard Fossil Tiny Egg (2)",
           "icon": "completion/Shards_large.png",
@@ -14575,7 +14575,7 @@
           "type": "sceneInt"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Shell shard deposit in Wisp Thicket Cave (Wisp_09). Hit it until it stops dropping shell shards.",
           "flag": "Shell Shard Fossil Tiny Egg (3)",
           "icon": "completion/Shards_large.png",
@@ -14915,7 +14915,7 @@
           "type": "sceneInt"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Shell shard deposit in Slab Window (Slab_12). Hit it until it stops dropping shell shards.",
           "flag": "Shell Shard Fossil Tiny Bumpy",
           "icon": "completion/Shards_large.png",
@@ -14932,7 +14932,7 @@
           "type": "sceneInt"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Shell shard deposit in Slab Window (Slab_12). Hit it until it stops dropping shell shards.",
           "flag": "Shell Shard Fossil Tiny Egg",
           "icon": "completion/Shards_large.png",
@@ -15425,7 +15425,7 @@
           "type": "sceneInt"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Shell shard deposit in Bilewater Spike Ball Ceiling Trap Room (Shadow_11). Hit it until it stops dropping shell shards.",
           "flag": "Shell Shard Fossil Tiny Bumpy",
           "icon": "completion/Shards_large.png",
@@ -15442,7 +15442,7 @@
           "type": "sceneInt"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Shell shard deposit in Bilewater Spike Ball Ceiling Trap Room (Shadow_11). Hit it until it stops dropping shell shards.",
           "flag": "Shell Shard Fossil Tiny Egg",
           "icon": "completion/Shards_large.png",
@@ -15459,7 +15459,7 @@
           "type": "sceneInt"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Shell shard deposit in Bilewater Lower Trap Gauntlet Hall (Shadow_10). Hit it until it stops dropping shell shards.",
           "flag": "Shell Shard Fossil Tiny Egg",
           "icon": "completion/Shards_large.png",
@@ -15476,7 +15476,7 @@
           "type": "sceneInt"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Shell shard deposit in Bilewater Lower Trap Gauntlet Hall (Shadow_10). Hit it until it stops dropping shell shards.",
           "flag": "Shell Shard Fossil Tiny Front",
           "icon": "completion/Shards_large.png",
@@ -15493,7 +15493,7 @@
           "type": "sceneInt"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Shell shard deposit in Bilewater Northeast Tiny Room (Shadow_25). Hit it until it stops dropping shell shards.",
           "flag": "Shell Shard Fossil Mid Variant",
           "icon": "completion/Shards_large.png",
@@ -15510,7 +15510,7 @@
           "type": "sceneInt"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Shell shard deposit in Bilewater Northeast Tiny Room (Shadow_25). Hit it until it stops dropping shell shards.",
           "flag": "Shell Shard Fossil Tiny Egg",
           "icon": "completion/Shards_large.png",
@@ -15527,7 +15527,7 @@
           "type": "sceneInt"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Shell shard deposit in Bilewater Northeast Tiny Room (Shadow_25). Hit it until it stops dropping shell shards.",
           "flag": "Shell Shard Fossil Tiny Front",
           "icon": "completion/Shards_large.png",
@@ -16747,7 +16747,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Lever in Deep Docks Magma Slug Tunnels (Dock_11). Hit it to open a gate, lift or shortcut.",
           "flag": "Song_lever_side",
           "icon": "completion/Lever.png",
@@ -16763,7 +16763,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Lever in Deep Docks Magma Slug Tunnels (Dock_11). Hit it to open a gate, lift or shortcut.",
           "flag": "Song_lever_side (1)",
           "icon": "completion/Lever.png",
@@ -16779,7 +16779,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Lever in Deep Docks Magma Slug Tunnels (Dock_11). Hit it to open a gate, lift or shortcut.",
           "flag": "Song_lever_side (2)",
           "icon": "completion/Lever.png",
@@ -16859,7 +16859,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 1,
+          "act": 2,
           "area": "Far Fields",
           "description": "Lever in Far Fields Pilgrim's Rest Church (Bone_East_10_Church). Hit it to open a gate, lift or shortcut.",
           "flag": "Bone_East_10_Church",
@@ -17288,7 +17288,7 @@
           "type": "anyOf"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Lever in Grand Elevator (Under_01). Hit it to open a gate, lift or shortcut.",
           "flag": "Pipe_Cog_Lever",
           "icon": "completion/Lever.png",
@@ -17451,7 +17451,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Lever in Grand Bellway (Bellway_City). Hit it to open a gate, lift or shortcut.",
           "flag": "Understore Lever",
           "icon": "completion/Lever.png",
@@ -17499,7 +17499,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Lever in Slab Entrance (Slab_02). Hit it to open a gate, lift or shortcut.",
           "flag": "slab_jail_lever",
           "icon": "completion/Lever.png",
@@ -17547,7 +17547,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Lever in Mount Fay Bench Toll (Bellway_Peak). Hit it to open a gate, lift or shortcut.",
           "flag": "Song_lever_side",
           "icon": "completion/Lever.png",
@@ -17964,7 +17964,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Lever in Terminus Ventrica (Tube_Hub). Hit it to open a gate, lift or shortcut.",
           "flag": "Understore Lever",
           "icon": "completion/Lever.png",
@@ -19143,7 +19143,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Coral crust blocking the way in Slab Window (Slab_12). Hit it until it crumbles.",
           "flag": "Coral Crust Wall Mid",
           "icon": "completion/Coral_Wall.png",
@@ -19159,7 +19159,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Coral crust blocking the way in Slab Window (Slab_12). Hit it until it crumbles.",
           "flag": "Coral Crust Wall Mid (1)",
           "icon": "completion/Coral_Wall.png",
@@ -19175,7 +19175,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Coral crust blocking the way in Slab Window (Slab_12). Hit it until it crumbles.",
           "flag": "Coral Crust Wall Sphere",
           "icon": "completion/Coral_Wall.png",
@@ -19191,7 +19191,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Coral crust blocking the way in Slab Window (Slab_12). Hit it until it crumbles.",
           "flag": "Coral Crust Wall Tall",
           "icon": "completion/Coral_Wall.png",
@@ -19207,7 +19207,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Coral crust blocking the way in Slab Window (Slab_12). Hit it until it crumbles.",
           "flag": "Coral Crust Wall Tall (1)",
           "icon": "completion/Coral_Wall.png",
@@ -19223,7 +19223,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Coral crust blocking the way in Slab Window (Slab_12). Hit it until it crumbles.",
           "flag": "Coral Crust Wall Tall (2)",
           "icon": "completion/Coral_Wall.png",
@@ -19239,7 +19239,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Coral crust blocking the way in Slab Poodle (Slab_07). Hit it until it crumbles.",
           "flag": "Coral Crust Wall Mid (3)",
           "icon": "completion/Coral_Wall.png",
@@ -19255,7 +19255,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Coral crust blocking the way in Slab Poodle (Slab_07). Hit it until it crumbles.",
           "flag": "Coral Crust Wall Mid (5)",
           "icon": "completion/Coral_Wall.png",
@@ -19271,7 +19271,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Coral crust blocking the way in Slab Poodle (Slab_07). Hit it until it crumbles.",
           "flag": "Coral Crust Wall Mid (6)",
           "icon": "completion/Coral_Wall.png",
@@ -19287,7 +19287,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Coral crust blocking the way in Slab Poodle (Slab_07). Hit it until it crumbles.",
           "flag": "Coral Crust Wall Mid (7)",
           "icon": "completion/Coral_Wall.png",
@@ -19303,7 +19303,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Coral crust blocking the way in Slab Poodle (Slab_07). Hit it until it crumbles.",
           "flag": "Coral Crust Wall Mid (9)",
           "icon": "completion/Coral_Wall.png",
@@ -19319,7 +19319,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Coral crust blocking the way in Slab Poodle (Slab_07). Hit it until it crumbles.",
           "flag": "Coral Crust Wall Tall",
           "icon": "completion/Coral_Wall.png",
@@ -19335,7 +19335,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Coral crust blocking the way in Slab Poodle (Slab_07). Hit it until it crumbles.",
           "flag": "Coral Crust Wall Tall (1)",
           "icon": "completion/Coral_Wall.png",
@@ -19351,7 +19351,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Coral crust blocking the way in Slab Poodle (Slab_07). Hit it until it crumbles.",
           "flag": "Coral Crust Wall Tall (2)",
           "icon": "completion/Coral_Wall.png",
@@ -20020,7 +20020,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Large silk grub cocoon in Terminus Ventrica (Tube_Hub). Break it open.",
           "flag": "Silk Grub Large Cocoon",
           "icon": "completion/Silk_Cocoon.png",
@@ -20036,7 +20036,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Small silk grub cocoon in Terminus Ventrica (Tube_Hub). Break it open.",
           "flag": "Silk Grub Small Cocoon 2",
           "icon": "completion/Silk_Cocoon.png",
@@ -20223,7 +20223,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Chest in Slab Prelude (Slab_19b). Open it to get what is inside.",
           "flag": "City Shard Chest",
           "icon": "completion/Chest.png",

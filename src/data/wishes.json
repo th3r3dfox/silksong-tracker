@@ -244,7 +244,7 @@
           "type": "quest"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Retrieve Pale Oil from the Citadel.",
           "flag": "A Pinsmiths Tools",
           "icon": "quest/wayfarer.png",
