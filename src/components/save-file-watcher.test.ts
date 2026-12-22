@@ -13,6 +13,13 @@ const mocks = vi.hoisted(() => ({
   deleteStoredSaveFileHandle: vi.fn<() => Promise<void>>(),
   getStoredSaveFileHandle: vi.fn<() => Promise<unknown>>(),
   hasReadPermission: vi.fn<() => Promise<boolean>>(),
+  notice: {
+    addEventListener: vi.fn<(type: string, listener: () => void) => void>(),
+    classList: {
+      toggle: vi.fn(),
+    },
+    textContent: "",
+  },
   readSaveFile:
     vi.fn<(file: unknown) => Promise<{ save?: unknown; error?: string }>>(),
   showSave: vi.fn<(save: unknown, message: string) => void>(),
@@ -22,7 +29,8 @@ const mocks = vi.hoisted(() => ({
 }));
 
 vi.mock("../app/elements.ts", () => ({
-  lazyHTMLElement: () => () => mocks.button,
+  lazyHTMLElement: (id: string) => () =>
+    id === "save-permission-notice" ? mocks.notice : mocks.button,
 }));
 vi.mock("../app/file-handle-store.ts", () => ({
   deleteStoredSaveFileHandle: mocks.deleteStoredSaveFileHandle,
@@ -118,12 +126,20 @@ async function waitForPoll() {
   await vi.advanceTimersByTimeAsync(POLL_INTERVAL_MS);
 }
 
-async function clickReload() {
-  const call = mocks.button.addEventListener.mock.calls.find(
+async function click(button: Pick<typeof mocks.button, "addEventListener">) {
+  const call = button.addEventListener.mock.calls.find(
     ([type]) => type === "click",
   );
   call?.[1]();
   await vi.advanceTimersByTimeAsync(0);
+}
+
+async function clickReload() {
+  await click(mocks.button);
+}
+
+async function clickNotice() {
+  await click(mocks.notice);
 }
 
 beforeEach(() => {
@@ -459,6 +475,50 @@ describe("the file of a previous visit", () => {
     expect(mocks.showSave).toHaveBeenCalledExactlyOnceWith(
       { lastModified: 1 },
       "Save file reloaded.",
+    );
+  });
+
+  test("shows a notice without permission until it is given", async () => {
+    mocks.getStoredSaveFileHandle.mockResolvedValue(new FakeHandle());
+    mocks.hasReadPermission.mockResolvedValue(false);
+    const watcher = await openPage();
+    watcher.initSaveFileWatcher();
+    await vi.advanceTimersByTimeAsync(0);
+    expect(mocks.notice.classList.toggle).toHaveBeenLastCalledWith(
+      "hidden",
+      false,
+    );
+    expect(mocks.notice.textContent).toContain("user1.dat");
+
+    await clickNotice();
+    expect(mocks.notice.classList.toggle).toHaveBeenLastCalledWith(
+      "hidden",
+      false,
+    );
+
+    mocks.hasReadPermission.mockResolvedValue(true);
+    await clickNotice();
+    expect(mocks.notice.classList.toggle).toHaveBeenLastCalledWith(
+      "hidden",
+      true,
+    );
+    expect(mocks.showSave).toHaveBeenCalledOnce();
+  });
+
+  test("does not show the notice when another file is opened first", async () => {
+    mocks.getStoredSaveFileHandle.mockResolvedValue(new FakeHandle());
+    const { promise, resolve } = Promise.withResolvers<boolean>();
+    mocks.hasReadPermission.mockReturnValueOnce(promise);
+    const watcher = await openPage();
+    watcher.initSaveFileWatcher();
+    await vi.advanceTimersByTimeAsync(0);
+
+    await dropHandle(watcher, new FakeHandle());
+    resolve(false);
+    await vi.advanceTimersByTimeAsync(0);
+    expect(mocks.notice.classList.toggle).not.toHaveBeenCalledWith(
+      "hidden",
+      false,
     );
   });
 });

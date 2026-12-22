@@ -22,6 +22,10 @@ import { showToast } from "../app/toast.ts";
 import { hideUploadOverlay, showUploadOverlay } from "./upload-overlay.ts";
 
 const getReloadSaveButton = lazyHTMLElement("reload-save", HTMLButtonElement);
+const getSavePermissionNotice = lazyHTMLElement(
+  "save-permission-notice",
+  HTMLButtonElement,
+);
 
 /** The poller of the watched file. It is only started once the file can be read. */
 let watchedFile: FilePoller | undefined;
@@ -48,12 +52,28 @@ function startLoad(): IsCurrentLoad {
 function setWatchedFile(poller: FilePoller | undefined) {
   watchedFile?.stop();
   watchedFile = poller;
+  getReloadSaveButton().classList.toggle("hidden", poller === undefined);
+  showPermissionState(true);
+}
+
+/**
+ * Shows whether the browser allows reading the watched file. Browsers only ask for permission after
+ * a click, so if it is missing, a notice tells the user to click on it.
+ */
+function showPermissionState(hasPermission: boolean) {
+  const name = watchedFile?.handle.name;
+  const notice = getSavePermissionNotice();
+  notice.classList.toggle("hidden", name === undefined || hasPermission);
+  notice.textContent = `Your browser needs permission to read ${name ?? "the save file"} again. Click here to resume tracking.`;
+
   const reloadSaveButton = getReloadSaveButton();
-  reloadSaveButton.classList.toggle("hidden", poller === undefined);
-  reloadSaveButton.title =
-    poller === undefined
-      ? ""
-      : `Reload ${poller.handle.name}. It also updates by itself when the game saves, while this page is open.`;
+  if (name === undefined) {
+    reloadSaveButton.title = "";
+  } else if (hasPermission) {
+    reloadSaveButton.title = `Reload ${name}. It also updates by itself when the game saves, while this page is open.`;
+  } else {
+    reloadSaveButton.title = `Give permission to read ${name} again.`;
+  }
 }
 
 /** Replaces the watched file with this handle, without starting to check it for changes. */
@@ -202,6 +222,7 @@ async function reloadSaveFile() {
     return;
   }
 
+  showPermissionState(true);
   poller.start();
 
   const file = await getFile(poller.handle);
@@ -282,9 +303,14 @@ export function clearSaveFile(): void {
 }
 
 export function initSaveFileWatcher(): void {
-  getReloadSaveButton().addEventListener("click", () => {
-    runInBackground(reloadSaveFile(), "[save] Failed to reload the save file");
-  });
+  for (const button of [getReloadSaveButton(), getSavePermissionNotice()]) {
+    button.addEventListener("click", () => {
+      runInBackground(
+        reloadSaveFile(),
+        "[save] Failed to reload the save file",
+      );
+    });
+  }
 
   // Background tabs only run timers about once a minute, so check as soon as the tab is shown.
   document.addEventListener("visibilitychange", () => {
@@ -330,10 +356,14 @@ async function restoreStoredHandle(isCurrent: IsCurrentLoad) {
 
 /**
  * Loads the save of a previous visit if the browser still allows reading it (e.g. the user chose
- * "Allow on every visit"). Otherwise, the Reload button asks for permission when it is clicked.
+ * "Allow on every visit"). Otherwise, a notice asks the user to give permission.
  */
 async function loadStoredSave(poller: FilePoller) {
   if (!(await hasReadPermission(poller.handle, false))) {
+    // Another file may have been opened while the permission was being checked.
+    if (watchedFile === poller) {
+      showPermissionState(false);
+    }
     return;
   }
 

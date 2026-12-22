@@ -30,6 +30,22 @@
   border-radius: var(--radius-xs);
 }
 
+/* Takes a whole row below the other controls. */
+#save-permission-notice {
+  flex-basis: 100%;
+  background: var(--gold-bg);
+  border: 1px solid var(--gold-border);
+  color: var(--gold);
+  font-size: 0.9rem;
+  font-weight: 600;
+  padding: 6px 12px;
+  border-radius: var(--radius-xs);
+}
+
+#save-permission-notice:hover {
+  border-color: var(--gold);
+}
+
 .topbar-toggle {
   display: inline-flex;
   align-items: center;
