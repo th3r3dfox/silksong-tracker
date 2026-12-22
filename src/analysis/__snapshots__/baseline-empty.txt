@@ -528,10 +528,9 @@ flag:arena-under07-battlecompleted unlocked=false done=false accepted=false
 flag:arena-aspid06-battlecomplete unlocked=false done=false accepted=false
 flag:arena-silkfarmbattle1-complete unlocked=false done=false accepted=false
 flag:arena-slab-cloak-battle-completed unlocked=false done=false accepted=false
-sceneBool:arena-bay-cave-11-battle-scene unlocked=false done=false accepted=false
+flag:arena-bay-cave-11-battle-scene unlocked=false done=false accepted=false
 anyOf:arena-bay-fort-04-battle-scene unlocked=false done=false accepted=false
 anyOf:arena-bay-fort-08-battle-scene unlocked=false done=false accepted=false
-sceneBool:arena-bay-island-test-battle-scene unlocked=false done=false accepted=false
 sceneBool:arena-bay-raft-battle-scene unlocked=false done=false accepted=false
 sceneBool:arena-bay-ship-06-battle-scene unlocked=false done=false accepted=false
 sceneBool:arena-bay-ship-08-battle-scene unlocked=false done=false accepted=false
