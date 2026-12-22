@@ -555,7 +555,7 @@
         },
         {
           "act": 1,
-          "description": "Area: The Marrow.",
+          "description": "Area: The Marrow. The spa next to the Flea Caravan, which moves along with it. After saving Kratt, ask him at the caravan to let you in. Visiting the caravan itself does not count.",
           "icon": "scenes/marrow/Bone_10.png",
           "id": "scene-bone-caravan",
           "label": "The Marrow Flea Caravan Spa (Room_Caravan_Spa)",
