@@ -18,6 +18,7 @@ export const RENAMED_LABELED_KEYS: ReadonlyMap<string, string> = new Map([
 
 /** Old keys, without a label, of items that were renamed, changed type or were duplicates. */
 export const RENAMED_ITEM_KEYS: ReadonlyMap<string, string> = new Map([
+  ["collectable:hornet-statuette", "flag:hornet-statuette"],
   ["flag:Void_Mass_47", "anyOf:Void_Mass_47"],
   ["quest:delivery-songclade-supplies", "quest:delivery-songclave-supplies"],
   ["quest:memory-locket-5", "anyOf:memory-locket-5"],

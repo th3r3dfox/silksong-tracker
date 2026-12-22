@@ -101,6 +101,9 @@
                     "type": {
                       "const": "flag",
                       "type": "string"
+                    },
+                    "use": {
+                      "type": "string"
                     }
                   },
                   "required": [
@@ -1160,9 +1163,6 @@
                     },
                     "type": {
                       "const": "collectable",
-                      "type": "string"
-                    },
-                    "use": {
                       "type": "string"
                     }
                   },

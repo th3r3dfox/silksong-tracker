@@ -1527,7 +1527,7 @@
           "act": 2,
           "area": "Bone Bottom",
           "description": "Given by Flick the Fixer after completing every wish on the Bone Bottom Wishwall.",
-          "flag": "Fixer Idol",
+          "flag": "fixerStatueConvo",
           "icon": "completion/Hornet_Statuette.png",
           "id": "hornet-statuette",
           "label": "Hornet Statuette",
@@ -1538,7 +1538,7 @@
             "y": 0.708
           },
           "missable": true,
-          "type": "collectable",
+          "type": "flag",
           "use": "Can be used from the inventory to gain 60 shell shards."
         }
       ],

@@ -247,7 +247,7 @@ export function showItemModal(item: Item): void {
     ...createSecretAreas(item),
   );
 
-  if (item.type === "collectable" && item.use !== undefined) {
+  if (item.type === "flag" && item.use !== undefined) {
     children.push(createExtra("Use", item.use));
   }
 

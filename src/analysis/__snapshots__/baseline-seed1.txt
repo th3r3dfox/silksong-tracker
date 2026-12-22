@@ -432,7 +432,7 @@ sceneBool:Silkeater-7 unlocked=false done=false accepted=false
 sceneBool:Silkeater-8 unlocked=true done=true accepted=false
 sceneBool:Silkeater-9 unlocked=false done=false accepted=false
 sceneBool:Silkeater-10 unlocked=true done=true accepted=false
-collectable:hornet-statuette unlocked=false done=false accepted=false
+flag:hornet-statuette unlocked=true done=true accepted=false
 flag:map-mossgrotto unlocked=false done=false accepted=false
 flag:map-docks unlocked=false done=false accepted=false
 flag:map-greymoor unlocked=false done=false accepted=false

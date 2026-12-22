@@ -216,7 +216,6 @@ const collectableItem = z.strictObject({
   ...itemBase,
   flag: z.string(),
   type: z.literal("collectable"),
-  use: z.string().optional(),
 });
 
 const quillItem = z.strictObject({
@@ -309,7 +308,12 @@ const deviceItem = z.strictObject({
 
 export const itemSchema = z
   .discriminatedUnion("type", [
-    flagCheck.extend(itemBase),
+    flagCheck.extend({
+      ...itemBase,
+
+      /** What the item does when it is used from the inventory. */
+      use: z.string().optional(),
+    }),
     flagIntCheck.extend(itemBase),
     levelCheck.extend({
       ...itemBase,
