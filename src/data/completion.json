@@ -516,6 +516,7 @@
           "id": "materium-pilgrim-shawl",
           "label": "Pilgrim Shawl",
           "link": "https://hollowknight.wiki/w/Pilgrim_Shawl",
+          "missable": true,
           "quests": ["Pilgrim Rags"],
           "type": "materium"
         },
@@ -537,6 +538,7 @@
           "id": "materium-rock-roller-item",
           "label": "Flintgem",
           "link": "https://hollowknight.wiki/w/Flintgem",
+          "missable": true,
           "quests": ["Rock Rollers"],
           "type": "materium"
         },
@@ -584,6 +586,7 @@
           "id": "materium-skull-king-fragment",
           "label": "Crown Fragment",
           "link": "https://hollowknight.wiki/w/Crown_Fragment",
+          "missable": true,
           "quests": ["Skull King"],
           "type": "materium"
         },
@@ -679,6 +682,7 @@
           "id": "materium-roach-corpse-item",
           "label": "Roach Guts",
           "link": "https://hollowknight.wiki/w/Roach_Guts",
+          "missable": true,
           "quests": ["Roach Killing"],
           "type": "materium"
         },
