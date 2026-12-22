@@ -70,6 +70,31 @@ describe("Void Masses of the silk farm", () => {
   });
 });
 
+describe("key that is used up", () => {
+  const key = findItem("anyOf", (item) => item.id === "key-craw-summons");
+
+  test.each([
+    ["never found", 0, false, "missing"],
+    ["carried", 1, false, "done"],
+    ["used", 0, true, "done"],
+  ] as const)("%s", (_name, amount, isDoorOpen, status) => {
+    const save = createSaveWith({
+      Collectables: {
+        savedData: [
+          {
+            Data: {
+              Amount: amount,
+            },
+            Name: "Craw Summons",
+          },
+        ],
+      },
+      OpenedCrowSummonsDoor: isDoorOpen,
+    });
+    expect(evaluateItem(key, createSaveContext(save)).status).toBe(status);
+  });
+});
+
 describe("secret area that only exists in Steel Soul Mode", () => {
   const room = findItem(
     "sceneVisited",

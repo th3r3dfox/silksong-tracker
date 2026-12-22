@@ -89,6 +89,12 @@ const levelCheck = z.strictObject({
   type: z.literal("level"),
 });
 
+/** An item that is carried in the inventory. Its amount goes back to 0 when it is used up. */
+const collectableCheck = z.strictObject({
+  flag: z.string(),
+  type: z.literal("collectable"),
+});
+
 const itemCheck = z
   .discriminatedUnion("type", [
     flagCheck,
@@ -96,6 +102,7 @@ const itemCheck = z
     sceneBoolCheck,
     sceneVisitedCheck,
     levelCheck,
+    collectableCheck,
   ])
   .readonly();
 

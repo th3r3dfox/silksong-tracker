@@ -281,6 +281,47 @@
           "mapCategory": "keys",
           "scene": "Bay_Island_Lab",
           "type": "sceneBool"
+        },
+        {
+          "act": 2,
+          "anyOf": [
+            {
+              "flag": "Belltown House Key",
+              "type": "collectable"
+            },
+            {
+              "flag": "BelltownHouseUnlocked",
+              "type": "flag"
+            }
+          ],
+          "area": "Bellhart",
+          "description": "Given by Pavo in Bellhart after completing the Bellhart's Glory wish and 2 of these wishes: Savage Beastfly, My Missing Courier, My Missing Brother, Silver Bells. Opens the Bellhome.",
+          "icon": "icons/Bellhome_Key.png",
+          "id": "key-bellhome",
+          "label": "Bellhome Key",
+          "link": "https://hollowknight.wiki/w/Bellhome_Key",
+          "mapCategory": "keys",
+          "type": "anyOf"
+        },
+        {
+          "act": 3,
+          "anyOf": [
+            {
+              "flag": "Craw Summons",
+              "type": "collectable"
+            },
+            {
+              "flag": "OpenedCrowSummonsDoor",
+              "type": "flag"
+            }
+          ],
+          "description": "Has a chance to appear at a bench in Act 3, after completing the Awaiting the End wish and hitting the lever in Greymoor Craw Nest (Room_CrowCourt). Opens the door to the Court of Craws.",
+          "icon": "icons/Craw_Summons.png",
+          "id": "key-craw-summons",
+          "label": "Craw Summons",
+          "link": "https://hollowknight.wiki/w/Craw_Summons",
+          "mapCategory": "keys",
+          "type": "anyOf"
         }
       ],
       "label": "Keys"

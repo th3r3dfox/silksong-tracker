@@ -156,6 +156,8 @@ flag:key-architect unlocked=true done=true accepted=false
 flag:key-brig unlocked=true done=true accepted=false
 flag:key-bedchamber unlocked=false done=false accepted=false
 sceneBool:key-researcher unlocked=false done=false accepted=false
+anyOf:key-bellhome unlocked=true done=true accepted=false
+anyOf:key-craw-summons unlocked=false done=false accepted=false
 sceneBool:memory-locket-1 unlocked=false done=false accepted=false
 sceneBool:memory-locket-2 unlocked=false done=false accepted=false
 flag:memory-locket-3 unlocked=true done=true accepted=false
@@ -493,6 +495,7 @@ flag:tube-song unlocked=true done=true accepted=false
 flag:tube-enclave unlocked=false done=false accepted=false
 flag:tube-hang unlocked=false done=false accepted=false
 flag:tube-arborium unlocked=false done=false accepted=false
+sceneVisited:tube-terminus unlocked=true done=true accepted=false
 device:misc-materium unlocked=true done=false accepted=true
 device:misc-farsight unlocked=true done=false accepted=true
 sceneBool:arena-tut-03-battle-scene unlocked=false done=false accepted=false
@@ -2536,7 +2539,7 @@ sceneVisited:scene-putrified-05 unlocked=false done=false accepted=true
 sceneVisited:scene-cradle-silk-heart-lace unlocked=true done=true accepted=false
 sceneVisited:scene-cradle-silk-tower-destroyed unlocked=false done=false accepted=false
 sceneVisited:scene-cradle-silk-tower-01 unlocked=true done=true accepted=false
-sceneVisited:scene-cradle-tube-hub unlocked=false done=false accepted=false
+sceneVisited:scene-cradle-tube-hub unlocked=true done=true accepted=false
 sceneVisited:scene-cradle-Cradle_01 unlocked=false done=false accepted=false
 sceneVisited:scene-cradle-Cradle_01_Destroyed unlocked=false done=false accepted=false
 sceneVisited:scene-cradle-Cradle_02 unlocked=false done=false accepted=false

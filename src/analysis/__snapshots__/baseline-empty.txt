@@ -156,6 +156,8 @@ flag:key-architect unlocked=false done=false accepted=false
 flag:key-brig unlocked=false done=false accepted=false
 flag:key-bedchamber unlocked=false done=false accepted=false
 sceneBool:key-researcher unlocked=false done=false accepted=false
+anyOf:key-bellhome unlocked=false done=false accepted=false
+anyOf:key-craw-summons unlocked=false done=false accepted=false
 sceneBool:memory-locket-1 unlocked=false done=false accepted=false
 sceneBool:memory-locket-2 unlocked=false done=false accepted=false
 flag:memory-locket-3 unlocked=false done=false accepted=false
@@ -493,6 +495,7 @@ flag:tube-song unlocked=false done=false accepted=false
 flag:tube-enclave unlocked=false done=false accepted=false
 flag:tube-hang unlocked=false done=false accepted=false
 flag:tube-arborium unlocked=false done=false accepted=false
+sceneVisited:tube-terminus unlocked=false done=false accepted=false
 device:misc-materium unlocked=false done=false accepted=false
 device:misc-farsight unlocked=false done=false accepted=false
 sceneBool:arena-tut-03-battle-scene unlocked=false done=false accepted=false

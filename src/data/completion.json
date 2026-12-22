@@ -2318,6 +2318,16 @@
           "label": "Memorium Tube",
           "link": "https://hollowknight.wiki/w/Fast_Travel_(Silksong)",
           "type": "flag"
+        },
+        {
+          "act": 2,
+          "description": "Does not have to be unlocked. Counts as done once Hornet has visited it.",
+          "icon": "completion/Tubeways(ventrica)Map.png",
+          "id": "tube-terminus",
+          "label": "Terminus Tube",
+          "link": "https://hollowknight.wiki/w/Fast_Travel_(Silksong)",
+          "scene": "Tube_Hub",
+          "type": "sceneVisited"
         }
       ],
       "label": "Ventrica Stations"

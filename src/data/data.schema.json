@@ -650,6 +650,20 @@
                             },
                             "required": ["flag", "required", "type"],
                             "type": "object"
+                          },
+                          {
+                            "additionalProperties": false,
+                            "properties": {
+                              "flag": {
+                                "type": "string"
+                              },
+                              "type": {
+                                "const": "collectable",
+                                "type": "string"
+                              }
+                            },
+                            "required": ["flag", "type"],
+                            "type": "object"
                           }
                         ],
                         "readOnly": true

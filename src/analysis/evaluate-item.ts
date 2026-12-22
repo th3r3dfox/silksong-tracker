@@ -160,6 +160,10 @@ function isCheckDone(check: ItemCheck, save: SaveContext | undefined): boolean {
     case "level": {
       return toNumber(getPlayerValue(save, check.flag)) >= check.required;
     }
+
+    case "collectable": {
+      return isCarried(save, check.flag);
+    }
   }
 }
 
