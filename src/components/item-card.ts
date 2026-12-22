@@ -99,7 +99,13 @@ export function createItemCard(
     ...createBadges(card),
   );
 
-  if (!options.manual && item.type === "journal") {
+  // Bosses and wishes that are detected by their journal kill have no Hornet description. They are
+  // either done or not, so they get no kill counter.
+  if (
+    !options.manual
+    && item.type === "journal"
+    && item.hornetDescription !== undefined
+  ) {
     const value = result.value ?? 0;
     div.append(
       createElement(
