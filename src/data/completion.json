@@ -6802,8 +6802,18 @@
         },
         {
           "act": 1,
+          "anyOf": [
+            {
+              "flag": "Breakable Wall_Silhouette",
+              "scene": "Dock_03",
+              "type": "sceneBool"
+            },
+            {
+              "flag": "openedDocksBackEntrance",
+              "type": "flag"
+            }
+          ],
           "description": "Breakable wall, often hidden. Hit it to open the passage. Room: Deep Docks Chains Upper East (Dock_03).",
-          "flag": "Breakable Wall_Silhouette",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-dock-03-breakable-wall-silhouette",
           "label": "Breakable Wall: Deep Docks #4",
@@ -6813,8 +6823,7 @@
             "x": 0.6654,
             "y": 0.7423
           },
-          "scene": "Dock_03",
-          "type": "sceneBool"
+          "type": "anyOf"
         },
         {
           "act": 1,
@@ -7233,8 +7242,19 @@
         },
         {
           "act": 1,
-          "description": "Blast rock wall. Hit it and step back: it explodes after a moment. Some can only be broken from one side. Room: Far Fields Pinstress Mask Shard (Bone_East_20).",
-          "flag": "explode_wall_norck",
+          "anyOf": [
+            {
+              "flag": "explode_wall_norck",
+              "scene": "Bone_East_20",
+              "type": "sceneBool"
+            },
+            {
+              "flag": "DropBomb Rock",
+              "scene": "Bone_East_20",
+              "type": "sceneBool"
+            }
+          ],
+          "description": "Blast rock wall. Hit it and step back: it explodes after a moment. Some can only be broken from one side. Room: Far Fields Pinstress Mask Shard (Bone_East_20). It also breaks when the hanging bomb rock of the room falls on it.",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bone-east-20-explode-wall-norck",
           "label": "Blast Rock: Far Fields #15",
@@ -7244,8 +7264,7 @@
             "x": 0.7174,
             "y": 0.7305
           },
-          "scene": "Bone_East_20",
-          "type": "sceneBool"
+          "type": "anyOf"
         },
         {
           "act": 1,
@@ -7564,8 +7583,22 @@
         },
         {
           "act": 1,
-          "description": "Wall of twigs. Hit it to clear the passage. Room: Shellwood Left Side Long Pond Room (Shellwood_04b).",
-          "flag": "Shellwood Twig Wall (1)",
+          "anyOf": [
+            {
+              "flag": "Shellwood Twig Wall (1)",
+              "scene": "Shellwood_04b",
+              "type": "sceneBool"
+            },
+            {
+              "flag": "shellwoodBellshrineTwigWall",
+              "type": "flag"
+            },
+            {
+              "flag": "Save Courier Short",
+              "type": "questAccepted"
+            }
+          ],
+          "description": "Wall of twigs. Hit it to clear the passage. Room: Shellwood Left Side Long Pond Room (Shellwood_04b). Accepting the My Missing Courier wish also opens it.",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-shellwood-04b-shellwood-twig-wall-1",
           "label": "Twig Wall: Shellwood #7",
@@ -7575,13 +7608,26 @@
             "x": 0.2337,
             "y": 0.6006
           },
-          "scene": "Shellwood_04b",
-          "type": "sceneBool"
+          "type": "anyOf"
         },
         {
           "act": 1,
-          "description": "Wall of twigs. Hit it to clear the passage. Room: Shellwood Lower Toll Bench (Shellwood_08c).",
-          "flag": "Shellwood Twig Wall",
+          "anyOf": [
+            {
+              "flag": "Shellwood Twig Wall",
+              "scene": "Shellwood_08c",
+              "type": "sceneBool"
+            },
+            {
+              "flag": "shellwoodBellshrineTwigWall",
+              "type": "flag"
+            },
+            {
+              "flag": "Save Courier Short",
+              "type": "questAccepted"
+            }
+          ],
+          "description": "Wall of twigs. Hit it to clear the passage. Room: Shellwood Lower Toll Bench (Shellwood_08c). Accepting the My Missing Courier wish also opens it.",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-shellwood-08c-shellwood-twig-wall",
           "label": "Twig Wall: Shellwood #8",
@@ -7591,8 +7637,7 @@
             "x": 0.2337,
             "y": 0.5994
           },
-          "scene": "Shellwood_08c",
-          "type": "sceneBool"
+          "type": "anyOf"
         },
         {
           "act": 1,
@@ -8168,22 +8213,6 @@
             "y": 0.5182
           },
           "scene": "Clover_16",
-          "type": "sceneBool"
-        },
-        {
-          "act": 2,
-          "description": "Breakable wall, often hidden. Hit it to open the passage. Room: Sands of Karak Lower Left Long Room (Coral_23).",
-          "flag": "Breakable Wall",
-          "icon": "completion/Breakable_Wall.png",
-          "id": "wall-coral-23-breakable-wall",
-          "label": "Breakable Wall: Sands of Karak #1",
-          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
-          "mapCategory": "breakable-walls",
-          "mapViewer": {
-            "x": 0.1615,
-            "y": 0.4104
-          },
-          "scene": "Coral_23",
           "type": "sceneBool"
         },
         {

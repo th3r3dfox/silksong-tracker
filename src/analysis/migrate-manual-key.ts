@@ -48,8 +48,24 @@ export const RENAMED_ITEM_KEYS: ReadonlyMap<string, string> = new Map([
     "anyOf:wall-bone-east-17b-breakable-wall",
   ],
   [
+    "sceneBool:wall-bone-east-20-explode-wall-norck",
+    "anyOf:wall-bone-east-20-explode-wall-norck",
+  ],
+  [
+    "sceneBool:wall-dock-03-breakable-wall-silhouette",
+    "anyOf:wall-dock-03-breakable-wall-silhouette",
+  ],
+  [
     "sceneBool:wall-dock-03b-breakable-wall",
     "anyOf:wall-dock-03b-breakable-wall",
+  ],
+  [
+    "sceneBool:wall-shellwood-04b-shellwood-twig-wall-1",
+    "anyOf:wall-shellwood-04b-shellwood-twig-wall-1",
+  ],
+  [
+    "sceneBool:wall-shellwood-08c-shellwood-twig-wall",
+    "anyOf:wall-shellwood-08c-shellwood-twig-wall",
   ],
   ["sceneVisited:scene-bone-atlas", "sceneVisited:scene-bone-atla"],
   ["sceneVisited:scene-cradle-tub-hub", "sceneVisited:scene-cradle-tube-hub"],

@@ -768,7 +768,7 @@ sceneBool:wall-dock-11-explode-wall-2 unlocked=false done=false accepted=false
 sceneBool:wall-dock-11-explode-wall-4 unlocked=false done=false accepted=false
 sceneBool:wall-dock-11-explode-wall-5 unlocked=false done=false accepted=false
 sceneBool:wall-dock-02-one-way-wall unlocked=false done=false accepted=false
-sceneBool:wall-dock-03-breakable-wall-silhouette unlocked=false done=false accepted=false
+anyOf:wall-dock-03-breakable-wall-silhouette unlocked=false done=false accepted=false
 sceneBool:wall-dock-03-one-way-wall unlocked=false done=false accepted=false
 sceneBool:wall-dock-03c-explode-wall unlocked=false done=false accepted=false
 sceneBool:wall-dock-03c-explode-wall-2 unlocked=false done=false accepted=false
@@ -792,7 +792,7 @@ anyOf:wall-bone-east-lavachallenge-explode-wall unlocked=false done=false accept
 sceneBool:wall-bone-east-lavachallenge-explode-wall-1 unlocked=false done=false accepted=false
 sceneBool:wall-bone-east-lavachallenge-explode-wall-2 unlocked=false done=false accepted=false
 sceneBool:wall-bone-east-lavachallenge-explode-wall-3 unlocked=false done=false accepted=false
-sceneBool:wall-bone-east-20-explode-wall-norck unlocked=false done=false accepted=false
+anyOf:wall-bone-east-20-explode-wall-norck unlocked=false done=false accepted=false
 anyOf:wall-bone-east-09b-explode-wall unlocked=false done=false accepted=false
 anyOf:wall-bone-east-18c-explode-wall unlocked=false done=false accepted=false
 sceneBool:wall-bone-east-24-explode-wall-norck unlocked=false done=false accepted=false
@@ -811,8 +811,8 @@ sceneBool:wall-shellwood-25-shellwood-twig-wall-1 unlocked=false done=false acce
 sceneBool:wall-shellwood-25-shellwood-twig-wall-2 unlocked=false done=false accepted=false
 sceneBool:wall-shellwood-25-shellwood-twig-wall-3 unlocked=false done=false accepted=false
 sceneBool:wall-shellwood-25-shellwood-twig-wall-4 unlocked=false done=false accepted=false
-sceneBool:wall-shellwood-04b-shellwood-twig-wall-1 unlocked=false done=false accepted=false
-sceneBool:wall-shellwood-08c-shellwood-twig-wall unlocked=false done=false accepted=false
+anyOf:wall-shellwood-04b-shellwood-twig-wall-1 unlocked=false done=false accepted=false
+anyOf:wall-shellwood-08c-shellwood-twig-wall unlocked=false done=false accepted=false
 sceneBool:wall-shellwood-14-shellwood-twig-wall unlocked=false done=false accepted=false
 sceneBool:wall-shellwood-14-shellwood-twig-wall-1 unlocked=false done=false accepted=false
 sceneBool:wall-shellwood-15-shellwood-twig-wall unlocked=false done=false accepted=false
@@ -849,7 +849,6 @@ sceneBool:wall-dust-11-one-way-wall-1 unlocked=false done=false accepted=false
 sceneBool:wall-dust-11-one-way-wall-2 unlocked=false done=false accepted=false
 sceneBool:wall-clover-01-breakable-wall-silhouette unlocked=false done=false accepted=false
 sceneBool:wall-clover-16-breakable-wall unlocked=false done=false accepted=false
-sceneBool:wall-coral-23-breakable-wall unlocked=false done=false accepted=false
 sceneBool:wall-song-19-entrance-breakable-wall-entrance-secret unlocked=false done=false accepted=false
 sceneBool:wall-under-01-breakable-wall-1 unlocked=false done=false accepted=false
 sceneBool:wall-under-01-shellwood-twig-wall unlocked=false done=false accepted=false
