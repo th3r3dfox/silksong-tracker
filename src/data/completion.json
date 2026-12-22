@@ -17370,7 +17370,7 @@
         },
         {
           "act": 2,
-          "description": "Lever in Choral Chambers Spa (Song_10). Hit it to open a gate, lift or shortcut.",
+          "description": "Lever in Choral Chambers Spa (Song_10). Hit it to turn the shower on. Counts as done once used, whether the shower is on or off.",
           "flag": "Shower Lever",
           "icon": "completion/Lever.png",
           "id": "lever-song-10-shower-lever",
@@ -17381,13 +17381,13 @@
             "x": 0.4026,
             "y": 0.3074
           },
-          "required": 2,
+          "required": 1,
           "scene": "Song_10",
           "type": "sceneInt"
         },
         {
           "act": 2,
-          "description": "Lever in Choral Chambers Spa (Song_10). Hit it to open a gate, lift or shortcut.",
+          "description": "Lever in Choral Chambers Spa (Song_10). Hit it to turn the shower on. Counts as done once used, whether the shower is on or off.",
           "flag": "Shower Lever 2",
           "icon": "completion/Lever.png",
           "id": "lever-song-10-shower-lever-2",
@@ -17398,7 +17398,7 @@
             "x": 0.4026,
             "y": 0.3108
           },
-          "required": 2,
+          "required": 1,
           "scene": "Song_10",
           "type": "sceneInt"
         },
