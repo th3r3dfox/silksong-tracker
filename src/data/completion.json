@@ -2543,7 +2543,7 @@
         },
         {
           "act": 1,
-          "description": "Wave arena in Hunter's March Treasure Vault (Ant_21). The exit closes until every wave is cleared. The reward is Curveclaw. Only appears if you did not buy Curveclaw from Mottled Skarr before their death.",
+          "description": "Wave arena in Hunter's March Treasure Vault (Ant_21). The exit closes until every wave is cleared. The reward is Curveclaw. Only appears if, before Mottled Skarr's death, you cleared the other arena in this room (Hunter's March #5) and did not buy Curveclaw.",
           "flag": "Battle Scene Extra",
           "icon": "scenes/huntersmarch/Ant_21.png",
           "id": "arena-ant-21-battle-scene-extra",
