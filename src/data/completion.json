@@ -10981,6 +10981,7 @@
             "x": 0.1881,
             "y": 0.7319
           },
+          "missable": true,
           "scene": "Tut_03",
           "type": "sceneBool"
         },
@@ -10997,6 +10998,7 @@
             "x": 0.1909,
             "y": 0.7312
           },
+          "missable": true,
           "scene": "Tut_03",
           "type": "sceneBool"
         },
@@ -12691,6 +12693,7 @@
             "x": 0.275,
             "y": 0.5877
           },
+          "missable": true,
           "scene": "Shellgrave",
           "type": "sceneBool"
         },
@@ -12707,6 +12710,7 @@
             "x": 0.2756,
             "y": 0.5877
           },
+          "missable": true,
           "scene": "Shellgrave",
           "type": "sceneBool"
         },
@@ -18061,6 +18065,7 @@
             "x": 0.5048,
             "y": 0.2036
           },
+          "missable": true,
           "scene": "Cog_08",
           "type": "sceneBool"
         },
@@ -18173,6 +18178,7 @@
             "x": 0.5703,
             "y": 0.3127
           },
+          "missable": true,
           "scene": "Library_15",
           "type": "sceneBool"
         },

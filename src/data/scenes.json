@@ -7637,6 +7637,7 @@
             "x": 0.505,
             "y": 0.199
           },
+          "missable": true,
           "scene": "Cog_08",
           "type": "sceneVisited"
         },
@@ -7652,6 +7653,7 @@
             "x": 0.505,
             "y": 0.16
           },
+          "missable": true,
           "scene": "Cog_09",
           "type": "sceneVisited"
         },
