@@ -331,27 +331,11 @@
       "items": [
         {
           "act": 1,
-          "description": "The Marrow, northeast of the Bellway station.",
-          "flag": "Collectable Item Pickup",
-          "icon": "icons/Memory_Locket.png",
-          "id": "memory-locket-1",
-          "label": "Memory Locket 1",
-          "link": "https://hollowknight.wiki/w/Memory_Locket",
-          "mapCategory": "memory-lockets",
-          "mapViewer": {
-            "x": 0.355,
-            "y": 0.643
-          },
-          "scene": "Bone_18",
-          "type": "sceneBool"
-        },
-        {
-          "act": 1,
           "description": "Hunter's March, below the Chapel of the Beast.",
           "flag": "Collectable Item Pickup",
           "icon": "icons/Memory_Locket.png",
           "id": "memory-locket-2",
-          "label": "Memory Locket 2",
+          "label": "Memory Locket 1",
           "link": "https://hollowknight.wiki/w/Memory_Locket",
           "mapCategory": "memory-lockets",
           "mapViewer": {
@@ -368,7 +352,7 @@
           "flag": "PurchasedPilgrimsRestMemoryLocket",
           "icon": "icons/Memory_Locket.png",
           "id": "memory-locket-3",
-          "label": "Memory Locket 3",
+          "label": "Memory Locket 2",
           "link": "https://hollowknight.wiki/w/Memory_Locket",
           "mapCategory": "memory-lockets",
           "mapViewer": {
@@ -383,7 +367,7 @@
           "flag": "Collectable Item Pickup",
           "icon": "icons/Memory_Locket.png",
           "id": "memory-locket-4",
-          "label": "Memory Locket 4",
+          "label": "Memory Locket 3",
           "link": "https://hollowknight.wiki/w/Memory_Locket",
           "mapCategory": "memory-lockets",
           "mapViewer": {
@@ -395,20 +379,61 @@
         },
         {
           "act": 1,
-          "area": "Weavenest Atla",
-          "description": "Reward for completing the Volatile Flintbeetles wish in Bone Bottom.",
-          "flag": "Rock Rollers",
+          "anyOf": [
+            {
+              "flag": "Rock Rollers",
+              "type": "quest"
+            },
+            {
+              "flag": "Collectable Item Pickup Locket",
+              "scene": "Bone_10",
+              "type": "sceneBool"
+            }
+          ],
+          "area": "Bone Bottom",
+          "description": "Reward for completing the Volatile Flintbeetles wish in Bone Bottom. If the wish is not completed before Act 3 begins, it can be found on the ground next to Flick the Fixer in Survivor's Camp instead.",
           "icon": "icons/Memory_Locket.png",
           "id": "memory-locket-5",
-          "label": "Memory Locket 5",
+          "label": "Memory Locket 4",
           "link": "https://hollowknight.wiki/w/Memory_Locket",
           "mapCategory": "memory-lockets",
           "mapViewer": {
             "x": 0.257,
             "y": 0.736
           },
-          "missable": true,
-          "type": "quest"
+          "type": "anyOf"
+        },
+        {
+          "act": 1,
+          "description": "The Marrow, northeast of the Bellway station.",
+          "flag": "Collectable Item Pickup",
+          "icon": "icons/Memory_Locket.png",
+          "id": "memory-locket-1",
+          "label": "Memory Locket 5",
+          "link": "https://hollowknight.wiki/w/Memory_Locket",
+          "mapCategory": "memory-lockets",
+          "mapViewer": {
+            "x": 0.355,
+            "y": 0.643
+          },
+          "scene": "Bone_18",
+          "type": "sceneBool"
+        },
+        {
+          "act": 1,
+          "description": "In southwest Wormways.",
+          "flag": "Collectable Item Pickup",
+          "icon": "icons/Memory_Locket.png",
+          "id": "memory-locket-8",
+          "label": "Memory Locket 6",
+          "link": "https://hollowknight.wiki/w/Memory_Locket",
+          "mapCategory": "memory-lockets",
+          "mapViewer": {
+            "x": 0.12,
+            "y": 0.695
+          },
+          "scene": "Crawl_09",
+          "type": "sceneBool"
         },
         {
           "act": 1,
@@ -417,7 +442,7 @@
           "flag": "PurchasedBelltownMemoryLocket",
           "icon": "icons/Memory_Locket.png",
           "id": "memory-locket-6",
-          "label": "Memory Locket 6",
+          "label": "Memory Locket 7",
           "link": "https://hollowknight.wiki/w/Memory_Locket",
           "mapCategory": "memory-lockets",
           "mapViewer": {
@@ -432,7 +457,7 @@
           "flag": "Collectable Item Pickup (1)",
           "icon": "icons/Memory_Locket.png",
           "id": "memory-locket-7",
-          "label": "Memory Locket 7",
+          "label": "Memory Locket 8",
           "link": "https://hollowknight.wiki/w/Memory_Locket",
           "mapCategory": "memory-lockets",
           "mapViewer": {
@@ -440,22 +465,6 @@
             "y": 0.522
           },
           "scene": "Coral_02",
-          "type": "sceneBool"
-        },
-        {
-          "act": 1,
-          "description": "In southwest Wormways.",
-          "flag": "Collectable Item Pickup",
-          "icon": "icons/Memory_Locket.png",
-          "id": "memory-locket-8",
-          "label": "Memory Locket 8",
-          "link": "https://hollowknight.wiki/w/Memory_Locket",
-          "mapCategory": "memory-lockets",
-          "mapViewer": {
-            "x": 0.12,
-            "y": 0.695
-          },
-          "scene": "Crawl_09",
           "type": "sceneBool"
         },
         {
@@ -1025,7 +1034,7 @@
         {
           "act": 1,
           "area": "Greymoor",
-          "description": "Greymoor. Reach the top of the right tower in Greymoor.",
+          "description": "Greymoor. At the top of the western tower.",
           "flag": "SavedFlea_Greymoor_06",
           "icon": "icons/fleas.png",
           "id": "lost-flea-7",
@@ -1329,7 +1338,7 @@
         {
           "act": 2,
           "area": "Choral Chambers",
-          "description": "Choral Chambers.",
+          "description": "Choral Chambers. Reached from the Whispering Vaults, through a hidden passage behind the curtains in the room below Vaultkeeper Cardinius.",
           "flag": "SavedFlea_Library_09",
           "icon": "icons/fleas.png",
           "id": "lost-flea-19",

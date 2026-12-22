@@ -1,5 +1,6 @@
 {
   "anyOf:key-white": ["White Key"],
+  "anyOf:memory-locket-5": ["Volatile Flintbeetles - Memory Locket"],
   "anyOf:silk-heart-1": ["Bell Beast - Silk Heart"],
   "anyOf:silk-heart-2": ["The Unravelled - Silk Heart"],
   "anyOf:silk-heart-3": ["Lace (Cradle) - Silk Heart"],
@@ -547,7 +548,6 @@
   ],
   "quest:mask-shard-19": ["Dark Hearts - Mask Shard"],
   "quest:mask-shard-20": ["The Hidden Hunter - Mask Shard"],
-  "quest:memory-locket-5": ["Volatile Flintbeetles - Memory Locket"],
   "quest:my-missing-brother": ["Wish: My Missing Brother"],
   "quest:my-missing-courier": ["Wish: My Missing Courier"],
   "quest:pain-anguish-and-misery": ["Wish: Pain, Anguish and Misery"],

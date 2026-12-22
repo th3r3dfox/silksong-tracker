@@ -20,6 +20,7 @@ export const RENAMED_LABELED_KEYS: ReadonlyMap<string, string> = new Map([
 export const RENAMED_ITEM_KEYS: ReadonlyMap<string, string> = new Map([
   ["flag:Void_Mass_47", "anyOf:Void_Mass_47"],
   ["quest:delivery-songclade-supplies", "quest:delivery-songclave-supplies"],
+  ["quest:memory-locket-5", "anyOf:memory-locket-5"],
   [
     "sceneBool:arena-bay-cave-11-battle-scene",
     "flag:arena-bay-cave-11-battle-scene",

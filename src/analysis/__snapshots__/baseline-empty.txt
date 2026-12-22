@@ -158,14 +158,14 @@ flag:key-bedchamber unlocked=false done=false accepted=false
 sceneBool:key-researcher unlocked=false done=false accepted=false
 anyOf:key-bellhome unlocked=false done=false accepted=false
 anyOf:key-craw-summons unlocked=false done=false accepted=false
-sceneBool:memory-locket-1 unlocked=false done=false accepted=false
 sceneBool:memory-locket-2 unlocked=false done=false accepted=false
 flag:memory-locket-3 unlocked=false done=false accepted=false
 sceneBool:memory-locket-4 unlocked=false done=false accepted=false
-quest:memory-locket-5 unlocked=false done=false accepted=false
+anyOf:memory-locket-5 unlocked=false done=false accepted=false
+sceneBool:memory-locket-1 unlocked=false done=false accepted=false
+sceneBool:memory-locket-8 unlocked=false done=false accepted=false
 flag:memory-locket-6 unlocked=false done=false accepted=false
 sceneBool:memory-locket-7 unlocked=false done=false accepted=false
-sceneBool:memory-locket-8 unlocked=false done=false accepted=false
 sceneBool:memory-locket-9 unlocked=false done=false accepted=false
 sceneBool:memory-locket-10 unlocked=false done=false accepted=false
 sceneBool:memory-locket-11 unlocked=false done=false accepted=false

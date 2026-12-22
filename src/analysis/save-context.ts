@@ -129,6 +129,13 @@ export function isToolUnlocked(
   return save?.tools.get(tool)?.["IsUnlocked"] === true;
 }
 
+export function isQuestCompleted(
+  save: SaveContext | undefined,
+  quest: string,
+): boolean {
+  return save?.quests.get(quest)?.["IsCompleted"] === true;
+}
+
 /** Undefined if the collectable has never been picked up. */
 export function getCollectableAmount(
   save: SaveContext | undefined,

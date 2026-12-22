@@ -7,6 +7,7 @@ import {
   getSceneValue,
   hasVisited,
   isCarried,
+  isQuestCompleted,
   isSceneBoolSet,
   isToolUnlocked,
   toNumber,
@@ -103,9 +104,7 @@ function isMateriumCollected(
   }
 
   if (item.quests !== undefined) {
-    return item.quests.some(
-      (quest) => save.quests.get(quest)?.["IsCompleted"] === true,
-    );
+    return item.quests.some((quest) => isQuestCompleted(save, quest));
   }
 
   if (item.tools !== undefined) {
@@ -164,6 +163,10 @@ function isCheckDone(check: ItemCheck, save: SaveContext | undefined): boolean {
     case "collectable": {
       return isCarried(save, check.flag);
     }
+
+    case "quest": {
+      return isQuestCompleted(save, check.flag);
+    }
   }
 }
 
@@ -210,11 +213,12 @@ function evaluateStatus(
     }
 
     case "quest": {
-      const data = save?.quests.get(item.flag);
-      if (data?.["IsCompleted"] === true) {
+      if (isCheckDone(item, save)) {
         return DONE;
       }
-      return data?.["IsAccepted"] === true ? IN_PROGRESS : MISSING;
+      return save?.quests.get(item.flag)?.["IsAccepted"] === true
+        ? IN_PROGRESS
+        : MISSING;
     }
 
     case "journal": {

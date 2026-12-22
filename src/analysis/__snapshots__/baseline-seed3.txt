@@ -158,14 +158,14 @@ flag:key-bedchamber unlocked=false done=false accepted=false
 sceneBool:key-researcher unlocked=false done=false accepted=false
 anyOf:key-bellhome unlocked=true done=true accepted=false
 anyOf:key-craw-summons unlocked=true done=true accepted=false
-sceneBool:memory-locket-1 unlocked=true done=true accepted=false
 sceneBool:memory-locket-2 unlocked=true done=true accepted=false
 flag:memory-locket-3 unlocked=false done=false accepted=false
 sceneBool:memory-locket-4 unlocked=true done=true accepted=false
-quest:memory-locket-5 unlocked=false done=false accepted=true
+anyOf:memory-locket-5 unlocked=false done=false accepted=false
+sceneBool:memory-locket-1 unlocked=true done=true accepted=false
+sceneBool:memory-locket-8 unlocked=true done=true accepted=false
 flag:memory-locket-6 unlocked=false done=false accepted=false
 sceneBool:memory-locket-7 unlocked=true done=true accepted=false
-sceneBool:memory-locket-8 unlocked=true done=true accepted=false
 sceneBool:memory-locket-9 unlocked=true done=true accepted=false
 sceneBool:memory-locket-10 unlocked=true done=true accepted=false
 sceneBool:memory-locket-11 unlocked=true done=true accepted=false
@@ -1676,7 +1676,7 @@ quest:egg-gathering unlocked=false done=false accepted=false
 quest:retrieve-squib-jigs unlocked=false done=false accepted=false
 quest:garb-of-the-pilgrims unlocked=false done=false accepted=true
 quest:flexile-spines unlocked=true done=true accepted=false
-quest:volatile-flintbeetles unlocked=false done=false accepted=true
+quest:volatile-flintbeetles unlocked=false done=false accepted=false
 quest:crawbug-clearing-pre unlocked=false done=false accepted=false
 quest:crawbug-clearing unlocked=true done=true accepted=false
 quest:roach-guts unlocked=false done=false accepted=true

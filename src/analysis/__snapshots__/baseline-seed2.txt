@@ -158,14 +158,14 @@ flag:key-bedchamber unlocked=false done=false accepted=false
 sceneBool:key-researcher unlocked=false done=false accepted=false
 anyOf:key-bellhome unlocked=true done=true accepted=false
 anyOf:key-craw-summons unlocked=false done=false accepted=false
-sceneBool:memory-locket-1 unlocked=false done=false accepted=false
 sceneBool:memory-locket-2 unlocked=false done=false accepted=false
 flag:memory-locket-3 unlocked=true done=true accepted=false
 sceneBool:memory-locket-4 unlocked=false done=false accepted=false
-quest:memory-locket-5 unlocked=true done=true accepted=false
+anyOf:memory-locket-5 unlocked=false done=false accepted=false
+sceneBool:memory-locket-1 unlocked=false done=false accepted=false
+sceneBool:memory-locket-8 unlocked=true done=true accepted=false
 flag:memory-locket-6 unlocked=false done=false accepted=false
 sceneBool:memory-locket-7 unlocked=false done=false accepted=false
-sceneBool:memory-locket-8 unlocked=true done=true accepted=false
 sceneBool:memory-locket-9 unlocked=true done=true accepted=false
 sceneBool:memory-locket-10 unlocked=false done=false accepted=false
 sceneBool:memory-locket-11 unlocked=false done=false accepted=false
@@ -365,7 +365,7 @@ materium:materium-mossberry unlocked=true done=true accepted=false
 materium:materium-mossberry-stew unlocked=true done=true accepted=false
 materium:materium-pilgrim-shawl unlocked=true done=true accepted=false
 materium:materium-smeltstone unlocked=true done=true accepted=false
-materium:materium-rock-roller-item unlocked=true done=true accepted=false
+materium:materium-rock-roller-item unlocked=false done=false accepted=false
 materium:materium-tool-metal unlocked=true done=true accepted=false
 materium:materium-common-spine unlocked=false done=false accepted=false
 materium:materium-skull-king-fragment unlocked=false done=false accepted=false
@@ -1676,7 +1676,7 @@ quest:egg-gathering unlocked=false done=false accepted=true
 quest:retrieve-squib-jigs unlocked=true done=true accepted=false
 quest:garb-of-the-pilgrims unlocked=false done=false accepted=false
 quest:flexile-spines unlocked=false done=false accepted=false
-quest:volatile-flintbeetles unlocked=true done=true accepted=false
+quest:volatile-flintbeetles unlocked=false done=false accepted=true
 quest:crawbug-clearing-pre unlocked=false done=false accepted=true
 quest:crawbug-clearing unlocked=false done=false accepted=false
 quest:roach-guts unlocked=true done=true accepted=false

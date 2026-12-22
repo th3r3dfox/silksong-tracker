@@ -95,6 +95,12 @@ const collectableCheck = z.strictObject({
   type: z.literal("collectable"),
 });
 
+/** A wish that has been completed. */
+const questCheck = z.strictObject({
+  flag: z.string(),
+  type: z.literal("quest"),
+});
+
 const itemCheck = z
   .discriminatedUnion("type", [
     flagCheck,
@@ -103,6 +109,7 @@ const itemCheck = z
     sceneVisitedCheck,
     levelCheck,
     collectableCheck,
+    questCheck,
   ])
   .readonly();
 
