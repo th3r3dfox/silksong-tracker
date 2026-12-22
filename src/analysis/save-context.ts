@@ -136,6 +136,13 @@ export function isQuestCompleted(
   return save?.quests.get(quest)?.["IsCompleted"] === true;
 }
 
+export function isQuestAccepted(
+  save: SaveContext | undefined,
+  quest: string,
+): boolean {
+  return save?.quests.get(quest)?.["IsAccepted"] === true;
+}
+
 /** Undefined if the collectable has never been picked up. */
 export function getCollectableAmount(
   save: SaveContext | undefined,

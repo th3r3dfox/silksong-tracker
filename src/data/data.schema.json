@@ -678,6 +678,20 @@
                             },
                             "required": ["flag", "type"],
                             "type": "object"
+                          },
+                          {
+                            "additionalProperties": false,
+                            "properties": {
+                              "flag": {
+                                "type": "string"
+                              },
+                              "type": {
+                                "const": "questAccepted",
+                                "type": "string"
+                              }
+                            },
+                            "required": ["flag", "type"],
+                            "type": "object"
                           }
                         ],
                         "readOnly": true

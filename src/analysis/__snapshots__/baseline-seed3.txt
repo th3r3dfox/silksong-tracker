@@ -1430,7 +1430,7 @@ sceneInt:lever-song-10-shower-lever-2 unlocked=false done=false accepted=false
 sceneBool:lever-song-10-song-lever-side unlocked=true done=true accepted=false
 sceneBool:lever-song-09b-song-lever-side unlocked=true done=true accepted=false
 sceneBool:lever-song-09b-song-lever-side-1 unlocked=false done=false accepted=false
-anyOf:lever-song-27-song-lever-side unlocked=false done=false accepted=false
+anyOf:lever-song-27-song-lever-side unlocked=true done=true accepted=false
 sceneBool:lever-bellway-city-understore-lever unlocked=false done=false accepted=false
 sceneBool:lever-song-20b-song-lever-side unlocked=true done=true accepted=false
 sceneBool:lever-library-09-song-lever-side unlocked=true done=true accepted=false

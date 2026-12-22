@@ -7,6 +7,7 @@ import {
   getSceneValue,
   hasVisited,
   isCarried,
+  isQuestAccepted,
   isQuestCompleted,
   isSceneBoolSet,
   isToolUnlocked,
@@ -167,6 +168,10 @@ function isCheckDone(check: ItemCheck, save: SaveContext | undefined): boolean {
     case "quest": {
       return isQuestCompleted(save, check.flag);
     }
+
+    case "questAccepted": {
+      return isQuestAccepted(save, check.flag);
+    }
   }
 }
 
@@ -216,9 +221,7 @@ function evaluateStatus(
       if (isCheckDone(item, save)) {
         return DONE;
       }
-      return save?.quests.get(item.flag)?.["IsAccepted"] === true
-        ? IN_PROGRESS
-        : MISSING;
+      return isQuestAccepted(save, item.flag) ? IN_PROGRESS : MISSING;
     }
 
     case "journal": {

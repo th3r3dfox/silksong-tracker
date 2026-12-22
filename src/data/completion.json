@@ -17461,9 +17461,13 @@
             {
               "flag": "song_27_opened",
               "type": "flag"
+            },
+            {
+              "flag": "Save City Merchant",
+              "type": "questAccepted"
             }
           ],
-          "description": "Lever in Choral Chambers East to West (Song_27). Hit it to open a gate, lift or shortcut.",
+          "description": "Lever in Choral Chambers East to West (Song_27). Hit it to open a gate, lift or shortcut. Accepting The Wandering Merchant wish also opens the gate.",
           "icon": "completion/Lever.png",
           "id": "lever-song-27-song-lever-side",
           "label": "Lever: Choral Chambers #9",
@@ -17473,7 +17477,6 @@
             "x": 0.4648,
             "y": 0.3223
           },
-          "missable": true,
           "type": "anyOf"
         },
         {

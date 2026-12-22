@@ -101,6 +101,12 @@ const questCheck = z.strictObject({
   type: z.literal("quest"),
 });
 
+/** A wish that has been accepted, whether or not it has been completed. */
+const questAcceptedCheck = z.strictObject({
+  flag: z.string(),
+  type: z.literal("questAccepted"),
+});
+
 const itemCheck = z
   .discriminatedUnion("type", [
     flagCheck,
@@ -110,6 +116,7 @@ const itemCheck = z
     levelCheck,
     collectableCheck,
     questCheck,
+    questAcceptedCheck,
   ])
   .readonly();
 

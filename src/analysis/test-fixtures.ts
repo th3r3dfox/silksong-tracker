@@ -338,6 +338,11 @@ function setItemState(save: SaveBuilder, item: Item, random: () => number) {
 
     case "anyOf": {
       for (const check of item.anyOf) {
+        // The state of the wish is set by its own item.
+        if (check.type === "questAccepted") {
+          continue;
+        }
+
         setItemState(
           save,
           {
