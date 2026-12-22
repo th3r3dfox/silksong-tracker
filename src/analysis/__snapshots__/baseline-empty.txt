@@ -332,6 +332,10 @@ sceneInt:Shardillard_4 unlocked=false done=false accepted=false
 sceneInt:Shardillard_5 unlocked=false done=false accepted=false
 sceneInt:Shardillard_6 unlocked=false done=false accepted=false
 flag:Craggler_1 unlocked=false done=false accepted=false
+sceneBool:Skarrgard_1 unlocked=false done=false accepted=false
+flag:Skarrgard_2 unlocked=false done=false accepted=false
+sceneBool:Skarrgard_3 unlocked=false done=false accepted=false
+sceneBool:Skarrgard_4 unlocked=false done=false accepted=false
 relic:choral-commandment-1 unlocked=false done=false accepted=false
 relic:choral-commandment-2 unlocked=false done=false accepted=false
 relic:choral-commandment-3 unlocked=false done=false accepted=false
