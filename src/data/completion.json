@@ -6914,8 +6914,18 @@
         },
         {
           "act": 1,
+          "anyOf": [
+            {
+              "flag": "Breakable Wall",
+              "scene": "Bone_East_16",
+              "type": "sceneBool"
+            },
+            {
+              "flag": "antMerchantShortcut",
+              "type": "flag"
+            }
+          ],
           "description": "Breakable wall, often hidden. Hit it to open the passage. Room: Far Fields Fort Lower Passage (Bone_East_16).",
-          "flag": "Breakable Wall",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bone-east-16-breakable-wall",
           "label": "Breakable Wall: Far Fields #1",
@@ -6926,13 +6936,22 @@
             "y": 0.7142
           },
           "missable": true,
-          "scene": "Bone_East_16",
-          "type": "sceneBool"
+          "type": "anyOf"
         },
         {
           "act": 1,
+          "anyOf": [
+            {
+              "flag": "Breakable Wall",
+              "scene": "Bone_East_17b",
+              "type": "sceneBool"
+            },
+            {
+              "flag": "antMerchantShortcut",
+              "type": "flag"
+            }
+          ],
           "description": "Breakable wall, often hidden. Hit it to open the passage. Room: Far Fields Fort Flea Rescue (Bone_East_17b).",
-          "flag": "Breakable Wall",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bone-east-17b-breakable-wall",
           "label": "Breakable Wall: Far Fields #2",
@@ -6943,8 +6962,7 @@
             "y": 0.7138
           },
           "missable": true,
-          "scene": "Bone_East_17b",
-          "type": "sceneBool"
+          "type": "anyOf"
         },
         {
           "act": 1,
@@ -7053,8 +7071,18 @@
         },
         {
           "act": 1,
+          "anyOf": [
+            {
+              "flag": "Breakable Wall",
+              "scene": "Dock_03b",
+              "type": "sceneBool"
+            },
+            {
+              "flag": "openedDocksBackEntrance",
+              "type": "flag"
+            }
+          ],
           "description": "Breakable wall, often hidden. Hit it to open the passage. Room: Far Fields Deep Docks Backdoor (Dock_03b).",
-          "flag": "Breakable Wall",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-dock-03b-breakable-wall",
           "label": "Breakable Wall: Far Fields #3",
@@ -7064,8 +7092,7 @@
             "x": 0.6681,
             "y": 0.7435
           },
-          "scene": "Dock_03b",
-          "type": "sceneBool"
+          "type": "anyOf"
         },
         {
           "act": 1,
@@ -9563,18 +9590,6 @@
         },
         {
           "act": 2,
-          "description": "Breakable wall. Hit it until it breaks. Room: Scourer's Fort (Bay_Fort_07).",
-          "flag": "Breakable Wall",
-          "icon": "completion/Breakable_Wall.png",
-          "id": "wall-bay-fort-07-breakable-wall",
-          "label": "Breakable Wall: Scourer's Fort #2",
-          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
-          "mapCategory": "breakable-walls",
-          "scene": "Bay_Fort_07",
-          "type": "sceneBool"
-        },
-        {
-          "act": 2,
           "description": "One-way wall. It can only be opened from one side, usually as a shortcut back. Room: Scourer's Fort (Bay_Fort_08).",
           "flag": "One Way Wall",
           "icon": "completion/Breakable_Wall.png",
@@ -9623,23 +9638,11 @@
         },
         {
           "act": 2,
-          "description": "Breakable wall. Hit it until it breaks. Room: Undersea (Bay_Island_Basement).",
-          "flag": "Breakable Wall",
-          "icon": "completion/Breakable_Wall.png",
-          "id": "wall-bay-island-basement-breakable-wall",
-          "label": "Breakable Wall: Undersea #1",
-          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
-          "mapCategory": "breakable-walls",
-          "scene": "Bay_Island_Basement",
-          "type": "sceneBool"
-        },
-        {
-          "act": 2,
           "description": "Breakable wall. Hit it until it breaks. Room: Undersea (Bay_Island_Twins).",
           "flag": "Breakable Wall",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bay-island-twins-breakable-wall",
-          "label": "Breakable Wall: Undersea #2",
+          "label": "Breakable Wall: Undersea #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "breakable-walls",
           "scene": "Bay_Island_Twins",
@@ -9675,7 +9678,7 @@
           "flag": "Breakable Wall",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bay-mansion-interior-breakable-wall",
-          "label": "Breakable Wall: Undersea #3",
+          "label": "Breakable Wall: Undersea #2",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "breakable-walls",
           "scene": "Bay_Mansion_Interior",
@@ -9819,7 +9822,7 @@
           "flag": "Breakable Wall A",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bay-ship-08-breakable-wall-a",
-          "label": "Breakable Wall: Undersea #4",
+          "label": "Breakable Wall: Undersea #3",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "breakable-walls",
           "scene": "Bay_Ship_08",
@@ -9831,7 +9834,7 @@
           "flag": "Breakable Wall B",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bay-ship-08-breakable-wall-b",
-          "label": "Breakable Wall: Undersea #5",
+          "label": "Breakable Wall: Undersea #4",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "breakable-walls",
           "scene": "Bay_Ship_08",
@@ -10201,8 +10204,18 @@
         },
         {
           "act": 1,
+          "anyOf": [
+            {
+              "flag": "explode_wall (7) - boneEast07_openedMidRoof",
+              "scene": "Bone_East_07",
+              "type": "sceneBool"
+            },
+            {
+              "flag": "boneEast07_openedMidRoof",
+              "type": "flag"
+            }
+          ],
           "description": "Blast rock wall. Hit it and step back: it explodes after a moment. Some can only be broken from one side. Room: Far Fields Wind Shaft (Bone_East_07).",
-          "flag": "explode_wall (7) - boneEast07_openedMidRoof",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bone-east-07-explode-wall-7-boneeast07-openedmidroof",
           "label": "Blast Rock: Far Fields #20",
@@ -10212,8 +10225,7 @@
             "x": 0.6793,
             "y": 0.7027
           },
-          "scene": "Bone_East_07",
-          "type": "sceneBool"
+          "type": "anyOf"
         },
         {
           "act": 1,
@@ -17440,8 +17452,18 @@
         },
         {
           "act": 2,
+          "anyOf": [
+            {
+              "flag": "Song_lever_side",
+              "scene": "Song_27",
+              "type": "sceneBool"
+            },
+            {
+              "flag": "song_27_opened",
+              "type": "flag"
+            }
+          ],
           "description": "Lever in Choral Chambers East to West (Song_27). Hit it to open a gate, lift or shortcut.",
-          "flag": "Song_lever_side",
           "icon": "completion/Lever.png",
           "id": "lever-song-27-song-lever-side",
           "label": "Lever: Choral Chambers #9",
@@ -17452,8 +17474,7 @@
             "y": 0.3223
           },
           "missable": true,
-          "scene": "Song_27",
-          "type": "sceneBool"
+          "type": "anyOf"
         },
         {
           "act": 2,

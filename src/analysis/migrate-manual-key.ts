@@ -28,8 +28,28 @@ export const RENAMED_ITEM_KEYS: ReadonlyMap<string, string> = new Map([
     "sceneBool:arena-bay-island-test-battle-scene",
     "flag:arena-bay-crashed-airship",
   ],
+  [
+    "sceneBool:lever-song-27-song-lever-side",
+    "anyOf:lever-song-27-song-lever-side",
+  ],
   ["sceneBool:Void_Mass_47", "anyOf:Void_Mass_47"],
   ["sceneBool:Void_Mass_48", "anyOf:Void_Mass_48"],
+  [
+    "sceneBool:wall-bone-east-07-explode-wall-7-boneeast07-openedmidroof",
+    "anyOf:wall-bone-east-07-explode-wall-7-boneeast07-openedmidroof",
+  ],
+  [
+    "sceneBool:wall-bone-east-16-breakable-wall",
+    "anyOf:wall-bone-east-16-breakable-wall",
+  ],
+  [
+    "sceneBool:wall-bone-east-17b-breakable-wall",
+    "anyOf:wall-bone-east-17b-breakable-wall",
+  ],
+  [
+    "sceneBool:wall-dock-03b-breakable-wall",
+    "anyOf:wall-dock-03b-breakable-wall",
+  ],
   ["sceneVisited:scene-bone-atlas", "sceneVisited:scene-bone-atla"],
   ["sceneVisited:scene-cradle-tub-hub", "sceneVisited:scene-cradle-tube-hub"],
   [
