@@ -1470,7 +1470,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 2,
+          "act": 1,
           "description": "The Cradle, below the Terminus.",
           "flag": "Silk Grub Large Cocoon",
           "icon": "completion/Silkeater.png",
@@ -1864,7 +1864,7 @@
           "type": "flag"
         },
         {
-          "act": 2,
+          "act": 1,
           "area": "Choral Chambers",
           "description": "Obtained from a map machine.",
           "flag": "HasHallsMap",
@@ -1880,7 +1880,7 @@
           "type": "flag"
         },
         {
-          "act": 2,
+          "act": 1,
           "area": "Choral Chambers",
           "description": "Obtained from a map machine.",
           "flag": "HasHallsMap",
@@ -2072,7 +2072,7 @@
           "type": "flag"
         },
         {
-          "act": 2,
+          "act": 1,
           "description": "Sold by Shakra. Marks the mysterious transport tubes of Pharloom.",
           "flag": "hasPinTube",
           "icon": "completion/Ventrica_Pins.png",
@@ -2198,7 +2198,7 @@
           "type": "flag"
         },
         {
-          "act": 2,
+          "act": 1,
           "description": "Unlocked after paying Rosaries.",
           "flag": "UnlockedCityStation",
           "icon": "completion/Bellways.png",
@@ -2274,7 +2274,7 @@
           "type": "flag"
         },
         {
-          "act": 2,
+          "act": 1,
           "description": "Unlocked after paying Rosaries.",
           "flag": "UnlockedCityBellwayTube",
           "icon": "completion/Tubeways(ventrica)Map.png",
@@ -2324,7 +2324,7 @@
           "type": "flag"
         },
         {
-          "act": 2,
+          "act": 1,
           "description": "Does not have to be unlocked. Counts as done once Hornet has visited it.",
           "icon": "completion/Tubeways(ventrica)Map.png",
           "id": "tube-terminus",
@@ -9372,7 +9372,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 2,
+          "act": 1,
           "description": "Breakable wall, often hidden. Hit it to open the passage. Room: Terminus Ventrica (Tube_Hub).",
           "flag": "Breakable Wall",
           "icon": "completion/Breakable_Wall.png",
@@ -15391,7 +15391,7 @@
           "type": "sceneInt"
         },
         {
-          "act": 2,
+          "act": 1,
           "description": "Shell shard deposit in Underworks Exhaust Organ Transit (Library_12). Hit it until it stops dropping shell shards.",
           "flag": "Shell Shard Fossil Tiny Egg",
           "icon": "completion/Shards_large.png",
@@ -15408,7 +15408,7 @@
           "type": "sceneInt"
         },
         {
-          "act": 2,
+          "act": 1,
           "description": "Shell shard deposit in Underworks Exhaust Organ Transit (Library_12). Hit it until it stops dropping shell shards.",
           "flag": "Shell Shard Fossil Tiny Front",
           "icon": "completion/Shards_large.png",
@@ -17477,7 +17477,7 @@
           "type": "anyOf"
         },
         {
-          "act": 2,
+          "act": 1,
           "description": "Lever in Grand Bellway (Bellway_City). Hit it to open a gate, lift or shortcut.",
           "flag": "Understore Lever",
           "icon": "completion/Lever.png",
@@ -20046,7 +20046,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 2,
+          "act": 1,
           "description": "Large silk grub cocoon in Terminus Ventrica (Tube_Hub). Break it open.",
           "flag": "Silk Grub Large Cocoon",
           "icon": "completion/Silk_Cocoon.png",
@@ -20062,7 +20062,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 2,
+          "act": 1,
           "description": "Small silk grub cocoon in Terminus Ventrica (Tube_Hub). Break it open.",
           "flag": "Silk Grub Small Cocoon 2",
           "icon": "completion/Silk_Cocoon.png",

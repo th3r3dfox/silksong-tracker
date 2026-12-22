@@ -5185,7 +5185,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 2,
+          "act": 1,
           "description": "Area: Choral Chambers.",
           "icon": "scenes/choralchambers/Bellway_City.png",
           "id": "scene-choralchamb-bellwaycity",
@@ -6477,7 +6477,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 2,
+          "act": 1,
           "description": "Area: Underworks.",
           "icon": "scenes/underworks/Library_11.png",
           "id": "scene-underworks-Library_11",
@@ -6492,7 +6492,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 2,
+          "act": 1,
           "description": "Area: Underworks.",
           "icon": "scenes/underworks/Library_12.png",
           "id": "scene-underworks-Library_12",
@@ -8354,7 +8354,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 2,
+          "act": 1,
           "description": "Area: The Cradle.",
           "icon": "scenes/cradle/Tube_Hub.png",
           "id": "scene-cradle-tube-hub",
