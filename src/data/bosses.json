@@ -313,7 +313,7 @@
         {
           "act": 1,
           "area": "Moss Grotto",
-          "description": "Moss Mother is found in the Ruined Chapel, a sub-area of the Moss Grotto, and in a hidden section of Weavenest Atla. One can also be found within Moss Grotto itself, corrupted by Void in Act 3.",
+          "description": "Moss Mother is found in the Ruined Chapel, a sub-area of the Moss Grotto.",
           "flag": "defeatedMossMother",
           "icon": "boss/Moss_Mother.png",
           "id": "moss_mother",
@@ -737,6 +737,23 @@
           "type": "journal"
         },
         {
+          "act": 1,
+          "area": "Weavenest Atla",
+          "description": "A pair of Moss Mothers is fought in a hidden section on the west side of Weavenest Atla (Weave_03). They guard the Weavelight.",
+          "flag": "Boss Scene",
+          "icon": "boss/Moss_Mother.png",
+          "id": "moss_mother_duo",
+          "label": "Moss Mother Duo",
+          "link": "https://hollowknight.wiki/w/Moss_Mother",
+          "mapCategory": "variants-boss",
+          "mapViewer": {
+            "x": 0.1745,
+            "y": 0.765
+          },
+          "scene": "Weave_03",
+          "type": "sceneBool"
+        },
+        {
           "act": 2,
           "area": "Sands of Karak",
           "description": "The Raging Conchfly boss can be found in the northwest area of the Sands of Karak.",
@@ -767,6 +784,23 @@
             "y": 0.331
           },
           "type": "flag"
+        },
+        {
+          "act": 3,
+          "area": "Moss Grotto",
+          "description": "A Moss Mother that has been corrupted by the Void. Found on the west side of Moss Grotto (Tut_02) in Act 3.",
+          "flag": "Mossbone Mother Ambient",
+          "icon": "boss/Moss_Mother.png",
+          "id": "moss_mother_void",
+          "label": "Void Moss Mother",
+          "link": "https://hollowknight.wiki/w/Moss_Mother",
+          "mapCategory": "variants-boss",
+          "mapViewer": {
+            "x": 0.1927,
+            "y": 0.76
+          },
+          "scene": "Tut_02",
+          "type": "sceneBool"
         }
       ],
       "label": "Boss Variants"

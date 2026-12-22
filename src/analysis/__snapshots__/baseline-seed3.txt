@@ -268,8 +268,10 @@ journal:captain_blueblood unlocked=true done=true accepted=false
 flag:clover_dancers unlocked=true done=true accepted=false
 flag:lost_garmond unlocked=false done=false accepted=false
 journal:lost_lace unlocked=true done=true accepted=false
+sceneBool:moss_mother_duo unlocked=true done=true accepted=false
 flag:raging_conchfly unlocked=false done=false accepted=false
 flag:tormented_trobbio unlocked=false done=false accepted=false
+sceneBool:moss_mother_void unlocked=true done=true accepted=false
 flag:Rhinogrund-1 unlocked=true done=true accepted=false
 sceneBool:Rhinogrund-2 unlocked=false done=false accepted=false
 sceneBool:Rhinogrund-3 unlocked=false done=false accepted=false
@@ -329,6 +331,7 @@ sceneInt:Shardillard_3 unlocked=false done=false accepted=false
 sceneInt:Shardillard_4 unlocked=false done=false accepted=false
 sceneInt:Shardillard_5 unlocked=false done=false accepted=false
 sceneInt:Shardillard_6 unlocked=false done=false accepted=false
+flag:Craggler_1 unlocked=false done=false accepted=false
 relic:choral-commandment-1 unlocked=false done=false accepted=false
 relic:choral-commandment-2 unlocked=false done=false accepted=false
 relic:choral-commandment-3 unlocked=false done=false accepted=false

@@ -1002,6 +1002,28 @@
         }
       ],
       "label": "Shardillard"
+    },
+    {
+      "description": "Thick-plated scuttler that prefers high places.",
+      "items": [
+        {
+          "act": 1,
+          "area": "Wormways",
+          "description": "Wormways: Hanging from the ceiling of a long hallway (Crawl_04). Drops a Beast Shard.",
+          "flag": "roofCrabDefeated",
+          "icon": "mini-bosses/Craggler.png",
+          "id": "Craggler_1",
+          "label": "Kill #1",
+          "link": "https://hollowknight.wiki/w/Craggler",
+          "mapCategory": "craggler",
+          "mapViewer": {
+            "x": 0.176,
+            "y": 0.673
+          },
+          "type": "flag"
+        }
+      ],
+      "label": "Craggler"
     }
   ]
 }
