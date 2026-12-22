@@ -9062,16 +9062,6 @@
         {
           "act": 2,
           "description": "Area: Scourer's Fort.",
-          "icon": "scenes/scourersfort/Bay_Fort_01.png",
-          "id": "scene-scourers-fort-bayfort01b",
-          "label": "Scourer's Fort (Bay_Fort_01b)",
-          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
-          "scene": "Bay_Fort_01b",
-          "type": "sceneVisited"
-        },
-        {
-          "act": 2,
-          "description": "Area: Scourer's Fort.",
           "icon": "scenes/scourersfort/Bay_Fort_02.png",
           "id": "scene-scourers-fort-bayfort02",
           "label": "Scourer's Fort (Bay_Fort_02)",

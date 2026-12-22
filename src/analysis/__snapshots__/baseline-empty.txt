@@ -996,8 +996,6 @@ sceneBool:wall-cog-10-destroyed-plank-wall-cluster-metal-1 unlocked=false done=f
 sceneBool:wall-cog-10-destroyed-plank-wall-cluster-metal-2 unlocked=false done=false accepted=false
 sceneBool:wall-cradle-02-breakable-blocker-struts unlocked=false done=false accepted=false
 sceneBool:wall-cradle-destroyed-challenge-bench-plank-wall-cluster unlocked=false done=false accepted=false
-sceneBool:wall-dock-03c-breakable-wall-silhouette unlocked=false done=false accepted=false
-sceneBool:wall-dock-03d-breakable-wall-silhouette unlocked=false done=false accepted=false
 sceneBool:wall-dust-11-breakable-wall unlocked=false done=false accepted=false
 sceneBool:wall-dust-12-break-wall-dustpen-cage unlocked=false done=false accepted=false
 sceneBool:wall-greymoor-16-greystore-floor-shortcut-1 unlocked=false done=false accepted=false
@@ -1596,10 +1594,6 @@ sceneBool:silk-cocoon-song-09b-silk-grub-large-cocoon unlocked=false done=false 
 sceneBool:silk-cocoon-song-09b-silk-grub-small-cocoon-2 unlocked=false done=false accepted=false
 sceneBool:silk-cocoon-song-24-silk-grub-large-cocoon unlocked=false done=false accepted=false
 sceneBool:silk-cocoon-song-24-silk-grub-small-cocoon-1 unlocked=false done=false accepted=false
-sceneBool:silk-cocoon-under-20-silk-grub-large-cocoon unlocked=false done=false accepted=false
-sceneBool:silk-cocoon-under-20-silk-grub-small-cocoon-1 unlocked=false done=false accepted=false
-sceneBool:silk-cocoon-under-20-silk-grub-small-cocoon-1-1 unlocked=false done=false accepted=false
-sceneBool:silk-cocoon-under-20-silk-grub-small-cocoon-2 unlocked=false done=false accepted=false
 sceneBool:silk-cocoon-ward-04-silk-grub-large-cocoon unlocked=false done=false accepted=false
 sceneBool:silk-cocoon-ward-04-silk-grub-small-cocoon-1 unlocked=false done=false accepted=false
 sceneBool:silk-cocoon-ward-04-silk-grub-small-cocoon-1-1 unlocked=false done=false accepted=false
@@ -2606,7 +2600,6 @@ sceneVisited:scene-drowned-depths-baycave11 unlocked=false done=false accepted=f
 sceneVisited:scene-drowned-depths-baycave12 unlocked=false done=false accepted=false
 sceneVisited:scene-drowned-depths-baycavesub unlocked=false done=false accepted=false
 sceneVisited:scene-scourers-fort-bayfort01 unlocked=false done=false accepted=false
-sceneVisited:scene-scourers-fort-bayfort01b unlocked=false done=false accepted=false
 sceneVisited:scene-scourers-fort-bayfort02 unlocked=false done=false accepted=false
 sceneVisited:scene-scourers-fort-bayfort03 unlocked=false done=false accepted=false
 sceneVisited:scene-scourers-fort-bayfort04 unlocked=false done=false accepted=false

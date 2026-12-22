@@ -10382,38 +10382,6 @@
         },
         {
           "act": 1,
-          "description": "Breakable wall. Hit it until it breaks. Room: Deep Docks Chains Lower East (Dock_03c).",
-          "flag": "Breakable Wall_Silhouette",
-          "icon": "completion/Breakable_Wall.png",
-          "id": "wall-dock-03c-breakable-wall-silhouette",
-          "label": "Breakable Wall: Deep Docks #5",
-          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
-          "mapCategory": "breakable-walls",
-          "mapViewer": {
-            "x": 0.6658,
-            "y": 0.7425
-          },
-          "scene": "Dock_03c",
-          "type": "sceneBool"
-        },
-        {
-          "act": 1,
-          "description": "Breakable wall. Hit it until it breaks. Room: Deep Docks (Dock_03d).",
-          "flag": "Breakable Wall_Silhouette",
-          "icon": "completion/Breakable_Wall.png",
-          "id": "wall-dock-03d-breakable-wall-silhouette",
-          "label": "Breakable Wall: Deep Docks #6",
-          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
-          "mapCategory": "breakable-walls",
-          "mapViewer": {
-            "x": 0.6636,
-            "y": 0.7381
-          },
-          "scene": "Dock_03d",
-          "type": "sceneBool"
-        },
-        {
-          "act": 1,
           "description": "Breakable wall. Hit it until it breaks. Room: Sinner's Road Styx Room (Dust_11).",
           "flag": "Breakable Wall",
           "icon": "completion/Breakable_Wall.png",
@@ -20032,70 +20000,6 @@
             "y": 0.3483
           },
           "scene": "Song_24",
-          "type": "sceneBool"
-        },
-        {
-          "act": 2,
-          "description": "Large silk grub cocoon in Chapel of the Architect (Under_20). Break it open.",
-          "flag": "Silk Grub Large Cocoon",
-          "icon": "completion/Silk_Cocoon.png",
-          "id": "silk-cocoon-under-20-silk-grub-large-cocoon",
-          "label": "Silk Grub Cocoon: Underworks #1",
-          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
-          "mapCategory": "silk-grub-cocoons",
-          "mapViewer": {
-            "x": 0.515,
-            "y": 0.407
-          },
-          "scene": "Under_20",
-          "type": "sceneBool"
-        },
-        {
-          "act": 2,
-          "description": "Small silk grub cocoon in Chapel of the Architect (Under_20). Break it open.",
-          "flag": "Silk Grub Small Cocoon 1",
-          "icon": "completion/Silk_Cocoon.png",
-          "id": "silk-cocoon-under-20-silk-grub-small-cocoon-1",
-          "label": "Silk Grub Cocoon: Underworks #2",
-          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
-          "mapCategory": "silk-grub-cocoons",
-          "mapViewer": {
-            "x": 0.515,
-            "y": 0.407
-          },
-          "scene": "Under_20",
-          "type": "sceneBool"
-        },
-        {
-          "act": 2,
-          "description": "Small silk grub cocoon in Chapel of the Architect (Under_20). Break it open.",
-          "flag": "Silk Grub Small Cocoon 1 (1)",
-          "icon": "completion/Silk_Cocoon.png",
-          "id": "silk-cocoon-under-20-silk-grub-small-cocoon-1-1",
-          "label": "Silk Grub Cocoon: Underworks #3",
-          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
-          "mapCategory": "silk-grub-cocoons",
-          "mapViewer": {
-            "x": 0.515,
-            "y": 0.407
-          },
-          "scene": "Under_20",
-          "type": "sceneBool"
-        },
-        {
-          "act": 2,
-          "description": "Small silk grub cocoon in Chapel of the Architect (Under_20). Break it open.",
-          "flag": "Silk Grub Small Cocoon 2",
-          "icon": "completion/Silk_Cocoon.png",
-          "id": "silk-cocoon-under-20-silk-grub-small-cocoon-2",
-          "label": "Silk Grub Cocoon: Underworks #4",
-          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
-          "mapCategory": "silk-grub-cocoons",
-          "mapViewer": {
-            "x": 0.515,
-            "y": 0.407
-          },
-          "scene": "Under_20",
           "type": "sceneBool"
         },
         {
