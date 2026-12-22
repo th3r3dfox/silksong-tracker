@@ -418,6 +418,9 @@
   "Progressive Needle Upgrade": {
     "playerDataInt": "nailUpgrades"
   },
+  "Progressive Seafarer Crest": {
+    "items": ["tool:crest-seafarer"]
+  },
   "Progressive Silkheart": {
     "playerDataInt": "silkRegenMax"
   },
@@ -454,21 +457,6 @@
   "Relic: Choral Commandment (Western Whiteward)": {
     "items": ["relic:choral-commandment-2"]
   },
-  "Relic: Psalm Cylinder (East Whispering Vaults)": {
-    "items": ["relic:psalm-cylinder-vaults"]
-  },
-  "Relic: Psalm Cylinder (Grindle)": {
-    "items": ["relic:psalm-cylinder-grindle"]
-  },
-  "Relic: Psalm Cylinder (High Halls)": {
-    "items": ["relic:psalm-cylinder-high-halls"]
-  },
-  "Relic: Psalm Cylinder (Underworks)": {
-    "items": ["relic:psalm-cylinder-underworks"]
-  },
-  "Relic: Psalm Cylinder (Vaultkeeper Cardinius)": {
-    "items": ["relic:psalm-cylinder-vaultkeeper"]
-  },
   "Relic: Rune Harp (High Halls)": {
     "items": ["relic:rune-harp-3"]
   },
@@ -477,9 +465,6 @@
   },
   "Relic: Rune Harp (Weavenest Cindril)": {
     "items": ["relic:rune-harp-2"]
-  },
-  "Relic: Sacred Cylinder": {
-    "items": ["relic:sacred-cylinder"]
   },
   "Relic: Weaver Effigy (Atla, The Slab)": {
     "items": ["relic:weaver-effigy-3"]
