@@ -1,4 +1,6 @@
 import { getItemResultIn } from "../analysis/analyze-save.ts";
+import { isExcludedByGroup } from "../analysis/category.ts";
+import { ALL_ITEMS, getItemKey } from "../analysis/items.ts";
 import { getActiveAnalysis } from "../app/active-analysis.ts";
 import {
   createElement,
@@ -7,6 +9,7 @@ import {
   lazyHTMLElement,
   whenImageLoaded,
 } from "../app/elements.ts";
+import { getActiveOutOfReachKeys } from "../app/out-of-reach.ts";
 import { getAssetSrc, getPositionMap, getWorldMapSrc } from "../asset-paths.ts";
 import type {
   ImageArea,
@@ -15,6 +18,7 @@ import type {
   SecretArea,
 } from "../types/Item.ts";
 import { markAsItemIcon } from "./icon-fallback.ts";
+import { getItemStatuses } from "./item-statuses.ts";
 import { createMapPin } from "./map-pin.ts";
 import { initModal, showModal } from "./modal.ts";
 import { attachPanZoom } from "./pan-zoom.ts";
@@ -194,6 +198,13 @@ function createMapEmbed(mapSrc: string): HTMLElement {
   return createElement("div", "info-map-wrapper", loadingOverlay, iframe);
 }
 
+function isOutOfReach(item: Item): boolean {
+  return (
+    getActiveOutOfReachKeys()?.has(getItemKey(item)) === true
+    && !isExcludedByGroup(getActiveAnalysis(), item, ALL_ITEMS)
+  );
+}
+
 export function showItemModal(item: Item): void {
   const pinIconSrc = getAssetSrc(item.icon);
   const children: Array<Node | string> = [
@@ -226,11 +237,12 @@ export function showItemModal(item: Item): void {
     }
   }
 
-  if (item.missable === true) {
-    children.push(createExtra("Missable", "Can be permanently lost"));
-  }
-
-  children.push(...createSecretAreas(item));
+  children.push(
+    ...getItemStatuses(item, isOutOfReach(item)).map(({ label, description }) =>
+      createExtra(label, description),
+    ),
+    ...createSecretAreas(item),
+  );
 
   if (item.type === "collectable" && item.use !== undefined) {
     children.push(createExtra("Use", item.use));

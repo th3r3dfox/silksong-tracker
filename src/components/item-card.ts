@@ -1,14 +1,11 @@
 import type { CategoryCard } from "../analysis/category.ts";
-import { COMPLETION_PERCENTS } from "../analysis/completion.ts";
-import { isToolUpgrade } from "../analysis/items.ts";
 import { createElement, createIcon } from "../app/elements.ts";
 import { getAssetSrc } from "../asset-paths.ts";
-import { formatPercent } from "../strings.ts";
 import { ACT_ROMAN_NUMERALS } from "../types/Act.ts";
-import type { Category } from "../types/Category.ts";
 import type { Item } from "../types/Item.ts";
 import { markAsItemIcon } from "./icon-fallback.ts";
 import { showItemModal } from "./item-modal.ts";
+import { getItemStatuses } from "./item-statuses.ts";
 
 const LOCKED_ICON_SRC = getAssetSrc("icons/locked.png");
 
@@ -32,13 +29,6 @@ const cardData = new WeakMap<Element, CardData>();
 /** Each state is also the CSS class of the card. Only locked cards hide the item icon. */
 type CardState = "done" | "accepted" | "unobtainable" | "unlocked" | "locked";
 
-function getCompletionTooltip(category: Category, percent: number): string {
-  const needed = category.completionItemsNeeded;
-  return needed === undefined
-    ? "Adds to the in-game completion percentage"
-    : `Every ${needed} add ${formatPercent(percent * needed)} to the in-game completion percentage`;
-}
-
 function getCardState(
   { result, excludedByGroup }: CategoryCard,
   { spoilerOn }: CardOptions,
@@ -53,16 +43,6 @@ function getCardState(
     return "accepted";
   }
   return spoilerOn ? "unlocked" : "locked";
-}
-
-function createBadge(
-  className: string,
-  content: Node | string,
-  title: string,
-): HTMLSpanElement {
-  const badge = createElement("span", className, content);
-  badge.title = title;
-  return badge;
 }
 
 function createInfoButton(item: Item): HTMLButtonElement {
@@ -82,60 +62,13 @@ function createBadges({
   item,
   outOfReach,
 }: CategoryCard): readonly HTMLSpanElement[] {
-  const badges: HTMLSpanElement[] = [];
-
-  if (isToolUpgrade(item)) {
-    badges.push(
-      createBadge(
-        "upgrade-icon",
-        createIcon("fa-arrow-up"),
-        "Upgrade of another tool",
-      ),
-    );
-  }
-
-  if (item.group !== undefined) {
-    badges.push(
-      createBadge(
-        "exclusive-icon",
-        createIcon("fa-code-branch"),
-        "Mutually exclusive item - only one of these can be obtained",
-      ),
-    );
-  }
-
-  if (item.missable === true) {
-    badges.push(
-      createBadge(
-        "missable-icon",
-        "!",
-        "Missable item - can be permanently lost",
-      ),
-    );
-  }
-
-  if (outOfReach) {
-    badges.push(
-      createBadge(
-        "out-of-reach-icon",
-        createIcon("fa-lock"),
-        "Out of reach - cannot be reached yet with the abilities and items you have (no tricks or glitches)",
-      ),
-    );
-  }
-
-  const completion = COMPLETION_PERCENTS.get(item);
-  if (completion !== undefined) {
-    badges.push(
-      createBadge(
-        "card-pill completion-percent",
-        `+${formatPercent(completion.percent)}`,
-        getCompletionTooltip(completion.category, completion.percent),
-      ),
-    );
-  }
-
-  return badges;
+  return getItemStatuses(item, outOfReach).map(
+    ({ badgeClass, badge, label, description }) => {
+      const span = createElement("span", badgeClass, badge);
+      span.title = `${label}: ${description}`;
+      return span;
+    },
+  );
 }
 
 export function createItemCard(

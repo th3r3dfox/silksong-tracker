@@ -54,6 +54,21 @@ export function getCategoryCompletionIn(
       );
 }
 
+/** Only one item of a group can be obtained, so the others are left out once one is. */
+export function isExcludedByGroup(
+  analysis: SaveAnalysis | undefined,
+  item: Item,
+  items: readonly Item[],
+): boolean {
+  return (
+    item.group !== undefined
+    && !isObtainedIn(analysis, item)
+    && items.some(
+      (other) => other.group === item.group && isObtainedIn(analysis, other),
+    )
+  );
+}
+
 /**
  * Applies the filters to a category and counts its progress. `analysis` is undefined when there is
  * no progress to show (no save and not in manual mode).
@@ -67,14 +82,6 @@ export function getCategoryView(
     categoryItems.filter((item) => isObtainedIn(analysis, item)),
   );
 
-  // Groups are taken from the whole category, so that an item hidden by the act filter still
-  // excludes the other items of its group.
-  const obtainedGroups = new Set(
-    [...obtainedItems]
-      .map((item) => item.group)
-      .filter((group) => group !== undefined),
-  );
-
   const shown = categoryItems
     .filter(
       (item) =>
@@ -82,18 +89,13 @@ export function getCategoryView(
         && (options.area === undefined || getItemArea(item) === options.area)
         && matchesMode(analysis, item),
     )
-    .map((item) => {
-      const obtained = obtainedItems.has(item);
-      return {
-        // Only one item of a group can be obtained, so the others are left out once one is.
-        excludedByGroup:
-          item.group !== undefined
-          && obtainedGroups.has(item.group)
-          && !obtained,
-        item,
-        obtained,
-      };
-    })
+    .map((item) => ({
+      // Checked against the whole category, so that an item hidden by the act filter still excludes
+      // the other items of its group.
+      excludedByGroup: isExcludedByGroup(analysis, item, categoryItems),
+      item,
+      obtained: obtainedItems.has(item),
+    }))
     .filter(
       ({ excludedByGroup, obtained }) =>
         !options.showMissingOnly || (!obtained && !excludedByGroup),

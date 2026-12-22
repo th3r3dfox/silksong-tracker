@@ -1,7 +1,7 @@
 import { describe, expect, test } from "vitest";
 import { ACTS } from "../types/Act.ts";
 import { matchesMode } from "./analyze-save.ts";
-import { getCategoryView } from "./category.ts";
+import { getCategoryView, isExcludedByGroup } from "./category.ts";
 import { analysisWith, flagItem } from "./test-fixtures.ts";
 
 const ALL_ACTS = {
@@ -99,6 +99,15 @@ describe("getCategoryView", () => {
         false,
         true,
       ]);
+    });
+
+    test("exclude only the other items of an obtained group", () => {
+      const items = [first, second, a];
+      const firstDone = analysisWith([[first, "done"]]);
+      expect(
+        items.filter((item) => isExcludedByGroup(firstDone, item, items)),
+      ).toStrictEqual([second]);
+      expect(isExcludedByGroup(undefined, second, items)).toBe(false);
     });
 
     test("leave the other items of an obtained group out of the total", () => {
