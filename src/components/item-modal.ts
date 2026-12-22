@@ -226,6 +226,10 @@ export function showItemModal(item: Item): void {
     }
   }
 
+  if (item.missable === true) {
+    children.push(createExtra("Missable", "Can be permanently lost"));
+  }
+
   children.push(...createSecretAreas(item));
 
   if (item.type === "collectable" && item.use !== undefined) {
