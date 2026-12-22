@@ -16,9 +16,12 @@ export const RENAMED_LABELED_KEYS: ReadonlyMap<string, string> = new Map([
   ["tool:blue-druids-eye:Druid's Eyes", "tool:blue-druids-eyes"],
 ]);
 
-/** Old keys, without a label, of items whose ID was misspelled. */
+/** Old keys, without a label, of items whose ID was misspelled or whose type has changed. */
 export const RENAMED_ITEM_KEYS: ReadonlyMap<string, string> = new Map([
+  ["flag:Void_Mass_47", "anyOf:Void_Mass_47"],
   ["quest:delivery-songclade-supplies", "quest:delivery-songclave-supplies"],
+  ["sceneBool:Void_Mass_47", "anyOf:Void_Mass_47"],
+  ["sceneBool:Void_Mass_48", "anyOf:Void_Mass_48"],
   ["sceneVisited:scene-bone-atlas", "sceneVisited:scene-bone-atla"],
   ["sceneVisited:scene-cradle-tub-hub", "sceneVisited:scene-cradle-tube-hub"],
   [

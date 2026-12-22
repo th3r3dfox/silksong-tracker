@@ -57,6 +57,19 @@ function createSaveWith(
   };
 }
 
+describe("Void Masses of the silk farm", () => {
+  // The game resets their scene flags when the room is entered again.
+  test("are done when only the flag of their battle is set", () => {
+    const save = createSaveContext(
+      createSaveWith({ silkFarmAbyssCoresCleared: true }),
+    );
+    for (const id of ["Void_Mass_47", "Void_Mass_48"]) {
+      const voidMass = findItem("anyOf", (item) => item.id === id);
+      expect(evaluateItem(voidMass, save).status).toBe("done");
+    }
+  });
+});
+
 describe("secret area that only exists in Steel Soul Mode", () => {
   const room = findItem(
     "sceneVisited",

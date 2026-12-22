@@ -836,8 +836,18 @@
         },
         {
           "act": 3,
+          "anyOf": [
+            {
+              "flag": "Black_Thread_Core",
+              "scene": "Dust_11",
+              "type": "sceneBool"
+            },
+            {
+              "flag": "silkFarmAbyssCoresCleared",
+              "type": "flag"
+            }
+          ],
           "description": "Sinner's Road.",
-          "flag": "Black_Thread_Core",
           "icon": "mini-bosses/Void_Mass.png",
           "id": "Void_Mass_47",
           "label": "Kill #46",
@@ -848,13 +858,22 @@
             "y": 0.508
           },
           "mode": "normal",
-          "scene": "Dust_11",
-          "type": "sceneBool"
+          "type": "anyOf"
         },
         {
           "act": 3,
+          "anyOf": [
+            {
+              "flag": "Black_Thread_Core (1)",
+              "scene": "Dust_11",
+              "type": "sceneBool"
+            },
+            {
+              "flag": "silkFarmAbyssCoresCleared",
+              "type": "flag"
+            }
+          ],
           "description": "Sinner's Road.",
-          "flag": "Black_Thread_Core (1)",
           "icon": "mini-bosses/Void_Mass.png",
           "id": "Void_Mass_48",
           "label": "Kill #47",
@@ -865,8 +884,7 @@
             "y": 0.508
           },
           "mode": "normal",
-          "scene": "Dust_11",
-          "type": "sceneBool"
+          "type": "anyOf"
         }
       ],
       "label": "Void Masses"

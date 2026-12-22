@@ -319,8 +319,8 @@ sceneBool:Void_Mass_43 unlocked=false done=false accepted=false
 sceneBool:Void_Mass_44 unlocked=false done=false accepted=false
 sceneBool:Void_Mass_45 unlocked=false done=false accepted=false
 sceneBool:Void_Mass_46 unlocked=false done=false accepted=false
-sceneBool:Void_Mass_47 unlocked=false done=false accepted=false
-sceneBool:Void_Mass_48 unlocked=false done=false accepted=false
+anyOf:Void_Mass_47 unlocked=true done=true accepted=false
+anyOf:Void_Mass_48 unlocked=true done=true accepted=false
 sceneInt:Shardillard_1 unlocked=false done=false accepted=false
 sceneInt:Shardillard_2 unlocked=true done=true accepted=false
 sceneInt:Shardillard_3 unlocked=true done=true accepted=false
