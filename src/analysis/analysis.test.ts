@@ -57,6 +57,35 @@ function createSaveWith(
   };
 }
 
+describe("secret area that only exists in Steel Soul Mode", () => {
+  const room = findItem(
+    "sceneVisited",
+    (item) => item.id === "scene-blastedstep-37",
+  );
+
+  function getResult(permadeathMode: 0 | 1) {
+    const save = createSaveWith({
+      permadeathMode,
+      scenesVisited: ["Coral_37"],
+    });
+    return evaluateItem(room, createSaveContext(save));
+  }
+
+  test("does not keep the room from being done in a normal save", () => {
+    expect(getResult(0)).toMatchObject({
+      secrets: [],
+      status: "done",
+    });
+  });
+
+  test("is needed in a Steel Soul save", () => {
+    expect(getResult(1)).toMatchObject({
+      secrets: [{ found: false }],
+      status: "inProgress",
+    });
+  });
+});
+
 describe("relic collected but not deposited", () => {
   const relic = findItem("relic");
   const save = createSaveWith({

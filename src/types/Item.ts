@@ -114,6 +114,9 @@ const secretArea = z
     /** The ID of the "Remasker" objects of the area, which the save stores. */
     id: z.string(),
 
+    /** Only set when the area does not exist in the other game mode. */
+    mode: z.literal(MODES).optional(),
+
     /** Where each object with this ID is in the room. Revealing one reveals all of them. */
     positions: z.array(roomPosition).min(1).readonly(),
   })

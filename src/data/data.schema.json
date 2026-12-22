@@ -511,6 +511,10 @@
                           "id": {
                             "type": "string"
                           },
+                          "mode": {
+                            "enum": ["normal", "steel"],
+                            "type": "string"
+                          },
                           "positions": {
                             "items": {
                               "additionalProperties": false,

@@ -1,14 +1,12 @@
 import type { ReadonlyRecord } from "complete-common";
-import { includes } from "complete-common";
 import type { SilksongSave } from "../save-parser.ts";
-import { STEEL_SOUL_PERMADEATH_MODES } from "../save-parser.ts";
 import type { Item } from "../types/Item.ts";
 import type { Mode } from "../types/Mode.ts";
 import type { ItemResult } from "./evaluate-item.ts";
 import { doneIf, evaluateItem } from "./evaluate-item.ts";
 import { getItemKey, UNIQUE_ITEMS } from "./items.ts";
 import type { SaveContext } from "./save-context.ts";
-import { createSaveContext } from "./save-context.ts";
+import { createSaveContext, getSaveMode } from "./save-context.ts";
 
 interface SaveStats {
   readonly completionPercent: number;
@@ -90,9 +88,7 @@ function analyzeSave(save: SaveContext): SaveAnalysis {
   const { playerData } = save.saveData;
 
   return {
-    mode: includes(STEEL_SOUL_PERMADEATH_MODES, playerData.permadeathMode)
-      ? "steel"
-      : "normal",
+    mode: getSaveMode(save),
     stats: {
       completionPercent: playerData.completionPercentage,
       playTimeSeconds: playerData.playTime,

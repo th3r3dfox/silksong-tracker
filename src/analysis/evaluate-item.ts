@@ -3,6 +3,7 @@ import type { SaveContext } from "./save-context.ts";
 import {
   getCollectableAmount,
   getPlayerValue,
+  getSaveMode,
   getSceneValue,
   hasVisited,
   isCarried,
@@ -114,7 +115,10 @@ function isMateriumCollected(
   return item.collectedByDefault === true || playerDataTests !== undefined;
 }
 
-/** Returns the secret areas of a room and whether each one has been revealed. */
+/**
+ * Returns the secret areas of a room and whether each one has been revealed. The ones that do not
+ * exist in the mode of the save are left out.
+ */
 function getSecretAreas(
   item: Item,
   save: SaveContext | undefined,
@@ -123,10 +127,16 @@ function getSecretAreas(
     return [];
   }
 
-  return item.secrets.map(({ id }) => ({
-    found: isSceneBoolSet(save, item.scene, id),
-    id,
-  }));
+  const saveMode = save === undefined ? undefined : getSaveMode(save);
+  return item.secrets
+    .filter(
+      ({ mode }) =>
+        mode === undefined || saveMode === undefined || mode === saveMode,
+    )
+    .map(({ id }) => ({
+      found: isSceneBoolSet(save, item.scene, id),
+      id,
+    }));
 }
 
 function isCheckDone(check: ItemCheck, save: SaveContext | undefined): boolean {

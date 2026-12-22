@@ -1,5 +1,8 @@
 import type { ReadonlyRecord } from "complete-common";
+import { includes } from "complete-common";
 import type { ObjectWithSavedData, SilksongSave } from "../save-parser.ts";
+import { STEEL_SOUL_PERMADEATH_MODES } from "../save-parser.ts";
+import type { Mode } from "../types/Mode.ts";
 
 interface SceneList<T> {
   readonly serializedList: ReadonlyArray<{
@@ -33,6 +36,15 @@ export interface SaveContext {
   /** The number of hits left of each rosary rock. */
   readonly geoRocks: SceneValues<number>;
   readonly scenesVisited: ReadonlySet<string>;
+}
+
+export function getSaveMode({ saveData }: SaveContext): Mode {
+  return includes(
+    STEEL_SOUL_PERMADEATH_MODES,
+    saveData.playerData.permadeathMode,
+  )
+    ? "steel"
+    : "normal";
 }
 
 /** Indexes entries by name. When a name is listed more than once, the first entry wins. */

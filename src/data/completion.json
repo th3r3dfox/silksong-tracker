@@ -10322,7 +10322,7 @@
         },
         {
           "act": 1,
-          "description": "Breakable wall. Hit it until it breaks. Room: Sinner's Road Styx Room (Dust_11).",
+          "description": "Breakable wall. Hit it until it breaks. Only exists in Steel Soul Mode. Room: Sinner's Road Styx Room (Dust_11).",
           "flag": "Breakable Wall",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-dust-11-breakable-wall",
@@ -10333,6 +10333,7 @@
             "x": 0.7551,
             "y": 0.514
           },
+          "mode": "steel",
           "scene": "Dust_11",
           "type": "sceneBool"
         },
@@ -19747,7 +19748,7 @@
         },
         {
           "act": 1,
-          "description": "Large silk grub cocoon in Blasted Steps Steel Soul (Coral_37). Break it open.",
+          "description": "Large silk grub cocoon in Blasted Steps (Coral_37). Break it open.",
           "flag": "Silk Grub Large Cocoon",
           "icon": "completion/Silk_Cocoon.png",
           "id": "silk-cocoon-coral-37-silk-grub-large-cocoon",
@@ -19758,12 +19759,13 @@
             "x": 0.2543,
             "y": 0.5051
           },
+          "mode": "normal",
           "scene": "Coral_37",
           "type": "sceneBool"
         },
         {
           "act": 1,
-          "description": "Small silk grub cocoon in Blasted Steps Steel Soul (Coral_37). Break it open.",
+          "description": "Small silk grub cocoon in Blasted Steps (Coral_37). Break it open.",
           "flag": "Silk Grub Small Cocoon 2",
           "icon": "completion/Silk_Cocoon.png",
           "id": "silk-cocoon-coral-37-silk-grub-small-cocoon-2",
@@ -19774,12 +19776,13 @@
             "x": 0.255,
             "y": 0.5054
           },
+          "mode": "normal",
           "scene": "Coral_37",
           "type": "sceneBool"
         },
         {
           "act": 1,
-          "description": "Small silk grub cocoon in Blasted Steps Steel Soul (Coral_37). Break it open.",
+          "description": "Small silk grub cocoon in Blasted Steps (Coral_37). Break it open.",
           "flag": "Silk Grub Small Cocoon 2 (1)",
           "icon": "completion/Silk_Cocoon.png",
           "id": "silk-cocoon-coral-37-silk-grub-small-cocoon-2-1",
@@ -19790,6 +19793,7 @@
             "x": 0.2532,
             "y": 0.507
           },
+          "mode": "normal",
           "scene": "Coral_37",
           "type": "sceneBool"
         },

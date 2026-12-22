@@ -79,10 +79,13 @@ function getSecretAreas(
   }
 
   const { secrets } = getItemResultIn(getActiveAnalysis(), item);
-  return item.secrets.map((secret, index) => ({
-    found: secrets[index]?.found ?? false,
-    secret,
-  }));
+  const foundById = new Map(secrets.map(({ id, found }) => [id, found]));
+  return item.secrets
+    .filter((secret) => foundById.has(secret.id))
+    .map((secret) => ({
+      found: foundById.get(secret.id) === true,
+      secret,
+    }));
 }
 
 function createSecretAreas(item: Item): readonly HTMLElement[] {

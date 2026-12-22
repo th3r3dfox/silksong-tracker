@@ -3609,7 +3609,7 @@
           "description": "Area: Blasted Steps.",
           "icon": "scenes/blastedstep/Coral_37.png",
           "id": "scene-blastedstep-37",
-          "label": "Blasted Steps Steel Soul (Coral_37)",
+          "label": "Blasted Steps (Coral_37)",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "map": "rooms",
@@ -3620,6 +3620,7 @@
           "secrets": [
             {
               "id": "Remasker New",
+              "mode": "steel",
               "positions": [
                 {
                   "x": 0.716,
@@ -4117,6 +4118,7 @@
           "secrets": [
             {
               "id": "Remasker New Sharp Ultra",
+              "mode": "steel",
               "positions": [
                 {
                   "x": 0.934,
