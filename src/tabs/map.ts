@@ -77,7 +77,6 @@ function createMapView(): PanZoomView {
   const view = attachPanZoom(mapWrapper, getWorldMapStage(), {
     getMinScale: () => minScale,
     constrain: constrainToWrapper,
-    ignoreSelector: ".map-pin",
   });
 
   const fitToScreen = () => {

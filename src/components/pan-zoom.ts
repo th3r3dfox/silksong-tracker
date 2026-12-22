@@ -15,12 +15,13 @@ interface PanZoomOptions {
   readonly getMinScale: () => number;
   /** Adjusts the position after every move, for example to keep the content in view. */
   readonly constrain?: (view: PanZoomView) => void;
-  /** A pointer down on an element matching this selector does not start a drag. */
-  readonly ignoreSelector?: string;
 }
 
 const WHEEL_ZOOM_FACTOR = 1.1;
 const MAX_SCALE = 6;
+
+/** A press that moves less than this many pixels is a click instead of a drag. */
+const DRAG_THRESHOLD = 4;
 
 /**
  * Lets the user zoom `content` with the wheel and pan it by dragging inside `viewport`. The
@@ -76,6 +77,7 @@ export function attachPanZoom(
     { passive: false },
   );
 
+  let pressed = false;
   let dragging = false;
   let lastX = 0;
   let lastY = 0;
@@ -85,39 +87,60 @@ export function attachPanZoom(
   });
 
   viewport.addEventListener("pointerdown", (event) => {
-    if (
-      event.button !== 0
-      || (options.ignoreSelector !== undefined
-        && event.target instanceof Element
-        && event.target.closest(options.ignoreSelector) !== null)
-    ) {
+    if (event.button !== 0) {
       return;
     }
 
     // Stops the browser from starting a native image drag or text selection.
     event.preventDefault();
-    dragging = true;
+    pressed = true;
+    dragging = false;
     lastX = event.clientX;
     lastY = event.clientY;
-    viewport.setPointerCapture(event.pointerId);
-    viewport.style.cursor = "grabbing";
   });
 
   viewport.addEventListener("pointermove", (event) => {
-    if (!dragging) {
+    if (!pressed) {
       return;
     }
 
     event.preventDefault();
-    view.x += event.clientX - lastX;
-    view.y += event.clientY - lastY;
+    const deltaX = event.clientX - lastX;
+    const deltaY = event.clientY - lastY;
+
+    if (!dragging) {
+      if (Math.hypot(deltaX, deltaY) < DRAG_THRESHOLD) {
+        return;
+      }
+      dragging = true;
+      viewport.setPointerCapture(event.pointerId);
+      viewport.style.cursor = "grabbing";
+    }
+
+    view.x += deltaX;
+    view.y += deltaY;
     lastX = event.clientX;
     lastY = event.clientY;
     view.apply();
   });
 
+  // The browser also reports a drag that ends on the element it started on as a click.
+  viewport.addEventListener(
+    "click",
+    (event) => {
+      if (!dragging) {
+        return;
+      }
+
+      dragging = false;
+      event.preventDefault();
+      event.stopPropagation();
+    },
+    { capture: true },
+  );
+
   const stopDrag = (event: PointerEvent) => {
-    dragging = false;
+    pressed = false;
     if (viewport.hasPointerCapture(event.pointerId)) {
       viewport.releasePointerCapture(event.pointerId);
     }
