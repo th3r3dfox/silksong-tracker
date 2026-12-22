@@ -1018,7 +1018,7 @@
           "type": "tool"
         },
         {
-          "act": 1,
+          "act": 2,
           "area": "Wormways",
           "description": "Deadly Weaver technique. Pierce through enemies in a blur of blade and Silk.",
           "flag": "Silk Charge",

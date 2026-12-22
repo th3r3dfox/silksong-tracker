@@ -1860,7 +1860,7 @@
           "type": "flag"
         },
         {
-          "act": 1,
+          "act": 2,
           "area": "Choral Chambers",
           "description": "Obtained from a map machine.",
           "flag": "HasHallsMap",
@@ -1876,7 +1876,7 @@
           "type": "flag"
         },
         {
-          "act": 1,
+          "act": 2,
           "area": "Choral Chambers",
           "description": "Obtained from a map machine.",
           "flag": "HasHallsMap",
