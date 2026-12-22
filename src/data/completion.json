@@ -2126,66 +2126,6 @@
           "label": "Bronze Marker",
           "link": "https://hollowknight.wiki/w/Map_and_Quill_(Silksong)#Markers",
           "type": "flag"
-        },
-        {
-          "act": 2,
-          "description": "Sold by Vog, the flea hunter of the Flea Caravan. Marks the lost fleas of the Marrowlands on your map.",
-          "flag": "hasPinFleaMarrowlands",
-          "icon": "icons/fleas.png",
-          "id": "pin-flea-marrowlands",
-          "label": "Flea Pins (Marrowlands)",
-          "link": "https://hollowknight.wiki/w/Map_and_Quill_(Silksong)",
-          "type": "flag"
-        },
-        {
-          "act": 2,
-          "description": "Sold by Vog, the flea hunter of the Flea Caravan. Marks the lost fleas of the Midlands on your map.",
-          "flag": "hasPinFleaMidlands",
-          "icon": "icons/fleas.png",
-          "id": "pin-flea-midlands",
-          "label": "Flea Pins (Midlands)",
-          "link": "https://hollowknight.wiki/w/Map_and_Quill_(Silksong)",
-          "type": "flag"
-        },
-        {
-          "act": 2,
-          "description": "Sold by Vog, the flea hunter of the Flea Caravan. Marks the lost fleas of the Blastedlands on your map.",
-          "flag": "hasPinFleaBlastedlands",
-          "icon": "icons/fleas.png",
-          "id": "pin-flea-blastedlands",
-          "label": "Flea Pins (Blastedlands)",
-          "link": "https://hollowknight.wiki/w/Map_and_Quill_(Silksong)",
-          "type": "flag"
-        },
-        {
-          "act": 2,
-          "description": "Sold by Vog, the flea hunter of the Flea Caravan. Marks the lost fleas of the Citadel on your map.",
-          "flag": "hasPinFleaCitadel",
-          "icon": "icons/fleas.png",
-          "id": "pin-flea-citadel",
-          "label": "Flea Pins (Citadel)",
-          "link": "https://hollowknight.wiki/w/Map_and_Quill_(Silksong)",
-          "type": "flag"
-        },
-        {
-          "act": 2,
-          "description": "Sold by Vog, the flea hunter of the Flea Caravan. Marks the lost fleas of the Peaklands on your map.",
-          "flag": "hasPinFleaPeaklands",
-          "icon": "icons/fleas.png",
-          "id": "pin-flea-peaklands",
-          "label": "Flea Pins (Peaklands)",
-          "link": "https://hollowknight.wiki/w/Map_and_Quill_(Silksong)",
-          "type": "flag"
-        },
-        {
-          "act": 2,
-          "description": "Sold by Vog, the flea hunter of the Flea Caravan. Marks the lost fleas of the Mucklands on your map.",
-          "flag": "hasPinFleaMucklands",
-          "icon": "icons/fleas.png",
-          "id": "pin-flea-mucklands",
-          "label": "Flea Pins (Mucklands)",
-          "link": "https://hollowknight.wiki/w/Map_and_Quill_(Silksong)",
-          "type": "flag"
         }
       ],
       "label": "Map Pins"

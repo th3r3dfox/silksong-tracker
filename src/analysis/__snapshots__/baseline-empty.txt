@@ -475,12 +475,6 @@ flag:marker-ring unlocked=false done=false accepted=false
 flag:marker-hunt unlocked=false done=false accepted=false
 flag:marker-dark unlocked=false done=false accepted=false
 flag:marker-bronze unlocked=false done=false accepted=false
-flag:pin-flea-marrowlands unlocked=false done=false accepted=false
-flag:pin-flea-midlands unlocked=false done=false accepted=false
-flag:pin-flea-blastedlands unlocked=false done=false accepted=false
-flag:pin-flea-citadel unlocked=false done=false accepted=false
-flag:pin-flea-peaklands unlocked=false done=false accepted=false
-flag:pin-flea-mucklands unlocked=false done=false accepted=false
 flag:station-bellbeast unlocked=false done=false accepted=false
 flag:station-docks unlocked=false done=false accepted=false
 flag:station-boneforest-east unlocked=false done=false accepted=false
