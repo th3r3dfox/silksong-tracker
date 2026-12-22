@@ -7380,6 +7380,7 @@
             "x": 0.461,
             "y": 0.227
           },
+          "missable": true,
           "scene": "Hang_14",
           "type": "sceneVisited"
         },

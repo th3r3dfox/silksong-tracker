@@ -9084,6 +9084,7 @@
             "x": 0.4709,
             "y": 0.2255
           },
+          "missable": true,
           "scene": "Hang_14",
           "type": "sceneBool"
         },
