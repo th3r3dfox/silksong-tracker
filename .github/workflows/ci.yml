@@ -35,7 +35,23 @@ jobs:
       name: github-pages
     runs-on: ubuntu-latest
     permissions:
+      actions: read
       pages: write
       id-token: write
     steps:
+      # While the Pages source of the repository is a branch, GitHub also deploys the raw source on
+      # every push. The last deployment wins, so wait for that one to finish first.
+      - name: Wait for the branch deployment of GitHub Pages
+        timeout-minutes: 10
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ "$(gh api "repos/$GITHUB_REPOSITORY/pages" --jq .build_type)" != "legacy" ]; then
+            exit 0
+          fi
+          until [ "$(gh api "repos/$GITHUB_REPOSITORY/actions/runs?head_sha=$GITHUB_SHA&event=dynamic" \
+            --jq '[.workflow_runs[] | select(.path == "dynamic/pages/pages-build-deployment")] | length > 0 and all(.status == "completed")')" = "true" ]; do
+            sleep 5
+          done
       - uses: actions/deploy-pages@v4
