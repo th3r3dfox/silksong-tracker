@@ -195,6 +195,12 @@ function evaluateStatus(
       };
     }
 
+    case "flagValue": {
+      return doneIf(
+        toNumber(getPlayerValue(save, item.flag)) === item.required,
+      );
+    }
+
     case "quill": {
       const state =
         getPlayerValue(save, "hasQuill") === true

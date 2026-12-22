@@ -229,6 +229,17 @@ const quillItem = z.strictObject({
   type: z.literal("quill"),
 });
 
+/** A choice stored as a number (e.g. the colour of the Bellhome). */
+const flagValueItem = z.strictObject({
+  ...itemBase,
+  flag: z.string(),
+
+  /** The value of the flag when this choice was made. */
+  required: z.int(),
+
+  type: z.literal("flagValue"),
+});
+
 const questItem = z.strictObject({
   ...itemBase,
   flag: z.string(),
@@ -327,6 +338,7 @@ export const itemSchema = z
     toolItem,
     collectableItem,
     quillItem,
+    flagValueItem,
     questItem,
     journalItem,
     relicItem,

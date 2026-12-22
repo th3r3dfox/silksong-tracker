@@ -2337,7 +2337,7 @@
       "label": "Ventrica Stations"
     },
     {
-      "description": "Special single-instance items that must be constructed in the Bellhome in Bellhart before they can be used.",
+      "description": "Furnishings, decorations and devices for the Bellhome in Bellhart. Its colour can only be chosen once.",
       "items": [
         {
           "act": 2,
@@ -2372,9 +2372,161 @@
           "relatedFlag": "ConstructedFarsight",
           "scene": "Abyss_08",
           "type": "device"
+        },
+        {
+          "act": 2,
+          "area": "Bellhart",
+          "description": "Sold by Frey in Bellhart for 380 Rosaries, once you have visited your Bellhome and deposited a relic.",
+          "flag": "BelltownFurnishingDesk",
+          "icon": "completion/Bellhome_Desk.png",
+          "id": "bellhome-desk",
+          "label": "Desk",
+          "link": "https://hollowknight.wiki/w/Bellhome",
+          "type": "flag"
+        },
+        {
+          "act": 2,
+          "area": "Bellhart",
+          "description": "Sold by Frey in Bellhart for 320 Rosaries, once you have visited your Bellhome.",
+          "flag": "BelltownFurnishingFairyLights",
+          "icon": "completion/Gleamlights.png",
+          "id": "bellhome-gleamlights",
+          "label": "Gleamlights",
+          "link": "https://hollowknight.wiki/w/Gleamlights",
+          "type": "flag"
+        },
+        {
+          "act": 2,
+          "area": "Bellhart",
+          "description": "Sold by Frey in Bellhart for 490 Rosaries, once you have visited your Bellhome, bought the Desk, learned Vaultkeeper Cardinius's melody and completed his collection of Psalm Cylinders.",
+          "flag": "BelltownFurnishingGramaphone",
+          "icon": "completion/Gramophone.png",
+          "id": "bellhome-gramophone",
+          "label": "Gramophone",
+          "link": "https://hollowknight.wiki/w/Bellhome",
+          "type": "flag"
+        },
+        {
+          "act": 2,
+          "area": "Bellhart",
+          "description": "Sold by Frey in Bellhart for 1100 Rosaries, once you have visited your Bellhome and bought 2 of these: Desk, Gleamlights, Gramophone, Bell Lacquer.",
+          "flag": "BelltownFurnishingSpa",
+          "icon": "completion/Personal_Spa.png",
+          "id": "bellhome-spa",
+          "label": "Personal Spa",
+          "link": "https://hollowknight.wiki/w/Personal_Spa",
+          "type": "flag"
+        },
+        {
+          "act": 3,
+          "description": "Found in the Court of Craws in Greymoor (Room_CrowCourt_02). It must be installed on the outside of the Bellhome, where Craws then fill it with shell shards and rosaries.",
+          "flag": "Collectable Item Pickup Crawbell",
+          "icon": "completion/Crawbell.png",
+          "id": "bellhome-crawbell",
+          "label": "Crawbell",
+          "link": "https://hollowknight.wiki/w/Bellhome",
+          "mapCategory": "needle",
+          "mapViewer": {
+            "x": 0.7707,
+            "y": 0.5851
+          },
+          "relatedFlag": "CrawbellInstalled",
+          "scene": "Room_CrowCourt_02",
+          "type": "device"
+        },
+        {
+          "act": 2,
+          "area": "Bellhart",
+          "description": "Given by Brack in Pharloom Bay after defeating Abersham the Insatiable, killing a Flinnskipper and upgrading the Seafarer Crest. It must be hung on the outside of the Bellhome.",
+          "flag": "BelltownHouseFlagInstalled",
+          "icon": "completion/Scourers_Flag.png",
+          "id": "bellhome-scourers-flag",
+          "label": "Scourer's Flag",
+          "link": "https://hollowknight.wiki/w/Scourer's_Flag",
+          "type": "flag"
+        },
+        {
+          "act": 2,
+          "area": "Bellhart",
+          "description": "Sold by Frey in Bellhart for 520 Rosaries, once you have visited your Bellhome. The Bellhome can only be painted once.",
+          "flag": "BelltownHouseColour",
+          "group": "bellhome-lacquer",
+          "icon": "completion/Bell_Lacquer_Red.png",
+          "id": "bellhome-lacquer-red",
+          "label": "Bell Lacquer (Red)",
+          "link": "https://hollowknight.wiki/w/Bell_Lacquer",
+          "required": 1,
+          "type": "flagValue"
+        },
+        {
+          "act": 2,
+          "area": "Bellhart",
+          "description": "Sold by Frey in Bellhart for 520 Rosaries, once you have visited your Bellhome. The Bellhome can only be painted once. White is replaced by Chrome in Steel Soul mode.",
+          "flag": "BelltownHouseColour",
+          "group": "bellhome-lacquer",
+          "icon": "completion/Bell_Lacquer_White.png",
+          "id": "bellhome-lacquer-white",
+          "label": "Bell Lacquer (White)",
+          "link": "https://hollowknight.wiki/w/Bell_Lacquer",
+          "mode": "normal",
+          "required": 2,
+          "type": "flagValue"
+        },
+        {
+          "act": 2,
+          "area": "Bellhart",
+          "description": "Sold by Frey in Bellhart for 520 Rosaries, once you have visited your Bellhome. The Bellhome can only be painted once. Chrome replaces White in Steel Soul mode.",
+          "flag": "BelltownHouseColour",
+          "group": "bellhome-lacquer",
+          "icon": "completion/Bell_Lacquer_Chrome.png",
+          "id": "bellhome-lacquer-chrome",
+          "label": "Bell Lacquer (Chrome)",
+          "link": "https://hollowknight.wiki/w/Bell_Lacquer",
+          "mode": "steel",
+          "required": 6,
+          "type": "flagValue"
+        },
+        {
+          "act": 2,
+          "area": "Bellhart",
+          "description": "Sold by Frey in Bellhart for 520 Rosaries, once you have visited your Bellhome. The Bellhome can only be painted once.",
+          "flag": "BelltownHouseColour",
+          "group": "bellhome-lacquer",
+          "icon": "completion/Bell_Lacquer_Dark_Grey.png",
+          "id": "bellhome-lacquer-dark-grey",
+          "label": "Bell Lacquer (Dark Grey)",
+          "link": "https://hollowknight.wiki/w/Bell_Lacquer",
+          "required": 3,
+          "type": "flagValue"
+        },
+        {
+          "act": 2,
+          "area": "Bellhart",
+          "description": "Sold by Frey in Bellhart for 520 Rosaries, once you have visited your Bellhome. The Bellhome can only be painted once.",
+          "flag": "BelltownHouseColour",
+          "group": "bellhome-lacquer",
+          "icon": "completion/Bell_Lacquer_Bronze.png",
+          "id": "bellhome-lacquer-bronze",
+          "label": "Bell Lacquer (Bronze)",
+          "link": "https://hollowknight.wiki/w/Bell_Lacquer",
+          "required": 4,
+          "type": "flagValue"
+        },
+        {
+          "act": 2,
+          "area": "Bellhart",
+          "description": "Sold by Frey in Bellhart for 520 Rosaries, once you have visited your Bellhome. The Bellhome can only be painted once.",
+          "flag": "BelltownHouseColour",
+          "group": "bellhome-lacquer",
+          "icon": "completion/Bell_Lacquer_Blue.png",
+          "id": "bellhome-lacquer-blue",
+          "label": "Bell Lacquer (Blue)",
+          "link": "https://hollowknight.wiki/w/Bell_Lacquer",
+          "required": 5,
+          "type": "flagValue"
         }
       ],
-      "label": "Misc Collectables"
+      "label": "Bellhome Collectables"
     },
     {
       "description": "Rooms that lock you in until you clear every wave of enemies.",
