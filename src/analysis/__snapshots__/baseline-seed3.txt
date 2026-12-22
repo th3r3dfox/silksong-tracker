@@ -1232,11 +1232,6 @@ sceneBool:shell-fossil-shellwood-01-shell-shard-fossil-shellwood-1 unlocked=true
 sceneInt:shell-fossil-shellwood-01-shell-shard-fossil-tiny-bumpy unlocked=true done=true accepted=false
 sceneInt:shell-fossil-shellwood-01-shell-shard-fossil-tiny-bumpy-1 unlocked=true done=true accepted=false
 sceneInt:shell-fossil-shellwood-01-shell-shard-fossil-tiny-front unlocked=false done=false accepted=false
-sceneInt:shell-fossil-shellwood-11-shell-shard-fossil-mid unlocked=false done=false accepted=false
-sceneInt:shell-fossil-shellwood-11-shell-shard-fossil-tiny-bumpy unlocked=true done=true accepted=false
-sceneInt:shell-fossil-shellwood-11-shell-shard-fossil-tiny-bumpy-1 unlocked=false done=false accepted=false
-sceneInt:shell-fossil-shellwood-11-shell-shard-fossil-tiny-bumpy-2 unlocked=false done=false accepted=false
-sceneInt:shell-fossil-shellwood-11-shell-shard-fossil-tiny-egg unlocked=true done=true accepted=false
 sceneBool:shell-fossil-shellwood-26-shell-shard-fossil-shellwood-2 unlocked=true done=true accepted=false
 sceneInt:shell-fossil-under-27-song-shard-barrel unlocked=false done=false accepted=false
 sceneInt:shell-fossil-greymoor-16-shell-shard-fossil-tiny-bumpy unlocked=true done=true accepted=false
@@ -1701,7 +1696,6 @@ quest:bellharts-glory unlocked=true done=true accepted=false
 quest:building-up-songclave unlocked=false done=false accepted=false
 quest:strengthening-songclave unlocked=true done=true accepted=false
 quest:mercy-for-the-scoured unlocked=true done=true accepted=false
-quest:rebuilding-the-bay unlocked=false done=false accepted=true
 quest:delivery-bonebottom unlocked=false done=false accepted=false
 quest:delivery-pilgrim-rest unlocked=false done=false accepted=true
 quest:queens-egg unlocked=false done=false accepted=false

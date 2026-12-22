@@ -876,16 +876,6 @@
           "label": "Mercy for the Scoured",
           "link": "https://hollowknight.wiki/w/Mercy_for_the_Scoured",
           "type": "quest"
-        },
-        {
-          "act": 2,
-          "description": "Donate 580 Rosaries to rebuild Pharloom Bay after the scourer attack.",
-          "flag": "Bay Donation 2",
-          "icon": "quest/donate.png",
-          "id": "rebuilding-the-bay",
-          "label": "Rebuilding the Bay",
-          "link": "https://hollowknight.wiki/w/Rebuilding_the_Bay",
-          "type": "quest"
         }
       ],
       "label": "Donate Wishes"

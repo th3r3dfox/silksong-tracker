@@ -14237,96 +14237,11 @@
         },
         {
           "act": 1,
-          "description": "Shell shard deposit in Cling Grip Side Room (Shellwood_11). Hit it until it stops dropping shell shards.",
-          "flag": "Shell Shard Fossil Mid",
-          "icon": "completion/Shards_large.png",
-          "id": "shell-fossil-shellwood-11-shell-shard-fossil-mid",
-          "label": "Shell Shard Fossil: Shellwood #10",
-          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
-          "mapCategory": "shell-shard-fossils",
-          "mapViewer": {
-            "x": 0.3035,
-            "y": 0.5151
-          },
-          "maximum": 0,
-          "scene": "Shellwood_11",
-          "type": "sceneInt"
-        },
-        {
-          "act": 1,
-          "description": "Shell shard deposit in Cling Grip Side Room (Shellwood_11). Hit it until it stops dropping shell shards.",
-          "flag": "Shell Shard Fossil Tiny Bumpy",
-          "icon": "completion/Shards_large.png",
-          "id": "shell-fossil-shellwood-11-shell-shard-fossil-tiny-bumpy",
-          "label": "Shell Shard Fossil: Shellwood #11",
-          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
-          "mapCategory": "shell-shard-fossils",
-          "mapViewer": {
-            "x": 0.3048,
-            "y": 0.5148
-          },
-          "maximum": 0,
-          "scene": "Shellwood_11",
-          "type": "sceneInt"
-        },
-        {
-          "act": 1,
-          "description": "Shell shard deposit in Cling Grip Side Room (Shellwood_11). Hit it until it stops dropping shell shards.",
-          "flag": "Shell Shard Fossil Tiny Bumpy (1)",
-          "icon": "completion/Shards_large.png",
-          "id": "shell-fossil-shellwood-11-shell-shard-fossil-tiny-bumpy-1",
-          "label": "Shell Shard Fossil: Shellwood #12",
-          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
-          "mapCategory": "shell-shard-fossils",
-          "mapViewer": {
-            "x": 0.305,
-            "y": 0.516
-          },
-          "maximum": 0,
-          "scene": "Shellwood_11",
-          "type": "sceneInt"
-        },
-        {
-          "act": 1,
-          "description": "Shell shard deposit in Cling Grip Side Room (Shellwood_11). Hit it until it stops dropping shell shards.",
-          "flag": "Shell Shard Fossil Tiny Bumpy (2)",
-          "icon": "completion/Shards_large.png",
-          "id": "shell-fossil-shellwood-11-shell-shard-fossil-tiny-bumpy-2",
-          "label": "Shell Shard Fossil: Shellwood #13",
-          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
-          "mapCategory": "shell-shard-fossils",
-          "mapViewer": {
-            "x": 0.3034,
-            "y": 0.5167
-          },
-          "maximum": 0,
-          "scene": "Shellwood_11",
-          "type": "sceneInt"
-        },
-        {
-          "act": 1,
-          "description": "Shell shard deposit in Cling Grip Side Room (Shellwood_11). Hit it until it stops dropping shell shards.",
-          "flag": "Shell Shard Fossil Tiny Egg",
-          "icon": "completion/Shards_large.png",
-          "id": "shell-fossil-shellwood-11-shell-shard-fossil-tiny-egg",
-          "label": "Shell Shard Fossil: Shellwood #14",
-          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
-          "mapCategory": "shell-shard-fossils",
-          "mapViewer": {
-            "x": 0.304,
-            "y": 0.5136
-          },
-          "maximum": 0,
-          "scene": "Shellwood_11",
-          "type": "sceneInt"
-        },
-        {
-          "act": 1,
           "description": "Shell shard deposit in Shellwood Top Room (Shellwood_26). Hit it until it breaks.",
           "flag": "Shell Shard Fossil Shellwood (2)",
           "icon": "completion/Shards_large.png",
           "id": "shell-fossil-shellwood-26-shell-shard-fossil-shellwood-2",
-          "label": "Shell Shard Fossil: Shellwood #15",
+          "label": "Shell Shard Fossil: Shellwood #10",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "shell-shard-fossils",
           "mapViewer": {
@@ -14343,7 +14258,7 @@
           "flag": "Song Shard Barrel",
           "icon": "completion/Shard_Barrel.png",
           "id": "shell-fossil-under-27-song-shard-barrel",
-          "label": "Shell Shard Fossil: Shellwood #16",
+          "label": "Shell Shard Fossil: Shellwood #11",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "shell-shard-fossils",
           "mapViewer": {
