@@ -148,7 +148,7 @@
           "type": "journal"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Angered, adult Beastfly with a weighty body and a thickened hardshell mask.",
           "flag": "Bone Flyer Giant",
           "hornetDescription": "Civilisation encroaches from this kingdom's crown, but the lowlands are still ruled by great beasts. Its roar stirs something deep within me, some primal instinct.",
@@ -278,7 +278,7 @@
           "type": "journal"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Long-horned beast of Pharloom's lowlands. Relies on its horn both to impale and to wrench the ground beneath it, flinging dangerous debris.",
           "flag": "Rhino",
           "hornetDescription": "Certain tools and skills can pierce its defences. I should adjust my strategy as needed.",
@@ -603,7 +603,7 @@
           "type": "journal"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Infant form of the more formidable Craggler.",
           "flag": "Small Crab",
           "hornetDescription": "If left to grow, these young bugs will fight for dominance until only one remains.",
@@ -1617,7 +1617,7 @@
           "type": "journal"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Elder Conchfly crowned with a huge coral horn. Once partnered with a mate, they will rarely be seen alone.",
           "flag": "Coral Conch Driller Giant",
           "hornetDescription": "To pair with another is a base instinct, and one that brings some bugs great joy. I once sought similar union, but of my own mates none could match my lifespan.",
@@ -2527,7 +2527,7 @@
           "type": "journal"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Gentle glider of Mount Fay. Its downy wings and cowl allow it to resist even the most cutting cold.",
           "flag": "Peaks Drifter",
           "hornetDescription": "This one would make a perfect pet, but for the freezing temperatures it requires for comfort.",
@@ -2540,7 +2540,7 @@
           "type": "journal"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Flighted creature formed from coldshard. If shattered it will quickly reform.",
           "flag": "Crystal Drifter",
           "hornetDescription": "The coldshard, even when destroyed it remembers its former shape. A remarkable material, and perhaps even more astonishing there seems life contained within it.",
@@ -3048,7 +3048,7 @@
           "type": "journal"
         },
         {
-          "act": 1,
+          "act": 2,
           "description": "Manic fencer who delights in battle.",
           "flag": "Lace",
           "hornetDescription": "A bug born entirely of thread. Much Silk would have been needed to see her sustained. A fragile form of life, but life nonetheless.",
