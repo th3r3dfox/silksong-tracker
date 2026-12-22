@@ -2539,7 +2539,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 1,
+          "act": 3,
           "description": "Wave arena in Far Fields Deep Fort (Bone_East_25). The exit closes until every wave is cleared.",
           "flag": "Battle Scene",
           "icon": "scenes/farfields/Bone_East_25.png",
@@ -4645,7 +4645,7 @@
           "type": "sceneInt"
         },
         {
-          "act": 1,
+          "act": 3,
           "description": "Hanging rosary string in Far Fields Deep Lower West (Bone_East_18). Hit it until all its beads have dropped.",
           "flag": "ant_rosary_string",
           "icon": "completion/Hanging_Rosary_String.png",
@@ -4662,7 +4662,7 @@
           "type": "sceneInt"
         },
         {
-          "act": 1,
+          "act": 3,
           "description": "Hanging rosary string in Far Fields Deep Entrance (Bone_East_24). Hit it until all its beads have dropped.",
           "flag": "ant_rosary_string (1)",
           "icon": "completion/Hanging_Rosary_String.png",
@@ -4679,7 +4679,7 @@
           "type": "sceneInt"
         },
         {
-          "act": 1,
+          "act": 3,
           "description": "Hanging rosary string in Far Fields Deep Entrance (Bone_East_24). Hit it until all its beads have dropped.",
           "flag": "ant_rosary_string_large",
           "icon": "completion/Hanging_Rosary_String.png",
@@ -7303,7 +7303,7 @@
           "type": "anyOf"
         },
         {
-          "act": 1,
+          "act": 3,
           "anyOf": [
             {
               "flag": "explode_wall",
@@ -7328,7 +7328,7 @@
           "type": "anyOf"
         },
         {
-          "act": 1,
+          "act": 3,
           "description": "Blast rock wall. Hit it and step back: it explodes after a moment. Some can only be broken from one side. Room: Far Fields Deep Entrance (Bone_East_24).",
           "flag": "explode_wall_norck",
           "icon": "completion/Breakable_Wall.png",
@@ -7753,7 +7753,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 1,
+          "act": 3,
           "description": "Wall of twigs. Hit it to clear the passage. Room: Entrance to Nyleth (Under_27).",
           "flag": "Shellwood Twig Wall",
           "icon": "completion/Breakable_Wall.png",
@@ -7769,7 +7769,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 1,
+          "act": 3,
           "description": "Wall of twigs. Hit it to clear the passage. Room: Entrance to Nyleth (Under_27).",
           "flag": "Shellwood Twig Wall (1)",
           "icon": "completion/Breakable_Wall.png",
@@ -7785,7 +7785,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 1,
+          "act": 3,
           "description": "Wall of twigs. Hit it to clear the passage. Room: Entrance to Nyleth (Under_27).",
           "flag": "Shellwood Twig Wall (2)",
           "icon": "completion/Breakable_Wall.png",
@@ -8729,7 +8729,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 2,
+          "act": 3,
           "description": "Breakable wall, often hidden. Hit it to open the passage. Room: Whiteward Long Horizontal (Ward_05).",
           "flag": "Breakable Wall",
           "icon": "completion/Breakable_Wall.png",
@@ -10541,7 +10541,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 2,
+          "act": 3,
           "description": "Breakable wall. Hit it until it breaks. Room: Mount Fay (Peak_06).",
           "flag": "charm_break_wall",
           "icon": "completion/Breakable_Wall.png",
@@ -10894,7 +10894,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 1,
+          "act": 3,
           "description": "Breakable wall. Hit it until it breaks. Room: Moss Grotto (Tut_05).",
           "flag": "Snail_Collapse_wall",
           "icon": "completion/Breakable_Wall.png",
@@ -10906,7 +10906,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 1,
+          "act": 3,
           "description": "Breakable wall. Hit it until it breaks. Room: Moss Grotto (Tut_05).",
           "flag": "Snail_Collapse_wall (1)",
           "icon": "completion/Breakable_Wall.png",
@@ -10918,7 +10918,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 1,
+          "act": 3,
           "description": "Breakable wall. Hit it until it breaks. Room: Moss Grotto (Tut_05).",
           "flag": "Snail_Collapse_wall (2)",
           "icon": "completion/Breakable_Wall.png",
@@ -11250,24 +11250,7 @@
           "type": "sceneInt"
         },
         {
-          "act": 1,
-          "description": "Rosary Shrine in Hunter's March Deep Docks Passage (Ant_05b): a container full of rosaries. Hit it until it is empty.",
-          "flag": "rosary_shrine_small",
-          "icon": "completion/Rosary_Cache.png",
-          "id": "rosary-cache-ant-05b-rosary-shrine-small",
-          "label": "Rosary Shrine: Hunter's March #1",
-          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
-          "mapCategory": "rosary-caches",
-          "mapViewer": {
-            "x": 0.5794,
-            "y": 0.6616
-          },
-          "required": 2,
-          "scene": "Ant_05b",
-          "type": "sceneInt"
-        },
-        {
-          "act": 1,
+          "act": 3,
           "description": "Hanging rosary decoration in Ruined Chapel Interior (Tut_04). Hit it to break it and drop 8 Rosaries.",
           "flag": "churchkeeper_rosary",
           "icon": "completion/Rosary_Cache.png",
@@ -13954,7 +13937,7 @@
           "type": "sceneInt"
         },
         {
-          "act": 1,
+          "act": 3,
           "description": "Shell shard deposit in Far Fields Deep Lower West (Bone_East_18), a hanging string. Hit it until it stops dropping shell shards.",
           "flag": "ant_shell_shard_string",
           "icon": "completion/Shards_large.png",
@@ -13971,7 +13954,7 @@
           "type": "sceneInt"
         },
         {
-          "act": 1,
+          "act": 3,
           "description": "Shell shard deposit in Far Fields Deep Lower West (Bone_East_18), a hanging string. Hit it until it stops dropping shell shards.",
           "flag": "ant_shell_shard_string (1)",
           "icon": "completion/Shards_large.png",
@@ -13988,7 +13971,7 @@
           "type": "sceneInt"
         },
         {
-          "act": 1,
+          "act": 3,
           "description": "Shell shard deposit in Far Fields Deep Entrance (Bone_East_24). Hit it until it stops dropping shell shards.",
           "flag": "Shell Shard Fossil Mid Variant",
           "icon": "completion/Shards_large.png",
@@ -14005,7 +13988,7 @@
           "type": "sceneInt"
         },
         {
-          "act": 1,
+          "act": 3,
           "description": "Shell shard deposit in Far Fields Deep Entrance (Bone_East_24). Hit it until it stops dropping shell shards.",
           "flag": "Shell Shard Fossil Tiny Bumpy",
           "icon": "completion/Shards_large.png",
@@ -14022,7 +14005,7 @@
           "type": "sceneInt"
         },
         {
-          "act": 1,
+          "act": 3,
           "description": "Shell shard deposit in Far Fields Deep Entrance (Bone_East_24). Hit it until it stops dropping shell shards.",
           "flag": "Shell Shard Fossil Tiny Egg",
           "icon": "completion/Shards_large.png",
@@ -14039,7 +14022,7 @@
           "type": "sceneInt"
         },
         {
-          "act": 1,
+          "act": 3,
           "description": "Shell shard deposit in Far Fields Deep Entrance (Bone_East_24). Hit it until it stops dropping shell shards.",
           "flag": "Shell Shard Fossil Tiny Front",
           "icon": "completion/Shards_large.png",
@@ -14447,7 +14430,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 1,
+          "act": 3,
           "description": "Shell shard deposit in Entrance to Nyleth (Under_27), a barrel. Hit it until it stops dropping shell shards.",
           "flag": "Song Shard Barrel",
           "icon": "completion/Shard_Barrel.png",
@@ -15263,7 +15246,7 @@
           "type": "sceneInt"
         },
         {
-          "act": 2,
+          "act": 3,
           "description": "Shell shard deposit in Brightvein (Peak_06). Hit it until it stops dropping shell shards.",
           "flag": "Shell Shard Fossil Tiny Egg",
           "icon": "completion/Shards_large.png",
@@ -15280,7 +15263,7 @@
           "type": "sceneInt"
         },
         {
-          "act": 2,
+          "act": 3,
           "description": "Shell shard deposit in Brightvein (Peak_06). Hit it until it stops dropping shell shards.",
           "flag": "Shell Shard Fossil Tiny Front",
           "icon": "completion/Shards_large.png",
@@ -17071,7 +17054,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 1,
+          "act": 3,
           "description": "Lever in Far Fields Deep Lower West (Bone_East_18). Hit it to open a gate, lift or shortcut.",
           "flag": "ant_lever_persistent (1)",
           "icon": "completion/Lever.png",
@@ -17087,7 +17070,7 @@
           "type": "sceneBool"
         },
         {
-          "act": 1,
+          "act": 3,
           "description": "Lever in Far Fields Deep Entrance (Bone_East_24). Hit it to open a gate, lift or shortcut.",
           "flag": "ant_lever_persistent (1)",
           "icon": "completion/Lever.png",

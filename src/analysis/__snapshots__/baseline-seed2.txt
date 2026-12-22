@@ -1050,7 +1050,6 @@ sceneInt:rosary-cache-library-04-rosary-bucket-library unlocked=false done=false
 sceneInt:rosary-cache-library-06-rosary-bucket-library unlocked=true done=true accepted=false
 sceneInt:rosary-cache-library-07-rosary-cache-bell-ground unlocked=false done=false accepted=false
 sceneInt:rosary-cache-bay-05-rosary-cache-hang unlocked=false done=false accepted=false
-sceneInt:rosary-cache-ant-05b-rosary-shrine-small unlocked=true done=true accepted=false
 sceneBool:rosary-cache-tut-04-churchkeeper-rosary unlocked=false done=false accepted=false
 geoRock:rock-aspid-01-geo-rock-2 unlocked=true done=true accepted=false
 geoRock:rock-bone-01c-geo-rock-1-1 unlocked=false done=false accepted=false

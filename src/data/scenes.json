@@ -101,7 +101,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 1,
+          "act": 3,
           "description": "Area: Moss Grotto.",
           "icon": "scenes/mossgrotto/Tut_03.png",
           "id": "scene-tut-04",
@@ -127,7 +127,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 1,
+          "act": 3,
           "description": "Area: Moss Grotto.",
           "icon": "scenes/mossgrotto/Tut_03.png",
           "id": "scene-tut-05",
@@ -1082,7 +1082,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 1,
+          "act": 3,
           "description": "Area: Deep Docks.",
           "icon": "scenes/deepdocks/Dock_12.png",
           "id": "scene-dock-divingbell",
@@ -1570,7 +1570,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 1,
+          "act": 3,
           "description": "Area: Far Fields.",
           "icon": "scenes/farfields/Bone_East_18c.png",
           "id": "scene-farfields-18c",
@@ -1585,7 +1585,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 1,
+          "act": 3,
           "description": "Area: Far Fields.",
           "icon": "scenes/farfields/Bone_East_18.png",
           "id": "scene-farfields-18",
@@ -1611,7 +1611,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 1,
+          "act": 3,
           "description": "Area: Far Fields.",
           "icon": "scenes/farfields/Bone_East_18b.png",
           "id": "scene-farfields-18b",
@@ -1626,7 +1626,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 1,
+          "act": 3,
           "description": "Area: Far Fields.",
           "icon": "scenes/farfields/Sprintmaster_Cave.png",
           "id": "scene-farfields-sprintmaster",
@@ -1641,7 +1641,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 1,
+          "act": 3,
           "description": "Area: Far Fields.",
           "icon": "scenes/farfields/Bone_East_26.png",
           "id": "scene-farfields-26",
@@ -1656,7 +1656,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 1,
+          "act": 3,
           "description": "Area: Far Fields.",
           "icon": "scenes/farfields/Bone_East_27.png",
           "id": "scene-farfields-27",
@@ -1671,7 +1671,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 1,
+          "act": 3,
           "description": "Area: Far Fields.",
           "icon": "scenes/farfields/Ant_Queen.png",
           "id": "scene-farfields-memoryantqueen",
@@ -1686,7 +1686,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 1,
+          "act": 3,
           "description": "Area: Far Fields.",
           "icon": "scenes/farfields/Ant_Queen.png",
           "id": "scene-farfields-antqueen",
@@ -1701,7 +1701,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 1,
+          "act": 3,
           "description": "Area: Far Fields.",
           "icon": "scenes/farfields/Bone_East_25.png",
           "id": "scene-farfields-25",
@@ -1727,7 +1727,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 1,
+          "act": 3,
           "description": "Area: Far Fields.",
           "icon": "scenes/farfields/Bone_East_24.png",
           "id": "scene-farfields-24",
@@ -1990,7 +1990,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 1,
+          "act": 3,
           "description": "Area: Hunter's March.",
           "icon": "scenes/huntersmarch/Ant_09.png",
           "id": "scene-huntersmarch-09",
@@ -2732,7 +2732,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 1,
+          "act": 3,
           "description": "Area: Shellwood.",
           "icon": "scenes/shellwood/Shellwood_11b.png",
           "id": "scene-shellwood-11b",
@@ -2747,7 +2747,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 1,
+          "act": 3,
           "description": "Area: Shellwood.",
           "icon": "scenes/shellwood/Shellwood_11b_Memory.png",
           "id": "scene-shellwood-memory-11b",
@@ -2762,7 +2762,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 1,
+          "act": 3,
           "description": "Area: Shellwood.",
           "icon": "scenes/shellwood/Shellwood_22.png",
           "id": "scene-shellwood-22",
@@ -2777,7 +2777,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 1,
+          "act": 3,
           "description": "Area: Shellwood.",
           "icon": "scenes/shellwood/Under_27.png",
           "id": "scene-shellwood-Under-27",
@@ -4142,7 +4142,7 @@
     {
       "items": [
         {
-          "act": 1,
+          "act": 3,
           "description": "Area: Verdania.",
           "icon": "scenes/Verdania/Clover_01.png",
           "id": "scene-verdania-01",
@@ -4157,7 +4157,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 1,
+          "act": 3,
           "description": "Area: Verdania.",
           "icon": "scenes/Verdania/Clover_01b.png",
           "id": "scene-verdania-01b",
@@ -4172,7 +4172,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 1,
+          "act": 3,
           "description": "Area: Verdania.",
           "icon": "scenes/Verdania/Clover_20.png",
           "id": "scene-verdania-20",
@@ -4187,7 +4187,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 1,
+          "act": 3,
           "description": "Area: Verdania.",
           "icon": "scenes/Verdania/Clover_02c.png",
           "id": "scene-verdania-02c",
@@ -4202,7 +4202,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 1,
+          "act": 3,
           "description": "Area: Verdania.",
           "icon": "scenes/Verdania/Clover_05c.png",
           "id": "scene-verdania-05c",
@@ -4217,7 +4217,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 1,
+          "act": 3,
           "description": "Area: Verdania.",
           "icon": "scenes/Verdania/Clover_21.png",
           "id": "scene-verdania-21",
@@ -4232,7 +4232,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 1,
+          "act": 3,
           "description": "Area: Verdania.",
           "icon": "scenes/Verdania/Clover_16.png",
           "id": "scene-verdania-16",
@@ -4258,7 +4258,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 1,
+          "act": 3,
           "description": "Area: Verdania.",
           "icon": "scenes/Verdania/Clover_06.png",
           "id": "scene-verdania-06",
@@ -4273,7 +4273,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 1,
+          "act": 3,
           "description": "Area: Verdania.",
           "icon": "scenes/Verdania/Clover_19.png",
           "id": "scene-verdania-19",
@@ -4288,7 +4288,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 1,
+          "act": 3,
           "description": "Area: Verdania.",
           "icon": "scenes/Verdania/Clover_04b.png",
           "id": "scene-verdania-04b",
@@ -4303,7 +4303,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 1,
+          "act": 3,
           "description": "Area: Verdania.",
           "icon": "scenes/Verdania/Clover_11.png",
           "id": "scene-verdania-11",
@@ -4318,7 +4318,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 1,
+          "act": 3,
           "description": "Area: Verdania.",
           "icon": "scenes/Verdania/Clover_10.png",
           "id": "scene-verdania-10",
@@ -4333,7 +4333,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 1,
+          "act": 3,
           "description": "Area: Verdania.",
           "icon": "scenes/Verdania/Clover_03.png",
           "id": "scene-verdania-03",
@@ -4348,7 +4348,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 1,
+          "act": 3,
           "description": "Area: Verdania.",
           "icon": "scenes/Verdania/Clover_18.png",
           "id": "scene-verdania-18",
@@ -4420,7 +4420,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 1,
+          "act": 3,
           "description": "Area: Sands of Karak.",
           "icon": "scenes/karaksand/Coral_39.png",
           "id": "scene-sandkarak-coral-39",
@@ -5904,7 +5904,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 1,
+          "act": 3,
           "description": "Area: Mount Fay.",
           "icon": "scenes/mountfay/Peak_06.png",
           "id": "scene-mountfay-06",
@@ -5919,7 +5919,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 1,
+          "act": 3,
           "description": "Area: Mount Fay.",
           "icon": "scenes/mountfay/Peak_06.png",
           "id": "scene-mountfay-06b",
@@ -6585,7 +6585,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 1,
+          "act": 3,
           "description": "Area: Whiteward.",
           "icon": "scenes/whiteward/Ward_05.png",
           "id": "scene-whiteward-05",
@@ -7653,7 +7653,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 1,
+          "act": 3,
           "description": "Area: Cogwork Core.",
           "icon": "scenes/cogworkcore/Cog_09_Destroyed.png",
           "id": "scene-cogworkcore-09_Destroyed",
@@ -7668,7 +7668,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 1,
+          "act": 3,
           "description": "Area: Cogwork Core.",
           "icon": "scenes/cogworkcore/Cog_10_Destroyed.png",
           "id": "scene-cogworkcore-10_Destroyed",
@@ -8322,7 +8322,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 1,
+          "act": 3,
           "description": "Area: The Cradle.",
           "icon": "scenes/cradle/Song_Tower_Destroyed.png",
           "id": "scene-cradle-silk-tower-destroyed",
@@ -8382,7 +8382,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 1,
+          "act": 3,
           "description": "Area: The Cradle.",
           "icon": "scenes/cradle/Cradle_01_Destroyed.png",
           "id": "scene-cradle-Cradle_01_Destroyed",
@@ -8442,7 +8442,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 1,
+          "act": 3,
           "description": "Area: The Cradle.",
           "icon": "scenes/cradle/Cradle_03_Destroyed.png",
           "id": "scene-cradle-Cradle_03_Destroyed",
@@ -8468,7 +8468,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 1,
+          "act": 3,
           "description": "Area: The Cradle.",
           "icon": "scenes/cradle/Cradle_03_Destroyed.png",
           "id": "scene-cradle-Cradle_Destroyed_Challenge_01",
@@ -8483,7 +8483,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 1,
+          "act": 3,
           "description": "Area: The Cradle.",
           "icon": "scenes/cradle/Cradle_03_Destroyed.png",
           "id": "scene-cradle-Cradle_Destroyed_Challenge_02",
@@ -8498,7 +8498,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 1,
+          "act": 3,
           "description": "Area: The Cradle.",
           "icon": "scenes/cradle/Cradle_03_Destroyed.png",
           "id": "scene-cradle-Cradle_Destroyed_Challenge_Bench",
@@ -8513,7 +8513,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 1,
+          "act": 3,
           "description": "Area: The Cradle.",
           "icon": "scenes/cradle/Cradle_03_Destroyed.png",
           "id": "scene-cradle-Abandoned_town",
@@ -8548,7 +8548,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 1,
+          "act": 3,
           "description": "Area: The Abyss.",
           "icon": "scenes/abyss/Abyss_03.png",
           "id": "scene-abyss-Room_Diving_Bell_Abyss_Fixed",
@@ -8563,7 +8563,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 1,
+          "act": 3,
           "description": "Area: The Abyss.",
           "icon": "scenes/abyss/Abyss_03.png",
           "id": "scene-abyss-Abyss_03",
@@ -8578,7 +8578,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 1,
+          "act": 3,
           "description": "Area: The Abyss.",
           "icon": "scenes/abyss/Abyss_02.png",
           "id": "scene-abyss-Abyss_02",
@@ -8593,7 +8593,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 1,
+          "act": 3,
           "description": "Area: The Abyss.",
           "icon": "scenes/abyss/Abyss_02b.png",
           "id": "scene-abyss-Abyss_02b",
@@ -8608,7 +8608,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 1,
+          "act": 3,
           "description": "Area: The Abyss.",
           "icon": "scenes/abyss/Abyss_11.png",
           "id": "scene-abyss-Abyss_11",
@@ -8623,7 +8623,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 1,
+          "act": 3,
           "description": "Area: The Abyss.",
           "icon": "scenes/abyss/Abyss_13.png",
           "id": "scene-abyss-Abyss_13",
@@ -8638,7 +8638,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 1,
+          "act": 3,
           "description": "Area: The Abyss.",
           "icon": "scenes/abyss/Abyss_09.png",
           "id": "scene-abyss-Abyss_09",
@@ -8653,7 +8653,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 1,
+          "act": 3,
           "description": "Area: The Abyss.",
           "icon": "scenes/abyss/Abyss_01.png",
           "id": "scene-abyss-Abyss_01",
@@ -8668,7 +8668,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 1,
+          "act": 3,
           "description": "Area: The Abyss.",
           "icon": "scenes/abyss/Abyss_04.png",
           "id": "scene-abyss-Abyss_04",
@@ -8683,7 +8683,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 1,
+          "act": 3,
           "description": "Area: The Abyss.",
           "icon": "scenes/abyss/Abyss_06.png",
           "id": "scene-abyss-Abyss_06",
@@ -8698,7 +8698,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 1,
+          "act": 3,
           "description": "Area: The Abyss.",
           "icon": "scenes/abyss/Abyss_07.png",
           "id": "scene-abyss-Abyss_07",
@@ -8713,7 +8713,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 1,
+          "act": 3,
           "description": "Area: The Abyss.",
           "icon": "scenes/abyss/Abyss_12.png",
           "id": "scene-abyss-Abyss_12",
@@ -8728,7 +8728,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 1,
+          "act": 3,
           "description": "Area: The Abyss.",
           "icon": "scenes/abyss/Abyss_05.png",
           "id": "scene-abyss-Abyss_05",
@@ -8754,7 +8754,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 1,
+          "act": 3,
           "description": "Area: The Abyss.",
           "icon": "scenes/abyss/Abyss_05.png",
           "id": "scene-abyss-Last_Dive",
@@ -8784,7 +8784,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 1,
+          "act": 3,
           "description": "Area: The Abyss.",
           "icon": "scenes/abyss/Abyss_05.png",
           "id": "scene-abyss-Abyss_Cocoon",
@@ -8799,7 +8799,7 @@
           "type": "sceneVisited"
         },
         {
-          "act": 1,
+          "act": 3,
           "description": "Area: The Abyss.",
           "icon": "scenes/abyss/Abyss_08.png",
           "id": "scene-abyss-Abyss_08",
