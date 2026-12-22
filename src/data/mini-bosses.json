@@ -894,7 +894,7 @@
       "items": [
         {
           "act": 1,
-          "description": "Deep Docks: Hanging under a floating platform in the long hall room beneath the Swift Step room.",
+          "description": "Deep Docks: Hanging under a floating platform in the long hall room beneath the Swift Step room. Only appears after visiting the Blasted Steps.",
           "flag": "Shell Fossil Mimic",
           "icon": "mini-bosses/Shardillard.png",
           "id": "Shardillard_1",
@@ -966,7 +966,7 @@
         },
         {
           "act": 2,
-          "description": "The Marrow: In the long room to the right of the Bellway bench, to the left of a magnetite platform.",
+          "description": "The Marrow: In the long room to the right of the Bellway bench, to the left of a magnetite platform. Only appears after visiting the Citadel.",
           "flag": "Shell Fossil Mimic",
           "icon": "mini-bosses/Shardillard.png",
           "id": "Shardillard_5",
@@ -984,7 +984,7 @@
         },
         {
           "act": 2,
-          "description": "Far Fields: On the upper side of a spinal bone platform. If the spinal bone is broken, go straight up. Otherwise, it is accessible by coming around the top, from the direction of the Weavenest to the right.",
+          "description": "Far Fields: On the upper side of a spinal bone platform. If the spinal bone is broken, go straight up. Otherwise, it is accessible by coming around the top, from the direction of the Weavenest to the right. Only appears after getting the Faydown Cloak.",
           "flag": "Shell Fossil Mimic",
           "icon": "mini-bosses/Shardillard.png",
           "id": "Shardillard_6",
