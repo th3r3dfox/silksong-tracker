@@ -7,6 +7,8 @@ import { formatPlayTime } from "../strings.ts";
 const getShardsValue = lazyHTMLElement("shards-value");
 const getRosariesValue = lazyHTMLElement("rosaries-value");
 const getPlaytimeValue = lazyHTMLElement("playtime-value");
+const getCrawbellStat = lazyHTMLElement("crawbell-stat");
+const getCrawbellValue = lazyHTMLElement("crawbell-value");
 const getModeBanner = lazyHTMLElement("mode-banner");
 const getCompletionValue = lazyHTMLElement("completion-value");
 
@@ -16,6 +18,7 @@ export function initSaveHeader(): void {
 
 const EMPTY_STATS = {
   completionPercent: 0,
+  crawbell: undefined,
   playTimeSeconds: 0,
   rosaries: 0,
   shellShards: 0,
@@ -29,6 +32,13 @@ function renderSaveHeader() {
   getPlaytimeValue().textContent = formatPlayTime(stats.playTimeSeconds);
   getRosariesValue().textContent = stats.rosaries.toString();
   getShardsValue().textContent = stats.shellShards.toString();
+
+  const { crawbell } = stats;
+  getCrawbellStat().classList.toggle("hidden", crawbell === undefined);
+  getCrawbellValue().textContent =
+    crawbell === undefined
+      ? ""
+      : `${crawbell.rosaries} Rosaries, ${crawbell.shellShards} Shell Shards`;
 
   // A manual analysis without a save has no stats, and no mode to show.
   const modeBanner = getModeBanner();

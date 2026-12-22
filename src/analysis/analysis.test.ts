@@ -226,6 +226,21 @@ describe("journal entry", () => {
   });
 });
 
+describe("flea game score", () => {
+  const item = findItem("highScore", ({ id }) => id === "flea-juggle-champion");
+
+  test.each([
+    ["never played", 0, "missing"],
+    ["equal to the best score of the fleas", 30, "inProgress"],
+    ["above the best score of the fleas", 31, "done"],
+  ] as const)("%s", (_name, score, status) => {
+    const save = createSaveWith({ fleaGames_juggling_highscore: score });
+    const result = evaluateItem(item, createSaveContext(save));
+    expect(result.status).toBe(status);
+    expect(result.value).toBe(score);
+  });
+});
+
 describe("analyzeSave", () => {
   for (const [name, save] of Object.entries(FIXTURES)) {
     test(`matches the per-item results for ${name}`, () => {
@@ -243,9 +258,21 @@ describe("analyzeSave", () => {
     expect(analyzeSaveData(FIXTURES.seed3).analysis.mode).toBe("steel");
     expect(analyzeSaveData(FIXTURES.empty).analysis.stats).toStrictEqual({
       completionPercent: 42,
+      crawbell: undefined,
       playTimeSeconds: 12_345.6,
       rosaries: 1234,
       shellShards: 321,
+    });
+  });
+
+  test("reads the contents of an installed Crawbell", () => {
+    const save = createSaveWith({
+      CrawbellCurrency: [430, 374],
+      CrawbellInstalled: true,
+    });
+    expect(analyzeSaveData(save).analysis.stats?.crawbell).toStrictEqual({
+      rosaries: 430,
+      shellShards: 374,
     });
   });
 });

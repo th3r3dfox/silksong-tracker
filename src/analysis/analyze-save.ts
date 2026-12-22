@@ -1,4 +1,5 @@
 import type { ReadonlyRecord } from "complete-common";
+import { isArray } from "complete-common";
 import type { SilksongSave } from "../save-parser.ts";
 import type { Item } from "../types/Item.ts";
 import type { Mode } from "../types/Mode.ts";
@@ -6,13 +7,21 @@ import type { ItemResult } from "./evaluate-item.ts";
 import { doneIf, evaluateItem } from "./evaluate-item.ts";
 import { getItemKey, UNIQUE_ITEMS } from "./items.ts";
 import type { SaveContext } from "./save-context.ts";
-import { createSaveContext, getSaveMode } from "./save-context.ts";
+import {
+  createSaveContext,
+  getPlayerValue,
+  getSaveMode,
+  toNumber,
+} from "./save-context.ts";
 
 interface SaveStats {
   readonly completionPercent: number;
   readonly playTimeSeconds: number;
   readonly rosaries: number;
   readonly shellShards: number;
+  /** What the Craws have left in the Crawbell. Undefined until it is installed. */
+  readonly crawbell:
+    { readonly rosaries: number; readonly shellShards: number } | undefined;
 }
 
 export interface SaveAnalysis {
@@ -84,6 +93,21 @@ function getItemResults(
   return items;
 }
 
+function getCrawbellContents(save: SaveContext): SaveStats["crawbell"] {
+  if (getPlayerValue(save, "CrawbellInstalled") !== true) {
+    return undefined;
+  }
+
+  const currency = getPlayerValue(save, "CrawbellCurrency");
+  const [rosaries, shellShards]: readonly unknown[] = isArray(currency)
+    ? currency
+    : [];
+  return {
+    rosaries: toNumber(rosaries),
+    shellShards: toNumber(shellShards),
+  };
+}
+
 function analyzeSave(save: SaveContext): SaveAnalysis {
   const { playerData } = save.saveData;
 
@@ -94,6 +118,7 @@ function analyzeSave(save: SaveContext): SaveAnalysis {
       playTimeSeconds: playerData.playTime,
       rosaries: playerData.geo,
       shellShards: playerData.ShellShards,
+      crawbell: getCrawbellContents(save),
     },
     items: getItemResults((item) => evaluateItem(item, save)),
   };

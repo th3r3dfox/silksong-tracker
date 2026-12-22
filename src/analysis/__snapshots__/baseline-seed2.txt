@@ -419,6 +419,12 @@ relic:coral-heart unlocked=true done=true accepted=false
 relic:hunter-heart unlocked=true done=false accepted=true
 relic:clover-heart unlocked=true done=true accepted=false
 relic:memento-reeler unlocked=true done=true accepted=false
+highScore:flea-juggle-champion unlocked=true done=true accepted=false
+highScore:flea-bounce-champion unlocked=true done=true accepted=false
+highScore:flea-dodge-champion unlocked=true done=true accepted=false
+highScore:flea-juggle-seth unlocked=true done=true accepted=false
+highScore:flea-bounce-seth unlocked=false done=false accepted=true
+highScore:flea-dodge-seth unlocked=true done=true accepted=false
 sceneBool:mossberry-1 unlocked=true done=true accepted=false
 sceneBool:mossberry-2 unlocked=true done=true accepted=false
 flag:mossberry-3 unlocked=false done=false accepted=false

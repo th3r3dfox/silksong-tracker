@@ -248,6 +248,15 @@ function setItemState(save: SaveBuilder, item: Item, random: () => number) {
       break;
     }
 
+    case "highScore": {
+      playerData[item.flag] = pick(random, [
+        0,
+        item.required - 1,
+        item.required,
+      ]);
+      break;
+    }
+
     case "quill": {
       playerData["hasQuill"] = random() < 0.8;
       playerData[item.flag] = pick(random, [0, 1, 2, 3]);

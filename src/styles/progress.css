@@ -112,10 +112,11 @@
   border-radius: var(--radius-sm);
   font-weight: 600;
   display: flex;
-  gap: 2rem;
+  gap: 0.8rem 2rem;
   align-items: center;
   font-size: 1rem;
   color: #ddd;
+  flex-wrap: wrap;
 }
 
 .main-stats .label {
@@ -130,6 +131,7 @@
   padding: 6px 12px;
   border-radius: var(--radius-2xs);
   box-shadow: 0 0 4px rgba(0, 0, 0, 0.3);
+  white-space: nowrap;
 }
 
 .category-description {

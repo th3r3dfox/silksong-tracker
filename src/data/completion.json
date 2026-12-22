@@ -1230,6 +1230,114 @@
       "label": "Mementos"
     },
     {
+      "description": "The three games of the Flea Festival in Fleatopia during Act 3. Becoming the champion of all three completes the Ecstasy of the End wish, and beating all of Seth's scores earns the Guardian's Memento.",
+      "items": [
+        {
+          "act": 3,
+          "area": "Putrified Ducts",
+          "description": "Beat the best score of the fleas of 30 in Flea Juggle at the Flea Festival in Fleatopia. Hosted by Fleamaster Mooshka. Keep striking the fleas upwards to keep them airborne.",
+          "flag": "fleaGames_juggling_highscore",
+          "icon": "icons/fleas.png",
+          "id": "flea-juggle-champion",
+          "label": "Flea Juggle Champion",
+          "link": "https://hollowknight.wiki/w/Fleatopia",
+          "mapCategory": "flea-games",
+          "mapViewer": {
+            "x": 0.8691,
+            "y": 0.2688
+          },
+          "required": 31,
+          "type": "highScore"
+        },
+        {
+          "act": 3,
+          "area": "Putrified Ducts",
+          "description": "Beat the best score of the fleas of 42 in Flea Bounce at the Flea Festival in Fleatopia. Hosted by Kratt. Keep bouncing on the fleas that fly past above the water.",
+          "flag": "fleaGames_bouncing_highscore",
+          "icon": "icons/fleas.png",
+          "id": "flea-bounce-champion",
+          "label": "Flea Bounce Champion",
+          "link": "https://hollowknight.wiki/w/Fleatopia",
+          "mapCategory": "flea-games",
+          "mapViewer": {
+            "x": 0.8824,
+            "y": 0.2704
+          },
+          "required": 43,
+          "type": "highScore"
+        },
+        {
+          "act": 3,
+          "area": "Putrified Ducts",
+          "description": "Beat the best score of the fleas of 65 in Flea Dodge at the Flea Festival in Fleatopia. Hosted by Vog. Stay on the platforms and avoid the attacks.",
+          "flag": "fleaGames_dodging_highscore",
+          "icon": "icons/fleas.png",
+          "id": "flea-dodge-champion",
+          "label": "Flea Dodge Champion",
+          "link": "https://hollowknight.wiki/w/Fleatopia",
+          "mapCategory": "flea-games",
+          "mapViewer": {
+            "x": 0.8759,
+            "y": 0.2698
+          },
+          "required": 66,
+          "type": "highScore"
+        },
+        {
+          "act": 3,
+          "area": "Putrified Ducts",
+          "description": "Beat Seth's score of 55 in Flea Juggle at the Flea Festival in Fleatopia. Hosted by Fleamaster Mooshka. Keep striking the fleas upwards to keep them airborne.",
+          "flag": "fleaGames_juggling_highscore",
+          "icon": "boss/Shrine_Guardian_Seth.png",
+          "id": "flea-juggle-seth",
+          "label": "Flea Juggle (Seth)",
+          "link": "https://hollowknight.wiki/w/Fleatopia",
+          "mapCategory": "flea-games",
+          "mapViewer": {
+            "x": 0.8691,
+            "y": 0.2688
+          },
+          "required": 56,
+          "type": "highScore"
+        },
+        {
+          "act": 3,
+          "area": "Putrified Ducts",
+          "description": "Beat Seth's score of 68 in Flea Bounce at the Flea Festival in Fleatopia. Hosted by Kratt. Keep bouncing on the fleas that fly past above the water.",
+          "flag": "fleaGames_bouncing_highscore",
+          "icon": "boss/Shrine_Guardian_Seth.png",
+          "id": "flea-bounce-seth",
+          "label": "Flea Bounce (Seth)",
+          "link": "https://hollowknight.wiki/w/Fleatopia",
+          "mapCategory": "flea-games",
+          "mapViewer": {
+            "x": 0.8824,
+            "y": 0.2704
+          },
+          "required": 69,
+          "type": "highScore"
+        },
+        {
+          "act": 3,
+          "area": "Putrified Ducts",
+          "description": "Beat Seth's score of 90 in Flea Dodge at the Flea Festival in Fleatopia. Hosted by Vog. Stay on the platforms and avoid the attacks.",
+          "flag": "fleaGames_dodging_highscore",
+          "icon": "boss/Shrine_Guardian_Seth.png",
+          "id": "flea-dodge-seth",
+          "label": "Flea Dodge (Seth)",
+          "link": "https://hollowknight.wiki/w/Fleatopia",
+          "mapCategory": "flea-games",
+          "mapViewer": {
+            "x": 0.8759,
+            "y": 0.2698
+          },
+          "required": 91,
+          "type": "highScore"
+        }
+      ],
+      "label": "Flea Games"
+    },
+    {
       "description": "Sweet berries with poisonous seeds, which grow in moist environments. Initially gathered as a part of a wish, later used to trade for Rosaries and other rewards.",
       "items": [
         {

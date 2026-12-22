@@ -56,6 +56,23 @@ export function doneIf(condition: boolean): ItemStatusResult {
   return condition ? DONE : MISSING;
 }
 
+/** For items that need a number, such as a kill count or a score, to reach a minimum. */
+function countStatus(
+  value: number,
+  required: number,
+): ItemStatusResult & { readonly value: number } {
+  if (value >= required) {
+    return {
+      ...DONE,
+      value,
+    };
+  }
+  return {
+    ...(value > 0 ? IN_PROGRESS : MISSING),
+    value,
+  };
+}
+
 /** For items that are carried as collectables until they are deposited or turned in. */
 function carriedStatus(
   save: SaveContext | undefined,
@@ -230,18 +247,15 @@ function evaluateStatus(
       return isQuestAccepted(save, item.flag) ? IN_PROGRESS : MISSING;
     }
 
+    case "highScore": {
+      return countStatus(
+        toNumber(getPlayerValue(save, item.flag)),
+        item.required,
+      );
+    }
+
     case "journal": {
-      const kills = save?.journalKills.get(item.flag) ?? 0;
-      if (kills >= item.required) {
-        return {
-          ...DONE,
-          value: kills,
-        };
-      }
-      return {
-        ...(kills > 0 ? IN_PROGRESS : MISSING),
-        value: kills,
-      };
+      return countStatus(save?.journalKills.get(item.flag) ?? 0, item.required);
     }
 
     case "relic": {

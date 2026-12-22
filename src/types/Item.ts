@@ -240,6 +240,14 @@ const flagValueItem = z.strictObject({
   type: z.literal("flagValue"),
 });
 
+/** A score that must be reached (e.g. in the games of the Flea Festival). */
+const highScoreItem = z.strictObject({
+  ...itemBase,
+  flag: z.string(),
+  required: z.int().min(1),
+  type: z.literal("highScore"),
+});
+
 const questItem = z.strictObject({
   ...itemBase,
   flag: z.string(),
@@ -339,6 +347,7 @@ export const itemSchema = z
     collectableItem,
     quillItem,
     flagValueItem,
+    highScoreItem,
     questItem,
     journalItem,
     relicItem,

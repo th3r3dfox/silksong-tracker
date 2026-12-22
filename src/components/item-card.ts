@@ -103,8 +103,8 @@ export function createItemCard(
   // either done or not, so they get no kill counter.
   if (
     !options.manual
-    && item.type === "journal"
-    && item.hornetDescription !== undefined
+    && (item.type === "highScore"
+      || (item.type === "journal" && item.hornetDescription !== undefined))
   ) {
     const value = result.value ?? 0;
     div.append(
