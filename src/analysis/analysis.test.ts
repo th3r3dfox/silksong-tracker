@@ -70,6 +70,20 @@ describe("Void Masses of the silk farm", () => {
   });
 });
 
+describe("silk skill", () => {
+  const runeRage = findItem("tool", (item) => item.id === "rune-rage");
+
+  test("is done when only its flag is set", () => {
+    const save = createSaveContext(createSaveWith({ hasSilkBomb: true }));
+    expect(evaluateItem(runeRage, save).status).toBe("done");
+  });
+
+  test("is missing when neither the skill nor its flag is set", () => {
+    const save = createSaveContext(createSaveWith({}));
+    expect(evaluateItem(runeRage, save).status).toBe("missing");
+  });
+});
+
 describe("key that is used up", () => {
   const key = findItem("anyOf", (item) => item.id === "key-craw-summons");
 

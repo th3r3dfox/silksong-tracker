@@ -122,11 +122,28 @@ export function getPlayerValue(
   return playerData?.[flag];
 }
 
+/**
+ * The flag that also unlocks each silk skill (`alternateUnlockedTest` in the game). The skill
+ * itself is not always marked as unlocked in the save.
+ */
+const SILK_SKILL_FLAGS: ReadonlyMap<string, string> = new Map([
+  ["Parry", "hasParry"],
+  ["Silk Bomb", "hasSilkBomb"],
+  ["Silk Boss Needle", "hasSilkBossNeedle"],
+  ["Silk Charge", "hasSilkCharge"],
+  ["Silk Spear", "hasNeedleThrow"],
+  ["Thread Sphere", "hasThreadSphere"],
+]);
+
 export function isToolUnlocked(
   save: SaveContext | undefined,
   tool: string,
 ): boolean {
-  return save?.tools.get(tool)?.["IsUnlocked"] === true;
+  const flag = SILK_SKILL_FLAGS.get(tool);
+  return (
+    save?.tools.get(tool)?.["IsUnlocked"] === true
+    || (flag !== undefined && getPlayerValue(save, flag) === true)
+  );
 }
 
 export function isQuestCompleted(
