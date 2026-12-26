@@ -1,3 +1,5 @@
+import type { SaveAnalysis } from "../analysis/analyze-save.ts";
+import { isObtainedIn } from "../analysis/analyze-save.ts";
 import { ITEMS_BY_KEY } from "../analysis/items.ts";
 import { createElement, createImage } from "../app/elements.ts";
 import { getAssetSrc } from "../asset-paths.ts";
@@ -12,13 +14,15 @@ export interface CornerIcon {
   readonly tooltip?: string;
   /** Called instead of the click action of the card. */
   readonly onClick?: () => void;
+  /** Whether it is hidden until the mouse is over the card. */
+  readonly revealOnHover?: boolean;
 }
 
-/** If the image is of an item that is needed for this one, it names that item and opens it. */
-export function getCornerIcon({
-  cornerIcon,
-  requires,
-}: Item): CornerIcon | undefined {
+export function getCornerIcon(
+  { cornerIcon, requires }: Item,
+  analysis: SaveAnalysis | undefined,
+  spoilerOn: boolean,
+): CornerIcon | undefined {
   if (cornerIcon === undefined) {
     return undefined;
   }
@@ -36,25 +40,29 @@ export function getCornerIcon({
     onClick: () => {
       showItemModal(requiredItem);
     },
+    revealOnHover: !spoilerOn && !isObtainedIn(analysis, requiredItem),
   };
 }
 
-/** Creates a button if the icon can be clicked. The card handles the click. */
 export function createCornerIcon({
   icon,
   tooltip,
   onClick,
+  revealOnHover = false,
 }: CornerIcon): HTMLElement {
+  const className = revealOnHover
+    ? "corner-icon reveal-on-hover"
+    : "corner-icon";
   const img = createImage(getAssetSrc(icon), "", tooltip);
   markAsItemIcon(img);
 
   if (onClick === undefined) {
-    const span = createElement("span", "corner-icon", img);
+    const span = createElement("span", className, img);
     span.title = tooltip ?? "";
     return span;
   }
 
-  const button = createElement("button", "corner-icon", img);
+  const button = createElement("button", className, img);
   button.type = "button";
   button.title = tooltip ?? "";
   return button;

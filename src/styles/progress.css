@@ -300,6 +300,10 @@
   margin: 0;
 }
 
+.item-card:not(:hover) .corner-icon.reveal-on-hover {
+  visibility: hidden;
+}
+
 button.corner-icon:hover,
 button.corner-icon:focus-visible {
   transform: scale(1.15);

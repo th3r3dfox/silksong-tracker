@@ -97,7 +97,11 @@ export function updateCategorySection(
   if (showCards) {
     subgrid.replaceChildren(
       ...cards.map((card) =>
-        createItemCard(card, options, getCornerIcon(card.item)),
+        createItemCard(
+          card,
+          options,
+          getCornerIcon(card.item, analysis, options.spoilerOn),
+        ),
       ),
     );
   }

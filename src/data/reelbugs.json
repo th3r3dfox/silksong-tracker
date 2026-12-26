@@ -47,6 +47,7 @@
       "items": [
         {
           "act": 2,
+          "cornerIcon": "lures/Linecaster_Lure.png",
           "description": "They swim the vast, dark sea. Caught in Undersea.",
           "flag": "Reelbug Urchin",
           "icon": "reelbugs/Salt_Urchin.png",
@@ -58,6 +59,7 @@
         },
         {
           "act": 2,
+          "cornerIcon": "lures/Linecaster_Lure.png",
           "description": "They swim the vast, dark sea. Caught in Undersea.",
           "flag": "Reelbug Hermit Basic",
           "icon": "reelbugs/Shell_Hermit.png",
@@ -69,6 +71,7 @@
         },
         {
           "act": 2,
+          "cornerIcon": "lures/Linecaster_Lure.png",
           "description": "They swim the vast, dark sea. Caught in Undersea, Pharloom Bay, Drowned Depths, Scourer's Fort and Bilewater.",
           "flag": "Reelbug Sea Slug",
           "icon": "reelbugs/Slig.png",
@@ -80,6 +83,7 @@
         },
         {
           "act": 2,
+          "cornerIcon": "lures/Linecaster_Lure.png",
           "description": "They swim the vast, dark sea. Caught in Undersea.",
           "flag": "Reelbug Red Crab",
           "icon": "reelbugs/Red_Grendis.png",
@@ -91,6 +95,7 @@
         },
         {
           "act": 2,
+          "cornerIcon": "lures/Linecaster_Lure.png",
           "description": "They swim the vast, dark sea. Caught in Undersea.",
           "flag": "Reelbug Cucumber",
           "icon": "reelbugs/Cuegong.png",
@@ -102,6 +107,7 @@
         },
         {
           "act": 2,
+          "cornerIcon": "lures/Linecaster_Lure.png",
           "description": "They swim the vast, dark sea. Caught in Undersea.",
           "flag": "Reelbug Spindle",
           "icon": "reelbugs/Spindlefin.png",
@@ -113,6 +119,7 @@
         },
         {
           "act": 2,
+          "cornerIcon": "lures/Linecaster_Lure.png",
           "description": "They swim the vast, dark sea. Caught in Undersea, Pharloom Bay, Scourer's Fort and Bilewater.",
           "flag": "Reelbug Prawn Baby",
           "icon": "reelbugs/Squibble.png",
@@ -124,6 +131,7 @@
         },
         {
           "act": 2,
+          "cornerIcon": "lures/Linecaster_Lure.png",
           "description": "They swim the vast, dark sea. Caught in Undersea.",
           "flag": "Reelbug Hermit Point",
           "icon": "reelbugs/Cone_Hermit.png",
@@ -135,6 +143,7 @@
         },
         {
           "act": 2,
+          "cornerIcon": "lures/Linecaster_Lure.png",
           "description": "They swim the vast, dark sea. Caught in Pharloom Bay and Undersea.",
           "flag": "Reelbug Sea Crab",
           "icon": "reelbugs/Sea_Criggle.png",
@@ -146,6 +155,7 @@
         },
         {
           "act": 2,
+          "cornerIcon": "lures/Linecaster_Lure.png",
           "description": "They swim the vast, dark sea. Caught in Undersea and Scourer's Fort.",
           "flag": "Reelbug Flit",
           "icon": "reelbugs/Flinnlin.png",
@@ -157,6 +167,7 @@
         },
         {
           "act": 2,
+          "cornerIcon": "lures/Linecaster_Lure.png",
           "description": "They swim the vast, dark sea. Caught in Undersea.",
           "flag": "Reelbug Hermit Pod",
           "icon": "reelbugs/Pod_Hermit.png",
@@ -168,6 +179,7 @@
         },
         {
           "act": 2,
+          "cornerIcon": "lures/Linecaster_Lure.png",
           "description": "In wet caves choked with salt and kelp. Caught in Drowned Depths.",
           "flag": "Reelbug Worm",
           "icon": "reelbugs/Lydra.png",
@@ -179,6 +191,7 @@
         },
         {
           "act": 2,
+          "cornerIcon": "lures/Linecaster_Lure.png",
           "description": "In wet caves choked with salt and kelp. Caught in Drowned Depths.",
           "flag": "Reelbug Jelly",
           "icon": "reelbugs/Sea_Gel.png",
@@ -190,6 +203,7 @@
         },
         {
           "act": 2,
+          "cornerIcon": "lures/Linecaster_Lure.png",
           "description": "In wet caves choked with salt and kelp. Caught in Drowned Depths.",
           "flag": "Reelbug Seahorse",
           "icon": "reelbugs/Sorsha.png",
@@ -201,6 +215,7 @@
         },
         {
           "act": 2,
+          "cornerIcon": "lures/Linecaster_Lure.png",
           "description": "In wet caves choked with salt and kelp. Caught in Drowned Depths.",
           "flag": "Reelbug Kelp Jelly",
           "icon": "reelbugs/Laoma.png",
@@ -212,6 +227,7 @@
         },
         {
           "act": 2,
+          "cornerIcon": "lures/Lifeblood_Lure.png",
           "description": "In wet caves choked with salt and kelp. Their shell has been overtaken by a foreign substance. Caught in Drowned Depths. Requires the Lifeblood Lure.",
           "flag": "Reelbug Blue Jelly",
           "icon": "reelbugs/Plasmified_Gel.png",
@@ -223,6 +239,7 @@
         },
         {
           "act": 2,
+          "cornerIcon": "lures/Lifeblood_Lure.png",
           "description": "In wet caves choked with salt and kelp. Their shell has been overtaken by a foreign substance. Caught in Drowned Depths. Requires the Lifeblood Lure.",
           "flag": "Reelbug Deep Worm",
           "icon": "reelbugs/Plasmamor.png",
@@ -234,6 +251,7 @@
         },
         {
           "act": 2,
+          "cornerIcon": "lures/Linecaster_Lure.png",
           "description": "They wait in the dark at the sea's deepest depth. Caught in Drowned Depths.",
           "flag": "Reelbug Deep Fly",
           "icon": "reelbugs/Ladys_Veil.png",
@@ -245,6 +263,7 @@
         },
         {
           "act": 2,
+          "cornerIcon": "lures/Linecaster_Lure.png",
           "description": "They wait in the dark at the sea's deepest depth. Caught in Drowned Depths.",
           "flag": "Reelbug Grand Jelly",
           "icon": "reelbugs/Grand_Sea_Gel.png",
@@ -256,6 +275,7 @@
         },
         {
           "act": 2,
+          "cornerIcon": "lures/Lifeblood_Lure.png",
           "description": "Around the island wreathed in storm. Their shell has been overtaken by a foreign substance. Caught in Undersea. Requires the Lifeblood Lure.",
           "flag": "Reelbug Blue Prawn",
           "icon": "reelbugs/Plasmified_Squibble.png",
@@ -267,6 +287,7 @@
         },
         {
           "act": 2,
+          "cornerIcon": "lures/Lifeblood_Lure.png",
           "description": "Around the island wreathed in storm. Their shell has been overtaken by a foreign substance. Caught in Undersea. Requires the Lifeblood Lure.",
           "flag": "Reelbug Blue Tock",
           "icon": "reelbugs/Watertokk.png",
@@ -278,6 +299,7 @@
         },
         {
           "act": 2,
+          "cornerIcon": "lures/Lifeblood_Lure.png",
           "description": "Around the island wreathed in storm. Their shell has been overtaken by a foreign substance. Caught in Undersea. Requires the Lifeblood Lure.",
           "flag": "Reelbug Deep Jelly",
           "icon": "reelbugs/Plasmella.png",
@@ -295,6 +317,7 @@
       "items": [
         {
           "act": 2,
+          "cornerIcon": "lures/Linecaster_Lure.png",
           "description": "In vibrant moss, far from these waters. Caught in Moss Grotto, Wormways, Weavenest Atla, Bone Bottom and Memorium.",
           "flag": "Reelbug Dragonfly",
           "icon": "reelbugs/Pendralin.png",
@@ -306,6 +329,7 @@
         },
         {
           "act": 2,
+          "cornerIcon": "lures/Linecaster_Lure.png",
           "description": "In vibrant moss, far from these waters. Caught in Moss Grotto, Wormways, Weavenest Atla and Bone Bottom.",
           "flag": "Reelbug Moss",
           "icon": "reelbugs/Mosspuggle.png",
@@ -317,6 +341,7 @@
         },
         {
           "act": 2,
+          "cornerIcon": "lures/Lava_Lure.png",
           "description": "Beneath the bone, in lava lakes. Caught in The Abyss, Far Fields, Deep Docks, Weavenest Atla and The Marrow. Requires the Lava Lure.",
           "flag": "Reelbug Bone Worm",
           "icon": "reelbugs/Borne.png",
@@ -328,6 +353,7 @@
         },
         {
           "act": 2,
+          "cornerIcon": "lures/Lava_Lure.png",
           "description": "Beneath the bone, in lava lakes. Caught in The Abyss, Far Fields, Deep Docks, Weavenest Atla and The Marrow. Requires the Lava Lure.",
           "flag": "Reelbug Bone Basic",
           "icon": "reelbugs/Marrowmunda.png",
@@ -339,6 +365,7 @@
         },
         {
           "act": 2,
+          "cornerIcon": "lures/Lava_Lure.png",
           "description": "Beneath the bone, in lava lakes. Caught in Far Fields, The Abyss, Deep Docks, Weavenest Atla and The Marrow. Requires the Lava Lure.",
           "flag": "Reelbug Rock",
           "icon": "reelbugs/Chuttle.png",
@@ -350,6 +377,7 @@
         },
         {
           "act": 2,
+          "cornerIcon": "lures/Linecaster_Lure.png",
           "description": "Beneath the bone, in lava lakes. Caught in Moss Grotto, Far Fields, The Abyss, Deep Docks, Weavenest Atla, Wormways, The Marrow and Bone Bottom.",
           "flag": "Reelbug Bone Worm Tiny",
           "icon": "reelbugs/Chask.png",
@@ -361,6 +389,7 @@
         },
         {
           "act": 2,
+          "cornerIcon": "lures/Lava_Lure.png",
           "description": "Near steel structures, built to mine blazing stone. Caught in The Abyss, Far Fields, Deep Docks, Weavenest Atla and The Marrow. Requires the Lava Lure.",
           "flag": "Reelbug Rock Glow",
           "icon": "reelbugs/Gem_Chuttle.png",
@@ -372,6 +401,7 @@
         },
         {
           "act": 2,
+          "cornerIcon": "lures/Lava_Lure.png",
           "description": "Near steel structures, built to mine blazing stone. Caught in Far Fields, The Abyss, Deep Docks and Weavenest Atla. Requires the Lava Lure.",
           "flag": "Reelbug Tar Slug",
           "icon": "reelbugs/Lavaslig.png",
@@ -383,6 +413,7 @@
         },
         {
           "act": 2,
+          "cornerIcon": "lures/Lava_Lure.png",
           "description": "Across cindered fields at Pharloom's base. Caught in Far Fields, The Abyss, Deep Docks and Weavenest Atla. Requires the Lava Lure.",
           "flag": "Reelbug Bone Urchin",
           "icon": "reelbugs/Skurklin.png",
@@ -394,6 +425,7 @@
         },
         {
           "act": 2,
+          "cornerIcon": "lures/Linecaster_Lure.png",
           "description": "Upon the moors, in still, dark pools. Caught in Greymoor.",
           "flag": "Reelbug Chunky",
           "icon": "reelbugs/Squarb.png",
@@ -405,6 +437,7 @@
         },
         {
           "act": 2,
+          "cornerIcon": "lures/Linecaster_Lure.png",
           "description": "Upon the moors, in still, dark pools. Caught in Wisp Thicket and Greymoor.",
           "flag": "Reelbug Redleaf",
           "icon": "reelbugs/Greyleaf.png",
@@ -416,6 +449,7 @@
         },
         {
           "act": 2,
+          "cornerIcon": "lures/Linecaster_Lure.png",
           "description": "Upon the moors, in still, dark pools. Caught in Greymoor.",
           "flag": "Reelbug Greyrag",
           "icon": "reelbugs/Raggle.png",
@@ -427,6 +461,7 @@
         },
         {
           "act": 2,
+          "cornerIcon": "lures/Linecaster_Lure.png",
           "description": "Above the grey plains, in a grove grown thick. Caught in Wisp Thicket.",
           "flag": "Reelbug Wispcroak",
           "icon": "reelbugs/Ooglig.png",
@@ -438,6 +473,7 @@
         },
         {
           "act": 2,
+          "cornerIcon": "lures/Linecaster_Lure.png",
           "description": "It hides within the tangled wood. Caught in Shellwood and Memorium.",
           "flag": "Reelbug Pondskater",
           "icon": "reelbugs/Pondpollo.png",
@@ -449,6 +485,7 @@
         },
         {
           "act": 2,
+          "cornerIcon": "lures/Linecaster_Lure.png",
           "description": "It hides within the tangled wood. Caught in Shellwood.",
           "flag": "Reelbug Kite",
           "icon": "reelbugs/Mandara.png",
@@ -460,6 +497,7 @@
         },
         {
           "act": 2,
+          "cornerIcon": "lures/Linecaster_Lure.png",
           "description": "It hides within the tangled wood. Caught in Shellwood and Memorium.",
           "flag": "Reelbug Stick Insect",
           "icon": "reelbugs/Splinterswim.png",
@@ -471,6 +509,7 @@
         },
         {
           "act": 2,
+          "cornerIcon": "lures/Linecaster_Lure.png",
           "description": "Beside the moss, in a shrine of spiders. Caught in Bilewater and Weavenest Atla.",
           "flag": "Reelbug Servitor",
           "icon": "reelbugs/Servitor_Lis.png",
@@ -482,6 +521,7 @@
         },
         {
           "act": 2,
+          "cornerIcon": "lures/Linecaster_Lure.png",
           "description": "In waters choked by maggots and muck. Caught in Pharloom Bay and Bilewater.",
           "flag": "Reelbug Mosquito Larva",
           "icon": "reelbugs/Squittle.png",
@@ -493,6 +533,7 @@
         },
         {
           "act": 2,
+          "cornerIcon": "lures/Linecaster_Lure.png",
           "description": "In waters choked by maggots and muck. Caught in Pharloom Bay and Bilewater.",
           "flag": "Reelbug Muckbaby",
           "icon": "reelbugs/Scradlug.png",
@@ -504,6 +545,7 @@
         },
         {
           "act": 2,
+          "cornerIcon": "lures/Linecaster_Lure.png",
           "description": "In waters choked by maggots and muck. Caught in Putrified Ducts, Pharloom Bay and Bilewater.",
           "flag": "Reelbug Goldsack",
           "icon": "reelbugs/Golsac.png",
@@ -515,6 +557,7 @@
         },
         {
           "act": 2,
+          "cornerIcon": "lures/Linecaster_Lure.png",
           "description": "In waters choked by maggots and muck. Caught in Sinner's Road, Putrified Ducts, Pharloom Bay, Bilewater and Wisp Thicket.",
           "flag": "Reelbug Swamp Worm",
           "icon": "reelbugs/Morg.png",
@@ -526,6 +569,7 @@
         },
         {
           "act": 2,
+          "cornerIcon": "lures/Linecaster_Lure.png",
           "description": "Cast beside the many cages. Caught in Sinner's Road, Shellwood, Memorium, Wisp Thicket, Weavenest Atla, Greymoor and The Slab.",
           "flag": "Reelbug Scuttler",
           "icon": "reelbugs/Scutter.png",
@@ -537,6 +581,7 @@
         },
         {
           "act": 2,
+          "cornerIcon": "lures/Linecaster_Lure.png",
           "description": "Cast beside the many cages. Caught in Sinner's Road, Pharloom Bay, Bilewater and Wisp Thicket.",
           "flag": "Reelbug Mucklip",
           "icon": "reelbugs/Mucklip.png",
@@ -548,6 +593,7 @@
         },
         {
           "act": 2,
+          "cornerIcon": "lures/Linecaster_Lure.png",
           "description": "In the fortress prison, where crust meets stone. Caught in The Slab.",
           "flag": "Reelbug Coralnut",
           "icon": "reelbugs/Crust_Urchin.png",
@@ -559,6 +605,7 @@
         },
         {
           "act": 2,
+          "cornerIcon": "lures/Linecaster_Lure.png",
           "description": "Within once flowing waters turned sick and stagnant. Caught in Putrified Ducts.",
           "flag": "Reelbug Gourd",
           "icon": "reelbugs/Gorrag.png",
@@ -570,6 +617,7 @@
         },
         {
           "act": 2,
+          "cornerIcon": "lures/Linecaster_Lure.png",
           "description": "Within once flowing waters turned sick and stagnant. Caught in Putrified Ducts.",
           "flag": "Reelbug Mosquito Spit Larva",
           "icon": "reelbugs/Spit_Squittle.png",
@@ -581,6 +629,7 @@
         },
         {
           "act": 2,
+          "cornerIcon": "lures/Linecaster_Lure.png",
           "description": "Swimming shallow in the purest, palest waters. Caught in Pharloom Bay, Bilewater, Putrified Ducts and Far Fields.",
           "flag": "Reelbug Redwing",
           "icon": "reelbugs/Whitewing.png",
@@ -592,6 +641,7 @@
         },
         {
           "act": 2,
+          "cornerIcon": "lures/Linecaster_Lure.png",
           "description": "Swimming shallow in the purest, palest waters. Caught in Pharloom Bay and Putrified Ducts.",
           "flag": "Reelbug White Flit",
           "icon": "reelbugs/Fleur.png",
@@ -603,6 +653,7 @@
         },
         {
           "act": 2,
+          "cornerIcon": "lures/Linecaster_Lure.png",
           "description": "Swimming shallow in the purest, palest waters. Caught in Pharloom Bay, Bilewater and Putrified Ducts.",
           "flag": "Reelbug Long Kite",
           "icon": "reelbugs/Floonid.png",
@@ -614,6 +665,7 @@
         },
         {
           "act": 2,
+          "cornerIcon": "lures/Linecaster_Lure.png",
           "description": "Atop the grand citadel, in waters flowing fast. Caught in High Halls.",
           "flag": "Reelbug Gold Spindle",
           "icon": "reelbugs/Gildspindle.png",
@@ -625,6 +677,7 @@
         },
         {
           "act": 2,
+          "cornerIcon": "lures/Linecaster_Lure.png",
           "description": "Atop the grand citadel, in waters flowing fast. Caught in High Halls.",
           "flag": "Reelbug Angel",
           "icon": "reelbugs/Engel.png",
@@ -636,6 +689,7 @@
         },
         {
           "act": 2,
+          "cornerIcon": "lures/Lava_Lure.png",
           "description": "In smelting pools buried below the gilded capital. Caught in Underworks and Far Fields. Requires the Lava Lure.",
           "flag": "Reelbug Shardswimmer",
           "icon": "reelbugs/Shardfin.png",
@@ -647,6 +701,7 @@
         },
         {
           "act": 2,
+          "cornerIcon": "lures/Lava_Lure.png",
           "description": "In smelting pools buried below the gilded capital. Caught in Underworks. Requires the Lava Lure.",
           "flag": "Reelbug Cauldron Bug",
           "icon": "reelbugs/Smelg.png",
@@ -658,6 +713,7 @@
         },
         {
           "act": 2,
+          "cornerIcon": "lures/Linecaster_Lure.png",
           "description": "Search inside the frosted peak. Caught in Mount Fay.",
           "flag": "Reelbug Iceshard",
           "icon": "reelbugs/Okara-kara.png",
@@ -669,6 +725,7 @@
         },
         {
           "act": 2,
+          "cornerIcon": "lures/Linecaster_Lure.png",
           "description": "Search inside the frosted peak. Caught in Mount Fay.",
           "flag": "Reelbug Iceflake",
           "icon": "reelbugs/Mneminite.png",
@@ -680,6 +737,7 @@
         },
         {
           "act": 2,
+          "cornerIcon": "lures/Linecaster_Lure.png",
           "description": "Search inside the frosted peak. Caught in Mount Fay.",
           "flag": "Reelbug Grand Iceflake",
           "icon": "reelbugs/Mnemonodite.png",
@@ -691,6 +749,7 @@
         },
         {
           "act": 2,
+          "cornerIcon": "lures/Linecaster_Lure.png",
           "description": "Once alive in green caves lost to time. Could it still exist? Caught in Memorium.",
           "flag": "Reelbug Cloverleaf",
           "icon": "reelbugs/Greenleaf.png",
@@ -702,6 +761,7 @@
         },
         {
           "act": 3,
+          "cornerIcon": "lures/Linecaster_Lure.png",
           "description": "Through sparkling waters in the bones of an ancient beast. Caught in Far Fields. Reaching it requires Silk Soar.",
           "flag": "Reelbug Sail",
           "icon": "reelbugs/Salornia.png",
