@@ -13,6 +13,7 @@ const mocks = vi.hoisted(() => ({
   deleteStoredSaveFileHandle: vi.fn<() => Promise<void>>(),
   getStoredSaveFileHandle: vi.fn<() => Promise<unknown>>(),
   hasReadPermission: vi.fn<() => Promise<boolean>>(),
+  matchDLCFilterToSave: vi.fn<(save: unknown, isNewFile: boolean) => void>(),
   notice: {
     addEventListener: vi.fn<(type: string, listener: () => void) => void>(),
     classList: {
@@ -52,6 +53,9 @@ vi.mock("../app/async.ts", () => ({
 }));
 vi.mock("../app/toast.ts", () => ({
   showToast: mocks.showToast,
+}));
+vi.mock("./dlc-dropdown.ts", () => ({
+  matchDLCFilterToSave: mocks.matchDLCFilterToSave,
 }));
 vi.mock("./upload-overlay.ts", () => ({
   hideUploadOverlay: vi.fn(),

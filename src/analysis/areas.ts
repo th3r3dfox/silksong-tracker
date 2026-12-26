@@ -1,3 +1,4 @@
+import type { DLC } from "../types/DLC.ts";
 import type { Item } from "../types/Item.ts";
 import { DATA_FILES, getItemScene } from "./items.ts";
 
@@ -19,6 +20,23 @@ const SCENE_AREAS: ReadonlyMap<string, string> = (() => {
 export const AREAS: readonly string[] = DATA_FILES.scenes.map(
   (category) => category.label,
 );
+
+/** The DLC of each area whose rooms were all added by it. */
+const AREA_DLCS: ReadonlyMap<string, DLC> = (() => {
+  const areaDLCs = new Map<string, DLC>();
+  for (const { items, label } of DATA_FILES.scenes) {
+    const dlc = items[0]?.dlc;
+    if (dlc !== undefined && items.every((item) => item.dlc === dlc)) {
+      areaDLCs.set(label, dlc);
+    }
+  }
+  return areaDLCs;
+})();
+
+/** Returns undefined for the areas of the base game. */
+export function getAreaDLC(area: string): DLC | undefined {
+  return AREA_DLCS.get(area);
+}
 
 /** Returns undefined for items with no known location, such as journal entries and wishes. */
 export function getItemArea(item: Item): string | undefined {

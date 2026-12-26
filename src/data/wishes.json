@@ -210,6 +210,7 @@
         {
           "act": 2,
           "description": "Reclaim the shell stolen by the scourers in Scourer's Fort.",
+          "dlc": "sea-of-sorrow",
           "flag": "Bay Crest",
           "icon": "quest/Seek_Quest_Icon.png",
           "id": "strength-of-the-sea",
@@ -427,6 +428,7 @@
         {
           "act": 3,
           "description": "Speak to Couriers Tipp and Pill in Bellhart.",
+          "dlc": "sea-of-sorrow",
           "flag": "Courier Bay Access Pre",
           "icon": "quest/wayfarer.png",
           "id": "forgotten-sea-1",
@@ -437,6 +439,7 @@
         {
           "act": 3,
           "description": "Reopen the path between Pharloom and its forgotten sea. A route may have been discovered near Fleatopia.",
+          "dlc": "sea-of-sorrow",
           "flag": "Courier Bay Access",
           "icon": "quest/wayfarer.png",
           "id": "forgotten-sea-2",
@@ -447,6 +450,7 @@
         {
           "act": 3,
           "description": "Report to Couriers Tipp and Pill in Bellhart.",
+          "dlc": "sea-of-sorrow",
           "flag": "Courier Bay Access Pt2",
           "icon": "quest/wayfarer.png",
           "id": "forgotten-sea-3",
@@ -457,6 +461,7 @@
         {
           "act": 2,
           "description": "Aid the reelers lost on the seas near Gamorga. Travel to their raft via the Boatbug of Pharloom Bay.",
+          "dlc": "sea-of-sorrow",
           "flag": "Obtain Lightning Shield",
           "icon": "quest/wayfarer.png",
           "id": "bugs-adrift",
@@ -467,6 +472,7 @@
         {
           "act": 2,
           "description": "Speak to Meego, atop the Scourer's Fort.",
+          "dlc": "sea-of-sorrow",
           "flag": "Bay Final Treasure Pre",
           "icon": "quest/wayfarer.png",
           "id": "sea-of-sorrow-1",
@@ -477,6 +483,7 @@
         {
           "act": 2,
           "description": "Find the Lodestone lost in the Undersea's Drowned Depths.",
+          "dlc": "sea-of-sorrow",
           "flag": "Bay Final Treasure",
           "icon": "quest/wayfarer.png",
           "id": "sea-of-sorrow-2",
@@ -487,6 +494,7 @@
         {
           "act": 2,
           "description": "Speak to Meego, atop the Scourer's Fort.",
+          "dlc": "sea-of-sorrow",
           "flag": "Bay Final Treasure 2",
           "icon": "quest/wayfarer.png",
           "id": "sea-of-sorrow-3",
@@ -497,6 +505,7 @@
         {
           "act": 2,
           "description": "Travel to Hatchery Rock and claim the island's treasure before the Bluebloods.",
+          "dlc": "sea-of-sorrow",
           "flag": "Bay Final Treasure Final",
           "icon": "quest/wayfarer.png",
           "id": "sea-of-sorrow-4",
@@ -583,6 +592,7 @@
         {
           "act": 2,
           "description": "Collect 6 Groll Eggs from the cliffs above Pharloom Bay.",
+          "dlc": "sea-of-sorrow",
           "flag": "Bay Gull Eggs",
           "icon": "quest/Gather.png",
           "id": "egg-gathering",
@@ -593,6 +603,7 @@
         {
           "act": 2,
           "description": "Collect 4 Squib Jigs from Pharloom Bay and the nearby islands.",
+          "dlc": "sea-of-sorrow",
           "flag": "Retrieve Fishing Hooks",
           "icon": "quest/Gather.png",
           "id": "retrieve-squib-jigs",
@@ -771,6 +782,7 @@
         {
           "act": 2,
           "description": "Speak to Gurly at the Salty Shell.",
+          "dlc": "sea-of-sorrow",
           "flag": "Giant Gull Hunt Pre",
           "icon": "quest/Grand_Hunt_Quest_Icon.png",
           "id": "abersham-hunt-1",
@@ -781,6 +793,7 @@
         {
           "act": 2,
           "description": "Hunt Abersham the Insatiable atop the Pillars near Pharloom Bay.",
+          "dlc": "sea-of-sorrow",
           "flag": "Giant Gull Hunt",
           "icon": "quest/Grand_Hunt_Quest_Icon.png",
           "id": "abersham-hunt-2",
@@ -870,6 +883,7 @@
         {
           "act": 2,
           "description": "Donate 360 Rosaries to the starving bugs of Pharloom Bay.",
+          "dlc": "sea-of-sorrow",
           "flag": "Bay Donation 1",
           "icon": "quest/donate.png",
           "id": "mercy-for-the-scoured",
@@ -959,6 +973,7 @@
         {
           "act": 2,
           "description": "Deliver supplies to Brack in Pharloom Bay.",
+          "dlc": "sea-of-sorrow",
           "flag": "Courier Delivery Bay",
           "icon": "quest/Delivery.png",
           "id": "pharloom-bay-supplies",
@@ -1037,6 +1052,7 @@
         {
           "act": 2,
           "description": "Use the Linecaster to catch 12 species of reelbug from Pharloom's waters.",
+          "dlc": "sea-of-sorrow",
           "flag": "Bay Linecaster",
           "icon": "quest/Learn_Quest_Icon.png",
           "id": "reelers-rite",

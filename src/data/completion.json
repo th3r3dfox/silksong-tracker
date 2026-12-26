@@ -259,6 +259,7 @@
         {
           "act": 2,
           "description": "Found in the basement of Saltbreak Manor (Bay_Mansion_Basement).",
+          "dlc": "sea-of-sorrow",
           "flag": "Seal Chit Bay Mansion Basement",
           "icon": "completion/Choral_Commandment.png",
           "id": "choral-commandment-5",
@@ -271,6 +272,7 @@
         {
           "act": 2,
           "description": "Found in Scourer's Fort (Bay_Fort_07).",
+          "dlc": "sea-of-sorrow",
           "flag": "Bone Record Bay Fort",
           "icon": "completion/Bone_Scroll.png",
           "id": "bone-scroll-5",
@@ -372,6 +374,7 @@
         {
           "act": 2,
           "description": "Found in the Drowned Depths (Bay_Cave_07). Old seafarer's song played to recall companions lost to the waves.",
+          "dlc": "sea-of-sorrow",
           "flag": "Psalm Cylinder Bay Kelp Caves",
           "icon": "completion/Psalm_Cylinder.png",
           "id": "psalm-cylinder-drowned-depths",
@@ -981,6 +984,7 @@
         {
           "act": 2,
           "description": "Entry unlocked by collecting a Pearl, found in Clambite Cove.",
+          "dlc": "sea-of-sorrow",
           "flag": "Rosary Pearl",
           "icon": "completion/Pearl.png",
           "id": "materium-pearl",
@@ -999,6 +1003,7 @@
         {
           "act": 2,
           "description": "Natural crystalline mineral harvested from the ocean of Pharloom Bay, corrosive to the shells of most bugs.",
+          "dlc": "sea-of-sorrow",
           "flag": "Salt",
           "icon": "completion/Salt.png",
           "id": "materium-salt",
@@ -1010,6 +1015,7 @@
         {
           "act": 2,
           "description": "Entry unlocked by collecting a Groll Egg from the cliffs above Pharloom Bay.",
+          "dlc": "sea-of-sorrow",
           "flag": "Bay Gull Egg",
           "icon": "completion/Groll_Egg.png",
           "id": "materium-groll-egg",
@@ -1021,6 +1027,7 @@
         {
           "act": 2,
           "description": "Entry unlocked by defeating Abersham the Insatiable and claiming its Groll Plume.",
+          "dlc": "sea-of-sorrow",
           "flag": "Groll Plume",
           "icon": "completion/Groll_Plume.png",
           "id": "materium-groll-plume",
@@ -1218,6 +1225,7 @@
         {
           "act": 3,
           "description": "Given by Saltservant Scratch in Saltbreak Manor after catching all 60 species of reelbug with the Linecaster.",
+          "dlc": "sea-of-sorrow",
           "flag": "Reelbug Memento",
           "icon": "completion/Memento_Reelers.png",
           "id": "memento-reeler",
@@ -1615,6 +1623,7 @@
         {
           "act": 2,
           "description": "Scourer's Fort, in the room with the silk grub cocoons (Bay_Fort_04).",
+          "dlc": "sea-of-sorrow",
           "flag": "Silk Grub Large Cocoon",
           "icon": "completion/Silkeater.png",
           "id": "Silkeater-10",
@@ -2038,6 +2047,7 @@
         {
           "act": 2,
           "description": "Sold by the shopkeeper of Pharloom Bay for 80 Rosaries. Shows the town and the caves beside.",
+          "dlc": "sea-of-sorrow",
           "flag": "HasBayTownMap",
           "icon": "completion/Pharloom_Bay_Map.png",
           "id": "map-pharloom-bay-map",
@@ -2048,6 +2058,7 @@
         {
           "act": 2,
           "description": "Sold by the shopkeeper of Pharloom Bay for 120 Rosaries. Shows the islands of the Undersea.",
+          "dlc": "sea-of-sorrow",
           "flag": "HasBaySeaMap",
           "icon": "completion/Island_Maps.png",
           "id": "map-island-maps",
@@ -2058,6 +2069,7 @@
         {
           "act": 2,
           "description": "Obtained from a rough map in the Drowned Depths (Bay_Cave_08).",
+          "dlc": "sea-of-sorrow",
           "flag": "HasBayKelpForestMap",
           "icon": "completion/Drowned_Depths_Map.png",
           "id": "map-drowned-depths-map",
@@ -2068,6 +2080,7 @@
         {
           "act": 2,
           "description": "Obtained from a ragged cloth in Scourer's Fort (Bay_Fort_11).",
+          "dlc": "sea-of-sorrow",
           "flag": "HasBayFortMap",
           "icon": "completion/Scourer's_Fort_Map.png",
           "id": "map-scourer-s-fort-map",
@@ -2078,6 +2091,7 @@
         {
           "act": 2,
           "description": "Obtained from a thick cloth in the laboratory of Gamorga (Bay_Island_Lab).",
+          "dlc": "sea-of-sorrow",
           "flag": "HasBlueIslandMap",
           "icon": "completion/Gamorga_Map.png",
           "id": "map-gamorga-map",
@@ -2088,6 +2102,7 @@
         {
           "act": 2,
           "description": "Obtained from a technical map inside the Dauntilus.",
+          "dlc": "sea-of-sorrow",
           "flag": "HasBayGalleonMap",
           "icon": "completion/Dauntilus_Map.png",
           "id": "map-dauntilus-map",
@@ -2546,6 +2561,7 @@
           "act": 2,
           "area": "Bellhart",
           "description": "Given by Brack in Pharloom Bay after defeating Abersham the Insatiable, killing a Flinnskipper and upgrading the Seafarer Crest. It must be hung on the outside of the Bellhome.",
+          "dlc": "sea-of-sorrow",
           "flag": "BelltownHouseFlagInstalled",
           "icon": "completion/Scourers_Flag.png",
           "id": "bellhome-scourers-flag",
@@ -3185,6 +3201,7 @@
           "act": 2,
           "area": "Drowned Depths",
           "description": "Wave arena in Drowned Depths (Bay_Cave_11). The exit closes until every wave is cleared.",
+          "dlc": "sea-of-sorrow",
           "flag": "defeatedKelpPirateCrew",
           "icon": "scenes/drowneddepths/Bay_Cave_11.png",
           "id": "arena-bay-cave-11-battle-scene",
@@ -3207,6 +3224,7 @@
             }
           ],
           "description": "Wave arena in Scourer's Fort (Bay_Fort_04). The exit closes until every wave is cleared.",
+          "dlc": "sea-of-sorrow",
           "icon": "scenes/scourersfort/Bay_Fort_04.png",
           "id": "arena-bay-fort-04-battle-scene",
           "label": "Arena: Scourer's Fort #1",
@@ -3228,6 +3246,7 @@
             }
           ],
           "description": "Wave arena in Scourer's Fort (Bay_Fort_08). The exit closes until every wave is cleared.",
+          "dlc": "sea-of-sorrow",
           "icon": "scenes/scourersfort/Bay_Fort_08.png",
           "id": "arena-bay-fort-08-battle-scene",
           "label": "Arena: Scourer's Fort #2",
@@ -3238,6 +3257,7 @@
         {
           "act": 2,
           "description": "Wave arena in Undersea (Bay_Raft). The exit closes until every wave is cleared.",
+          "dlc": "sea-of-sorrow",
           "flag": "Battle Scene",
           "icon": "scenes/undersea/Bay_Raft.png",
           "id": "arena-bay-raft-battle-scene",
@@ -3250,6 +3270,7 @@
         {
           "act": 2,
           "description": "Wave arena in Undersea (Bay_Ship_06). The exit closes until every wave is cleared.",
+          "dlc": "sea-of-sorrow",
           "flag": "Battle Scene",
           "icon": "scenes/undersea/Bay_Ship_06.png",
           "id": "arena-bay-ship-06-battle-scene",
@@ -3262,6 +3283,7 @@
         {
           "act": 2,
           "description": "Wave arena in Undersea (Bay_Ship_08). The exit closes until every wave is cleared.",
+          "dlc": "sea-of-sorrow",
           "flag": "Battle Scene",
           "icon": "scenes/undersea/Bay_Ship_08.png",
           "id": "arena-bay-ship-08-battle-scene",
@@ -3274,6 +3296,7 @@
         {
           "act": 2,
           "description": "Defend Pharloom Bay from the scourers' assault on the town.",
+          "dlc": "sea-of-sorrow",
           "flag": "defeatedBayTownAssault",
           "icon": "scenes/pharloombay/Bay_01.png",
           "id": "arena-bay-town-assault",
@@ -3285,6 +3308,7 @@
         {
           "act": 2,
           "description": "Scourer gauntlet at the wreck on Sharpshoal Reef (Bay_Island_Test). Clearing it gives the Brig Key.",
+          "dlc": "sea-of-sorrow",
           "flag": "bayCrashedAirshipBattleCompleted",
           "icon": "scenes/undersea/Bay_Island_Test.png",
           "id": "arena-bay-crashed-airship",
@@ -3654,6 +3678,7 @@
         {
           "act": 2,
           "description": "Bench in Drowned Depths (Bay_Cave_07). Hit the shell to flip it over into a bench.",
+          "dlc": "sea-of-sorrow",
           "flag": "kelp_camp_pirate_shell_bench",
           "icon": "completion/Bench.png",
           "id": "bench-bay-cave-07-1",
@@ -4025,6 +4050,7 @@
         {
           "act": 2,
           "description": "Rosary Necklace lying in Pharloom Bay (Bay_02).",
+          "dlc": "sea-of-sorrow",
           "flag": "Collectable Item Pickup",
           "icon": "completion/Rosary_Necklace.png",
           "id": "rosary-item-bay-02-collectable-item-pickup",
@@ -4037,6 +4063,7 @@
         {
           "act": 2,
           "description": "Pearl Cluster lying in Drowned Depths (Bay_Cave_05).",
+          "dlc": "sea-of-sorrow",
           "flag": "Collectable Item Pickup",
           "icon": "completion/Rosary_Necklace.png",
           "id": "rosary-item-bay-cave-05-collectable-item-pickup",
@@ -4049,6 +4076,7 @@
         {
           "act": 2,
           "description": "Rosary String lying in Undersea (Bay_Island).",
+          "dlc": "sea-of-sorrow",
           "flag": "Collectable Item Pickup",
           "icon": "completion/Rosary_Necklace.png",
           "id": "rosary-item-bay-island-collectable-item-pickup",
@@ -4061,6 +4089,7 @@
         {
           "act": 2,
           "description": "Heavy Rosary Necklace lying in Undersea (Bay_Mansion).",
+          "dlc": "sea-of-sorrow",
           "flag": "Collectable Item Pickup",
           "icon": "completion/Rosary_Necklace.png",
           "id": "rosary-item-bay-mansion-collectable-item-pickup",
@@ -6466,6 +6495,7 @@
         {
           "act": 2,
           "description": "Hanging rosary string in Pharloom Bay (Bay_01). Hit it until all its beads have dropped.",
+          "dlc": "sea-of-sorrow",
           "flag": "barnacle_shell_net_break Small Rosary Variant",
           "icon": "completion/Hanging_Rosary_String.png",
           "id": "hanging-string-bay-01-barnacle-shell-net-break-small-rosary-variant",
@@ -6479,6 +6509,7 @@
         {
           "act": 2,
           "description": "Hanging rosary string in Pharloom Bay (Bay_01). Hit it until all its beads have dropped.",
+          "dlc": "sea-of-sorrow",
           "flag": "barnacle_shell_net_break Small Rosary Variant (1)",
           "icon": "completion/Hanging_Rosary_String.png",
           "id": "hanging-string-bay-01-barnacle-shell-net-break-small-rosary-variant-1",
@@ -6492,6 +6523,7 @@
         {
           "act": 2,
           "description": "Hanging rosary string in Pharloom Bay (Bay_01). Hit it until all its beads have dropped.",
+          "dlc": "sea-of-sorrow",
           "flag": "barnacle_shell_net_break Small Rosary Variant (2)",
           "icon": "completion/Hanging_Rosary_String.png",
           "id": "hanging-string-bay-01-barnacle-shell-net-break-small-rosary-variant-2",
@@ -6505,6 +6537,7 @@
         {
           "act": 2,
           "description": "Hanging rosary string in Pharloom Bay (Bay_02). Hit it until all its beads have dropped.",
+          "dlc": "sea-of-sorrow",
           "flag": "ant_rosary_string",
           "icon": "completion/Hanging_Rosary_String.png",
           "id": "hanging-string-bay-02-ant-rosary-string",
@@ -6518,6 +6551,7 @@
         {
           "act": 2,
           "description": "Hanging rosary string in Pharloom Bay (Bay_02). Hit it until all its beads have dropped.",
+          "dlc": "sea-of-sorrow",
           "flag": "ant_rosary_string (1)",
           "icon": "completion/Hanging_Rosary_String.png",
           "id": "hanging-string-bay-02-ant-rosary-string-1",
@@ -6531,6 +6565,7 @@
         {
           "act": 2,
           "description": "Hanging rosary string in Pharloom Bay (Bay_02). Hit it until all its beads have dropped.",
+          "dlc": "sea-of-sorrow",
           "flag": "ant_rosary_string (2)",
           "icon": "completion/Hanging_Rosary_String.png",
           "id": "hanging-string-bay-02-ant-rosary-string-2",
@@ -6544,6 +6579,7 @@
         {
           "act": 2,
           "description": "Hanging rosary string in Pharloom Bay (Bay_02). Hit it until all its beads have dropped.",
+          "dlc": "sea-of-sorrow",
           "flag": "ant_rosary_string (3)",
           "icon": "completion/Hanging_Rosary_String.png",
           "id": "hanging-string-bay-02-ant-rosary-string-3",
@@ -6557,6 +6593,7 @@
         {
           "act": 2,
           "description": "Hanging rosary string in Scourer's Fort (Bay_Fort_10). Hit it until all its beads have dropped.",
+          "dlc": "sea-of-sorrow",
           "flag": "barnacle_shell_net_break Small Rosary Variant",
           "icon": "completion/Hanging_Rosary_String.png",
           "id": "hanging-string-bay-fort-10-barnacle-shell-net-break-small-rosary-variant",
@@ -6570,6 +6607,7 @@
         {
           "act": 2,
           "description": "Hanging rosary string in Scourer's Fort (Bay_Fort_10). Hit it until all its beads have dropped.",
+          "dlc": "sea-of-sorrow",
           "flag": "barnacle_shell_net_break Small Rosary Variant (1)",
           "icon": "completion/Hanging_Rosary_String.png",
           "id": "hanging-string-bay-fort-10-barnacle-shell-net-break-small-rosary-variant-1",
@@ -6583,6 +6621,7 @@
         {
           "act": 2,
           "description": "Hanging rosary string in Undersea (Bay_Island_Twins). Hit it until all its beads have dropped.",
+          "dlc": "sea-of-sorrow",
           "flag": "barnacle_shell_net_break Large Rosary Variant",
           "icon": "completion/Hanging_Rosary_String.png",
           "id": "hanging-string-bay-island-twins-barnacle-shell-net-break-large-rosary-variant",
@@ -6596,6 +6635,7 @@
         {
           "act": 2,
           "description": "Hanging rosary string in Undersea (Bay_Island_Twins). Hit it until all its beads have dropped.",
+          "dlc": "sea-of-sorrow",
           "flag": "barnacle_shell_net_break Small Rosary Variant (3)",
           "icon": "completion/Hanging_Rosary_String.png",
           "id": "hanging-string-bay-island-twins-barnacle-shell-net-break-small-rosary-variant-3",
@@ -6609,6 +6649,7 @@
         {
           "act": 2,
           "description": "Hanging rosary string in Undersea (Bay_Ship_04). Hit it until all its beads have dropped.",
+          "dlc": "sea-of-sorrow",
           "flag": "barnacle_shell_net_break Small Rosary Variant",
           "icon": "completion/Hanging_Rosary_String.png",
           "id": "hanging-string-bay-ship-04-barnacle-shell-net-break-small-rosary-variant",
@@ -9728,6 +9769,7 @@
         {
           "act": 2,
           "description": "Breakable wall. Hit it until it breaks. Room: Pharloom Bay (Bay_02).",
+          "dlc": "sea-of-sorrow",
           "flag": "Breakable Wall",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bay-02-breakable-wall",
@@ -9751,6 +9793,7 @@
             }
           ],
           "description": "One-way wall. It can only be opened from one side, usually as a shortcut back. Room: Pharloom Bay (Bay_04).",
+          "dlc": "sea-of-sorrow",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bay-04-bayreturnonewaywall",
           "label": "One-Way Wall: Pharloom Bay #1",
@@ -9761,6 +9804,7 @@
         {
           "act": 2,
           "description": "Breakable wall. Hit it until it breaks. Room: Pharloom Bay (Bay_05).",
+          "dlc": "sea-of-sorrow",
           "flag": "Breakable Wall",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bay-05-breakable-wall",
@@ -9773,6 +9817,7 @@
         {
           "act": 2,
           "description": "Breakable wall. Hit it until it breaks. Room: Pharloom Bay (Bay_05).",
+          "dlc": "sea-of-sorrow",
           "flag": "Breakable Wall (1)",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bay-05-breakable-wall-1",
@@ -9785,6 +9830,7 @@
         {
           "act": 2,
           "description": "Breakable wall. Hit it until it breaks. Room: Pharloom Bay (Bay_05).",
+          "dlc": "sea-of-sorrow",
           "flag": "Breakable Wall (2)",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bay-05-breakable-wall-2",
@@ -9797,6 +9843,7 @@
         {
           "act": 2,
           "description": "Breakable wall. Hit it until it breaks. Room: Drowned Depths (Bay_Cave_05).",
+          "dlc": "sea-of-sorrow",
           "flag": "BayCave05BreakWall",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bay-cave-05-baycave05breakwall",
@@ -9809,6 +9856,7 @@
         {
           "act": 2,
           "description": "Breakable wall. Hit it until it breaks. Room: Drowned Depths (Bay_Cave_05).",
+          "dlc": "sea-of-sorrow",
           "flag": "Breakable Wall",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bay-cave-05-breakable-wall",
@@ -9821,6 +9869,7 @@
         {
           "act": 2,
           "description": "Breakable wall. Hit it until it breaks. Room: Drowned Depths (Bay_Cave_11).",
+          "dlc": "sea-of-sorrow",
           "flag": "Breakable Wall",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bay-cave-11-breakable-wall",
@@ -9833,6 +9882,7 @@
         {
           "act": 2,
           "description": "Breakable wall. Hit it until it breaks. Room: Drowned Depths (Bay_Cave_12).",
+          "dlc": "sea-of-sorrow",
           "flag": "Breakable Wall",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bay-cave-12-breakable-wall",
@@ -9845,6 +9895,7 @@
         {
           "act": 2,
           "description": "One-way wall. It can only be opened from one side, usually as a shortcut back. Room: Drowned Depths (Bay_Cave_Sub).",
+          "dlc": "sea-of-sorrow",
           "flag": "BayCaveSubOneWayWall",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bay-cave-sub-baycavesubonewaywall",
@@ -9857,6 +9908,7 @@
         {
           "act": 2,
           "description": "Wall of wooden planks. Hit it until it breaks. Room: Scourer's Fort (Bay_Fort_01).",
+          "dlc": "sea-of-sorrow",
           "flag": "FortEntranceBreakWall",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bay-fort-01-fortentrancebreakwall",
@@ -9869,6 +9921,7 @@
         {
           "act": 2,
           "description": "Breakable wall. Hit it until it breaks. Room: Scourer's Fort (Bay_Fort_06).",
+          "dlc": "sea-of-sorrow",
           "flag": "Breakable Wall",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bay-fort-06-breakable-wall",
@@ -9881,6 +9934,7 @@
         {
           "act": 2,
           "description": "One-way wall. It can only be opened from one side, usually as a shortcut back. Room: Scourer's Fort (Bay_Fort_08).",
+          "dlc": "sea-of-sorrow",
           "flag": "One Way Wall",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bay-fort-08-one-way-wall",
@@ -9893,6 +9947,7 @@
         {
           "act": 2,
           "description": "Wall of wooden planks. Hit it until it breaks. Room: Scourer's Fort (Bay_Fort_08).",
+          "dlc": "sea-of-sorrow",
           "flag": "plank_wall_cluster_swamp (1)",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bay-fort-08-plank-wall-cluster-swamp-1",
@@ -9905,6 +9960,7 @@
         {
           "act": 2,
           "description": "Wall of wooden planks. Hit it until it breaks. Room: Scourer's Fort (Bay_Fort_11).",
+          "dlc": "sea-of-sorrow",
           "flag": "FortStoreroomBreakWall",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bay-fort-11-fortstoreroombreakwall",
@@ -9917,6 +9973,7 @@
         {
           "act": 2,
           "description": "Wall of wooden planks. Hit it until it breaks. Room: Scourer's Fort (Bay_Fort_13).",
+          "dlc": "sea-of-sorrow",
           "flag": "FortRoofBreakWall",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bay-fort-13-fortroofbreakwall",
@@ -9929,6 +9986,7 @@
         {
           "act": 2,
           "description": "Breakable wall. Hit it until it breaks. Room: Undersea (Bay_Island_Twins).",
+          "dlc": "sea-of-sorrow",
           "flag": "Breakable Wall",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bay-island-twins-breakable-wall",
@@ -9941,6 +9999,7 @@
         {
           "act": 2,
           "description": "One-way wall. It can only be opened from one side, usually as a shortcut back. Room: Undersea (Bay_Mansion).",
+          "dlc": "sea-of-sorrow",
           "flag": "One Way Wall",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bay-mansion-one-way-wall",
@@ -9953,6 +10012,7 @@
         {
           "act": 2,
           "description": "Wall of wooden planks. Hit it until it breaks. Room: Undersea (Bay_Mansion_Basement).",
+          "dlc": "sea-of-sorrow",
           "flag": "plank_wall_cluster_swamp",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bay-mansion-basement-plank-wall-cluster-swamp",
@@ -9965,6 +10025,7 @@
         {
           "act": 2,
           "description": "Breakable wall. Hit it until it breaks. Room: Undersea (Bay_Mansion_Interior).",
+          "dlc": "sea-of-sorrow",
           "flag": "Breakable Wall",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bay-mansion-interior-breakable-wall",
@@ -9977,6 +10038,7 @@
         {
           "act": 2,
           "description": "One-way wall. It can only be opened from one side, usually as a shortcut back. Room: Undersea (Bay_Mansion_Interior).",
+          "dlc": "sea-of-sorrow",
           "flag": "ReelbugRoomOneWay",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bay-mansion-interior-reelbugroomoneway",
@@ -9989,6 +10051,7 @@
         {
           "act": 2,
           "description": "One-way wall. It can only be opened from one side, usually as a shortcut back. Room: Undersea (Bay_Ship_01).",
+          "dlc": "sea-of-sorrow",
           "flag": "One Way Wall (3)",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bay-ship-01-one-way-wall-3",
@@ -10001,6 +10064,7 @@
         {
           "act": 2,
           "description": "Wall of wooden planks. Hit it until it breaks. Room: Undersea (Bay_Ship_01).",
+          "dlc": "sea-of-sorrow",
           "flag": "plank_wall_cluster_ship_pipes (1)",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bay-ship-01-plank-wall-cluster-ship-pipes-1",
@@ -10013,6 +10077,7 @@
         {
           "act": 2,
           "description": "One-way wall. It can only be opened from one side, usually as a shortcut back. Room: Undersea (Bay_Ship_02).",
+          "dlc": "sea-of-sorrow",
           "flag": "One Way Wall (1)",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bay-ship-02-one-way-wall-1",
@@ -10025,6 +10090,7 @@
         {
           "act": 2,
           "description": "Wall of wooden planks. Hit it until it breaks. Room: Undersea (Bay_Ship_02).",
+          "dlc": "sea-of-sorrow",
           "flag": "plank_wall_cluster_ship_pipes (1)",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bay-ship-02-plank-wall-cluster-ship-pipes-1",
@@ -10037,6 +10103,7 @@
         {
           "act": 2,
           "description": "Wall of wooden planks. Hit it until it breaks. Room: Undersea (Bay_Ship_02).",
+          "dlc": "sea-of-sorrow",
           "flag": "plank_wall_cluster_ship_pipes (2)",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bay-ship-02-plank-wall-cluster-ship-pipes-2",
@@ -10049,6 +10116,7 @@
         {
           "act": 2,
           "description": "Wall of wooden planks. Hit it until it breaks. Room: Undersea (Bay_Ship_02).",
+          "dlc": "sea-of-sorrow",
           "flag": "plank_wall_cluster_ship_pipes (3)",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bay-ship-02-plank-wall-cluster-ship-pipes-3",
@@ -10061,6 +10129,7 @@
         {
           "act": 2,
           "description": "Wall of wooden planks. Hit it until it breaks. Room: Undersea (Bay_Ship_03).",
+          "dlc": "sea-of-sorrow",
           "flag": "plank_wall_cluster_ship_pipes (4)",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bay-ship-03-plank-wall-cluster-ship-pipes-4",
@@ -10073,6 +10142,7 @@
         {
           "act": 2,
           "description": "Wall of wooden planks. Hit it until it breaks. Room: Undersea (Bay_Ship_04).",
+          "dlc": "sea-of-sorrow",
           "flag": "plank_wall_cluster_ship_pipes",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bay-ship-04-plank-wall-cluster-ship-pipes",
@@ -10085,6 +10155,7 @@
         {
           "act": 2,
           "description": "Wall of wooden planks. Hit it until it breaks. Room: Undersea (Bay_Ship_04).",
+          "dlc": "sea-of-sorrow",
           "flag": "plank_wall_cluster_ship_pipes (3)",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bay-ship-04-plank-wall-cluster-ship-pipes-3",
@@ -10097,6 +10168,7 @@
         {
           "act": 2,
           "description": "One-way wall. It can only be opened from one side, usually as a shortcut back. Room: Undersea (Bay_Ship_05).",
+          "dlc": "sea-of-sorrow",
           "flag": "One Way Wall (2)",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bay-ship-05-one-way-wall-2",
@@ -10109,6 +10181,7 @@
         {
           "act": 2,
           "description": "Breakable wall. Hit it until it breaks. Room: Undersea (Bay_Ship_08).",
+          "dlc": "sea-of-sorrow",
           "flag": "Breakable Wall A",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bay-ship-08-breakable-wall-a",
@@ -10121,6 +10194,7 @@
         {
           "act": 2,
           "description": "Breakable wall. Hit it until it breaks. Room: Undersea (Bay_Ship_08).",
+          "dlc": "sea-of-sorrow",
           "flag": "Breakable Wall B",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bay-ship-08-breakable-wall-b",
@@ -10133,6 +10207,7 @@
         {
           "act": 2,
           "description": "One-way wall. It can only be opened from one side, usually as a shortcut back. Room: Undersea (Bay_Ship_08).",
+          "dlc": "sea-of-sorrow",
           "flag": "One Way Wall (1)",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bay-ship-08-one-way-wall-1",
@@ -10145,6 +10220,7 @@
         {
           "act": 2,
           "description": "One-way wall. It can only be opened from one side, usually as a shortcut back. Room: Undersea (Bay_Ship_08).",
+          "dlc": "sea-of-sorrow",
           "flag": "One Way Wall (4)",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bay-ship-08-one-way-wall-4",
@@ -10157,6 +10233,7 @@
         {
           "act": 2,
           "description": "Wall of wooden planks. Hit it until it breaks. Room: Undersea (Bay_Ship_08).",
+          "dlc": "sea-of-sorrow",
           "flag": "plank_wall_cluster_ship_pipes (5)",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bay-ship-08-plank-wall-cluster-ship-pipes-5",
@@ -10169,6 +10246,7 @@
         {
           "act": 2,
           "description": "Breakable wall on the left side of the lower part of Pharloom Bay (Bay_05). Hit it until it breaks.",
+          "dlc": "sea-of-sorrow",
           "flag": "bay_05_lowerBreakWall_L",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bay-05-lower-left",
@@ -10180,6 +10258,7 @@
         {
           "act": 2,
           "description": "Breakable wall on the right side of the lower part of Pharloom Bay (Bay_05). Hit it until it breaks.",
+          "dlc": "sea-of-sorrow",
           "flag": "bay_05_lowerBreakWall_R",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bay-05-lower-right",
@@ -11456,6 +11535,7 @@
         {
           "act": 2,
           "description": "Rosary Cache in Pharloom Bay (Bay_05): a container full of rosaries. Hit it until it is empty.",
+          "dlc": "sea-of-sorrow",
           "flag": "rosary_cache_hang",
           "icon": "completion/Rosary_Cache.png",
           "id": "rosary-cache-bay-05-rosary-cache-hang",
@@ -13625,6 +13705,7 @@
         {
           "act": 2,
           "description": "Loose rosary lying in Scourer's Fort (Bay_Fort_12). Walk over it to pick it up.",
+          "dlc": "sea-of-sorrow",
           "flag": "Geo Small Persistent",
           "icon": "completion/Rosaries_large.png",
           "id": "loose-rosary-bay-fort-12-geo-small-persistent",
@@ -13637,6 +13718,7 @@
         {
           "act": 2,
           "description": "Loose rosary lying in Scourer's Fort (Bay_Fort_12). Walk over it to pick it up.",
+          "dlc": "sea-of-sorrow",
           "flag": "Geo Small Persistent (1)",
           "icon": "completion/Rosaries_large.png",
           "id": "loose-rosary-bay-fort-12-geo-small-persistent-1",
@@ -13649,6 +13731,7 @@
         {
           "act": 2,
           "description": "Loose rosary lying in Scourer's Fort (Bay_Fort_12). Walk over it to pick it up.",
+          "dlc": "sea-of-sorrow",
           "flag": "Geo Small Persistent (2)",
           "icon": "completion/Rosaries_large.png",
           "id": "loose-rosary-bay-fort-12-geo-small-persistent-2",
@@ -13661,6 +13744,7 @@
         {
           "act": 2,
           "description": "Loose rosary lying in Scourer's Fort (Bay_Fort_12). Walk over it to pick it up.",
+          "dlc": "sea-of-sorrow",
           "flag": "Geo Small Persistent (3)",
           "icon": "completion/Rosaries_large.png",
           "id": "loose-rosary-bay-fort-12-geo-small-persistent-3",
@@ -13673,6 +13757,7 @@
         {
           "act": 2,
           "description": "Loose rosary lying in Undersea (Bay_Island_Twins). Walk over it to pick it up.",
+          "dlc": "sea-of-sorrow",
           "flag": "Geo Small Persistent",
           "icon": "completion/Rosaries_large.png",
           "id": "loose-rosary-bay-island-twins-geo-small-persistent",
@@ -13685,6 +13770,7 @@
         {
           "act": 2,
           "description": "Loose rosary lying in Undersea (Bay_Island_Twins). Walk over it to pick it up.",
+          "dlc": "sea-of-sorrow",
           "flag": "Geo Small Persistent (1)",
           "icon": "completion/Rosaries_large.png",
           "id": "loose-rosary-bay-island-twins-geo-small-persistent-1",
@@ -13697,6 +13783,7 @@
         {
           "act": 2,
           "description": "Loose rosary lying in Undersea (Bay_Island_Twins). Walk over it to pick it up.",
+          "dlc": "sea-of-sorrow",
           "flag": "Geo Small Persistent (2)",
           "icon": "completion/Rosaries_large.png",
           "id": "loose-rosary-bay-island-twins-geo-small-persistent-2",
@@ -16318,6 +16405,7 @@
         {
           "act": 2,
           "description": "Shell shard deposit in Pharloom Bay (Bay_03). Hit it until it stops dropping shell shards.",
+          "dlc": "sea-of-sorrow",
           "flag": "Shell Shard Fossil Barnacle",
           "icon": "completion/Shards_large.png",
           "id": "shell-fossil-bay-03-shell-shard-fossil-barnacle",
@@ -16331,6 +16419,7 @@
         {
           "act": 2,
           "description": "Shell shard deposit in Pharloom Bay (Bay_03). Hit it until it stops dropping shell shards.",
+          "dlc": "sea-of-sorrow",
           "flag": "Shell Shard Fossil Barnacle (1)",
           "icon": "completion/Shards_large.png",
           "id": "shell-fossil-bay-03-shell-shard-fossil-barnacle-1",
@@ -16344,6 +16433,7 @@
         {
           "act": 2,
           "description": "Shell shard deposit in Pharloom Bay (Bay_05). Hit it until it stops dropping shell shards.",
+          "dlc": "sea-of-sorrow",
           "flag": "Shell Shard Fossil Dustpen Tall (3)",
           "icon": "completion/Shards_large.png",
           "id": "shell-fossil-bay-05-shell-shard-fossil-dustpen-tall-3",
@@ -16357,6 +16447,7 @@
         {
           "act": 2,
           "description": "Shell shard deposit in Drowned Depths (Bay_Cave_01). Hit it until it stops dropping shell shards.",
+          "dlc": "sea-of-sorrow",
           "flag": "Shell Shard Fossil Barnacle Variant",
           "icon": "completion/Shards_large.png",
           "id": "shell-fossil-bay-cave-01-shell-shard-fossil-barnacle-variant",
@@ -16370,6 +16461,7 @@
         {
           "act": 2,
           "description": "Shell shard deposit in Drowned Depths (Bay_Cave_01). Hit it until it stops dropping shell shards.",
+          "dlc": "sea-of-sorrow",
           "flag": "Shell Shard Fossil Barnacle large Variant",
           "icon": "completion/Shards_large.png",
           "id": "shell-fossil-bay-cave-01-shell-shard-fossil-barnacle-large-variant",
@@ -16383,6 +16475,7 @@
         {
           "act": 2,
           "description": "Shell shard deposit in Drowned Depths (Bay_Cave_04). Hit it until it stops dropping shell shards.",
+          "dlc": "sea-of-sorrow",
           "flag": "Shell Shard Fossil Barnacle Variant",
           "icon": "completion/Shards_large.png",
           "id": "shell-fossil-bay-cave-04-shell-shard-fossil-barnacle-variant",
@@ -16396,6 +16489,7 @@
         {
           "act": 2,
           "description": "Shell shard deposit in Drowned Depths (Bay_Cave_04). Hit it until it stops dropping shell shards.",
+          "dlc": "sea-of-sorrow",
           "flag": "Shell Shard Fossil Barnacle large Variant",
           "icon": "completion/Shards_large.png",
           "id": "shell-fossil-bay-cave-04-shell-shard-fossil-barnacle-large-variant",
@@ -16409,6 +16503,7 @@
         {
           "act": 2,
           "description": "Shell shard deposit in Scourer's Fort (Bay_Fort_06). Hit it until it stops dropping shell shards.",
+          "dlc": "sea-of-sorrow",
           "flag": "Shell Shard Fossil Barnacle Variant",
           "icon": "completion/Shards_large.png",
           "id": "shell-fossil-bay-fort-06-shell-shard-fossil-barnacle-variant",
@@ -16422,6 +16517,7 @@
         {
           "act": 2,
           "description": "Shell shard deposit in Scourer's Fort (Bay_Fort_06). Hit it until it stops dropping shell shards.",
+          "dlc": "sea-of-sorrow",
           "flag": "Shell Shard Fossil Mid Variant",
           "icon": "completion/Shards_large.png",
           "id": "shell-fossil-bay-fort-06-shell-shard-fossil-mid-variant",
@@ -16435,6 +16531,7 @@
         {
           "act": 2,
           "description": "Shell shard deposit in Scourer's Fort (Bay_Fort_06). Hit it until it stops dropping shell shards.",
+          "dlc": "sea-of-sorrow",
           "flag": "Shell Shard Fossil Tiny Egg",
           "icon": "completion/Shards_large.png",
           "id": "shell-fossil-bay-fort-06-shell-shard-fossil-tiny-egg",
@@ -16448,6 +16545,7 @@
         {
           "act": 2,
           "description": "Shell shard deposit in Scourer's Fort (Bay_Fort_07), a barrel. Hit it until it stops dropping shell shards.",
+          "dlc": "sea-of-sorrow",
           "flag": "Bay Shard Barrel",
           "icon": "completion/Shards_large.png",
           "id": "shell-fossil-bay-fort-07-bay-shard-barrel",
@@ -16461,6 +16559,7 @@
         {
           "act": 2,
           "description": "Shell shard deposit in Scourer's Fort (Bay_Fort_13). Hit it until it stops dropping shell shards.",
+          "dlc": "sea-of-sorrow",
           "flag": "Shell Shard Fossil Barnacle large Variant",
           "icon": "completion/Shards_large.png",
           "id": "shell-fossil-bay-fort-13-shell-shard-fossil-barnacle-large-variant",
@@ -16474,6 +16573,7 @@
         {
           "act": 2,
           "description": "Shell shard deposit in Undersea (Bay_Island). Hit it until it stops dropping shell shards.",
+          "dlc": "sea-of-sorrow",
           "flag": "Shell Shard Fossil Tiny Egg",
           "icon": "completion/Shards_large.png",
           "id": "shell-fossil-bay-island-shell-shard-fossil-tiny-egg",
@@ -16487,6 +16587,7 @@
         {
           "act": 2,
           "description": "Shell shard deposit in Undersea (Bay_Island). Hit it until it stops dropping shell shards.",
+          "dlc": "sea-of-sorrow",
           "flag": "Shell Shard Fossil Tiny Egg (1)",
           "icon": "completion/Shards_large.png",
           "id": "shell-fossil-bay-island-shell-shard-fossil-tiny-egg-1",
@@ -16500,6 +16601,7 @@
         {
           "act": 2,
           "description": "Shell shard deposit in Undersea (Bay_Island). Hit it until it stops dropping shell shards.",
+          "dlc": "sea-of-sorrow",
           "flag": "Shell Shard Fossil Tiny Front",
           "icon": "completion/Shards_large.png",
           "id": "shell-fossil-bay-island-shell-shard-fossil-tiny-front",
@@ -16513,6 +16615,7 @@
         {
           "act": 2,
           "description": "Shell shard deposit in Undersea (Bay_Island_Clam). Hit it until it stops dropping shell shards.",
+          "dlc": "sea-of-sorrow",
           "flag": "Shell Shard Fossil Clam Large Variant",
           "icon": "completion/Shards_large.png",
           "id": "shell-fossil-bay-island-clam-shell-shard-fossil-clam-large-variant",
@@ -16526,6 +16629,7 @@
         {
           "act": 2,
           "description": "Shell shard deposit in Undersea (Bay_Island_Clam). Hit it until it stops dropping shell shards.",
+          "dlc": "sea-of-sorrow",
           "flag": "Shell Shard Fossil Clam Small Front Variant",
           "icon": "completion/Shards_large.png",
           "id": "shell-fossil-bay-island-clam-shell-shard-fossil-clam-small-front-variant",
@@ -16539,6 +16643,7 @@
         {
           "act": 2,
           "description": "Shell shard deposit in Undersea (Bay_Island_Clam). Hit it until it stops dropping shell shards.",
+          "dlc": "sea-of-sorrow",
           "flag": "Shell Shard Fossil Clam Small Variant",
           "icon": "completion/Shards_large.png",
           "id": "shell-fossil-bay-island-clam-shell-shard-fossil-clam-small-variant",
@@ -16552,6 +16657,7 @@
         {
           "act": 2,
           "description": "Shell shard deposit in Undersea (Bay_Ship_02), a barrel. Hit it until it stops dropping shell shards.",
+          "dlc": "sea-of-sorrow",
           "flag": "Bay Shard Barrel Variant",
           "icon": "completion/Shards_large.png",
           "id": "shell-fossil-bay-ship-02-bay-shard-barrel-variant",
@@ -16565,6 +16671,7 @@
         {
           "act": 2,
           "description": "Shell shard deposit in Undersea (Bay_Ship_05), a barrel. Hit it until it stops dropping shell shards.",
+          "dlc": "sea-of-sorrow",
           "flag": "Bay Shard Barrel Variant (2)",
           "icon": "completion/Shards_large.png",
           "id": "shell-fossil-bay-ship-05-bay-shard-barrel-variant-2",
@@ -16578,6 +16685,7 @@
         {
           "act": 2,
           "description": "Shell shard deposit in Undersea (Bay_Ship_08), a barrel. Hit it until it stops dropping shell shards.",
+          "dlc": "sea-of-sorrow",
           "flag": "Bay Shard Barrel Variant",
           "icon": "completion/Shards_large.png",
           "id": "shell-fossil-bay-ship-08-bay-shard-barrel-variant",
@@ -18310,6 +18418,7 @@
         {
           "act": 2,
           "description": "Lever in Drowned Depths (Bay_Cave_Sub). Hit it to open a gate, lift or shortcut.",
+          "dlc": "sea-of-sorrow",
           "flag": "Bay Pirate Lever",
           "icon": "completion/Lever.png",
           "id": "lever-bay-cave-sub-bay-pirate-lever",
@@ -18322,6 +18431,7 @@
         {
           "act": 2,
           "description": "Lever in Drowned Depths (Bay_Cave_Sub). Hit it to open a gate, lift or shortcut.",
+          "dlc": "sea-of-sorrow",
           "flag": "Bay Pirate Lever (1)",
           "icon": "completion/Lever.png",
           "id": "lever-bay-cave-sub-bay-pirate-lever-1",
@@ -18334,6 +18444,7 @@
         {
           "act": 2,
           "description": "Lever in Scourer's Fort (Bay_Fort_06). Hit it to open a gate, lift or shortcut.",
+          "dlc": "sea-of-sorrow",
           "flag": "Bay Pirate Lever",
           "icon": "completion/Lever.png",
           "id": "lever-bay-fort-06-bay-pirate-lever",
@@ -18346,6 +18457,7 @@
         {
           "act": 2,
           "description": "Lever in Scourer's Fort (Bay_Fort_10). Hit it to open a gate, lift or shortcut.",
+          "dlc": "sea-of-sorrow",
           "flag": "Bay Pirate Lever",
           "icon": "completion/Lever.png",
           "id": "lever-bay-fort-10-bay-pirate-lever",
@@ -18358,6 +18470,7 @@
         {
           "act": 2,
           "description": "Lever in Undersea (Bay_Island). Hit it to open a gate, lift or shortcut.",
+          "dlc": "sea-of-sorrow",
           "flag": "cog_lever_1",
           "icon": "completion/Lever.png",
           "id": "lever-bay-island-cog-lever-1",
@@ -18370,6 +18483,7 @@
         {
           "act": 2,
           "description": "Lever in Undersea (Bay_Island). Hit it to open a gate, lift or shortcut.",
+          "dlc": "sea-of-sorrow",
           "flag": "cog_lever_2",
           "icon": "completion/Lever.png",
           "id": "lever-bay-island-cog-lever-2",
@@ -18382,6 +18496,7 @@
         {
           "act": 2,
           "description": "Lever in Undersea (Bay_Island). Hit it to open a gate, lift or shortcut.",
+          "dlc": "sea-of-sorrow",
           "flag": "cog_lever_3",
           "icon": "completion/Lever.png",
           "id": "lever-bay-island-cog-lever-3",
@@ -19808,6 +19923,7 @@
         {
           "act": 2,
           "description": "Crust wall blocking the way in Drowned Depths (Bay_Cave_05). Hit it until it crumbles.",
+          "dlc": "sea-of-sorrow",
           "flag": "Crust Wall Clam Mid",
           "icon": "completion/Coral_Wall.png",
           "id": "coral-wall-bay-cave-05-crust-wall-clam-mid",
@@ -19820,6 +19936,7 @@
         {
           "act": 2,
           "description": "Crust wall blocking the way in Drowned Depths (Bay_Cave_05). Hit it until it crumbles.",
+          "dlc": "sea-of-sorrow",
           "flag": "Crust Wall Clam Mid (1)",
           "icon": "completion/Coral_Wall.png",
           "id": "coral-wall-bay-cave-05-crust-wall-clam-mid-1",
@@ -19832,6 +19949,7 @@
         {
           "act": 2,
           "description": "Crust wall blocking the way in Drowned Depths (Bay_Cave_05). Hit it until it crumbles.",
+          "dlc": "sea-of-sorrow",
           "flag": "Crust Wall Clam Mid (2)",
           "icon": "completion/Coral_Wall.png",
           "id": "coral-wall-bay-cave-05-crust-wall-clam-mid-2",
@@ -19844,6 +19962,7 @@
         {
           "act": 2,
           "description": "Crust wall blocking the way in Drowned Depths (Bay_Cave_05). Hit it until it crumbles.",
+          "dlc": "sea-of-sorrow",
           "flag": "Crust Wall Clam Mid (3)",
           "icon": "completion/Coral_Wall.png",
           "id": "coral-wall-bay-cave-05-crust-wall-clam-mid-3",
@@ -19856,6 +19975,7 @@
         {
           "act": 2,
           "description": "Crust wall blocking the way in Drowned Depths (Bay_Cave_05). Hit it until it crumbles.",
+          "dlc": "sea-of-sorrow",
           "flag": "Crust Wall Clam Tall",
           "icon": "completion/Coral_Wall.png",
           "id": "coral-wall-bay-cave-05-crust-wall-clam-tall",
@@ -19868,6 +19988,7 @@
         {
           "act": 2,
           "description": "Crust wall blocking the way in Drowned Depths (Bay_Cave_05). Hit it until it crumbles.",
+          "dlc": "sea-of-sorrow",
           "flag": "Crust Wall Clam Tall (1)",
           "icon": "completion/Coral_Wall.png",
           "id": "coral-wall-bay-cave-05-crust-wall-clam-tall-1",
@@ -19880,6 +20001,7 @@
         {
           "act": 2,
           "description": "Crust wall blocking the way in Drowned Depths (Bay_Cave_05). Hit it until it crumbles.",
+          "dlc": "sea-of-sorrow",
           "flag": "Crust Wall Clam Tall (2)",
           "icon": "completion/Coral_Wall.png",
           "id": "coral-wall-bay-cave-05-crust-wall-clam-tall-2",
@@ -19892,6 +20014,7 @@
         {
           "act": 2,
           "description": "Crust wall blocking the way in Undersea (Bay_Island_Clam). Hit it until it crumbles.",
+          "dlc": "sea-of-sorrow",
           "flag": "Crust Wall Clam Mid",
           "icon": "completion/Coral_Wall.png",
           "id": "coral-wall-bay-island-clam-crust-wall-clam-mid",
@@ -19904,6 +20027,7 @@
         {
           "act": 2,
           "description": "Crust wall blocking the way in Undersea (Bay_Island_Clam). Hit it until it crumbles.",
+          "dlc": "sea-of-sorrow",
           "flag": "Crust Wall Clam Mid (1)",
           "icon": "completion/Coral_Wall.png",
           "id": "coral-wall-bay-island-clam-crust-wall-clam-mid-1",
@@ -19916,6 +20040,7 @@
         {
           "act": 2,
           "description": "Crust wall blocking the way in Undersea (Bay_Island_Clam). Hit it until it crumbles.",
+          "dlc": "sea-of-sorrow",
           "flag": "Crust Wall Clam Tall",
           "icon": "completion/Coral_Wall.png",
           "id": "coral-wall-bay-island-clam-crust-wall-clam-tall",
@@ -19928,6 +20053,7 @@
         {
           "act": 2,
           "description": "Crust wall blocking the way in Undersea (Bay_Island_Clam). Hit it until it crumbles.",
+          "dlc": "sea-of-sorrow",
           "flag": "Crust Wall Clam Tall (1)",
           "icon": "completion/Coral_Wall.png",
           "id": "coral-wall-bay-island-clam-crust-wall-clam-tall-1",
@@ -19940,6 +20066,7 @@
         {
           "act": 2,
           "description": "Crust wall blocking the way in Undersea (Bay_Island_Clam). Hit it until it crumbles.",
+          "dlc": "sea-of-sorrow",
           "flag": "Crust Wall Clam Tall (2)",
           "icon": "completion/Coral_Wall.png",
           "id": "coral-wall-bay-island-clam-crust-wall-clam-tall-2",
@@ -19952,6 +20079,7 @@
         {
           "act": 2,
           "description": "Crust wall blocking the way in Undersea (Bay_Island_Clam). Hit it until it crumbles.",
+          "dlc": "sea-of-sorrow",
           "flag": "Crust Wall Clam Tall (3)",
           "icon": "completion/Coral_Wall.png",
           "id": "coral-wall-bay-island-clam-crust-wall-clam-tall-3",
@@ -19964,6 +20092,7 @@
         {
           "act": 2,
           "description": "Crust wall blocking the way in Undersea (Bay_Island_Clam). Hit it until it crumbles.",
+          "dlc": "sea-of-sorrow",
           "flag": "Crust Wall Clam Tall (4)",
           "icon": "completion/Coral_Wall.png",
           "id": "coral-wall-bay-island-clam-crust-wall-clam-tall-4",
@@ -19976,6 +20105,7 @@
         {
           "act": 2,
           "description": "Crust wall blocking the way in Undersea (Bay_Island_Clam). Hit it until it crumbles.",
+          "dlc": "sea-of-sorrow",
           "flag": "Crust Wall Clam Tall (5)",
           "icon": "completion/Coral_Wall.png",
           "id": "coral-wall-bay-island-clam-crust-wall-clam-tall-5",
@@ -20381,6 +20511,7 @@
         {
           "act": 2,
           "description": "Large silk grub cocoon in Scourer's Fort (Bay_Fort_04). Break it open.",
+          "dlc": "sea-of-sorrow",
           "flag": "Silk Grub Large Cocoon",
           "icon": "completion/Silk_Cocoon.png",
           "id": "silk-cocoon-bay-fort-04-silk-grub-large-cocoon",
@@ -20393,6 +20524,7 @@
         {
           "act": 2,
           "description": "Small silk grub cocoon in Scourer's Fort (Bay_Fort_04). Break it open.",
+          "dlc": "sea-of-sorrow",
           "flag": "Silk Grub Small Cocoon 1",
           "icon": "completion/Silk_Cocoon.png",
           "id": "silk-cocoon-bay-fort-04-silk-grub-small-cocoon-1",
@@ -20405,6 +20537,7 @@
         {
           "act": 2,
           "description": "Small silk grub cocoon in Scourer's Fort (Bay_Fort_04). Break it open.",
+          "dlc": "sea-of-sorrow",
           "flag": "Silk Grub Small Cocoon 1 (1)",
           "icon": "completion/Silk_Cocoon.png",
           "id": "silk-cocoon-bay-fort-04-silk-grub-small-cocoon-1-1",
@@ -20635,6 +20768,7 @@
         {
           "act": 2,
           "description": "Chest in Scourer's Fort (Bay_Fort_14). Open it to get what is inside.",
+          "dlc": "sea-of-sorrow",
           "flag": "Bay Chest",
           "icon": "completion/Chest.png",
           "id": "chest-bay-fort-14-bay-chest",
@@ -20647,6 +20781,7 @@
         {
           "act": 2,
           "description": "Chest in Undersea (Bay_Ship_02). Open it to get what is inside.",
+          "dlc": "sea-of-sorrow",
           "flag": "Bay Chest Variant",
           "icon": "completion/Chest.png",
           "id": "chest-bay-ship-02-bay-chest-variant",

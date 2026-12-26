@@ -81,7 +81,7 @@ export function updateCategorySection(
   categorySection.countText = `${obtained}/${total}`;
   count.textContent = ` ${categorySection.countText}`;
 
-  const completion = getCategoryCompletionIn(analysis, category);
+  const completion = getCategoryCompletionIn(analysis, category, options.dlcs);
   if (percent !== undefined && completion !== undefined) {
     percent.textContent =
       analysis === undefined

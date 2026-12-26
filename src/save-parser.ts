@@ -70,6 +70,9 @@ const playerData = z
 
     scenesVisited: z.array(z.string()).readonly(),
     ShellShards: z.int(),
+
+    /** The version of the game that wrote the save, such as "1.1.33404". */
+    version: z.string().optional(),
   })
   .readonly();
 

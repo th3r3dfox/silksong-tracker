@@ -954,6 +954,7 @@
         {
           "act": 2,
           "description": "Skewer enemies and follow up with rending cuts. Obtained by binding the shell monument atop Scourer's Fort during the Strength of the Sea wish.",
+          "dlc": "sea-of-sorrow",
           "flag": "Seafarer",
           "icon": "icons/Seafarer_Crest.png",
           "id": "crest-seafarer",
@@ -1697,6 +1698,7 @@
         {
           "act": 2,
           "description": "Given by Saltservant Scratch in Saltbreak Manor when accepting the Reeler's Rite wish.",
+          "dlc": "sea-of-sorrow",
           "flag": "Linecaster",
           "icon": "icons/Linecaster.png",
           "id": "red-linecaster",
@@ -1708,6 +1710,7 @@
         {
           "act": 2,
           "description": "Found in Scourer's Fort (Bay_Fort_11). Also sold by the shopkeeper of Pharloom Bay for 360 Rosaries.",
+          "dlc": "sea-of-sorrow",
           "flag": "Dustpilo",
           "icon": "icons/Saltpillo.png",
           "id": "red-saltpillo",
@@ -2091,6 +2094,7 @@
         {
           "act": 2,
           "description": "Reward for completing the Retrieve Squib Jigs wish in Pharloom Bay.",
+          "dlc": "sea-of-sorrow",
           "flag": "Salt Satchel",
           "icon": "icons/Salt_Satchel.png",
           "id": "blue-salt-satchel",
@@ -2102,6 +2106,7 @@
         {
           "act": 2,
           "description": "Dropped by Plasmidia in the Drowned Depths (Bay_Cave_10).",
+          "dlc": "sea-of-sorrow",
           "flag": "Deep Pearl",
           "icon": "icons/Deep_Pearl.png",
           "id": "blue-deep-pearl",
@@ -2330,6 +2335,7 @@
         {
           "act": 2,
           "description": "Sold by Squill in Pharloom Bay for 350 Rosaries.",
+          "dlc": "sea-of-sorrow",
           "flag": "Treasure Tracker",
           "icon": "icons/Trextant.png",
           "id": "yellow-trextant",

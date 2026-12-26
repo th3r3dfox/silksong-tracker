@@ -16,6 +16,7 @@ import { AREAS } from "../src/analysis/areas.ts";
 import { ALL_ITEMS, DATA_FILES, getItemKey } from "../src/analysis/items.ts";
 import { PLACEHOLDER_ICON_PATH, WORLD_MAPS } from "../src/asset-paths.ts";
 import { dataFileSchema } from "../src/types/Category.ts";
+import { DLC_ICONS } from "../src/types/DLC.ts";
 import type { Item } from "../src/types/Item.ts";
 import { REPO_ROOT } from "./constants.ts";
 
@@ -29,6 +30,7 @@ const DISPLAY_PROPERTIES = new ReadonlySet<string>([
   "completionPercent",
   "cost",
   "description",
+  "dlc",
   "group",
   "hornetDescription",
   "icon",
@@ -92,9 +94,10 @@ export async function checkItemImages(): Promise<void> {
   const filePaths = await globby("**", { cwd: assetsPath });
   const assetFiles = new ReadonlySet(filePaths);
 
-  const paths = new Set<string>(
-    Object.values(WORLD_MAPS).map((worldMap) => worldMap.path),
-  );
+  const paths = new Set<string>([
+    ...Object.values(WORLD_MAPS).map((worldMap) => worldMap.path),
+    ...Object.values(DLC_ICONS),
+  ]);
   for (const item of ALL_ITEMS) {
     const { icon } = item;
     if (icon === PLACEHOLDER_ICON_PATH) {
