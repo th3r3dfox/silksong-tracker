@@ -4,6 +4,7 @@ import { requestRender } from "../app/events.ts";
 import { readStoredChoices, writeStoredArray } from "../app/storage.ts";
 import type { Act } from "../types/Act.ts";
 import { ACT_ROMAN_NUMERALS, ACTS } from "../types/Act.ts";
+import { initDropdown } from "./dropdown.ts";
 
 const getActsDropdownButton = lazyHTMLElement("acts-dropdown-button");
 const getActsDropdownMenu = lazyHTMLElement("acts-dropdown-menu");
@@ -12,25 +13,8 @@ const getActsDropdownMenu = lazyHTMLElement("acts-dropdown-menu");
 const checkboxes = new Map<Act, HTMLInputElement>();
 
 export function initActsDropdown(): void {
-  const actsDropdownButton = getActsDropdownButton();
   const actsDropdownMenu = getActsDropdownMenu();
-
-  // Toggle the menu when the top nav button is clicked.
-  actsDropdownButton.addEventListener("click", () => {
-    actsDropdownMenu.classList.toggle("hidden");
-  });
-
-  // Close the menu if the user clicks outside.
-  document.addEventListener("click", (event) => {
-    const { target } = event;
-    if (
-      target instanceof Node
-      && !actsDropdownButton.contains(target)
-      && !actsDropdownMenu.contains(target)
-    ) {
-      actsDropdownMenu.classList.add("hidden");
-    }
-  });
+  initDropdown(getActsDropdownButton(), actsDropdownMenu);
 
   const storedActs = getStoredActs();
   for (const act of ACTS) {

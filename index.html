@@ -172,13 +172,31 @@
             <div id="acts-dropdown-menu" class="dropdown-menu hidden"></div>
           </div>
 
-          <select
-            id="area-filter"
-            class="dropdown-toggle accent-hover"
-            aria-label="Filter by area"
-          >
-            <option value="">All areas</option>
-          </select>
+          <div class="dropdown">
+            <button
+              class="dropdown-toggle accent-hover"
+              id="dlc-dropdown-button"
+              title="Set automatically from the game version of the save you upload"
+            >
+              <i class="fa-solid fa-puzzle-piece"></i> Additional content
+              <i class="fa-solid fa-chevron-down"></i>
+            </button>
+
+            <div id="dlc-dropdown-menu" class="dropdown-menu hidden"></div>
+          </div>
+
+          <div class="dropdown">
+            <button
+              class="dropdown-toggle accent-hover"
+              id="area-dropdown-button"
+              title="Filter by area"
+            >
+              <span id="area-dropdown-label"></span>
+              <i class="fa-solid fa-chevron-down"></i>
+            </button>
+
+            <div id="area-dropdown-menu" class="dropdown-menu hidden"></div>
+          </div>
 
           <label class="topbar-toggle">
             <input type="checkbox" id="show-only-missing" /> Show only missing

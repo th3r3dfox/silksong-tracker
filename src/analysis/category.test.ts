@@ -1,15 +1,18 @@
 import { describe, expect, test } from "vitest";
 import { ACTS } from "../types/Act.ts";
+import { DLCS } from "../types/DLC.ts";
 import { matchesMode } from "./analyze-save.ts";
 import { getCategoryView, isExcludedByGroup } from "./category.ts";
 import { analysisWith, flagItem } from "./test-fixtures.ts";
 
 const ALL_ACTS = {
   acts: ACTS,
+  dlcs: DLCS,
   showMissingOnly: false,
 } as const;
 const MISSING_ONLY = {
   acts: ACTS,
+  dlcs: DLCS,
   showMissingOnly: true,
 } as const;
 
@@ -135,6 +138,7 @@ describe("getCategoryView", () => {
         [firstInAct2, second],
         {
           acts: [1],
+          dlcs: DLCS,
           showMissingOnly: true,
         },
       );
@@ -154,6 +158,7 @@ describe("getCategoryView", () => {
         [firstInAct2, second],
         {
           acts: [1],
+          dlcs: DLCS,
           showMissingOnly: false,
         },
       );

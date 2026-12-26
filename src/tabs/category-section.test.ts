@@ -1,6 +1,7 @@
 import { describe, expect, test, vi } from "vitest";
 import { analysisWith, flagItem } from "../analysis/test-fixtures.ts";
 import type { Category } from "../types/Category.ts";
+import { DLCS } from "../types/DLC.ts";
 import type { CategorySection } from "./category-section.ts";
 import { updateCategorySection } from "./category-section.ts";
 
@@ -54,6 +55,7 @@ function fakeSection(category: Category) {
 
 const OPTIONS = {
   acts: [1, 2, 3],
+  dlcs: DLCS,
   manual: false,
   showMissingOnly: false,
   spoilerOn: true,

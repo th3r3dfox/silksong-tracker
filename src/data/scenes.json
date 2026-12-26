@@ -8827,6 +8827,7 @@
         {
           "act": 2,
           "description": "Area: Pharloom Bay.",
+          "dlc": "sea-of-sorrow",
           "icon": "scenes/pharloombay/Bay_01.png",
           "id": "scene-pharloom-bay-bay01",
           "label": "Pharloom Bay Town (Bay_01)",
@@ -8837,6 +8838,7 @@
         {
           "act": 2,
           "description": "Area: Pharloom Bay.",
+          "dlc": "sea-of-sorrow",
           "icon": "scenes/pharloombay/Bay_02.png",
           "id": "scene-pharloom-bay-bay02",
           "label": "Pharloom Bay (Bay_02)",
@@ -8847,6 +8849,7 @@
         {
           "act": 2,
           "description": "Area: Pharloom Bay.",
+          "dlc": "sea-of-sorrow",
           "icon": "scenes/pharloombay/Bay_03.png",
           "id": "scene-pharloom-bay-bay03",
           "label": "Pharloom Bay (Bay_03)",
@@ -8857,6 +8860,7 @@
         {
           "act": 2,
           "description": "Area: Pharloom Bay.",
+          "dlc": "sea-of-sorrow",
           "icon": "scenes/pharloombay/Bay_04.png",
           "id": "scene-pharloom-bay-bay04",
           "label": "Pharloom Bay (Bay_04)",
@@ -8867,6 +8871,7 @@
         {
           "act": 2,
           "description": "Area: Pharloom Bay.",
+          "dlc": "sea-of-sorrow",
           "icon": "scenes/pharloombay/Bay_05.png",
           "id": "scene-pharloom-bay-bay05",
           "label": "Chapel of the Seafarer (Bay_05)",
@@ -8877,6 +8882,7 @@
         {
           "act": 2,
           "description": "Area: Pharloom Bay.",
+          "dlc": "sea-of-sorrow",
           "icon": "scenes/pharloombay/Bay_06.png",
           "id": "scene-pharloom-bay-bay06",
           "label": "Pharloom Bay (Bay_06)",
@@ -8887,6 +8893,7 @@
         {
           "act": 2,
           "description": "Area: Pharloom Bay.",
+          "dlc": "sea-of-sorrow",
           "icon": "scenes/pharloombay/Bay_01.png",
           "id": "scene-pharloom-bay-bayhouse",
           "label": "Pharloom Bay House (Bay_House)",
@@ -8897,6 +8904,7 @@
         {
           "act": 2,
           "description": "Area: Pharloom Bay.",
+          "dlc": "sea-of-sorrow",
           "icon": "scenes/pharloombay/Bay_01.png",
           "id": "scene-pharloom-bay-bayshop",
           "label": "Pharloom Bay Shop (Bay_Shop)",
@@ -8912,6 +8920,7 @@
         {
           "act": 2,
           "description": "Area: Drowned Depths.",
+          "dlc": "sea-of-sorrow",
           "icon": "scenes/drowneddepths/Bay_Cave_01.png",
           "id": "scene-drowned-depths-baycave01",
           "label": "Drowned Depths Entrance (Bay_Cave_01)",
@@ -8922,6 +8931,7 @@
         {
           "act": 2,
           "description": "Area: Drowned Depths.",
+          "dlc": "sea-of-sorrow",
           "icon": "scenes/drowneddepths/Bay_Cave_02.png",
           "id": "scene-drowned-depths-baycave02",
           "label": "Drowned Depths (Bay_Cave_02)",
@@ -8932,6 +8942,7 @@
         {
           "act": 2,
           "description": "Area: Drowned Depths.",
+          "dlc": "sea-of-sorrow",
           "icon": "scenes/drowneddepths/Bay_Cave_03.png",
           "id": "scene-drowned-depths-baycave03",
           "label": "Drowned Depths (Bay_Cave_03)",
@@ -8942,6 +8953,7 @@
         {
           "act": 2,
           "description": "Area: Drowned Depths.",
+          "dlc": "sea-of-sorrow",
           "icon": "scenes/drowneddepths/Bay_Cave_04.png",
           "id": "scene-drowned-depths-baycave04",
           "label": "Drowned Depths (Bay_Cave_04)",
@@ -8952,6 +8964,7 @@
         {
           "act": 2,
           "description": "Area: Drowned Depths.",
+          "dlc": "sea-of-sorrow",
           "icon": "scenes/drowneddepths/Bay_Cave_05.png",
           "id": "scene-drowned-depths-baycave05",
           "label": "Drowned Depths (Bay_Cave_05)",
@@ -8973,6 +8986,7 @@
         {
           "act": 2,
           "description": "Area: Drowned Depths.",
+          "dlc": "sea-of-sorrow",
           "icon": "scenes/drowneddepths/Bay_Cave_06.png",
           "id": "scene-drowned-depths-baycave06",
           "label": "Drowned Depths (Bay_Cave_06)",
@@ -8983,6 +8997,7 @@
         {
           "act": 2,
           "description": "Area: Drowned Depths.",
+          "dlc": "sea-of-sorrow",
           "icon": "scenes/drowneddepths/Bay_Cave_07.png",
           "id": "scene-drowned-depths-baycave07",
           "label": "Drowned Depths Bench (Bay_Cave_07)",
@@ -8993,6 +9008,7 @@
         {
           "act": 2,
           "description": "Area: Drowned Depths.",
+          "dlc": "sea-of-sorrow",
           "icon": "scenes/drowneddepths/Bay_Cave_08.png",
           "id": "scene-drowned-depths-baycave08",
           "label": "Drowned Depths Map Room (Bay_Cave_08)",
@@ -9003,6 +9019,7 @@
         {
           "act": 2,
           "description": "Area: Drowned Depths.",
+          "dlc": "sea-of-sorrow",
           "icon": "scenes/drowneddepths/Bay_Cave_09.png",
           "id": "scene-drowned-depths-baycave09",
           "label": "Drowned Depths (Bay_Cave_09)",
@@ -9013,6 +9030,7 @@
         {
           "act": 2,
           "description": "Area: Drowned Depths.",
+          "dlc": "sea-of-sorrow",
           "icon": "scenes/drowneddepths/Bay_Cave_10.png",
           "id": "scene-drowned-depths-baycave10",
           "label": "Drowned Depths (Bay_Cave_10)",
@@ -9023,6 +9041,7 @@
         {
           "act": 2,
           "description": "Area: Drowned Depths.",
+          "dlc": "sea-of-sorrow",
           "icon": "scenes/drowneddepths/Bay_Cave_11.png",
           "id": "scene-drowned-depths-baycave11",
           "label": "Drowned Depths Arena (Bay_Cave_11)",
@@ -9033,6 +9052,7 @@
         {
           "act": 2,
           "description": "Area: Drowned Depths.",
+          "dlc": "sea-of-sorrow",
           "icon": "scenes/drowneddepths/Bay_Cave_12.png",
           "id": "scene-drowned-depths-baycave12",
           "label": "Drowned Depths (Bay_Cave_12)",
@@ -9043,6 +9063,7 @@
         {
           "act": 2,
           "description": "Area: Drowned Depths.",
+          "dlc": "sea-of-sorrow",
           "icon": "scenes/drowneddepths/Bay_Cave_Sub.png",
           "id": "scene-drowned-depths-baycavesub",
           "label": "Drowned Depths (Bay_Cave_Sub)",
@@ -9058,6 +9079,7 @@
         {
           "act": 2,
           "description": "Area: Scourer's Fort.",
+          "dlc": "sea-of-sorrow",
           "icon": "scenes/scourersfort/Bay_Fort_01.png",
           "id": "scene-scourers-fort-bayfort01",
           "label": "Scourer's Fort Entrance (Bay_Fort_01)",
@@ -9068,6 +9090,7 @@
         {
           "act": 2,
           "description": "Area: Scourer's Fort.",
+          "dlc": "sea-of-sorrow",
           "icon": "scenes/scourersfort/Bay_Fort_02.png",
           "id": "scene-scourers-fort-bayfort02",
           "label": "Scourer's Fort (Bay_Fort_02)",
@@ -9078,6 +9101,7 @@
         {
           "act": 2,
           "description": "Area: Scourer's Fort.",
+          "dlc": "sea-of-sorrow",
           "icon": "scenes/scourersfort/Bay_Fort_03.png",
           "id": "scene-scourers-fort-bayfort03",
           "label": "Scourer's Fort (Bay_Fort_03)",
@@ -9088,6 +9112,7 @@
         {
           "act": 2,
           "description": "Area: Scourer's Fort.",
+          "dlc": "sea-of-sorrow",
           "icon": "scenes/scourersfort/Bay_Fort_04.png",
           "iconRoomArea": {
             "height": 1.027,
@@ -9115,6 +9140,7 @@
         {
           "act": 2,
           "description": "Area: Scourer's Fort.",
+          "dlc": "sea-of-sorrow",
           "icon": "scenes/scourersfort/Bay_Fort_05.png",
           "id": "scene-scourers-fort-bayfort05",
           "label": "Scourer's Fort (Bay_Fort_05)",
@@ -9125,6 +9151,7 @@
         {
           "act": 2,
           "description": "Area: Scourer's Fort.",
+          "dlc": "sea-of-sorrow",
           "icon": "scenes/scourersfort/Bay_Fort_06.png",
           "id": "scene-scourers-fort-bayfort06",
           "label": "Scourer's Fort (Bay_Fort_06)",
@@ -9135,6 +9162,7 @@
         {
           "act": 2,
           "description": "Area: Scourer's Fort.",
+          "dlc": "sea-of-sorrow",
           "icon": "scenes/scourersfort/Bay_Fort_07.png",
           "id": "scene-scourers-fort-bayfort07",
           "label": "Scourer's Fort (Bay_Fort_07)",
@@ -9145,6 +9173,7 @@
         {
           "act": 2,
           "description": "Area: Scourer's Fort.",
+          "dlc": "sea-of-sorrow",
           "icon": "scenes/scourersfort/Bay_Fort_08.png",
           "id": "scene-scourers-fort-bayfort08",
           "label": "Scourer's Fort Arena (Bay_Fort_08)",
@@ -9155,6 +9184,7 @@
         {
           "act": 2,
           "description": "Area: Scourer's Fort.",
+          "dlc": "sea-of-sorrow",
           "icon": "scenes/scourersfort/Bay_Fort_09.png",
           "id": "scene-scourers-fort-bayfort09",
           "label": "Scourer's Fort (Bay_Fort_09)",
@@ -9165,6 +9195,7 @@
         {
           "act": 2,
           "description": "Area: Scourer's Fort.",
+          "dlc": "sea-of-sorrow",
           "icon": "scenes/scourersfort/Bay_Fort_10.png",
           "id": "scene-scourers-fort-bayfort10",
           "label": "Scourer's Fort (Bay_Fort_10)",
@@ -9175,6 +9206,7 @@
         {
           "act": 2,
           "description": "Area: Scourer's Fort.",
+          "dlc": "sea-of-sorrow",
           "icon": "scenes/scourersfort/Bay_Fort_11.png",
           "id": "scene-scourers-fort-bayfort11",
           "label": "Scourer's Fort Map Room (Bay_Fort_11)",
@@ -9185,6 +9217,7 @@
         {
           "act": 2,
           "description": "Area: Scourer's Fort.",
+          "dlc": "sea-of-sorrow",
           "icon": "scenes/scourersfort/Bay_Fort_12.png",
           "id": "scene-scourers-fort-bayfort12",
           "label": "Scourer's Fort (Bay_Fort_12)",
@@ -9195,6 +9228,7 @@
         {
           "act": 2,
           "description": "Area: Scourer's Fort.",
+          "dlc": "sea-of-sorrow",
           "icon": "scenes/scourersfort/Bay_Fort_13.png",
           "id": "scene-scourers-fort-bayfort13",
           "label": "Scourer's Fort (Bay_Fort_13)",
@@ -9205,6 +9239,7 @@
         {
           "act": 2,
           "description": "Area: Scourer's Fort.",
+          "dlc": "sea-of-sorrow",
           "icon": "scenes/scourersfort/Bay_Fort_14.png",
           "id": "scene-scourers-fort-bayfort14",
           "label": "Scourer's Fort Chest Room (Bay_Fort_14)",
@@ -9215,6 +9250,7 @@
         {
           "act": 2,
           "description": "Area: Scourer's Fort.",
+          "dlc": "sea-of-sorrow",
           "icon": "scenes/scourersfort/Bay_Fort_15.png",
           "id": "scene-scourers-fort-bayfort15",
           "label": "Scourer's Fort (Bay_Fort_15)",
@@ -9225,6 +9261,7 @@
         {
           "act": 2,
           "description": "Area: Scourer's Fort.",
+          "dlc": "sea-of-sorrow",
           "icon": "scenes/scourersfort/Bay_Fort_07.png",
           "id": "scene-scourers-fort-bayfortsub",
           "label": "Scourer's Fort (Bay_Fort_Sub)",
@@ -9240,6 +9277,7 @@
         {
           "act": 2,
           "description": "Area: Undersea.",
+          "dlc": "sea-of-sorrow",
           "icon": "scenes/undersea/Bay_Ship_01.png",
           "id": "scene-undersea-bayarmada",
           "label": "Hatchery Rock Armada (Bay_Armada)",
@@ -9250,6 +9288,7 @@
         {
           "act": 2,
           "description": "Area: Undersea.",
+          "dlc": "sea-of-sorrow",
           "icon": "scenes/undersea/Bay_Island.png",
           "id": "scene-undersea-bayisland",
           "label": "Gamorga (Bay_Island)",
@@ -9260,6 +9299,7 @@
         {
           "act": 2,
           "description": "Area: Undersea.",
+          "dlc": "sea-of-sorrow",
           "icon": "scenes/undersea/Bay_Island_Basement.png",
           "id": "scene-undersea-bayislandbasement",
           "label": "Gamorga Basement (Bay_Island_Basement)",
@@ -9270,6 +9310,7 @@
         {
           "act": 2,
           "description": "Area: Undersea.",
+          "dlc": "sea-of-sorrow",
           "icon": "scenes/undersea/Bay_Island_Basement_03.png",
           "id": "scene-undersea-bayislandbasement03",
           "label": "Gamorga Basement (Bay_Island_Basement_03)",
@@ -9280,6 +9321,7 @@
         {
           "act": 2,
           "description": "Area: Undersea.",
+          "dlc": "sea-of-sorrow",
           "icon": "scenes/undersea/Bay_Island_Basement.png",
           "id": "scene-undersea-bayislandbasementboss",
           "label": "Gamorga Plasmalax Arena (Bay_Island_Basement_boss)",
@@ -9290,6 +9332,7 @@
         {
           "act": 2,
           "description": "Area: Undersea.",
+          "dlc": "sea-of-sorrow",
           "icon": "scenes/undersea/Bay_Island_Clam.png",
           "id": "scene-undersea-bayislandclam",
           "label": "Clambite Cove (Bay_Island_Clam)",
@@ -9300,6 +9343,7 @@
         {
           "act": 2,
           "description": "Area: Undersea.",
+          "dlc": "sea-of-sorrow",
           "icon": "scenes/undersea/Bay_Island.png",
           "id": "scene-undersea-bayislandlab",
           "label": "Gamorga Laboratory (Bay_Island_Lab)",
@@ -9310,6 +9354,7 @@
         {
           "act": 2,
           "description": "Area: Undersea.",
+          "dlc": "sea-of-sorrow",
           "icon": "scenes/undersea/Bay_Island_Pillars.png",
           "id": "scene-undersea-bayislandpillars",
           "label": "The Pillars (Bay_Island_Pillars)",
@@ -9320,6 +9365,7 @@
         {
           "act": 2,
           "description": "Area: Undersea.",
+          "dlc": "sea-of-sorrow",
           "icon": "scenes/undersea/Bay_Island_Tavern.png",
           "id": "scene-undersea-bayislandtavern",
           "label": "The Salty Shell (Bay_Island_Tavern)",
@@ -9330,6 +9376,7 @@
         {
           "act": 2,
           "description": "Area: Undersea.",
+          "dlc": "sea-of-sorrow",
           "icon": "scenes/undersea/Bay_Island_Tavern.png",
           "id": "scene-undersea-bayislandtaverninterior",
           "label": "The Salty Shell Interior (Bay_Island_Tavern_Interior)",
@@ -9340,6 +9387,7 @@
         {
           "act": 2,
           "description": "Area: Undersea.",
+          "dlc": "sea-of-sorrow",
           "icon": "scenes/undersea/Bay_Island_Test.png",
           "id": "scene-undersea-bayislandtest",
           "label": "Sharpshoal Reef (Bay_Island_Test)",
@@ -9350,6 +9398,7 @@
         {
           "act": 2,
           "description": "Area: Undersea.",
+          "dlc": "sea-of-sorrow",
           "icon": "scenes/undersea/Bay_Island_Twins.png",
           "id": "scene-undersea-bayislandtwins",
           "label": "Twin Isles (Bay_Island_Twins)",
@@ -9360,6 +9409,7 @@
         {
           "act": 2,
           "description": "Area: Undersea.",
+          "dlc": "sea-of-sorrow",
           "icon": "scenes/undersea/Bay_Mansion.png",
           "id": "scene-undersea-baymansion",
           "label": "Saltbreak Manor (Bay_Mansion)",
@@ -9370,6 +9420,7 @@
         {
           "act": 2,
           "description": "Area: Undersea.",
+          "dlc": "sea-of-sorrow",
           "icon": "scenes/undersea/Bay_Mansion_Basement.png",
           "id": "scene-undersea-baymansionbasement",
           "label": "Saltbreak Manor Basement (Bay_Mansion_Basement)",
@@ -9380,6 +9431,7 @@
         {
           "act": 2,
           "description": "Area: Undersea.",
+          "dlc": "sea-of-sorrow",
           "icon": "scenes/undersea/Bay_Mansion_Interior.png",
           "id": "scene-undersea-baymansioninterior",
           "label": "Saltbreak Manor Interior (Bay_Mansion_Interior)",
@@ -9390,6 +9442,7 @@
         {
           "act": 2,
           "description": "Area: Undersea.",
+          "dlc": "sea-of-sorrow",
           "icon": "scenes/undersea/Bay_Mansion_Interior_top.png",
           "id": "scene-undersea-baymansioninteriortop",
           "label": "Saltbreak Manor Upper Interior (Bay_Mansion_Interior_top)",
@@ -9400,6 +9453,7 @@
         {
           "act": 2,
           "description": "Area: Undersea.",
+          "dlc": "sea-of-sorrow",
           "icon": "scenes/undersea/Bay_Raft.png",
           "id": "scene-undersea-bayraft",
           "label": "Reelers' Raft (Bay_Raft)",
@@ -9410,6 +9464,7 @@
         {
           "act": 2,
           "description": "Area: Undersea.",
+          "dlc": "sea-of-sorrow",
           "icon": "scenes/undersea/Bay_Ship_01.png",
           "id": "scene-undersea-bayship01",
           "label": "The Dauntilus (Bay_Ship_01)",
@@ -9420,6 +9475,7 @@
         {
           "act": 2,
           "description": "Area: Undersea.",
+          "dlc": "sea-of-sorrow",
           "icon": "scenes/undersea/Bay_Ship_02.png",
           "id": "scene-undersea-bayship02",
           "label": "The Dauntilus (Bay_Ship_02)",
@@ -9430,6 +9486,7 @@
         {
           "act": 2,
           "description": "Area: Undersea.",
+          "dlc": "sea-of-sorrow",
           "icon": "scenes/undersea/Bay_Ship_03.png",
           "id": "scene-undersea-bayship03",
           "label": "The Dauntilus (Bay_Ship_03)",
@@ -9440,6 +9497,7 @@
         {
           "act": 2,
           "description": "Area: Undersea.",
+          "dlc": "sea-of-sorrow",
           "icon": "scenes/undersea/Bay_Ship_04.png",
           "id": "scene-undersea-bayship04",
           "label": "The Dauntilus (Bay_Ship_04)",
@@ -9450,6 +9508,7 @@
         {
           "act": 2,
           "description": "Area: Undersea.",
+          "dlc": "sea-of-sorrow",
           "icon": "scenes/undersea/Bay_Ship_05.png",
           "id": "scene-undersea-bayship05",
           "label": "The Dauntilus (Bay_Ship_05)",
@@ -9460,6 +9519,7 @@
         {
           "act": 2,
           "description": "Area: Undersea.",
+          "dlc": "sea-of-sorrow",
           "icon": "scenes/undersea/Bay_Ship_06.png",
           "id": "scene-undersea-bayship06",
           "label": "The Dauntilus Arena (Bay_Ship_06)",
@@ -9470,6 +9530,7 @@
         {
           "act": 2,
           "description": "Area: Undersea.",
+          "dlc": "sea-of-sorrow",
           "icon": "scenes/undersea/Bay_Ship_07.png",
           "id": "scene-undersea-bayship07",
           "label": "The Dauntilus (Bay_Ship_07)",
@@ -9480,6 +9541,7 @@
         {
           "act": 2,
           "description": "Area: Undersea.",
+          "dlc": "sea-of-sorrow",
           "icon": "scenes/undersea/Bay_Ship_08.png",
           "id": "scene-undersea-bayship08",
           "label": "The Dauntilus Arena (Bay_Ship_08)",
@@ -9490,6 +9552,7 @@
         {
           "act": 2,
           "description": "Area: Undersea.",
+          "dlc": "sea-of-sorrow",
           "icon": "scenes/undersea/Bay_Ship_09.png",
           "id": "scene-undersea-bayship09",
           "label": "The Dauntilus (Bay_Ship_09)",
@@ -9500,6 +9563,7 @@
         {
           "act": 2,
           "description": "Area: Undersea.",
+          "dlc": "sea-of-sorrow",
           "icon": "scenes/undersea/Bay_Treasure_Island.png",
           "id": "scene-undersea-baytreasureisland",
           "label": "Hatchery Rock (Bay_Treasure_Island)",

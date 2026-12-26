@@ -116,6 +116,14 @@ When a save is loaded, `analyzeSave` (`src/analysis/analyze-save.ts`) works out 
 
 For a `flag` item, the item is obtained if the flag is `true`.
 
+### DLC Content
+
+Items added by a DLC have a `dlc` field. The "Additional content" dropdown of the top bar has a checkbox for each DLC. The items of an unchecked DLC are hidden and not counted, in both the Progress and the Map tab, and the areas that only exist in that DLC are left out of the area filter.
+
+The save stores the version of the game that wrote it (`playerData.version`). Uploading a save checks the DLCs that this version has and unchecks the others (`dlc-dropdown.ts`). When the same file is only read again, such as when the game saves, the choice of the user is kept, unless the game was updated to a version with other DLCs.
+
+To add a DLC, add it to `src/types/DLC.ts` with its name, its icon in the main menu of the game and the first version of the game that has it, run `npm run generate-schema`, and set the `dlc` field of its items.
+
 ### Example Flag Mapping
 
 These are the results for the decoded output example above:

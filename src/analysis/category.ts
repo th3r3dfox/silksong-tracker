@@ -1,10 +1,12 @@
 import type { Act } from "../types/Act.ts";
 import type { Category } from "../types/Category.ts";
+import type { DLC } from "../types/DLC.ts";
 import type { Item } from "../types/Item.ts";
 import type { SaveAnalysis } from "./analyze-save.ts";
 import { getItemResultIn, isObtainedIn, matchesMode } from "./analyze-save.ts";
 import { getItemArea } from "./areas.ts";
 import { getCategoryCompletion } from "./completion.ts";
+import { matchesDLCs } from "./dlcs.ts";
 import type { ItemResult } from "./evaluate-item.ts";
 import { sumByGroup } from "./groups.ts";
 import { getItemKey, isToolUpgrade } from "./items.ts";
@@ -13,6 +15,8 @@ export interface CategoryViewOptions {
   readonly acts: readonly Act[];
   /** Only show the items of this area. */
   readonly area?: string;
+  /** The DLCs whose items are shown. */
+  readonly dlcs: readonly DLC[];
   readonly showMissingOnly: boolean;
   /** The keys of the items to mark as out of reach. */
   readonly outOfReachKeys?: ReadonlySet<string> | undefined;
@@ -31,7 +35,7 @@ export interface CategoryCard {
 }
 
 interface CategoryView {
-  /** The items that pass the act, area, mode and missing-only filters. */
+  /** The items that pass the act, DLC, area, mode and missing-only filters. */
   readonly cards: readonly CategoryCard[];
   readonly obtained: number;
   readonly total: number;
@@ -39,17 +43,20 @@ interface CategoryView {
 
 /**
  * The obtained and total in-game completion percentage of a category, over the items of the mode of
- * the save. Undefined if the category does not count towards it.
+ * the save and of these DLCs. Undefined if the category does not count towards it.
  */
 export function getCategoryCompletionIn(
   analysis: SaveAnalysis | undefined,
   category: Category,
+  dlcs: readonly DLC[],
 ): { obtained: number; total: number } | undefined {
   return category.completionPercent === undefined
     ? undefined
     : getCategoryCompletion(
         category,
-        category.items.filter((item) => matchesMode(analysis, item)),
+        category.items.filter(
+          (item) => matchesMode(analysis, item) && matchesDLCs(item, dlcs),
+        ),
         (item) => isObtainedIn(analysis, item),
       );
 }
@@ -86,6 +93,7 @@ export function getCategoryView(
     .filter(
       (item) =>
         options.acts.includes(item.act)
+        && matchesDLCs(item, options.dlcs)
         && (options.area === undefined || getItemArea(item) === options.area)
         && matchesMode(analysis, item),
     )

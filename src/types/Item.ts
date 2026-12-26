@@ -4,6 +4,7 @@
 import { z } from "zod";
 import { OTHER_WORLD_MAPS } from "../asset-paths.ts";
 import { ACTS } from "./Act.ts";
+import { DLCS } from "./DLC.ts";
 import { MODES } from "./Mode.ts";
 
 const url = z.string().regex(/^https?:\/\/[^\s%]+$/v);
@@ -33,6 +34,9 @@ const itemBase = {
   completionPercent: z.number().optional(),
 
   description: z.string(),
+
+  dlc: z.literal(DLCS).optional(),
+
   /** Only one item of a group can be obtained. */
   group: z.string().min(1).optional(),
   icon: z.string().min(1),

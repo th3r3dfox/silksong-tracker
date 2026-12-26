@@ -11,6 +11,7 @@ import {
 } from "../src/analysis/items.ts";
 import { formatPlayTime } from "../src/strings.ts";
 import { ACTS } from "../src/types/Act.ts";
+import { DLCS } from "../src/types/DLC.ts";
 
 const STATUS_LABELS = {
   done: "[x]",
@@ -41,6 +42,7 @@ export function formatAnalysis(
         category.items,
         {
           acts: ACTS,
+          dlcs: DLCS,
           showMissingOnly: false,
         },
       );

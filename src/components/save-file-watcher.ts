@@ -19,6 +19,7 @@ import {
 } from "../app/file-system-access.ts";
 import { clearLoadedSave, readSaveFile, showSave } from "../app/save-data.ts";
 import { showToast } from "../app/toast.ts";
+import { matchDLCFilterToSave } from "./dlc-dropdown.ts";
 import { hideUploadOverlay, showUploadOverlay } from "./upload-overlay.ts";
 
 const getReloadSaveButton = lazyHTMLElement("reload-save", HTMLButtonElement);
@@ -98,10 +99,14 @@ async function getFile(
   }
 }
 
-/** Reads a save file and shows it, unless the load is no longer current once it has been read. */
+/**
+ * Reads a save file and shows it, unless the load is no longer current once it has been read.
+ * `isNewFile` is false when the watched file is read again.
+ */
 async function loadSaveFile(
   file: File,
   message: string,
+  isNewFile: boolean,
   isCurrent: IsCurrentLoad,
 ): Promise<LoadResult> {
   const { save, error } = await readSaveFile(file);
@@ -112,6 +117,7 @@ async function loadSaveFile(
     return { error };
   }
 
+  matchDLCFilterToSave(save, isNewFile);
   showSave(save, message);
   return "shown";
 }
@@ -125,6 +131,7 @@ async function showWatchedSave(
   const result = await loadSaveFile(
     file,
     message,
+    false,
     () => watchedFile === poller,
   );
   if (result === "shown") {
@@ -146,7 +153,12 @@ async function loadChosenFile(
   const result =
     file === undefined
       ? { error: "No file selected." }
-      : await loadSaveFile(file, "Save file loaded successfully!", isCurrent);
+      : await loadSaveFile(
+          file,
+          "Save file loaded successfully!",
+          true,
+          isCurrent,
+        );
 
   if (result === "superseded") {
     return false;

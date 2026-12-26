@@ -6,6 +6,7 @@ import { isManualMode, toggleManualItem } from "../app/manual-marks.ts";
 import { getActiveOutOfReachKeys } from "../app/out-of-reach.ts";
 import { getActFilter } from "../components/acts-dropdown.ts";
 import { getAreaFilter } from "../components/area-filter.ts";
+import { getDLCFilter } from "../components/dlc-dropdown.ts";
 import {
   isShowOnlyMissing,
   isShowSpoilers,
@@ -135,6 +136,7 @@ export function updateTabProgress(): void {
     spoilerOn: isShowSpoilers(),
     acts: getActFilter(),
     area: getAreaFilter(),
+    dlcs: getDLCFilter(),
     showMissingOnly: isShowOnlyMissing(),
   };
   getAllProgressGrid().replaceChildren();

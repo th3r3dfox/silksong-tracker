@@ -1,14 +1,17 @@
 import type { SaveAnalysis } from "../analysis/analyze-save.ts";
 import { isObtainedIn, matchesMode } from "../analysis/analyze-save.ts";
+import { matchesDLCs } from "../analysis/dlcs.ts";
 import { UNIQUE_ITEMS } from "../analysis/items.ts";
 import { getActiveAnalysis } from "../app/active-analysis.ts";
 import { createElement, lazyHTMLElement } from "../app/elements.ts";
 import { getWorldMap } from "../app/page-elements.ts";
 import type { WorldMap } from "../asset-paths.ts";
 import { getAssetSrc, getPositionMap } from "../asset-paths.ts";
+import { getDLCFilter } from "../components/dlc-dropdown.ts";
 import { showItemModal } from "../components/item-modal.ts";
 import { createMapPin } from "../components/map-pin.ts";
 import { formatSlug, fuzzyMatch } from "../strings.ts";
+import type { DLC } from "../types/DLC.ts";
 import type { Item } from "../types/Item.ts";
 import { getSelectedMap } from "./map-selector.ts";
 
@@ -24,16 +27,21 @@ let categoryFilters: readonly HTMLInputElement[] = [];
 
 const pinItems = new WeakMap<Element, Item>();
 
-/** The progress and the map that the current pins were rendered for. */
+/** The progress, the DLCs and the map that the current pins were rendered for. */
 let renderedFor:
-  | { readonly analysis: SaveAnalysis | undefined; readonly map: WorldMap }
+  | {
+      readonly analysis: SaveAnalysis | undefined;
+      readonly dlcs: readonly DLC[];
+      readonly map: WorldMap;
+    }
   | undefined;
 
-/** Renders the pins again if the progress or the map changed since the last time. */
+/** Renders the pins again if the progress, the DLCs or the map changed since the last time. */
 export function updateWorldMapPins(): void {
   if (
     renderedFor === undefined
     || renderedFor.analysis !== getActiveAnalysis()
+    || renderedFor.dlcs !== getDLCFilter()
     || renderedFor.map !== getSelectedMap()
   ) {
     renderWorldMapPins();
@@ -50,9 +58,11 @@ function renderWorldMapPins() {
   );
 
   const analysis = getActiveAnalysis();
+  const dlcs = getDLCFilter();
   const selectedMap = getSelectedMap();
   renderedFor = {
     analysis,
+    dlcs,
     map: selectedMap,
   };
   const pins: HTMLImageElement[] = [];
@@ -64,6 +74,7 @@ function renderWorldMapPins() {
       || item.mapCategory === undefined
       || !activeFilters.has(item.mapCategory)
       || !matchesMode(analysis, item)
+      || !matchesDLCs(item, dlcs)
       || (searchTerm !== "" && !fuzzyMatch(item.label, searchTerm))
     ) {
       continue;

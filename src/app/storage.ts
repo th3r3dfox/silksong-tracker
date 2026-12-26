@@ -8,8 +8,11 @@ export const STORAGE_KEYS = {
   actFilter: "actsDropdown",
   activeTab: "activeTab",
   areaFilter: "areaFilter",
+  dlcFilter: "dlcFilter",
   manualMarks: "manualCollected",
   manualMode: "manualMode",
+  /** The DLCs of the game version of the last save. */
+  saveDLCs: "saveDLCs",
   showOnlyMissing: "showOnlyMissing",
   showSpoilers: "showSpoilers",
 } as const;

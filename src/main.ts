@@ -1,6 +1,7 @@
 import { initActsDropdown } from "./components/acts-dropdown.ts";
 import { initAreaFilter } from "./components/area-filter.ts";
 import { initBackToTop } from "./components/back-to-top.ts";
+import { getDLCFilter, initDLCDropdown } from "./components/dlc-dropdown.ts";
 import { initFilterCheckboxes } from "./components/filter-checkboxes.ts";
 import { initIconFallback } from "./components/icon-fallback.ts";
 import { initItemModal } from "./components/item-modal.ts";
@@ -32,7 +33,8 @@ function initComponents() {
   initTopbar();
   initSaveHeader();
   initActsDropdown();
-  initAreaFilter();
+  initDLCDropdown();
+  initAreaFilter(getDLCFilter());
   initFilterCheckboxes();
   initManualMode();
   initResetButton();

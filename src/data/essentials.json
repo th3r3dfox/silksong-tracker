@@ -119,6 +119,7 @@
         {
           "act": 2,
           "description": "Sold by the shopkeeper of Pharloom Bay for 660 Rosaries.",
+          "dlc": "sea-of-sorrow",
           "flag": "PurchasedBaySimpleKey",
           "icon": "icons/Simple_Key.png",
           "id": "key-simple-5",
@@ -251,6 +252,7 @@
         {
           "act": 2,
           "description": "Found on Sharpshoal Reef after clearing the scourer gauntlet at the wreck (Bay_Island_Test). Opens the cell holding Boatbug in Scourer's Fort.",
+          "dlc": "sea-of-sorrow",
           "flag": "collectedFortCellKey",
           "icon": "icons/Brig_Key.png",
           "id": "key-brig",
@@ -262,6 +264,7 @@
         {
           "act": 2,
           "description": "Given by Saltservant Scratch in Saltbreak Manor after catching 36 species of reelbug.",
+          "dlc": "sea-of-sorrow",
           "flag": "BayMansionAttendantGaveKey",
           "icon": "icons/Bedchamber_Key.png",
           "id": "key-bedchamber",
@@ -273,6 +276,7 @@
         {
           "act": 2,
           "description": "Found in the laboratory of Gamorga (Bay_Island_Lab).",
+          "dlc": "sea-of-sorrow",
           "flag": "Collectable Item Pickup",
           "icon": "icons/Researchers_Key.png",
           "id": "key-researcher",
@@ -662,6 +666,7 @@
         {
           "act": 2,
           "description": "Sold by the shopkeeper of Pharloom Bay for 320 Rosaries.",
+          "dlc": "sea-of-sorrow",
           "flag": "PurchasedBayMemoryLocket",
           "icon": "icons/Memory_Locket.png",
           "id": "memory-locket-21",
@@ -673,6 +678,7 @@
         {
           "act": 2,
           "description": "Found in Scourer's Fort (Bay_Fort_Sub).",
+          "dlc": "sea-of-sorrow",
           "flag": "BayFortMemoryLocket",
           "icon": "icons/Memory_Locket.png",
           "id": "memory-locket-22",
@@ -685,6 +691,7 @@
         {
           "act": 2,
           "description": "Given by Saltservant Scratch in Saltbreak Manor after completing the Reeler's Rite wish.",
+          "dlc": "sea-of-sorrow",
           "flag": "Bay Linecaster",
           "icon": "icons/Memory_Locket.png",
           "id": "memory-locket-23",
