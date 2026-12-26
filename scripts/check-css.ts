@@ -1,6 +1,5 @@
 import { readFile } from "complete-node";
 import { globby } from "globby";
-import path from "node:path";
 import { PurgeCSS } from "purgecss";
 import { REPO_ROOT } from "./constants.ts";
 
@@ -26,9 +25,15 @@ export async function checkForUnusedCSS(
   );
   const css = cssFiles.join("\n");
 
+  const contentFilePaths = await globby(contentGlobs, {
+    absolute: true,
+    cwd: REPO_ROOT,
+    ignore: ["src/**/*.test.ts"],
+  });
+
   const purgeCSS = new PurgeCSS();
   const results = await purgeCSS.purge({
-    content: contentGlobs.map((glob) => path.join(REPO_ROOT, glob)),
+    content: contentFilePaths,
     css: [{ raw: css }],
     keyframes: true,
     rejected: true,
@@ -37,7 +42,6 @@ export async function checkForUnusedCSS(
       // Classes that the code builds from a prefix, e.g. `act-${item.act}`.
       standard: [/^act-\d$/v],
     },
-    skippedContentGlobs: [path.join(REPO_ROOT, "src", "**", "*.test.ts")],
   });
 
   const unused = results.flatMap((result) => {

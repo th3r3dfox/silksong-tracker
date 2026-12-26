@@ -10,6 +10,7 @@ export const STORAGE_KEYS = {
   areaFilter: "areaFilter",
   manualMarks: "manualCollected",
   manualMode: "manualMode",
+  showOnlyCompletion: "showOnlyCompletion",
   showOnlyMissing: "showOnlyMissing",
   showSpoilers: "showSpoilers",
 } as const;
