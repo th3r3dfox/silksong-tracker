@@ -54,6 +54,12 @@
           "id": "reelbug-salt-urchin",
           "label": "Salt Urchin",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "mapCategory": "reelbugs",
+          "mapViewer": {
+            "map": "undersea",
+            "x": 0.22,
+            "y": 0.906
+          },
           "requires": ["tool:lure-linecaster"],
           "type": "reelbug"
         },
@@ -66,6 +72,12 @@
           "id": "reelbug-shell-hermit",
           "label": "Shell Hermit",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "mapCategory": "reelbugs",
+          "mapViewer": {
+            "map": "undersea",
+            "x": 0.732,
+            "y": 0.905
+          },
           "requires": ["tool:lure-linecaster"],
           "type": "reelbug"
         },
@@ -78,6 +90,12 @@
           "id": "reelbug-slig",
           "label": "Slig",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "mapCategory": "reelbugs",
+          "mapViewer": {
+            "map": "undersea",
+            "x": 0.285,
+            "y": 0.449
+          },
           "requires": ["tool:lure-linecaster"],
           "type": "reelbug"
         },
@@ -90,6 +108,12 @@
           "id": "reelbug-red-grendis",
           "label": "Red Grendis",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "mapCategory": "reelbugs",
+          "mapViewer": {
+            "map": "undersea",
+            "x": 0.311,
+            "y": 0.906
+          },
           "requires": ["tool:lure-linecaster"],
           "type": "reelbug"
         },
@@ -102,6 +126,12 @@
           "id": "reelbug-cuegong",
           "label": "Cuegong",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "mapCategory": "reelbugs",
+          "mapViewer": {
+            "map": "undersea",
+            "x": 0.14,
+            "y": 0.876
+          },
           "requires": ["tool:lure-linecaster"],
           "type": "reelbug"
         },
@@ -114,6 +144,12 @@
           "id": "reelbug-spindlefin",
           "label": "Spindlefin",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "mapCategory": "reelbugs",
+          "mapViewer": {
+            "map": "undersea",
+            "x": 0.381,
+            "y": 0.904
+          },
           "requires": ["tool:lure-linecaster"],
           "type": "reelbug"
         },
@@ -126,6 +162,12 @@
           "id": "reelbug-squibble",
           "label": "Squibble",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "mapCategory": "reelbugs",
+          "mapViewer": {
+            "map": "undersea",
+            "x": 0.059,
+            "y": 0.876
+          },
           "requires": ["tool:lure-linecaster"],
           "type": "reelbug"
         },
@@ -138,6 +180,12 @@
           "id": "reelbug-cone-hermit",
           "label": "Cone Hermit",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "mapCategory": "reelbugs",
+          "mapViewer": {
+            "map": "undersea",
+            "x": 0.831,
+            "y": 0.906
+          },
           "requires": ["tool:lure-linecaster"],
           "type": "reelbug"
         },
@@ -150,6 +198,12 @@
           "id": "reelbug-sea-criggle",
           "label": "Sea Criggle",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "mapCategory": "reelbugs",
+          "mapViewer": {
+            "map": "undersea",
+            "x": 0.307,
+            "y": 0.906
+          },
           "requires": ["tool:lure-linecaster"],
           "type": "reelbug"
         },
@@ -162,6 +216,12 @@
           "id": "reelbug-flinnlin",
           "label": "Flinnlin",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "mapCategory": "reelbugs",
+          "mapViewer": {
+            "map": "undersea",
+            "x": 0.137,
+            "y": 0.877
+          },
           "requires": ["tool:lure-linecaster"],
           "type": "reelbug"
         },
@@ -174,6 +234,12 @@
           "id": "reelbug-pod-hermit",
           "label": "Pod Hermit",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "mapCategory": "reelbugs",
+          "mapViewer": {
+            "map": "undersea",
+            "x": 0.811,
+            "y": 0.906
+          },
           "requires": ["tool:lure-linecaster"],
           "type": "reelbug"
         },
@@ -186,6 +252,12 @@
           "id": "reelbug-lydra",
           "label": "Lydra",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "mapCategory": "reelbugs",
+          "mapViewer": {
+            "map": "undersea",
+            "x": 0.282,
+            "y": 0.449
+          },
           "requires": ["tool:lure-linecaster"],
           "type": "reelbug"
         },
@@ -198,6 +270,12 @@
           "id": "reelbug-sea-gel",
           "label": "Sea Gel",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "mapCategory": "reelbugs",
+          "mapViewer": {
+            "map": "undersea",
+            "x": 0.319,
+            "y": 0.449
+          },
           "requires": ["tool:lure-linecaster"],
           "type": "reelbug"
         },
@@ -210,6 +288,12 @@
           "id": "reelbug-sorsha",
           "label": "Sorsha",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "mapCategory": "reelbugs",
+          "mapViewer": {
+            "map": "undersea",
+            "x": 0.289,
+            "y": 0.449
+          },
           "requires": ["tool:lure-linecaster"],
           "type": "reelbug"
         },
@@ -222,6 +306,12 @@
           "id": "reelbug-laoma",
           "label": "Laoma",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "mapCategory": "reelbugs",
+          "mapViewer": {
+            "map": "undersea",
+            "x": 0.323,
+            "y": 0.449
+          },
           "requires": ["tool:lure-linecaster"],
           "type": "reelbug"
         },
@@ -234,6 +324,12 @@
           "id": "reelbug-plasmified-gel",
           "label": "Plasmified Gel",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "mapCategory": "reelbugs",
+          "mapViewer": {
+            "map": "undersea",
+            "x": 0.317,
+            "y": 0.446
+          },
           "requires": ["flag:lure-lifeblood"],
           "type": "reelbug"
         },
@@ -246,6 +342,12 @@
           "id": "reelbug-plasmamor",
           "label": "Plasmamor",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "mapCategory": "reelbugs",
+          "mapViewer": {
+            "map": "undersea",
+            "x": 0.316,
+            "y": 0.449
+          },
           "requires": ["flag:lure-lifeblood"],
           "type": "reelbug"
         },
@@ -258,6 +360,12 @@
           "id": "reelbug-ladys-veil",
           "label": "Lady's Veil",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "mapCategory": "reelbugs",
+          "mapViewer": {
+            "map": "undersea",
+            "x": 0.39,
+            "y": 0.694
+          },
           "requires": ["tool:lure-linecaster"],
           "type": "reelbug"
         },
@@ -270,6 +378,12 @@
           "id": "reelbug-grand-sea-gel",
           "label": "Grand Sea Gel",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "mapCategory": "reelbugs",
+          "mapViewer": {
+            "map": "undersea",
+            "x": 0.392,
+            "y": 0.692
+          },
           "requires": ["tool:lure-linecaster"],
           "type": "reelbug"
         },
@@ -282,6 +396,12 @@
           "id": "reelbug-plasmified-squibble",
           "label": "Plasmified Squibble",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "mapCategory": "reelbugs",
+          "mapViewer": {
+            "map": "undersea",
+            "x": 0.497,
+            "y": 0.18
+          },
           "requires": ["flag:lure-lifeblood"],
           "type": "reelbug"
         },
@@ -294,6 +414,12 @@
           "id": "reelbug-watertokk",
           "label": "Watertokk",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "mapCategory": "reelbugs",
+          "mapViewer": {
+            "map": "undersea",
+            "x": 0.5,
+            "y": 0.179
+          },
           "requires": ["flag:lure-lifeblood"],
           "type": "reelbug"
         },
@@ -306,6 +432,12 @@
           "id": "reelbug-plasmella",
           "label": "Plasmella",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "mapCategory": "reelbugs",
+          "mapViewer": {
+            "map": "undersea",
+            "x": 0.503,
+            "y": 0.18
+          },
           "requires": ["flag:lure-lifeblood"],
           "type": "reelbug"
         }
@@ -324,6 +456,11 @@
           "id": "reelbug-pendralin",
           "label": "Pendralin",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "mapCategory": "reelbugs",
+          "mapViewer": {
+            "x": 0.174,
+            "y": 0.774
+          },
           "requires": ["tool:lure-linecaster"],
           "type": "reelbug"
         },
@@ -336,6 +473,11 @@
           "id": "reelbug-mosspuggle",
           "label": "Mosspuggle",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "mapCategory": "reelbugs",
+          "mapViewer": {
+            "x": 0.178,
+            "y": 0.774
+          },
           "requires": ["tool:lure-linecaster"],
           "type": "reelbug"
         },
@@ -348,6 +490,11 @@
           "id": "reelbug-borne",
           "label": "Borne",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "mapCategory": "reelbugs",
+          "mapViewer": {
+            "x": 0.364,
+            "y": 0.725
+          },
           "requires": ["flag:lure-lava"],
           "type": "reelbug"
         },
@@ -360,6 +507,11 @@
           "id": "reelbug-marrowmunda",
           "label": "Marrowmunda",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "mapCategory": "reelbugs",
+          "mapViewer": {
+            "x": 0.358,
+            "y": 0.725
+          },
           "requires": ["flag:lure-lava"],
           "type": "reelbug"
         },
@@ -372,6 +524,11 @@
           "id": "reelbug-chuttle",
           "label": "Chuttle",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "mapCategory": "reelbugs",
+          "mapViewer": {
+            "x": 0.459,
+            "y": 0.725
+          },
           "requires": ["flag:lure-lava"],
           "type": "reelbug"
         },
@@ -384,6 +541,11 @@
           "id": "reelbug-chask",
           "label": "Chask",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "mapCategory": "reelbugs",
+          "mapViewer": {
+            "x": 0.171,
+            "y": 0.774
+          },
           "requires": ["tool:lure-linecaster"],
           "type": "reelbug"
         },
@@ -396,6 +558,11 @@
           "id": "reelbug-gem-chuttle",
           "label": "Gem Chuttle",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "mapCategory": "reelbugs",
+          "mapViewer": {
+            "x": 0.557,
+            "y": 0.755
+          },
           "requires": ["flag:lure-lava"],
           "type": "reelbug"
         },
@@ -408,6 +575,11 @@
           "id": "reelbug-lavaslig",
           "label": "Lavaslig",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "mapCategory": "reelbugs",
+          "mapViewer": {
+            "x": 0.558,
+            "y": 0.757
+          },
           "requires": ["flag:lure-lava"],
           "type": "reelbug"
         },
@@ -420,6 +592,11 @@
           "id": "reelbug-skurklin",
           "label": "Skurklin",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "mapCategory": "reelbugs",
+          "mapViewer": {
+            "x": 0.717,
+            "y": 0.754
+          },
           "requires": ["flag:lure-lava"],
           "type": "reelbug"
         },
@@ -432,6 +609,11 @@
           "id": "reelbug-squarb",
           "label": "Squarb",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "mapCategory": "reelbugs",
+          "mapViewer": {
+            "x": 0.503,
+            "y": 0.606
+          },
           "requires": ["tool:lure-linecaster"],
           "type": "reelbug"
         },
@@ -444,6 +626,11 @@
           "id": "reelbug-greyleaf",
           "label": "Greyleaf",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "mapCategory": "reelbugs",
+          "mapViewer": {
+            "x": 0.508,
+            "y": 0.605
+          },
           "requires": ["tool:lure-linecaster"],
           "type": "reelbug"
         },
@@ -456,6 +643,11 @@
           "id": "reelbug-raggle",
           "label": "Raggle",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "mapCategory": "reelbugs",
+          "mapViewer": {
+            "x": 0.503,
+            "y": 0.609
+          },
           "requires": ["tool:lure-linecaster"],
           "type": "reelbug"
         },
@@ -468,6 +660,11 @@
           "id": "reelbug-ooglig",
           "label": "Ooglig",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "mapCategory": "reelbugs",
+          "mapViewer": {
+            "x": 0.477,
+            "y": 0.511
+          },
           "requires": ["tool:lure-linecaster"],
           "type": "reelbug"
         },
@@ -480,6 +677,11 @@
           "id": "reelbug-pondpollo",
           "label": "Pondpollo",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "mapCategory": "reelbugs",
+          "mapViewer": {
+            "x": 0.377,
+            "y": 0.607
+          },
           "requires": ["tool:lure-linecaster"],
           "type": "reelbug"
         },
@@ -492,6 +694,11 @@
           "id": "reelbug-mandara",
           "label": "Mandara",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "mapCategory": "reelbugs",
+          "mapViewer": {
+            "x": 0.272,
+            "y": 0.56
+          },
           "requires": ["tool:lure-linecaster"],
           "type": "reelbug"
         },
@@ -504,6 +711,11 @@
           "id": "reelbug-splinterswim",
           "label": "Splinterswim",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "mapCategory": "reelbugs",
+          "mapViewer": {
+            "x": 0.275,
+            "y": 0.56
+          },
           "requires": ["tool:lure-linecaster"],
           "type": "reelbug"
         },
@@ -516,6 +728,11 @@
           "id": "reelbug-servitor-lis",
           "label": "Servitor Lis",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "mapCategory": "reelbugs",
+          "mapViewer": {
+            "x": 0.264,
+            "y": 0.782
+          },
           "requires": ["tool:lure-linecaster"],
           "type": "reelbug"
         },
@@ -528,6 +745,11 @@
           "id": "reelbug-squittle",
           "label": "Squittle",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "mapCategory": "reelbugs",
+          "mapViewer": {
+            "x": 0.698,
+            "y": 0.433
+          },
           "requires": ["tool:lure-linecaster"],
           "type": "reelbug"
         },
@@ -540,6 +762,11 @@
           "id": "reelbug-scradlug",
           "label": "Scradlug",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "mapCategory": "reelbugs",
+          "mapViewer": {
+            "x": 0.766,
+            "y": 0.344
+          },
           "requires": ["tool:lure-linecaster"],
           "type": "reelbug"
         },
@@ -552,6 +779,11 @@
           "id": "reelbug-golsac",
           "label": "Golsac",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "mapCategory": "reelbugs",
+          "mapViewer": {
+            "x": 0.732,
+            "y": 0.349
+          },
           "requires": ["tool:lure-linecaster"],
           "type": "reelbug"
         },
@@ -564,6 +796,11 @@
           "id": "reelbug-morg",
           "label": "Morg",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "mapCategory": "reelbugs",
+          "mapViewer": {
+            "x": 0.695,
+            "y": 0.433
+          },
           "requires": ["tool:lure-linecaster"],
           "type": "reelbug"
         },
@@ -576,6 +813,11 @@
           "id": "reelbug-scutter",
           "label": "Scutter",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "mapCategory": "reelbugs",
+          "mapViewer": {
+            "x": 0.506,
+            "y": 0.608
+          },
           "requires": ["tool:lure-linecaster"],
           "type": "reelbug"
         },
@@ -588,6 +830,11 @@
           "id": "reelbug-mucklip",
           "label": "Mucklip",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "mapCategory": "reelbugs",
+          "mapViewer": {
+            "x": 0.697,
+            "y": 0.433
+          },
           "requires": ["tool:lure-linecaster"],
           "type": "reelbug"
         },
@@ -600,6 +847,11 @@
           "id": "reelbug-crust-urchin",
           "label": "Crust Urchin",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "mapCategory": "reelbugs",
+          "mapViewer": {
+            "x": 0.281,
+            "y": 0.348
+          },
           "requires": ["tool:lure-linecaster"],
           "type": "reelbug"
         },
@@ -612,6 +864,11 @@
           "id": "reelbug-gorrag",
           "label": "Gorrag",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "mapCategory": "reelbugs",
+          "mapViewer": {
+            "x": 0.757,
+            "y": 0.27
+          },
           "requires": ["tool:lure-linecaster"],
           "type": "reelbug"
         },
@@ -624,6 +881,11 @@
           "id": "reelbug-spit-squittle",
           "label": "Spit Squittle",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "mapCategory": "reelbugs",
+          "mapViewer": {
+            "x": 0.753,
+            "y": 0.27
+          },
           "requires": ["tool:lure-linecaster"],
           "type": "reelbug"
         },
@@ -636,6 +898,11 @@
           "id": "reelbug-whitewing",
           "label": "Whitewing",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "mapCategory": "reelbugs",
+          "mapViewer": {
+            "x": 0.878,
+            "y": 0.662
+          },
           "requires": ["tool:lure-linecaster"],
           "type": "reelbug"
         },
@@ -648,6 +915,11 @@
           "id": "reelbug-fleur",
           "label": "Fleur",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "mapCategory": "reelbugs",
+          "mapViewer": {
+            "x": 0.884,
+            "y": 0.271
+          },
           "requires": ["tool:lure-linecaster"],
           "type": "reelbug"
         },
@@ -660,6 +932,11 @@
           "id": "reelbug-floonid",
           "label": "Floonid",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "mapCategory": "reelbugs",
+          "mapViewer": {
+            "x": 0.881,
+            "y": 0.271
+          },
           "requires": ["tool:lure-linecaster"],
           "type": "reelbug"
         },
@@ -672,6 +949,11 @@
           "id": "reelbug-gildspindle",
           "label": "Gildspindle",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "mapCategory": "reelbugs",
+          "mapViewer": {
+            "x": 0.435,
+            "y": 0.221
+          },
           "requires": ["tool:lure-linecaster"],
           "type": "reelbug"
         },
@@ -684,6 +966,11 @@
           "id": "reelbug-engel",
           "label": "Engel",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "mapCategory": "reelbugs",
+          "mapViewer": {
+            "x": 0.431,
+            "y": 0.221
+          },
           "requires": ["tool:lure-linecaster"],
           "type": "reelbug"
         },
@@ -696,6 +983,11 @@
           "id": "reelbug-shardfin",
           "label": "Shardfin",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "mapCategory": "reelbugs",
+          "mapViewer": {
+            "x": 0.707,
+            "y": 0.754
+          },
           "requires": ["flag:lure-lava"],
           "type": "reelbug"
         },
@@ -708,6 +1000,11 @@
           "id": "reelbug-smelg",
           "label": "Smelg",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "mapCategory": "reelbugs",
+          "mapViewer": {
+            "x": 0.499,
+            "y": 0.461
+          },
           "requires": ["flag:lure-lava"],
           "type": "reelbug"
         },
@@ -720,6 +1017,11 @@
           "id": "reelbug-okara-kara",
           "label": "Okara-kara",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "mapCategory": "reelbugs",
+          "mapViewer": {
+            "x": 0.194,
+            "y": 0.331
+          },
           "requires": ["tool:lure-linecaster"],
           "type": "reelbug"
         },
@@ -732,6 +1034,11 @@
           "id": "reelbug-mneminite",
           "label": "Mneminite",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "mapCategory": "reelbugs",
+          "mapViewer": {
+            "x": 0.197,
+            "y": 0.331
+          },
           "requires": ["tool:lure-linecaster"],
           "type": "reelbug"
         },
@@ -744,6 +1051,11 @@
           "id": "reelbug-mnemonodite",
           "label": "Mnemonodite",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "mapCategory": "reelbugs",
+          "mapViewer": {
+            "x": 0.194,
+            "y": 0.232
+          },
           "requires": ["tool:lure-linecaster"],
           "type": "reelbug"
         },
@@ -756,6 +1068,11 @@
           "id": "reelbug-greenleaf",
           "label": "Greenleaf",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "mapCategory": "reelbugs",
+          "mapViewer": {
+            "x": 0.532,
+            "y": 0.204
+          },
           "requires": ["tool:lure-linecaster"],
           "type": "reelbug"
         },
@@ -768,6 +1085,11 @@
           "id": "reelbug-salornia",
           "label": "Salornia",
           "link": "https://hollowknight.wiki/w/Reelbugs",
+          "mapCategory": "reelbugs",
+          "mapViewer": {
+            "x": 0.881,
+            "y": 0.661
+          },
           "requires": ["tool:lure-linecaster"],
           "type": "reelbug"
         }

@@ -72,7 +72,7 @@
                       "additionalProperties": false,
                       "properties": {
                         "map": {
-                          "const": "rooms",
+                          "enum": ["undersea", "rooms"],
                           "type": "string"
                         },
                         "x": {
@@ -171,7 +171,7 @@
                       "additionalProperties": false,
                       "properties": {
                         "map": {
-                          "const": "rooms",
+                          "enum": ["undersea", "rooms"],
                           "type": "string"
                         },
                         "x": {
@@ -270,7 +270,7 @@
                       "additionalProperties": false,
                       "properties": {
                         "map": {
-                          "const": "rooms",
+                          "enum": ["undersea", "rooms"],
                           "type": "string"
                         },
                         "x": {
@@ -375,7 +375,7 @@
                       "additionalProperties": false,
                       "properties": {
                         "map": {
-                          "const": "rooms",
+                          "enum": ["undersea", "rooms"],
                           "type": "string"
                         },
                         "x": {
@@ -494,7 +494,7 @@
                       "additionalProperties": false,
                       "properties": {
                         "map": {
-                          "const": "rooms",
+                          "enum": ["undersea", "rooms"],
                           "type": "string"
                         },
                         "x": {
@@ -761,7 +761,7 @@
                       "additionalProperties": false,
                       "properties": {
                         "map": {
-                          "const": "rooms",
+                          "enum": ["undersea", "rooms"],
                           "type": "string"
                         },
                         "x": {
@@ -857,7 +857,7 @@
                       "additionalProperties": false,
                       "properties": {
                         "map": {
-                          "const": "rooms",
+                          "enum": ["undersea", "rooms"],
                           "type": "string"
                         },
                         "x": {
@@ -957,7 +957,7 @@
                       "additionalProperties": false,
                       "properties": {
                         "map": {
-                          "const": "rooms",
+                          "enum": ["undersea", "rooms"],
                           "type": "string"
                         },
                         "x": {
@@ -1072,7 +1072,7 @@
                       "additionalProperties": false,
                       "properties": {
                         "map": {
-                          "const": "rooms",
+                          "enum": ["undersea", "rooms"],
                           "type": "string"
                         },
                         "x": {
@@ -1171,7 +1171,7 @@
                       "additionalProperties": false,
                       "properties": {
                         "map": {
-                          "const": "rooms",
+                          "enum": ["undersea", "rooms"],
                           "type": "string"
                         },
                         "x": {
@@ -1270,7 +1270,7 @@
                       "additionalProperties": false,
                       "properties": {
                         "map": {
-                          "const": "rooms",
+                          "enum": ["undersea", "rooms"],
                           "type": "string"
                         },
                         "x": {
@@ -1375,7 +1375,7 @@
                       "additionalProperties": false,
                       "properties": {
                         "map": {
-                          "const": "rooms",
+                          "enum": ["undersea", "rooms"],
                           "type": "string"
                         },
                         "x": {
@@ -1477,7 +1477,7 @@
                       "additionalProperties": false,
                       "properties": {
                         "map": {
-                          "const": "rooms",
+                          "enum": ["undersea", "rooms"],
                           "type": "string"
                         },
                         "x": {
@@ -1579,7 +1579,7 @@
                       "additionalProperties": false,
                       "properties": {
                         "map": {
-                          "const": "rooms",
+                          "enum": ["undersea", "rooms"],
                           "type": "string"
                         },
                         "x": {
@@ -1683,7 +1683,7 @@
                       "additionalProperties": false,
                       "properties": {
                         "map": {
-                          "const": "rooms",
+                          "enum": ["undersea", "rooms"],
                           "type": "string"
                         },
                         "x": {
@@ -1785,7 +1785,7 @@
                       "additionalProperties": false,
                       "properties": {
                         "map": {
-                          "const": "rooms",
+                          "enum": ["undersea", "rooms"],
                           "type": "string"
                         },
                         "x": {
@@ -1884,7 +1884,7 @@
                       "additionalProperties": false,
                       "properties": {
                         "map": {
-                          "const": "rooms",
+                          "enum": ["undersea", "rooms"],
                           "type": "string"
                         },
                         "x": {
@@ -1984,7 +1984,7 @@
                       "additionalProperties": false,
                       "properties": {
                         "map": {
-                          "const": "rooms",
+                          "enum": ["undersea", "rooms"],
                           "type": "string"
                         },
                         "x": {
@@ -2135,7 +2135,7 @@
                       "additionalProperties": false,
                       "properties": {
                         "map": {
-                          "const": "rooms",
+                          "enum": ["undersea", "rooms"],
                           "type": "string"
                         },
                         "x": {
