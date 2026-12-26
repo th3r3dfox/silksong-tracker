@@ -27,6 +27,7 @@ const DISPLAY_PROPERTIES = new ReadonlySet<string>([
   "act",
   "area",
   "completionPercent",
+  "cornerIcon",
   "cost",
   "description",
   "group",
@@ -104,6 +105,9 @@ export async function checkItemImages(): Promise<void> {
     }
 
     paths.add(icon);
+    if (item.cornerIcon !== undefined) {
+      paths.add(item.cornerIcon);
+    }
   }
 
   checkForPlaceholderIcons();

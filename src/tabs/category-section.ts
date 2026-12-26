@@ -5,6 +5,7 @@ import {
   getCategoryView,
 } from "../analysis/category.ts";
 import { createElement } from "../app/elements.ts";
+import { getCornerIcon } from "../components/corner-icon.ts";
 import { createItemCard } from "../components/item-card.ts";
 import { formatPercent } from "../strings.ts";
 import type { Category } from "../types/Category.ts";
@@ -95,7 +96,9 @@ export function updateCategorySection(
   // only need their count updated.
   if (showCards) {
     subgrid.replaceChildren(
-      ...cards.map((card) => createItemCard(card, options)),
+      ...cards.map((card) =>
+        createItemCard(card, options, getCornerIcon(card.item)),
+      ),
     );
   }
 

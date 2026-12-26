@@ -3,6 +3,8 @@ import { createElement, createIcon } from "../app/elements.ts";
 import { getAssetSrc } from "../asset-paths.ts";
 import { ACT_ROMAN_NUMERALS } from "../types/Act.ts";
 import type { Item } from "../types/Item.ts";
+import type { CornerIcon } from "./corner-icon.ts";
+import { createCornerIcon } from "./corner-icon.ts";
 import { markAsItemIcon } from "./icon-fallback.ts";
 import { showItemModal } from "./item-modal.ts";
 import { getItemStatuses } from "./item-statuses.ts";
@@ -22,6 +24,7 @@ interface CardData {
   readonly iconPath: string;
   /** Whether the real icon is shown while hovering (locked cards only). */
   readonly revealOnHover: boolean;
+  readonly cornerIcon: CornerIcon | undefined;
 }
 
 const cardData = new WeakMap<Element, CardData>();
@@ -74,6 +77,7 @@ function createBadges({
 export function createItemCard(
   card: CategoryCard,
   options: CardOptions,
+  cornerIcon?: CornerIcon,
 ): HTMLDivElement {
   const { item, result, outOfReach } = card;
   const state = getCardState(card, options);
@@ -98,6 +102,10 @@ export function createItemCard(
     createElement("div", "title", item.label),
     ...createBadges(card),
   );
+
+  if (cornerIcon !== undefined) {
+    div.append(createCornerIcon(cornerIcon));
+  }
 
   // Bosses and wishes that are detected by their journal kill have no Hornet description. They are
   // either done or not, so they get no kill counter.
@@ -130,6 +138,7 @@ export function createItemCard(
     img,
     iconPath,
     revealOnHover: state === "locked",
+    cornerIcon,
   });
   return div;
 }
@@ -213,6 +222,15 @@ export function initItemCardEvents(
     }
 
     const { card, data, target } = found;
+    const onCornerIconClick = data.cornerIcon?.onClick;
+    if (
+      onCornerIconClick !== undefined
+      && target.closest(".corner-icon") !== null
+    ) {
+      onCornerIconClick();
+      return;
+    }
+
     if (
       target.closest(".manual-info-btn") !== null
       || !card.classList.contains("manual-toggle")

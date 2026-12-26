@@ -32,6 +32,9 @@ const itemBase = {
   /** Overrides the completion percentage of the category (e.g. 0 for starting items). */
   completionPercent: z.number().optional(),
 
+  /** An extra image in the bottom right corner of the card. */
+  cornerIcon: z.string().min(1).optional(),
+
   description: z.string(),
   /** Only one item of a group can be obtained. */
   group: z.string().min(1).optional(),

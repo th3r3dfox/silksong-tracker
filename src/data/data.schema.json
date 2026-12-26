@@ -36,6 +36,10 @@
                     "completionPercent": {
                       "type": "number"
                     },
+                    "cornerIcon": {
+                      "minLength": 1,
+                      "type": "string"
+                    },
                     "description": {
                       "type": "string"
                     },
@@ -131,6 +135,10 @@
                     "completionPercent": {
                       "type": "number"
                     },
+                    "cornerIcon": {
+                      "minLength": 1,
+                      "type": "string"
+                    },
                     "description": {
                       "type": "string"
                     },
@@ -222,6 +230,10 @@
                     },
                     "completionPercent": {
                       "type": "number"
+                    },
+                    "cornerIcon": {
+                      "minLength": 1,
+                      "type": "string"
                     },
                     "cost": {
                       "type": "string"
@@ -327,6 +339,10 @@
                     "completionPercent": {
                       "type": "number"
                     },
+                    "cornerIcon": {
+                      "minLength": 1,
+                      "type": "string"
+                    },
                     "description": {
                       "type": "string"
                     },
@@ -422,6 +438,10 @@
                     },
                     "completionPercent": {
                       "type": "number"
+                    },
+                    "cornerIcon": {
+                      "minLength": 1,
+                      "type": "string"
                     },
                     "description": {
                       "type": "string"
@@ -708,6 +728,10 @@
                     "completionPercent": {
                       "type": "number"
                     },
+                    "cornerIcon": {
+                      "minLength": 1,
+                      "type": "string"
+                    },
                     "description": {
                       "type": "string"
                     },
@@ -796,6 +820,10 @@
                     },
                     "completionPercent": {
                       "type": "number"
+                    },
+                    "cornerIcon": {
+                      "minLength": 1,
+                      "type": "string"
                     },
                     "description": {
                       "type": "string"
@@ -892,6 +920,10 @@
                     },
                     "completionPercent": {
                       "type": "number"
+                    },
+                    "cornerIcon": {
+                      "minLength": 1,
+                      "type": "string"
                     },
                     "description": {
                       "type": "string"
@@ -1004,6 +1036,10 @@
                     "completionPercent": {
                       "type": "number"
                     },
+                    "cornerIcon": {
+                      "minLength": 1,
+                      "type": "string"
+                    },
                     "description": {
                       "type": "string"
                     },
@@ -1099,6 +1135,10 @@
                     "completionPercent": {
                       "type": "number"
                     },
+                    "cornerIcon": {
+                      "minLength": 1,
+                      "type": "string"
+                    },
                     "description": {
                       "type": "string"
                     },
@@ -1190,6 +1230,10 @@
                     },
                     "completionPercent": {
                       "type": "number"
+                    },
+                    "cornerIcon": {
+                      "minLength": 1,
+                      "type": "string"
                     },
                     "cost": {
                       "type": "string"
@@ -1295,6 +1339,10 @@
                     "completionPercent": {
                       "type": "number"
                     },
+                    "cornerIcon": {
+                      "minLength": 1,
+                      "type": "string"
+                    },
                     "description": {
                       "type": "string"
                     },
@@ -1392,6 +1440,10 @@
                     },
                     "completionPercent": {
                       "type": "number"
+                    },
+                    "cornerIcon": {
+                      "minLength": 1,
+                      "type": "string"
                     },
                     "description": {
                       "type": "string"
@@ -1491,6 +1543,10 @@
                     "completionPercent": {
                       "type": "number"
                     },
+                    "cornerIcon": {
+                      "minLength": 1,
+                      "type": "string"
+                    },
                     "description": {
                       "type": "string"
                     },
@@ -1582,6 +1638,10 @@
                     },
                     "completionPercent": {
                       "type": "number"
+                    },
+                    "cornerIcon": {
+                      "minLength": 1,
+                      "type": "string"
                     },
                     "description": {
                       "type": "string"
@@ -1689,6 +1749,10 @@
                     "completionPercent": {
                       "type": "number"
                     },
+                    "cornerIcon": {
+                      "minLength": 1,
+                      "type": "string"
+                    },
                     "description": {
                       "type": "string"
                     },
@@ -1783,6 +1847,10 @@
                     },
                     "completionPercent": {
                       "type": "number"
+                    },
+                    "cornerIcon": {
+                      "minLength": 1,
+                      "type": "string"
                     },
                     "description": {
                       "type": "string"
@@ -1879,6 +1947,10 @@
                     },
                     "completionPercent": {
                       "type": "number"
+                    },
+                    "cornerIcon": {
+                      "minLength": 1,
+                      "type": "string"
                     },
                     "description": {
                       "type": "string"
@@ -2026,6 +2098,10 @@
                     },
                     "completionPercent": {
                       "type": "number"
+                    },
+                    "cornerIcon": {
+                      "minLength": 1,
+                      "type": "string"
                     },
                     "description": {
                       "type": "string"
