@@ -2,6 +2,7 @@ import { describe, expect, test } from "vitest";
 import { ACTS } from "../types/Act.ts";
 import { matchesMode } from "./analyze-save.ts";
 import { getCategoryView, isExcludedByGroup } from "./category.ts";
+import { DATA_FILES, isToolUpgrade } from "./items.ts";
 import { analysisWith, flagItem } from "./test-fixtures.ts";
 
 const ALL_ACTS = {
@@ -60,6 +61,27 @@ describe("getCategoryView", () => {
     ]);
     const view = getCategoryView(analysis, [a, b], MISSING_ONLY);
     expect(view.cards.map((card) => card.item)).toStrictEqual([b]);
+  });
+
+  test("shows only the items that add to the completion in completion-only mode", () => {
+    const options = {
+      ...ALL_ACTS,
+      showCompletionOnly: true,
+    };
+    const shown = DATA_FILES.main.flatMap(
+      ({ items }) => getCategoryView(undefined, items, options).cards,
+    );
+    expect(shown.length).toBeGreaterThan(0);
+    expect(
+      shown.every(
+        ({ item }) => item.completionPercent !== 0 && !isToolUpgrade(item),
+      ),
+    ).toBe(true);
+
+    for (const { items } of DATA_FILES.bosses) {
+      const view = getCategoryView(undefined, items, options);
+      expect(view.cards).toStrictEqual([]);
+    }
   });
 
   test("keeps an item that counts as obtained but is not done as a card", () => {

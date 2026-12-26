@@ -7,6 +7,7 @@ import { getActiveOutOfReachKeys } from "../app/out-of-reach.ts";
 import { getActFilter } from "../components/acts-dropdown.ts";
 import { getAreaFilter } from "../components/area-filter.ts";
 import {
+  isShowOnlyCompletion,
   isShowOnlyMissing,
   isShowSpoilers,
 } from "../components/filter-checkboxes.ts";
@@ -136,6 +137,7 @@ export function updateTabProgress(): void {
     acts: getActFilter(),
     area: getAreaFilter(),
     showMissingOnly: isShowOnlyMissing(),
+    showCompletionOnly: isShowOnlyCompletion(),
   };
   getAllProgressGrid().replaceChildren();
   resetVirtualBlocks();

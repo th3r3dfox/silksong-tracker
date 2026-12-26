@@ -4,7 +4,7 @@ import type { Item } from "../types/Item.ts";
 import type { SaveAnalysis } from "./analyze-save.ts";
 import { getItemResultIn, isObtainedIn, matchesMode } from "./analyze-save.ts";
 import { getItemArea } from "./areas.ts";
-import { getCategoryCompletion } from "./completion.ts";
+import { COMPLETION_PERCENTS, getCategoryCompletion } from "./completion.ts";
 import type { ItemResult } from "./evaluate-item.ts";
 import { sumByGroup } from "./groups.ts";
 import { getItemKey, isToolUpgrade } from "./items.ts";
@@ -14,6 +14,7 @@ export interface CategoryViewOptions {
   /** Only show the items of this area. */
   readonly area?: string;
   readonly showMissingOnly: boolean;
+  readonly showCompletionOnly?: boolean;
   /** The keys of the items to mark as out of reach. */
   readonly outOfReachKeys?: ReadonlySet<string> | undefined;
 }
@@ -31,7 +32,7 @@ export interface CategoryCard {
 }
 
 interface CategoryView {
-  /** The items that pass the act, area, mode and missing-only filters. */
+  /** The items that pass the act, area, mode, completion-only and missing-only filters. */
   readonly cards: readonly CategoryCard[];
   readonly obtained: number;
   readonly total: number;
@@ -87,6 +88,8 @@ export function getCategoryView(
       (item) =>
         options.acts.includes(item.act)
         && (options.area === undefined || getItemArea(item) === options.area)
+        && (options.showCompletionOnly !== true
+          || COMPLETION_PERCENTS.has(item))
         && matchesMode(analysis, item),
     )
     .map((item) => ({
