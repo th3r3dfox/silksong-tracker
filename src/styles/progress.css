@@ -280,6 +280,35 @@
   color: var(--red-soft);
 }
 
+.item-card .corner-icon {
+  position: absolute;
+  right: -8px;
+  bottom: -8px;
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  border: none;
+  background: transparent;
+  z-index: var(--z-badge);
+  transition: transform 0.15s ease;
+}
+
+.item-card .corner-icon img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+}
+
+.item-card:not(:hover) .corner-icon.reveal-on-hover {
+  visibility: hidden;
+}
+
+button.corner-icon:hover,
+button.corner-icon:focus-visible {
+  transform: scale(1.15);
+}
+
 #allprogress-grid {
   min-height: 100vh;
   padding-right: 1.5rem;

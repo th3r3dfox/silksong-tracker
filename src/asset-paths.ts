@@ -9,8 +9,8 @@ interface WorldMapInfo {
 /** The map that is shown first, and that a map position is on unless it names another one. */
 const DEFAULT_WORLD_MAP = "act3" as const satisfies WorldMap;
 
-/** The maps of the Interactive Map tab, starting with the one that is shown first. */
-export const WORLD_MAP_NAMES = ["act3", "rooms"] as const;
+/** The maps that an item can be on. The Interactive Map tab shows some of them. */
+const WORLD_MAP_NAMES = ["act3", "undersea", "rooms"] as const;
 
 export type WorldMap = (typeof WORLD_MAP_NAMES)[number];
 
@@ -22,6 +22,10 @@ export const WORLD_MAPS = {
   rooms: {
     label: "Room Names",
     path: "ui/scene's_name_map.webp",
+  },
+  undersea: {
+    label: "Undersea",
+    path: "ui/labelled_map_undersea.webp",
   },
 } as const satisfies Record<WorldMap, WorldMapInfo>;
 

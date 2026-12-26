@@ -36,6 +36,10 @@
                     "completionPercent": {
                       "type": "number"
                     },
+                    "cornerIcon": {
+                      "minLength": 1,
+                      "type": "string"
+                    },
                     "description": {
                       "type": "string"
                     },
@@ -68,7 +72,7 @@
                       "additionalProperties": false,
                       "properties": {
                         "map": {
-                          "const": "rooms",
+                          "enum": ["undersea", "rooms"],
                           "type": "string"
                         },
                         "x": {
@@ -131,6 +135,10 @@
                     "completionPercent": {
                       "type": "number"
                     },
+                    "cornerIcon": {
+                      "minLength": 1,
+                      "type": "string"
+                    },
                     "description": {
                       "type": "string"
                     },
@@ -163,7 +171,7 @@
                       "additionalProperties": false,
                       "properties": {
                         "map": {
-                          "const": "rooms",
+                          "enum": ["undersea", "rooms"],
                           "type": "string"
                         },
                         "x": {
@@ -223,6 +231,10 @@
                     "completionPercent": {
                       "type": "number"
                     },
+                    "cornerIcon": {
+                      "minLength": 1,
+                      "type": "string"
+                    },
                     "cost": {
                       "type": "string"
                     },
@@ -258,7 +270,7 @@
                       "additionalProperties": false,
                       "properties": {
                         "map": {
-                          "const": "rooms",
+                          "enum": ["undersea", "rooms"],
                           "type": "string"
                         },
                         "x": {
@@ -327,6 +339,10 @@
                     "completionPercent": {
                       "type": "number"
                     },
+                    "cornerIcon": {
+                      "minLength": 1,
+                      "type": "string"
+                    },
                     "description": {
                       "type": "string"
                     },
@@ -359,7 +375,7 @@
                       "additionalProperties": false,
                       "properties": {
                         "map": {
-                          "const": "rooms",
+                          "enum": ["undersea", "rooms"],
                           "type": "string"
                         },
                         "x": {
@@ -423,6 +439,10 @@
                     "completionPercent": {
                       "type": "number"
                     },
+                    "cornerIcon": {
+                      "minLength": 1,
+                      "type": "string"
+                    },
                     "description": {
                       "type": "string"
                     },
@@ -474,7 +494,7 @@
                       "additionalProperties": false,
                       "properties": {
                         "map": {
-                          "const": "rooms",
+                          "enum": ["undersea", "rooms"],
                           "type": "string"
                         },
                         "x": {
@@ -708,6 +728,10 @@
                     "completionPercent": {
                       "type": "number"
                     },
+                    "cornerIcon": {
+                      "minLength": 1,
+                      "type": "string"
+                    },
                     "description": {
                       "type": "string"
                     },
@@ -737,7 +761,7 @@
                       "additionalProperties": false,
                       "properties": {
                         "map": {
-                          "const": "rooms",
+                          "enum": ["undersea", "rooms"],
                           "type": "string"
                         },
                         "x": {
@@ -797,6 +821,10 @@
                     "completionPercent": {
                       "type": "number"
                     },
+                    "cornerIcon": {
+                      "minLength": 1,
+                      "type": "string"
+                    },
                     "description": {
                       "type": "string"
                     },
@@ -829,7 +857,7 @@
                       "additionalProperties": false,
                       "properties": {
                         "map": {
-                          "const": "rooms",
+                          "enum": ["undersea", "rooms"],
                           "type": "string"
                         },
                         "x": {
@@ -893,6 +921,10 @@
                     "completionPercent": {
                       "type": "number"
                     },
+                    "cornerIcon": {
+                      "minLength": 1,
+                      "type": "string"
+                    },
                     "description": {
                       "type": "string"
                     },
@@ -925,7 +957,7 @@
                       "additionalProperties": false,
                       "properties": {
                         "map": {
-                          "const": "rooms",
+                          "enum": ["undersea", "rooms"],
                           "type": "string"
                         },
                         "x": {
@@ -1004,6 +1036,10 @@
                     "completionPercent": {
                       "type": "number"
                     },
+                    "cornerIcon": {
+                      "minLength": 1,
+                      "type": "string"
+                    },
                     "description": {
                       "type": "string"
                     },
@@ -1036,7 +1072,7 @@
                       "additionalProperties": false,
                       "properties": {
                         "map": {
-                          "const": "rooms",
+                          "enum": ["undersea", "rooms"],
                           "type": "string"
                         },
                         "x": {
@@ -1099,6 +1135,10 @@
                     "completionPercent": {
                       "type": "number"
                     },
+                    "cornerIcon": {
+                      "minLength": 1,
+                      "type": "string"
+                    },
                     "description": {
                       "type": "string"
                     },
@@ -1131,7 +1171,7 @@
                       "additionalProperties": false,
                       "properties": {
                         "map": {
-                          "const": "rooms",
+                          "enum": ["undersea", "rooms"],
                           "type": "string"
                         },
                         "x": {
@@ -1191,6 +1231,10 @@
                     "completionPercent": {
                       "type": "number"
                     },
+                    "cornerIcon": {
+                      "minLength": 1,
+                      "type": "string"
+                    },
                     "cost": {
                       "type": "string"
                     },
@@ -1226,7 +1270,7 @@
                       "additionalProperties": false,
                       "properties": {
                         "map": {
-                          "const": "rooms",
+                          "enum": ["undersea", "rooms"],
                           "type": "string"
                         },
                         "x": {
@@ -1295,6 +1339,10 @@
                     "completionPercent": {
                       "type": "number"
                     },
+                    "cornerIcon": {
+                      "minLength": 1,
+                      "type": "string"
+                    },
                     "description": {
                       "type": "string"
                     },
@@ -1327,7 +1375,7 @@
                       "additionalProperties": false,
                       "properties": {
                         "map": {
-                          "const": "rooms",
+                          "enum": ["undersea", "rooms"],
                           "type": "string"
                         },
                         "x": {
@@ -1393,6 +1441,10 @@
                     "completionPercent": {
                       "type": "number"
                     },
+                    "cornerIcon": {
+                      "minLength": 1,
+                      "type": "string"
+                    },
                     "description": {
                       "type": "string"
                     },
@@ -1425,7 +1477,7 @@
                       "additionalProperties": false,
                       "properties": {
                         "map": {
-                          "const": "rooms",
+                          "enum": ["undersea", "rooms"],
                           "type": "string"
                         },
                         "x": {
@@ -1491,6 +1543,10 @@
                     "completionPercent": {
                       "type": "number"
                     },
+                    "cornerIcon": {
+                      "minLength": 1,
+                      "type": "string"
+                    },
                     "description": {
                       "type": "string"
                     },
@@ -1523,7 +1579,7 @@
                       "additionalProperties": false,
                       "properties": {
                         "map": {
-                          "const": "rooms",
+                          "enum": ["undersea", "rooms"],
                           "type": "string"
                         },
                         "x": {
@@ -1583,6 +1639,10 @@
                     "completionPercent": {
                       "type": "number"
                     },
+                    "cornerIcon": {
+                      "minLength": 1,
+                      "type": "string"
+                    },
                     "description": {
                       "type": "string"
                     },
@@ -1623,7 +1683,7 @@
                       "additionalProperties": false,
                       "properties": {
                         "map": {
-                          "const": "rooms",
+                          "enum": ["undersea", "rooms"],
                           "type": "string"
                         },
                         "x": {
@@ -1689,6 +1749,10 @@
                     "completionPercent": {
                       "type": "number"
                     },
+                    "cornerIcon": {
+                      "minLength": 1,
+                      "type": "string"
+                    },
                     "description": {
                       "type": "string"
                     },
@@ -1721,7 +1785,7 @@
                       "additionalProperties": false,
                       "properties": {
                         "map": {
-                          "const": "rooms",
+                          "enum": ["undersea", "rooms"],
                           "type": "string"
                         },
                         "x": {
@@ -1784,6 +1848,10 @@
                     "completionPercent": {
                       "type": "number"
                     },
+                    "cornerIcon": {
+                      "minLength": 1,
+                      "type": "string"
+                    },
                     "description": {
                       "type": "string"
                     },
@@ -1816,7 +1884,7 @@
                       "additionalProperties": false,
                       "properties": {
                         "map": {
-                          "const": "rooms",
+                          "enum": ["undersea", "rooms"],
                           "type": "string"
                         },
                         "x": {
@@ -1880,6 +1948,10 @@
                     "completionPercent": {
                       "type": "number"
                     },
+                    "cornerIcon": {
+                      "minLength": 1,
+                      "type": "string"
+                    },
                     "description": {
                       "type": "string"
                     },
@@ -1912,7 +1984,7 @@
                       "additionalProperties": false,
                       "properties": {
                         "map": {
-                          "const": "rooms",
+                          "enum": ["undersea", "rooms"],
                           "type": "string"
                         },
                         "x": {
@@ -2027,6 +2099,10 @@
                     "completionPercent": {
                       "type": "number"
                     },
+                    "cornerIcon": {
+                      "minLength": 1,
+                      "type": "string"
+                    },
                     "description": {
                       "type": "string"
                     },
@@ -2059,7 +2135,7 @@
                       "additionalProperties": false,
                       "properties": {
                         "map": {
-                          "const": "rooms",
+                          "enum": ["undersea", "rooms"],
                           "type": "string"
                         },
                         "x": {
