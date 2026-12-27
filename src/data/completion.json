@@ -3261,14 +3261,13 @@
         },
         {
           "act": 2,
-          "description": "Wave arena in Undersea (Bay_Ship_08). The exit closes until every wave is cleared. Missable: it is gone once the galleon's engine is destroyed.",
+          "description": "Wave arena in Undersea (Bay_Ship_08). The exit closes until every wave is cleared.",
           "flag": "Battle Scene",
           "icon": "scenes/undersea/Bay_Ship_08.png",
           "id": "arena-bay-ship-08-battle-scene",
           "label": "Arena: Undersea #3",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "arenas",
-          "missable": true,
           "scene": "Bay_Ship_08",
           "type": "sceneBool"
         },
