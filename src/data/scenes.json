@@ -9280,16 +9280,6 @@
         {
           "act": 2,
           "description": "Area: Undersea.",
-          "icon": "scenes/undersea/Bay_Island_Basement.png",
-          "id": "scene-undersea-bayislandbasementboss",
-          "label": "Gamorga Plasmalax Arena (Bay_Island_Basement_boss)",
-          "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
-          "scene": "Bay_Island_Basement_boss",
-          "type": "sceneVisited"
-        },
-        {
-          "act": 2,
-          "description": "Area: Undersea.",
           "icon": "scenes/undersea/Bay_Island_Clam.png",
           "id": "scene-undersea-bayislandclam",
           "label": "Clambite Cove (Bay_Island_Clam)",
