@@ -3268,6 +3268,7 @@
           "label": "Arena: Undersea #3",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "arenas",
+          "missable": true,
           "scene": "Bay_Ship_08",
           "type": "sceneBool"
         },
@@ -6616,6 +6617,7 @@
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "hanging-rosary-strings",
           "maximum": 0,
+          "missable": true,
           "scene": "Bay_Ship_04",
           "type": "sceneInt"
         }
@@ -10019,6 +10021,7 @@
           "label": "One-Way Wall: Undersea #4",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "breakable-walls",
+          "missable": true,
           "scene": "Bay_Ship_02",
           "type": "sceneBool"
         },
@@ -16573,6 +16576,7 @@
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "shell-shard-fossils",
           "maximum": 0,
+          "missable": true,
           "scene": "Bay_Ship_08",
           "type": "sceneInt"
         },
@@ -20641,6 +20645,7 @@
           "label": "Chest: Undersea #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "chests",
+          "missable": true,
           "scene": "Bay_Ship_02",
           "type": "sceneBool"
         }
