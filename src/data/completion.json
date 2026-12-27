@@ -3261,7 +3261,7 @@
         },
         {
           "act": 2,
-          "description": "Wave arena in Undersea (Bay_Ship_08). The exit closes until every wave is cleared.",
+          "description": "Wave arena in Undersea (Bay_Ship_08). The exit closes until every wave is cleared. Missable: it is gone once the galleon's engine is destroyed.",
           "flag": "Battle Scene",
           "icon": "scenes/undersea/Bay_Ship_08.png",
           "id": "arena-bay-ship-08-battle-scene",
@@ -6609,7 +6609,7 @@
         },
         {
           "act": 2,
-          "description": "Hanging rosary string in Undersea (Bay_Ship_04). Hit it until all its beads have dropped.",
+          "description": "Hanging rosary string in Undersea (Bay_Ship_04). Hit it until all its beads have dropped. Missable: it is gone once the galleon's engine is destroyed.",
           "flag": "barnacle_shell_net_break Small Rosary Variant",
           "icon": "completion/Hanging_Rosary_String.png",
           "id": "hanging-string-bay-ship-04-barnacle-shell-net-break-small-rosary-variant",
@@ -10014,7 +10014,7 @@
         },
         {
           "act": 2,
-          "description": "One-way wall. It can only be opened from one side, usually as a shortcut back. Room: Undersea (Bay_Ship_02).",
+          "description": "One-way wall. It can only be opened from one side, usually as a shortcut back. Room: Undersea (Bay_Ship_02). Missable: it is gone once the galleon's engine is destroyed.",
           "flag": "One Way Wall (1)",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bay-ship-02-one-way-wall-1",
@@ -16568,7 +16568,7 @@
         },
         {
           "act": 2,
-          "description": "Shell shard deposit in Undersea (Bay_Ship_08), a barrel. Hit it until it stops dropping shell shards.",
+          "description": "Shell shard deposit in Undersea (Bay_Ship_08), a barrel. Hit it until it stops dropping shell shards. Missable: it is gone once the galleon's engine is destroyed.",
           "flag": "Bay Shard Barrel Variant",
           "icon": "completion/Shards_large.png",
           "id": "shell-fossil-bay-ship-08-bay-shard-barrel-variant",
@@ -20638,7 +20638,7 @@
         },
         {
           "act": 2,
-          "description": "Chest in Undersea (Bay_Ship_02). Open it to get what is inside.",
+          "description": "Chest in Undersea (Bay_Ship_02). Open it to get what is inside. Missable: it is gone once the galleon's engine is destroyed.",
           "flag": "Bay Chest Variant",
           "icon": "completion/Chest.png",
           "id": "chest-bay-ship-02-bay-chest-variant",
