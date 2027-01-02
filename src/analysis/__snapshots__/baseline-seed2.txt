@@ -972,8 +972,6 @@ sceneBool:wall-bay-mansion-interior-breakable-wall unlocked=true done=true accep
 sceneBool:wall-bay-mansion-interior-reelbugroomoneway unlocked=true done=true accepted=false
 sceneBool:wall-bay-ship-01-one-way-wall-3 unlocked=false done=false accepted=false
 sceneBool:wall-bay-ship-01-plank-wall-cluster-ship-pipes-1 unlocked=true done=true accepted=false
-sceneBool:wall-bay-ship-02-one-way-wall-1 unlocked=false done=false accepted=false
-sceneBool:wall-bay-ship-02-plank-wall-cluster-ship-pipes-1 unlocked=false done=false accepted=false
 sceneBool:wall-bay-ship-02-plank-wall-cluster-ship-pipes-2 unlocked=false done=false accepted=false
 sceneBool:wall-bay-ship-02-plank-wall-cluster-ship-pipes-3 unlocked=false done=false accepted=false
 sceneBool:wall-bay-ship-03-plank-wall-cluster-ship-pipes-4 unlocked=true done=true accepted=false
@@ -2631,7 +2629,6 @@ sceneVisited:scene-undersea-bayarmada unlocked=true done=true accepted=false
 sceneVisited:scene-undersea-bayisland unlocked=true done=true accepted=false
 sceneVisited:scene-undersea-bayislandbasement unlocked=false done=false accepted=false
 sceneVisited:scene-undersea-bayislandbasement03 unlocked=true done=true accepted=false
-sceneVisited:scene-undersea-bayislandbasementboss unlocked=true done=true accepted=false
 sceneVisited:scene-undersea-bayislandclam unlocked=true done=true accepted=false
 sceneVisited:scene-undersea-bayislandlab unlocked=true done=true accepted=false
 sceneVisited:scene-undersea-bayislandpillars unlocked=true done=true accepted=false
